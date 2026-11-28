@@ -33,6 +33,12 @@ achados:
     url: "https://www.amazon.com.br/dp/B07XQRHFR9?tag=awhuuu-20"
   - nome: "Vinil: Love Gun, do Kiss — Amazon"
     url: "https://www.amazon.com.br/dp/B00IN69MK2?tag=awhuuu-20"
+  - nome: "CD: Love Gun, do Kiss — Amazon"
+    url: "https://www.amazon.com.br/dp/B000001EL7?tag=awhuuu-20"
+    imagem: "https://m.media-amazon.com/images/I/61jATYeNqWL._SL500_.jpg"
+  - nome: "CD: MTV Unplugged in New York, do Nirvana — Amazon"
+    url: "https://www.amazon.com.br/dp/B0DKCDTCRR?tag=awhuuu-20"
+    imagem: "https://m.media-amazon.com/images/I/41ZFzc8K2bL._SL500_.jpg"
   - nome: "Vinil: Please Please Me, o primeiro disco dos Beatles — Amazon"
     url: "https://www.amazon.com.br/dp/B0041KVX1K?tag=awhuuu-20"
   - nome: "Vinil: Krig-ha, Bandolo!, de Raul Seixas — Amazon"
@@ -90,13 +96,13 @@ E tem as coisas do próprio Awhuuu!: a **ecobag do lobo** (R$ 49,90), as **canec
 Vinil é presente que se abre duas vezes: no papel e na agulha. E disco novo não é barato: os quatro abaixo estavam entre R$ 260 e R$ 415 na Amazon. Por isso mesmo vira presente, e não compra de terça-feira.
 
 - ***Krig-ha, Bandolo!*, de Raul Seixas.** O primeiro solo do Raul, nota máxima na [Pedrada do Dia](/pedrada-do-dia/krig-ha-bandolo/), relançado pela Polysom na série Clássicos em Vinil. **R$ 261**, e só havia uma unidade no anúncio.
-- ***Love Gun*, do Kiss.** A partir de **R$ 276**. A história do gibi que o Kiss imprimiu com o próprio sangue sai aqui no dia 17.
+- ***Love Gun*, do Kiss.** A partir de **R$ 276** em vinil, ou **R$ 128** em CD. A história do gibi que o Kiss imprimiu com o próprio sangue sai aqui no dia 17.
 - ***Please Please Me*, dos Beatles.** O primeiro disco, gravado nos anos do porão. **R$ 325**. A história do Cavern Club sai aqui no dia 14.
-- ***MTV Unplugged in New York*, do Nirvana.** Vinil duplo, **R$ 415**. Lírios, velas pretas e catorze músicas: a história do show sai aqui no dia 16.
+- ***MTV Unplugged in New York*, do Nirvana.** Vinil duplo, **R$ 415**, ou **R$ 136** em CD. Lírios, velas pretas e catorze músicas: a história do show sai aqui no dia 16.
 
 {% produto "Vinil: Krig-ha, Bandolo!, de Raul Seixas", "https://www.amazon.com.br/dp/B0784F63ZT?tag=awhuuu-20", "https://m.media-amazon.com/images/I/71Y6wpGYUHL._SL500_.jpg", "O grito de guerra do Raul, prensado no Brasil." %}
 
-Antes de dar vinil, pergunte (com jeito) se a pessoa tem onde tocar. Se não tiver, pule para o toca-discos.
+Antes de dar vinil, pergunte (com jeito) se a pessoa tem onde tocar. Se não tiver, pule para o toca-discos. E não despreze o CD: custa um terço do vinil em alguns desses títulos, toca no carro e no som da sala, e o encarte continua lá para ler.
 
 ## Para quem lê
 
@@ -127,6 +133,7 @@ Se o lobo tivesse que escolher um presente só, com a cara deste mês, seria o *
 
 - **Até R$ 50:** corrente, choker, bracelete ou a ecobag do lobo.
 - **Até R$ 100:** cinto de pirâmides, caneca, camiseta do lobo ou um dos livros.
+- **Uns R$ 130:** um CD da lista.
 - **De R$ 260 a R$ 415:** um vinil da lista.
 - **Uns R$ 1.200:** o toca-discos AT-LP60X.
 - **Uns R$ 2.100:** a primeira guitarra com amplificador.
