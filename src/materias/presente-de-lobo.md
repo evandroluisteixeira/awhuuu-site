@@ -100,7 +100,7 @@ Vinil é presente que se abre duas vezes: no papel e na agulha. E disco novo nã
 - ***Please Please Me*, dos Beatles.** O primeiro disco, gravado nos anos do porão. **R$ 325**. A história do Cavern Club sai aqui no dia 14.
 - ***MTV Unplugged in New York*, do Nirvana.** Vinil duplo, **R$ 415**, ou **R$ 136** em CD. Lírios, velas pretas e catorze músicas: a história do show sai aqui no dia 16.
 
-{% produto "Vinil: Krig-ha, Bandolo!, de Raul Seixas", "https://www.amazon.com.br/dp/B0784F63ZT?tag=awhuuu-20", "/img/capas-tipo/krig-ha.jpg", "O grito de guerra do Raul, prensado no Brasil." %}
+{% produto "Vinil: Krig-ha, Bandolo!, de Raul Seixas", "https://www.amazon.com.br/dp/B0784F63ZT?tag=awhuuu-20", "/img/materias/krig-ha-acervo.webp", "O grito de guerra do Raul, prensado no Brasil." %}
 
 Antes de dar vinil, pergunte (com jeito) se a pessoa tem onde tocar. Se não tiver, pule para o toca-discos. E não despreze o CD: custa um terço do vinil em alguns desses títulos, toca no carro e no som da sala, e o encarte continua lá para ler.
 
