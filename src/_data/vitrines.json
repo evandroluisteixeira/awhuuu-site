@@ -2,19 +2,44 @@
   "_leia": "Vitrine de cada banda (página /bandas/<slug>/): seções com produtos ligados à banda. Cada item: nome, nota (uma frase, com fato verificável), imagem, e uma ou mais ofertas {rotulo, preco, url}. Links Amazon com tag awhuuu-20; Mercado Livre com link meli.la gerado em Compartilhar, logado como evandroteixeira81. 'precos_em' é a data em que os preços foram conferidos. Banda nova entra quando aparecer numa matéria.",
   "nirvana": {
     "titulo": "Leve o Nirvana pra casa",
-    "chamada": "Os discos, o equipamento do Kurt em versão que cabe no bolso e o visual da época. Escolhido pelo lobo, com preço conferido.",
+    "chamada": "Toda a discografia, em CD e em vinil, mais livros, o equipamento do Kurt em versão que cabe no bolso e o visual da época. Para cada disco, o lobo comparou Amazon e Mercado Livre e deixou o preço mais baixo com vendedor confiável.",
     "precos_em": "28/11/2026",
     "secoes": [
       {
-        "nome": "Discografia",
+        "nome": "Discos de estúdio",
         "itens": [
+          {
+            "nome": "Bleach (1989)",
+            "nota": "O primeiro disco, gravado por cerca de 600 dólares em Seattle, pela Sub Pop.",
+            "imagem": "https://m.media-amazon.com/images/I/A1Ps4nYid3L._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 160",
+                "url": "https://www.amazon.com.br/dp/B002JN74VY?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 257",
+                "url": "https://www.amazon.com.br/dp/B00B1CTGCY?tag=awhuuu-20"
+              }
+            ]
+          },
           {
             "nome": "Nevermind (1991)",
             "nota": "Em janeiro de 1992, tirou o Dangerous, de Michael Jackson, do primeiro lugar da Billboard.",
             "imagem": "https://m.media-amazon.com/images/I/61ZhsEYnSdL._SL500_.jpg",
             "ofertas": [
-              { "rotulo": "CD", "preco": "R$ 147", "url": "https://www.amazon.com.br/dp/B0057GYO9K?tag=awhuuu-20" },
-              { "rotulo": "Vinil", "preco": "R$ 309", "url": "https://www.amazon.com.br/dp/B0000088DC?tag=awhuuu-20" }
+              {
+                "rotulo": "CD",
+                "preco": "R$ 35",
+                "url": "https://meli.la/23mikfc"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 246",
+                "url": "https://meli.la/2BwsW7T"
+              }
             ]
           },
           {
@@ -22,8 +47,38 @@
             "nota": "Gravado com Steve Albini em duas semanas, num estúdio no interior de Minnesota.",
             "imagem": "https://m.media-amazon.com/images/I/61HLFpye-IL._SL500_.jpg",
             "ofertas": [
-              { "rotulo": "CD", "preco": "R$ 149", "url": "https://www.amazon.com.br/dp/B00E7SXNFU?tag=awhuuu-20" },
-              { "rotulo": "Vinil", "preco": "R$ 258", "url": "https://www.amazon.com.br/dp/B00004WP7P?tag=awhuuu-20" }
+              {
+                "rotulo": "CD",
+                "preco": "R$ 62",
+                "url": "https://meli.la/1zmFfuL"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 233",
+                "url": "https://meli.la/1YtUDJn"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Ao vivo e coletâneas",
+        "itens": [
+          {
+            "nome": "Incesticide (1992)",
+            "nota": "Lados B, demos e sessões de rádio, lançados em dezembro de 1992.",
+            "imagem": "https://m.media-amazon.com/images/I/81NOVda70RL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 55",
+                "url": "https://meli.la/1mYWBCV"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 300",
+                "url": "https://meli.la/1gyGYke"
+              }
             ]
           },
           {
@@ -31,8 +86,86 @@
             "nota": "Gravado em 18 de novembro de 1993, com lírios e velas pretas no palco.",
             "imagem": "/img/capas/unplugged.jpg",
             "ofertas": [
-              { "rotulo": "CD", "preco": "R$ 136", "url": "https://www.amazon.com.br/dp/B0D5LD4STT?tag=awhuuu-20" },
-              { "rotulo": "Vinil", "preco": "R$ 302", "url": "https://www.amazon.com.br/dp/B000000OU2?tag=awhuuu-20" }
+              {
+                "rotulo": "CD",
+                "preco": "R$ 30",
+                "url": "https://meli.la/1Z1TvMD"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 213",
+                "url": "https://meli.la/2a6Y3ZT"
+              }
+            ]
+          },
+          {
+            "nome": "From the Muddy Banks of the Wishkah (1996)",
+            "nota": "Ao vivo, montado por Krist Novoselic e Dave Grohl com shows de 1989 a 1994.",
+            "imagem": "https://m.media-amazon.com/images/I/71H9fJMHygL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 155",
+                "url": "https://www.amazon.com.br/dp/B0BZBWDWZV?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil duplo",
+                "preco": "R$ 368",
+                "url": "https://www.amazon.com.br/dp/B000000OVY?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "With the Lights Out (2004)",
+            "nota": "Caixa com demos, ensaios e raridades: três CDs e um DVD.",
+            "imagem": "https://m.media-amazon.com/images/I/81DP+J-jxuL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "3 CDs + DVD",
+                "preco": "R$ 425",
+                "url": "https://www.amazon.com.br/dp/B00065XJ4S?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Sliver: The Best of the Box (2005)",
+            "nota": "O resumo da caixa With the Lights Out num CD só, com três faixas inéditas.",
+            "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_624096-MLB103143995076_012026-E--cd-nirvana-sliver-the-best-of-the-box-lacrado.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 125",
+                "url": "https://meli.la/2SVP7nm"
+              }
+            ]
+          },
+          {
+            "nome": "Live at Reading (2009)",
+            "nota": "O show de 1992 em que Kurt entrou no palco numa cadeira de rodas.",
+            "imagem": "https://m.media-amazon.com/images/I/81e5MBfOLhL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 100",
+                "url": "https://meli.la/1DkiMf6"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 296",
+                "url": "https://meli.la/1nqAqGk"
+              }
+            ]
+          },
+          {
+            "nome": "Live at the Paramount (2019)",
+            "nota": "Seattle, Halloween de 1991, um mês depois de Nevermind sair.",
+            "imagem": "https://m.media-amazon.com/images/I/61UNvczhucL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Vinil duplo importado",
+                "preco": "R$ 296",
+                "url": "https://meli.la/2BR4KmV"
+              }
             ]
           }
         ]
@@ -45,7 +178,11 @@
             "nota": "Bleach, Nevermind e In Utero em vinil, numa caixa só.",
             "imagem": "https://m.media-amazon.com/images/I/81Ojlqq4lXL._SL500_.jpg",
             "ofertas": [
-              { "rotulo": "3 LPs", "preco": "R$ 1.061", "url": "https://www.amazon.com.br/dp/B083P7FXC2?tag=awhuuu-20" }
+              {
+                "rotulo": "3 LPs",
+                "preco": "R$ 1.061",
+                "url": "https://www.amazon.com.br/dp/B083P7FXC2?tag=awhuuu-20"
+              }
             ]
           },
           {
@@ -53,7 +190,76 @@
             "nota": "Dois CDs: o disco remasterizado e um segundo com gravações ao vivo da turnê, de Amsterdã a Tóquio.",
             "imagem": "https://m.media-amazon.com/images/I/61ueIq-WsJL._SL500_.jpg",
             "ofertas": [
-              { "rotulo": "2 CDs", "preco": "R$ 150", "url": "https://www.amazon.com.br/dp/B09GWRC1QY?tag=awhuuu-20" }
+              {
+                "rotulo": "2 CDs",
+                "preco": "R$ 150",
+                "url": "https://www.amazon.com.br/dp/B09GWRC1QY?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "In Utero, edição de 30 anos em 8 LPs",
+            "nota": "A caixa de colecionador: o disco remasterizado e shows da última turnê.",
+            "imagem": "https://m.media-amazon.com/images/I/8130Vu4XDTL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "8 LPs",
+                "preco": "R$ 3.208",
+                "url": "https://www.amazon.com.br/dp/B0CGG93SFK?tag=awhuuu-20"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Pra ler",
+        "itens": [
+          {
+            "nome": "Mais pesado que o céu",
+            "nota": "A biografia de Kurt Cobain escrita por Charles R. Cross, jornalista de Seattle.",
+            "imagem": "https://m.media-amazon.com/images/I/71N230VBKTL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Livro",
+                "preco": "R$ 44",
+                "url": "https://www.amazon.com.br/dp/8525035157?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Diários de Kurt Cobain",
+            "nota": "Os cadernos do Kurt: letras, cartas e desenhos.",
+            "imagem": "https://m.media-amazon.com/images/I/81ppb5WuUBL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Livro",
+                "preco": "R$ 150",
+                "url": "https://www.amazon.com.br/dp/6555370793?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Nirvana: a verdadeira história",
+            "nota": "De Everett True, jornalista inglês que acompanhou a banda de perto.",
+            "imagem": "https://m.media-amazon.com/images/I/51R+3A0TbSL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Livro",
+                "preco": "R$ 136",
+                "url": "https://www.amazon.com.br/dp/6555372222?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Nirvana: In Utero",
+            "nota": "Gillian G. Gaar conta como foi feito o último disco de estúdio da banda.",
+            "imagem": "https://m.media-amazon.com/images/I/51YzBOWlRUL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Livro",
+                "preco": "R$ 62",
+                "url": "https://www.amazon.com.br/dp/8555910307?tag=awhuuu-20"
+              }
             ]
           }
         ]
@@ -66,7 +272,11 @@
             "nota": "A Mustang é a guitarra do clipe de Smells Like Teen Spirit. Esta é a versão de entrada, da Squier, marca da própria Fender.",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_997529-MLA99452387072_112025-O.webp",
             "ofertas": [
-              { "rotulo": "Mercado Livre", "preco": "R$ 2.228", "url": "https://meli.la/2mvippg" }
+              {
+                "rotulo": "Comprar",
+                "preco": "R$ 2.228",
+                "url": "https://meli.la/2mvippg"
+              }
             ]
           },
           {
@@ -74,7 +284,11 @@
             "nota": "A distorção laranja que mais aparece no chão do palco do Kurt.",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_921145-MLA99558120086_122025-O.webp",
             "ofertas": [
-              { "rotulo": "Mercado Livre", "preco": "R$ 528", "url": "https://meli.la/1WgSKh1" }
+              {
+                "rotulo": "Comprar",
+                "preco": "R$ 528",
+                "url": "https://meli.la/1WgSKh1"
+              }
             ]
           },
           {
@@ -82,7 +296,11 @@
             "nota": "O chorus que faz a guitarra de Come as You Are soar debaixo d'água.",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_951980-MLA99954031907_112025-O.webp",
             "ofertas": [
-              { "rotulo": "Mercado Livre", "preco": "R$ 967", "url": "https://meli.la/2ZmrYWh" }
+              {
+                "rotulo": "Comprar",
+                "preco": "R$ 967",
+                "url": "https://meli.la/2ZmrYWh"
+              }
             ]
           }
         ]
@@ -95,7 +313,11 @@
             "nota": "A carinha de olhos em X, marca da banda nas camisetas desde os anos 90.",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_624693-MLA97095075606_112025-O.webp",
             "ofertas": [
-              { "rotulo": "Mercado Livre", "preco": "R$ 47", "url": "https://meli.la/1ASQwtc" }
+              {
+                "rotulo": "Comprar",
+                "preco": "R$ 47",
+                "url": "https://meli.la/1ASQwtc"
+              }
             ]
           },
           {
@@ -103,7 +325,11 @@
             "nota": "No estilo do que o Kurt vestiu no Unplugged. O original foi leiloado em 2019 por 334 mil dólares.",
             "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_885263-CBT119516145271_102026-E--cardigan-masculino-de-trico-canelado-com-botoes.webp",
             "ofertas": [
-              { "rotulo": "Mercado Livre", "preco": "R$ 115", "url": "https://meli.la/2jcJwQS" }
+              {
+                "rotulo": "Comprar",
+                "preco": "R$ 115",
+                "url": "https://meli.la/2jcJwQS"
+              }
             ]
           }
         ]

@@ -29,15 +29,16 @@ achados:
     url: "https://meli.la/2fdQ6oQ"
   - nome: "Cinto de pirâmides"
     url: "https://meli.la/1RroVBB"
-  - nome: "Vinil duplo: MTV Unplugged in New York — Amazon"
-    url: "https://www.amazon.com.br/dp/B07XQRHFR9?tag=awhuuu-20"
+  - nome: "Vinil importado: MTV Unplugged in New York — Mercado Livre"
+    url: "https://meli.la/2a6Y3ZT"
+    imagem: "/img/capas/unplugged.jpg"
   - nome: "Vinil: Love Gun, do Kiss — Amazon"
     url: "https://www.amazon.com.br/dp/B00IN69MK2?tag=awhuuu-20"
   - nome: "CD: Love Gun, do Kiss — Amazon"
     url: "https://www.amazon.com.br/dp/B000001EL7?tag=awhuuu-20"
     imagem: "https://m.media-amazon.com/images/I/61jATYeNqWL._SL500_.jpg"
-  - nome: "CD: MTV Unplugged in New York, do Nirvana — Amazon"
-    url: "https://www.amazon.com.br/dp/B0D5LD4STT?tag=awhuuu-20"
+  - nome: "CD: MTV Unplugged in New York, do Nirvana — Mercado Livre"
+    url: "https://meli.la/1Z1TvMD"
     imagem: "https://m.media-amazon.com/images/I/41ZFzc8K2bL._SL500_.jpg"
   - nome: "Vinil: Please Please Me, o primeiro disco dos Beatles — Amazon"
     url: "https://www.amazon.com.br/dp/B0041KVX1K?tag=awhuuu-20"
@@ -98,7 +99,7 @@ Vinil é presente que se abre duas vezes: no papel e na agulha. E disco novo nã
 - ***Krig-ha, Bandolo!*, de Raul Seixas.** O primeiro solo do Raul, nota máxima na [Pedrada do Dia](/pedrada-do-dia/krig-ha-bandolo/), relançado pela Polysom na série Clássicos em Vinil. **R$ 261**, e só havia uma unidade no anúncio.
 - ***Love Gun*, do Kiss.** A partir de **R$ 276** em vinil, ou **R$ 128** em CD. A história do gibi que o Kiss imprimiu com o próprio sangue sai aqui no dia 17.
 - ***Please Please Me*, dos Beatles.** O primeiro disco, gravado nos anos do porão. **R$ 325**. A história do Cavern Club sai aqui no dia 14.
-- ***MTV Unplugged in New York*, do Nirvana.** Vinil duplo, **R$ 415**, ou **R$ 136** em CD. Lírios, velas pretas e catorze músicas: a história do show sai aqui no dia 16.
+- ***MTV Unplugged in New York*, do Nirvana.** Vinil importado, **R$ 213**, ou **R$ 30** em CD. Lírios, velas pretas e catorze músicas: a história do show sai aqui no dia 16.
 
 {% produto "Vinil: Krig-ha, Bandolo!, de Raul Seixas", "https://www.amazon.com.br/dp/B0784F63ZT?tag=awhuuu-20", "/img/materias/krig-ha-acervo.webp", "O grito de guerra do Raul, prensado no Brasil." %}
 

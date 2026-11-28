@@ -213,3 +213,12 @@ Toda publicação que puder levar link leva produto: matéria do site, texto do 
 - **Aviso:** onde houver link de afiliado, o aviso de comissão aparece no mesmo lugar.
 
 Toda publicação sobre música também ganha playlist: no Spotify (perfil do Evandro, pública) e no YouTube (canal @awhuuurock, pública), só com vídeos de canais oficiais. As duas vão no fim do texto, em "Para ouvir".
+
+## Preço: comparar antes de pôr o link (desde 28/11)
+
+- **Todo disco e todo livro passa pela comparação Amazon × Mercado Livre**, em CD e em vinil. Fica o mais barato com vendedor confiável. A diferença pode ser enorme: em 28/11 o CD do *Unplugged* custava R$ 136 na Amazon (importado) e R$ 30 no Mercado Livre (nacional, lacrado, +500 vendidos).
+- **No Mercado Livre, conferir o anúncio por dentro.** O filtro "Novo" deixa passar usado (um LP do *Bleach* anunciado como novo era usado, sem encarte). Ler a descrição, ver estoque e vendas.
+- **CD barato de vendedor internacional (Compra Internacional) fica de fora.** CD a R$ 50 vindo de fora, "novo sem caixa", tem cara de cópia. Vinil importado pode entrar, com o rótulo "Vinil importado" no botão, porque a entrega demora mais.
+- **Anúncio de última unidade some.** Preferir página de catálogo (`/p/MLB...`) com vários vendedores ou anúncio com estoque. As vitrines e os achados de matéria ainda não publicada são conferidos toda segunda.
+- **Link do Mercado Livre:** gerado no botão Compartilhar da página do produto (conta evandroteixeira81). Comissão de música em 28/11: 12%.
+- **Vitrine da banda** (`src/_data/vitrines.json`): discografia completa disponível (estúdio, ao vivo e coletâneas), achados raros, livros, equipamento e visual. Banda nova entra quando aparece numa matéria.
