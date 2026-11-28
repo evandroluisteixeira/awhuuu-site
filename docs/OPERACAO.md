@@ -68,7 +68,9 @@ Decisão do Evandro em 27/11: nenhuma matéria rasa. Todas crescem até o padrã
 
 ## Personagens na divulgação (pedido do Evandro, 28/11)
 
-Todo Reel e peça de divulgação traz o lobo, a vampira ou a criatura sempre que der: no mínimo um quadro com a ilustração do personagem (ex.: "A escolha do lobo" antes da pergunta final, nos Reels dos guias). Faltou ilustração? Mandar o prompt ao Evandro, que gera a imagem. Estilo das existentes: gravura em bico de pena, tons de sépia, vermelho e preto, lua cheia, lobisomem de jaqueta de couro com tachas. Ilustrações em `src/img/lobo/`.
+Todo Reel e peça de divulgação traz o lobo, a vampira ou a criatura sempre que der: no mínimo um quadro com a ilustração do personagem (ex.: "A escolha do lobo" antes da pergunta final, nos Reels dos guias). Faltou ilustração? Mandar o prompt ao Evandro, que gera a imagem. Estilo das existentes: gravura em bico de pena, tons de sépia, vermelho e preto, lua cheia, lobisomem de jaqueta de couro com tachas. Ilustrações em `src/img/lobo/` e `src/img/personagens/` (enviadas pelo Evandro em 28/11):
+- `lobo-presente` (embrulhando disco no Natal), `lobo-uivo-telhado` e `-2` (uivando no telhado com guitarra: quadro de encerramento), `lobo-guitarra-quarto` (tocando no quarto), `lobo-vinil-lua` (erguendo um disco contra a lua)
+- `vampira-loja-de-discos` e `-2` (As Imortais), `criatura-fitas` (Remendo), `matilha-sofa` (os três ouvindo disco: Carta do Lobo, Clube, anúncios)
 
 ## O princípio: produzir em lote, publicar sozinho
 

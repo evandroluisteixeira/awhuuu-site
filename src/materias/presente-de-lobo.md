@@ -6,6 +6,10 @@ date: 2026-12-06T20:00:00-03:00
 resumo: "Bugiganga de menos de cem reais, disco embaixo da árvore, livro, toca-discos, primeira guitarra e o presente que chega por e-mail na véspera. Separado por bolso."
 capa: /img/capas/trapos-e-bugigangas.webp
 capa_alt: "Ilustração de um lobisomem de jaqueta de couro ajustando uma choker de spikes diante de um espelho rachado, com a lua cheia na janela"
+acervo:
+  imagem: "/img/personagens/lobo-presente.webp"
+  alt: "Ilustração de um lobisomem de jaqueta de couro com tachas, ajoelhado no chão de madeira, embrulhando um disco de vinil em papel pardo com fita vermelha, ao lado de uma árvore de Natal, uma guitarra com laço e um caixote de discos, sob a lua cheia vermelha"
+  legenda: "O lobo embrulhando o presente. Ilustração do Awhuuu!"
 achados:
   - nome: "Corrente dupla para calça"
     url: "https://meli.la/1RYMJaw"
