@@ -74,6 +74,14 @@ layout: base.njk
     </section>
     {% endif %}
 
+    {%- set bandasCit = bandas | bandasDaMateria({title: title, resumo: resumo, bandas_relacionadas: bandas_relacionadas}, content, vitrines) %}
+    {% if bandasCit.length %}
+    <section class="bandas-materia" aria-labelledby="bm-tit">
+      <h2 id="bm-tit">{{ "A banda desta matéria" if bandasCit.length == 1 else "As bandas desta matéria" }}</h2>
+      <ul>{% for b in bandasCit %}<li><a href="/bandas/{{ b.slug }}/">{% if b.logo %}<img src="{{ b.logo }}" alt=""{% if b.logo_fundo == 'claro' %} style="background:#fff"{% endif %}>{% endif %}<span>{{ b.nome }}{% if vitrines[b.slug] %}<small>Discos, equipamento e visual</small>{% else %}<small>Página da banda</small>{% endif %}</span></a></li>{% endfor %}</ul>
+    </section>
+    {% endif %}
+
     {% if pergunta %}<p class="pergunta">{{ pergunta }} Responde no <a href="https://www.instagram.com/awhuuu.rock/" target="_blank" rel="noopener">Instagram</a>.</p>{% endif %}
 
     {% if fontes %}

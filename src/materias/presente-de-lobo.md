@@ -37,7 +37,7 @@ achados:
     url: "https://www.amazon.com.br/dp/B000001EL7?tag=awhuuu-20"
     imagem: "https://m.media-amazon.com/images/I/61jATYeNqWL._SL500_.jpg"
   - nome: "CD: MTV Unplugged in New York, do Nirvana — Amazon"
-    url: "https://www.amazon.com.br/dp/B0DKCDTCRR?tag=awhuuu-20"
+    url: "https://www.amazon.com.br/dp/B0D5LD4STT?tag=awhuuu-20"
     imagem: "https://m.media-amazon.com/images/I/41ZFzc8K2bL._SL500_.jpg"
   - nome: "Vinil: Please Please Me, o primeiro disco dos Beatles — Amazon"
     url: "https://www.amazon.com.br/dp/B0041KVX1K?tag=awhuuu-20"

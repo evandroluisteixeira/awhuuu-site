@@ -36,6 +36,28 @@
     </div>
   </header>
 
+  {%- set vit = vitrines[banda.slug] %}
+  {% if vit and site.afiliados_ativos %}
+  <section class="faixa vitrine-banda" id="leve-pra-casa" aria-labelledby="vit-tit">
+    <h2 id="vit-tit">{{ vit.titulo }}</h2>
+    {% if vit.chamada %}<p class="vit-chamada">{{ vit.chamada }}</p>{% endif %}
+    {% for sec in vit.secoes %}
+    <h3 class="vit-sec">{{ sec.nome }}</h3>
+    <ul class="loja-grade">
+      {% for it in sec.itens %}
+      <li class="loja-item">
+        {% if it.imagem %}<img src="{{ it.imagem }}" alt="{{ it.nome }}" width="300" height="300" loading="lazy" referrerpolicy="no-referrer">{% else %}<span class="loja-sem-foto" aria-hidden="true">{{ it.nome }}</span>{% endif %}
+        <h4>{{ it.nome }}</h4>
+        {% if it.nota %}<p>{{ it.nota }}</p>{% endif %}
+        <div class="loja-lojas">{% for o in it.ofertas %}<a class="loja-botao" href="{{ o.url }}" target="_blank" rel="sponsored noopener">{{ o.rotulo }} · {{ o.preco }}</a>{% endfor %}</div>
+      </li>
+      {% endfor %}
+    </ul>
+    {% endfor %}
+    <p class="aviso miudo">Preços conferidos em {{ vit.precos_em }}; podem mudar na loja. {{ site.aviso_afiliados }}</p>
+  </section>
+  {% endif %}
+
   <div class="faixa casa-grade">
     <div>
       {% if banda.texto %}<p class="casa-texto">{{ banda.texto }}</p>{% endif %}

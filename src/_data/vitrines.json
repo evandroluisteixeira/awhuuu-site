@@ -1,0 +1,113 @@
+{
+  "_leia": "Vitrine de cada banda (página /bandas/<slug>/): seções com produtos ligados à banda. Cada item: nome, nota (uma frase, com fato verificável), imagem, e uma ou mais ofertas {rotulo, preco, url}. Links Amazon com tag awhuuu-20; Mercado Livre com link meli.la gerado em Compartilhar, logado como evandroteixeira81. 'precos_em' é a data em que os preços foram conferidos. Banda nova entra quando aparecer numa matéria.",
+  "nirvana": {
+    "titulo": "Leve o Nirvana pra casa",
+    "chamada": "Os discos, o equipamento do Kurt em versão que cabe no bolso e o visual da época. Escolhido pelo lobo, com preço conferido.",
+    "precos_em": "28/11/2026",
+    "secoes": [
+      {
+        "nome": "Discografia",
+        "itens": [
+          {
+            "nome": "Nevermind (1991)",
+            "nota": "Em janeiro de 1992, tirou o Dangerous, de Michael Jackson, do primeiro lugar da Billboard.",
+            "imagem": "https://m.media-amazon.com/images/I/61ZhsEYnSdL._SL500_.jpg",
+            "ofertas": [
+              { "rotulo": "CD", "preco": "R$ 147", "url": "https://www.amazon.com.br/dp/B0057GYO9K?tag=awhuuu-20" },
+              { "rotulo": "Vinil", "preco": "R$ 309", "url": "https://www.amazon.com.br/dp/B0000088DC?tag=awhuuu-20" }
+            ]
+          },
+          {
+            "nome": "In Utero (1993)",
+            "nota": "Gravado com Steve Albini em duas semanas, num estúdio no interior de Minnesota.",
+            "imagem": "https://m.media-amazon.com/images/I/61HLFpye-IL._SL500_.jpg",
+            "ofertas": [
+              { "rotulo": "CD", "preco": "R$ 149", "url": "https://www.amazon.com.br/dp/B00E7SXNFU?tag=awhuuu-20" },
+              { "rotulo": "Vinil", "preco": "R$ 258", "url": "https://www.amazon.com.br/dp/B00004WP7P?tag=awhuuu-20" }
+            ]
+          },
+          {
+            "nome": "MTV Unplugged in New York (1994)",
+            "nota": "Gravado em 18 de novembro de 1993, com lírios e velas pretas no palco.",
+            "imagem": "/img/capas/unplugged.jpg",
+            "ofertas": [
+              { "rotulo": "CD", "preco": "R$ 136", "url": "https://www.amazon.com.br/dp/B0D5LD4STT?tag=awhuuu-20" },
+              { "rotulo": "Vinil", "preco": "R$ 302", "url": "https://www.amazon.com.br/dp/B000000OU2?tag=awhuuu-20" }
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Achados raros",
+        "itens": [
+          {
+            "nome": "Caixa com os três discos de estúdio",
+            "nota": "Bleach, Nevermind e In Utero em vinil, numa caixa só.",
+            "imagem": "https://m.media-amazon.com/images/I/81Ojlqq4lXL._SL500_.jpg",
+            "ofertas": [
+              { "rotulo": "3 LPs", "preco": "R$ 1.061", "url": "https://www.amazon.com.br/dp/B083P7FXC2?tag=awhuuu-20" }
+            ]
+          },
+          {
+            "nome": "Nevermind, edição de 30 anos",
+            "nota": "Dois CDs: o disco remasterizado e um segundo com gravações ao vivo da turnê, de Amsterdã a Tóquio.",
+            "imagem": "https://m.media-amazon.com/images/I/61ueIq-WsJL._SL500_.jpg",
+            "ofertas": [
+              { "rotulo": "2 CDs", "preco": "R$ 150", "url": "https://www.amazon.com.br/dp/B09GWRC1QY?tag=awhuuu-20" }
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "O equipamento",
+        "itens": [
+          {
+            "nome": "Squier Sonic Mustang",
+            "nota": "A Mustang é a guitarra do clipe de Smells Like Teen Spirit. Esta é a versão de entrada, da Squier, marca da própria Fender.",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_997529-MLA99452387072_112025-O.webp",
+            "ofertas": [
+              { "rotulo": "Mercado Livre", "preco": "R$ 2.228", "url": "https://meli.la/2mvippg" }
+            ]
+          },
+          {
+            "nome": "Pedal Boss DS-1 Distortion",
+            "nota": "A distorção laranja que mais aparece no chão do palco do Kurt.",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_921145-MLA99558120086_122025-O.webp",
+            "ofertas": [
+              { "rotulo": "Mercado Livre", "preco": "R$ 528", "url": "https://meli.la/1WgSKh1" }
+            ]
+          },
+          {
+            "nome": "Pedal Electro-Harmonix Small Clone",
+            "nota": "O chorus que faz a guitarra de Come as You Are soar debaixo d'água.",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_951980-MLA99954031907_112025-O.webp",
+            "ofertas": [
+              { "rotulo": "Mercado Livre", "preco": "R$ 967", "url": "https://meli.la/2ZmrYWh" }
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "O visual",
+        "itens": [
+          {
+            "nome": "Camiseta do Nirvana com a carinha",
+            "nota": "A carinha de olhos em X, marca da banda nas camisetas desde os anos 90.",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_624693-MLA97095075606_112025-O.webp",
+            "ofertas": [
+              { "rotulo": "Mercado Livre", "preco": "R$ 47", "url": "https://meli.la/1ASQwtc" }
+            ]
+          },
+          {
+            "nome": "Cardigã verde de botão",
+            "nota": "No estilo do que o Kurt vestiu no Unplugged. O original foi leiloado em 2019 por 334 mil dólares.",
+            "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_885263-CBT119516145271_102026-E--cardigan-masculino-de-trico-canelado-com-botoes.webp",
+            "ofertas": [
+              { "rotulo": "Mercado Livre", "preco": "R$ 115", "url": "https://meli.la/2jcJwQS" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

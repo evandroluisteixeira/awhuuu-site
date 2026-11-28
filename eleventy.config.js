@@ -94,6 +94,15 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("materiasDaBanda", (materias, banda) =>
     (materias || []).filter((m) => [].concat(m.data.bandas_relacionadas || []).includes(banda.slug) || bandaBate(banda, m.data.title + " " + (m.data.resumo || "")))
   );
+  // Bandas citadas numa matéria (inverso de materiasDaBanda): bandas_relacionadas, nome no título/resumo
+  // e, para as bandas que já têm vitrine, nome no corpo do texto. Vira a caixa com link para /bandas/<slug>/.
+  eleventyConfig.addFilter("bandasDaMateria", (bandas, d, corpo, vitrines) => {
+    const lista = ((bandas && bandas.bandas) || []).filter((b) => b.ativa !== false && b.slug);
+    const rel = [].concat((d && d.bandas_relacionadas) || []);
+    const cab = ((d && d.title) || "") + " " + ((d && d.resumo) || "");
+    const texto = String(corpo || "").replace(/<[^>]+>/g, " ");
+    return lista.filter((b) => rel.includes(b.slug) || bandaBate(b, cab) || ((vitrines || {})[b.slug] && bandaBate(b, texto)));
+  });
   eleventyConfig.addFilter("lancamentosDe", (itens, slug) => (itens || []).filter((i) => i.slug === slug));
   const MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
   eleventyConfig.addFilter("dataParcial", (d) => {
