@@ -100,7 +100,7 @@ Vinil é presente que se abre duas vezes: no papel e na agulha. E disco novo nã
 - ***Please Please Me*, dos Beatles.** O primeiro disco, gravado nos anos do porão. **R$ 325**. A história do Cavern Club sai aqui no dia 14.
 - ***MTV Unplugged in New York*, do Nirvana.** Vinil duplo, **R$ 415**, ou **R$ 136** em CD. Lírios, velas pretas e catorze músicas: a história do show sai aqui no dia 16.
 
-{% produto "Vinil: Krig-ha, Bandolo!, de Raul Seixas", "https://www.amazon.com.br/dp/B0784F63ZT?tag=awhuuu-20", "https://m.media-amazon.com/images/I/71Y6wpGYUHL._SL500_.jpg", "O grito de guerra do Raul, prensado no Brasil." %}
+{% produto "Vinil: Krig-ha, Bandolo!, de Raul Seixas", "https://www.amazon.com.br/dp/B0784F63ZT?tag=awhuuu-20", "/img/capas-tipo/krig-ha.jpg", "O grito de guerra do Raul, prensado no Brasil." %}
 
 Antes de dar vinil, pergunte (com jeito) se a pessoa tem onde tocar. Se não tiver, pule para o toca-discos. E não despreze o CD: custa um terço do vinil em alguns desses títulos, toca no carro e no som da sala, e o encarte continua lá para ler.
 
@@ -110,7 +110,7 @@ Antes de dar vinil, pergunte (com jeito) se a pessoa tem onde tocar. Se não tiv
 - ***Rock in Rio, a história***, de Luiz Felipe Carneiro: **R$ 45**, quase metade do preço de capa. Para quem estava em [Jacarepaguá em 1985](/hora-do-lobo/queen-rock-in-rio-1985/) ou queria ter estado.
 - ***Mate-me por favor*** (L&PM), a história do punk contada por quem estava lá: R$ 79,90, mas a Amazon estava vendendo **sob encomenda**. Se for para o Natal, peça logo. Combina com a [matéria do CBGB](/rota-666/cbgb/).
 
-{% produto "Livro: Eu sou Ozzy, a autobiografia", "https://www.amazon.com.br/dp/6555375051?tag=awhuuu-20", "https://m.media-amazon.com/images/I/61FtEccnKrL._SL500_.jpg", "O morcego, contado pelo próprio Ozzy." %}
+{% produto "Livro: Eu sou Ozzy, a autobiografia", "https://www.amazon.com.br/dp/6555375051?tag=awhuuu-20", "/img/capas-tipo/eu-sou-ozzy.jpg", "O morcego, contado pelo próprio Ozzy." %}
 
 ## Para quem vai tocar ou ouvir alto
 
