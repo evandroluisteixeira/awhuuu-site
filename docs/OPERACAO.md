@@ -66,6 +66,10 @@ Decisão do Evandro em 27/11: nenhuma matéria rasa. Todas crescem até o padrã
 
 > Leia `docs/OPERACAO.md` (seção "Reescrita de dezembro"), `docs/GUIA-DE-REDACAO.md` (seção "O padrão da casa") e `docs/MODELO-MATERIA.md` no repositório evandroluisteixeira/awhuuu-site. Reescreva a leva que está no prazo, uma matéria por vez, pesquisando as fontes antes de escrever. Para cada uma: kit completo, link de produto conferido, playlist do YouTube e do Spotify públicas. Me mande a matéria para eu aprovar antes de publicar no site. Ao fim da leva, atualize a tabela de pendências.
 
+## Personagens na divulgação (pedido do Evandro, 28/11)
+
+Todo Reel e peça de divulgação traz o lobo, a vampira ou a criatura sempre que der: no mínimo um quadro com a ilustração do personagem (ex.: "A escolha do lobo" antes da pergunta final, nos Reels dos guias). Faltou ilustração? Mandar o prompt ao Evandro, que gera a imagem. Estilo das existentes: gravura em bico de pena, tons de sépia, vermelho e preto, lua cheia, lobisomem de jaqueta de couro com tachas. Ilustrações em `src/img/lobo/`.
+
 ## O princípio: produzir em lote, publicar sozinho
 
 Produzir aos pouquinhos, todo dia, gasta mais do que produzir de uma vez. Cada conversa nova começa do zero e cada mensagem numa conversa longa reprocessa tudo o que veio antes. Por isso:
