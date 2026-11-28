@@ -76,7 +76,7 @@ document.addEventListener('click',function(e){
   <img src="/img/awhuuu-palavra.webp" width="900" height="560" alt="Awhuuu!">
   <p>{{ site.lema }} · feito em Santa Catarina · © <span id="ano">2026</span></p>
   {% if site.afiliados_ativos %}<p class="miudo">Como Associado Amazon, o Awhuuu! ganha com compras qualificadas.</p>{% endif %}
-  <p>{% for r in site.redes %}<a href="{{ r.url }}" target="_blank" rel="noopener">{{ r.nome }}</a>{% if not loop.last %} · {% endif %}{% endfor %} · <a href="/feed.xml">RSS</a> · <a href="/pra-quem/">Pra quem é</a> · <a href="/quem-escreve/">Quem escreve</a> · <a href="/privacidade/">Privacidade</a></p>
+  <p>{% for r in site.redes %}<a href="{{ r.url }}" target="_blank" rel="noopener">{{ r.nome }}</a>{% if not loop.last %} · {% endif %}{% endfor %} · <a href="/feed.xml">RSS</a> · <a href="/pra-quem/">Pra quem é</a> · <a href="/quem-escreve/">Quem escreve</a> · <a href="/privacidade/">Privacidade</a>{% if site.analytics and site.analytics.meta_pixel %} · <a href="/privacidade/#pixel" data-rever-pixel>Cookies</a>{% endif %}</p>
 </footer>
 <script>document.getElementById('ano').textContent = new Date().getFullYear();</script>
 <script>
@@ -106,5 +106,46 @@ document.addEventListener('click',function(e){
   });
 })();
 </script>
+{%- if site.analytics and site.analytics.meta_pixel %}
+<div class="consentimento" id="consentimento" role="dialog" aria-live="polite" aria-label="Cookies de anúncio" hidden>
+  <p>O Awhuuu! usa o pixel da Meta para medir os anúncios que faz no Instagram e no Facebook. Ele só entra se você deixar. <a href="/privacidade/#pixel">Saiba mais</a></p>
+  <div class="consentimento-botoes">
+    <button type="button" class="botao" data-escolha="sim">Pode usar</button>
+    <button type="button" class="botao contorno" data-escolha="nao">Agora não</button>
+  </div>
+</div>
+<script>
+/* Pixel da Meta, só com consentimento (LGPD). A escolha fica guardada neste navegador. */
+(function(){
+  var CHAVE='awhuuu-pixel', ID='{{ site.analytics.meta_pixel }}', caixa=document.getElementById('consentimento');
+  function le(){try{return localStorage.getItem(CHAVE);}catch(_){return null;}}
+  function grava(v){try{localStorage.setItem(CHAVE,v);}catch(_){}}
+  function liga(){
+    if(window.fbq) return;
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init',ID); fbq('track','PageView');
+    if(document.querySelector('.materia-cab')) fbq('track','ViewContent',{content_name:document.title});
+  }
+  var v=le();
+  if(v==='sim') liga(); else if(v!=='nao' && caixa) caixa.hidden=false;
+  caixa&&caixa.addEventListener('click',function(e){
+    var b=e.target.closest('[data-escolha]'); if(!b) return;
+    grava(b.dataset.escolha); caixa.hidden=true; if(b.dataset.escolha==='sim') liga();
+  });
+  document.addEventListener('click',function(e){
+    var r=e.target.closest&&e.target.closest('[data-rever-pixel]'); if(!r) return;
+    e.preventDefault(); try{localStorage.removeItem(CHAVE);}catch(_){} if(caixa) caixa.hidden=false;
+  });
+  /* Clique que sai para loja (afiliado ou loja própria) vira evento no pixel, para a Meta saber quais anúncios trazem gente que compra */
+  document.addEventListener('click',function(e){
+    if(!window.fbq) return;
+    var a=e.target.closest&&e.target.closest('a[href^="http"]'); if(!a||a.host===location.host) return;
+    var h=a.hostname.replace(/^www\./,'');
+    if(/amazon\.|amzn\.|meli\.la|mercadolivre|mercadolibre|magazinevoce|magalu/.test(h)) fbq('trackCustom','CliqueLoja',{loja:h,tipo:'afiliado',pagina:location.pathname});
+    else if(/umapenca/.test(h)) fbq('trackCustom','CliqueLoja',{loja:h,tipo:'loja-propria',pagina:location.pathname});
+  },true);
+})();
+</script>
+{%- endif %}
 </body>
 </html>
