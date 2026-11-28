@@ -110,7 +110,7 @@ Antes de dar vinil, pergunte (com jeito) se a pessoa tem onde tocar. Se não tiv
 - ***Rock in Rio, a história***, de Luiz Felipe Carneiro: **R$ 45**, quase metade do preço de capa. Para quem estava em [Jacarepaguá em 1985](/hora-do-lobo/queen-rock-in-rio-1985/) ou queria ter estado.
 - ***Mate-me por favor*** (L&PM), a história do punk contada por quem estava lá: R$ 79,90, mas a Amazon estava vendendo **sob encomenda**. Se for para o Natal, peça logo. Combina com a [matéria do CBGB](/rota-666/cbgb/).
 
-{% produto "Livro: Eu sou Ozzy, a autobiografia", "https://www.amazon.com.br/dp/6555375051?tag=awhuuu-20", "/img/capas-tipo/eu-sou-ozzy.jpg", "O morcego, contado pelo próprio Ozzy." %}
+{% produto "Livro: Eu sou Ozzy, a autobiografia", "https://www.amazon.com.br/dp/6555375051?tag=awhuuu-20", "/img/capas/eu-sou-ozzy.jpg", "O morcego, contado pelo próprio Ozzy." %}
 
 ## Para quem vai tocar ou ouvir alto
 
