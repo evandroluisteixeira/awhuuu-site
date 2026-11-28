@@ -32,6 +32,9 @@ pergunta: "Qual foi a jogada de marketing mais doida do rock?"
 achados:
   - nome: "Vinil: Love Gun, o disco que o Kiss lançou no mesmo dia do gibi (30/6/1977) — Amazon"
     url: "https://www.amazon.com.br/dp/B00IN69MK2?tag=awhuuu-20"
+  - nome: "CD: Love Gun — Amazon"
+    url: "https://www.amazon.com.br/dp/B000001EL7?tag=awhuuu-20"
+    imagem: "https://m.media-amazon.com/images/I/61jATYeNqWL._SL500_.jpg"
   - nome: "Livro: Kiss, por trás da máscara (biografia oficial) — Amazon"
     url: "https://www.amazon.com.br/dp/6555371390?tag=awhuuu-20"
 youtube_playlist: PLAOIsItQG98M

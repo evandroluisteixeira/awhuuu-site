@@ -335,5 +335,530 @@
         ]
       }
     ]
+  },
+  "kiss": {
+    "titulo": "Leve o Kiss pra casa",
+    "chamada": "Toda a discografia que dá para achar no Brasil, em CD e em vinil, mais livros, a guitarra do Paul Stanley e a maquiagem. Para cada disco, o lobo comparou Amazon e Mercado Livre e deixou o preço mais baixo com vendedor confiável.",
+    "precos_em": "28/11/2026",
+    "secoes": [
+      {
+        "nome": "Discos de estúdio",
+        "itens": [
+          {
+            "nome": "Kiss (1974)",
+            "nota": "O primeiro disco, com Strutter, Deuce e Black Diamond.",
+            "imagem": "https://m.media-amazon.com/images/I/61R5gw6M4LL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 125",
+                "url": "https://www.amazon.com.br/dp/B000001EKV?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 299",
+                "url": "https://meli.la/1XCT1nr"
+              }
+            ]
+          },
+          {
+            "nome": "Hotter Than Hell (1974)",
+            "nota": "O segundo disco, lançado no mesmo ano do primeiro.",
+            "imagem": "https://m.media-amazon.com/images/I/81pfbP--nBL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 39",
+                "url": "https://meli.la/1jLh4ab"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 292",
+                "url": "https://www.amazon.com.br/dp/B00HGFILXK?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Dressed to Kill (1975)",
+            "nota": "O disco de Rock and Roll All Nite.",
+            "imagem": "https://m.media-amazon.com/images/I/71sKuWGpEPL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 233",
+                "url": "https://meli.la/28G86v9"
+              }
+            ]
+          },
+          {
+            "nome": "Destroyer (1976)",
+            "nota": "Produzido por Bob Ezrin, com Detroit Rock City, Beth e Shout It Out Loud.",
+            "imagem": "https://m.media-amazon.com/images/I/813yHC4q0yL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 33",
+                "url": "https://meli.la/2o1eaF3"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 333",
+                "url": "https://www.amazon.com.br/dp/B00HGFIL0S?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Rock and Roll Over (1976)",
+            "nota": "O disco de Calling Dr. Love e Hard Luck Woman.",
+            "imagem": "https://m.media-amazon.com/images/I/81+NDY+7sCL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 165",
+                "url": "https://meli.la/1xyTSgY"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 218",
+                "url": "https://meli.la/2gJrLqA"
+              }
+            ]
+          },
+          {
+            "nome": "Love Gun (1977)",
+            "nota": "Em Shock Me, Ace Frehley canta pela primeira vez num disco do Kiss.",
+            "imagem": "https://m.media-amazon.com/images/I/61jATYeNqWL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 128",
+                "url": "https://www.amazon.com.br/dp/B000001EL7?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil colorido",
+                "preco": "R$ 463",
+                "url": "https://www.amazon.com.br/dp/B08NSXTFQ9?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Dynasty (1979)",
+            "nota": "O disco de I Was Made for Lovin' You.",
+            "imagem": "https://m.media-amazon.com/images/I/81AHZRXtRiL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 140",
+                "url": "https://meli.la/1vSiBFp"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 317",
+                "url": "https://www.amazon.com.br/dp/B00HGFIJM8?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Unmasked (1980)",
+            "nota": "Peter Criss está na capa, mas não toca no disco.",
+            "imagem": "https://m.media-amazon.com/images/I/81FeD9QscOL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 200",
+                "url": "https://meli.la/14Vgotm"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 233",
+                "url": "https://meli.la/1CR3aLt"
+              }
+            ]
+          },
+          {
+            "nome": "Music from \"The Elder\" (1981)",
+            "nota": "O disco conceitual, de novo com Bob Ezrin, que vendeu mal e virou cult.",
+            "imagem": "https://m.media-amazon.com/images/I/81QBr5ABwHL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 258",
+                "url": "https://meli.la/22CfW6X"
+              }
+            ]
+          },
+          {
+            "nome": "Creatures of the Night (1982)",
+            "nota": "A turnê deste disco trouxe o Kiss ao Maracanã, em junho de 1983.",
+            "imagem": "https://m.media-amazon.com/images/I/810YEVqZ8FL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 44",
+                "url": "https://meli.la/1E944ob"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 345",
+                "url": "https://www.amazon.com.br/dp/B0BCGJ4HP1?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Lick It Up (1983)",
+            "nota": "O primeiro com a banda sem maquiagem na capa.",
+            "imagem": "https://m.media-amazon.com/images/I/71erBL1B5tL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 218",
+                "url": "https://meli.la/2nzhHVX"
+              }
+            ]
+          },
+          {
+            "nome": "Animalize (1984)",
+            "nota": "O disco de Heaven's on Fire.",
+            "imagem": "https://m.media-amazon.com/images/I/81ArzLi4CdL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 106",
+                "url": "https://www.amazon.com.br/dp/B00000AF95?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 218",
+                "url": "https://meli.la/2uFvTVg"
+              }
+            ]
+          },
+          {
+            "nome": "Asylum (1985)",
+            "nota": "O disco de Tears Are Falling.",
+            "imagem": "https://m.media-amazon.com/images/I/71sd5ECsv2L._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 91",
+                "url": "https://www.amazon.com.br/dp/B00000AF96?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 237",
+                "url": "https://www.amazon.com.br/dp/B00IOS46YQ?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Crazy Nights (1987)",
+            "nota": "O disco de Crazy Crazy Nights.",
+            "imagem": "https://m.media-amazon.com/images/I/71LB-lgkUsL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 116",
+                "url": "https://www.amazon.com.br/dp/B00000AF98?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Hot in the Shade (1989)",
+            "nota": "Tem Forever, a balada que Paul Stanley compôs com Michael Bolton.",
+            "imagem": "https://m.media-amazon.com/images/I/81tEcEl10WL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 150",
+                "url": "https://www.amazon.com.br/dp/B000001FQQ?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Revenge (1992)",
+            "nota": "O primeiro depois da morte do baterista Eric Carr, em 1991.",
+            "imagem": "https://m.media-amazon.com/images/I/71X-oRSmrkL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 67",
+                "url": "https://meli.la/18d6x5D"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 391",
+                "url": "https://www.amazon.com.br/dp/B00HGFILV2?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Psycho Circus (1998)",
+            "nota": "O disco da volta da formação original, de maquiagem.",
+            "imagem": "https://m.media-amazon.com/images/I/61BkGvAXk-L._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 199",
+                "url": "https://www.amazon.com.br/dp/B00AG0D5CY?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 198",
+                "url": "https://meli.la/1aowc1a"
+              }
+            ]
+          },
+          {
+            "nome": "Sonic Boom (2009)",
+            "nota": "O primeiro disco de inéditas em onze anos.",
+            "imagem": "https://m.media-amazon.com/images/I/91N0MbQ-mBL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 312",
+                "url": "https://www.amazon.com.br/dp/B002RR55I6?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Monster (2012)",
+            "nota": "O último disco de estúdio da banda.",
+            "imagem": "https://m.media-amazon.com/images/I/81sP-IpJIeL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 35",
+                "url": "https://meli.la/1T9U36X"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 239",
+                "url": "https://www.amazon.com.br/dp/B0094GW6YE?tag=awhuuu-20"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Ao vivo e coletâneas",
+        "itens": [
+          {
+            "nome": "Alive! (1975)",
+            "nota": "O ao vivo que fez o Kiss estourar.",
+            "imagem": "https://m.media-amazon.com/images/I/817kHgBkJsL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 125",
+                "url": "https://www.amazon.com.br/dp/B000001EL1?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil duplo",
+                "preco": "R$ 309",
+                "url": "https://www.amazon.com.br/dp/B00HGFIJYQ?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Alive II (1977)",
+            "nota": "Três lados ao vivo e um lado de músicas novas, gravadas em estúdio.",
+            "imagem": "https://m.media-amazon.com/images/I/71bEzHz2X9L._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 130",
+                "url": "https://www.amazon.com.br/dp/B000001EL9?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil duplo importado",
+                "preco": "R$ 200",
+                "url": "https://meli.la/1mgiXNy"
+              }
+            ]
+          },
+          {
+            "nome": "Double Platinum (1978)",
+            "nota": "Coletânea dupla com os sucessos dos anos 70, remixados.",
+            "imagem": "https://m.media-amazon.com/images/I/71SxkIfCubL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 158",
+                "url": "https://meli.la/1sEq1EF"
+              }
+            ]
+          },
+          {
+            "nome": "Alive III (1993)",
+            "nota": "Gravado na turnê de Revenge.",
+            "imagem": "https://m.media-amazon.com/images/I/71vXKnU3Q-L._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 150",
+                "url": "https://meli.la/1iyXpq3"
+              }
+            ]
+          },
+          {
+            "nome": "MTV Unplugged (1996)",
+            "nota": "No fim do show, Ace Frehley e Peter Criss voltam ao palco com a banda.",
+            "imagem": "https://m.media-amazon.com/images/I/71Mp8j31rRL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 130",
+                "url": "https://meli.la/2kA6A16"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 296",
+                "url": "https://meli.la/1KDubuD"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Achados raros",
+        "itens": [
+          {
+            "nome": "Destroyer, edição de 45 anos",
+            "nota": "Dois CDs: o disco remasterizado, demos e versões raras.",
+            "imagem": "https://m.media-amazon.com/images/I/81-CdSZUN3L._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "2 CDs",
+                "preco": "R$ 191",
+                "url": "https://www.amazon.com.br/dp/B09F8ST9FZ?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Destroyer, caixa de 45 anos",
+            "nota": "A caixa de colecionador: quatro CDs e um Blu-ray de áudio.",
+            "imagem": "https://m.media-amazon.com/images/I/712aNliha5L._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Caixa",
+                "preco": "R$ 2.155",
+                "url": "https://www.amazon.com.br/dp/B09GSBD83S?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Creatures of the Night, caixa de 40 anos",
+            "nota": "A caixa de colecionador do disco que trouxe o Kiss ao Maracanã.",
+            "imagem": "https://m.media-amazon.com/images/I/81lGmk1tU4L._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Caixa",
+                "preco": "R$ 2.247",
+                "url": "https://www.amazon.com.br/dp/B0BCGJQ2FD?tag=awhuuu-20"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Pra ler",
+        "itens": [
+          {
+            "nome": "Kiss: por trás da máscara",
+            "nota": "A biografia oficial da banda, de David Leaf e Ken Sharp.",
+            "imagem": "https://m.media-amazon.com/images/I/61YUQUFYlFL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Livro",
+                "preco": "R$ 101",
+                "url": "https://www.amazon.com.br/dp/6555371390?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Uma vida sem máscaras",
+            "nota": "As memórias de Paul Stanley.",
+            "imagem": "https://m.media-amazon.com/images/I/81sUnm2yvWL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Livro",
+                "preco": "R$ 105",
+                "url": "https://www.amazon.com.br/dp/858174205X?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Eric Carr: a biografia",
+            "nota": "A história oral do baterista que entrou no lugar de Peter Criss.",
+            "imagem": "https://m.media-amazon.com/images/I/71WPOB1JqCL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Livro",
+                "preco": "R$ 64",
+                "url": "https://www.amazon.com.br/dp/6555373164?tag=awhuuu-20"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "O equipamento",
+        "itens": [
+          {
+            "nome": "Ibanez PS60",
+            "nota": "A Iceman com a assinatura de Paul Stanley, modelo oficial da Ibanez.",
+            "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_880356-MLA100045789571_122025-E.webp",
+            "ofertas": [
+              {
+                "rotulo": "Comprar",
+                "preco": "R$ 3.406",
+                "url": "https://meli.la/2KvKVvk"
+              }
+            ]
+          },
+          {
+            "nome": "Correia Planet Waves Destroyer",
+            "nota": "Correia oficial da coleção Kiss, com a arte da capa de Destroyer.",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_620871-MLB115105427804_082026-O-correia-kiss-collection-destroyer-25lk03-planet-waves.webp",
+            "ofertas": [
+              {
+                "rotulo": "Comprar",
+                "preco": "R$ 107",
+                "url": "https://meli.la/1fATSzk"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "O visual",
+        "itens": [
+          {
+            "nome": "Camiseta do Kiss",
+            "nota": "Estampa clássica da banda, de vendedor bem avaliado.",
+            "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_764264-MLB109733049568_042026-E--camiseta-banda-rock-estampada-kiss-banda-musica-classica.webp",
+            "ofertas": [
+              {
+                "rotulo": "Comprar",
+                "preco": "R$ 26",
+                "url": "https://meli.la/1PNUQMA"
+              }
+            ]
+          },
+          {
+            "nome": "Tinta para pintura facial",
+            "nota": "Cinco cores de tinta cremosa para fazer a cara do seu integrante favorito.",
+            "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_752435-MLB120361217685_102026-E.webp",
+            "ofertas": [
+              {
+                "rotulo": "Comprar",
+                "preco": "R$ 22",
+                "url": "https://meli.la/2npw9Zk"
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 }
