@@ -160,10 +160,17 @@ Fotos de lugares, objetos e documentos de licença livre (Wikimedia Commons) ent
 O Substack (awhuuu.substack.com) não repete o site. Lá saem ensaios e reportagens longas que só existem lá, e é isso que faz alguém assinar.
 
 - **Tamanho:** de 2.500 a 4.000 palavras. **Ritmo:** um a cada quinze dias, sempre no mesmo dia da semana.
-- **Assinatura:** quase sempre o Evandro, em primeira pessoa. É onde entra o que só ele tem: o ouvido de quem canta e dá aula de canto, a cena de Floripa vista de dentro, a experiência de tocar rock no Brasil e de viver na França.
+- **Assinatura:** quase sempre o Evandro, em primeira pessoa. É onde entra o que só ele tem: o ouvido de quem canta, a cena de Floripa vista de dentro, a experiência de tocar rock no Brasil e de viver na França. **As aulas de canto não entram como cena ("eu dou aula", "meus alunos").** Pedido do Evandro em 28/11: soa artificial. O conhecimento de voz entra no jeito de descrever o som, não como credencial.
 - **Estrutura:** a mesma das reportagens do site, com mais fôlego: mais de uma cena, mais vozes, e um argumento que se desenvolve.
 - **Ligação com o site:** cada texto termina com dois ou três links para matérias, a agenda ou a página da banda no site. No site, a caixa da newsletter anuncia o texto da quinzena.
 - **Fontes:** a lista de fontes no fim, como no site.
+- **O padrão de qualidade (pedido do Evandro em 28/11, vale para site, Substack e redes):**
+  - **Vídeo no meio do texto**, no parágrafo em que a música ou a cena aparece (bloco de YouTube do Substack, canal oficial sempre que houver). Um texto longo leva de quatro a seis.
+  - **Imagem onde ajuda:** ilustração dos personagens (`src/img/personagens/`) na abertura ou na virada do texto, e fotos de documento quando houver licença.
+  - **Produto com imagem, nunca só descrição:** em "Para levar pra casa", cada item é a capa do disco ou do livro (bloco de imagem com link de afiliado, largura 300) e uma legenda com o porquê, o preço da semana e o link.
+  - **Personagens** (lobo, vampira, criatura) na abertura das peças de divulgação e no fim dos Reels.
+  - **Link só para o que já saiu:** conferir a data de cada matéria do site citada; o que ainda não saiu vira "sai aqui no dia tal".
+  - **Tamanho do e-mail:** o Substack avisa perto de 100 KB (o Gmail corta a partir daí). Com muitas imagens, ficar em duas ilustrações mais os produtos.
 - **Configuração a fazer pelo Evandro no Substack:** ligar a opção que deixa o Google encontrar a publicação (hoje ela está escondida dos buscadores) e escrever a página "Sobre" com o que o leitor recebe e com que frequência.
 
 Primeiras pautas (cada uma usa uma base que o Evandro já tem):
@@ -190,7 +197,7 @@ O carrossel do Instagram e o vídeo do TikTok saem da matéria já pronta, não 
 Toda publicação que puder levar link leva produto: matéria do site, texto do Substack, carrossel, vídeo. O produto sai do próprio texto (o disco de que se fala, o livro que serviu de fonte, o instrumento do guia), nunca de um catálogo genérico.
 
 - **No site:** um ou dois produtos entram no corpo, com o atalho `{% produto %}`, no parágrafo em que o texto fala deles. Todos vão no campo Achados da matéria, com o tipo no começo do nome ("Vinil: ...", "Livro: ...", "CD: ..."). Assim eles aparecem também na Loja do lobo, no filtro certo.
-- **No Substack:** seção "Para levar pra casa" antes das Fontes, com 2 a 5 itens e uma frase dizendo por que cada um está ali. Embaixo, em itálico, o aviso de afiliados.
+- **No Substack:** seção "Para levar pra casa" antes das Fontes, com 2 a 5 itens, cada um com a **imagem** do produto (capa, com link) e uma legenda dizendo por que está ali, com preço. Embaixo, em itálico, o aviso de afiliados.
 - **Nas redes:** o link vai na bio ou no primeiro comentário, apontando para a matéria ou para a Loja, nunca direto para a loja do produto.
 - **Links:** Amazon com a tag `awhuuu-20`; Mercado Livre e Magalu com os links de afiliado do Awhuuu! (conta EVANDROTEIXEIRA81 no Mercado Livre, loja magazinevoce.com.br/magazineawhuuu no Magalu, ambas logadas no navegador do app). Conferir se o produto está disponível e tem preço antes de pôr o link.
 - **Todo achado tem imagem.** Cada item em `achados:` leva o campo `imagem:` (capa do disco ou do livro, foto do produto), senão ele aparece na Loja do lobo como um quadrado vazio. Quem esquecer tem uma rede: `src/_data/imagensProdutos.json` guarda as fotos por código Amazon e por link de afiliado (meli.la, busca da Amazon), e a loja usa essa foto quando o achado vem sem `imagem:`. Produto novo que não está lá precisa entrar num dos dois lugares. A imagem da Amazon sai da página do produto e fica no formato `https://m.media-amazon.com/images/I/<código>._SL500_.jpg`.
