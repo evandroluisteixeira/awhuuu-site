@@ -58,7 +58,7 @@
     {
       "nome": "Kit Kiss",
       "faixa": "até R$ 100",
-      "texto": "Destroyer, Creatures of the Night e tinta para fazer a cara do integrante favorito.",
+      "texto": "Destroyer, a camiseta e a tinta para fazer a cara do integrante favorito.",
       "itens": [
         {
           "nome": "CD Destroyer, do Kiss",
@@ -68,11 +68,11 @@
           "imagem": "https://m.media-amazon.com/images/I/813yHC4q0yL._SL500_.jpg"
         },
         {
-          "nome": "CD Creatures of the Night, do Kiss",
+          "nome": "Camiseta do Kiss",
           "loja": "Mercado Livre",
-          "preco": 44,
-          "url": "https://meli.la/1E944ob",
-          "imagem": "https://m.media-amazon.com/images/I/810YEVqZ8FL._SL500_.jpg"
+          "preco": 26,
+          "url": "https://meli.la/1PNUQMA",
+          "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_764264-MLB109733049568_042026-E--camiseta-banda-rock-estampada-kiss-banda-musica-classica.webp"
         },
         {
           "nome": "Tinta para pintura facial, 5 cores",
@@ -82,10 +82,10 @@
           "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_752435-MLB120361217685_102026-E.webp"
         }
       ],
-      "total": 99
+      "total": 81
     },
     {
-      "nome": "Kit do lobo, versão econômica",
+      "nome": "Kit do lobo econômico",
       "faixa": "até R$ 150",
       "texto": "O visual punk da cabeça aos pés por menos de um quinto do kit do lobo original.",
       "itens": [
@@ -122,32 +122,25 @@
     },
     {
       "nome": "Pra quem lê",
-      "faixa": "até R$ 200",
-      "texto": "Duas biografias e um disco para ler ouvindo.",
+      "faixa": "até R$ 250",
+      "texto": "Os cadernos do Kurt e a história de como In Utero foi gravado.",
       "itens": [
         {
-          "nome": "Livro Mais pesado que o céu (biografia de Kurt Cobain)",
+          "nome": "Livro Diários de Kurt Cobain",
           "loja": "Amazon",
-          "preco": 44,
-          "url": "https://www.amazon.com.br/dp/8525035157?tag=awhuuu-20",
-          "imagem": "https://m.media-amazon.com/images/I/71N230VBKTL._SL500_.jpg"
+          "preco": 150,
+          "url": "https://www.amazon.com.br/dp/6555370793?tag=awhuuu-20",
+          "imagem": "https://m.media-amazon.com/images/I/81ppb5WuUBL._SL500_.jpg"
         },
         {
-          "nome": "Livro Kiss: por trás da máscara (biografia oficial)",
+          "nome": "Livro Nirvana: In Utero (O Livro do Disco)",
           "loja": "Amazon",
-          "preco": 101,
-          "url": "https://www.amazon.com.br/dp/6555371390?tag=awhuuu-20",
-          "imagem": "https://m.media-amazon.com/images/I/61YUQUFYlFL._SL500_.jpg"
-        },
-        {
-          "nome": "CD MTV Unplugged in New York, do Nirvana",
-          "loja": "Mercado Livre",
-          "preco": 30,
-          "url": "https://meli.la/1Z1TvMD",
-          "imagem": "/img/capas/unplugged.jpg"
+          "preco": 62,
+          "url": "https://www.amazon.com.br/dp/8555910307?tag=awhuuu-20",
+          "imagem": "https://m.media-amazon.com/images/I/51YzBOWlRUL._SL500_.jpg"
         }
       ],
-      "total": 175
+      "total": 212
     }
   ]
 }
