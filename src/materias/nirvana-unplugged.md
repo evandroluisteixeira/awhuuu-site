@@ -37,10 +37,12 @@ lugares:
     lng: -73.9918
     aproximado: true
 achados:
-  - nome: "Vinil duplo: MTV Unplugged in New York — Amazon"
-    url: "https://www.amazon.com.br/dp/B07XQRHFR9?tag=awhuuu-20"
-  - nome: "CD: MTV Unplugged in New York — Amazon"
-    url: "https://www.amazon.com.br/dp/B0D5LD4STT?tag=awhuuu-20"
+  - nome: "CD: MTV Unplugged in New York — Mercado Livre"
+    url: "https://meli.la/1Z1TvMD"
+    imagem: "/img/capas/unplugged.jpg"
+  - nome: "Vinil importado: MTV Unplugged in New York — Mercado Livre"
+    url: "https://meli.la/2a6Y3ZT"
+    imagem: "/img/capas/unplugged.jpg"
 youtube_playlist: PLIsx449wI5_w
 ---
 Em 1993, o MTV Unplugged era o lugar onde banda grande ia mostrar que sabia tocar sem tomada. Todo mundo queria o Nirvana lá. E quase todo mundo achava que ia dar errado.
