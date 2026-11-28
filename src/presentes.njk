@@ -1,0 +1,42 @@
+---
+layout: base.njk
+permalink: /presentes/
+eleventyComputed:
+  title: "{{ kits.titulo }}"
+descricao: Kits de presente de rock por faixa de preço, de R$ 50 a R$ 200, com discos, livros, camisetas e o visual punk. Montados pelo lobo do Awhuuu!.
+---
+<section class="secao" style="border-top:0">
+  <div class="faixa">
+    <p class="rotulo">Natal</p>
+    <h1 class="titulo-pag">{{ kits.titulo }}</h1>
+    <div class="presentes-cab">
+      <img src="/img/personagens/lobo-presente.webp" alt="O lobo do Awhuuu! segurando um presente embrulhado" width="320" height="400">
+      <p class="chamada-pag">{{ kits.chamada }}</p>
+    </div>
+
+    {% for k in kits.kits %}
+    <section class="kit" aria-labelledby="kit-{{ loop.index }}">
+      <header class="kit-cab">
+        <p class="kit-faixa">{{ k.faixa }}</p>
+        <h2 id="kit-{{ loop.index }}">{{ k.nome }}</h2>
+        <p class="kit-total">Tudo junto: R$ {{ k.total }}</p>
+        {% if k.texto %}<p class="kit-texto">{{ k.texto }}</p>{% endif %}
+      </header>
+      <ul class="loja-grade">
+        {% for i in k.itens %}
+        <li class="loja-item">
+          <img src="{{ i.imagem }}" alt="{{ i.nome }}" width="300" height="300" loading="lazy" referrerpolicy="no-referrer">
+          <h3>{{ i.nome }}</h3>
+          <p class="loja-preco">R$ {{ i.preco }}</p>
+          <p class="loja-origem">{{ "no" if i.loja == "Mercado Livre" else "na" }} {{ i.loja }}</p>
+          <div class="loja-lojas"><a class="loja-botao" href="{{ i.url }}" target="_blank" rel="sponsored noopener">Comprar</a></div>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endfor %}
+
+    <p class="aviso miudo">Preços conferidos em {{ kits.precos_em }}; podem mudar na loja. {{ site.aviso_afiliados }}</p>
+    <p><a class="botao contorno" href="/loja/">Ver a Loja do lobo</a></p>
+  </div>
+</section>

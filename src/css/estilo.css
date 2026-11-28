@@ -700,3 +700,16 @@ a.patch:focus-visible{outline-color:var(--sangue)}
   .vitrine-banda .loja-botao{padding:.5em;font-size:.8rem;line-height:1.3}
 }
 .vitrine-banda .loja-botao{font-size:13px;padding:10px 8px}
+/* Página de presentes por faixa de preço */
+.presentes-cab{display:flex;gap:24px;align-items:center;margin:0 0 32px}
+.presentes-cab img{width:180px;height:auto;flex:none}
+@media (max-width:519px){.presentes-cab{flex-direction:column;align-items:flex-start}.presentes-cab img{width:140px}}
+.kit{margin:0 0 40px;padding-top:24px;border-top:1px solid var(--linha)}
+.kit-cab{margin:0 0 16px}
+.kit-faixa{font-family:var(--stencil);text-transform:uppercase;letter-spacing:.04em;color:var(--sepia);margin:0}
+.kit-cab h2{margin:4px 0}
+.kit-total{font-family:var(--stencil);font-size:22px;color:var(--sangue);margin:0}
+.kit-texto{color:var(--cinza);max-width:60ch;margin:8px 0 0}
+.kit .loja-grade{background:none;border:0;gap:12px}
+.kit .loja-item{border:1px solid var(--linha)}
+.kit .loja-item .loja-preco,.vitrine-banda .loja-preco{font-size:22px!important}

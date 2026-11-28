@@ -4,6 +4,11 @@
   "mostrar_ultimas": 3,
   "links": [
     {
+      "titulo": "Presentes de Natal por faixa de preço",
+      "url": "/presentes/",
+      "destaque": true
+    },
+    {
       "titulo": "Agenda de shows",
       "url": "/agenda/",
       "destaque": true
