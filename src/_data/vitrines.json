@@ -1440,5 +1440,393 @@
         ]
       }
     ]
+  },
+  "queen": {
+    "titulo": "Leve o Queen pra casa",
+    "chamada": "Os quinze discos de estúdio em CD e em vinil, os ao vivo, as coletâneas, uma caixa de colecionador, a Red Special em miniatura e os livros sobre Freddie. Para cada CD, o lobo comparou Amazon e Mercado Livre e deixou o preço mais baixo com vendedor confiável.",
+    "precos_em": "30/11/2026",
+    "secoes": [
+      {
+        "nome": "Discos de estúdio",
+        "itens": [
+          {
+            "nome": "Queen (1973)",
+            "imagem": "https://m.media-amazon.com/images/I/71ag1-a3PRL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 210",
+                "url": "https://www.amazon.com.br/dp/B004UUKDDU?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 328",
+                "url": "https://www.amazon.com.br/dp/B0BDFWC16J?tag=awhuuu-20"
+              }
+            ],
+            "nota": "A estreia, com Keep Yourself Alive."
+          },
+          {
+            "nome": "Queen II (1974)",
+            "imagem": "https://m.media-amazon.com/images/I/61VO5mwSWcL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 133",
+                "url": "https://www.amazon.com.br/dp/B004UUKDWG?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 321",
+                "url": "https://www.amazon.com.br/dp/B0BDFW4VRB?tag=awhuuu-20"
+              }
+            ],
+            "nota": "O disco de lado branco e lado preto, com Seven Seas of Rhye."
+          },
+          {
+            "nome": "Sheer Heart Attack (1974)",
+            "imagem": "https://m.media-amazon.com/images/I/51KZqPK4sZL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 169",
+                "url": "https://www.amazon.com.br/dp/B004UUKD6W?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 339",
+                "url": "https://www.amazon.com.br/dp/B0BHL5B62F?tag=awhuuu-20"
+              }
+            ],
+            "nota": "O disco de Killer Queen e Now I'm Here."
+          },
+          {
+            "nome": "A Night at the Opera (1975)",
+            "imagem": "https://m.media-amazon.com/images/I/71tMvc0xDPL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 71",
+                "url": "https://www.amazon.com.br/dp/B0052SNOIK?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 327",
+                "url": "https://www.amazon.com.br/dp/B00TPEDN9M?tag=awhuuu-20"
+              }
+            ],
+            "nota": "O disco de Bohemian Rhapsody."
+          },
+          {
+            "nome": "A Day at the Races (1976)",
+            "imagem": "https://m.media-amazon.com/images/I/91JB7FKAsRL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 79",
+                "url": "https://meli.la/2iQkrwo"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 325",
+                "url": "https://www.amazon.com.br/dp/B0BJQC5J3D?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Somebody to Love e Tie Your Mother Down."
+          },
+          {
+            "nome": "News of the World (1977)",
+            "imagem": "https://m.media-amazon.com/images/I/81myCSpN7NL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 68",
+                "url": "https://meli.la/15SEz4A"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 288",
+                "url": "https://www.amazon.com.br/dp/B0BJKVLHPL?tag=awhuuu-20"
+              }
+            ],
+            "nota": "We Will Rock You e We Are the Champions, uma atrás da outra."
+          },
+          {
+            "nome": "Jazz (1978)",
+            "imagem": "https://m.media-amazon.com/images/I/813Dgu6gtFL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 67",
+                "url": "https://meli.la/2t3wZpD"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 325",
+                "url": "https://www.amazon.com.br/dp/B07H62NZJR?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Bicycle Race, Fat Bottomed Girls e Don't Stop Me Now."
+          },
+          {
+            "nome": "The Game (1980)",
+            "imagem": "https://m.media-amazon.com/images/I/613FglzYsoL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 140",
+                "url": "https://www.amazon.com.br/dp/B004WS7QRQ?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 296",
+                "url": "https://www.amazon.com.br/dp/B07H5VTBG4?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Another One Bites the Dust e Crazy Little Thing Called Love."
+          },
+          {
+            "nome": "Flash Gordon (1980)",
+            "imagem": "https://m.media-amazon.com/images/I/91bWjixgzeL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 44",
+                "url": "https://meli.la/2W2i2pC"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 287",
+                "url": "https://www.amazon.com.br/dp/B0BG8PYVFT?tag=awhuuu-20"
+              }
+            ],
+            "nota": "A trilha sonora do filme de 1980."
+          },
+          {
+            "nome": "Hot Space (1982)",
+            "imagem": "https://m.media-amazon.com/images/I/61bA243aXuL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 68",
+                "url": "https://meli.la/1KT1MnH"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 376",
+                "url": "https://www.amazon.com.br/dp/B00UZUU9QK?tag=awhuuu-20"
+              }
+            ],
+            "nota": "O disco de Under Pressure, com David Bowie."
+          },
+          {
+            "nome": "The Works (1984)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_963741-MLA100071705215_122025-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 50",
+                "url": "https://meli.la/1sGGhac"
+              }
+            ],
+            "nota": "Radio Ga Ga e I Want to Break Free."
+          },
+          {
+            "nome": "A Kind of Magic (1986)",
+            "imagem": "https://m.media-amazon.com/images/I/91hhy85e5hL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 61",
+                "url": "https://meli.la/1ewfSfs"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 299",
+                "url": "https://www.amazon.com.br/dp/B0BG8LSTWV?tag=awhuuu-20"
+              }
+            ],
+            "nota": "As canções do filme Highlander, com Who Wants to Live Forever."
+          },
+          {
+            "nome": "The Miracle (1989)",
+            "imagem": "https://m.media-amazon.com/images/I/51UVVubhyGL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 137",
+                "url": "https://www.amazon.com.br/dp/B006OAB5G8?tag=awhuuu-20"
+              }
+            ],
+            "nota": "O disco de I Want It All."
+          },
+          {
+            "nome": "Innuendo (1991)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_835638-MLA84590293406_052025-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 71",
+                "url": "https://meli.la/12GihyR"
+              }
+            ],
+            "nota": "O último lançado com Freddie vivo. Fecha com The Show Must Go On."
+          },
+          {
+            "nome": "Made in Heaven (1995)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_866080-MLA121692393515_112026-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 48",
+                "url": "https://meli.la/26gtZGY"
+              }
+            ],
+            "nota": "Montado depois da morte de Freddie, a partir das últimas gravações dele."
+          }
+        ]
+      },
+      {
+        "nome": "Ao vivo e coletâneas",
+        "itens": [
+          {
+            "nome": "Live Killers (1979)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_827465-MLB73044010735_112023-O-cd-duplo-queen--live-killers--novo-lacrado.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 60",
+                "url": "https://meli.la/1CuDMNb"
+              }
+            ],
+            "nota": "O primeiro ao vivo oficial, gravado na turnê europeia de 1979."
+          },
+          {
+            "nome": "A Night at the Odeon",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_740407-MLA118849089255_102026-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 109",
+                "url": "https://meli.la/2XfKzHo"
+              }
+            ],
+            "nota": "O show de Natal de 1975 no Hammersmith Odeon, em Londres."
+          },
+          {
+            "nome": "Queen Rock Montreal",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_702338-MLA99499901060_112025-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 170",
+                "url": "https://meli.la/13jVyYx"
+              }
+            ],
+            "nota": "Os shows de 1981 no Forum de Montreal."
+          },
+          {
+            "nome": "On Air",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_677147-MLA99954162749_112025-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 78",
+                "url": "https://meli.la/1yFNmP6"
+              }
+            ],
+            "nota": "As sessões gravadas para a rádio BBC."
+          },
+          {
+            "nome": "Greatest Hits",
+            "imagem": "https://m.media-amazon.com/images/I/81x13dXElrL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 38",
+                "url": "https://meli.la/1tob8pD"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 311",
+                "url": "https://www.amazon.com.br/dp/B01LY8SIX7?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Greatest Hits II",
+            "imagem": "https://m.media-amazon.com/images/I/81S175UvdoL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 39",
+                "url": "https://meli.la/1MdXcSc"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 289",
+                "url": "https://www.amazon.com.br/dp/B01LWXXZGC?tag=awhuuu-20"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Achados raros",
+        "itens": [
+          {
+            "nome": "Queen II, edição de colecionador",
+            "imagem": "https://m.media-amazon.com/images/I/71rGUur5r7L._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Caixa",
+                "preco": "R$ 1.426",
+                "url": "https://www.amazon.com.br/dp/B0GH289G14?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Caixa com 5 CDs e 2 LPs de 180 g."
+          },
+          {
+            "nome": "Red Special em miniatura",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_923100-MLB113714821409_062026-O-guitarra-miniatura-brian-may-red-special-queen-axe-heaven.webp",
+            "ofertas": [
+              {
+                "rotulo": "Miniatura",
+                "preco": "R$ 433",
+                "url": "https://meli.la/1Y1SepZ"
+              }
+            ],
+            "nota": "A guitarra que Brian May construiu com o pai, em réplica de colecionador da Axe Heaven."
+          }
+        ]
+      },
+      {
+        "nome": "Pra ler",
+        "itens": [
+          {
+            "nome": "Freddie Mercury: a biografia definitiva",
+            "imagem": "https://m.media-amazon.com/images/I/91ozSyMVWaL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Livro",
+                "preco": "R$ 109",
+                "url": "https://www.amazon.com.br/dp/8576846128?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Freddie Mercury: a biografia",
+            "imagem": "https://m.media-amazon.com/images/I/815Ee5WqhVL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Livro",
+                "preco": "R$ 82",
+                "url": "https://www.amazon.com.br/dp/8501098256?tag=awhuuu-20"
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 }
