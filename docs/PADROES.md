@@ -1,0 +1,83 @@
+# Padrões de publicação do Awhuuu!
+
+Este é o documento-mestre: diz **qual é o modelo** de cada tipo de publicação. Os detalhes de escrita ficam no `GUIA-DE-REDACAO.md`, o esqueleto da reportagem no `MODELO-MATERIA.md` e a rotina no `OPERACAO.md`; aqui eles se juntam numa ficha por formato. Versão 1, de 30/11/2026, feita a partir das decisões já tomadas. Cresce aos poucos: cada decisão nova do Evandro entra na ficha certa, com a data.
+
+## Regras que valem para tudo
+
+1. **Ter conteúdo quando as pessoas chegarem.** Publicar mais e mais perto: o calendário não deve empurrar matéria pronta para semanas depois. O que fica pronto sai na primeira vaga. (Evandro, 30/11)
+2. **Mesmo horário em redes diferentes não é problema.** Só se evita o que a plataforma proíbe. (Evandro, 30/11)
+3. **Qualidade do texto antes de tudo.** Toda matéria e todo texto de assinante passam por três camadas antes de sair: a voz (skill `evandro` nos trechos de ensaio; voz da casa no resto), a limpeza de marcas de IA (skill `humanizer`) e, nos textos longos e nas pesquisas, a revisão em seis frentes (skill `conselho`). (Evandro, 30/11)
+4. **Produto em toda peça que puder levar link**, sempre com capa ou foto, preço e botão, e sempre no **menor preço entre as lojas associadas** (Amazon, Mercado Livre, Shopee, Magalu). Disco: CD e vinil. Banda citada: link para a página da banda, que tem a vitrine. (28/11 e 30/11)
+5. **Personagens** (lobo, vampira, criatura) em toda peça de divulgação. (28/11)
+6. **Vídeo no meio do texto**, imagem onde ajuda, e **link só para o que já saiu**. (28/11)
+7. **Toda afirmação tem fonte**; o que não se confirma não entra, ou entra marcado como dúvida.
+
+## Horários
+
+| O quê | Quando |
+|---|---|
+| Matéria do dia (site + carrossel + Facebook + TikTok) | 20h |
+| **Hora do Lobo** (crônica de madrugada) | **23h58**, com os posts no mesmo minuto (Evandro, 30/11: "cara de coisa noturna") |
+| Peças de produto (kits, achados, estante) | 12h ou 17h |
+| Reels | 18h |
+| Último Bonde (agenda do fim de semana) | sexta, 12h |
+| Substack | ver ficha |
+
+O site libera a matéria no minuto da data, pelo fluxo `.github/workflows/espera.yml`. Hora diferente de 20h: mudar a data da matéria **e** a dos posts.
+
+## Fichas
+
+### Reportagem (Rota 666, Hora do Lobo, Mondo Bizarro, As Imortais, Remendo)
+- **Quem assina:** lobo (Rota, Hora, Mondo), vampira (Imortais), criatura (Remendo).
+- **Tamanho:** 1.800 a 2.800 palavras. Esqueleto: `MODELO-MATERIA.md`.
+- **Leva:** ficha no topo; 3 a 5 vídeos no ponto em que a música aparece; citações de quem viveu; boxe; fontes no fim.
+- **Produtos:** 1 ou 2 no corpo (`{% produto %}`), todos nos Achados, com capa (o site acha a foto pelo link; se não achar, pôr `imagem`). Bandas citadas viram link para `/bandas/<slug>/`.
+- **Divulgação:** carrossel de 7 a 9 cards (ver Guia, "Redes"), Facebook com link direto, TikTok com a versão vertical.
+
+### Pedrada do Dia (um disco)
+- **Tamanho:** 1.000 a 1.600 palavras. Nota em fases da lua.
+- **Produtos:** o disco em CD e vinil, no menor preço; capa sempre.
+
+### Fita Gasta (playlist)
+- **Tamanho:** 800 a 1.200 palavras, um comentário por faixa; playlist no Spotify.
+- **Produtos:** os discos de onde saem as faixas mais fortes.
+
+### Guia de compra (Garagem, Trapos e Bugigangas)
+- **Tamanho:** 1.500 a 2.500 palavras. Degraus de preço e "a escolha do lobo".
+- **Produtos:** cada item com foto e o mesmo produto em todas as lojas onde existe; a mais barata primeiro.
+- **Divulgação:** carrossel + Reel com o quadro "A escolha do lobo".
+
+### Vitrine de banda (`/bandas/<slug>/`)
+- **Seções:** discos de estúdio; ao vivo e coletâneas; achados raros; pra ler; o equipamento; o visual.
+- **Regra:** discografia completa disponível, CD e vinil, menor preço com vendedor confiável (ver Guia, "Preço"). Nota de uma frase com fato verificável por item. Preço conferido toda segunda.
+- **Ordem:** a banda ganha vitrine quando aparece numa matéria. Feitas: Nirvana, Kiss. Próximas: Raul Seixas, Ozzy, Queen, Beatles.
+
+### Peça de produto (kits, achados da semana, estante)
+- **Formato:** carrossel com capa de personagem, um card por produto ou kit, card final "link na bio".
+- **Imagem:** sem foto de artista em capa de disco ou livro, a não ser arquivo enviado pelo Evandro.
+- **Destino:** página do site com todos os links (`/presentes/`, `/loja/`, vitrine da banda).
+
+### Carta do Lobo (Substack, aberta a todos)
+- **Ritmo:** um texto a cada quinze dias, mesmo dia da semana. 2.500 a 4.000 palavras.
+- **Assina:** Evandro, em primeira pessoa (sem a cena das aulas de canto).
+- **Leva:** 4 a 6 vídeos, até duas ilustrações, "Para levar pra casa" antes de "Para ouvir", com capa, preço e botão; fontes no fim; 2 ou 3 links para o site.
+- **No dia:** story no Instagram e post no Facebook com link direto e texto curto.
+
+### Texto para assinantes (Substack pago)
+- **A definir com o Evandro.** Proposta para discutir: o que o assinante pago recebe que o aberto não recebe (o ensaio mais pessoal da quinzena, a discografia comentada de uma banda com a vitrine, a playlist comentada faixa a faixa), e com que frequência. Hoje há um rascunho só para pagantes ("Papai Noel, velho batuta").
+
+### Note do Substack
+- **Ritmo:** três por semana. Uma frase forte, um link (matéria, vitrine ou texto do Substack). Story e Facebook no dia.
+
+### Último Bonde (agenda)
+- **Roda sozinho** toda segunda de manhã (agenda, casas, bandas) e vira carrossel na sexta.
+
+## Antes de publicar (checagem única)
+
+- [ ] Voz certa e texto passado pelo `humanizer`; texto longo passado pelo `conselho`.
+- [ ] Fontes listadas; datas e números conferidos.
+- [ ] Vídeos no meio, imagem de personagem na abertura.
+- [ ] Produtos com capa, preço da semana e loja mais barata; CD e vinil quando for disco.
+- [ ] Bandas citadas com link para a página delas.
+- [ ] Links só para o que já saiu.
+- [ ] Data e hora da matéria iguais às dos posts.
