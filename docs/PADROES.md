@@ -64,7 +64,15 @@ O site libera a matéria no minuto da data, pelo fluxo `.github/workflows/espera
 - **No dia:** story no Instagram e post no Facebook com link direto e texto curto.
 
 ### Texto para assinantes (Substack pago)
-- **A definir com o Evandro.** Proposta para discutir: o que o assinante pago recebe que o aberto não recebe (o ensaio mais pessoal da quinzena, a discografia comentada de uma banda com a vitrine, a playlist comentada faixa a faixa), e com que frequência. Hoje há um rascunho só para pagantes ("Papai Noel, velho batuta").
+- **Decidido em 30/11/2026.** Um texto pago por mês, na Sexta de Lua Cheia. Quem publica é o Evandro; eu deixo o rascunho pronto.
+- **Quatro formatos, em rodízio:**
+  1. **Ensaio longo e pessoal:** reportagem com tese, como "Papai Noel, velho batuta". Vídeos no meio, produtos no fim.
+  2. **Discografia comentada:** uma banda disco a disco, ligada à vitrine dela no site.
+  3. **Playlist faixa a faixa:** a fita da Sexta de Lua Cheia com um comentário para cada faixa.
+  4. **Bastidores:** como uma matéria foi apurada, o que ficou de fora, o que vem por aí.
+- **Antecipação, todo mês:** o assinante pago lê a matéria da semana antes de ela sair no site.
+- **Produtos no fim:** capa, texto curto com preço e botão do Substack ("Comprar o vinil · R$ 255"), com o menor preço entre as lojas. Aviso de afiliado logo abaixo.
+- **Dezembro:** "Papai Noel, velho batuta" (rascunho 226709390), já com os botões.
 
 ### Note do Substack
 - **Ritmo:** três por semana. Uma frase forte, um link (matéria, vitrine ou texto do Substack). Story e Facebook no dia.
