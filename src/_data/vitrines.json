@@ -1179,5 +1179,266 @@
         ]
       }
     ]
+  },
+  "ozzy-osbourne": {
+    "titulo": "Leve o Ozzy pra casa",
+    "chamada": "A carreira solo do Príncipe das Trevas em CD e em vinil, os ao vivo, os livros e a guitarra que a Jackson desenhou para Randy Rhoads. Para cada disco, o lobo comparou Amazon e Mercado Livre e deixou o preço mais baixo com vendedor confiável.",
+    "precos_em": "30/11/2026",
+    "secoes": [
+      {
+        "nome": "Discos de estúdio",
+        "itens": [
+          {
+            "nome": "Blizzard of Ozz (1980)",
+            "imagem": "https://m.media-amazon.com/images/I/810lsKm3uOL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 40",
+                "url": "https://meli.la/1DKqABW"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 311",
+                "url": "https://www.amazon.com.br/dp/B004UC0GHG?tag=awhuuu-20"
+              }
+            ],
+            "nota": "O primeiro disco solo, com Randy Rhoads na guitarra: Crazy Train e Mr. Crowley."
+          },
+          {
+            "nome": "Diary of a Madman (1981)",
+            "imagem": "https://m.media-amazon.com/images/I/81RzwWd-hcL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 47",
+                "url": "https://meli.la/1Rztybo"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 329",
+                "url": "https://meli.la/1oPq1TK"
+              }
+            ],
+            "nota": "O último disco de estúdio com Randy Rhoads, que morreu em março de 1982."
+          },
+          {
+            "nome": "Bark at the Moon (1983)",
+            "imagem": "/img/capas/bark-at-the-moon.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 147",
+                "url": "https://www.amazon.com.br/dp/B00CIOFZAQ?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil azul",
+                "preco": "R$ 320",
+                "url": "https://meli.la/12r8Jsi"
+              }
+            ],
+            "nota": "A estreia de Jake E. Lee na guitarra."
+          },
+          {
+            "nome": "No Rest for the Wicked (1988)",
+            "imagem": "https://m.media-amazon.com/images/I/81LK1DbfB2L._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 93",
+                "url": "https://www.amazon.com.br/dp/B0054YH7DA?tag=awhuuu-20"
+              }
+            ],
+            "nota": "A estreia de Zakk Wylde na guitarra."
+          },
+          {
+            "nome": "No More Tears (1991)",
+            "imagem": "https://m.media-amazon.com/images/I/61DqGCyZBEL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 39",
+                "url": "https://meli.la/1kG6yPG"
+              },
+              {
+                "rotulo": "Vinil duplo importado",
+                "preco": "R$ 277",
+                "url": "https://meli.la/2PMjBWc"
+              }
+            ],
+            "nota": "O disco de Mama, I'm Coming Home e da faixa-título."
+          },
+          {
+            "nome": "Ozzmosis (1995)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_711988-MLB116702610458_092026-O-cd-ozzy-osbourne-ozzmosis-1995-novo.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 160",
+                "url": "https://meli.la/1yjHPYq"
+              }
+            ]
+          },
+          {
+            "nome": "Black Rain (2007)",
+            "imagem": "https://m.media-amazon.com/images/I/81sj-VY5C6L._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Vinil duplo importado",
+                "preco": "R$ 237",
+                "url": "https://meli.la/2xo3CUf"
+              }
+            ]
+          },
+          {
+            "nome": "Scream (2010)",
+            "imagem": "https://m.media-amazon.com/images/I/71xxjATAZuL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 289",
+                "url": "https://meli.la/1HHVZVi"
+              }
+            ]
+          },
+          {
+            "nome": "Ordinary Man (2020)",
+            "imagem": "https://m.media-amazon.com/images/I/813ndWLPzDL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 39",
+                "url": "https://meli.la/1ireHvy"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 246",
+                "url": "https://www.amazon.com.br/dp/B083PP142R?tag=awhuuu-20"
+              }
+            ]
+          },
+          {
+            "nome": "Patient Number 9 (2022)",
+            "imagem": "https://m.media-amazon.com/images/I/81825YmD3HL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 39",
+                "url": "https://meli.la/2TJkXXx"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 242",
+                "url": "https://meli.la/2X9q37E"
+              }
+            ],
+            "nota": "O último disco de estúdio, com Jeff Beck, Eric Clapton e Tony Iommi entre os convidados."
+          }
+        ]
+      },
+      {
+        "nome": "Ao vivo e coletâneas",
+        "itens": [
+          {
+            "nome": "Tribute (1987)",
+            "imagem": "https://m.media-amazon.com/images/I/71gtgaartWL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 145",
+                "url": "https://www.amazon.com.br/dp/B000063DGC?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Ao vivo com Randy Rhoads, gravado em 1981."
+          },
+          {
+            "nome": "Live at Budokan (2002)",
+            "imagem": "https://m.media-amazon.com/images/I/71fynAYn6VL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 130",
+                "url": "https://meli.la/1mPBL1c"
+              }
+            ]
+          },
+          {
+            "nome": "Memoirs of a Madman (2014)",
+            "imagem": "https://m.media-amazon.com/images/I/71uh7fDmcUL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Vinil duplo importado",
+                "preco": "R$ 248",
+                "url": "https://meli.la/2Va1mCk"
+              }
+            ],
+            "nota": "Coletânea com os sucessos da carreira solo."
+          }
+        ]
+      },
+      {
+        "nome": "Achados raros",
+        "itens": [
+          {
+            "nome": "Back to the Beginning",
+            "imagem": "https://m.media-amazon.com/images/I/61caW8HwBhL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD + Blu-ray + 4K",
+                "preco": "R$ 453",
+                "url": "https://www.amazon.com.br/dp/B0HP6KN2LP?tag=awhuuu-20"
+              }
+            ],
+            "nota": "O show de despedida do Black Sabbath e de Ozzy, em Birmingham, em julho de 2025: CD, Blu-ray e 4K."
+          }
+        ]
+      },
+      {
+        "nome": "Pra ler",
+        "itens": [
+          {
+            "nome": "Eu sou Ozzy",
+            "imagem": "/img/capas/eu-sou-ozzy.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Livro",
+                "preco": "R$ 98",
+                "url": "https://www.amazon.com.br/dp/6555375051?tag=awhuuu-20"
+              }
+            ],
+            "nota": "A autobiografia. Tem o morcego, contado por quem mordeu."
+          },
+          {
+            "nome": "O último ritual",
+            "imagem": "https://m.media-amazon.com/images/I/61pRn6pw07L._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Livro",
+                "preco": "R$ 107",
+                "url": "https://www.amazon.com.br/dp/6555375124?tag=awhuuu-20"
+              }
+            ],
+            "nota": "As memórias finais de Ozzy."
+          }
+        ]
+      },
+      {
+        "nome": "O equipamento",
+        "itens": [
+          {
+            "nome": "Jackson JS32T Rhoads",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_929369-MLB107002559897_022026-O-guitar-jackson-js32t-rhoads-amaranth-fin-satin-black-2910147.webp",
+            "ofertas": [
+              {
+                "rotulo": "Comprar",
+                "preco": "R$ 5.481",
+                "url": "https://meli.la/2BKiQJU"
+              }
+            ],
+            "nota": "O formato em V que a Jackson desenhou para Randy Rhoads, em versão de série."
+          }
+        ]
+      }
+    ]
   }
 }

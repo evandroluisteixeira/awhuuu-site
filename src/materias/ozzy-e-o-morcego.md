@@ -36,6 +36,9 @@ lugares:
     lat: 41.5925
     lng: -93.62278
 achados:
+  - nome: "CD: Diary of a Madman, o disco da turnê do morcego — Mercado Livre"
+    url: "https://meli.la/1Rztybo"
+    imagem: "https://m.media-amazon.com/images/I/81RzwWd-hcL._SL500_.jpg"
   - nome: "Livro: Eu sou Ozzy, a autobiografia (Belas Letras) — Amazon"
     url: "https://www.amazon.com.br/dp/6555375051?tag=awhuuu-20"
   - nome: "Livro: Fora dos Trilhos, viagens com Randy Rhoads e Ozzy (Rudy Sarzo) — Amazon"
