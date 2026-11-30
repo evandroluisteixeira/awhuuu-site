@@ -43,6 +43,9 @@ acervo:
   legenda: "Do acervo do lobo: o LP na estante de casa."
 pergunta: "Qual é o melhor disco do Raul?"
 achados:
+  - nome: "CD: Krig-ha, Bandolo! — Mercado Livre"
+    url: "https://meli.la/1rs62mm"
+    imagem: "https://http2.mlstatic.com/D_NQ_NP_975194-MLB120710274860_112026-O-raul-seixas-cd-krigha-bandol.webp"
   - nome: "Vinil: Krig-ha, Bandolo!, série Clássicos em Vinil — Amazon"
     url: "https://www.amazon.com.br/dp/B0784F63ZT?tag=awhuuu-20"
   - nome: "Livro: Raul Seixas, Não diga que a canção está perdida (Jotabê Medeiros) — Amazon"

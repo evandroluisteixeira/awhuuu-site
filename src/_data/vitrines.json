@@ -860,5 +860,324 @@
         ]
       }
     ]
+  },
+  "raul-seixas": {
+    "titulo": "Leve o Raul pra casa",
+    "chamada": "A discografia que dá para achar nova no Brasil, em CD e em vinil, os achados raros e os livros. Para cada disco, o lobo comparou Amazon e Mercado Livre e deixou o preço mais baixo com vendedor confiável.",
+    "precos_em": "30/11/2026",
+    "secoes": [
+      {
+        "nome": "Discos de estúdio",
+        "itens": [
+          {
+            "nome": "Sociedade da Grã-Ordem Kavernista Apresenta Sessão das 10 (1971)",
+            "imagem": "https://m.media-amazon.com/images/I/81rCBX8BTjL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 252",
+                "url": "https://www.amazon.com.br/dp/B07MF43WD4?tag=awhuuu-20"
+              }
+            ],
+            "nota": "O disco coletivo com Sérgio Sampaio, Míriam Batucada e Edy Star."
+          },
+          {
+            "nome": "Krig-ha, Bandolo! (1973)",
+            "imagem": "https://m.media-amazon.com/images/I/71Y6wpGYUHL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 47",
+                "url": "https://meli.la/1rs62mm"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 258",
+                "url": "https://www.amazon.com.br/dp/B0784F63ZT?tag=awhuuu-20"
+              }
+            ],
+            "nota": "O primeiro disco solo, com Ouro de Tolo, Mosca na Sopa e Metamorfose Ambulante."
+          },
+          {
+            "nome": "Gita (1974)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_692092-MLA119431909918_112026-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 39",
+                "url": "https://meli.la/14qUqtm"
+              }
+            ],
+            "nota": "Com Gita, Sociedade Alternativa e Medo da Chuva."
+          },
+          {
+            "nome": "Novo Aeon (1975)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_752757-MLA100045520993_122025-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 40",
+                "url": "https://meli.la/2GsYysW"
+              },
+              {
+                "rotulo": "Vinil dourado",
+                "preco": "R$ 380",
+                "url": "https://meli.la/1GT3Div"
+              }
+            ],
+            "nota": "O disco de Tente Outra Vez."
+          },
+          {
+            "nome": "Há 10 Mil Anos Atrás (1976)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_758398-MLA99878963127_112025-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 35",
+                "url": "https://meli.la/1KX4mE8"
+              },
+              {
+                "rotulo": "Vinil laranja",
+                "preco": "R$ 272",
+                "url": "https://meli.la/22arwaY"
+              }
+            ],
+            "nota": "Com a faixa-título e Meu Amigo Pedro."
+          },
+          {
+            "nome": "O Dia em que a Terra Parou (1977)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_796233-MLB122085783421_112026-O-cd-raul-seixas-o-dia-que-a-terra-parou.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 150",
+                "url": "https://meli.la/1pqn1p3"
+              }
+            ],
+            "nota": "O disco de Maluco Beleza."
+          },
+          {
+            "nome": "Mata Virgem (1978)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_648089-MLA99594450368_122025-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 43",
+                "url": "https://meli.la/336GTMx"
+              }
+            ]
+          },
+          {
+            "nome": "Por Quem os Sinos Dobram (1979)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_902096-MLA99452392382_112025-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 55",
+                "url": "https://meli.la/16bLBsW"
+              }
+            ]
+          },
+          {
+            "nome": "Abre-te Sésamo (1980)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_791558-MLA99568362270_122025-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 45",
+                "url": "https://meli.la/1tM2exM"
+              }
+            ],
+            "nota": "O disco de Aluga-se e Rock das Aranhas."
+          },
+          {
+            "nome": "Raul Seixas (1983)",
+            "imagem": "https://m.media-amazon.com/images/I/510CV2KITFL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 279",
+                "url": "https://www.amazon.com.br/dp/B0HR7P8Q1F?tag=awhuuu-20"
+              }
+            ],
+            "nota": "O disco de Carimbador Maluco."
+          },
+          {
+            "nome": "Metrô Linha 743 (1984)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_651925-MLA99957211655_112025-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 85",
+                "url": "https://meli.la/2BsNJ1f"
+              }
+            ],
+            "nota": "Com a faixa-título e Mamãe Eu Não Queria."
+          },
+          {
+            "nome": "Uah-Bap-Lu-Bap-Lah-Béin-Bum! (1987) e A Pedra do Gênesis (1988)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_935984-MLA97746391013_112025-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 108",
+                "url": "https://meli.la/18Tne5k"
+              },
+              {
+                "rotulo": "Vinil Uah-Bap",
+                "preco": "R$ 261",
+                "url": "https://meli.la/2NT1Quw"
+              },
+              {
+                "rotulo": "Vinil Pedra do Gênesis",
+                "preco": "R$ 250",
+                "url": "https://meli.la/1KC4szy"
+              }
+            ],
+            "nota": "Os dois discos num CD só; em vinil, cada um sai separado."
+          },
+          {
+            "nome": "A Panela do Diabo (1989)",
+            "imagem": "https://m.media-amazon.com/images/I/81sCco1DdUL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 72",
+                "url": "https://www.amazon.com.br/dp/B00000G9NX?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Com Marcelo Nova, lançado dias antes da morte de Raul, em agosto de 1989."
+          }
+        ]
+      },
+      {
+        "nome": "Ao vivo e coletâneas",
+        "itens": [
+          {
+            "nome": "Ao Vivo: Único e Exclusivo",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_864003-MLA99449242984_112025-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 208",
+                "url": "https://meli.la/1hMawxj"
+              }
+            ],
+            "nota": "Relançado em vinil de 180 gramas."
+          },
+          {
+            "nome": "Raul Vivo",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_844899-MLB52218162780_102022-O-lp--vinil--raul-seixas--raul-vivo--lacrado-180-gramas.webp",
+            "ofertas": [
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 300",
+                "url": "https://meli.la/22WBWLc"
+              }
+            ],
+            "nota": "Vinil de 180 gramas."
+          },
+          {
+            "nome": "Raul Rock Seixas (1977)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_799063-MLA99966293043_112025-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 45",
+                "url": "https://meli.la/18NttN3"
+              }
+            ],
+            "nota": "Coletânea lançada em 1977."
+          }
+        ]
+      },
+      {
+        "nome": "Achados raros",
+        "itens": [
+          {
+            "nome": "Se o Rádio Não Toca",
+            "imagem": "https://m.media-amazon.com/images/I/71SXpR6h7OL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "LP duplo",
+                "preco": "R$ 523",
+                "url": "https://www.amazon.com.br/dp/B0HKL4JSKD?tag=awhuuu-20"
+              }
+            ],
+            "nota": "LP duplo de 180 gramas, com gravações que não tinham saído em disco."
+          },
+          {
+            "nome": "Documento",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_937715-MLB85002533578_052025-O-raul-seixas--documento-lp-180-g-inedito-disco-de-vinil-raro.webp",
+            "ofertas": [
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 295",
+                "url": "https://meli.la/1AEYUH6"
+              }
+            ],
+            "nota": "Lançado pela primeira vez em vinil, 180 gramas."
+          }
+        ]
+      },
+      {
+        "nome": "Pra ler",
+        "itens": [
+          {
+            "nome": "Raul Seixas: Não diga que a canção está perdida",
+            "imagem": "https://m.media-amazon.com/images/I/91w9AOvKx3L._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Livro",
+                "preco": "R$ 65",
+                "url": "https://www.amazon.com.br/dp/658030961X?tag=awhuuu-20"
+              }
+            ],
+            "nota": "A biografia escrita por Jotabê Medeiros."
+          },
+          {
+            "nome": "Eu sou, eu fui, eu vou",
+            "imagem": "https://m.media-amazon.com/images/I/81QIWD3GozL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Livro",
+                "preco": "R$ 90",
+                "url": "https://www.amazon.com.br/dp/6501264839?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Uma biografia de Raul Seixas."
+          },
+          {
+            "nome": "O baú do Raul",
+            "imagem": "https://m.media-amazon.com/images/I/71lJI9BXljL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Livro",
+                "preco": "R$ 70",
+                "url": "https://www.amazon.com.br/dp/6527800274?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Os escritos e desenhos do próprio Raul."
+          }
+        ]
+      },
+      {
+        "nome": "O visual",
+        "itens": [
+          {
+            "nome": "Camiseta Metamorfose Ambulante",
+            "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-825b9-mg18mlvjr9jc6c",
+            "ofertas": [
+              {
+                "rotulo": "Comprar",
+                "preco": "R$ 28",
+                "url": "https://s.shopee.com.br/AAJ5zpipgm"
+              }
+            ],
+            "nota": "Algodão, estampa vintage do Raul; mais de 700 vendidas, nota 4,8."
+          }
+        ]
+      }
+    ]
   }
 }
