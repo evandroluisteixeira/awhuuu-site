@@ -50,7 +50,7 @@ O site libera a matéria no minuto da data, pelo fluxo `.github/workflows/espera
 ### Vitrine de banda (`/bandas/<slug>/`)
 - **Seções:** discos de estúdio; ao vivo e coletâneas; achados raros; pra ler; o equipamento; o visual.
 - **Regra:** discografia completa disponível, CD e vinil, menor preço com vendedor confiável (ver Guia, "Preço"). Nota de uma frase com fato verificável por item. Preço conferido toda segunda.
-- **Ordem:** a banda ganha vitrine quando aparece numa matéria. Feitas: Nirvana, Kiss. Próximas: Raul Seixas, Ozzy, Queen, Beatles.
+- **Ordem:** a banda ganha vitrine quando aparece numa matéria. Feitas: Nirvana, Kiss, Raul Seixas. Próximas: Ozzy, Queen, Beatles.
 
 ### Peça de produto (kits, achados da semana, estante)
 - **Formato:** carrossel com capa de personagem, um card por produto ou kit, card final "link na bio".
