@@ -1443,7 +1443,7 @@
   },
   "queen": {
     "titulo": "Leve o Queen pra casa",
-    "chamada": "Os quinze discos de estúdio em CD e em vinil, os ao vivo, as coletâneas, uma caixa de colecionador, a Red Special em miniatura e os livros sobre Freddie. Para cada CD, o lobo comparou Amazon e Mercado Livre e deixou o preço mais baixo com vendedor confiável.",
+    "chamada": "Os quinze discos de estúdio em CD e em vinil, os ao vivo, as coletâneas, uma caixa de colecionador, a Red Special em miniatura e os livros sobre Freddie. Para cada disco, o lobo comparou Amazon e Mercado Livre e deixou o preço mais baixo com vendedor confiável.",
     "precos_em": "30/11/2026",
     "secoes": [
       {
@@ -1459,9 +1459,9 @@
                 "url": "https://www.amazon.com.br/dp/B004UUKDDU?tag=awhuuu-20"
               },
               {
-                "rotulo": "Vinil",
-                "preco": "R$ 328",
-                "url": "https://www.amazon.com.br/dp/B0BDFWC16J?tag=awhuuu-20"
+                "rotulo": "Vinil importado",
+                "preco": "R$ 204",
+                "url": "https://meli.la/1CV48H8"
               }
             ],
             "nota": "A estreia, com Keep Yourself Alive."
@@ -1476,9 +1476,9 @@
                 "url": "https://www.amazon.com.br/dp/B004UUKDWG?tag=awhuuu-20"
               },
               {
-                "rotulo": "Vinil",
-                "preco": "R$ 321",
-                "url": "https://www.amazon.com.br/dp/B0BDFW4VRB?tag=awhuuu-20"
+                "rotulo": "Vinil importado",
+                "preco": "R$ 314",
+                "url": "https://meli.la/2HdXcxF"
               }
             ],
             "nota": "O disco de lado branco e lado preto, com Seven Seas of Rhye."
@@ -1494,8 +1494,8 @@
               },
               {
                 "rotulo": "Vinil",
-                "preco": "R$ 339",
-                "url": "https://www.amazon.com.br/dp/B0BHL5B62F?tag=awhuuu-20"
+                "preco": "R$ 210",
+                "url": "https://meli.la/2oHhPqa"
               }
             ],
             "nota": "O disco de Killer Queen e Now I'm Here."
@@ -1527,9 +1527,9 @@
                 "url": "https://meli.la/2iQkrwo"
               },
               {
-                "rotulo": "Vinil",
-                "preco": "R$ 325",
-                "url": "https://www.amazon.com.br/dp/B0BJQC5J3D?tag=awhuuu-20"
+                "rotulo": "Vinil importado",
+                "preco": "R$ 314",
+                "url": "https://meli.la/19B83iP"
               }
             ],
             "nota": "Somebody to Love e Tie Your Mother Down."
@@ -1574,13 +1574,13 @@
             "ofertas": [
               {
                 "rotulo": "CD",
-                "preco": "R$ 140",
-                "url": "https://www.amazon.com.br/dp/B004WS7QRQ?tag=awhuuu-20"
+                "preco": "R$ 72",
+                "url": "https://meli.la/12rcLFb"
               },
               {
-                "rotulo": "Vinil",
-                "preco": "R$ 296",
-                "url": "https://www.amazon.com.br/dp/B07H5VTBG4?tag=awhuuu-20"
+                "rotulo": "Vinil importado",
+                "preco": "R$ 192",
+                "url": "https://meli.la/1Ys6b1d"
               }
             ],
             "nota": "Another One Bites the Dust e Crazy Little Thing Called Love."
@@ -1654,8 +1654,8 @@
             "ofertas": [
               {
                 "rotulo": "CD",
-                "preco": "R$ 137",
-                "url": "https://www.amazon.com.br/dp/B006OAB5G8?tag=awhuuu-20"
+                "preco": "R$ 72",
+                "url": "https://meli.la/2rTh4Ds"
               }
             ],
             "nota": "O disco de I Want It All."
