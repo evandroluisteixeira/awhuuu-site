@@ -128,6 +128,23 @@ export default function (eleventyConfig) {
     for (const d in out) out[d].sort((a, b) => (a.tipo === "fato" ? -1 : 0) - (b.tipo === "fato" ? -1 : 0) || a.ano - b.ano);
     return out;
   });
+  // Foto de um achado de matéria: o campo imagem; senão, a foto guardada em imagensProdutos (pelo ASIN da Amazon ou pelo link).
+  // Se o mesmo produto aparece em outra loja na lista ("Tagima TG-530 (Amazon)" / "(Magalu)"), usa a foto dele.
+  const fotoSimples = (a, fotos) => {
+    if (a && a.imagem) return a.imagem;
+    const url = String((a && a.url) || "");
+    const asin = (url.match(/amazon\.com\.br\/(?:[^?]*\/)?dp\/([A-Z0-9]{10})/) || [])[1];
+    if (asin && fotos && fotos.amazon && fotos.amazon[asin]) return `https://m.media-amazon.com/images/I/${fotos.amazon[asin]}._SL500_.jpg`;
+    const links = (fotos && fotos.links) || {};
+    return links[url] || links[url.split("?")[0]] || "";
+  };
+  const baseNome = (n) => String(n || "").replace(/\s*\([^)]*\)\s*$/, "").replace(/\s+—\s+[^—]+$/, "").trim().toLowerCase();
+  eleventyConfig.addFilter("fotoAchado", (a, fotos, todos) => {
+    const f = fotoSimples(a, fotos);
+    if (f) return f;
+    for (const b of todos || []) if (b !== a && baseNome(b.nome) === baseNome(a.nome)) { const g = fotoSimples(b, fotos); if (g) return g; }
+    return "";
+  });
   // Loja do lobo: junta os destaques escolhidos à mão com os "achados" das matérias publicadas.
   // O mesmo produto em várias lojas ("Tagima TG-530 (Amazon)", "(Magalu)"...) vira um cartão só, com um botão por loja.
   eleventyConfig.addFilter("lojaItens", (materias, destaques, fotos) => {
