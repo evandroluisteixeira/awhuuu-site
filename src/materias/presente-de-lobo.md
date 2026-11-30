@@ -130,6 +130,8 @@ Chega na hora, não tem frete e não tem tamanho errado.
 
 Se o lobo tivesse que escolher um presente só, com a cara deste mês, seria o ***Krig-ha, Bandolo!*** em vinil, embrulhado em papel pardo e fita vermelha. Se a pessoa não tiver toca-discos, vai o AT-LP60X junto, e o Natal dela está resolvido pelos próximos dez anos. Para o amigo secreto de até R$ 50, o cinto de pirâmides ou a ecobag do lobo.
 
+{% video "7MSCzIxhFKI", "\"Ouro de Tolo\", uma das faixas de Krig-ha, Bandolo!, o primeiro disco solo de Raul Seixas, de 1973.", "canal oficial de Raul Seixas (Vevo)" %}
+
 ## Resumo da lua
 
 - **Até R$ 50:** corrente, choker, bracelete ou a ecobag do lobo.
