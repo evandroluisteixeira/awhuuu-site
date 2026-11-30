@@ -1,0 +1,68 @@
+# Libera no horário a próxima matéria agendada.
+# O agendamento do GitHub atrasa horas (a rodada "de hora em hora" do deploy.yml
+# chega a cada 6 a 9 horas). Este fluxo acorda sempre que pode, procura a próxima
+# matéria com data futura nas próximas 5h40 e espera até o minuto exato para
+# disparar o deploy.yml. Uma rodada nova cancela a que estava esperando e refaz a conta.
+name: Esperar a próxima matéria
+
+on:
+  schedule:
+    - cron: "17,47 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: espera-materia
+  cancel-in-progress: true
+
+jobs:
+  esperar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Achar a próxima matéria
+        id: proxima
+        run: |
+          python3 - <<'EOF'
+          import glob, os, re, datetime as dt
+          agora = dt.datetime.now(dt.timezone.utc)
+          limite = agora + dt.timedelta(minutes=340)
+          proxima = None
+          for f in glob.glob("src/**/*.md", recursive=True):
+              topo = open(f, encoding="utf-8").read().split("---")
+              if len(topo) < 3:
+                  continue
+              fm = topo[1]
+              if re.search(r"^rascunho:\s*true", fm, re.M):
+                  continue
+              m = re.search(r"^date:\s*['\"]?([0-9T:\-+.Z ]+)", fm, re.M)
+              if not m:
+                  continue
+              try:
+                  d = dt.datetime.fromisoformat(m.group(1).strip().replace("Z", "+00:00"))
+              except ValueError:
+                  continue
+              if d.tzinfo is None:
+                  d = d.replace(tzinfo=dt.timezone(dt.timedelta(hours=-3)))
+              if agora < d <= limite and (proxima is None or d < proxima[0]):
+                  proxima = (d, f)
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              if proxima:
+                  espera = int((proxima[0] - agora).total_seconds()) + 20
+                  print(f"Próxima: {proxima[1]} às {proxima[0].isoformat()} (espera {espera}s)")
+                  out.write(f"espera={espera}\n")
+              else:
+                  print("Nenhuma matéria nas próximas 5h40.")
+                  out.write("espera=\n")
+          EOF
+      - name: Esperar e publicar
+        if: steps.proxima.outputs.espera != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep ${{ steps.proxima.outputs.espera }}
+          gh workflow run deploy.yml --ref main --repo ${{ github.repository }}
