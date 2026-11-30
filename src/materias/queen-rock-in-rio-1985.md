@@ -3,7 +3,7 @@ title: "Queen no Rock in Rio: a multidão que vaiou e depois cantou"
 editoria: hora-do-lobo
 numero: 1
 assina: evandro
-date: 2026-12-02T20:00:00-03:00
+date: 2026-12-02T23:58:00-03:00
 resumo: "Janeiro de 1985. A plateia que jogou ovo no Ney e vaiou o Freddie de seios postiços é a mesma que regeu Love of My Life em inglês. E, entre um show e outro, o Brasil ganhou um presidente civil."
 capa: /img/capas/hora-do-lobo.webp
 capa_alt: "Ilustração de um lobisomem de costas diante de uma multidão num show ao ar livre, com a lua cheia sobre o palco"
