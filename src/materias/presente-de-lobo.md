@@ -5,8 +5,8 @@ numero: 2
 assina: lobo
 date: 2026-12-06T20:00:00-03:00
 resumo: "Bugiganga de menos de cem reais, disco embaixo da árvore, livro, toca-discos, primeira guitarra e o presente que chega por e-mail na véspera. Separado por bolso."
-capa: /img/personagens/lobo-presente.webp
-capa_alt: "Ilustração do lobisomem de jaqueta de couro embrulhando um disco de vinil para presente no chão, ao lado da árvore de Natal, com a lua cheia vermelha na janela"
+capa: /img/capas/trapos-e-bugigangas.webp
+capa_alt: "Ilustração de um lobisomem de jaqueta de couro ajustando uma choker de spikes diante de um espelho rachado, com a lua cheia na janela"
 ficha:
   - campo: Para quem
     valor: quem tem um roqueiro na lista de Natal e não quer errar
