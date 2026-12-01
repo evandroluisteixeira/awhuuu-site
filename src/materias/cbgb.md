@@ -4,8 +4,8 @@ editoria: rota-666
 numero: 1
 date: 2026-11-30T20:00:00-03:00
 resumo: "315 Bowery, Nova York. O dono queria country, bluegrass e blues. Recebeu Ramones, Blondie, Television, Talking Heads e Patti Smith."
-capa: /img/capas/rota-666.webp
-capa_alt: "Ilustração de um lobisomem de jaqueta de couro uivando na janela de um carro antigo, numa estrada do deserto sob a lua cheia"
+capa: /img/capas/cbgb.webp
+capa_alt: "Ilustração do lobisomem de jaqueta de couro com tachas, carregando o case da guitarra pela calçada molhada do Bowery, em frente ao toldo do CBGB, onde punks fumam na porta, sob a lua cheia vermelha e o Empire State ao fundo"
 ficha:
   - campo: Endereço
     valor: 315 Bowery, Nova York
