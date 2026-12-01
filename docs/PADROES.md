@@ -11,6 +11,8 @@ Este é o documento-mestre: diz **qual é o modelo** de cada tipo de publicaçã
 5. **Personagens** (lobo, vampira, criatura) em toda peça de divulgação. (28/11)
 6. **Vídeo no meio do texto**, imagem onde ajuda, e **link só para o que já saiu**. (28/11)
 7. **Toda afirmação tem fonte**; o que não se confirma não entra, ou entra marcado como dúvida.
+8. **Imagem própria para cada matéria.** Nada de reaproveitar a ilustração genérica da editoria: antes de agendar, pedir ao Evandro uma imagem específica, com uma descrição pronta do que gerar (lugar, época, personagem, objetos que contam a história). A capa da matéria e a capa do carrossel são a mesma imagem. (Evandro, 30/11, depois do CBGB)
+9. **Publicação do site:** duas tarefas agendadas disparam o site às 20h01 e às 23h59, porque o agendamento do GitHub atrasa horas. (30/11)
 
 ## Horários
 
