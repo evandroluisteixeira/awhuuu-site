@@ -4,8 +4,8 @@ editoria: hora-do-lobo
 numero: 2
 date: 2026-12-09T23:58:00-03:00
 resumo: "Londres, 10 de dezembro de 2007. Os três Zeppelin vivos e o filho de John Bonham sobem ao palco juntos pela última vez. O mundo inteiro tentou entrar."
-capa: /img/capas/hora-do-lobo.webp
-capa_alt: "Ilustração de um lobisomem de costas diante de uma multidão num show ao ar livre, com a lua cheia sobre o palco"
+capa: /img/capas/led-zeppelin-o2.webp
+capa_alt: "Ilustração do lobisomem erguendo um ingresso dourado diante de centenas de mãos, com a arena O2 e a fila de fãs na neblina às margens do Tâmisa, sob a lua cheia vermelha"
 ficha:
   - campo: Data
     valor: 10 de dezembro de 2007

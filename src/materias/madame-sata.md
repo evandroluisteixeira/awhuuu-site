@@ -4,8 +4,8 @@ editoria: rota-666
 numero: 4
 date: 2026-12-28T20:00:00-03:00
 resumo: "1983, um casarão de 1936 no Bixiga. Abre como restaurante cultural, ganha pista, vira ponto de punks, góticos e da geração que faria o rock paulista dos anos 80."
-capa: /img/capas/rota-666.webp
-capa_alt: "Ilustração de um lobisomem de jaqueta de couro uivando na janela de um carro antigo, numa estrada do deserto sob a lua cheia"
+capa: /img/capas/madame-sata.webp
+capa_alt: "Ilustração do lobisomem no balcão de um porão enfumaçado, ao lado da vampira de cabelo chanel, com punks e góticos dançando sob uma lâmpada vermelha e a lua cheia na janela gradeada"
 ficha:
   - campo: Endereço
     valor: Rua Conselheiro Ramalho, 873, Bela Vista (Bixiga), São Paulo

@@ -4,8 +4,8 @@ editoria: mondo-bizarro
 numero: 3
 date: 2026-12-17T20:00:00-03:00
 resumo: "1977. A Marvel lança um gibi com o Kiss de super-heróis. Na tinta vermelha, gotas de sangue dos quatro, com reconhecimento em cartório."
-capa: /img/capas/mondo-bizarro.webp
-capa_alt: "Ilustração de um lobisomem lendo um jornal sob um poste de rua, com um morcego pendurado de cabeça para baixo"
+capa: /img/capas/kiss-gibi-sangue.webp
+capa_alt: "Ilustração do lobisomem despejando frascos de sangue num tonel de tinta vermelha numa gráfica, com a impressora soltando páginas de gibi e um tabelião anotando tudo, sob a lua cheia na claraboia"
 ficha:
   - campo: O gibi
     valor: "A Marvel Comics Super Special: Kiss (1977)"

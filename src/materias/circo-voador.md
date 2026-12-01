@@ -4,8 +4,8 @@ editoria: rota-666
 numero: 2
 date: 2026-12-07T20:00:00-03:00
 resumo: "Começou como uma lona de artistas na areia do Arpoador. Virou a nave do rock brasileiro dos anos 80, foi derrubada pela prefeitura e voltou por ordem da Justiça."
-capa: /img/capas/rota-666.webp
-capa_alt: "Ilustração de um lobisomem de jaqueta de couro uivando na janela de um carro antigo, numa estrada do deserto sob a lua cheia"
+capa: /img/capas/circo-voador.webp
+capa_alt: "Ilustração do lobisomem de jaqueta de couro com o case da guitarra chegando à lona listrada do Circo Voador, ao lado dos Arcos da Lapa com o bondinho passando, entre punks e roqueiros, sob a lua cheia vermelha"
 ficha:
   - campo: Endereço
     valor: Rua dos Arcos, s/n, Lapa, Rio de Janeiro

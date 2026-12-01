@@ -4,8 +4,8 @@ editoria: hora-do-lobo
 numero: 4
 date: 2026-12-30T23:58:00-03:00
 resumo: "18 de junho de 1988. A Legião Urbana volta à cidade onde nasceu para tocar para 50 mil pessoas. Cinquenta minutos depois, o show acaba em quebra-quebra."
-capa: /img/capas/hora-do-lobo.webp
-capa_alt: "Ilustração de um lobisomem de costas diante de uma multidão num show ao ar livre, com a lua cheia sobre o palco"
+capa: /img/capas/legiao-mane-garrincha.webp
+capa_alt: "Ilustração do lobisomem de costas no palco, com a guitarra na mão, olhando o estádio lotado em tumulto, com fumaça, objetos voando e a polícia, e o Congresso Nacional sob a lua cheia vermelha"
 ficha:
   - campo: Data
     valor: 18 de junho de 1988

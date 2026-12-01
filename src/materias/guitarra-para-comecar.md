@@ -5,8 +5,8 @@ numero: 2
 assina: lobo
 date: 2026-12-04T20:00:00-03:00
 resumo: "Quatro guitarras honestas, dois amplificadores e a armadilha da tomada que ninguém te conta. Com preço de loja brasileira na semana da Black Friday."
-capa: /img/capas/garagem.webp
-capa_alt: "Ilustração de um lobisomem de jaqueta de couro numa garagem à noite, pondo um disco no toca-discos entre amplificadores, com a lua cheia na porta"
+capa: /img/personagens/lobo-guitarra-quarto.webp
+capa_alt: "Ilustração do lobisomem de jaqueta de couro sentado num banquinho, tocando uma guitarra elétrica no quarto, com o amplificador ao lado e a lua cheia na janela"
 ficha:
   - campo: Para quem
     valor: quem vai comprar a primeira guitarra elétrica, ou dar uma de presente

@@ -4,8 +4,8 @@ editoria: rota-666
 numero: 3
 date: 2026-12-14T20:00:00-03:00
 resumo: "Liverpool, 1957. Um porão de armazém de frutas vira clube de jazz, depois casa dos Beatles, depois entulho de obra do metrô. E volta, tijolo por tijolo."
-capa: /img/capas/rota-666.webp
-capa_alt: "Ilustração de um lobisomem de jaqueta de couro uivando na janela de um carro antigo, numa estrada do deserto sob a lua cheia"
+capa: /img/capas/cavern-club.webp
+capa_alt: "Ilustração do lobisomem descendo a escada para o porão de arcos de tijolo do Cavern Club, lotado, com uma banda em silhueta no palco do fundo e a lua cheia vista pela porta"
 ficha:
   - campo: Endereço
     valor: 10 Mathew Street, Liverpool (Inglaterra)

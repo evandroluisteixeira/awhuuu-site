@@ -4,8 +4,8 @@ editoria: mondo-bizarro
 numero: 2
 date: 2026-12-08T20:00:00-03:00
 resumo: "Flint, Michigan, 1967. O baterista do The Who faz 21 anos, a festa acaba em guerra de bolo e polícia. E um Lincoln Continental vai parar no fundo da piscina. Ou não."
-capa: /img/capas/mondo-bizarro.webp
-capa_alt: "Ilustração de um lobisomem lendo um jornal sob um poste de rua, com um morcego pendurado de cabeça para baixo"
+capa: /img/capas/keith-moon-piscina.webp
+capa_alt: "Ilustração do lobisomem de chapéu de festa e baquetas no trampolim de um motel, com um carro afundando na piscina, bolo espalhado e policiais com lanternas, sob a lua cheia"
 ficha:
   - campo: Local
     valor: Holiday Inn de Flint, Michigan (EUA)

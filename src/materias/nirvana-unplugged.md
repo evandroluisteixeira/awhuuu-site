@@ -4,8 +4,8 @@ editoria: hora-do-lobo
 numero: 3
 date: 2026-12-16T20:00:00-03:00
 resumo: "Nova York, novembro de 1993. O Nirvana grava um acústico que ninguém achava que ia dar certo. Vai ao ar em 16 de dezembro e vira outra coisa depois de abril de 1994."
-capa: /img/capas/hora-do-lobo.webp
-capa_alt: "Ilustração de um lobisomem de costas diante de uma multidão num show ao ar livre, com a lua cheia sobre o palco"
+capa: /img/capas/nirvana-unplugged.webp
+capa_alt: "Ilustração do lobisomem tocando violão sentado numa cadeira, entre lírios, velas pretas e um lustre de cristal, num estúdio de TV com câmeras e plateia, sob a lua cheia vermelha na janela"
 ficha:
   - campo: Gravação
     valor: 18 de novembro de 1993
