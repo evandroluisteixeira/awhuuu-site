@@ -6,7 +6,8 @@ Regra de foco: o que não está aqui não está sendo feito.
 ## Em andamento (2/12/2026)
 - Ozzy republicado em 2/12 12h (carrossel IG e FB, vídeo no TikTok, story IG e FB). O Evandro apaga os posts antigos.
 - Capas próprias em todas as matérias de dezembro. Todas têm imagem própria, Paul (29/12) incluído.
-- Vitrines de banda: feitas Nirvana, Kiss, Raul, Ozzy, Queen. Próxima: Beatles, até 14/12.
+- Vitrines de banda: feitas Nirvana, Kiss, Raul, Ozzy, Queen e Beatles (2/12, 31 itens). Próxima: a banda da próxima matéria.
+- Beatles, pendências (o navegador do app caiu várias vezes e o ML pediu captcha): (1) os CDs do ML estão com link longo de afiliado (`?matt_word=evandroteixeira81&matt_tool=63745037`), não meli.la: trocar por meli.la no Compartilhar e conferir se a comissão aparece no painel. (2) Anúncios do ML mais baratos que a Amazon, a conferir (vendedor nacional x Compra Internacional) antes de entrar: CD MMT /up/MLBU6083503208 R$ 140, CD Álbum Branco /up/MLBU1115093881 R$ 160, CD Yellow Submarine /p/MLB2070033022 R$ 50, CD Past Masters /p/MLB2071844895 R$ 194, CDs Anthology 1/2/3/4 /p/MLB2103777164 R$ 59, /p/MLB2104379196 R$ 59, /p/MLB2088831296 R$ 117, /p/MLB2070716875 R$ 53, CDs Vermelho /p/MLB26760218 R$ 50 e Azul /p/MLB2123998395 R$ 52, CD Love /up/MLBU2814203926 R$ 39; vinis PPM /p/MLB2057441797 R$ 263, With the Beatles /p/MLB2064799283 R$ 289, Let It Be /p/MLB2065116377 R$ 294, Past Masters /p/MLB2060079353 R$ 310, Hollywood Bowl /p/MLB2073356006 R$ 218, Vermelho 2023 /p/MLB2068243610 R$ 575, Azul 2023 /p/MLB2060421129 R$ 481, Anthology 4 /p/MLB2086993882 R$ 474. Até lá, essas ofertas estão com o link da Amazon. (3) Anthology 1 ficou de fora (sem preço na Amazon; o ML de R$ 59 precisa ser conferido). Rascunho dos dados: os scripts do chat de 2/12 não foram para o repositório; editar direto o vitrines.json.
 - Rascunhos novos da semana: quarta, 2/12.
 
 ## Vendas: achados do lobo (desde 2/12)

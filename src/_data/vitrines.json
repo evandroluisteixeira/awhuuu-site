@@ -1828,5 +1828,499 @@
         ]
       }
     ]
+  },
+  "the-beatles": {
+    "titulo": "Leve os Beatles pra casa",
+    "chamada": "Os treze discos de estúdio em CD e em vinil, os ao vivo, as Anthology, as coletâneas, a caixa de 2025 e os livros que contam a história de Liverpool a Abbey Road. Para cada disco, o lobo comparou Amazon e Mercado Livre e deixou o preço mais baixo com vendedor confiável.",
+    "precos_em": "02/12/2026",
+    "secoes": [
+      {
+        "nome": "Discos de estúdio",
+        "itens": [
+          {
+            "nome": "Please Please Me (1963)",
+            "imagem": "https://m.media-amazon.com/images/I/81eir5QTKhL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 35",
+                "url": "https://www.mercadolivre.com.br/p/MLB40063037?matt_word=evandroteixeira81&matt_tool=63745037"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 325",
+                "url": "https://www.amazon.com.br/dp/B0041KVX1K?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Gravado quase inteiro num só dia, 11 de fevereiro de 1963, e fechado com Twist and Shout."
+          },
+          {
+            "nome": "With the Beatles (1963)",
+            "imagem": "https://m.media-amazon.com/images/I/91Nxj5UJZYL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 34",
+                "url": "https://www.mercadolivre.com.br/p/MLB27860607?matt_word=evandroteixeira81&matt_tool=63745037"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 318",
+                "url": "https://www.amazon.com.br/dp/B0041KVXLA?tag=awhuuu-20"
+              }
+            ],
+            "nota": "A capa em meia-sombra de Robert Freeman e All My Loving."
+          },
+          {
+            "nome": "A Hard Day's Night (1964)",
+            "imagem": "https://m.media-amazon.com/images/I/71Y21tXBYlL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 34",
+                "url": "https://www.mercadolivre.com.br/p/MLB23084252?matt_word=evandroteixeira81&matt_tool=63745037"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 283",
+                "url": "https://www.amazon.com.br/dp/B0041KVX1A?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Trilha do primeiro filme e o primeiro disco só com canções de Lennon e McCartney."
+          },
+          {
+            "nome": "Beatles for Sale (1964)",
+            "imagem": "https://m.media-amazon.com/images/I/71HMiTAKIaL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 34",
+                "url": "https://www.mercadolivre.com.br/up/MLBU750870952?matt_word=evandroteixeira81&matt_tool=63745037"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 297",
+                "url": "https://www.amazon.com.br/dp/B0041KW076?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Eight Days a Week, No Reply e seis covers gravados na correria do fim de 1964."
+          },
+          {
+            "nome": "Help! (1965)",
+            "imagem": "https://m.media-amazon.com/images/I/71Lo3XMoSlL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 45",
+                "url": "https://www.mercadolivre.com.br/up/MLBU6040972270?matt_word=evandroteixeira81&matt_tool=63745037"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 247",
+                "url": "https://www.amazon.com.br/dp/B0041KVV8A?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Trilha do segundo filme, com Ticket to Ride e Yesterday."
+          },
+          {
+            "nome": "Rubber Soul (1965)",
+            "imagem": "https://m.media-amazon.com/images/I/91ym3sMcvRL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 34",
+                "url": "https://www.mercadolivre.com.br/up/MLBU1136363253?matt_word=evandroteixeira81&matt_tool=63745037"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 262",
+                "url": "https://www.amazon.com.br/dp/B0041KVZ0Y?tag=awhuuu-20"
+              }
+            ],
+            "nota": "A cítara de George em Norwegian Wood e a virada para o disco pensado inteiro."
+          },
+          {
+            "nome": "Revolver (1966)",
+            "imagem": "https://m.media-amazon.com/images/I/81JiwCk0HiL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 34",
+                "url": "https://www.mercadolivre.com.br/up/MLBU747011872?matt_word=evandroteixeira81&matt_tool=63745037"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 294",
+                "url": "https://www.amazon.com.br/dp/B09FH6STS5?tag=awhuuu-20"
+              }
+            ],
+            "nota": "De Taxman a Tomorrow Never Knows, com Eleanor Rigby no meio."
+          },
+          {
+            "nome": "Sgt. Pepper's Lonely Hearts Club Band (1967)",
+            "imagem": "https://m.media-amazon.com/images/I/91wePXK9jfL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 34",
+                "url": "https://www.mercadolivre.com.br/up/MLBU3819574643?matt_word=evandroteixeira81&matt_tool=63745037"
+              },
+              {
+                "rotulo": "Vinil importado (mix de 2017)",
+                "preco": "R$ 380",
+                "url": "https://www.amazon.com.br/dp/B076W8Y6BB?tag=awhuuu-20"
+              }
+            ],
+            "nota": "A capa de Peter Blake e Jann Haworth e A Day in the Life no fim."
+          },
+          {
+            "nome": "Magical Mystery Tour (1967)",
+            "imagem": "https://m.media-amazon.com/images/I/91Sx7bFxVmL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD importado",
+                "preco": "R$ 176",
+                "url": "https://www.amazon.com.br/dp/B0025KVLTW?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 347",
+                "url": "https://www.amazon.com.br/dp/B0041KVWI4?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Strawberry Fields Forever, Penny Lane e I Am the Walrus no mesmo disco."
+          },
+          {
+            "nome": "The Beatles, o Álbum Branco (1968)",
+            "imagem": "https://m.media-amazon.com/images/I/51Iol-xe43L._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 163",
+                "url": "https://www.amazon.com.br/dp/B0025KVLU6?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil duplo",
+                "preco": "R$ 356",
+                "url": "https://www.amazon.com.br/dp/B07H16RQQ9?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Trinta faixas, de While My Guitar Gently Weeps a Helter Skelter."
+          },
+          {
+            "nome": "Yellow Submarine (1969)",
+            "imagem": "https://m.media-amazon.com/images/I/81XVDEovgOL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD importado",
+                "preco": "R$ 183",
+                "url": "https://www.amazon.com.br/dp/B0025KVLUG?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 327",
+                "url": "https://www.amazon.com.br/dp/B0041KVV8K?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Trilha do desenho animado, com Hey Bulldog de um lado e a orquestra de George Martin do outro."
+          },
+          {
+            "nome": "Abbey Road (1969)",
+            "imagem": "https://m.media-amazon.com/images/I/71fuxIMM+VL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 34",
+                "url": "https://www.mercadolivre.com.br/p/MLB27859343?matt_word=evandroteixeira81&matt_tool=63745037"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 321",
+                "url": "https://www.amazon.com.br/dp/B07WSJCPZM?tag=awhuuu-20"
+              }
+            ],
+            "nota": "A faixa de pedestres, Come Together, Something e Here Comes the Sun."
+          },
+          {
+            "nome": "Let It Be (1970)",
+            "imagem": "https://m.media-amazon.com/images/I/71zsSExZbrL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 34",
+                "url": "https://www.mercadolivre.com.br/up/MLBU733579557?matt_word=evandroteixeira81&matt_tool=63745037"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 321",
+                "url": "https://www.amazon.com.br/dp/B097CKL5BT?tag=awhuuu-20"
+              }
+            ],
+            "nota": "O último a sair, com Get Back e a produção de Phil Spector."
+          }
+        ]
+      },
+      {
+        "nome": "Ao vivo e coletâneas",
+        "itens": [
+          {
+            "nome": "Past Masters (1988)",
+            "imagem": "https://m.media-amazon.com/images/I/515HsbFa2LL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 217",
+                "url": "https://www.amazon.com.br/dp/B0025KVLVA?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil duplo importado",
+                "preco": "R$ 369",
+                "url": "https://www.amazon.com.br/dp/B0041KVV8U?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Os compactos que ficaram fora dos LPs: She Loves You, I Want to Hold Your Hand, Hey Jude."
+          },
+          {
+            "nome": "Live at the BBC (1994)",
+            "imagem": "https://m.media-amazon.com/images/I/916bjmVvoGL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 161",
+                "url": "https://www.amazon.com.br/dp/B000007MVD?tag=awhuuu-20"
+              }
+            ],
+            "nota": "As sessões de rádio da BBC entre 1962 e 1965, cheias de covers de rock'n'roll."
+          },
+          {
+            "nome": "Live at the Hollywood Bowl (2016)",
+            "imagem": "https://m.media-amazon.com/images/I/81F6-2UCP0L._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 49",
+                "url": "https://www.mercadolivre.com.br/up/MLBU1421681807?matt_word=evandroteixeira81&matt_tool=63745037"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 338",
+                "url": "https://www.amazon.com.br/dp/B01IO7OHUE?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Os shows de 1964 e 1965 em Los Angeles, remasterizados por Giles Martin."
+          },
+          {
+            "nome": "Anthology 2 (1996)",
+            "imagem": "https://m.media-amazon.com/images/I/81G6UluzXsL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 265",
+                "url": "https://www.amazon.com.br/dp/B000002TYZ?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Ensaios e versões alternativas de 1965 a 1968, com Real Love."
+          },
+          {
+            "nome": "Anthology 3 (1996)",
+            "imagem": "https://m.media-amazon.com/images/I/71udNoK-ObL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 218",
+                "url": "https://www.amazon.com.br/dp/B0FVBFHGPT?tag=awhuuu-20"
+              }
+            ],
+            "nota": "As sobras do Álbum Branco, de Abbey Road e de Let It Be."
+          },
+          {
+            "nome": "Anthology 4 (2025)",
+            "imagem": "https://m.media-amazon.com/images/I/61nto35RVML._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 243",
+                "url": "https://www.amazon.com.br/dp/B0FPXQ2Y8B?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil triplo importado",
+                "preco": "R$ 769",
+                "url": "https://www.amazon.com.br/dp/B0FQW279Y8?tag=awhuuu-20"
+              }
+            ],
+            "nota": "O volume novo, de 2025, com sobras que não couberam nos três primeiros."
+          },
+          {
+            "nome": "1 (2000)",
+            "imagem": "https://m.media-amazon.com/images/I/51RicryqOEL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 39",
+                "url": "https://www.mercadolivre.com.br/p/MLB27857641?matt_word=evandroteixeira81&matt_tool=63745037"
+              },
+              {
+                "rotulo": "Vinil duplo importado",
+                "preco": "R$ 481",
+                "url": "https://www.amazon.com.br/dp/B015P76FM4?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Os 27 números um no Reino Unido ou nos Estados Unidos, num disco só."
+          },
+          {
+            "nome": "1962–1966, o Álbum Vermelho",
+            "imagem": "https://m.media-amazon.com/images/I/718bqjkGRVL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 242",
+                "url": "https://www.amazon.com.br/dp/B0BT4SF2Z9?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil triplo importado",
+                "preco": "R$ 615",
+                "url": "https://www.amazon.com.br/dp/B0CK57KYGG?tag=awhuuu-20"
+              }
+            ],
+            "nota": "A coletânea de 1973 da fase do iê-iê-iê, ampliada na edição de 2023."
+          },
+          {
+            "nome": "1967–1970, o Álbum Azul",
+            "imagem": "https://m.media-amazon.com/images/I/71HM5SZQE5L._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 241",
+                "url": "https://www.amazon.com.br/dp/B0CK58BSLC?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil triplo importado",
+                "preco": "R$ 665",
+                "url": "https://www.amazon.com.br/dp/B0CK58DJQM?tag=awhuuu-20"
+              }
+            ],
+            "nota": "A fase psicodélica até o fim; a edição de 2023 fecha com Now and Then."
+          },
+          {
+            "nome": "Love (2006)",
+            "imagem": "https://m.media-amazon.com/images/I/71EfM+aOsZL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD + DVD",
+                "preco": "R$ 234",
+                "url": "https://www.amazon.com.br/dp/B000JJS8TM?tag=awhuuu-20"
+              }
+            ],
+            "nota": "A colagem que George e Giles Martin montaram para o espetáculo do Cirque du Soleil."
+          },
+          {
+            "nome": "Let It Be... Naked (2003)",
+            "imagem": "https://m.media-amazon.com/images/I/811kBRrNcjL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 188",
+                "url": "https://www.amazon.com.br/dp/B0000DJZA5?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Let It Be sem as orquestras de Phil Spector, como Paul queria."
+          }
+        ]
+      },
+      {
+        "nome": "Achados raros",
+        "itens": [
+          {
+            "nome": "Anthology Collection, caixa de 2025",
+            "imagem": "https://m.media-amazon.com/images/I/81+VPMCeKKL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "12 LPs",
+                "preco": "R$ 4.750",
+                "url": "https://www.amazon.com.br/dp/B0FC6Z84M2?tag=awhuuu-20"
+              }
+            ],
+            "nota": "As quatro Anthology em 12 LPs de 180 g."
+          },
+          {
+            "nome": "Now and Then, compacto de 7 polegadas",
+            "imagem": "https://m.media-amazon.com/images/I/712fza+uugL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Compacto",
+                "preco": "R$ 195",
+                "url": "https://www.amazon.com.br/dp/B0CK588QGX?tag=awhuuu-20"
+              }
+            ],
+            "nota": "A última canção dos Beatles, lançada em 2023 a partir de uma fita de John."
+          },
+          {
+            "nome": "Revolver, edição especial",
+            "imagem": "https://m.media-amazon.com/images/I/9199z3N8VxL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 209",
+                "url": "https://www.amazon.com.br/dp/B0B7SK4117?tag=awhuuu-20"
+              }
+            ],
+            "nota": "A mixagem nova de 2022, com as sessões de gravação no segundo disco."
+          },
+          {
+            "nome": "Baixo Höfner em miniatura",
+            "imagem": "https://m.media-amazon.com/images/I/71kWqdPjBBL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Miniatura",
+                "preco": "R$ 227",
+                "url": "https://www.amazon.com.br/dp/B004PK8INM?tag=awhuuu-20"
+              }
+            ],
+            "nota": "O baixo-violino de Paul McCartney, em réplica de colecionador."
+          }
+        ]
+      },
+      {
+        "nome": "Pra ler",
+        "itens": [
+          {
+            "nome": "Tune In: todos esses anos, volume 1",
+            "imagem": "https://m.media-amazon.com/images/I/71jNDJ6RqwL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Livro",
+                "preco": "R$ 137",
+                "url": "https://www.amazon.com.br/dp/6555372532?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Mark Lewisohn conta os Beatles até o fim de 1962, Cavern incluído."
+          },
+          {
+            "nome": "John & Paul: uma história de amor em canções",
+            "imagem": "https://m.media-amazon.com/images/I/81RvHa8yrwL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Livro",
+                "preco": "R$ 57",
+                "url": "https://www.amazon.com.br/dp/6555118547?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Ian Leslie conta a parceria Lennon-McCartney canção por canção."
+          },
+          {
+            "nome": "George Harrison: o beatle relutante",
+            "imagem": "https://m.media-amazon.com/images/I/810MplVY6WL._SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Livro",
+                "preco": "R$ 98",
+                "url": "https://www.amazon.com.br/dp/6555373113?tag=awhuuu-20"
+              }
+            ],
+            "nota": "A biografia de George por Philip Norman."
+          }
+        ]
+      }
+    ]
   }
 }
