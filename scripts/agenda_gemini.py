@@ -19,7 +19,7 @@ import urllib.request
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AGENDA = os.path.join(RAIZ, "src", "_data", "agenda.json")
 CASAS = os.path.join(RAIZ, "src", "_data", "casas.json")
-MODELO = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+MODELO = (os.environ.get("GEMINI_MODEL") or "").strip()
 CHAVE = os.environ.get("GEMINI_API_KEY", "")
 MAX_NOVOS = 10
 
@@ -47,8 +47,28 @@ def resumo(linha):
             f.write(linha + "\n")
 
 
+def escolher_modelo():
+    """Usa GEMINI_MODEL se definido; senão, o Flash mais recente que a chave enxerga."""
+    if MODELO:
+        return MODELO
+    url = f"https://generativelanguage.googleapis.com/v1beta/models?key={CHAVE}&pageSize=200"
+    with urllib.request.urlopen(url, timeout=60) as r:
+        modelos = json.load(r).get("models", [])
+    bons = [m["name"].split("/", 1)[1] for m in modelos
+            if "generateContent" in m.get("supportedGenerationMethods", [])
+            and "flash" in m["name"] and not any(x in m["name"] for x in ("lite", "image", "tts", "audio", "live", "exp", "preview", "thinking"))]
+    if not bons:
+        bons = [m["name"].split("/", 1)[1] for m in modelos if "generateContent" in m.get("supportedGenerationMethods", [])]
+    def versao(n):
+        return [float(x) for x in re.findall(r"\d+(?:\.\d+)?", n)[:1]] or [0]
+    bons.sort(key=versao, reverse=True)
+    return bons[0]
+
+
 def gemini(prompt):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODELO}:generateContent?key={CHAVE}"
+    modelo = escolher_modelo()
+    resumo(f"Modelo usado: {modelo}")
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent?key={CHAVE}"
     corpo = {"contents": [{"parts": [{"text": prompt}]}], "tools": [{"google_search": {}}],
              "generationConfig": {"temperature": 0.2}}
     req = urllib.request.Request(url, data=json.dumps(corpo).encode(), headers={"Content-Type": "application/json"})
