@@ -1,0 +1,32 @@
+# COMECE AQUI (cérebro do AWHUUU)
+
+Leia só este arquivo no início de um chat novo. Abra os outros apenas quando a tarefa pedir.
+
+## O que é
+AWHUUU (awhuuu.com.br): site de rock do Evandro, com matérias, agenda, vitrines de bandas e lojas de afiliado.
+Redes: Instagram e TikTok @awhuuu.rock, página no Facebook, Substack awhuuu.substack.com.
+Personagens: o lobo, a vampira e a criatura.
+
+## Prioridade atual (desde 2/12/2026)
+VENDER. Divulgar produtos de afiliado e do Seller nas redes (vídeos curtos de produto) e no site.
+Matérias continuam, mas em segundo lugar.
+
+## Onde está cada coisa (abrir só quando precisar)
+- docs/ESTADO.md: o que está em andamento, o radar e as datas a lembrar. Atualizar ao fim de cada tarefa.
+- docs/PADROES.md: regras de publicação, horários e o formato de cada tipo de post.
+- docs/GUIA-DE-REDACAO.md: voz, preços, regras de imagem e de links.
+- src/_data/vitrines.json: produtos das páginas de banda. src/_data/kits.json: kits de presente. src/_data/links.json: página de links da bio.
+- scripts/agenda_gemini.py e .github/workflows/agenda.yml: agenda semanal automática, sem Claude.
+- /home/claude/arte/arte.py (ferramentas/arte no repositório): gerador das artes dos posts.
+
+## Contas e programas
+- Afiliado: Amazon (tag awhuuu-20), Mercado Livre (tag evandroteixeira81, com listas), Shopee (afiliado, falta login), Magalu (Influencer e Seller), Uma Penca (produtos próprios).
+- Publicação: Metricool (marca 8390628) para tudo; Buffer só para o que já estava lá.
+- Site: Eleventy no GitHub (evandroluisteixeira/awhuuu-site), publicado pelo GitHub Pages.
+
+## Regras que não mudam
+- Só o Evandro publica textos longos no Substack, aprova gastos e cria tarefas agendadas.
+- Nunca digitar senha, cartão, CPF ou dado bancário; não criar contas; não resolver captcha.
+- Sempre o menor preço com vendedor confiável, comparando as lojas.
+- Imagem própria em cada matéria, gerada pelo Evandro a partir da descrição.
+- Gastar pouco: um chat por tarefa, começando por este arquivo.
