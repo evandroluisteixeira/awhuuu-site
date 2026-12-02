@@ -1,0 +1,49 @@
+# Busca semanal de shows com o Gemini (plano gratuito do Google), sem gastar créditos do Claude.
+# Precisa do segredo GEMINI_API_KEY em Settings > Secrets and variables > Actions.
+name: Agenda semanal
+
+on:
+  schedule:
+    - cron: "23 10 * * 1"   # segunda, por volta das 7h23 de Brasília (o GitHub pode atrasar)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: agenda
+  cancel-in-progress: false
+
+jobs:
+  agenda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Buscar shows
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: python scripts/agenda_gemini.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Conferir se o site compila
+        run: npm ci && npx @11ty/eleventy --quiet
+      - name: Gravar e publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet src/_data/agenda.json; then echo "Sem shows novos."; exit 0; fi
+          N=$(git diff -U0 src/_data/agenda.json | grep -c '^+ *"banda"' || true)
+          git config user.name "agenda-awhuuu[bot]"
+          git config user.email "agenda@awhuuu.com.br"
+          git add src/_data/agenda.json
+          git commit -m "Agenda: +$N shows (busca semanal com Gemini)"
+          git push
+          gh workflow run deploy.yml --ref main

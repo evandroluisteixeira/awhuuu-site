@@ -9,6 +9,12 @@ Regra de foco: o que não está aqui não está sendo feito.
 - Vitrines de banda: feitas Nirvana, Kiss, Raul, Ozzy, Queen. Próxima: Beatles, até 14/12.
 - Rascunhos novos da semana: quarta, 2/12.
 
+## Datas a lembrar (os lembretes agendados foram apagados em 2/12; quem abrir o chat confere aqui)
+- 11/12 e 18/12: Último Bonde de sexta (carrossel dos shows do fim de semana, a partir de src/_data/agenda.json).
+- 17/12: "Raul, Exu e o rock de encruzilhada" volta a ser só para pagantes no Substack (o Evandro tem evento na agenda).
+- Até 24/12: conferir se a playlist do Spotify 3tJgms9XOykwUzHDM3Z8G3 está pública; se não estiver, tirar spotify_playlist de src/materias/noite-feliz-lua-cheia.md.
+- 28/12: balanço de dezembro (métricas, Clube, afiliados) e pauta de janeiro.
+
 ## Radar (ideias, sem prazo)
 - Magalu Marketplace: a conta é de vendedor, não de afiliado. Só vale com fornecedor ou dropshipping (CDs, discos, roupa, instrumentos). Estudar fornecedores, nota fiscal pelo MEI e margem antes de qualquer passo.
 - Shopee: muita oferta de CD e roupa de rock. Ver se o programa de afiliados tem integração (API ou feed) que dispense busca manual.
@@ -18,5 +24,6 @@ Regra de foco: o que não está aqui não está sendo feito.
 
 ## Custo (créditos do Claude)
 - Publicação do site no horário: GitHub (espera.yml), sem crédito. As duas tarefas agendadas do Claude que faziam isso ficam desligadas.
+- Agenda de shows: GitHub Actions (agenda.yml) com o Gemini, toda segunda, sem crédito. Precisa do segredo GEMINI_API_KEY. A rotina de segunda do Claude é desligada assim que o primeiro teste passar.
 - Tarefas agendadas do Claude: só as indispensáveis. Busca de agenda e checagens repetitivas vão para ferramentas gratuitas (GitHub Actions, Google, Gemini).
 - Imagens e vídeos: o Evandro gera nas ferramentas gratuitas (Gemini, Designer) a partir das descrições que eu escrevo.
