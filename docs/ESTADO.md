@@ -24,6 +24,6 @@ Regra de foco: o que não está aqui não está sendo feito.
 
 ## Custo (créditos do Claude)
 - Publicação do site no horário: GitHub (espera.yml), sem crédito. As duas tarefas agendadas do Claude que faziam isso ficam desligadas.
-- Agenda de shows: GitHub Actions (agenda.yml) com o Gemini, toda segunda, sem crédito. Precisa do segredo GEMINI_API_KEY. A rotina de segunda do Claude é desligada assim que o primeiro teste passar.
+- Agenda de shows: GitHub Actions (agenda.yml) com o Gemini, toda segunda, sem crédito. Funcionando desde 2/12 (lê os sites das casas; o Gemini só organiza o texto). A rotina de segunda do Claude foi desligada. Ficaram sem dono: vídeos e fotos das matérias da semana e o relatório do Clube (fazer no chat quando houver tempo).
 - Tarefas agendadas do Claude: só as indispensáveis. Busca de agenda e checagens repetitivas vão para ferramentas gratuitas (GitHub Actions, Google, Gemini).
 - Imagens e vídeos: o Evandro gera nas ferramentas gratuitas (Gemini, Designer) a partir das descrições que eu escrevo.
