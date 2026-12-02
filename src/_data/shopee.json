@@ -1,5 +1,91 @@
 {
- "_leia": "Gerado por scripts/shopee_vitrine.py. Não editar à mão: mude src/_data/shopeeBuscas.json.",
- "atualizado": "",
- "secoes": []
+ "_leia": "Montada à mão em 2/12 (a API da Shopee ainda não foi liberada). Quando o acesso sair, scripts/shopee_vitrine.py passa a gerar este arquivo sozinho toda segunda. Preços conferidos na data de 'atualizado'.",
+ "atualizado": "02/12/2026",
+ "manual": true,
+ "secoes": [
+  {
+   "nome": "Couro e jaquetas",
+   "itens": [
+    {
+     "id": "jaqueta-couro-legitimo",
+     "nome": "Jaqueta de couro legítimo (couro bovino)",
+     "preco": "R$ 649",
+     "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-7r98o-lsc1aiwqj12zf6.webp",
+     "url": "https://s.shopee.com.br/8KrXews6Q5",
+     "vendas_txt": "554 vendidas"
+    },
+    {
+     "id": "22293946362",
+     "nome": "Jaqueta masculina de couro, corta-vento, pra outono e inverno",
+     "preco": "R$ 167",
+     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-m9z7p2xl1u0pf2.webp",
+     "url": "https://s.shopee.com.br/8VAy9ZYYSb",
+     "vendas_txt": "824 vendidas"
+    }
+   ]
+  },
+  {
+   "nome": "Coturnos e botas",
+   "itens": [
+    {
+     "id": "22713533530",
+     "nome": "Coturno masculino em couro legítimo, solado de borracha",
+     "preco": "R$ 139,90",
+     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-81z1k-mg2mqk6kuolc32.webp",
+     "url": "https://s.shopee.com.br/BVqEI8He2",
+     "vendas_txt": "mais de mil vendidos"
+    },
+    {
+     "id": "20099196620",
+     "nome": "Coturno feminino tratorado com corrente",
+     "preco": "R$ 149,80",
+     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-lrizytpy1u04d4.webp",
+     "url": "https://s.shopee.com.br/1gKe15jh4C",
+     "vendas_txt": "mais de 3 mil vendidos"
+    }
+   ]
+  },
+  {
+   "nome": "Spikes e acessórios",
+   "itens": [
+    {
+     "id": "20199188506",
+     "nome": "Pulseira de couro legítimo com spikes",
+     "preco": "R$ 29,90",
+     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-lr05i7uikfnf7b.webp",
+     "url": "https://s.shopee.com.br/7AfaZEoPma",
+     "vendas_txt": "mais de mil vendidas"
+    },
+    {
+     "id": "23794692600",
+     "nome": "Cinto preto com tachas e rebites",
+     "preco": "R$ 22,99",
+     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-820lt-muipxssu1og255.webp",
+     "url": "https://s.shopee.com.br/BVqELXXV9",
+     "vendas_txt": "168 vendidos"
+    }
+   ]
+  },
+  {
+   "nome": "Pra tocar",
+   "itens": [
+    {
+     "id": "22293631243",
+     "nome": "Correia de couro duplo para guitarra, baixo e violão",
+     "preco": "R$ 42,24",
+     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-m4kgahxkoxfld7.webp",
+     "url": "https://s.shopee.com.br/6VPtm1dLhj",
+     "vendas_txt": "mais de mil vendidas"
+    },
+    {
+     "id": "29927830632",
+     "nome": "Pedal de distorção Rowin, pra metal pesado",
+     "preco": "R$ 157,27",
+     "imagem": "https://down-zl-br.img.susercontent.com/cn-11134207-7ras8-m6rplrnh0wi3b2.webp",
+     "url": "https://s.shopee.com.br/8fUOM1HUwY",
+     "vendas_txt": "173 vendidos"
+    }
+   ]
+  }
+ ]
 }
