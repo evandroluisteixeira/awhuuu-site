@@ -4,8 +4,8 @@ editoria: mondo-bizarro
 numero: 4
 date: 2026-12-29T20:00:00-03:00
 resumo: "Outono de 1969. Um jornal de faculdade, um DJ de Detroit e uma resenha de brincadeira convencem meio mundo de que Paul McCartney tinha morrido e sido trocado por um sósia."
-capa: /img/capas/mondo-bizarro.webp
-capa_alt: "Ilustração de um lobisomem lendo um jornal sob um poste de rua, com um morcego pendurado de cabeça para baixo"
+capa: /img/capas/paul-is-dead.webp
+capa_alt: "Ilustração do lobisomem num quarto de estudante, tocando um disco ao contrário com a garra, diante de uma parede de recortes de jornal ligados por fios vermelhos, com a lua cheia na janela"
 ficha:
   - campo: Primeiro texto
     valor: 17 de setembro de 1969, jornal da Drake University (Iowa)

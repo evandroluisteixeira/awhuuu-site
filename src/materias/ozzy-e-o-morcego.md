@@ -4,8 +4,8 @@ editoria: mondo-bizarro
 numero: 1
 date: 2026-12-01T20:00:00-03:00
 resumo: "Des Moines, 1982. Um fã jogou um morcego no palco. Ozzy mordeu. Não era de borracha."
-capa: /img/capas/mondo-bizarro.webp
-capa_alt: "Ilustração de um lobisomem lendo um jornal sob um poste de rua, com um morcego pendurado de cabeça para baixo"
+capa: /img/capas/ozzy-e-o-morcego.webp
+capa_alt: "Ilustração do lobisomem de jaqueta de tachas no palco, uivando com um morcego erguido na mão, diante da plateia e sob a lua cheia vermelha"
 ficha:
   - campo: Local
     valor: Veterans Memorial Auditorium, Des Moines (EUA)
