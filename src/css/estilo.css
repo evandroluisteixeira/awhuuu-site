@@ -368,6 +368,16 @@ footer a{color:var(--cinza)}
 .lista-links .botao{display:block;width:100%;text-align:center;padding:16px}
 .lista-links small{display:block;font-size:11px;letter-spacing:.15em;text-transform:uppercase;opacity:.75;margin-bottom:4px}
 .redes-bio a{color:var(--osso)}
+.achados-bio{margin:28px 0 8px;text-align:left}
+.achados-bio .rotulo{text-align:center;margin-bottom:12px}
+.achado-bio{display:grid;grid-template-columns:80px 1fr auto;gap:14px;align-items:center;padding:10px;border:1px solid var(--linha);text-decoration:none;margin-bottom:10px;background:#111}
+.achado-bio:hover{border-color:var(--sangue)}
+.achado-bio img{width:80px;height:80px;object-fit:cover;background:#fff}
+.achado-txt strong{display:block;font-family:var(--titulo);font-weight:400;font-size:19px;line-height:1.15}
+.achado-txt small{display:block;font-size:12px;color:var(--cinza);line-height:1.35;margin-top:3px}
+.achado-preco{font-family:var(--titulo);font-size:22px;color:var(--osso);background:var(--sangue);padding:6px 10px;text-align:center;line-height:1.1;white-space:nowrap}
+.achado-preco small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.05em;color:var(--osso)}
+.achado-nota{font-size:11px;color:var(--apagado);text-align:center;margin:6px 0 0}
 
 /* ===== Bandas ===== */
 .filtros-bandas{display:flex;flex-wrap:wrap;gap:14px;margin:28px 0 8px}

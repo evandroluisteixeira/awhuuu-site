@@ -1,0 +1,83 @@
+{
+ "_leia": "Achados do lobo: um produto por dia. Este arquivo (achadosDoLobo.json; o nome 'achados' é das matérias) alimenta os vídeos (ferramentas/video/produto.py) e o bloco 'Achados do lobo' da página /links/ e da home. Cada achado aparece no site a partir de 'data'. Preço conferido em 'preco_em'; menor preço com vendedor confiável.",
+ "achados": [
+  {
+   "id": "nirvana-unplugged",
+   "data": "2026-12-03T12:00:00-03:00",
+   "nome": "Nirvana — MTV Unplugged in New York",
+   "detalhe": "CD novo e lacrado · o acústico de 1993",
+   "preco": "R$ 39,96",
+   "loja": "Mercado Livre",
+   "url": "https://meli.la/1XLZXQR",
+   "foto": "src/img/capas/unplugged.jpg",
+   "personagem": "src/img/personagens/lobo-vinil-lua.webp",
+   "musica": "Where Did You Sleep Last Night Nirvana",
+   "preco_em": "2/12"
+  },
+  {
+   "id": "kiss-destroyer",
+   "data": "2026-12-04T12:00:00-03:00",
+   "nome": "Kiss — Destroyer",
+   "detalhe": "CD · o disco de Detroit Rock City e Beth",
+   "preco": "R$ 34,90",
+   "loja": "Mercado Livre",
+   "url": "https://meli.la/2o1eaF3",
+   "foto": "https://m.media-amazon.com/images/I/813yHC4q0yL._SL1000_.jpg",
+   "personagem": "src/img/personagens/matilha-sofa.webp",
+   "musica": "Detroit Rock City Kiss",
+   "preco_em": "2/12"
+  },
+  {
+   "id": "jaqueta-couro",
+   "data": "2026-12-05T12:00:00-03:00",
+   "nome": "Jaqueta de couro legítimo",
+   "detalhe": "Couro bovino · 554 vendidas, nota 4,8",
+   "preco": "R$ 649",
+   "loja": "Shopee",
+   "url": "https://s.shopee.com.br/8KrXews6Q5",
+   "foto": "https://down-aka-br.img.susercontent.com/br-11134207-7r98o-lsc1aiwqj12zf6.webp",
+   "personagem": "src/img/personagens/criatura-costurando.webp",
+   "musica": "Back in Black AC/DC",
+   "preco_em": "2/12"
+  },
+  {
+   "id": "raul-krig-ha",
+   "data": "2026-12-06T12:00:00-03:00",
+   "nome": "Raul Seixas — Krig-ha, Bandolo!",
+   "detalhe": "CD · Ouro de Tolo e Metamorfose Ambulante",
+   "preco": "R$ 46,90",
+   "loja": "Mercado Livre",
+   "url": "https://meli.la/1rs62mm",
+   "foto": "https://m.media-amazon.com/images/I/71Y6wpGYUHL._SL1000_.jpg",
+   "personagem": "src/img/personagens/lobo-guitarra-quarto.webp",
+   "musica": "Metamorfose Ambulante Raul Seixas",
+   "preco_em": "2/12"
+  },
+  {
+   "id": "ozzy-blizzard",
+   "data": "2026-12-07T12:00:00-03:00",
+   "nome": "Ozzy Osbourne — Blizzard of Ozz",
+   "detalhe": "CD · a estreia solo, com Crazy Train",
+   "preco": "R$ 42,51",
+   "loja": "Mercado Livre",
+   "url": "https://meli.la/1ft7Sjd",
+   "foto": "https://m.media-amazon.com/images/I/810lsKm3uOL._SL1000_.jpg",
+   "personagem": "src/img/personagens/lobo-uivo-telhado.webp",
+   "musica": "Crazy Train Ozzy Osbourne",
+   "preco_em": "2/12"
+  },
+  {
+   "id": "queen-opera",
+   "data": "2026-12-08T12:00:00-03:00",
+   "nome": "Queen — A Night at the Opera",
+   "detalhe": "CD remasterizado · vendido pela Amazon",
+   "preco": "R$ 71,13",
+   "loja": "Amazon",
+   "url": "https://www.amazon.com.br/dp/B0052SNOIK?tag=awhuuu-20",
+   "foto": "https://m.media-amazon.com/images/I/71tMvc0xDPL._SL1000_.jpg",
+   "personagem": "src/img/personagens/vampira-loja-de-discos.webp",
+   "musica": "Bohemian Rhapsody Queen",
+   "preco_em": "2/12"
+  }
+ ]
+}

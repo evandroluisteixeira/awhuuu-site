@@ -57,6 +57,16 @@ export default function (eleventyConfig) {
     return lista;
   });
 
+  // achados do lobo já no ar (até 12 h à frente, para não depender da hora exata do build), mais novos primeiro
+  eleventyConfig.addFilter("achadosNoAr", (dados, max = 6) => {
+    const limite = Date.now() + 12 * 3600e3;
+    return ((dados && dados.achados) || [])
+      .filter((a) => MOSTRAR_FUTURO || new Date(a.data).getTime() <= limite)
+      .sort((x, y) => (x.data < y.data ? 1 : -1))
+      .slice(0, max)
+      .map((a) => ({ ...a, img: a.foto.startsWith("http") ? a.foto : a.foto.replace(/^src/, "") }));
+  });
+
   // shows de hoje em diante (horário de Brasília), destaques primeiro
   eleventyConfig.addFilter("futuros", (shows) => {
     const hoje = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);

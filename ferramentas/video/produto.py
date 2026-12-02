@@ -4,9 +4,9 @@ Monta um vídeo vertical 1080x1920 de ~9 s a partir de uma ficha:
 foto do produto, nome, preço, loja e um personagem do Awhuuu! no fundo.
 
 Uso:
-    python3 ferramentas/video/produto.py fichas.json pasta_de_saida/
+    python3 ferramentas/video/produto.py src/_data/achadosDoLobo.json pasta_de_saida/ [id ...]
 
-fichas.json é uma lista de objetos:
+O arquivo é src/_data/achadosDoLobo.json (ou uma lista solta de fichas). Cada ficha:
     {
       "id": "queen-ii",                 # nome do arquivo
       "gancho": "ACHADO DO LOBO",       # faixa do alto (curta)
@@ -30,9 +30,10 @@ from PIL import Image, ImageDraw, ImageFilter
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.abspath(os.path.join(AQUI, '..', '..'))
 sys.path.insert(0, os.path.join(RAIZ, 'ferramentas', 'arte'))
-from arte import fonte, OSSO, SANGUE, SEPIA, CINZA  # noqa: E402
+from arte import fonte, OSSO, SANGUE, SEPIA, CINZA, FUNDO  # noqa: E402
 
-W, H, FPS, DUR = 1080, 1920, 30, 9.0
+W, H, FPS, DUR = 1080, 1920, 30, 10.0
+FIM = 8.0  # início do cartão final com a marca
 M = 72
 
 
@@ -76,6 +77,29 @@ def quebra(d, txt, f, maxw):
     return linhas
 
 
+def cartao_final(ficha):
+    """Fundo escuro, lua, a palavra Awhuuu! e a chamada, tudo no meio da tela."""
+    from arte import lua
+    import arte
+    im = Image.new('RGBA', (W, H), FUNDO + (255,))
+    arte.W, arte.H = W, H
+    lua(im, W // 2, 560, 230)
+    arte.W, arte.H = 1080, 1350
+    pal = abrir('src/img/awhuuu-palavra.webp')
+    pal = pal.resize((640, int(640 * pal.height / pal.width)), Image.LANCZOS)
+    im.alpha_composite(pal, ((W - pal.width) // 2, 640))
+    d = ImageDraw.Draw(im)
+    y = 640 + pal.height + 40
+    fc = fonte('anton', 96)
+    txt = ficha.get('chamada', 'LINK NA BIO')
+    d.text(((W - d.textlength(txt, font=fc)) / 2, y), txt, font=fc, fill=SANGUE)
+    fu = fonte('mono', 36)
+    for u in ('awhuuu.com.br/links', '@awhuuu.rock'):
+        y += 120 if u.startswith('aw') else 52
+        d.text(((W - d.textlength(u, font=fu)) / 2, y), u, font=fu, fill=OSSO if u.startswith('aw') else CINZA)
+    return im.convert('RGB')
+
+
 class Video:
     def __init__(self, ficha):
         self.f = ficha
@@ -101,6 +125,7 @@ class Video:
         sombra = sombra.filter(ImageFilter.GaussianBlur(22))
         sombra.alpha_composite(quadro.convert('RGBA'), (40, 40))
         self.quadro = sombra
+        self.final = cartao_final(ficha)
         rng = np.random.default_rng(7)
         self.grao = rng.normal(0, 6, (H, W, 1)).astype(np.int16)
 
@@ -138,13 +163,23 @@ class Video:
         # nome do produto
         a = ease((t - 0.7) / 0.5)
         if a > 0:
-            fn = fonte('anton', 100)
-            linhas = quebra(d, f['nome'].upper(), fn, W - 2 * M)[:3]
+            artista, _, titulo = f['nome'].rpartition(' — ')
+            for tam in range(100, 70, -4):  # encolhe até caber numa linha
+                fn = fonte('anton', tam)
+                linhas = quebra(d, titulo.upper(), fn, W - 2 * M)
+                if len(linhas) == 1:
+                    break
+            linhas = linhas[:2]
             y = 940 + int(30 * (1 - a))
+            if artista:
+                fa = fonte('monob', 40)
+                aw = d.textlength(artista.upper(), font=fa)
+                d.text(((W - aw) / 2, y - 6), artista.upper(), font=fa, fill=SEPIA + (int(255 * a),))
+                y += 58
             for ln in linhas:
                 lw = d.textlength(ln, font=fn)
                 d.text(((W - lw) / 2, y), ln, font=fn, fill=OSSO + (int(255 * a),))
-                y += 108
+                y += int(fn.size * 1.08)
             if f.get('detalhe'):
                 fd = fonte('mono', 36)
                 for ln in quebra(d, f['detalhe'], fd, W - 2 * M)[:2]:
@@ -171,9 +206,12 @@ class Video:
             im.alpha_composite(etq, (W // 2 - etq.width // 2, self.y_preco))
             fl = fonte('mono', 34)
             loja = f.get('loja', '')
+            if loja and f.get('preco_em'):
+                loja = f"{loja} · preço de {f['preco_em']}"
             if loja:
                 lw = d.textlength(loja, font=fl)
                 d.text(((W - lw) / 2, self.y_preco + etq.height + 10), loja, font=fl, fill=OSSO + (int(255 * a),))
+            self.y_cta = max(1545, self.y_preco + etq.height + 100)
 
         # chamada final, pulsando (fica acima da área dos botões do TikTok/Reels)
         a = ease((t - 2.4) / 0.5)
@@ -182,13 +220,17 @@ class Video:
             fc = fonte('anton', int(76 * pul))
             txt = f.get('chamada', 'LINK NA BIO')
             tw = d.textlength(txt, font=fc)
-            y = 1545 - int(76 * pul) // 2
+            y = getattr(self, 'y_cta', 1545) - int(76 * pul) // 2
             d.text(((W - tw) / 2, y), txt, font=fc, fill=OSSO + (int(255 * a),))
             fu = fonte('mono', 30)
             u = '@awhuuu.rock · awhuuu.com.br/links'
             uw = d.textlength(u, font=fu)
-            d.text(((W - uw) / 2, 1640), u, font=fu, fill=CINZA + (int(255 * a),))
+            if y < 1560:
+                d.text(((W - uw) / 2, y + 96), u, font=fu, fill=CINZA + (int(255 * a),))
 
+        if t >= FIM:
+            a = ease((t - FIM) / 0.45)
+            im = Image.blend(im.convert('RGB'), self.final, a).convert('RGBA')
         arr = np.asarray(im.convert('RGB')).astype(np.int16)
         arr = np.clip(arr + self.grao, 0, 255).astype('uint8')
         return arr
@@ -219,5 +261,10 @@ def render(ficha, saida):
 
 if __name__ == '__main__':
     fichas = json.load(open(sys.argv[1]))
+    if isinstance(fichas, dict):
+        fichas = fichas['achados']
+    so = set(sys.argv[3:])  # ids opcionais: só esses
     for fi in fichas:
+        if so and fi['id'] not in so:
+            continue
         print(render(fi, sys.argv[2]))
