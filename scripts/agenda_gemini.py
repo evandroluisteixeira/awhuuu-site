@@ -14,6 +14,8 @@ import os
 import re
 import sys
 import unicodedata
+import time
+import urllib.error
 import urllib.request
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -47,35 +49,43 @@ def resumo(linha):
             f.write(linha + "\n")
 
 
-def escolher_modelo():
-    """Usa GEMINI_MODEL se definido; senão, o Flash mais recente que a chave enxerga."""
+def listar_modelos():
+    """GEMINI_MODEL, se definido; senão os Flash que a chave enxerga, do mais novo ao mais antigo."""
     if MODELO:
-        return MODELO
+        return [MODELO]
     url = f"https://generativelanguage.googleapis.com/v1beta/models?key={CHAVE}&pageSize=200"
     with urllib.request.urlopen(url, timeout=60) as r:
         modelos = json.load(r).get("models", [])
-    bons = [m["name"].split("/", 1)[1] for m in modelos
-            if "generateContent" in m.get("supportedGenerationMethods", [])
-            and "flash" in m["name"] and not any(x in m["name"] for x in ("lite", "image", "tts", "audio", "live", "exp", "preview", "thinking"))]
-    if not bons:
-        bons = [m["name"].split("/", 1)[1] for m in modelos if "generateContent" in m.get("supportedGenerationMethods", [])]
-    def versao(n):
-        return [float(x) for x in re.findall(r"\d+(?:\.\d+)?", n)[:1]] or [0]
-    bons.sort(key=versao, reverse=True)
-    return bons[0]
+    nomes = [m["name"].split("/", 1)[1] for m in modelos
+             if "generateContent" in m.get("supportedGenerationMethods", []) and "flash" in m["name"]
+             and not any(x in m["name"] for x in ("image", "tts", "audio", "live", "thinking"))]
+    def chave(n):
+        v = re.findall(r"\d+(?:\.\d+)?", n)
+        # estáveis antes de prévia/experimental; versões novas antes das antigas
+        return (any(x in n for x in ("exp", "preview")), -(float(v[0]) if v else 0), "lite" in n)
+    return sorted(set(nomes), key=chave)
 
 
 def gemini(prompt):
-    modelo = escolher_modelo()
-    resumo(f"Modelo usado: {modelo}")
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent?key={CHAVE}"
     corpo = {"contents": [{"parts": [{"text": prompt}]}], "tools": [{"google_search": {}}],
              "generationConfig": {"temperature": 0.2}}
-    req = urllib.request.Request(url, data=json.dumps(corpo).encode(), headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=180) as r:
-        dados = json.load(r)
-    partes = dados.get("candidates", [{}])[0].get("content", {}).get("parts", [])
-    return "".join(p.get("text", "") for p in partes)
+    tentativas = []
+    for modelo in listar_modelos()[:8]:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent?key={CHAVE}"
+        req = urllib.request.Request(url, data=json.dumps(corpo).encode(), headers={"Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=180) as r:
+                dados = json.load(r)
+        except urllib.error.HTTPError as e:
+            tentativas.append(f"{modelo}: {e.code}")
+            if e.code in (400, 403, 404, 429, 500, 503):
+                time.sleep(3)
+                continue
+            raise
+        resumo(f"Modelo usado: {modelo}" + (f" (antes: {', '.join(tentativas)})" if tentativas else ""))
+        partes = dados.get("candidates", [{}])[0].get("content", {}).get("parts", [])
+        return "".join(p.get("text", "") for p in partes)
+    raise RuntimeError("nenhum modelo aceitou o pedido: " + "; ".join(tentativas))
 
 
 def extrair_json(texto):
