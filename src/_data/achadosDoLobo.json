@@ -11,8 +11,9 @@
    "url": "https://meli.la/1XLZXQR",
    "foto": "src/img/capas/unplugged.jpg",
    "personagem": "src/img/personagens/lobo-vinil-lua.webp",
-   "musica": "Where Did You Sleep Last Night Nirvana",
-   "preco_em": "2/12"
+   "preco_em": "2/12",
+   "trilha": "ferramentas/video/trilhas/lama.mp3",
+   "trilha_inicio": 0
   },
   {
    "id": "kiss-destroyer",
@@ -24,8 +25,9 @@
    "url": "https://meli.la/2o1eaF3",
    "foto": "https://m.media-amazon.com/images/I/813yHC4q0yL._SL1000_.jpg",
    "personagem": "src/img/personagens/matilha-sofa.webp",
-   "musica": "Detroit Rock City Kiss",
-   "preco_em": "2/12"
+   "preco_em": "2/12",
+   "trilha": "ferramentas/video/trilhas/estrada.mp3",
+   "trilha_inicio": 0
   },
   {
    "id": "jaqueta-couro",
@@ -37,8 +39,9 @@
    "url": "https://s.shopee.com.br/8KrXews6Q5",
    "foto": "https://down-aka-br.img.susercontent.com/br-11134207-7r98o-lsc1aiwqj12zf6.webp",
    "personagem": "src/img/personagens/criatura-costurando.webp",
-   "musica": "Back in Black AC/DC",
-   "preco_em": "2/12"
+   "preco_em": "2/12",
+   "trilha": "ferramentas/video/trilhas/punk.mp3",
+   "trilha_inicio": 0
   },
   {
    "id": "raul-krig-ha",
@@ -50,8 +53,9 @@
    "url": "https://meli.la/1rs62mm",
    "foto": "https://m.media-amazon.com/images/I/71Y6wpGYUHL._SL1000_.jpg",
    "personagem": "src/img/personagens/lobo-guitarra-quarto.webp",
-   "musica": "Metamorfose Ambulante Raul Seixas",
-   "preco_em": "2/12"
+   "preco_em": "2/12",
+   "trilha": "ferramentas/video/trilhas/estrada.mp3",
+   "trilha_inicio": 3.8
   },
   {
    "id": "ozzy-blizzard",
@@ -63,8 +67,9 @@
    "url": "https://meli.la/1ft7Sjd",
    "foto": "https://m.media-amazon.com/images/I/810lsKm3uOL._SL1000_.jpg",
    "personagem": "src/img/personagens/lobo-uivo-telhado.webp",
-   "musica": "Crazy Train Ozzy Osbourne",
-   "preco_em": "2/12"
+   "preco_em": "2/12",
+   "trilha": "ferramentas/video/trilhas/galope.mp3",
+   "trilha_inicio": 0
   },
   {
    "id": "queen-opera",
@@ -76,8 +81,9 @@
    "url": "https://www.amazon.com.br/dp/B0052SNOIK?tag=awhuuu-20",
    "foto": "https://m.media-amazon.com/images/I/71tMvc0xDPL._SL1000_.jpg",
    "personagem": "src/img/personagens/vampira-loja-de-discos.webp",
-   "musica": "Bohemian Rhapsody Queen",
-   "preco_em": "2/12"
+   "preco_em": "2/12",
+   "trilha": "ferramentas/video/trilhas/punk.mp3",
+   "trilha_inicio": 2.8
   }
  ]
 }

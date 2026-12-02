@@ -89,14 +89,21 @@ def _filtra(x, b0, b1, b2, a1, a2):
 
 
 def amp(x, ganho=9.0):
-    """Distorção + caixa 4x12 aproximada."""
-    x = biquad_hp(x, 90)
-    x = pico(x, 800, 5, 0.8)
-    x = np.tanh(ganho * x) * 0.6
-    x = np.tanh(2.0 * x)
-    x = biquad_lp(x, 4200, 0.8)
-    x = biquad_lp(x, 5200, 0.6)
-    x = pico(x, 120, 3, 0.7)
+    """Pedal de overdrive (médios empurrados) + amplificador saturado + caixa 4x12."""
+    x = biquad_hp(x, 110)
+    # pedal: realça médios e corta graves antes de clipar (deixa a distorção definida)
+    x = pico(x, 900, 9, 0.7)
+    x = x * ganho * 3.0
+    x = np.where(x > 0, np.tanh(x), np.tanh(0.6 * x) / 0.6)  # clipagem assimétrica, mais "valvulada"
+    x = biquad_lp(x, 6500, 0.7)
+    # amplificador: segundo estágio de saturação
+    x = np.tanh(4.0 * x) * 0.7
+    x = biquad_hp(x, 80)
+    # caixa 4x12: graves cheios, presença, corte de chiado
+    x = pico(x, 110, 4, 0.7)
+    x = pico(x, 2500, 3, 1.0)
+    x = biquad_lp(x, 5000, 0.8)
+    x = biquad_lp(x, 6500, 0.6)
     return x
 
 
