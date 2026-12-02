@@ -16,7 +16,9 @@ O arquivo é src/_data/achadosDoLobo.json (ou uma lista solta de fichas). Cada f
       "loja": "na Amazon",
       "foto": "https://... ou caminho no repositório",
       "personagem": "src/img/personagens/vampira-loja-de-discos.webp",
-      "chamada": "LINK NA BIO"          # opcional
+      "chamada": "LINK NA BIO",         # opcional
+      "trilha": "ferramentas/video/trilhas/riff1.mp3",  # opcional: áudio próprio ou livre de direitos
+      "trilha_inicio": 0                # opcional: segundo da trilha onde começar
     }
 
 Grava <id>.mp4 e <id>-capa.jpg (quadro para capa do Reels/TikTok).
@@ -242,8 +244,10 @@ def render(ficha, saida):
     mp4 = os.path.join(saida, ficha['id'] + '.mp4')
     cmd = ['ffmpeg', '-y', '-loglevel', 'error',
            '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-           '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo',
-           '-shortest', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '24',
+           *(['-ss', str(ficha.get('trilha_inicio', 0)), '-i', os.path.join(RAIZ, ficha['trilha'])] if ficha.get('trilha')
+             else ['-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo']),
+           '-af', f'afade=t=in:d=0.3,afade=t=out:st={DUR - 1.2}:d=1.2', '-t', str(DUR),
+           '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '24',
            '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '64k', '-movflags', '+faststart', mp4]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     n = int(DUR * FPS)

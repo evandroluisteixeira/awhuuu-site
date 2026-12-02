@@ -9,6 +9,14 @@ Regra de foco: o que não está aqui não está sendo feito.
 - Vitrines de banda: feitas Nirvana, Kiss, Raul, Ozzy, Queen. Próxima: Beatles, até 14/12.
 - Rascunhos novos da semana: quarta, 2/12.
 
+## Vendas: achados do lobo (desde 2/12)
+- Um produto por dia ao meio-dia: Reels no IG, TikTok e Reels no FB; o mesmo vídeo vai para os Stories (IG e FB) às 12h05.
+- Fonte única: `src/_data/achadosDoLobo.json` (preço conferido, link de afiliado, foto, personagem). Ele gera os vídeos (`python3 ferramentas/video/produto.py src/_data/achadosDoLobo.json pasta/ [id ...]`, 10 s, sem IA) e o bloco "Achados do lobo" no alto de /links/ (aparece a partir da data do post).
+- Semana 1 agendada no Metricool (vídeos em img/posts/achados/, commit 57aecb9): 3/12 Nirvana Unplugged 451087353, 4/12 Kiss Destroyer 451088012, 5/12 jaqueta de couro (Shopee) 451088044, 6/12 Raul Krig-ha 451088078, 7/12 Ozzy Blizzard 451088109, 8/12 Queen Opera 451088139; stories 451088682/709/734/777/799/820.
+- Música: o Metricool só põe música do Instagram em conta Business ligada a página do Facebook (a @awhuuu.rock não está), e a música automática do TikTok só vale para fotos. Por isso a fábrica aceita "trilha" (mp3 próprio ou livre de direitos) gravada no vídeo. Faltam as trilhas.
+- Vitrola Raveo Spazio ficou de fora: Shopee R$ 1.549 contra R$ 1.139–1.180 no Magalu e na KaBuM. Volta com o link do Magalu Influencer.
+- 9/12 em diante: produtos das listas do Mercado Livre do Evandro.
+
 ## Datas a lembrar (os lembretes agendados foram apagados em 2/12; quem abrir o chat confere aqui)
 - 11/12 e 18/12: Último Bonde de sexta (carrossel dos shows do fim de semana, a partir de src/_data/agenda.json).
 - 17/12: "Raul, Exu e o rock de encruzilhada" volta a ser só para pagantes no Substack (o Evandro tem evento na agenda).
