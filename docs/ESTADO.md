@@ -17,7 +17,7 @@ Regra de foco: o que não está aqui não está sendo feito.
 
 ## Radar (ideias, sem prazo)
 - Magalu Marketplace: a conta é de vendedor, não de afiliado. Só vale com fornecedor ou dropshipping (CDs, discos, roupa, instrumentos). Estudar fornecedores, nota fiscal pelo MEI e margem antes de qualquer passo.
-- Shopee: muita oferta de CD e roupa de rock. Ver se o programa de afiliados tem integração (API ou feed) que dispense busca manual.
+- Shopee (painel affiliate.shopee.com.br, logado em 2/12): busca em Oferta > Oferta de produto; "Obter link" gera s.shopee.com.br/... A comissão base é 3%, mas alguns vendedores pagam extra ("comissão da marca", 12–18%): priorizar esses (ex.: jaqueta de couro legítimo R$ 649 a 13%, vitrola Raveo R$ 1.549 a 12%+3%). O canal Shopee Vídeo tem comissão própria: dá para postar lá os vídeos de produto. O painel tem "Abrir API" (links e busca por programa, sem Claude); a inscrição é do Evandro e a chave vai para um Secret do GitHub.
 - Mercado Livre: listas de afiliado criadas pelo Evandro. Eu sugiro o tema, ele monta a lista, o link vai na bio e nos posts.
 - Anúncio pago com produto de afiliado: conferir antes as regras de cada programa (Amazon, ML, Shopee). Produto próprio continua sem anúncio pago.
 - Parcerias (anunciantes, casas, bandas): a página existe, mas saiu da Agenda até ser repensada.
