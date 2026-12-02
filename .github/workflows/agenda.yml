@@ -40,7 +40,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if git diff --quiet src/_data/agenda.json; then echo "Sem shows novos."; exit 0; fi
-          N=$(git diff -U0 src/_data/agenda.json | grep -c '^+ *"banda"' || true)
+          N=$(python3 -c "import json,subprocess;a=json.loads(subprocess.check_output(['git','show','HEAD:src/_data/agenda.json']));b=json.load(open('src/_data/agenda.json'));print(len(b['shows'])-len(a['shows']))")
           git config user.name "agenda-awhuuu[bot]"
           git config user.email "agenda@awhuuu.com.br"
           git add src/_data/agenda.json
