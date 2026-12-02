@@ -17,10 +17,11 @@ Matérias continuam, mas em segundo lugar.
 - docs/GUIA-DE-REDACAO.md: voz, preços, regras de imagem e de links.
 - src/_data/vitrines.json: produtos das páginas de banda. src/_data/kits.json: kits de presente. src/_data/links.json: página de links da bio.
 - scripts/agenda_gemini.py e .github/workflows/agenda.yml: agenda semanal automática, sem Claude.
+- scripts/shopee_vitrine.py e .github/workflows/shopee.yml: vitrine Shopee semanal, sem Claude (buscas em src/_data/shopeeBuscas.json).
 - /home/claude/arte/arte.py (ferramentas/arte no repositório): gerador das artes dos posts.
 
 ## Contas e programas
-- Afiliado: Amazon (tag awhuuu-20), Mercado Livre (tag evandroteixeira81, com listas), Shopee (afiliado, falta login), Magalu (Influencer e Seller), Uma Penca (produtos próprios).
+- Afiliado: Amazon (tag awhuuu-20), Mercado Livre (tag evandroteixeira81, com listas), Shopee (afiliado; vitrine automática pela API em .github/workflows/shopee.yml), Magalu (Influencer e Seller), Uma Penca (produtos próprios).
 - Publicação: Metricool (marca 8390628) para tudo; Buffer só para o que já estava lá.
 - Site: Eleventy no GitHub (evandroluisteixeira/awhuuu-site), publicado pelo GitHub Pages.
 

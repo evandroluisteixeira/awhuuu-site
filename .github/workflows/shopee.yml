@@ -1,0 +1,48 @@
+# Vitrine Shopee semanal pela API de afiliados da Shopee, sem gastar créditos do Claude.
+# Precisa dos segredos SHOPEE_APP_ID e SHOPEE_SECRET em Settings > Secrets and variables > Actions.
+name: Vitrine Shopee
+
+on:
+  schedule:
+    - cron: "41 10 * * 1"   # segunda, por volta das 7h41 de Brasília (depois da agenda)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: shopee
+  cancel-in-progress: false
+
+jobs:
+  shopee:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Buscar produtos e gerar links
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+        run: python scripts/shopee_vitrine.py
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - name: Conferir se o site compila
+        run: npm ci && npx @11ty/eleventy --quiet
+      - name: Gravar e publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet src/_data/shopee.json; then echo "Vitrine sem mudança."; exit 0; fi
+          git config user.name "shopee-awhuuu[bot]"
+          git config user.email "shopee@awhuuu.com.br"
+          git add src/_data/shopee.json
+          git commit -m "Vitrine Shopee: atualização semanal pela API de afiliados"
+          git push
+          gh workflow run deploy.yml --ref main

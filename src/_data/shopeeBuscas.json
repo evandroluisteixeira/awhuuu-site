@@ -1,0 +1,14 @@
+{
+  "_leia": "Buscas da vitrine Shopee (scripts/shopee_vitrine.py, toda segunda pelo GitHub Actions). Cada seção junta as buscas e fica com os melhores itens: nota mínima, vendas mínimas e, entre esses, comissão mais alta. Camiseta de banda fica de fora (na Shopee é estampa não oficial; camiseta é a da Uma Penca). Para mudar a vitrine, edite as buscas aqui.",
+  "minimo_nota": 4.6,
+  "minimo_vendas": 30,
+  "itens_por_secao": 8,
+  "excluir": ["camiseta", "camisa", "blusa de banda", "moletom de banda", "réplica", "replica", "bootleg", "usado"],
+  "secoes": [
+    {"nome": "Couro e jaquetas", "buscas": ["jaqueta de couro masculina", "jaqueta de couro feminina", "colete de couro motoqueiro"]},
+    {"nome": "Coturnos e botas", "buscas": ["coturno masculino couro", "coturno feminino tratorado", "bota chelsea couro"]},
+    {"nome": "Spikes e acessórios", "buscas": ["cinto de tachas", "pulseira spike couro", "choker spike", "corrente de carteira"]},
+    {"nome": "Pra tocar", "buscas": ["palheta guitarra kit", "correia guitarra couro", "encordoamento guitarra 010", "pedal de distorção guitarra", "afinador clip guitarra"]},
+    {"nome": "Pra ouvir", "buscas": ["toca discos vinil", "agulha toca discos", "cd rock lacrado", "disco de vinil rock lacrado"]}
+  ]
+}

@@ -34,6 +34,28 @@ descricao: Discos, livros, instrumentos e roupas que aparecem nos textos do Awhu
     </section>
     {% endif %}
 
+
+    {% if shopee and shopee.secoes and shopee.secoes.length %}
+    <section class="loja-shopee" aria-labelledby="shopee-titulo" style="margin:0 0 48px">
+      <h2 id="shopee-titulo" class="sub-pag">Achados da Shopee</h2>
+      <p>Couro, coturno, spikes, o que se usa pra tocar e pra ouvir. O lobo escolhe toda segunda, só com nota alta e muitas vendas. Preços de {{ shopee.atualizado }}; confira na loja antes de comprar.</p>
+      {% for sec in shopee.secoes %}
+      <h3 class="loja-cat" style="margin-top:28px">{{ sec.nome }}</h3>
+      <ul class="loja-grade">
+        {% for p in sec.itens %}
+        <li class="loja-item">
+          {% if p.imagem %}<img src="{{ p.imagem }}" alt="" width="300" height="300" loading="lazy" referrerpolicy="no-referrer">{% endif %}
+          <h3>{{ p.nome }}</h3>
+          <p class="loja-preco">{{ p.preco }}</p>
+          <p>Nota {{ p.nota }} · {{ p.vendas }} vendidos</p>
+          <div class="loja-lojas"><a class="loja-botao" href="{{ p.url }}" target="_blank" rel="sponsored noopener">Ver na Shopee</a></div>
+        </li>
+        {% endfor %}
+      </ul>
+      {% endfor %}
+      <p class="loja-origem">Links de afiliado: comprando por eles, o Awhuuu! ganha uma comissão e você não paga nada a mais.</p>
+    </section>
+    {% endif %}
     {% if itens.length %}
     <div class="loja-filtro" role="group" aria-label="Filtrar por tipo">
       <button type="button" aria-pressed="true" data-cat="">Tudo <span>{{ itens.length }}</span></button>
