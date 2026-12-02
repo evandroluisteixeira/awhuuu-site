@@ -64,7 +64,7 @@ export default function (eleventyConfig) {
       .filter((a) => MOSTRAR_FUTURO || new Date(a.data).getTime() <= limite)
       .sort((x, y) => (x.data < y.data ? 1 : -1))
       .slice(0, max)
-      .map((a) => ({ ...a, img: a.foto.startsWith("http") ? a.foto : a.foto.replace(/^src/, "") }));
+      .map((a) => ({ ...a, img: a.foto.startsWith("http") ? a.foto.replace("._SL1000_.", "._SL300_.") : a.foto.replace(/^src/, "") }));
   });
 
   // shows de hoje em diante (horário de Brasília), destaques primeiro

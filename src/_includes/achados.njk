@@ -1,0 +1,15 @@
+{#- Achados do lobo: lista dos produtos do dia (src/_data/achadosDoLobo.json). Usado em /links/, na home e na loja. Variável opcional: achadosMax. -#}
+{% set achs = achadosDoLobo | achadosNoAr(achadosMax or 6) %}
+{% if achs.length %}
+<div class="achados-bio">
+  <p class="rotulo">Achados do lobo</p>
+  {% for a in achs %}
+  <a class="achado-bio" href="{{ a.url }}" target="_blank" rel="noopener sponsored">
+    <img src="{{ a.img }}" alt="" width="80" height="80" loading="{% if loop.first %}eager{% else %}lazy{% endif %}">
+    <span class="achado-txt"><strong>{{ a.nome }}</strong><small>{{ a.detalhe }}</small></span>
+    <span class="achado-preco">{{ a.preco }}<small>{{ a.loja }}</small></span>
+  </a>
+  {% endfor %}
+  <p class="achado-nota">Preços conferidos na data do post; podem mudar na loja. Comprando por aqui, o Awhuuu! ganha uma comissão e você não paga nada a mais.</p>
+</div>
+{% endif %}

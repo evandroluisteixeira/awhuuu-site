@@ -8,20 +8,7 @@ descricao: "Todos os caminhos do Awhuuu!: matérias novas, agenda de shows, casa
   <div class="faixa estreita">
     <img class="links-lobo" src="/img/awhuuu-palavra.webp" alt="Awhuuu!" width="900" height="560">
     {% if links.texto %}<p class="linha-fina">{{ links.texto }}</p>{% endif %}
-    {% set achs = achadosDoLobo | achadosNoAr %}
-    {% if achs.length %}
-    <div class="achados-bio">
-      <p class="rotulo">Achados do lobo</p>
-      {% for a in achs %}
-      <a class="achado-bio" href="{{ a.url }}" target="_blank" rel="noopener sponsored">
-        <img src="{{ a.img }}" alt="" width="80" height="80" loading="{% if loop.first %}eager{% else %}lazy{% endif %}">
-        <span class="achado-txt"><strong>{{ a.nome }}</strong><small>{{ a.detalhe }}</small></span>
-        <span class="achado-preco">{{ a.preco }}<small>{{ a.loja }}</small></span>
-      </a>
-      {% endfor %}
-      <p class="achado-nota">Preços conferidos na data do post; podem mudar na loja. Comprando por aqui, o Awhuuu! ganha uma comissão e você não paga nada a mais.</p>
-    </div>
-    {% endif %}
+    {% include "achados.njk" %}
     <ul class="lista-links">
       {% for m in collections.materias | limite(links.mostrar_ultimas or 0) %}
       <li><a class="botao" href="{{ m.url }}"><small>Nova no site</small>{{ m.data.title }}</a></li>

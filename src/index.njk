@@ -33,6 +33,16 @@ layout: base.njk
   </div>
 </section>
 
+{%- set achsHome = achadosDoLobo | achadosNoAr(3) -%}
+{% if achsHome.length %}
+<section class="secao achados-home" id="achados">
+  <div class="faixa estreita">
+    {% set achadosMax = 3 %}{% include "achados.njk" %}
+    <p style="text-align:center;margin-top:18px"><a class="botao contorno" href="/links/">Todos os achados da semana</a></p>
+  </div>
+</section>
+{% endif %}
+
 {%- set lojaHome = [] -%}
 {%- for p in loja.proprios.itens -%}{%- if p.ativo and lojaHome.length < 4 -%}{%- set lojaHome = (lojaHome.push(p), lojaHome) -%}{%- endif -%}{%- endfor -%}
 {% if loja.proprios.ativo and loja.proprios.na_home !== false and lojaHome.length %}
