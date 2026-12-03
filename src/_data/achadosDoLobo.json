@@ -13,7 +13,8 @@
    "personagem": "src/img/personagens/lobo-vinil-lua.webp",
    "preco_em": "2/12",
    "trilha": "ferramentas/video/trilhas/lama.mp3",
-   "trilha_inicio": 0
+   "trilha_inicio": 0,
+   "chamada": "COMENTA LOBO"
   },
   {
    "id": "kiss-destroyer",
@@ -27,7 +28,8 @@
    "personagem": "src/img/personagens/matilha-sofa.webp",
    "preco_em": "2/12",
    "trilha": "ferramentas/video/trilhas/estrada.mp3",
-   "trilha_inicio": 0
+   "trilha_inicio": 0,
+   "chamada": "COMENTA LOBO"
   },
   {
    "id": "jaqueta-couro",
@@ -41,7 +43,8 @@
    "personagem": "src/img/personagens/criatura-costurando.webp",
    "preco_em": "2/12",
    "trilha": "ferramentas/video/trilhas/punk.mp3",
-   "trilha_inicio": 0
+   "trilha_inicio": 0,
+   "chamada": "COMENTA LOBO"
   },
   {
    "id": "raul-krig-ha",
@@ -55,7 +58,8 @@
    "personagem": "src/img/personagens/lobo-guitarra-quarto.webp",
    "preco_em": "2/12",
    "trilha": "ferramentas/video/trilhas/estrada.mp3",
-   "trilha_inicio": 3.8
+   "trilha_inicio": 3.8,
+   "chamada": "COMENTA LOBO"
   },
   {
    "id": "ozzy-blizzard",
@@ -69,7 +73,8 @@
    "personagem": "src/img/personagens/lobo-uivo-telhado.webp",
    "preco_em": "2/12",
    "trilha": "ferramentas/video/trilhas/galope.mp3",
-   "trilha_inicio": 0
+   "trilha_inicio": 0,
+   "chamada": "COMENTA LOBO"
   },
   {
    "id": "queen-opera",
@@ -83,7 +88,8 @@
    "personagem": "src/img/personagens/vampira-loja-de-discos.webp",
    "preco_em": "2/12",
    "trilha": "ferramentas/video/trilhas/punk.mp3",
-   "trilha_inicio": 2.8
+   "trilha_inicio": 2.8,
+   "chamada": "COMENTA LOBO"
   },
   {
    "id": "led-zeppelin-iv",
