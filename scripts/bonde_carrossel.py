@@ -1,0 +1,115 @@
+"""Gera o carrossel do Último Bonde a partir de src/_data/agenda.json.
+
+Uso: python3 scripts/bonde_carrossel.py REPO INICIO FIM SAIDA [TITULO DA LISTA]
+Precisa de playwright com chromium. Ex.: python3 scripts/bonde_carrossel.py . 2026-12-11 2026-12-13 img/posts/dezembro/bonde-1112
+"""
+import json, sys, base64, pathlib, datetime, html
+from playwright.sync_api import sync_playwright
+
+repo, ini, fim, saida = sys.argv[1:5]
+titulo_lista = sys.argv[5] if len(sys.argv) > 5 else None
+repo = pathlib.Path(repo)
+out = repo / saida
+out.mkdir(parents=True, exist_ok=True)
+F = pathlib.Path('/tmp/fonts')
+F.mkdir(exist_ok=True)
+import urllib.request
+for f in ['anton/Anton-Regular.ttf', 'sairastencilone/SairaStencilOne-Regular.ttf', 'spacemono/SpaceMono-Regular.ttf', 'spacemono/SpaceMono-Bold.ttf']:
+    if not (F/f.split('/')[1]).exists():
+        urllib.request.urlretrieve('https://raw.githubusercontent.com/google/fonts/main/ofl/' + f, F/f.split('/')[1])
+
+def b64(p, mime):
+    return f"data:{mime};base64," + base64.b64encode(pathlib.Path(p).read_bytes()).decode()
+
+fontes = f"""
+@font-face{{font-family:Anton;src:url({b64(F/'Anton-Regular.ttf','font/ttf')})}}
+@font-face{{font-family:Stencil;src:url({b64(F/'SairaStencilOne-Regular.ttf','font/ttf')})}}
+@font-face{{font-family:Mono;src:url({b64(F/'SpaceMono-Regular.ttf','font/ttf')})}}
+@font-face{{font-family:Mono;font-weight:700;src:url({b64(F/'SpaceMono-Bold.ttf','font/ttf')})}}
+"""
+emblema = b64(repo/'src/img/awhuuu-emblema.webp', 'image/webp')
+palavra = b64(repo/'src/img/awhuuu-palavra.webp', 'image/webp')
+arte = b64(repo/'src/img/capas/ultimo-bonde.webp', 'image/webp')
+
+CREME, VERM, TAN = '#f1dcae', '#d8262b', '#c99a5b'
+ruido = "data:image/svg+xml;utf8," + "<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .09 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>"
+
+base_css = f"""{fontes}
+*{{margin:0;padding:0;box-sizing:border-box}}
+body{{width:1080px;height:1350px;background:#151312;color:{CREME};position:relative;overflow:hidden}}
+.ruido{{position:absolute;inset:0;background:url("{ruido}");pointer-events:none;z-index:5}}
+.topo{{position:absolute;top:78px;left:72px;font-family:Stencil;font-size:34px;color:{TAN};letter-spacing:1px;z-index:6}}
+.emb{{position:absolute;top:70px;right:70px;width:92px;height:92px;border-radius:50%;z-index:6}}
+.rodape{{position:absolute;left:72px;right:72px;bottom:70px;border-top:1px solid #3a3330;padding-top:28px;font-family:Mono;font-size:24px;color:#8f8478;display:flex;justify-content:space-between;align-items:center;z-index:6}}
+.rodape img{{height:92px}}
+"""
+
+DIAS = ['SEG', 'TER', 'QUA', 'QUI', 'SEX', 'SÁB', 'DOM']
+ag = json.load(open(repo/'src/_data/agenda.json'))
+shows = sorted([s for s in ag['shows'] if ini <= s.get('data', '') <= fim and not s.get('publicidade')],
+               key=lambda s: (s['data'], s.get('hora', '')))
+
+def dia(d):
+    dt = datetime.date.fromisoformat(d)
+    return f"{DIAS[dt.weekday()]} {dt.day}"
+
+cidades = []
+for s in shows:
+    c = s['cidade']
+    if c not in cidades:
+        cidades.append(c)
+
+def lista_cidades(cs):
+    if len(cs) <= 1: return ''.join(cs)
+    return ', '.join(cs[:-1]) + ' e ' + cs[-1]
+
+d0 = datetime.date.fromisoformat(ini); d1 = datetime.date.fromisoformat(fim)
+periodo = f"{d0.day} A {d1.day}/{d1.month:02d}"
+total = 3
+
+def pagina(corpo, n, extra_css=''):
+    return f"<html><head><meta charset='utf-8'><style>{base_css}{extra_css}</style></head><body><div class='ruido'></div><div class='topo'>ÚLTIMO BONDE</div><img class='emb' src='{emblema}'>{corpo}<div class='rodape'><span>@awhuuu.rock</span><span>{n}/{total}</span><img src='{palavra}'></div></body></html>"
+
+capa = f"""<html><head><meta charset='utf-8'><style>{base_css}
+.arte{{position:absolute;inset:0;background:url({arte}) center/cover}}
+.esc{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 25%,rgba(0,0,0,0) 50%,rgba(10,6,5,.9) 78%,#0b0807 100%)}}
+.t{{position:absolute;left:72px;right:72px;bottom:150px;z-index:6}}
+.t h1{{font-family:Anton;font-size:150px;line-height:1;color:{CREME};letter-spacing:1px}}
+.t h1 span{{color:{VERM}}}
+.t p{{font-family:Mono;font-size:28px;letter-spacing:3px;color:{CREME};margin-top:28px}}
+</style></head><body><div class='arte'></div><div class='esc'></div><div class='ruido'></div><div class='topo' style='color:{CREME}'>ÚLTIMO BONDE</div><img class='emb' src='{emblema}'>
+<div class='t'><h1>ROCK AO VIVO<br><span>{periodo}</span></h1><p>A AGENDA DO AWHUUU! · ARRASTA →</p></div></body></html>"""
+
+linhas = ''
+for s in shows:
+    nome = html.escape(s['banda'])
+    sub = []
+    hora = s.get('hora', '').replace(':00', 'h').replace(':', 'h')
+    sub.append(f"{html.escape(s['local'])}, {html.escape(s['cidade'])} ({s['estado']})")
+    if hora: sub.append(hora)
+    linhas += f"<div class='l'><div class='d'>{dia(s['data'])}</div><div><div class='n'>{nome}</div><div class='s'>{' · '.join(sub)}</div></div></div>"
+
+lista = pagina(f"""<div class='cab'><div class='k'>ESTE FIM DE SEMANA</div><h2>{html.escape(titulo_lista or lista_cidades(cidades)).upper()}</h2></div><div class='ls'>{linhas}</div>""", 2,
+f""".cab{{position:absolute;top:210px;left:72px;right:72px}}
+.k{{font-family:Stencil;font-size:40px;color:{VERM}}}
+.cab h2{{font-family:Anton;font-size:76px;line-height:1.05;margin-top:10px}}
+.ls{{position:absolute;top:470px;left:72px;right:72px}}
+.l{{display:grid;grid-template-columns:200px 1fr;border-top:1px solid #3a3330;padding:26px 0 24px}}
+.d{{font-family:Stencil;font-size:34px;color:{VERM};padding-top:6px}}
+.n{{font-family:Anton;font-size:50px;line-height:1.08}}
+.s{{font-family:Mono;font-size:24px;color:{TAN};margin-top:8px;line-height:1.35}}""")
+
+cta = pagina(f"""<div class='lua'></div><div class='c'><h2>TEM SHOW DE ROCK NA SUA CIDADE?</h2><p>Manda pra gente. Agenda completa, com ingresso e filtro por cidade: link na bio.</p></div>""", 3,
+f""".lua{{position:absolute;top:160px;left:290px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#d9b47c 0 9%,transparent 10%),radial-gradient(circle at 62% 45%,#d8af78 0 10%,transparent 11%),radial-gradient(circle at 42% 70%,#dcb882 0 7%,transparent 8%),#ecd3a2;filter:blur(1px)}}
+.c{{position:absolute;top:780px;left:72px;right:72px;text-align:center}}
+.c h2{{font-family:Anton;font-size:92px;line-height:1.05}}
+.c p{{font-family:Mono;font-size:30px;color:{TAN};margin-top:22px;line-height:1.45}}""")
+
+with sync_playwright() as p:
+    b = p.chromium.launch()
+    pg = b.new_page(viewport={'width': 1080, 'height': 1350})
+    for i, h in enumerate([capa, lista, cta], 1):
+        pg.set_content(h); pg.wait_for_timeout(400)
+        pg.screenshot(path=str(out/f"{i:02d}.jpg"), type='jpeg', quality=90)
+    b.close()
+print(len(shows), 'shows ->', out)

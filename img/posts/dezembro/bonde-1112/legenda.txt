@@ -1,0 +1,18 @@
+Último Bonde, sexta 11/12, 12h (Instagram e Facebook; Story no dia)
+
+Legenda:
+O bonde passa uma vez só. Rock ao vivo neste fim de semana, de 11 a 13/12:
+
+SEX 11 · Palhaço do Rock, no Tork N Roll, em Curitiba, 20h
+SÁB 12 · Buzzfest com Antropia, Kombs e Nyoze, no Estúdio Musitec, Rio de Janeiro, 17h
+DOM 13 · Rock For You Festival: Edição de Natal, tributos no Império da Leopoldina, Duque de Caxias, 15h
+DOM 13 · Rammstein Cover Brasil: Zeit Tour, no Redstar Studio, São Paulo, 15h30
+
+Ingressos e a agenda completa, com filtro por cidade: link na bio.
+Tem show de rock na sua cidade? Manda pra gente.
+
+#rockaovivo #agendarock #showderock #curitiba #riodejaneiro #saopaulo #awhuuu
+
+Nota: refazer na rodada de segunda (7/12), depois da busca semanal da agenda, com
+python3 scripts/bonde_carrossel.py . 2026-12-11 2026-12-13 img/posts/dezembro/bonde-1112 "TÍTULO DA LISTA"
+Em 2/12 não havia show em SC na agenda para esse fim de semana.

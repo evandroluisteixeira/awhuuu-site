@@ -2322,5 +2322,264 @@
         ]
       }
     ]
+  },
+  "led-zeppelin": {
+    "titulo": "Leve o Led Zeppelin pra casa",
+    "chamada": "Os nove discos de estúdio em CD e em vinil, os ao vivo, uma coletânea e três livros. Para cada disco, o lobo comparou Amazon e Mercado Livre e deixou o preço mais baixo com vendedor confiável.",
+    "precos_em": "02/12/2026",
+    "secoes": [
+      {
+        "nome": "Discos de estúdio",
+        "itens": [
+          {
+            "nome": "Led Zeppelin (1969)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_696392-MLA100085064597_122025-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 34",
+                "url": "https://meli.la/1EQxDxd"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 355",
+                "url": "https://www.amazon.com.br/dp/B00IXHBMLS?tag=awhuuu-20"
+              }
+            ],
+            "nota": "A estreia, com Good Times Bad Times e Dazed and Confused."
+          },
+          {
+            "nome": "Led Zeppelin II (1969)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_693674-MLA99992472127_112025-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 50",
+                "url": "https://meli.la/31xhr5b"
+              },
+              {
+                "rotulo": "Vinil 180 g importado",
+                "preco": "R$ 224",
+                "url": "https://meli.la/1WJPgxY"
+              }
+            ],
+            "nota": "O disco de Whole Lotta Love."
+          },
+          {
+            "nome": "Led Zeppelin III (1970)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_628190-MLA99842226519_112025-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 39",
+                "url": "https://meli.la/2zMVvjm"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 251",
+                "url": "https://meli.la/1qS4ZEa"
+              }
+            ],
+            "nota": "Immigrant Song de um lado, violões do outro."
+          },
+          {
+            "nome": "Led Zeppelin IV (1971)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_667936-MLA99601479946_122025-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 44",
+                "url": "https://meli.la/2XypXot"
+              },
+              {
+                "rotulo": "Vinil 180 g",
+                "preco": "R$ 204",
+                "url": "https://meli.la/2gtC4da"
+              }
+            ],
+            "nota": "O disco sem nome na capa, com Black Dog e Stairway to Heaven."
+          },
+          {
+            "nome": "Houses of the Holy (1973)",
+            "imagem": "https://m.media-amazon.com/images/P/B000002J0B.01._SCLZZZZZZZ_SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 30",
+                "url": "https://www.amazon.com.br/dp/B000002J0B?tag=awhuuu-20"
+              },
+              {
+                "rotulo": "Vinil",
+                "preco": "R$ 349",
+                "url": "https://meli.la/1zC8a5n"
+              }
+            ],
+            "nota": "O primeiro disco com título, e a faixa-título ficou de fora dele: saiu dois anos depois, em Physical Graffiti."
+          },
+          {
+            "nome": "Physical Graffiti (1975)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_950462-MLB72985350705_112023-O-cd-duplo-led-zeppelin--physical-graffiti--original-lacrado.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 74",
+                "url": "https://meli.la/2uiqrwa"
+              },
+              {
+                "rotulo": "Vinil duplo",
+                "preco": "R$ 457",
+                "url": "https://www.amazon.com.br/dp/B00RUT3AQ0?tag=awhuuu-20"
+              }
+            ],
+            "nota": "O álbum duplo de Kashmir."
+          },
+          {
+            "nome": "Presence (1976)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_904892-MLB100489433682_122025-O-cd-led-zeppelin--presence-lacrado.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 120",
+                "url": "https://meli.la/1rycgXh"
+              },
+              {
+                "rotulo": "Vinil importado",
+                "preco": "R$ 226",
+                "url": "https://meli.la/1FD5in4"
+              }
+            ],
+            "nota": "Abre com os dez minutos de Achilles Last Stand."
+          },
+          {
+            "nome": "In Through the Out Door (1979)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_982804-MLB80947873349_112024-O-cd-led-zeppelin--in-through-the-out-door-lacrado.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 120",
+                "url": "https://meli.la/1uenrw3"
+              },
+              {
+                "rotulo": "Vinil 180 g importado",
+                "preco": "R$ 243",
+                "url": "https://meli.la/2cnUxBt"
+              }
+            ],
+            "nota": "O último disco de estúdio lançado com John Bonham vivo, com All My Love."
+          },
+          {
+            "nome": "Coda (1982)",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_677777-MLB70039746460_062023-O-cd-led-zeppelin--coda--lacrado.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 34",
+                "url": "https://meli.la/1qYc44s"
+              },
+              {
+                "rotulo": "Vinil argentino, com livreto",
+                "preco": "R$ 270",
+                "url": "https://meli.la/13TmvXP"
+              }
+            ],
+            "nota": "Sobras de estúdio reunidas depois da morte de Bonham e do fim da banda."
+          }
+        ]
+      },
+      {
+        "nome": "Ao vivo e coletâneas",
+        "itens": [
+          {
+            "nome": "The Song Remains the Same",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_872131-MLA99465980726_112025-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 149",
+                "url": "https://meli.la/1jBnxKf"
+              }
+            ],
+            "nota": "A trilha do filme de 1976, gravada no Madison Square Garden em julho de 1973."
+          },
+          {
+            "nome": "How the West Was Won",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_656635-MLA99376299058_112025-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD triplo",
+                "preco": "R$ 175",
+                "url": "https://meli.la/2CqdqnZ"
+              }
+            ],
+            "nota": "Dois shows de junho de 1972 na Califórnia, lançados só em 2003."
+          },
+          {
+            "nome": "Celebration Day",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_879354-MLA100021210353_122025-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "2 CDs + DVD",
+                "preco": "R$ 180",
+                "url": "https://meli.la/2AWTCa7"
+              }
+            ],
+            "nota": "O show de 10 de dezembro de 2007 na O2 Arena, em Londres, com Jason Bonham na bateria."
+          },
+          {
+            "nome": "Mothership",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_787535-MLA99477044866_112025-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo importado",
+                "preco": "R$ 188",
+                "url": "https://meli.la/2Hsjk8F"
+              }
+            ],
+            "nota": "A coletânea dupla de 2007, com 24 faixas."
+          }
+        ]
+      },
+      {
+        "nome": "Pra ler",
+        "itens": [
+          {
+            "nome": "Led Zeppelin: a biografia, de Bob Spitz",
+            "imagem": "https://m.media-amazon.com/images/P/6555375914.01._SCLZZZZZZZ_SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Capa dura",
+                "preco": "R$ 170",
+                "url": "https://www.amazon.com.br/dp/6555375914?tag=awhuuu-20"
+              }
+            ],
+            "nota": "Edição brasileira da Belas Letras."
+          },
+          {
+            "nome": "Bonzo: John Bonham e a ascensão do Led Zeppelin, de C.M. Kushins",
+            "imagem": "https://m.media-amazon.com/images/P/6555372737.01._SCLZZZZZZZ_SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Livro",
+                "preco": "R$ 110",
+                "url": "https://www.amazon.com.br/dp/6555372737?tag=awhuuu-20"
+              }
+            ],
+            "nota": "A biografia do baterista, pela Belas Letras."
+          },
+          {
+            "nome": "Led Zeppelin IV, de Erik Davis",
+            "imagem": "https://m.media-amazon.com/images/P/8560965920.01._SCLZZZZZZZ_SL500_.jpg",
+            "ofertas": [
+              {
+                "rotulo": "Livro",
+                "preco": "R$ 75",
+                "url": "https://meli.la/2f6bc1h"
+              }
+            ],
+            "nota": "Um livro inteiro sobre um disco, da coleção O Livro do Disco."
+          }
+        ]
+      }
+    ]
   }
 }
