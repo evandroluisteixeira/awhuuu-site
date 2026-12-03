@@ -95,17 +95,17 @@ lugares:
     lng: -48.6366
     aproximado: true
 achados:
-  - nome: "CD: Love Gun, o disco que o Kiss lançou no mesmo mês do gibi (1977) — Mercado Livre"
-    url: "https://meli.la/1RkBQzg"
+  - nome: "CD: Love Gun, o disco que o Kiss lançou no mesmo mês do gibi (1977)"
+    url: "p:kiss-love-gun"
     imagem: "https://http2.mlstatic.com/D_NQ_NP_666573-CBT121621712691_112026-O.webp"
-  - nome: "Livro: Kiss, por trás da máscara, a biografia oficial, de David Leaf e Ken Sharp — Amazon"
-    url: "https://www.amazon.com.br/dp/6555371390?tag=awhuuu-20"
+  - nome: "Livro: Kiss, por trás da máscara, a biografia oficial, de David Leaf e Ken Sharp"
+    url: "p:kiss-kiss-por-tras-da-mascara"
     imagem: "https://m.media-amazon.com/images/I/61YUQUFYlFL._SL500_.jpg"
-  - nome: "Roupa: camiseta do Kiss — Mercado Livre"
-    url: "https://meli.la/1PNUQMA"
+  - nome: "Roupa: camiseta do Kiss"
+    url: "p:kiss-camiseta-do-kiss"
     imagem: "https://http2.mlstatic.com/D_Q_NP_2X_764264-MLB109733049568_042026-E--camiseta-banda-rock-estampada-kiss-banda-musica-classica.webp"
-  - nome: "Maquiagem: tinta facial cremosa, cinco cores, para pintar a cara do Demônio — Mercado Livre"
-    url: "https://meli.la/2npw9Zk"
+  - nome: "Maquiagem: tinta facial cremosa, cinco cores, para pintar a cara do Demônio"
+    url: "p:kiss-tinta-para-pintura-facial"
     imagem: "https://http2.mlstatic.com/D_Q_NP_2X_752435-MLB120361217685_102026-E.webp"
 youtube_playlist: PLAOIsItQG98M
 ---
@@ -151,7 +151,7 @@ No mesmo mês, o Kiss lançou o disco Love Gun. O LP vinha com uma pistola de pa
 
 {% spotify "https://open.spotify.com/track/4IFpZjXhFQ3HRJNF4OQdhX", "\"Love Gun\", ao vivo em 1988: a faixa-título do disco que saiu no mês do gibi" %}
 
-{% produto "CD: Love Gun (1977)", "https://meli.la/1RkBQzg", "https://http2.mlstatic.com/D_NQ_NP_666573-CBT121621712691_112026-O.webp", "O disco que saiu no mesmo mês do gibi, o último com os quatro originais em todas as faixas. R$ 54 no Mercado Livre, novo, importado pela STMEDIA GROUP." %}
+{% produto "CD: Love Gun (1977)", "p:kiss-love-gun", "https://http2.mlstatic.com/D_NQ_NP_666573-CBT121621712691_112026-O.webp", "O disco que saiu no mesmo mês do gibi, o último com os quatro originais em todas as faixas. R$ 54 no Mercado Livre, novo, importado pela STMEDIA GROUP." %}
 
 ## O boato da Sports Illustrated
 
@@ -165,7 +165,7 @@ Em 1978 saiu o segundo gibi do Kiss na Marvel, sem sangue e com muito menos alar
 
 O exemplar de 1977 virou item de colecionador, mas não tão caro quanto a fama sugere: com tiragem de quase 1 milhão, não falta revista no mercado. Em junho de 2026, um exemplar em estado quase perfeito, avaliado com nota 9,4 pela certificadora CGC, foi vendido pela Heritage por US$ 585,60.
 
-{% produto "Livro: Kiss, por trás da máscara", "https://www.amazon.com.br/dp/6555371390?tag=awhuuu-20", "https://m.media-amazon.com/images/I/61YUQUFYlFL._SL500_.jpg", "A biografia oficial, de David Leaf e Ken Sharp, para quem quer a história da banda inteira, da maquiagem ao Maracanã. R$ 140 na Amazon." %}
+{% produto "Livro: Kiss, por trás da máscara", "p:kiss-kiss-por-tras-da-mascara", "https://m.media-amazon.com/images/I/61YUQUFYlFL._SL500_.jpg", "A biografia oficial, de David Leaf e Ken Sharp, para quem quer a história da banda inteira, da maquiagem ao Maracanã. R$ 140 na Amazon." %}
 
 {% box "O sangue do Kiss, de Nova York ao Maracanã" %}
 - **21/2/1977:** sangue dos quatro tirado no Nassau Coliseum, segundo o documento autenticado.

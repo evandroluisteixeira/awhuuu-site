@@ -27,14 +27,14 @@ faixas:
   - { musica: "Merry Christmas (I Don't Want to Fight Tonight)", artista: "Ramones", ano: 1987 }
 pergunta: "Qual música de Natal você aguenta ouvir o ano inteiro?"
 achados:
-  - nome: "CD: A Christmas Gift for You from Phil Spector (tem Darlene Love) — Mercado Livre"
-    url: "https://meli.la/2AYUWhN"
+  - nome: "CD: A Christmas Gift for You from Phil Spector (tem Darlene Love)"
+    url: "p:natal-phil-spector"
     imagem: "https://http2.mlstatic.com/D_NQ_NP_698134-CBT121531996285_112026-O.webp"
-  - nome: "CD: If I Should Fall from Grace with God, dos Pogues (tem Fairytale of New York) — Amazon"
-    url: "https://www.amazon.com.br/dp/B000683TSG?tag=awhuuu-20"
+  - nome: "CD: If I Should Fall from Grace with God, dos Pogues (tem Fairytale of New York)"
+    url: "p:pogues-if-i-should-fall-from-grace-with-god"
     imagem: "https://m.media-amazon.com/images/I/41gTUHDzYYL._SL500_.jpg"
-  - nome: "CD: Brain Drain, dos Ramones (tem Merry Christmas) — Mercado Livre"
-    url: "https://meli.la/2xhsaT3"
+  - nome: "CD: Brain Drain, dos Ramones (tem Merry Christmas)"
+    url: "p:ramones-brain-drain"
     imagem: "https://http2.mlstatic.com/D_NQ_NP_978827-MLA99475875566_112025-O.webp"
 fontes:
   - nome: "Superlua de dezembro será a maior de 2026 — Diário do Grande ABC"
@@ -120,7 +120,7 @@ Esta é a segunda Fita Gasta da Sexta de Lua Cheia: onze faixas de Natal que nã
 
 {% video "j9jbdgZidu8", "The Pogues e Kirsty MacColl, \"Fairytale of New York\", o clipe oficial.", "canal oficial dos Pogues" %}
 
-{% produto "CD: If I Should Fall from Grace with God, dos Pogues", "https://www.amazon.com.br/dp/B000683TSG?tag=awhuuu-20", "https://m.media-amazon.com/images/I/41gTUHDzYYL._SL500_.jpg", "O disco de 1988 que tem \"Fairytale of New York\". R$ 105 na Amazon; a página marca só uma unidade em estoque." %}
+{% produto "CD: If I Should Fall from Grace with God, dos Pogues", "p:pogues-if-i-should-fall-from-grace-with-god", "https://m.media-amazon.com/images/I/41gTUHDzYYL._SL500_.jpg", "O disco de 1988 que tem \"Fairytale of New York\". R$ 105 na Amazon; a página marca só uma unidade em estoque." %}
 
 **11. Ramones, "Merry Christmas (I Don't Want to Fight Tonight)" (1987).** Joey Ramone pede trégua à namorada: no Natal, nada de briga. Saiu primeiro em novembro de 1987, no lado B do single "I Wanna Live", e só em 1989 fechou o disco Brain Drain, o último com Dee Dee Ramone no baixo. Dois minutos de punk e uma pontinha de tristeza no fim do ano.
 
@@ -128,6 +128,6 @@ Esta é a segunda Fita Gasta da Sexta de Lua Cheia: onze faixas de Natal que nã
 
 Toda Fita Gasta passa por essa pergunta antes de fechar. Esta tem quatro mulheres na frente do microfone (Darlene Love, Patty Donahue, Chrissie Hynde e Kirsty MacColl), três artistas negros que ajudaram a inventar o som de que todo o resto depende (Darlene, Clarence Carter e Jimi Hendrix) e um Natal brasileiro que bate de frente com o Papai Noel. Faltou alguém? Conta nos comentários que entra na fita do ano que vem.
 
-{% produto "CD: A Christmas Gift for You from Phil Spector", "https://meli.la/2AYUWhN", "https://http2.mlstatic.com/D_NQ_NP_698134-CBT121531996285_112026-O.webp", "O disco de Natal de 1963 com Darlene Love, as Ronettes e a turma de Phil Spector. R$ 78 no Mercado Livre, novo e importado, vendido pela STMEDIA GROUP." %}
+{% produto "CD: A Christmas Gift for You from Phil Spector", "p:natal-phil-spector", "https://http2.mlstatic.com/D_NQ_NP_698134-CBT121531996285_112026-O.webp", "O disco de Natal de 1963 com Darlene Love, as Ronettes e a turma de Phil Spector. R$ 78 no Mercado Livre, novo e importado, vendido pela STMEDIA GROUP." %}
 
 Bota para tocar com a janela aberta. A lua ainda está grande.

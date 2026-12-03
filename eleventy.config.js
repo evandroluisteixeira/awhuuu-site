@@ -1,10 +1,22 @@
 // Configuração do site Awhuuu! (Eleventy 3)
 import markdownIt from "markdown-it";
+import cadastroProdutos from "./src/_data/produtos.js";
 const mdBox = markdownIt({ html: true, typographer: true });
 // Matérias com data futura só aparecem no dia: o site é reconstruído todo dia
 // (veja .github/workflows/deploy.yml). Para ver tudo localmente: MOSTRAR_FUTURO=1 npm run dev
 
 const MOSTRAR_FUTURO = process.env.MOSTRAR_FUTURO === "1";
+
+// Produto pelo endereço fixo: nas matérias o link é "p:<id>" e a loja vem do cadastro (src/_data/produtos.js).
+// Devolve a oferta principal, a foto e todas as ofertas; o resto do item fica como está.
+const PRODUTOS = cadastroProdutos().porId;
+function comProduto(a) {
+  if (!a || !String(a.url || "").startsWith("p:")) return a;
+  const id = a.url.slice(2);
+  const p = PRODUTOS[id];
+  if (!p || !p.ofertas.length) throw new Error(`Produto "${id}" não existe no cadastro (vitrines.json, achadosDoLobo.json ou catalogo.json).`);
+  return { ...a, produto: id, url: p.ofertas[0].url, imagem: a.imagem || p.imagem || "", ofertas: p.ofertas };
+}
 
 function publicada(item) {
   if (item.data.rascunho) return false;
@@ -149,6 +161,7 @@ export default function (eleventyConfig) {
     return links[url] || links[url.split("?")[0]] || "";
   };
   const baseNome = (n) => String(n || "").replace(/\s*\([^)]*\)\s*$/, "").replace(/\s+—\s+[^—]+$/, "").trim().toLowerCase();
+  eleventyConfig.addFilter("comProdutos", (lista) => (lista || []).map(comProduto));
   eleventyConfig.addFilter("fotoAchado", (a, fotos, todos) => {
     const f = fotoSimples(a, fotos);
     if (f) return f;
@@ -205,7 +218,8 @@ export default function (eleventyConfig) {
     for (const it of itens) for (const l of it.lojas) if (asin(l.url)) porAsin.set(asin(l.url), it);
     const porChave = new Map();
     for (const m of materias || []) {
-      for (const a of m.data.achados || []) {
+      for (const bruto of m.data.achados || []) {
+        const a = comProduto(bruto);
         if (!a || !a.url || !a.nome) continue;
         const igual = porAsin.get(asin(a.url));
         if (igual) {
@@ -222,7 +236,8 @@ export default function (eleventyConfig) {
           itens.push(it);
         }
         if (!it.imagem) it.imagem = a.imagem || fotoDe(a.url);
-        it.lojas.push({ loja: nomeLoja(a.url), url: a.url });
+        for (const o of a.ofertas || [{ url: a.url }]) if (!it.lojas.some((l) => l.url === o.url)) it.lojas.push({ loja: nomeLoja(o.url), url: o.url });
+        if (a.produto) it.pagina = "/p/" + a.produto + "/";
       }
     }
     return itens.filter((i) => i.lojas.length);
@@ -299,9 +314,15 @@ export default function (eleventyConfig) {
   eleventyConfig.addShortcode("produto", (nome, url, imagem = "", motivo = "") => {
     const esc = (t) => String(t || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
     if (!url) return "";
+    let maisLojas = "";
+    if (String(url).startsWith("p:")) {
+      const r = comProduto({ url, imagem });
+      url = r.url; imagem = r.imagem;
+      if (r.ofertas.length > 1) maisLojas = `<a class="produto-mais" href="/p/${esc(r.produto)}/">Comparar ${r.ofertas.length} lojas</a>`;
+    }
     const loja = /amazon\.|amzn\./.test(url) ? "na Amazon" : /mercadoli|mercadolivre/.test(url) ? "no Mercado Livre" : /magazineluiza|magalu/.test(url) ? "na Magalu" : /shopee/.test(url) ? "na Shopee" : /umapenca/.test(url) ? "na loja do Awhuuu!" : "na loja";
     const proprio = /umapenca/.test(url);
-    return `<aside class="produto-materia" aria-label="Produto"><a href="${esc(url)}" target="_blank" rel="${proprio ? "noopener" : "sponsored noopener"}">${imagem ? `<img src="${esc(imagem)}" alt="" width="120" height="120" loading="lazy" referrerpolicy="no-referrer">` : ""}<span class="produto-texto"><strong>${esc(nome)}</strong>${motivo ? `<span>${esc(motivo)}</span>` : ""}<em>Ver ${loja}</em></span></a>${proprio ? "" : `<small>Link de afiliado: o Awhuuu! ganha uma comissão se você comprar, sem custo a mais para você.</small>`}</aside>`;
+    return `<aside class="produto-materia" aria-label="Produto"><a href="${esc(url)}" target="_blank" rel="${proprio ? "noopener" : "sponsored noopener"}">${imagem ? `<img src="${esc(imagem)}" alt="" width="120" height="120" loading="lazy" referrerpolicy="no-referrer">` : ""}<span class="produto-texto"><strong>${esc(nome)}</strong>${motivo ? `<span>${esc(motivo)}</span>` : ""}<em>Ver ${loja}</em></span></a>${maisLojas}${proprio ? "" : `<small>Link de afiliado: o Awhuuu! ganha uma comissão se você comprar, sem custo a mais para você.</small>`}</aside>`;
   });
   // faixa, disco ou playlist do Spotify no meio do texto: {% spotify "link do Spotify" %}
   eleventyConfig.addShortcode("spotify", (link, titulo = "") => {

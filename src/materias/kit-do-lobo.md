@@ -39,21 +39,21 @@ fontes:
     url: "https://www.ngv.vic.gov.au/explore/collection/work/157063"
 achados:
   - nome: "Coturno de couro com 5 fivelas"
-    url: "https://meli.la/2yT2uZp"
+    url: "p:coturno-cinco-fivelas"
   - nome: "Jaqueta motoqueiro de couro ecológico"
-    url: "https://meli.la/2Cmaa7D"
+    url: "p:jaqueta-motoqueiro-couro-ecologico"
   - nome: "Calça skinny preta rasgada"
-    url: "https://meli.la/15DeBte"
+    url: "p:calca-skinny-rasgada"
   - nome: "Saia xadrez plissada preta e vermelha"
-    url: "https://meli.la/334pVz1"
+    url: "p:saia-xadrez-plissada"
   - nome: "Cinto de pirâmides"
-    url: "https://meli.la/1RroVBB"
+    url: "p:cinto-de-piramides"
   - nome: "Choker de couro com spikes e argolas"
-    url: "https://meli.la/1P2M7Xb"
+    url: "p:choker-spikes"
   - nome: "Bracelete de couro com spikes"
-    url: "https://meli.la/2fdQ6oQ"
+    url: "p:bracelete-spikes"
   - nome: "Corrente dupla para calça"
-    url: "https://meli.la/1RYMJaw"
+    url: "p:corrente-de-calca"
 pergunta: "Qual peça do seu visual já tem mais história que você?"
 ---
 
@@ -77,7 +77,7 @@ Tudo começa no chão. A bota mais famosa do rock nasceu como calçado de trabal
 
 O coturno do kit é outro desenho, de cano alto com cinco fivelas, mas a regra é a mesma: **couro legítimo**, que amacia com o uso e dura. Estava a **R$ 358** no Mercado Livre, com nota 5 nas avaliações. É a peça mais cara do kit e a que mais compensa. Quem não usa couro animal acha modelos sintéticos parecidos, por menos.
 
-{% produto "Coturno de couro com 5 fivelas", "https://meli.la/2yT2uZp", "https://http2.mlstatic.com/D_NQ_NP_618352-MLB53825050501_022023-P.webp", "Couro legítimo e cano alto: a base que dura anos." %}
+{% produto "Coturno de couro com 5 fivelas", "p:coturno-cinco-fivelas", "https://http2.mlstatic.com/D_NQ_NP_618352-MLB53825050501_022023-P.webp", "Couro legítimo e cano alto: a base que dura anos." %}
 
 ## Tronco: a jaqueta
 
@@ -87,20 +87,20 @@ A jaqueta de motoqueiro tem pai, data e até charuto. Em 1928, Irving Schott, de
 
 Uma Perfecto de verdade custa caro. A do kit é a versão de entrada: **couro ecológico**, forrada, modelagem masculina, a **R$ 199** no Mercado Livre, com mais de mil vendidas e nota 4,7. Couro ecológico é mais leve e mais barato que o legítimo; em troca, dura menos. Para quem está montando o visual agora, é a porta certa.
 
-{% produto "Jaqueta motoqueiro de couro ecológico", "https://meli.la/2Cmaa7D", "https://http2.mlstatic.com/D_NQ_NP_918075-MLB111510674830_062026-P.webp", "O desenho de 1928 pelo preço de um ingresso de show." %}
+{% produto "Jaqueta motoqueiro de couro ecológico", "p:jaqueta-motoqueiro-couro-ecologico", "https://http2.mlstatic.com/D_NQ_NP_918075-MLB111510674830_062026-P.webp", "O desenho de 1928 pelo preço de um ingresso de show." %}
 
 ## Pernas: calça ou saia
 
 - **Calça skinny preta rasgada**, jeans com elastano, a **R$ 66** no Pix. É o anúncio mais vendido do kit: mais de 50 mil unidades, nota 4,7. O básico do básico.
 - **Saia xadrez plissada preta e vermelha**, a **R$ 48** no Pix, da loja Cabide do Rock.
 
-{% produto "Calça skinny preta rasgada", "https://meli.la/15DeBte", "https://http2.mlstatic.com/D_NQ_NP_795719-MLB108102615694_032026-P.webp", "A calça preta que aguenta show, ônibus e o dia seguinte." %}
+{% produto "Calça skinny preta rasgada", "p:calca-skinny-rasgada", "https://http2.mlstatic.com/D_NQ_NP_795719-MLB108102615694_032026-P.webp", "A calça preta que aguenta show, ônibus e o dia seguinte." %}
 
 O visual punk londrino tem endereço: o número 430 da King's Road, em Londres. Ali, Vivienne Westwood e Malcolm McLaren tiveram a loja SEX e, a partir de 1976, a Seditionaries, de onde saíram as calças cheias de tiras, as camisetas rasgadas e os alfinetes que vestiram a primeira geração do punk inglês. O xadrez preto e vermelho da saia vem dessa linhagem. Para Westwood, a moda era isca:
 
 {% citacao "A necessidade de seduzir as pessoas para a revolta.", "Vivienne Westwood, sobre o nome Seditionaries", "citada pelo Metropolitan Museum of Art; tradução do Awhuuu!", "https://www.metmuseum.org/fr/essays/vivienne-westwood-born-1941-and-the-postmodern-legacy-of-punk-style" %}
 
-{% produto "Saia xadrez plissada preta e vermelha", "https://meli.la/334pVz1", "https://http2.mlstatic.com/D_NQ_NP_678314-MLB98671987808_112025-P.webp", "Preto e vermelho, do jeito que o punk gosta." %}
+{% produto "Saia xadrez plissada preta e vermelha", "p:saia-xadrez-plissada", "https://http2.mlstatic.com/D_NQ_NP_678314-MLB98671987808_112025-P.webp", "Preto e vermelho, do jeito que o punk gosta." %}
 
 {% video "https://www.youtube.com/watch?v=Gken_KDcVh4", "Punk, Vivienne Westwood e Iggy Pop no acervo do museu V&A, em Londres", "canal oficial do V&A" %}
 
@@ -113,9 +113,9 @@ O museu de Melbourne que guarda uma calça da Seditionaries descreve o detalhe q
 - **Bracelete de couro com spikes:** **R$ 49**. Nota 5.
 - **Corrente dupla para calça:** **R$ 22**. A peça mais barata do kit e a que mais faz barulho.
 
-{% produto "Cinto de pirâmides", "https://meli.la/1RroVBB", "https://http2.mlstatic.com/D_NQ_NP_931038-MLB79245405588_092024-P.webp", "A tacha de quatro faces que transforma qualquer calça preta." %}
+{% produto "Cinto de pirâmides", "p:cinto-de-piramides", "https://http2.mlstatic.com/D_NQ_NP_931038-MLB79245405588_092024-P.webp", "A tacha de quatro faces que transforma qualquer calça preta." %}
 
-{% produto "Choker de couro com spikes", "https://meli.la/1P2M7Xb", "https://http2.mlstatic.com/D_NQ_NP_926037-MLB31795454147_082019-P.webp", "Spike e argola: o pescoço do punk e do metal." %}
+{% produto "Choker de couro com spikes", "p:choker-spikes", "https://http2.mlstatic.com/D_NQ_NP_926037-MLB31795454147_082019-P.webp", "Spike e argola: o pescoço do punk e do metal." %}
 
 Só os acessórios saem por uns R$ 185 e já mudam qualquer camiseta preta.
 

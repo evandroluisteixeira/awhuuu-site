@@ -104,17 +104,14 @@ lugares:
     lng: -75.1557
     aproximado: true
 achados:
-  - nome: "CD triplo: Absolutely Essential, gravações de Sister Rosetta Tharpe (Mercado Livre)"
-    url: "https://meli.la/2ydrBuB"
+  - nome: "CD triplo: Absolutely Essential, gravações de Sister Rosetta Tharpe"
+    url: "p:sister-rosetta-tharpe-absolutely-essential"
     imagem: "https://http2.mlstatic.com/D_NQ_NP_646404-CBT119994483362_112026-O-sister-rosetta-tharpe--absolutely-essential-3-cd.webp"
-  - nome: "Vinil: Shout, Sister, Shout! The Rock'n'Roll Originator 1938-56 (Mercado Livre)"
-    url: "https://meli.la/2xxcUXS"
+  - nome: "Vinil: Shout, Sister, Shout! The Rock'n'Roll Originator 1938-56"
+    url: "p:sister-rosetta-tharpe-shout-sister-shout"
     imagem: "https://http2.mlstatic.com/D_NQ_NP_814398-CBT121413312127_112026-O-sister-rosetta-tharpe--shout-sister-shout-the-rock-n.webp"
-  - nome: "Vinil: Shout, Sister, Shout! The Rock'n'Roll Originator 1938-56, importado (Amazon)"
-    url: "https://www.amazon.com.br/dp/B0DVZLD85K?tag=awhuuu-20"
-    imagem: "https://m.media-amazon.com/images/I/91E4US5qlnL._SL500_.jpg"
-  - nome: "Livro: Shout, Sister, Shout!, a biografia de Gayle Wald, em inglês (Amazon)"
-    url: "https://www.amazon.com.br/dp/0807011843?tag=awhuuu-20"
+  - nome: "Livro: Shout, Sister, Shout!, a biografia de Gayle Wald, em inglês"
+    url: "p:livro-shout-sister-shout-gayle-wald"
     imagem: "https://m.media-amazon.com/images/I/91CYn2L0jiL._SL500_.jpg"
 youtube_playlist: PLNC8pHythzR0
 ---
@@ -149,7 +146,7 @@ Escuta com atenção a voz. Ela canta firme no peito, quase falando nas pontas d
 
 Nos anos 1950, em Memphis, o radialista Dewey Phillips voltou a tocar o disco no rádio, conta Gayle Wald. Foi o mesmo Dewey Phillips que, em 1954, pôs Elvis no ar pela primeira vez. Os homens que os livros chamam de pais do rock cresceram ouvindo essa mulher. Johnny Cash disse isso com todas as letras, em 1992, no discurso de entrada no Hall da Fama do Rock: algumas das primeiras músicas dele foram influenciadas por gente como Sister Rosetta Tharpe.
 
-{% produto "CD triplo: Absolutely Essential", "https://meli.la/2ydrBuB", "https://http2.mlstatic.com/D_NQ_NP_646404-CBT119994483362_112026-O-sister-rosetta-tharpe--absolutely-essential-3-cd.webp", "Três CDs com as gravações dela, de Rock Me a Strange Things. R$ 71 no Mercado Livre, novo." %}
+{% produto "CD triplo: Absolutely Essential", "p:sister-rosetta-tharpe-absolutely-essential", "https://http2.mlstatic.com/D_NQ_NP_646404-CBT119994483362_112026-O-sister-rosetta-tharpe--absolutely-essential-3-cd.webp", "Três CDs com as gravações dela, de Rock Me a Strange Things. R$ 71 no Mercado Livre, novo." %}
 
 Little Richard também. Em 1945, ainda menino, ele foi chamado por ela para cantar no palco, num show dela. Anos depois, resumiu assim aquela noite.
 
@@ -216,7 +213,7 @@ O jornal *The New York Times* publicou o obituário. Não falou da guitarra. E a
 
 Ela foi enterrada no Cemitério Northwood, na Filadélfia, sem lápide. Ficou assim 35 anos. Gayle Wald publicou a biografia *Shout, Sister, Shout!* em 2007, a primeira depois da morte dela. Um escritor da região, Bob Merz, viu uma entrevista de Wald e organizou um show beneficente em janeiro de 2008, no Keswick Theatre, perto da Filadélfia. Marie Knight cantou. O governador declarou o dia 11 de janeiro Dia de Sister Rosetta Tharpe na Pensilvânia. A lápide chegou em 2009.
 
-{% produto "Livro: Shout, Sister, Shout!", "https://www.amazon.com.br/dp/0807011843?tag=awhuuu-20", "https://m.media-amazon.com/images/I/91CYn2L0jiL._SL500_.jpg", "A biografia que tirou Sister Rosetta do esquecimento e pagou, de tabela, a lápide dela. Em inglês, R$ 112 na Amazon." %}
+{% produto "Livro: Shout, Sister, Shout!", "p:livro-shout-sister-shout-gayle-wald", "https://m.media-amazon.com/images/I/91CYn2L0jiL._SL500_.jpg", "A biografia que tirou Sister Rosetta do esquecimento e pagou, de tabela, a lápide dela. Em inglês, R$ 112 na Amazon." %}
 
 O Hall da Fama do Rock abriu as portas em 1986 com Little Richard, Chuck Berry e Elvis na primeira turma. Sister Rosetta entrou em 2018, 45 anos depois de morrer, na categoria "influência inicial". Quem a apresentou foi a cantora e guitarrista Brittany Howard, do Alabama Shakes, que subiu ao palco gritando que já estava muito atrasado.
 

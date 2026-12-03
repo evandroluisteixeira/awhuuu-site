@@ -734,3 +734,4 @@ a.patch:focus-visible{outline-color:var(--sangue)}
 .produto-ofertas .loja-botao{font-size:16px;padding:14px 16px}
 @media (min-width:760px){.produto-grade{grid-template-columns:minmax(0,420px) 1fr;grid-template-areas:"foto tit" "foto acoes";gap:12px 32px}.produto-foto img{padding:12px}.produto-tit .chamada-pag{font-size:18px}}
 .achado-banda{margin-top:8px;margin-bottom:24px}
+.produto-materia .produto-mais{display:inline-block;margin:8px 0 0;font-size:14px;color:var(--osso);text-decoration:underline;text-underline-offset:3px}

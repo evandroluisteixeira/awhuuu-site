@@ -98,26 +98,20 @@ lugares:
     lat: 40.7805
     lng: -73.9812
 achados:
-  - nome: "CD + DVD: Celebration Day, o show da O2 completo (Mercado Livre)"
-    url: "https://meli.la/2AWTCa7"
+  - nome: "CD + DVD: Celebration Day, o show da O2 completo"
+    url: "p:led-zeppelin-celebration-day"
     imagem: "https://http2.mlstatic.com/D_NQ_NP_879354-MLA100021210353_122025-O.webp"
-  - nome: "CD: Celebration Day, o show da O2 completo, edição importada (Amazon)"
-    url: "https://www.amazon.com.br/dp/B009E3EY38?tag=awhuuu-20"
-    imagem: "https://m.media-amazon.com/images/I/71YtNK+qEkL._SL500_.jpg"
-  - nome: "CD: Led Zeppelin IV, de onde vieram quatro músicas da noite (Mercado Livre)"
-    url: "https://meli.la/2XypXot"
+  - nome: "CD: Led Zeppelin IV, de onde vieram quatro músicas da noite"
+    url: "p:led-zeppelin-led-zeppelin-iv"
     imagem: "https://http2.mlstatic.com/D_NQ_NP_667936-MLA99601479946_122025-O.webp"
-  - nome: "Vinil 180 g: Led Zeppelin IV (Mercado Livre)"
-    url: "https://meli.la/2gtC4da"
-    imagem: "https://http2.mlstatic.com/D_NQ_NP_702035-CBT117836610232_102026-O.webp"
-  - nome: "Livro: Led Zeppelin IV, de Erik Davis, coleção O Livro do Disco (Mercado Livre)"
-    url: "https://meli.la/2f6bc1h"
+  - nome: "Livro: Led Zeppelin IV, de Erik Davis, coleção O Livro do Disco"
+    url: "p:led-zeppelin-led-zeppelin-iv-de-erik-davis"
     imagem: "https://m.media-amazon.com/images/P/8560965920.01._SCLZZZZZZZ_SL500_.jpg"
-  - nome: "Vinil: Led Zeppelin, o primeiro disco, com Good Times Bad Times, a faixa que abriu a noite (Amazon)"
-    url: "https://www.amazon.com.br/dp/B00IXHBMLS?tag=awhuuu-20"
+  - nome: "Vinil: Led Zeppelin, o primeiro disco, com Good Times Bad Times, a faixa que abriu a noite"
+    url: "p:led-zeppelin-led-zeppelin"
     imagem: "https://m.media-amazon.com/images/P/B00IXHBMLS.01._SCLZZZZZZZ_SL500_.jpg"
   - nome: "Camiseta Lobo da Lua Cheia (Uma Penca)"
-    url: "https://umapenca.com/awhuuu/camiseta/lobo-da-lua-cheia-479410.html"
+    url: "p:camiseta-lobo-da-lua-cheia"
 youtube_playlist: PLKW97qfTVRlk
 ---
 
@@ -193,13 +187,13 @@ Quatro das dezesseis músicas da noite vieram do quarto disco, o *Led Zeppelin I
 
 {% video "fpigDGf6vXM", "\"Black Dog\" na O2, com a plateia cantando a resposta de cada verso.", "canal oficial do Led Zeppelin" %}
 
-{% produto "CD: Led Zeppelin IV", "https://meli.la/2XypXot", "https://http2.mlstatic.com/D_NQ_NP_667936-MLA99601479946_122025-O.webp", "O disco de onde saíram quatro músicas da noite. R$ 44 no Mercado Livre, novo." %}
+{% produto "CD: Led Zeppelin IV", "p:led-zeppelin-led-zeppelin-iv", "https://http2.mlstatic.com/D_NQ_NP_667936-MLA99601479946_122025-O.webp", "O disco de onde saíram quatro músicas da noite. R$ 44 no Mercado Livre, novo." %}
 
 O set principal fechou com "Kashmir", e não com "Stairway to Heaven", como muita gente esperava. Depois vieram dois bis, "Whole Lotta Love" e "Rock and Roll". Quando acabou, segundo a *MOJO*, o Plant foi beber num bar do bairro de Chalk Farm.
 
 {% video "PD-MdiUm1_Y", "\"Kashmir\" na O2, a música escolhida para fechar o set principal.", "canal oficial do Led Zeppelin" %}
 
-{% produto "CD + DVD: Celebration Day", "https://meli.la/2AWTCa7", "https://http2.mlstatic.com/D_NQ_NP_879354-MLA100021210353_122025-O.webp", "O show da O2 inteiro, em dois CDs e um DVD. R$ 180 no Mercado Livre, novo. Na Amazon, a edição importada sai por R$ 289." %}
+{% produto "CD + DVD: Celebration Day", "p:led-zeppelin-celebration-day", "https://http2.mlstatic.com/D_NQ_NP_879354-MLA100021210353_122025-O.webp", "O show da O2 inteiro, em dois CDs e um DVD. R$ 180 no Mercado Livre, novo. Na Amazon, a edição importada sai por R$ 289." %}
 
 ## O não
 

@@ -118,20 +118,17 @@ lugares:
     lng: -47.8970
     aproximado: true
 achados:
-  - nome: "CD: Live at the BBC, dos Beatles, com Some Other Guy e o repertório do Cavern (Amazon)"
-    url: "https://www.amazon.com.br/dp/B000007MVD?tag=awhuuu-20"
+  - nome: "CD: Live at the BBC, dos Beatles, com Some Other Guy e o repertório do Cavern"
+    url: "p:the-beatles-live-at-the-bbc"
     imagem: "https://m.media-amazon.com/images/I/916bjmVvoGL._SL500_.jpg"
-  - nome: "Livro: Tune In, todos esses anos, volume 1, de Mark Lewisohn (Amazon)"
-    url: "https://www.amazon.com.br/dp/6555372532?tag=awhuuu-20"
+  - nome: "Livro: Tune In, todos esses anos, volume 1, de Mark Lewisohn"
+    url: "p:the-beatles-tune-in-todos-esses-anos-volume-1"
     imagem: "https://m.media-amazon.com/images/I/71jNDJ6RqwL._SL500_.jpg"
-  - nome: "CD: Please Please Me (1963), o primeiro disco dos Beatles (Mercado Livre)"
-    url: "https://meli.la/126FRAN"
+  - nome: "CD: Please Please Me (1963), o primeiro disco dos Beatles"
+    url: "p:the-beatles-please-please-me"
     imagem: "https://m.media-amazon.com/images/I/81eir5QTKhL._SL500_.jpg"
-  - nome: "Vinil: Please Please Me (1963), importado (Mercado Livre)"
-    url: "https://meli.la/2uWBg4i"
-    imagem: "https://m.media-amazon.com/images/I/81eir5QTKhL._SL500_.jpg"
-  - nome: "Miniatura: o baixo Höfner de Paul McCartney (Amazon)"
-    url: "https://www.amazon.com.br/dp/B004PK8INM?tag=awhuuu-20"
+  - nome: "Miniatura: o baixo Höfner de Paul McCartney"
+    url: "p:the-beatles-baixo-hofner-em-miniatura"
     imagem: "https://m.media-amazon.com/images/I/71kWqdPjBBL._SL500_.jpg"
 youtube_playlist: PLbmG2EGXmyyE
 ---
@@ -161,7 +158,7 @@ Na quinta-feira, 9 de novembro de 1961, desceu a escada um homem de terno escuro
 
 {% citacao "Eu nunca tinha visto nada como os Beatles em palco nenhum.", "Brian Epstein", "na autobiografia A Cellarful of Noise, 1964", "https://persephonebooks.co.uk/blogs/the-persephone-post/28th-september-2023" %}
 
-{% produto "Livro: Tune In, todos esses anos, volume 1", "https://www.amazon.com.br/dp/6555372532?tag=awhuuu-20", "https://m.media-amazon.com/images/I/71jNDJ6RqwL._SL500_.jpg", "A biografia de Mark Lewisohn, a referência quando as datas do Cavern não batem, dos Quarrymen até 1962. R$ 137 na Amazon." %}
+{% produto "Livro: Tune In, todos esses anos, volume 1", "p:the-beatles-tune-in-todos-esses-anos-volume-1", "https://m.media-amazon.com/images/I/71jNDJ6RqwL._SL500_.jpg", "A biografia de Mark Lewisohn, a referência quando as datas do Cavern não batem, dos Quarrymen até 1962. R$ 137 na Amazon." %}
 
 ## A única filmagem, e um grito no fim
 
@@ -173,7 +170,7 @@ O filme nem foi ao ar na época. Só apareceu em novembro de 1963, quando os Bea
 
 {% video "uJDNZ_aWxrQ", "\"Some Other Guy\" pelos Beatles na BBC, em junho de 1963: a música que a Granada filmou no Cavern um ano antes.", "canal oficial dos Beatles" %}
 
-{% produto "CD: Live at the BBC, dos Beatles", "https://www.amazon.com.br/dp/B000007MVD?tag=awhuuu-20", "https://m.media-amazon.com/images/I/916bjmVvoGL._SL500_.jpg", "Some Other Guy, Kansas City e o resto do repertório que os Beatles tocavam no porão, gravados no rádio. CD duplo, R$ 161 na Amazon." %}
+{% produto "CD: Live at the BBC, dos Beatles", "p:the-beatles-live-at-the-bbc", "https://m.media-amazon.com/images/I/916bjmVvoGL._SL500_.jpg", "Some Other Guy, Kansas City e o resto do repertório que os Beatles tocavam no porão, gravados no rádio. CD duplo, R$ 161 na Amazon." %}
 
 ## A moça do guarda-volumes e os bluesmen do Mississippi
 

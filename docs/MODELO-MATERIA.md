@@ -36,12 +36,12 @@ lugares:
     lat: 
     lng: 
 achados:
-  - nome: "Vinil: Nome do disco (Artista) — Amazon"
-    url: "https://www.amazon.com.br/dp/CODIGO?tag=awhuuu-20"
-  - nome: "Livro: Nome do livro (Autor) — Amazon"
-    url: ""
-  - nome: "Camiseta Lobo da Lua Cheia (Loja)"
-    url: "https://umapenca.com/awhuuu/camiseta/lobo-da-lua-cheia-479410.html"
+  - nome: "Vinil: Nome do disco (Artista)"
+    url: "p:id-do-produto"
+  - nome: "Livro: Nome do livro (Autor)"
+    url: "p:id-do-produto"
+  - nome: "Camiseta Lobo da Lua Cheia"
+    url: "p:camiseta-lobo-da-lua-cheia"
 spotify_playlist: 
 youtube_playlist: 
 ---
@@ -74,7 +74,7 @@ Mais desenvolvimento.
 
 Desenvolvimento.
 
-{% produto "Vinil: Nome do disco", "link de afiliado", "link da imagem", "Por que ele está aqui" %}
+{% produto "Vinil: Nome do disco", "p:id-do-produto", "link da imagem", "Por que ele está aqui" %}
 
 ## Intertítulo da terceira ideia
 

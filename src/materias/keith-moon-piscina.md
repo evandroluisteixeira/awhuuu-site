@@ -91,20 +91,14 @@ lugares:
     lng: -83.6967
     aproximado: true
 achados:
-  - nome: "Livro: Keith Moon, a vida e a morte de uma lenda do rock (Tony Fletcher) (Mercado Livre)"
-    url: "https://meli.la/2bAEQFc"
+  - nome: "Livro: Keith Moon, a vida e a morte de uma lenda do rock (Tony Fletcher)"
+    url: "p:livro-keith-moon-tony-fletcher"
     imagem: "https://m.media-amazon.com/images/I/815gtvzl9-L._SL500_.jpg"
-  - nome: "Livro: Keith Moon, a vida e a morte de uma lenda do rock (Tony Fletcher) (Amazon)"
-    url: "https://www.amazon.com.br/dp/655537151X?tag=awhuuu-20"
-    imagem: "https://m.media-amazon.com/images/I/815gtvzl9-L._SL500_.jpg"
-  - nome: "Vinil importado: The Who Sell Out, o disco que o The Who lançou no fim de 1967 (Amazon)"
-    url: "https://www.amazon.com.br/dp/B00AY0JCDW?tag=awhuuu-20"
+  - nome: "Vinil importado: The Who Sell Out, o disco que o The Who lançou no fim de 1967"
+    url: "p:the-who-the-who-sell-out"
     imagem: "https://m.media-amazon.com/images/I/717zRZyRKZL._SL500_.jpg"
-  - nome: "CD: The Who Sell Out, remasterizado (Amazon)"
-    url: "https://www.amazon.com.br/dp/B000002OX5?tag=awhuuu-20"
-    imagem: "https://m.media-amazon.com/images/I/71zD-UhnsNL._SL500_.jpg"
   - nome: "Camiseta Lobo da Lua Cheia (Uma Penca)"
-    url: "https://umapenca.com/awhuuu/camiseta/lobo-da-lua-cheia-479410.html"
+    url: "p:camiseta-lobo-da-lua-cheia"
 youtube_playlist: PLFcxc_kHgqRg
 ---
 Na tarde de 23 de agosto de 1967, o letreiro do Holiday Inn de Flint, Michigan, anunciava para quem passava na rua que um hóspede fazia 21 anos naquele dia. O hóspede era Keith Moon, baterista do The Who. Antes do show, ele ainda passou na rádio WTAC para levar bolo de aniversário aos DJs. À noite, a banda tocou no Atwood Stadium, abrindo para o Herman's Hermits, para uma plateia de adolescentes que tinha ido ver os outros. Segundo o arquivo de datas mantido por fãs da banda, o humor no palco não era dos melhores, e Flint foi chamada de buraco ali mesmo, na frente de todo mundo.
@@ -171,7 +165,7 @@ Tem também o castigo. Na versão que correu o mundo, o The Who foi banido para 
 
 Quem desmontou a história com mais paciência foi o jornalista inglês Tony Fletcher, na biografia *Dear Boy*, que saiu no Brasil como *Keith Moon: a vida e a morte de uma lenda do rock*. A conclusão dele é que o carro na piscina não aconteceu. Em 2003, à NPR, Fletcher disse que o Keith devia ser lembrado como o homem que mudou o som do rock, e não pelo anedotário. Quem quiser a noite de Flint inteira, com as contradições, encontra no livro.
 
-{% produto "Livro: Keith Moon, a vida e a morte de uma lenda do rock (Tony Fletcher)", "https://meli.la/2bAEQFc", "https://m.media-amazon.com/images/I/815gtvzl9-L._SL500_.jpg", "A biografia que desmontou o carro na piscina. R$ 158 no Mercado Livre, novo." %}
+{% produto "Livro: Keith Moon, a vida e a morte de uma lenda do rock (Tony Fletcher)", "p:livro-keith-moon-tony-fletcher", "https://m.media-amazon.com/images/I/815gtvzl9-L._SL500_.jpg", "A biografia que desmontou o carro na piscina. R$ 158 no Mercado Livre, novo." %}
 
 ## O disco daquele verão
 
@@ -183,7 +177,7 @@ A faixa está em *The Who Sell Out*, lançado em dezembro de 1967: um disco mont
 
 {% video "IyRBq_pM3M4", "\"I Can See for Miles\" no programa dos Smothers Brothers, em 1967, na versão remixada do filme The Kids Are Alright.", "canal oficial do The Who" %}
 
-{% produto "Vinil importado: The Who Sell Out", "https://www.amazon.com.br/dp/B00AY0JCDW?tag=awhuuu-20", "https://m.media-amazon.com/images/I/717zRZyRKZL._SL500_.jpg", "O disco que a banda lançou quatro meses depois de Flint. R$ 367 em vinil importado, ou R$ 138 em CD, na Amazon." %}
+{% produto "Vinil importado: The Who Sell Out", "p:the-who-the-who-sell-out", "https://m.media-amazon.com/images/I/717zRZyRKZL._SL500_.jpg", "O disco que a banda lançou quatro meses depois de Flint. R$ 367 em vinil importado, ou R$ 138 em CD, na Amazon." %}
 
 ## Como o Lincoln virou Rolls-Royce
 

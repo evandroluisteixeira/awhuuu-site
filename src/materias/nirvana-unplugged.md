@@ -91,17 +91,14 @@ lugares:
     lng: -43.1729
     aproximado: true
 achados:
-  - nome: "CD: MTV Unplugged in New York — Mercado Livre"
-    url: "https://meli.la/1XLZXQR"
+  - nome: "CD: MTV Unplugged in New York"
+    url: "p:nirvana-mtv-unplugged-in-new-york"
     imagem: "https://http2.mlstatic.com/D_NQ_NP_848410-MLB51698373287_092022-O-cd--nirvana--unplugged-in-new-york--lacrado.webp"
-  - nome: "Vinil importado: MTV Unplugged in New York — Mercado Livre"
-    url: "https://meli.la/2a6Y3ZT"
-    imagem: "/img/capas/unplugged.jpg"
-  - nome: "Roupa: cardigã verde de tricô com botões, no estilo do Unplugged — Mercado Livre"
-    url: "https://meli.la/2jcJwQS"
+  - nome: "Roupa: cardigã verde de tricô com botões, no estilo do Unplugged"
+    url: "p:nirvana-cardiga-verde-de-botao"
     imagem: "https://http2.mlstatic.com/D_Q_NP_2X_885263-CBT119516145271_102026-E--cardigan-masculino-de-trico-canelado-com-botoes.webp"
-  - nome: "Livro: Mais pesado que o céu, a biografia de Kurt Cobain por Charles R. Cross — Amazon"
-    url: "https://www.amazon.com.br/dp/8525035157?tag=awhuuu-20"
+  - nome: "Livro: Mais pesado que o céu, a biografia de Kurt Cobain por Charles R. Cross"
+    url: "p:nirvana-mais-pesado-que-o-ceu"
     imagem: "https://m.media-amazon.com/images/I/71N230VBKTL._SL500_.jpg"
 youtube_playlist: PLIsx449wI5_w
 ---
@@ -137,7 +134,7 @@ Três covers eram dos Meat Puppets, cantadas com os Kirkwood no palco. Em "Lake 
 
 {% video "d4LdUQzCPPM", "\"Lake of Fire\", dos Meat Puppets, com Cris e Curt Kirkwood no palco.", "canal oficial do Nirvana" %}
 
-{% produto "CD: MTV Unplugged in New York", "https://meli.la/1XLZXQR", "https://http2.mlstatic.com/D_NQ_NP_848410-MLB51698373287_092022-O-cd--nirvana--unplugged-in-new-york--lacrado.webp", "O show inteiro no disco de 1994, incluindo as duas músicas que a TV cortou. R$ 39 no Mercado Livre, novo, lacrado." %}
+{% produto "CD: MTV Unplugged in New York", "p:nirvana-mtv-unplugged-in-new-york", "https://http2.mlstatic.com/D_NQ_NP_848410-MLB51698373287_092022-O-cd--nirvana--unplugged-in-new-york--lacrado.webp", "O show inteiro no disco de 1994, incluindo as duas músicas que a TV cortou. R$ 39 no Mercado Livre, novo, lacrado." %}
 
 ## A última música, do cantor favorito
 
@@ -167,7 +164,7 @@ Em 1º de novembro de 1994, o show saiu em disco. Estreou em primeiro lugar nos 
 
 E os objetos daquela noite viraram relíquia. Em outubro de 2019, o cardigã verde, com mancha e queimadura de cigarro, foi leiloado por 334 mil dólares, o suéter mais caro já vendido em leilão. Em junho de 2020, o violão, um Martin D-18E de 1959, o sétimo de apenas 302 fabricados e adaptado para canhoto, foi vendido por 6,01 milhões de dólares, o violão mais caro da história. Quem comprou foi o australiano Peter Freedman, dono da Røde Microphones. No mesmo leilão foram vendidos o setlist datilografado da noite, a letra de "The Man Who Sold the World" batida à máquina e a folha em que Curt Kirkwood escreveu à mão a letra de "Oh Me", a música que a TV cortou. O cara que fez piada com um violão de 500 mil dólares acabou dono do violão mais caro do mundo.
 
-{% produto "Roupa: cardigã verde de tricô com botões", "https://meli.la/2jcJwQS", "https://http2.mlstatic.com/D_Q_NP_2X_885263-CBT119516145271_102026-E--cardigan-masculino-de-trico-canelado-com-botoes.webp", "Não é o de 334 mil dólares, mas tem a cor e os botões. R$ 115 no Mercado Livre, importado da China." %}
+{% produto "Roupa: cardigã verde de tricô com botões", "p:nirvana-cardiga-verde-de-botao", "https://http2.mlstatic.com/D_Q_NP_2X_885263-CBT119516145271_102026-E--cardigan-masculino-de-trico-canelado-com-botoes.webp", "Não é o de 334 mil dólares, mas tem a cor e os botões. R$ 115 no Mercado Livre, importado da China." %}
 
 {% box "Do Rio ao disco: 1993 e 1994" %}
 - **16/1/1993:** Nirvana toca no Hollywood Rock, no Morumbi, e estreia ao vivo "Heart-Shaped Box".

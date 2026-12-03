@@ -80,14 +80,14 @@ lugares:
     lng: -43.1802
     aproximado: true
 achados:
-  - nome: "DVD: Madame Satã, de Karim Aïnouz, com Lázaro Ramos (2002) — Mercado Livre"
-    url: "https://meli.la/1dBQVDr"
+  - nome: "DVD: Madame Satã, de Karim Aïnouz, com Lázaro Ramos (2002)"
+    url: "p:dvd-madame-sata-2002"
     imagem: "https://http2.mlstatic.com/D_NQ_NP_790226-MLB117314983204_102026-O.webp"
-  - nome: "CD: Titãs, o primeiro disco, com Sonífera Ilha (1984) — Mercado Livre"
-    url: "https://meli.la/2KWuAgh"
+  - nome: "CD: Titãs, o primeiro disco, com Sonífera Ilha (1984)"
+    url: "p:titas-titas-1984"
     imagem: "https://http2.mlstatic.com/D_NQ_NP_996599-MLB70746410066_072023-O-cd-titas--sonifera-ilha-primeiro-album--lacrado-.webp"
-  - nome: "CD: Ira!, Vivendo e Não Aprendendo (1986) — Mercado Livre"
-    url: "https://meli.la/1Deee1a"
+  - nome: "CD: Ira!, Vivendo e Não Aprendendo (1986)"
+    url: "p:ira-vivendo-e-nao-aprendendo"
     imagem: "https://http2.mlstatic.com/D_NQ_NP_999252-MLB118309545168_102026-O-cd-ira--vivendo-e-nao-aprendendo-novo.webp"
 youtube_playlist: PLYX_DO6StQw8
 ---
@@ -125,7 +125,7 @@ Entre 1984 e 1986, segundo o histórico da casa, o palco do porão recebeu 79 ba
 
 {% video "yFE-4n1hgq8", "\"Sonífera Ilha\", dos Titãs, em 1984, o ano em que o porão do Madame virou palco.", "canal oficial dos Titãs" %}
 
-{% produto "CD: Titãs (1984)", "https://meli.la/2KWuAgh", "https://http2.mlstatic.com/D_NQ_NP_996599-MLB70746410066_072023-O-cd-titas--sonifera-ilha-primeiro-album--lacrado-.webp", "O primeiro disco dos Titãs, o de \"Sonífera Ilha\", da época em que a banda tocava no porão do Bixiga. R$ 121 no Mercado Livre, lacrado, de sebo com mais de mil vendas." %}
+{% produto "CD: Titãs (1984)", "p:titas-titas-1984", "https://http2.mlstatic.com/D_NQ_NP_996599-MLB70746410066_072023-O-cd-titas--sonifera-ilha-primeiro-album--lacrado-.webp", "O primeiro disco dos Titãs, o de \"Sonífera Ilha\", da época em que a banda tocava no porão do Bixiga. R$ 121 no Mercado Livre, lacrado, de sebo com mais de mil vendas." %}
 
 Nem todas as 79 chegaram às rádios. Akira S e as Garotas que Erraram, por exemplo, ficaram no circuito alternativo, e são um bom retrato do som que saía daquele porão.
 
@@ -169,7 +169,7 @@ A data do fim da fase Madame Satã também varia. A Enciclopédia Itaú Cultural
 
 O homem que deu nome à casa ganhou o próprio filme em 2002. Madame Satã, longa de estreia de Karim Aïnouz, com Lázaro Ramos no papel principal, foi rodado inteiro em locações na Lapa e nos arredores e estreou na mostra Un Certain Regard, do Festival de Cannes. Levou o prêmio Hugo de Ouro em Chicago, e Lázaro foi eleito melhor ator no festival de Huelva, na Espanha. Para muita gente que nunca pisou no porão do Bixiga, foi assim que o nome Madame Satã voltou a circular.
 
-{% produto "DVD: Madame Satã (2002)", "https://meli.la/1dBQVDr", "https://http2.mlstatic.com/D_NQ_NP_790226-MLB117314983204_102026-O.webp", "O filme de Karim Aïnouz sobre o homem que deu nome à casa, com Lázaro Ramos no papel principal; estreou na mostra Un Certain Regard, em Cannes. R$ 99 no Mercado Livre, lacrado, de vendedor com mais de 5 mil vendas." %}
+{% produto "DVD: Madame Satã (2002)", "p:dvd-madame-sata-2002", "https://http2.mlstatic.com/D_NQ_NP_790226-MLB117314983204_102026-O.webp", "O filme de Karim Aïnouz sobre o homem que deu nome à casa, com Lázaro Ramos no papel principal; estreou na mostra Un Certain Regard, em Cannes. R$ 99 no Mercado Livre, lacrado, de vendedor com mais de 5 mil vendas." %}
 
 ## Madame, sem o Satã
 

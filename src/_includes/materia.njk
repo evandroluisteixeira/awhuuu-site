@@ -69,7 +69,7 @@ layout: base.njk
     {% if achados and site.afiliados_ativos %}
     <section class="achados" aria-label="Achados">
       <h2>Achados</h2>
-      <ul class="achados-lista">{% for a in achados %}<li><a href="{{ a.url }}" target="_blank" rel="sponsored noopener">{% set foto = a | fotoAchado(imagensProdutos, achados) %}{% if foto %}<img src="{{ foto }}" alt="" width="160" height="160" loading="lazy" referrerpolicy="no-referrer">{% endif %}<span>{{ a.nome }}</span></a></li>{% endfor %}</ul>
+      <ul class="achados-lista">{% set achadosR = achados | comProdutos %}{% for a in achadosR %}<li><a href="{% if a.ofertas and a.ofertas.length > 1 %}/p/{{ a.produto }}/{% else %}{{ a.url }}{% endif %}"{% if not (a.ofertas and a.ofertas.length > 1) %} target="_blank" rel="sponsored noopener"{% endif %}>{% set foto = a | fotoAchado(imagensProdutos, achadosR) %}{% if foto %}<img src="{{ foto }}" alt="" width="160" height="160" loading="lazy" referrerpolicy="no-referrer">{% endif %}<span>{{ a.nome }}</span></a></li>{% endfor %}</ul>
       <p class="aviso">{{ site.aviso_afiliados }}</p>
     </section>
     {% endif %}

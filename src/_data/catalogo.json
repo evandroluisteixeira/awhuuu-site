@@ -1,0 +1,638 @@
+{
+ "_leia": "Produtos citados nas matérias que não estão nas vitrines das bandas nem nos achados. Cada um vira a página fixa awhuuu.com.br/p/<id>/ (o id nunca muda depois de publicado). Nas matérias, o produto entra pelo id: no campo achados (url: \"p:<id>\") e no {% produto \"Nome\", \"p:<id>\", \"imagem\", \"motivo\" %}. Link de loja mudou? Troque só aqui. Item com so_ofertas: true soma ofertas a um produto que já existe na vitrine ou nos achados (mesmo id).",
+ "produtos": [
+  {
+   "id": "livro-mate-me-por-favor",
+   "nome": "Mate-me por favor, a história sem censura do punk",
+   "ofertas": [
+    {
+     "rotulo": "Livro",
+     "url": "https://www.amazon.com.br/dp/6556661546?tag=awhuuu-20"
+    }
+   ]
+  },
+  {
+   "id": "barao-vermelho-barao-vermelho-1982",
+   "nome": "Barão Vermelho (1982)",
+   "imagem": "https://m.media-amazon.com/images/I/7194pn5HufL._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "CD",
+     "url": "https://www.amazon.com.br/dp/B00A8ZZ30E?tag=awhuuu-20"
+    }
+   ],
+   "banda": "barao-vermelho"
+  },
+  {
+   "id": "livro-circo-voador-a-nave",
+   "nome": "Circo Voador, a nave, de Maria Juçá",
+   "ofertas": [
+    {
+     "rotulo": "Livro (esgotado, em sebo)",
+     "url": "https://www.amazon.com.br/dp/8591636007?tag=awhuuu-20"
+    }
+   ]
+  },
+  {
+   "id": "ebook-circo-voador-voos-ousados",
+   "nome": "Circo Voador: voos ousados da cultura e da democracia",
+   "ofertas": [
+    {
+     "rotulo": "E-book",
+     "url": "https://www.amazon.com.br/dp/B00EEELNM2?tag=awhuuu-20"
+    }
+   ]
+  },
+  {
+   "id": "camiseta-lobo-da-lua-cheia",
+   "nome": "Camiseta Lobo da Lua Cheia",
+   "ofertas": [
+    {
+     "rotulo": "Camiseta",
+     "url": "https://umapenca.com/awhuuu/camiseta/lobo-da-lua-cheia-479410.html"
+    }
+   ]
+  },
+  {
+   "id": "tagima-tg-530",
+   "nome": "Guitarra Tagima TG-530",
+   "imagem": "https://m.media-amazon.com/images/I/51jAam1WV-L._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Guitarra",
+     "url": "https://meli.la/11e6hSS"
+    },
+    {
+     "rotulo": "Guitarra",
+     "url": "https://www.amazon.com.br/dp/B08KTS4FBG?tag=awhuuu-20"
+    },
+    {
+     "rotulo": "Guitarra",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/guitarra-tagima-strato-3s-escala-clara-escudo-awh-tg-530-owh/p/hd39kb0f72/im/iigu/"
+    }
+   ]
+  },
+  {
+   "id": "squier-debut-stratocaster",
+   "nome": "Guitarra Squier Debut Stratocaster",
+   "imagem": "https://m.media-amazon.com/images/I/51tmXv7cIHL._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Guitarra",
+     "url": "https://meli.la/1SKnwsL"
+    },
+    {
+     "rotulo": "Guitarra",
+     "url": "https://www.amazon.com.br/dp/B0CSLNWTQ8?tag=awhuuu-20"
+    },
+    {
+     "rotulo": "Guitarra",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/guitarra-fender-squier-debut-stratocaster-sunburst/p/cfde0136a6/im/iigu/"
+    }
+   ]
+  },
+  {
+   "id": "yamaha-pacifica-012",
+   "nome": "Guitarra Yamaha Pacifica 012",
+   "imagem": "https://m.media-amazon.com/images/I/51DZUncOC6L._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Guitarra",
+     "url": "https://meli.la/1Sioa86"
+    },
+    {
+     "rotulo": "Guitarra",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/guitarra-yamaha-pacifica-012-preta/p/802202900/im/iigu/?seller_id=aserenata"
+    }
+   ]
+  },
+  {
+   "id": "squier-affinity-stratocaster",
+   "nome": "Guitarra Squier Affinity Stratocaster",
+   "imagem": "https://m.media-amazon.com/images/I/616JR6Hw7-L._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Guitarra",
+     "url": "https://meli.la/17S5qPJ"
+    },
+    {
+     "rotulo": "Guitarra",
+     "url": "https://www.amazon.com.br/dp/B091BKCTK6?tag=awhuuu-20"
+    },
+    {
+     "rotulo": "Guitarra",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/guitarra-stratocaster-affinity-series-3-color-sunburst-0378000500-squier-by-fender/p/ae7g0b4dk8/im/iigu/"
+    }
+   ]
+  },
+  {
+   "id": "boss-katana-mini",
+   "nome": "Amplificador Boss Katana Mini",
+   "imagem": "https://m.media-amazon.com/images/I/91bwjO4OHdL._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Amplificador",
+     "url": "https://meli.la/24cQrHm"
+    },
+    {
+     "rotulo": "Amplificador",
+     "url": "https://www.amazon.com.br/dp/B072XKP8TH?tag=awhuuu-20"
+    }
+   ]
+  },
+  {
+   "id": "fender-frontman-20g",
+   "nome": "Amplificador Fender Frontman 20G",
+   "imagem": "https://m.media-amazon.com/images/I/91oBIDdLNIL._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Amplificador",
+     "url": "https://www.amazon.com.br/dp/B0FY79PN2S?tag=awhuuu-20"
+    },
+    {
+     "rotulo": "Amplificador",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/amplificador-de-guitarra-fender-frontman-20g-20w-6-garantia-de-2-anos/p/cf7g603927/im/ampg/"
+    }
+   ]
+  },
+  {
+   "id": "big-mama-thornton-the-very-best-of",
+   "nome": "The Very Best of Big Mama Thornton",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_759283-CBT121555995995_112026-O.webp",
+   "ofertas": [
+    {
+     "rotulo": "CD",
+     "url": "https://meli.la/1MneyoV"
+    }
+   ],
+   "banda": "big-mama-thornton"
+  },
+  {
+   "id": "big-mama-thornton-best-of-1951-58",
+   "nome": "The Best of Big Mama Thornton 1951-58",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_640214-CBT119687186094_112026-O.webp",
+   "ofertas": [
+    {
+     "rotulo": "Vinil",
+     "url": "https://meli.la/274cYC9"
+    },
+    {
+     "rotulo": "Vinil",
+     "url": "https://www.amazon.com.br/dp/B0BXFD4SBL?tag=awhuuu-20"
+    }
+   ],
+   "banda": "big-mama-thornton"
+  },
+  {
+   "id": "big-mama-thornton-the-story-of-my-blues",
+   "nome": "The Story of My Blues, os singles de Big Mama Thornton",
+   "imagem": "https://m.media-amazon.com/images/P/B07SZGSXJL.01._SCLZZZZZZZ_SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "CD",
+     "url": "https://www.amazon.com.br/dp/B07SZGSXJL?tag=awhuuu-20"
+    }
+   ],
+   "banda": "big-mama-thornton"
+  },
+  {
+   "id": "livro-keith-moon-tony-fletcher",
+   "nome": "Keith Moon: a vida e a morte de uma lenda do rock, de Tony Fletcher",
+   "imagem": "https://m.media-amazon.com/images/I/815gtvzl9-L._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Livro",
+     "url": "https://meli.la/2bAEQFc"
+    },
+    {
+     "rotulo": "Livro",
+     "url": "https://www.amazon.com.br/dp/655537151X?tag=awhuuu-20"
+    }
+   ],
+   "banda": "the-who"
+  },
+  {
+   "id": "the-who-the-who-sell-out",
+   "nome": "The Who Sell Out (1967)",
+   "imagem": "https://m.media-amazon.com/images/I/717zRZyRKZL._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Vinil importado",
+     "url": "https://www.amazon.com.br/dp/B00AY0JCDW?tag=awhuuu-20"
+    },
+    {
+     "rotulo": "CD remasterizado",
+     "url": "https://www.amazon.com.br/dp/B000002OX5?tag=awhuuu-20"
+    }
+   ],
+   "banda": "the-who"
+  },
+  {
+   "id": "coturno-cinco-fivelas",
+   "nome": "Coturno de couro com 5 fivelas",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_618352-MLB53825050501_022023-P.webp",
+   "ofertas": [
+    {
+     "rotulo": "Coturno",
+     "url": "https://meli.la/2yT2uZp"
+    }
+   ]
+  },
+  {
+   "id": "jaqueta-motoqueiro-couro-ecologico",
+   "nome": "Jaqueta motoqueiro de couro ecológico",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_918075-MLB111510674830_062026-P.webp",
+   "ofertas": [
+    {
+     "rotulo": "Jaqueta",
+     "url": "https://meli.la/2Cmaa7D"
+    }
+   ]
+  },
+  {
+   "id": "calca-skinny-rasgada",
+   "nome": "Calça skinny preta rasgada",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_795719-MLB108102615694_032026-P.webp",
+   "ofertas": [
+    {
+     "rotulo": "Calça",
+     "url": "https://meli.la/15DeBte"
+    }
+   ]
+  },
+  {
+   "id": "saia-xadrez-plissada",
+   "nome": "Saia xadrez plissada preta e vermelha",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_678314-MLB98671987808_112025-P.webp",
+   "ofertas": [
+    {
+     "rotulo": "Saia",
+     "url": "https://meli.la/334pVz1"
+    }
+   ]
+  },
+  {
+   "id": "cinto-de-piramides",
+   "nome": "Cinto de pirâmides",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_931038-MLB79245405588_092024-P.webp",
+   "ofertas": [
+    {
+     "rotulo": "Cinto",
+     "url": "https://meli.la/1RroVBB"
+    }
+   ]
+  },
+  {
+   "id": "bracelete-spikes",
+   "nome": "Bracelete de couro com spikes",
+   "ofertas": [
+    {
+     "rotulo": "Bracelete",
+     "url": "https://meli.la/2fdQ6oQ"
+    }
+   ]
+  },
+  {
+   "id": "corrente-de-calca",
+   "nome": "Corrente dupla para calça",
+   "ofertas": [
+    {
+     "rotulo": "Corrente",
+     "url": "https://meli.la/1RYMJaw"
+    }
+   ]
+  },
+  {
+   "id": "led-zeppelin-celebration-day",
+   "nome": "Celebration Day",
+   "imagem": "https://m.media-amazon.com/images/I/71YtNK+qEkL._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "CD importado",
+     "url": "https://www.amazon.com.br/dp/B009E3EY38?tag=awhuuu-20"
+    }
+   ],
+   "banda": "led-zeppelin"
+  },
+  {
+   "id": "legiao-urbana-que-pais-e-este",
+   "nome": "Que País É Este (1987)",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_978568-MLA99516630602_112025-O.webp",
+   "ofertas": [
+    {
+     "rotulo": "CD",
+     "url": "https://meli.la/2EcanGN"
+    }
+   ],
+   "banda": "legiao-urbana"
+  },
+  {
+   "id": "livro-memorias-de-um-legionario",
+   "nome": "Memórias de um legionário, de Dado Villa-Lobos",
+   "imagem": "https://m.media-amazon.com/images/I/91f6fUhvnHL._SY522_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Kindle",
+     "url": "https://www.amazon.com.br/dp/B01I00AW9A?tag=awhuuu-20"
+    }
+   ],
+   "banda": "legiao-urbana"
+  },
+  {
+   "id": "dvd-rock-brasilia-era-de-ouro",
+   "nome": "Rock Brasília, Era de Ouro, de Vladimir Carvalho",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_961140-MLB46232549954_062021-O-dvd-c-luva-rock-brasilia--canal-brasil.webp",
+   "ofertas": [
+    {
+     "rotulo": "DVD",
+     "url": "https://meli.la/135xY9z"
+    }
+   ]
+  },
+  {
+   "id": "dvd-madame-sata-2002",
+   "nome": "Madame Satã, de Karim Aïnouz (2002)",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_790226-MLB117314983204_102026-O.webp",
+   "ofertas": [
+    {
+     "rotulo": "DVD",
+     "url": "https://meli.la/1dBQVDr"
+    }
+   ]
+  },
+  {
+   "id": "titas-titas-1984",
+   "nome": "Titãs (1984)",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_996599-MLB70746410066_072023-O-cd-titas--sonifera-ilha-primeiro-album--lacrado-.webp",
+   "ofertas": [
+    {
+     "rotulo": "CD",
+     "url": "https://meli.la/2KWuAgh"
+    }
+   ],
+   "banda": "titas"
+  },
+  {
+   "id": "ira-vivendo-e-nao-aprendendo",
+   "nome": "Vivendo e Não Aprendendo (1986)",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_999252-MLB118309545168_102026-O-cd-ira--vivendo-e-nao-aprendendo-novo.webp",
+   "ofertas": [
+    {
+     "rotulo": "CD",
+     "url": "https://meli.la/1Deee1a"
+    }
+   ],
+   "banda": "ira"
+  },
+  {
+   "id": "pogues-if-i-should-fall-from-grace-with-god",
+   "nome": "The Pogues, If I Should Fall from Grace with God (1988)",
+   "imagem": "https://m.media-amazon.com/images/I/41gTUHDzYYL._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "CD",
+     "url": "https://www.amazon.com.br/dp/B000683TSG?tag=awhuuu-20"
+    }
+   ]
+  },
+  {
+   "id": "livro-fora-dos-trilhos-rudy-sarzo",
+   "nome": "Fora dos Trilhos, de Rudy Sarzo",
+   "ofertas": [
+    {
+     "rotulo": "Livro",
+     "url": "https://www.amazon.com.br/dp/6555375590?tag=awhuuu-20"
+    }
+   ],
+   "banda": "ozzy-osbourne"
+  },
+  {
+   "id": "kiss-love-gun",
+   "imagem": "https://m.media-amazon.com/images/I/61jATYeNqWL._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Vinil",
+     "url": "https://www.amazon.com.br/dp/B00IN69MK2?tag=awhuuu-20"
+    },
+    {
+     "rotulo": "CD",
+     "url": "https://www.amazon.com.br/dp/B000001EL7?tag=awhuuu-20"
+    }
+   ],
+   "banda": "kiss",
+   "so_ofertas": true
+  },
+  {
+   "id": "nirvana-mtv-unplugged-in-new-york",
+   "imagem": "https://m.media-amazon.com/images/I/41ZFzc8K2bL._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "CD",
+     "url": "https://meli.la/1Z1TvMD"
+    }
+   ],
+   "banda": "nirvana",
+   "so_ofertas": true
+  },
+  {
+   "id": "the-beatles-please-please-me",
+   "ofertas": [
+    {
+     "rotulo": "Vinil",
+     "url": "https://www.amazon.com.br/dp/B0041KVX1K?tag=awhuuu-20"
+    }
+   ],
+   "banda": "the-beatles",
+   "so_ofertas": true
+  },
+  {
+   "id": "livro-rock-in-rio-a-historia",
+   "nome": "Rock in Rio, a história, de Luiz Felipe Carneiro",
+   "ofertas": [
+    {
+     "rotulo": "Livro",
+     "url": "https://www.amazon.com.br/dp/6555670592?tag=awhuuu-20"
+    }
+   ]
+  },
+  {
+   "id": "toca-discos-at-lp60x",
+   "ofertas": [
+    {
+     "rotulo": "Toca-discos",
+     "url": "https://meli.la/25XQa2r"
+    },
+    {
+     "rotulo": "Toca-discos",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/toca-discos-vinil-audio-technica-automatico-at-lp60x-bk/p/hdad87hck0/ea/auvt/"
+    }
+   ],
+   "so_ofertas": true
+  },
+  {
+   "id": "sister-rosetta-tharpe-absolutely-essential",
+   "nome": "Absolutely Essential, gravações de Sister Rosetta Tharpe",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_646404-CBT119994483362_112026-O-sister-rosetta-tharpe--absolutely-essential-3-cd.webp",
+   "ofertas": [
+    {
+     "rotulo": "CD triplo",
+     "url": "https://meli.la/2ydrBuB"
+    }
+   ],
+   "banda": "sister-rosetta-tharpe"
+  },
+  {
+   "id": "sister-rosetta-tharpe-shout-sister-shout",
+   "nome": "Shout, Sister, Shout! The Rock'n'Roll Originator 1938-56",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_814398-CBT121413312127_112026-O-sister-rosetta-tharpe--shout-sister-shout-the-rock-n.webp",
+   "ofertas": [
+    {
+     "rotulo": "Vinil",
+     "url": "https://meli.la/2xxcUXS"
+    },
+    {
+     "rotulo": "Vinil",
+     "url": "https://www.amazon.com.br/dp/B0DVZLD85K?tag=awhuuu-20"
+    }
+   ],
+   "banda": "sister-rosetta-tharpe"
+  },
+  {
+   "id": "livro-shout-sister-shout-gayle-wald",
+   "nome": "Shout, Sister, Shout!, a biografia de Gayle Wald",
+   "imagem": "https://m.media-amazon.com/images/I/91CYn2L0jiL._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Livro (em inglês)",
+     "url": "https://www.amazon.com.br/dp/0807011843?tag=awhuuu-20"
+    }
+   ],
+   "banda": "sister-rosetta-tharpe"
+  },
+  {
+   "id": "audio-technica-at-lp70x",
+   "nome": "Toca-discos Audio-Technica AT-LP70X",
+   "imagem": "https://m.media-amazon.com/images/I/5154XhR-8WL._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Toca-discos",
+     "url": "https://meli.la/1wMQDcj"
+    },
+    {
+     "rotulo": "Toca-discos",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/toca-discos-audio-technica-atlp70xbgc-acionamento-por-correia-automatico-preto-e-cinza-audio/p/egkg0ekhg8/ea/auvt/"
+    },
+    {
+     "rotulo": "Toca-discos",
+     "url": "https://www.amazon.com.br/dp/B0DJBZ9NS1?tag=awhuuu-20"
+    }
+   ]
+  },
+  {
+   "id": "audio-technica-at-lp120xusb",
+   "nome": "Toca-discos Audio-Technica AT-LP120XUSB",
+   "imagem": "https://m.media-amazon.com/images/I/71Z-XF+7ChL._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Toca-discos",
+     "url": "https://meli.la/1WVo7xf"
+    },
+    {
+     "rotulo": "Toca-discos",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/toca-discos-audiotechnica-atlp120xusb-direct-drive-usb-profissional-preto-audio-technica/p/bchc7809hd/ea/auvt/"
+    },
+    {
+     "rotulo": "Toca-discos",
+     "url": "https://www.amazon.com.br/dp/B07N3S4X3P?tag=awhuuu-20"
+    }
+   ]
+  },
+  {
+   "id": "jbl-spinner-bt",
+   "nome": "Toca-discos JBL Spinner BT",
+   "imagem": "https://m.media-amazon.com/images/I/61YEM74AYEL._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Toca-discos",
+     "url": "https://meli.la/1ECvNGr"
+    },
+    {
+     "rotulo": "Toca-discos",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/toca-discos-jbl-spinner-bluetooth-acionamento-por-correia-cor-preto-110v-220v/p/db82dkkd53/ea/auvt/"
+    },
+    {
+     "rotulo": "Toca-discos",
+     "url": "https://www.amazon.com.br/dp/B0CYHJHN9R?tag=awhuuu-20"
+    }
+   ]
+  },
+  {
+   "id": "edifier-r1280t",
+   "nome": "Caixas de som Edifier R1280T",
+   "imagem": "https://m.media-amazon.com/images/I/71o5w0ZfptL._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Caixas",
+     "url": "https://www.amazon.com.br/dp/B00GBN50SC?tag=awhuuu-20"
+    },
+    {
+     "rotulo": "Caixas",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/caixa-de-som-42w-rms-bivolt-para-home-audio-r1280t-edifier-madeira/p/hf8864b3e3/ea/cxsm/"
+    }
+   ]
+  },
+  {
+   "id": "edifier-r1280db",
+   "nome": "Caixas de som Edifier R1280DB",
+   "imagem": "https://m.media-amazon.com/images/I/71uns38a7BL._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Caixas",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/caixa-de-som-monitor-de-audio-r1280db-bluetooth-bivolt-42w-rms-edifier-madeira/p/bba8f282jd/in/mnpc/"
+    },
+    {
+     "rotulo": "Caixas",
+     "url": "https://www.amazon.com.br/dp/B01NCTGH9M?tag=awhuuu-20"
+    },
+    {
+     "rotulo": "Caixas",
+     "url": "https://meli.la/1JGJmRK"
+    }
+   ]
+  },
+  {
+   "id": "david-bowie-ziggy-stardust",
+   "nome": "David Bowie, The Rise and Fall of Ziggy Stardust",
+   "imagem": "https://m.media-amazon.com/images/I/61YkcTlelRL._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Vinil",
+     "url": "https://www.amazon.com.br/dp/B09Z278TXX?tag=awhuuu-20"
+    }
+   ],
+   "banda": "david-bowie"
+  },
+  {
+   "id": "creedence-green-river",
+   "nome": "Creedence Clearwater Revival, Green River",
+   "imagem": "https://m.media-amazon.com/images/I/81XApJiz-KL._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Vinil",
+     "url": "https://www.amazon.com.br/dp/B0DP566GNQ?tag=awhuuu-20"
+    }
+   ]
+  },
+  {
+   "id": "warren-zevon-excitable-boy",
+   "nome": "Warren Zevon, Excitable Boy",
+   "imagem": "https://m.media-amazon.com/images/I/71JSS3HP3gL._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Vinil",
+     "url": "https://www.amazon.com.br/dp/B0H7217GF9?tag=awhuuu-20"
+    }
+   ]
+  }
+ ]
+}

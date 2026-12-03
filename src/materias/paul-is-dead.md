@@ -93,20 +93,17 @@ lugares:
     lat: -27.6683
     lng: -48.5378
 achados:
-  - nome: "CD: Abbey Road, o disco da capa que virou 'prova' (1969) — Mercado Livre"
-    url: "https://meli.la/27Lcx86"
+  - nome: "CD: Abbey Road, o disco da capa que virou 'prova' (1969)"
+    url: "p:the-beatles-abbey-road"
     imagem: "https://m.media-amazon.com/images/I/71fuxIMM+VL._SL500_.jpg"
-  - nome: "Vinil: Abbey Road, edição de 50 anos — Amazon"
-    url: "https://www.amazon.com.br/dp/B07WSJCPZM?tag=awhuuu-20"
-    imagem: "https://m.media-amazon.com/images/I/71fuxIMM+VL._SL500_.jpg"
-  - nome: "CD: Paul Is Live, o ao vivo de 1993 com a capa que zomba do boato — Mercado Livre"
-    url: "https://meli.la/2bqMMiF"
+  - nome: "CD: Paul Is Live, o ao vivo de 1993 com a capa que zomba do boato"
+    url: "p:the-beatles-paul-is-live"
     imagem: "https://http2.mlstatic.com/D_NQ_NP_680833-MLA99469890342_112025-O.webp"
-  - nome: "CD: Sgt. Pepper's Lonely Hearts Club Band, a capa do túmulo de flores (1967) — Mercado Livre"
-    url: "https://meli.la/25wbafL"
+  - nome: "CD: Sgt. Pepper's Lonely Hearts Club Band, a capa do túmulo de flores (1967)"
+    url: "p:the-beatles-sgt-pepper-s-lonely-hearts-club-band"
     imagem: "https://m.media-amazon.com/images/I/91wePXK9jfL._SL500_.jpg"
-  - nome: "Livro: John & Paul, uma história de amor em canções, de Ian Leslie — Amazon"
-    url: "https://www.amazon.com.br/dp/6555118547?tag=awhuuu-20"
+  - nome: "Livro: John & Paul, uma história de amor em canções, de Ian Leslie"
+    url: "p:the-beatles-john-paul-uma-historia-de-amor-em-cancoes"
     imagem: "https://m.media-amazon.com/images/I/81RvHa8yrwL._SL500_.jpg"
 youtube_playlist: PLNeaWzSP4JOo
 ---
@@ -144,7 +141,7 @@ E então Abbey Road. A capa virou um cortejo fúnebre: John de branco, a figura 
 
 {% video "45cYwDMibGo", "\"Come Together\", a faixa que abre Abbey Road, o disco cuja capa virou prova de assassinato.", "canal oficial dos Beatles" %}
 
-{% produto "CD: Abbey Road (1969)", "https://meli.la/27Lcx86", "https://m.media-amazon.com/images/I/71fuxIMM+VL._SL500_.jpg", "O disco da capa mais investigada do rock. R$ 35 no Mercado Livre, edição em envelope de papelão; o anúncio marcava as últimas cinco unidades." %}
+{% produto "CD: Abbey Road (1969)", "p:the-beatles-abbey-road", "https://m.media-amazon.com/images/I/71fuxIMM+VL._SL500_.jpg", "O disco da capa mais investigada do rock. R$ 35 no Mercado Livre, edição em envelope de papelão; o anúncio marcava as últimas cinco unidades." %}
 
 ## O Fusca que virou peça de museu
 
@@ -202,7 +199,7 @@ O Brasil só viu Paul ao vivo vinte anos depois do enterro imaginário, na turn�
 
 Em 1993, Paul fechou a piada pessoalmente. Batizou o disco ao vivo daquele ano de Paul Is Live, Paul está vivo, com uma capa que imita a de Abbey Road e brinca com as pistas.
 
-{% produto "CD: Paul Is Live (1993)", "https://meli.la/2bqMMiF", "https://http2.mlstatic.com/D_NQ_NP_680833-MLA99469890342_112025-O.webp", "O ao vivo com a capa que zomba do boato. R$ 39 no Mercado Livre, novo e importado, vendido pela loja oficial Universo Cultural." %}
+{% produto "CD: Paul Is Live (1993)", "p:the-beatles-paul-is-live", "https://http2.mlstatic.com/D_NQ_NP_680833-MLA99469890342_112025-O.webp", "O ao vivo com a capa que zomba do boato. R$ 39 no Mercado Livre, novo e importado, vendido pela loja oficial Universo Cultural." %}
 
 Santa Catarina também recebeu o morto, duas vezes. Paul tocou no Estádio da Ressacada, em Florianópolis, em 25 de abril de 2012, e voltou em 19 de outubro de 2024, no último show brasileiro da turnê Got Back, para 33 mil pessoas, segundo a NSC Total. Cinquenta e cinco anos depois da resenha, o defunto ainda fazia um show de cerca de três horas, com mais de trinta músicas.
 

@@ -62,15 +62,15 @@ lugares:
     lng: -43.1925
     aproximado: true
 achados:
-  - nome: "CD: Barão Vermelho (1982), o primeiro disco da banda — Amazon"
-    url: "https://www.amazon.com.br/dp/B00A8ZZ30E?tag=awhuuu-20"
+  - nome: "CD: Barão Vermelho (1982), o primeiro disco da banda"
+    url: "p:barao-vermelho-barao-vermelho-1982"
     imagem: "https://m.media-amazon.com/images/I/7194pn5HufL._SL500_.jpg"
-  - nome: "Livro: Circo Voador, a nave (Maria Juçá), esgotado, em sebo — Amazon"
-    url: "https://www.amazon.com.br/dp/8591636007?tag=awhuuu-20"
-  - nome: "E-book: Circo Voador, voos ousados da cultura e da democracia, 1982-1996 (Adam Tomy Vasques Vidal) — Amazon"
-    url: "https://www.amazon.com.br/dp/B00EEELNM2?tag=awhuuu-20"
+  - nome: "Livro: Circo Voador, a nave (Maria Juçá), esgotado, em sebo"
+    url: "p:livro-circo-voador-a-nave"
+  - nome: "E-book: Circo Voador, voos ousados da cultura e da democracia, 1982-1996 (Adam Tomy Vasques Vidal)"
+    url: "p:ebook-circo-voador-voos-ousados"
   - nome: "Camiseta Lobo da Lua Cheia (Uma Penca)"
-    url: "https://umapenca.com/awhuuu/camiseta/lobo-da-lua-cheia-479410.html"
+    url: "p:camiseta-lobo-da-lua-cheia"
 youtube_playlist: PLEg-HUQmQIck
 ---
 No verão de 1982, quem passava de noite pelo Arpoador via uma lona azul e branca acesa no canto da praia, entre o mar e as pedras. Dentro, gente de bermuda e de chinelo, uma banda sem disco no palco e uma plateia que ainda não sabia o nome dela. Do lado de fora, a ditadura ainda mandava no país. Debaixo da lona, quem mandava era quem estava em cima do palco.
@@ -107,7 +107,7 @@ Seis meses depois, em 23 de abril de 1983, a casa comemorou com uma noite chamad
 
 O Barão Vermelho, com Cazuza no microfone, já tinha um disco na praça, lançado em 1982 e gravado em poucos dias, com quase nenhum dinheiro. É um dos discos de estreia mais crus do rock brasileiro, e soa até hoje como aquelas noites debaixo da lona.
 
-{% produto "CD: Barão Vermelho (1982), o primeiro disco", "https://www.amazon.com.br/dp/B00A8ZZ30E?tag=awhuuu-20", "https://m.media-amazon.com/images/I/7194pn5HufL._SL500_.jpg", "A estreia do Barão, com Cazuza, a banda que fez a lona decolar na Lapa. R$ 57 na Amazon (preço de 2/12)." %}
+{% produto "CD: Barão Vermelho (1982), o primeiro disco", "p:barao-vermelho-barao-vermelho-1982", "https://m.media-amazon.com/images/I/7194pn5HufL._SL500_.jpg", "A estreia do Barão, com Cazuza, a banda que fez a lona decolar na Lapa. R$ 57 na Amazon (preço de 2/12)." %}
 
 ## Da plateia pequena à lona lotada
 

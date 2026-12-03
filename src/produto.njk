@@ -27,10 +27,10 @@
       <div class="produto-acoes">
         <div class="loja-lojas produto-ofertas">
           {% for o in p.ofertas %}
-          <a class="loja-botao" href="{{ o.url }}" target="_blank" rel="sponsored noopener" data-umami-event="oferta" data-umami-event-produto="{{ p.id }}" data-umami-event-loja="{{ o.loja }}">{{ o.rotulo }} · {{ o.preco }} · {{ o.loja }}</a>
+          <a class="loja-botao" href="{{ o.url }}" target="_blank" rel="sponsored noopener" data-umami-event="oferta" data-umami-event-produto="{{ p.id }}" data-umami-event-loja="{{ o.loja }}">{{ [o.rotulo, o.preco, o.loja] | select | join(" · ") }}</a>
           {% endfor %}
         </div>
-        <p class="aviso miudo">Preço conferido em {{ p.ofertas[0].precos_em or p.precos_em }}{% if p.ofertas.length > 1 and p.ofertas[0].precos_em and p.precos_em != p.ofertas[0].precos_em %} (as outras ofertas, em {{ p.precos_em }}){% endif %}; pode ter mudado na loja. {{ site.aviso_afiliados }}</p>
+        <p class="aviso miudo">{% set quando = p.ofertas[0].precos_em or p.precos_em %}{% if quando %}Preço conferido em {{ quando }}{% if p.ofertas.length > 1 and p.ofertas[0].precos_em and p.precos_em and p.precos_em != p.ofertas[0].precos_em %} (as outras ofertas, em {{ p.precos_em }}){% endif %}; pode ter mudado na loja.{% else %}Confira o preço na loja antes de comprar.{% endif %} {{ site.aviso_afiliados }}</p>
         {% if p.bandaNome %}<p><a class="botao contorno" href="/bandas/{{ p.banda }}/#leve-pra-casa">Mais de {{ p.bandaNome }}</a></p>{% else %}<p><a class="botao contorno" href="/links/">Outros achados do lobo</a></p>{% endif %}
       </div>
     </div>

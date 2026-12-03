@@ -71,5 +71,30 @@ export default function () {
     porId[p.id] = p;
   }
 
+  // produtos citados nas matérias (catalogo.json): novos, ou ofertas a mais para um produto que já existe
+  for (const c of ler("./catalogo.json").produtos) {
+    const ofertas = c.ofertas.map((o) => ({ ...o, loja: loja(o.url) }));
+    const alvo = porId[c.id];
+    if (alvo) {
+      for (const o of ofertas) if (!alvo.ofertas.some((x) => x.url === o.url)) alvo.ofertas.push(o);
+      if (!alvo.imagem && c.imagem) alvo.imagem = c.imagem;
+      continue;
+    }
+    const p = {
+      id: c.id,
+      nome: c.nome,
+      nota: c.nota || "",
+      imagem: c.imagem || "",
+      banda: c.banda || null,
+      bandaNome: c.banda ? nomeBanda[c.banda] || c.banda : null,
+      secao: null,
+      precos_em: null,
+      ofertas,
+      achados: []
+    };
+    lista.push(p);
+    porId[p.id] = p;
+  }
+
   return { lista, porId };
 }

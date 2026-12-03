@@ -119,20 +119,17 @@ lugares:
     lng: -74.0060
     aproximado: true
 achados:
-  - nome: "CD: The Very Best of Big Mama Thornton, com o Hound Dog original (Mercado Livre)"
-    url: "https://meli.la/1MneyoV"
+  - nome: "CD: The Very Best of Big Mama Thornton, com o Hound Dog original"
+    url: "p:big-mama-thornton-the-very-best-of"
     imagem: "https://http2.mlstatic.com/D_NQ_NP_759283-CBT121555995995_112026-O.webp"
-  - nome: "Vinil: Best of Big Mama Thornton 1951-58 (Mercado Livre)"
-    url: "https://meli.la/274cYC9"
+  - nome: "Vinil: Best of Big Mama Thornton 1951-58"
+    url: "p:big-mama-thornton-best-of-1951-58"
     imagem: "https://http2.mlstatic.com/D_NQ_NP_640214-CBT119687186094_112026-O.webp"
-  - nome: "Vinil: The Best of Big Mama Thornton 1951-58 (Amazon)"
-    url: "https://www.amazon.com.br/dp/B0BXFD4SBL?tag=awhuuu-20"
-    imagem: "https://m.media-amazon.com/images/P/B0BXFD4SBL.01._SCLZZZZZZZ_SL500_.jpg"
-  - nome: "CD: The Story of My Blues, os singles de Big Mama Thornton de 1951 a 1961 (Amazon)"
-    url: "https://www.amazon.com.br/dp/B07SZGSXJL?tag=awhuuu-20"
+  - nome: "CD: The Story of My Blues, os singles de Big Mama Thornton de 1951 a 1961"
+    url: "p:big-mama-thornton-the-story-of-my-blues"
     imagem: "https://m.media-amazon.com/images/P/B07SZGSXJL.01._SCLZZZZZZZ_SL500_.jpg"
-  - nome: "CD: Elvis Presley, 30 #1 Hits, com a versão de 1956 (Mercado Livre)"
-    url: "https://meli.la/2N57ii4"
+  - nome: "CD: Elvis Presley, 30 #1 Hits, com a versão de 1956"
+    url: "p:elvis-30-hits"
     imagem: "https://http2.mlstatic.com/D_NQ_NP_865056-MLA99591696390_122025-O.webp"
 youtube_playlist: PLUH9cEgmTUq0
 ---
@@ -166,7 +163,7 @@ O próprio Otis entrou na briga. Em outubro de 1956, já com a música estourada
 
 Escuta a gravação com atenção. A banda segura um blues de doze compassos sem pressa, e a voz dela fica no peito, grossa, fazendo do insulto uma risada de canto de boca. No meio vêm os gritos e os latidos que a Encyclopedia of Alabama destaca. Não é música de festa. É uma mulher acertando as contas.
 
-{% produto "CD: The Very Best of Big Mama Thornton", "https://meli.la/1MneyoV", "https://http2.mlstatic.com/D_NQ_NP_759283-CBT121555995995_112026-O.webp", "O Hound Dog de 1952 e os outros singles dela. R$ 46 no Mercado Livre, novo, importado pela STMEDIA GROUP." %}
+{% produto "CD: The Very Best of Big Mama Thornton", "p:big-mama-thornton-the-very-best-of", "https://http2.mlstatic.com/D_NQ_NP_759283-CBT121555995995_112026-O.webp", "O Hound Dog de 1952 e os outros singles dela. R$ 46 no Mercado Livre, novo, importado pela STMEDIA GROUP." %}
 
 ## O gato que quase quebrou a Sun
 
@@ -196,7 +193,7 @@ O disco passou 11 semanas no topo da parada pop. Foi daí em diante que Leiber e
 
 Stoller sempre defendeu que Elvis não tirou nada de Big Mama, porque gravou a versão dos Bellboys, não a dela. Em 2022, ele repetiu isso à American Songwriter, e acrescentou que a gravação de Elvis não tinha o balanço da dela, que era fantástico. Tecnicamente, ele tem razão. Mas eu sou um monstro de retalhos e sei que uma costura não apaga o tecido de baixo. Sem a gravação de Big Mama, não existe a versão dos Bellboys, nem o processo da Sun, nem o basset hound de cartola.
 
-{% produto "CD: Elvis Presley, 30 #1 Hits", "https://meli.la/2N57ii4", "https://http2.mlstatic.com/D_NQ_NP_865056-MLA99591696390_122025-O.webp", "A versão de 1956, para ouvir lado a lado com a dela. R$ 132 no Mercado Livre, novo." %}
+{% produto "CD: Elvis Presley, 30 #1 Hits", "p:elvis-30-hits", "https://http2.mlstatic.com/D_NQ_NP_865056-MLA99591696390_122025-O.webp", "A versão de 1956, para ouvir lado a lado com a dela. R$ 132 no Mercado Livre, novo." %}
 
 ## Outra música dela, outra voz famosa
 

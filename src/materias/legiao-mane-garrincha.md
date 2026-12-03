@@ -74,14 +74,14 @@ lugares:
     lat: -15.7924
     lng: -47.8794
 achados:
-  - nome: "CD: Que País É Este (1987), o disco da turnê — Mercado Livre"
-    url: "https://meli.la/2EcanGN"
+  - nome: "CD: Que País É Este (1987), o disco da turnê"
+    url: "p:legiao-urbana-que-pais-e-este"
     imagem: "https://http2.mlstatic.com/D_NQ_NP_978568-MLA99516630602_112025-O.webp"
-  - nome: "Livro: Memórias de um legionário, de Dado Villa-Lobos (Kindle) — Amazon"
-    url: "https://www.amazon.com.br/dp/B01I00AW9A?tag=awhuuu-20"
+  - nome: "Livro: Memórias de um legionário, de Dado Villa-Lobos (Kindle)"
+    url: "p:livro-memorias-de-um-legionario"
     imagem: "https://m.media-amazon.com/images/I/91f6fUhvnHL._SY522_.jpg"
-  - nome: "DVD: Rock Brasília, Era de Ouro, de Vladimir Carvalho — Mercado Livre"
-    url: "https://meli.la/135xY9z"
+  - nome: "DVD: Rock Brasília, Era de Ouro, de Vladimir Carvalho"
+    url: "p:dvd-rock-brasilia-era-de-ouro"
     imagem: "https://http2.mlstatic.com/D_NQ_NP_961140-MLB46232549954_062021-O-dvd-c-luva-rock-brasilia--canal-brasil.webp"
 youtube_playlist: PLSE84Sb_L8xY
 ---
@@ -159,7 +159,7 @@ A Wikipédia em inglês registra que, depois do Mané Garrincha e da situação 
 
 Não sei se dá para pôr tudo isso na conta de uma noite só. Mas dá para ouvir a diferença. Que País É Este é um disco de punk ainda com a garganta de quem gritava em festa de garagem em Brasília; As Quatro Estações, o disco seguinte, é outra voz, mais baixa, mais interna, de quem parou de brigar com o público e foi conversar consigo mesmo. A banda que tinha nascido para responder à cidade passou a cantar para o país inteiro, menos para ela.
 
-{% produto "CD: Que País É Este (1987)", "https://meli.la/2EcanGN", "https://http2.mlstatic.com/D_NQ_NP_978568-MLA99516630602_112025-O.webp", "O disco que a Legião foi lançar em casa naquela noite, com \"Faroeste Caboclo\" e a faixa-título. R$ 49 no Mercado Livre, novo, vendido pela PRESENTESLILI." %}
+{% produto "CD: Que País É Este (1987)", "p:legiao-urbana-que-pais-e-este", "https://http2.mlstatic.com/D_NQ_NP_978568-MLA99516630602_112025-O.webp", "O disco que a Legião foi lançar em casa naquela noite, com \"Faroeste Caboclo\" e a faixa-título. R$ 49 no Mercado Livre, novo, vendido pela PRESENTESLILI." %}
 
 ## Brasília, capital do rock, mesmo assim
 

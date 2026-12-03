@@ -54,46 +54,19 @@ fontes:
   - nome: "Discos de vinil atraem novos ouvintes (fala de João Augusto, da Polysom) — Diário do Pará"
     url: "https://diariodopara.com.br/entretenimento/voce/discos-de-vinil-atraem-novos-ouvintes/"
 achados:
-  - nome: "Audio-Technica AT-LP60X (Mercado Livre)"
-    url: "https://meli.la/25XQa2r"
-  - nome: "Audio-Technica AT-LP60X (Magalu)"
-    url: "https://www.magazinevoce.com.br/magazineawhuuu/toca-discos-vinil-audio-technica-automatico-at-lp60x-bk/p/hdad87hck0/ea/auvt/"
-  - nome: "Audio-Technica AT-LP60X (Amazon)"
-    url: "https://www.amazon.com.br/dp/B07N3XJ66N?tag=awhuuu-20"
-    imagem: "https://m.media-amazon.com/images/I/71DflzPLBCL._SL500_.jpg"
-  - nome: "Audio-Technica AT-LP70X (Mercado Livre)"
-    url: "https://meli.la/1wMQDcj"
-  - nome: "Audio-Technica AT-LP70X (Magalu)"
-    url: "https://www.magazinevoce.com.br/magazineawhuuu/toca-discos-audio-technica-atlp70xbgc-acionamento-por-correia-automatico-preto-e-cinza-audio/p/egkg0ekhg8/ea/auvt/"
-  - nome: "Audio-Technica AT-LP70X (Amazon)"
-    url: "https://www.amazon.com.br/dp/B0DJBZ9NS1?tag=awhuuu-20"
-    imagem: "https://m.media-amazon.com/images/I/5154XhR-8WL._SL500_.jpg"
-  - nome: "Audio-Technica AT-LP120XUSB (Mercado Livre)"
-    url: "https://meli.la/1WVo7xf"
-  - nome: "Audio-Technica AT-LP120XUSB (Magalu)"
-    url: "https://www.magazinevoce.com.br/magazineawhuuu/toca-discos-audiotechnica-atlp120xusb-direct-drive-usb-profissional-preto-audio-technica/p/bchc7809hd/ea/auvt/"
-  - nome: "Audio-Technica AT-LP120XUSB (Amazon)"
-    url: "https://www.amazon.com.br/dp/B07N3S4X3P?tag=awhuuu-20"
-    imagem: "https://m.media-amazon.com/images/I/71Z-XF+7ChL._SL500_.jpg"
-  - nome: "JBL Spinner BT (Mercado Livre)"
-    url: "https://meli.la/1ECvNGr"
-  - nome: "JBL Spinner BT (Magalu)"
-    url: "https://www.magazinevoce.com.br/magazineawhuuu/toca-discos-jbl-spinner-bluetooth-acionamento-por-correia-cor-preto-110v-220v/p/db82dkkd53/ea/auvt/"
-  - nome: "JBL Spinner BT (Amazon)"
-    url: "https://www.amazon.com.br/dp/B0CYHJHN9R?tag=awhuuu-20"
-    imagem: "https://m.media-amazon.com/images/I/61YEM74AYEL._SL500_.jpg"
-  - nome: "Caixas Edifier R1280T (Amazon)"
-    url: "https://www.amazon.com.br/dp/B00GBN50SC?tag=awhuuu-20"
+  - nome: "Audio-Technica AT-LP60X"
+    url: "p:toca-discos-at-lp60x"
+  - nome: "Audio-Technica AT-LP70X"
+    url: "p:audio-technica-at-lp70x"
+  - nome: "Audio-Technica AT-LP120XUSB"
+    url: "p:audio-technica-at-lp120xusb"
+  - nome: "JBL Spinner BT"
+    url: "p:jbl-spinner-bt"
+  - nome: "Caixas Edifier R1280T"
+    url: "p:edifier-r1280t"
     imagem: "https://m.media-amazon.com/images/I/71o5w0ZfptL._SL500_.jpg"
-  - nome: "Caixas Edifier R1280T (Magalu)"
-    url: "https://www.magazinevoce.com.br/magazineawhuuu/caixa-de-som-42w-rms-bivolt-para-home-audio-r1280t-edifier-madeira/p/hf8864b3e3/ea/cxsm/"
-  - nome: "Caixas Edifier R1280DB (Magalu)"
-    url: "https://www.magazinevoce.com.br/magazineawhuuu/caixa-de-som-monitor-de-audio-r1280db-bluetooth-bivolt-42w-rms-edifier-madeira/p/bba8f282jd/in/mnpc/"
-  - nome: "Caixas Edifier R1280DB (Amazon)"
-    url: "https://www.amazon.com.br/dp/B01NCTGH9M?tag=awhuuu-20"
-    imagem: "https://m.media-amazon.com/images/I/71uns38a7BL._SL500_.jpg"
-  - nome: "Caixas Edifier R1280DB (Mercado Livre)"
-    url: "https://meli.la/1JGJmRK"
+  - nome: "Caixas Edifier R1280DB"
+    url: "p:edifier-r1280db"
 pergunta: "Qual foi o seu primeiro toca-discos? E ele sobreviveu?"
 ---
 
@@ -127,7 +100,7 @@ O que procurar no lugar da maleta, em três itens:
 
 **Audio-Technica AT-LP60X.** O toca-discos de entrada que mais aparece nas listas de recomendação, e com razão: automático (aperta um botão, o braço desce e volta sozinho), cápsula magnética, agulha de diamante trocável e pré-amplificador embutido. Na semana da Black Friday estava entre **R$ 1.186** (Amazon) e **R$ 1.349** (Magalu, no Pix), com o Mercado Livre no meio, a R$ 1.258 no Pix. A versão vendida aqui é bivolt, de 120 a 240 volts: um problema a menos na hora de ligar.
 
-{% produto "Audio-Technica AT-LP60X", "https://www.amazon.com.br/dp/B07N3XJ66N?tag=awhuuu-20", "https://m.media-amazon.com/images/I/71DflzPLBCL._SL500_.jpg", "O primeiro toca-discos que toca disco direito: automático, cápsula magnética e pré embutido." %}
+{% produto "Audio-Technica AT-LP60X", "p:toca-discos-at-lp60x", "https://m.media-amazon.com/images/I/71DflzPLBCL._SL500_.jpg", "O primeiro toca-discos que toca disco direito: automático, cápsula magnética e pré embutido." %}
 
 Montar é coisa de dez minutos: encaixar a correia no motor, girar o prato, tirar a trava do braço e a capinha da agulha, escolher a chave LINE se for ligar em caixa ativa. A própria Audio-Technica mostra o passo a passo.
 
@@ -145,7 +118,7 @@ Ou seja: é um aparelho para tocar disco bem, não para evoluir. A agulha de rep
 
 O preço é que mudou de figura. Quando a primeira versão deste guia foi escrita, no começo de novembro, ele saía por R$ 1.754 no Mercado Livre, pouco mais que o LP60X. Na semana da Black Friday, a diferença abriu: **R$ 2.019** na Amazon, R$ 2.251 no Mercado Livre e R$ 2.394 no Magalu, no Pix. Uns R$ 800 a mais que o degrau 1.
 
-{% produto "Audio-Technica AT-LP70X", "https://meli.la/1wMQDcj", "https://m.media-amazon.com/images/I/5154XhR-8WL._SL500_.jpg", "O automático que deixa a porta aberta para uma agulha melhor no futuro." %}
+{% produto "Audio-Technica AT-LP70X", "p:audio-technica-at-lp70x", "https://m.media-amazon.com/images/I/5154XhR-8WL._SL500_.jpg", "O automático que deixa a porta aberta para uma agulha melhor no futuro." %}
 
 Vale? Vale se você já sabe que o vinil veio para ficar e quer comprar uma vez só. Se ainda está descobrindo se é isso mesmo, o LP60X com um bom par de caixas soa melhor do que o LP70X ligado na caixinha de som do celular. Dinheiro de som se gasta primeiro onde o som sai.
 

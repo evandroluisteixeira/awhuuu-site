@@ -46,42 +46,19 @@ fontes:
   - nome: "5 great amps for the beginning guitarist — Fender"
     url: "https://www.fender.com/articles/parts-and-accessories/5-great-amps-for-the-beginning-guitarist"
 achados:
-  - nome: "Tagima TG-530 (Mercado Livre)"
-    url: "https://meli.la/11e6hSS"
-  - nome: "Tagima TG-530 (Amazon)"
-    url: "https://www.amazon.com.br/dp/B08KTS4FBG?tag=awhuuu-20"
-    imagem: "https://m.media-amazon.com/images/I/51jAam1WV-L._SL500_.jpg"
-  - nome: "Tagima TG-530 (Magalu)"
-    url: "https://www.magazinevoce.com.br/magazineawhuuu/guitarra-tagima-strato-3s-escala-clara-escudo-awh-tg-530-owh/p/hd39kb0f72/im/iigu/"
-  - nome: "Squier Debut Stratocaster (Mercado Livre)"
-    url: "https://meli.la/1SKnwsL"
-  - nome: "Squier Debut Stratocaster (Amazon)"
-    url: "https://www.amazon.com.br/dp/B0CSLNWTQ8?tag=awhuuu-20"
-    imagem: "https://m.media-amazon.com/images/I/51tmXv7cIHL._SL500_.jpg"
-  - nome: "Squier Debut Stratocaster (Magalu)"
-    url: "https://www.magazinevoce.com.br/magazineawhuuu/guitarra-fender-squier-debut-stratocaster-sunburst/p/cfde0136a6/im/iigu/"
-  - nome: "Yamaha Pacifica 012 (Mercado Livre)"
-    url: "https://meli.la/1Sioa86"
-  - nome: "Yamaha Pacifica 012 (Magalu)"
-    url: "https://www.magazinevoce.com.br/magazineawhuuu/guitarra-yamaha-pacifica-012-preta/p/802202900/im/iigu/?seller_id=aserenata"
-    imagem: "https://m.media-amazon.com/images/I/51DZUncOC6L._SL500_.jpg"
-  - nome: "Squier Affinity Stratocaster (Mercado Livre)"
-    url: "https://meli.la/17S5qPJ"
-  - nome: "Squier Affinity Stratocaster (Amazon)"
-    url: "https://www.amazon.com.br/dp/B091BKCTK6?tag=awhuuu-20"
-    imagem: "https://m.media-amazon.com/images/I/616JR6Hw7-L._SL500_.jpg"
-  - nome: "Squier Affinity Stratocaster (Magalu)"
-    url: "https://www.magazinevoce.com.br/magazineawhuuu/guitarra-stratocaster-affinity-series-3-color-sunburst-0378000500-squier-by-fender/p/ae7g0b4dk8/im/iigu/"
-  - nome: "Amplificador Boss Katana Mini (Mercado Livre)"
-    url: "https://meli.la/24cQrHm"
-  - nome: "Amplificador Boss Katana Mini (Amazon)"
-    url: "https://www.amazon.com.br/dp/B072XKP8TH?tag=awhuuu-20"
-    imagem: "https://m.media-amazon.com/images/I/91bwjO4OHdL._SL500_.jpg"
-  - nome: "Amplificador Fender Frontman 20G (Amazon)"
-    url: "https://www.amazon.com.br/dp/B0FY79PN2S?tag=awhuuu-20"
+  - nome: "Tagima TG-530"
+    url: "p:tagima-tg-530"
+  - nome: "Squier Debut Stratocaster"
+    url: "p:squier-debut-stratocaster"
+  - nome: "Yamaha Pacifica 012"
+    url: "p:yamaha-pacifica-012"
+  - nome: "Squier Affinity Stratocaster"
+    url: "p:squier-affinity-stratocaster"
+  - nome: "Amplificador Boss Katana Mini"
+    url: "p:boss-katana-mini"
+  - nome: "Amplificador Fender Frontman 20G"
+    url: "p:fender-frontman-20g"
     imagem: "https://m.media-amazon.com/images/I/91oBIDdLNIL._SL500_.jpg"
-  - nome: "Amplificador Fender Frontman 20G (Magalu)"
-    url: "https://www.magazinevoce.com.br/magazineawhuuu/amplificador-de-guitarra-fender-frontman-20g-20w-6-garantia-de-2-anos/p/cf7g603927/im/ampg/"
 pergunta: "Qual foi a sua primeira guitarra? E onde ela está hoje?"
 ---
 
@@ -111,7 +88,7 @@ Quase nunca é falta de jeito. É instrumento ruim, ou instrumento bom que ningu
 
 Na semana da Black Friday estava a **R$ 902** na Amazon, R$ 1.029 no Mercado Livre (última unidade do anúncio) e R$ 1.055 no Magalu, no Pix. É a porta de entrada mais barata deste guia que o lobo indicaria sem medo, desde que passe pelo luthier antes do primeiro ensaio.
 
-{% produto "Tagima TG-530", "https://www.amazon.com.br/dp/B08KTS4FBG?tag=awhuuu-20", "https://m.media-amazon.com/images/I/51jAam1WV-L._SL500_.jpg", "A Strat brasileira de entrada: barata, honesta e fácil de achar peça." %}
+{% produto "Tagima TG-530", "p:tagima-tg-530", "https://m.media-amazon.com/images/I/51jAam1WV-L._SL500_.jpg", "A Strat brasileira de entrada: barata, honesta e fácil de achar peça." %}
 
 ## Degrau 2: os nomes que todo mundo reconhece
 
@@ -123,7 +100,7 @@ Aqui estão as duas guitarras que mais aparecem quando alguém pergunta, em qual
 
 Estava a **R$ 1.290** no Pix no Mercado Livre, R$ 1.349 na Amazon e R$ 1.499 no Magalu, no Pix.
 
-{% produto "Squier Debut Stratocaster", "https://meli.la/1SKnwsL", "https://m.media-amazon.com/images/I/51tmXv7cIHL._SL500_.jpg", "O som clássico de Strat pelo menor preço com o nome Fender por trás." %}
+{% produto "Squier Debut Stratocaster", "p:squier-debut-stratocaster", "https://m.media-amazon.com/images/I/51tmXv7cIHL._SL500_.jpg", "O som clássico de Strat pelo menor preço com o nome Fender por trás." %}
 
 **Yamaha Pacifica 012.** A guitarra elétrica mais em conta da Yamaha, e para muita gente a melhor primeira guitarra que existe, pelo controle de qualidade: costuma chegar tocável da caixa. Tem dois singles e um humbucker na ponte, então vai do limpo ao rock pesado sem embolar. A Yamaha põe a promessa na própria página do modelo:
 
@@ -131,7 +108,7 @@ Estava a **R$ 1.290** no Pix no Mercado Livre, R$ 1.349 na Amazon e R$ 1.499 no 
 
 Estava a **R$ 1.932** no Magalu, no Pix, e R$ 1.970 no Mercado Livre. Na Amazon só apareceu um anúncio, de outra cor, a R$ 2.501: não vale.
 
-{% produto "Yamaha Pacifica 012", "https://www.magazinevoce.com.br/magazineawhuuu/guitarra-yamaha-pacifica-012-preta/p/802202900/im/iigu/?seller_id=aserenata", "https://m.media-amazon.com/images/I/51DZUncOC6L._SL500_.jpg", "A que costuma chegar tocável, com humbucker para o rock mais pesado." %}
+{% produto "Yamaha Pacifica 012", "p:yamaha-pacifica-012", "https://m.media-amazon.com/images/I/51DZUncOC6L._SL500_.jpg", "A que costuma chegar tocável, com humbucker para o rock mais pesado." %}
 
 {% video "https://www.youtube.com/watch?v=tSLn6oSZC7w", "A Pacifica 012 apresentada pela própria Yamaha", "canal oficial da Yamaha" %}
 
@@ -141,7 +118,7 @@ Se a dúvida for entre as duas: Debut para quem quer o som clássico de Strat ga
 
 **Squier Affinity Stratocaster.** Um passo acima da Debut, com acabamento melhor, ponte de dois pontos e tarraxas fechadas de eixo partido (a corda entra no furo e pronto, sem ponta espetando o dedo). É a base preferida de quem, mais tarde, quer trocar só os captadores em vez da guitarra inteira. Estava a **R$ 2.159** na Amazon (três unidades no anúncio), R$ 2.204 no Magalu, no Pix, e R$ 2.518 no Mercado Livre.
 
-{% produto "Squier Affinity Stratocaster", "https://www.amazon.com.br/dp/B091BKCTK6?tag=awhuuu-20", "https://m.media-amazon.com/images/I/616JR6Hw7-L._SL500_.jpg", "A Squier que aguenta upgrade: troca o captador, fica a guitarra." %}
+{% produto "Squier Affinity Stratocaster", "p:squier-affinity-stratocaster", "https://m.media-amazon.com/images/I/616JR6Hw7-L._SL500_.jpg", "A Squier que aguenta upgrade: troca o captador, fica a guitarra." %}
 
 ## E a usada?
 
@@ -155,7 +132,7 @@ O vídeo de lançamento da Boss tem um convidado conhecido: Andreas Kisser, do S
 
 {% video "https://www.youtube.com/watch?v=H_BPzEc84Z8", "Andreas Kisser, do Sepultura, no Katana Mini", "canal oficial da BOSS" %}
 
-{% produto "Boss Katana Mini", "https://www.amazon.com.br/dp/B072XKP8TH?tag=awhuuu-20", "https://m.media-amazon.com/images/I/91bwjO4OHdL._SL500_.jpg", "O ampli de estante que roda com pilha e tem saída de fone." %}
+{% produto "Boss Katana Mini", "p:boss-katana-mini", "https://m.media-amazon.com/images/I/91bwjO4OHdL._SL500_.jpg", "O ampli de estante que roda com pilha e tem saída de fone." %}
 
 **Fender Frontman 20G.** 20 watts, alto-falante de 8 polegadas, canal limpo e canal de distorção, entrada auxiliar e saída de fone. Mais som para tocar com os amigos, menos recursos. Estava a **R$ 1.196** na Amazon e R$ 1.395 no Magalu, no Pix.
 
