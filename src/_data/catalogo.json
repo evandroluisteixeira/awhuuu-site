@@ -98,10 +98,6 @@
    "ofertas": [
     {
      "rotulo": "Guitarra",
-     "url": "https://meli.la/1Sioa86"
-    },
-    {
-     "rotulo": "Guitarra",
      "url": "https://www.magazinevoce.com.br/magazineawhuuu/guitarra-yamaha-pacifica-012-preta/p/802202900/im/iigu/?seller_id=aserenata"
     }
    ]
@@ -708,6 +704,15 @@
     {
      "rotulo": "Livro",
      "url": "https://www.amazon.com.br/dp/1469633663?tag=awhuuu-20"
+    }
+   ]
+  },
+  {
+   "id": "nirvana-nevermind",
+   "ofertas": [
+    {
+     "rotulo": "CD remasterizado",
+     "url": "https://www.amazon.com.br/dp/B0057GYO9K?tag=awhuuu-20"
     }
    ]
   }

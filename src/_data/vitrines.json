@@ -33,11 +33,6 @@
             "imagem": "https://m.media-amazon.com/images/I/61ZhsEYnSdL._SL500_.jpg",
             "ofertas": [
               {
-                "rotulo": "CD",
-                "preco": "R$ 35",
-                "url": "https://meli.la/23mikfc"
-              },
-              {
                 "rotulo": "Vinil importado",
                 "preco": "R$ 246",
                 "url": "https://meli.la/2BwsW7T"
@@ -77,11 +72,6 @@
                 "rotulo": "CD",
                 "preco": "R$ 55",
                 "url": "https://meli.la/1mYWBCV"
-              },
-              {
-                "rotulo": "Vinil importado",
-                "preco": "R$ 300",
-                "url": "https://meli.la/1gyGYke"
               }
             ]
           },

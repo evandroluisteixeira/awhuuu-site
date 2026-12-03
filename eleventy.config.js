@@ -15,8 +15,14 @@ function comProduto(a) {
   const id = a.url.slice(2);
   const p = PRODUTOS[id];
   if (!p || !p.ofertas.length) throw new Error(`Produto "${id}" não existe no cadastro (vitrines.json, achadosDoLobo.json ou catalogo.json).`);
-  const daLoja = a.loja ? p.ofertas.find((o) => o.loja === a.loja) : null;
-  return { ...a, produto: id, url: (daLoja || p.ofertas[0]).url, imagem: a.imagem || p.imagem || "", ofertas: p.ofertas };
+  // loja e rotulo (opcionais) escolhem a oferta: "CD" acha "CD" e "CD duplo", nunca "Vinil".
+  // Se o item pede uma oferta que saiu do cadastro, o link vai para a página do produto, e não para outra oferta qualquer.
+  const pedido = a.loja || a.rotulo;
+  const escolhida = pedido
+    ? p.ofertas.find((o) => (!a.loja || o.loja === a.loja) && (!a.rotulo || String(o.rotulo || "").toLowerCase().startsWith(a.rotulo.toLowerCase())))
+    : p.ofertas[0];
+  if (!escolhida) console.warn(`[produto] ${id}: nenhuma oferta ${[a.rotulo, a.loja].filter(Boolean).join(" no ")}; o link vai para /p/${id}/`);
+  return { ...a, produto: id, url: escolhida ? escolhida.url : `/p/${id}/`, imagem: a.imagem || p.imagem || "", ofertas: p.ofertas };
 }
 
 function publicada(item) {

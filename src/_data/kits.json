@@ -12,6 +12,7 @@
         {
           "nome": "CD Nevermind, do Nirvana",
           "loja": "Mercado Livre",
+          "rotulo": "CD",
           "preco": 35,
           "url": "p:nirvana-nevermind",
           "imagem": "https://m.media-amazon.com/images/I/61ZhsEYnSdL._SL500_.jpg"
@@ -34,6 +35,7 @@
         {
           "nome": "CD Nevermind, do Nirvana",
           "loja": "Mercado Livre",
+          "rotulo": "CD",
           "preco": 35,
           "url": "p:nirvana-nevermind",
           "imagem": "https://m.media-amazon.com/images/I/61ZhsEYnSdL._SL500_.jpg"
@@ -41,6 +43,7 @@
         {
           "nome": "CD MTV Unplugged in New York, do Nirvana",
           "loja": "Mercado Livre",
+          "rotulo": "CD",
           "preco": 39,
           "url": "p:nirvana-mtv-unplugged-in-new-york",
           "imagem": "/img/capas/unplugged.jpg"
