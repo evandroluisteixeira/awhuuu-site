@@ -7,15 +7,15 @@
     {
       "nome": "Amigo secreto",
       "faixa": "até R$ 50",
-      "texto": "O Nevermind em CD e um detalhe de couro para o pulso.",
+      "texto": "O primeiro disco dos Beatles em CD e um detalhe de couro para o pulso.",
       "itens": [
         {
-          "nome": "CD Nevermind, do Nirvana",
+          "nome": "CD Please Please Me, dos Beatles",
           "loja": "Mercado Livre",
           "rotulo": "CD",
           "preco": 35,
-          "url": "p:nirvana-nevermind",
-          "imagem": "https://m.media-amazon.com/images/I/61ZhsEYnSdL._SL500_.jpg"
+          "url": "p:the-beatles-please-please-me",
+          "imagem": "https://m.media-amazon.com/images/I/81eir5QTKhL._SL500_.jpg"
         },
         {
           "nome": "Pulseira de couro com spikes",
@@ -30,16 +30,8 @@
     {
       "nome": "Kit grunge",
       "faixa": "até R$ 100",
-      "texto": "Os dois discos que todo mundo devia ter, e a camiseta para ir junto.",
+      "texto": "O Unplugged em CD e a camiseta do In Utero para ir junto.",
       "itens": [
-        {
-          "nome": "CD Nevermind, do Nirvana",
-          "loja": "Mercado Livre",
-          "rotulo": "CD",
-          "preco": 35,
-          "url": "p:nirvana-nevermind",
-          "imagem": "https://m.media-amazon.com/images/I/61ZhsEYnSdL._SL500_.jpg"
-        },
         {
           "nome": "CD MTV Unplugged in New York, do Nirvana",
           "loja": "Mercado Livre",
@@ -56,7 +48,7 @@
           "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820ls-mslneu1hfvuucd"
         }
       ],
-      "total": 93
+      "total": 58
     },
     {
       "nome": "Kit Kiss",
