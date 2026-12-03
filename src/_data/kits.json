@@ -1,5 +1,5 @@
 {
-  "_leia": "Kits de presente por faixa de preço (página /presentes/). Preços conferidos na data de precos_em; conferir toda segunda até o Natal.",
+  "_leia": "Kits de presente por faixa de preço (página /presentes/). Preços conferidos na data de precos_em; conferir toda segunda até o Natal. Cada item aponta para o produto pelo endereço fixo (url \"p:<id>\"); o campo loja escolhe a oferta daquela loja no cadastro.",
   "titulo": "Presentes de lobo por faixa de preço",
   "chamada": "Kits montados pelo lobo para o Natal, do amigo secreto ao presente caprichado. Cada item tem o link da loja onde estava mais barato.",
   "precos_em": "28/11/2026",
@@ -7,24 +7,24 @@
     {
       "nome": "Amigo secreto",
       "faixa": "até R$ 50",
-      "texto": "O disco mais bonito do Nirvana e um detalhe de couro para o pulso.",
+      "texto": "O Nevermind em CD e um detalhe de couro para o pulso.",
       "itens": [
         {
-          "nome": "CD MTV Unplugged in New York, do Nirvana",
+          "nome": "CD Nevermind, do Nirvana",
           "loja": "Mercado Livre",
-          "preco": 30,
-          "url": "https://meli.la/1Z1TvMD",
-          "imagem": "/img/capas/unplugged.jpg"
+          "preco": 35,
+          "url": "p:nirvana-nevermind",
+          "imagem": "https://m.media-amazon.com/images/I/61ZhsEYnSdL._SL500_.jpg"
         },
         {
           "nome": "Pulseira de couro com spikes",
           "loja": "Shopee",
           "preco": 14,
-          "url": "https://s.shopee.com.br/8AY1c9qRkK",
+          "url": "p:pulseira-couro-spikes-shopee",
           "imagem": "https://down-br.img.susercontent.com/file/cn-11134207-820l4-mr6q4m1m79xg61"
         }
       ],
-      "total": 44
+      "total": 49
     },
     {
       "nome": "Kit grunge",
@@ -35,25 +35,25 @@
           "nome": "CD Nevermind, do Nirvana",
           "loja": "Mercado Livre",
           "preco": 35,
-          "url": "https://meli.la/23mikfc",
+          "url": "p:nirvana-nevermind",
           "imagem": "https://m.media-amazon.com/images/I/61ZhsEYnSdL._SL500_.jpg"
         },
         {
           "nome": "CD MTV Unplugged in New York, do Nirvana",
           "loja": "Mercado Livre",
-          "preco": 30,
-          "url": "https://meli.la/1Z1TvMD",
+          "preco": 39,
+          "url": "p:nirvana-mtv-unplugged-in-new-york",
           "imagem": "/img/capas/unplugged.jpg"
         },
         {
           "nome": "Camiseta do Nirvana (In Utero)",
           "loja": "Shopee",
           "preco": 19,
-          "url": "https://s.shopee.com.br/9AQYnzmdiU",
+          "url": "p:nirvana-camiseta-in-utero-shopee",
           "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820ls-mslneu1hfvuucd"
         }
       ],
-      "total": 84
+      "total": 93
     },
     {
       "nome": "Kit Kiss",
@@ -64,21 +64,21 @@
           "nome": "CD Destroyer, do Kiss",
           "loja": "Mercado Livre",
           "preco": 33,
-          "url": "https://meli.la/2o1eaF3",
+          "url": "p:kiss-destroyer",
           "imagem": "https://m.media-amazon.com/images/I/813yHC4q0yL._SL500_.jpg"
         },
         {
           "nome": "Camiseta do Kiss",
           "loja": "Mercado Livre",
           "preco": 26,
-          "url": "https://meli.la/1PNUQMA",
+          "url": "p:kiss-camiseta-do-kiss",
           "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_764264-MLB109733049568_042026-E--camiseta-banda-rock-estampada-kiss-banda-musica-classica.webp"
         },
         {
           "nome": "Tinta para pintura facial, 5 cores",
           "loja": "Mercado Livre",
           "preco": 22,
-          "url": "https://meli.la/2npw9Zk",
+          "url": "p:kiss-tinta-para-pintura-facial",
           "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_752435-MLB120361217685_102026-E.webp"
         }
       ],
@@ -93,28 +93,28 @@
           "nome": "Coturno tratorado com metal",
           "loja": "Shopee",
           "preco": 80,
-          "url": "https://s.shopee.com.br/8VAs0lpB4Q",
+          "url": "p:coturno-tratorado-metal-shopee",
           "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lk-mm7kfraap4avac"
         },
         {
           "nome": "Choker de spikes",
           "loja": "Shopee",
           "preco": 18,
-          "url": "https://s.shopee.com.br/9078bgnH3T",
+          "url": "p:choker-de-spikes-shopee",
           "imagem": "https://down-br.img.susercontent.com/file/4a509e063177d7ae0e5a247c24535588"
         },
         {
           "nome": "Cinto de tachas em pirâmide",
           "loja": "Shopee",
           "preco": 26,
-          "url": "https://s.shopee.com.br/80EbPqr55J",
+          "url": "p:cinto-tachas-piramide-shopee",
           "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m9np4syyh05e68"
         },
         {
           "nome": "Corrente de calça",
           "loja": "Shopee",
           "preco": 17,
-          "url": "https://s.shopee.com.br/8KrRoSpoPP",
+          "url": "p:corrente-de-calca-shopee",
           "imagem": "https://down-br.img.susercontent.com/file/sg-11134301-81zwa-micv76s2ypl36f"
         }
       ],
@@ -129,14 +129,14 @@
           "nome": "Livro Diários de Kurt Cobain",
           "loja": "Amazon",
           "preco": 150,
-          "url": "https://www.amazon.com.br/dp/6555370793?tag=awhuuu-20",
+          "url": "p:nirvana-diarios-de-kurt-cobain",
           "imagem": "https://m.media-amazon.com/images/I/81ppb5WuUBL._SL500_.jpg"
         },
         {
           "nome": "Livro Nirvana: In Utero (O Livro do Disco)",
           "loja": "Amazon",
           "preco": 62,
-          "url": "https://www.amazon.com.br/dp/8555910307?tag=awhuuu-20",
+          "url": "p:nirvana-nirvana-in-utero",
           "imagem": "https://m.media-amazon.com/images/I/51YzBOWlRUL._SL500_.jpg"
         }
       ],

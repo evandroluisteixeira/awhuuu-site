@@ -15,7 +15,8 @@ function comProduto(a) {
   const id = a.url.slice(2);
   const p = PRODUTOS[id];
   if (!p || !p.ofertas.length) throw new Error(`Produto "${id}" não existe no cadastro (vitrines.json, achadosDoLobo.json ou catalogo.json).`);
-  return { ...a, produto: id, url: p.ofertas[0].url, imagem: a.imagem || p.imagem || "", ofertas: p.ofertas };
+  const daLoja = a.loja ? p.ofertas.find((o) => o.loja === a.loja) : null;
+  return { ...a, produto: id, url: (daLoja || p.ofertas[0]).url, imagem: a.imagem || p.imagem || "", ofertas: p.ofertas };
 }
 
 function publicada(item) {
@@ -208,7 +209,10 @@ export default function (eleventyConfig) {
       if (d.ativo === false || !d.nome) continue;
       itens.push({
         nome: d.nome, categoria: d.categoria || "Outros", texto: d.texto || "", imagem: d.imagem || "",
-        lojas: (d.lojas || []).filter((l) => l.url).map((l) => ({ loja: l.loja || nomeLoja(l.url), url: l.url })),
+        lojas: (d.lojas || []).filter((l) => l.url).flatMap((l) => {
+          const r = comProduto(l);
+          return r.ofertas ? r.ofertas.map((o) => ({ loja: nomeLoja(o.url), url: o.url })) : [{ loja: l.loja || nomeLoja(l.url), url: l.url }];
+        }),
         de_onde: d.de_onde || "", de_onde_link: d.de_onde_link || "", destaque: true,
       });
       const ult = itens[itens.length - 1];

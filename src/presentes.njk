@@ -23,7 +23,7 @@ descricao: Kits de presente de rock por faixa de preço, de R$ 50 a R$ 200, com 
         {% if k.texto %}<p class="kit-texto">{{ k.texto }}</p>{% endif %}
       </header>
       <ul class="loja-grade">
-        {% for i in k.itens %}
+        {% for i in k.itens | comProdutos %}
         <li class="loja-item">
           <img src="{{ i.imagem }}" alt="{{ i.nome }}" width="300" height="300" loading="lazy" referrerpolicy="no-referrer">
           <h3>{{ i.nome }}</h3>

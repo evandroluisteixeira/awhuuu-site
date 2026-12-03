@@ -423,18 +423,6 @@
    "so_ofertas": true
   },
   {
-   "id": "nirvana-mtv-unplugged-in-new-york",
-   "imagem": "https://m.media-amazon.com/images/I/41ZFzc8K2bL._SL500_.jpg",
-   "ofertas": [
-    {
-     "rotulo": "CD",
-     "url": "https://meli.la/1Z1TvMD"
-    }
-   ],
-   "banda": "nirvana",
-   "so_ofertas": true
-  },
-  {
    "id": "the-beatles-please-please-me",
    "ofertas": [
     {
@@ -631,6 +619,95 @@
     {
      "rotulo": "Vinil",
      "url": "https://www.amazon.com.br/dp/B0H7217GF9?tag=awhuuu-20"
+    }
+   ]
+  },
+  {
+   "id": "pulseira-couro-spikes-shopee",
+   "nome": "Pulseira de couro com spikes",
+   "imagem": "https://down-br.img.susercontent.com/file/cn-11134207-820l4-mr6q4m1m79xg61",
+   "ofertas": [
+    {
+     "rotulo": "Pulseira",
+     "url": "https://s.shopee.com.br/8AY1c9qRkK"
+    }
+   ]
+  },
+  {
+   "id": "nirvana-camiseta-in-utero-shopee",
+   "nome": "Camiseta do Nirvana (In Utero)",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820ls-mslneu1hfvuucd",
+   "ofertas": [
+    {
+     "rotulo": "Camiseta",
+     "url": "https://s.shopee.com.br/9AQYnzmdiU"
+    }
+   ],
+   "banda": "nirvana"
+  },
+  {
+   "id": "coturno-tratorado-metal-shopee",
+   "nome": "Coturno tratorado com metal",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lk-mm7kfraap4avac",
+   "ofertas": [
+    {
+     "rotulo": "Coturno",
+     "url": "https://s.shopee.com.br/8VAs0lpB4Q"
+    }
+   ]
+  },
+  {
+   "id": "choker-de-spikes-shopee",
+   "nome": "Choker de spikes",
+   "imagem": "https://down-br.img.susercontent.com/file/4a509e063177d7ae0e5a247c24535588",
+   "ofertas": [
+    {
+     "rotulo": "Choker",
+     "url": "https://s.shopee.com.br/9078bgnH3T"
+    }
+   ]
+  },
+  {
+   "id": "cinto-tachas-piramide-shopee",
+   "nome": "Cinto de tachas em pirâmide",
+   "imagem": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m9np4syyh05e68",
+   "ofertas": [
+    {
+     "rotulo": "Cinto",
+     "url": "https://s.shopee.com.br/80EbPqr55J"
+    }
+   ]
+  },
+  {
+   "id": "corrente-de-calca-shopee",
+   "nome": "Corrente de calça",
+   "imagem": "https://down-br.img.susercontent.com/file/sg-11134301-81zwa-micv76s2ypl36f",
+   "ofertas": [
+    {
+     "rotulo": "Corrente",
+     "url": "https://s.shopee.com.br/8KrRoSpoPP"
+    }
+   ]
+  },
+  {
+   "id": "livro-pedagogia-das-encruzilhadas",
+   "nome": "Pedagogia das Encruzilhadas, de Luiz Rufino",
+   "imagem": "https://m.media-amazon.com/images/I/A1PBeWWnGrL._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Livro",
+     "url": "https://www.amazon.com.br/dp/8565679926?tag=awhuuu-20"
+    }
+   ]
+  },
+  {
+   "id": "livro-beyond-the-crossroads",
+   "nome": "Beyond the Crossroads, de Adam Gussow",
+   "imagem": "https://m.media-amazon.com/images/I/91RX9uM732L._SL500_.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Livro",
+     "url": "https://www.amazon.com.br/dp/1469633663?tag=awhuuu-20"
     }
    ]
   }
