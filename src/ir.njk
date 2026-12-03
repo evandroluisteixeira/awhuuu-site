@@ -1,0 +1,36 @@
+---js
+{
+  // Link fixo de cada achado: awhuuu.com.br/ir/<id>/ leva direto à loja.
+  // Se o link de afiliado mudar, troca só o "url" em achadosDoLobo.json;
+  // o endereço /ir/<id>/ que está nos posts, no direct e nos stories continua valendo.
+  pagination: { data: "achadosDoLobo.achados", size: 1, alias: "a" },
+  permalink: (data) => `/ir/${data.a.id}/`,
+  eleventyExcludeFromCollections: true
+}
+---
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer-when-downgrade">
+<meta http-equiv="refresh" content="1; url={{ a.url }}">
+<title>{{ a.nome }}: indo para {{ a.loja }}</title>
+<script>location.replace({{ a.url | dump | safe }});</script>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b0b0b;color:#f4d49a;font:16px/1.4 system-ui,sans-serif;text-align:center}
+main{max-width:22rem;padding:1.5rem}
+small{display:block;color:#968a76;margin-top:1rem}
+a{display:inline-block;margin-top:1rem;padding:.8rem 1.4rem;background:#d5060c;color:#fff;border-radius:6px;text-decoration:none;font-weight:700}
+</style>
+</head>
+<body>
+<main>
+<p>Achado do lobo 🐺<br><strong>{{ a.nome }}</strong></p>
+<p>Indo para {{ a.loja }}…</p>
+<a href="{{ a.url }}" rel="sponsored noopener">Ir para a loja</a>
+<small>Link de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais. Preço conferido em {{ a.preco_em }}; pode ter mudado na loja.</small>
+</main>
+</body>
+</html>

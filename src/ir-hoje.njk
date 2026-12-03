@@ -1,0 +1,32 @@
+---
+# Achado do dia: leva direto à loja do último achado que já foi ao ar (pela hora de quem abre).
+# É o destino do botão do direct do "Comenta LOBO" no Beacons.
+permalink: /ir/hoje/
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Achado do lobo de hoje</title>
+<script>
+(function () {
+  var lista = {{ achadosDoLobo.achados | dump | safe }};
+  var agora = Date.now(), escolhido = null;
+  lista.forEach(function (a) {
+    var t = new Date(a.data).getTime();
+    if (t <= agora && (!escolhido || t > new Date(escolhido.data).getTime())) escolhido = a;
+  });
+  if (escolhido) location.replace(escolhido.url);
+  else location.replace("/links/");
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=/links/"></noscript>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b0b0b;color:#f4d49a;font:16px/1.4 system-ui,sans-serif;text-align:center}a{color:#f4d49a}</style>
+</head>
+<body>
+<p>Buscando o achado do lobo de hoje… 🐺<br><a href="/links/">Ver todos os achados</a></p>
+</body>
+</html>
