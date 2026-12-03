@@ -19,7 +19,7 @@ eleventyExcludeFromCollections: true
     var t = new Date(a.data).getTime();
     if (t <= agora && (!escolhido || t > new Date(escolhido.data).getTime())) escolhido = a;
   });
-  if (escolhido) location.replace(escolhido.url);
+  if (escolhido) location.replace(escolhido.url.indexOf("amazon") > -1 ? "/ir/" + escolhido.id + "/" : escolhido.url);
   else location.replace("/links/");
 })();
 </script>
