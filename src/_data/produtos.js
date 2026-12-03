@@ -10,6 +10,7 @@ function loja(url) {
   if (/meli\.la|mercadoli[vb]re/.test(url)) return "Mercado Livre";
   if (/amazon\./.test(url)) return "Amazon";
   if (/shopee/.test(url)) return "Shopee";
+  if (/magazinevoce|magalu|magazineluiza/.test(url)) return "Magalu";
   if (/umapenca/.test(url)) return "Uma Penca";
   try { return new URL(url).hostname.replace(/^www\./, ""); } catch (e) { return "Loja"; }
 }
