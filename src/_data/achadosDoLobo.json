@@ -1,5 +1,5 @@
 {
- "_leia": "Achados do lobo: um produto por dia. Este arquivo (achadosDoLobo.json; o nome 'achados' é das matérias) alimenta os vídeos (ferramentas/video/produto.py) e o bloco 'Achados do lobo' da página /links/ e da home. Cada achado aparece no site a partir de 'data'. Preço conferido em 'preco_em'; menor preço com vendedor confiável.",
+ "_leia": "Achados do lobo: um produto por dia. Este arquivo (achadosDoLobo.json; o nome 'achados' é das matérias) alimenta os vídeos (ferramentas/video/produto.py) e o bloco 'Achados do lobo' da página /links/ e da home. Cada achado aparece no site a partir de 'data'. Preço conferido em 'preco_em'; menor preço com vendedor confiável. Endereços: a página fixa do produto é awhuuu.com.br/p/<produto ou id>/ ('produto' = id do item na vitrine da banda; sem ele, a página sai do próprio achado) e awhuuu.com.br/ir/<id>/ leva direto à loja. 'palavra' é o que a pessoa comenta no Instagram (Beacons Smart Reply, 'contém'): com 'banda', o direct leva à página da banda, que mostra o achado no topo; sem 'banda', leva à página do produto. Use nomes distintos (artista, marca), nunca palavra comum, para não disparar por acaso.",
  "achados": [
   {
    "id": "nirvana-unplugged",
@@ -14,7 +14,10 @@
    "preco_em": "2/12",
    "trilha": "ferramentas/video/trilhas/lama.mp3",
    "trilha_inicio": 0,
-   "chamada": "COMENTA LOBO"
+   "chamada": "COMENTA NIRVANA",
+   "palavra": "NIRVANA",
+   "banda": "nirvana",
+   "produto": "nirvana-mtv-unplugged-in-new-york"
   },
   {
    "id": "kiss-destroyer",
@@ -29,7 +32,10 @@
    "preco_em": "2/12",
    "trilha": "ferramentas/video/trilhas/estrada.mp3",
    "trilha_inicio": 0,
-   "chamada": "COMENTA LOBO"
+   "chamada": "COMENTA KISS",
+   "palavra": "KISS",
+   "banda": "kiss",
+   "produto": "kiss-destroyer"
   },
   {
    "id": "jaqueta-couro",
@@ -44,7 +50,8 @@
    "preco_em": "2/12",
    "trilha": "ferramentas/video/trilhas/punk.mp3",
    "trilha_inicio": 0,
-   "chamada": "COMENTA LOBO"
+   "chamada": "COMENTA JAQUETA",
+   "palavra": "JAQUETA"
   },
   {
    "id": "raul-krig-ha",
@@ -59,7 +66,10 @@
    "preco_em": "2/12",
    "trilha": "ferramentas/video/trilhas/estrada.mp3",
    "trilha_inicio": 3.8,
-   "chamada": "COMENTA LOBO"
+   "chamada": "COMENTA RAUL",
+   "palavra": "RAUL",
+   "banda": "raul-seixas",
+   "produto": "raul-seixas-krig-ha-bandolo"
   },
   {
    "id": "ozzy-blizzard",
@@ -74,7 +84,10 @@
    "preco_em": "2/12",
    "trilha": "ferramentas/video/trilhas/galope.mp3",
    "trilha_inicio": 0,
-   "chamada": "COMENTA LOBO"
+   "chamada": "COMENTA OZZY",
+   "palavra": "OZZY",
+   "banda": "ozzy-osbourne",
+   "produto": "ozzy-osbourne-blizzard-of-ozz"
   },
   {
    "id": "queen-opera",
@@ -89,7 +102,10 @@
    "preco_em": "2/12",
    "trilha": "ferramentas/video/trilhas/punk.mp3",
    "trilha_inicio": 2.8,
-   "chamada": "COMENTA LOBO"
+   "chamada": "COMENTA QUEEN",
+   "palavra": "QUEEN",
+   "banda": "queen",
+   "produto": "queen-a-night-at-the-opera"
   },
   {
    "id": "led-zeppelin-iv",
@@ -102,9 +118,12 @@
    "foto": "https://http2.mlstatic.com/D_NQ_NP_667936-MLA99601479946_122025-O.webp",
    "personagem": "src/img/personagens/lobo-uivo-telhado-2.webp",
    "preco_em": "2/12",
-   "chamada": "COMENTA LOBO",
+   "chamada": "COMENTA ZEPPELIN",
    "trilha": "ferramentas/video/trilhas/lama.mp3",
-   "trilha_inicio": 0
+   "trilha_inicio": 0,
+   "palavra": "ZEPPELIN",
+   "banda": "led-zeppelin",
+   "produto": "led-zeppelin-led-zeppelin-iv"
   },
   {
    "id": "guitarra-konig",
@@ -117,9 +136,10 @@
    "foto": "https://http2.mlstatic.com/D_NQ_NP_940769-MLB120414946584_112026-O-guitarra-eletrica-konig-st-stratocaster-brilhante-6c.webp",
    "personagem": "src/img/personagens/lobo-guitarra-quarto.webp",
    "preco_em": "2/12",
-   "chamada": "COMENTA LOBO",
+   "chamada": "COMENTA KONIG",
    "trilha": "ferramentas/video/trilhas/estrada.mp3",
-   "trilha_inicio": 0
+   "trilha_inicio": 0,
+   "palavra": "KONIG"
   },
   {
    "id": "elvis-30-hits",
@@ -132,9 +152,11 @@
    "foto": "https://http2.mlstatic.com/D_NQ_NP_865056-MLA99591696390_122025-O.webp",
    "personagem": "src/img/personagens/vampira-loja-de-discos-2.webp",
    "preco_em": "2/12",
-   "chamada": "COMENTA LOBO",
+   "chamada": "COMENTA ELVIS",
    "trilha": "ferramentas/video/trilhas/galope.mp3",
-   "trilha_inicio": 0
+   "trilha_inicio": 0,
+   "palavra": "ELVIS",
+   "banda": "elvis-presley"
   },
   {
    "id": "giannini-g100",
@@ -147,9 +169,10 @@
    "foto": "https://http2.mlstatic.com/D_NQ_NP_774538-MLA96418050918_102025-O.webp",
    "personagem": "src/img/personagens/matilha-sofa.webp",
    "preco_em": "2/12",
-   "chamada": "COMENTA LOBO",
+   "chamada": "COMENTA GIANNINI",
    "trilha": "ferramentas/video/trilhas/punk.mp3",
-   "trilha_inicio": 0
+   "trilha_inicio": 0,
+   "palavra": "GIANNINI"
   },
   {
    "id": "kit-guitarra-bravo",
@@ -162,9 +185,10 @@
    "foto": "https://http2.mlstatic.com/D_NQ_NP_908383-MLA83557943676_042025-O.webp",
    "personagem": "src/img/personagens/lobo-presente.webp",
    "preco_em": "2/12",
-   "chamada": "COMENTA LOBO",
+   "chamada": "COMENTA BRAVO",
    "trilha": "ferramentas/video/trilhas/estrada.mp3",
-   "trilha_inicio": 0
+   "trilha_inicio": 0,
+   "palavra": "BRAVO"
   },
   {
    "id": "baixo-hofner-mini",
@@ -177,9 +201,12 @@
    "foto": "https://m.media-amazon.com/images/I/71kWqdPjBBL._SL1000_.jpg",
    "personagem": "src/img/personagens/lobo-vinil-lua.webp",
    "preco_em": "2/12",
-   "chamada": "COMENTA LOBO",
+   "chamada": "COMENTA BEATLES",
    "trilha": "ferramentas/video/trilhas/galope.mp3",
-   "trilha_inicio": 0
+   "trilha_inicio": 0,
+   "palavra": "BEATLES",
+   "banda": "the-beatles",
+   "produto": "the-beatles-baixo-hofner-em-miniatura"
   },
   {
    "id": "beatles-album-branco",
@@ -192,9 +219,12 @@
    "foto": "https://m.media-amazon.com/images/I/51Iol-xe43L._SL1000_.jpg",
    "personagem": "src/img/personagens/criatura-fitas.webp",
    "preco_em": "2/12",
-   "chamada": "COMENTA LOBO",
+   "chamada": "COMENTA BEATLES",
    "trilha": "ferramentas/video/trilhas/lama.mp3",
-   "trilha_inicio": 0
+   "trilha_inicio": 0,
+   "palavra": "BEATLES",
+   "banda": "the-beatles",
+   "produto": "the-beatles-the-beatles-o-album-branco"
   },
   {
    "id": "cardiga-kurt",
@@ -208,8 +238,11 @@
    "personagem": "src/img/personagens/lobo-vinil-lua.webp",
    "trilha": "ferramentas/video/trilhas/lama.mp3",
    "preco_em": "3/12",
-   "chamada": "COMENTA LOBO",
-   "trilha_inicio": 0
+   "chamada": "COMENTA NIRVANA",
+   "trilha_inicio": 0,
+   "palavra": "NIRVANA",
+   "banda": "nirvana",
+   "produto": "nirvana-cardiga-verde-de-botao"
   },
   {
    "id": "kiss-love-gun",
@@ -223,8 +256,11 @@
    "personagem": "src/img/personagens/lobo-uivo-telhado.webp",
    "trilha": "ferramentas/video/trilhas/galope.mp3",
    "preco_em": "3/12",
-   "chamada": "COMENTA LOBO",
-   "trilha_inicio": 0
+   "chamada": "COMENTA KISS",
+   "trilha_inicio": 0,
+   "palavra": "KISS",
+   "banda": "kiss",
+   "produto": "kiss-love-gun"
   },
   {
    "id": "toca-discos-at-lp60x",
@@ -238,8 +274,9 @@
    "personagem": "src/img/personagens/vampira-loja-de-discos.webp",
    "trilha": "ferramentas/video/trilhas/estrada.mp3",
    "preco_em": "3/12",
-   "chamada": "COMENTA LOBO",
-   "trilha_inicio": 0
+   "chamada": "COMENTA LP60",
+   "trilha_inicio": 0,
+   "palavra": "LP60"
   },
   {
    "id": "paul-is-live",
@@ -253,8 +290,11 @@
    "personagem": "src/img/personagens/matilha-sofa.webp",
    "trilha": "ferramentas/video/trilhas/estrada.mp3",
    "preco_em": "3/12",
-   "chamada": "COMENTA LOBO",
-   "trilha_inicio": 0
+   "chamada": "COMENTA BEATLES",
+   "trilha_inicio": 0,
+   "palavra": "BEATLES",
+   "banda": "the-beatles",
+   "produto": "the-beatles-paul-is-live"
   },
   {
    "id": "natal-phil-spector",
@@ -268,8 +308,9 @@
    "personagem": "src/img/personagens/lobo-presente.webp",
    "trilha": "ferramentas/video/trilhas/lama.mp3",
    "preco_em": "3/12",
-   "chamada": "COMENTA LOBO",
-   "trilha_inicio": 0
+   "chamada": "COMENTA SPECTOR",
+   "trilha_inicio": 0,
+   "palavra": "SPECTOR"
   },
   {
    "id": "choker-spikes",
@@ -283,8 +324,9 @@
    "personagem": "src/img/personagens/vampira-loja-de-discos-2.webp",
    "trilha": "ferramentas/video/trilhas/punk.mp3",
    "preco_em": "3/12",
-   "chamada": "COMENTA LOBO",
-   "trilha_inicio": 0
+   "chamada": "COMENTA CHOKER",
+   "trilha_inicio": 0,
+   "palavra": "CHOKER"
   },
   {
    "id": "ramones-brain-drain",
@@ -298,8 +340,10 @@
    "personagem": "src/img/personagens/lobo-guitarra-quarto.webp",
    "trilha": "ferramentas/video/trilhas/punk.mp3",
    "preco_em": "3/12",
-   "chamada": "COMENTA LOBO",
-   "trilha_inicio": 0
+   "chamada": "COMENTA RAMONES",
+   "trilha_inicio": 0,
+   "palavra": "RAMONES",
+   "banda": "ramones"
   }
  ]
 }

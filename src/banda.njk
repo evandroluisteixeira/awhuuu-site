@@ -36,6 +36,21 @@
     </div>
   </header>
 
+  {%- set achBanda = [] %}
+  {%- for a in achadosDoLobo | achadosNoAr(60) %}{% if a.banda == banda.slug and achBanda.length < 2 %}{% set achBanda = (achBanda.push(a), achBanda) %}{% endif %}{% endfor %}
+  {% if achBanda.length and site.afiliados_ativos %}
+  <section class="faixa achado-banda" id="achado" aria-label="Achado do lobo">
+    <p class="rotulo">Achado do lobo</p>
+    {% for a in achBanda %}
+    <a class="achado-bio" href="/p/{{ a.produto or a.id }}/">
+      <img src="{{ a.img }}" alt="" width="80" height="80">
+      <span class="achado-txt"><strong>{{ a.nome }}</strong><small>{{ a.detalhe }}</small></span>
+      <span class="achado-preco">{{ a.preco }}<small>{{ a.loja }}</small></span>
+    </a>
+    {% endfor %}
+  </section>
+  {% endif %}
+
   {%- set vit = vitrines[banda.slug] %}
   {% if vit and site.afiliados_ativos %}
   <section class="faixa vitrine-banda" id="leve-pra-casa" aria-labelledby="vit-tit">

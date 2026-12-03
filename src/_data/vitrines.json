@@ -1,5 +1,5 @@
 {
-  "_leia": "Vitrine de cada banda (página /bandas/<slug>/): seções com produtos ligados à banda. Cada item: nome, nota (uma frase, com fato verificável), imagem, e uma ou mais ofertas {rotulo, preco, url}. Links Amazon com tag awhuuu-20; Mercado Livre com link meli.la gerado em Compartilhar, logado como evandroteixeira81. 'precos_em' é a data em que os preços foram conferidos. Banda nova entra quando aparecer numa matéria.",
+  "_leia": "Vitrine de cada banda (página /bandas/<slug>/): seções com produtos ligados à banda. Cada item: id (fixo: vira o endereço awhuuu.com.br/p/<id>/; não mudar depois de publicado), nome, nota (uma frase, com fato verificável), imagem, e uma ou mais ofertas {rotulo, preco, url}. Links Amazon com tag awhuuu-20; Mercado Livre com link meli.la gerado em Compartilhar, logado como evandroteixeira81. 'precos_em' é a data em que os preços foram conferidos. Banda nova entra quando aparecer numa matéria.",
   "nirvana": {
     "titulo": "Leve o Nirvana pra casa",
     "chamada": "Toda a discografia, em CD e em vinil, mais livros, o equipamento do Kurt em versão que cabe no bolso e o visual da época. Para cada disco, o lobo comparou Amazon e Mercado Livre e deixou o preço mais baixo com vendedor confiável.",
@@ -9,6 +9,7 @@
         "nome": "Discos de estúdio",
         "itens": [
           {
+            "id": "nirvana-bleach",
             "nome": "Bleach (1989)",
             "nota": "O primeiro disco, gravado por cerca de 600 dólares em Seattle, pela Sub Pop.",
             "imagem": "https://m.media-amazon.com/images/I/A1Ps4nYid3L._SL500_.jpg",
@@ -26,6 +27,7 @@
             ]
           },
           {
+            "id": "nirvana-nevermind",
             "nome": "Nevermind (1991)",
             "nota": "Em janeiro de 1992, tirou o Dangerous, de Michael Jackson, do primeiro lugar da Billboard.",
             "imagem": "https://m.media-amazon.com/images/I/61ZhsEYnSdL._SL500_.jpg",
@@ -43,6 +45,7 @@
             ]
           },
           {
+            "id": "nirvana-in-utero",
             "nome": "In Utero (1993)",
             "nota": "Gravado com Steve Albini em duas semanas, num estúdio no interior de Minnesota.",
             "imagem": "https://m.media-amazon.com/images/I/61HLFpye-IL._SL500_.jpg",
@@ -65,6 +68,7 @@
         "nome": "Ao vivo e coletâneas",
         "itens": [
           {
+            "id": "nirvana-incesticide",
             "nome": "Incesticide (1992)",
             "nota": "Lados B, demos e sessões de rádio, lançados em dezembro de 1992.",
             "imagem": "https://m.media-amazon.com/images/I/81NOVda70RL._SL500_.jpg",
@@ -82,6 +86,7 @@
             ]
           },
           {
+            "id": "nirvana-mtv-unplugged-in-new-york",
             "nome": "MTV Unplugged in New York (1994)",
             "nota": "Gravado em 18 de novembro de 1993, com lírios e velas pretas no palco.",
             "imagem": "/img/capas/unplugged.jpg",
@@ -99,6 +104,7 @@
             ]
           },
           {
+            "id": "nirvana-from-the-muddy-banks-of-the-wishkah",
             "nome": "From the Muddy Banks of the Wishkah (1996)",
             "nota": "Ao vivo, montado por Krist Novoselic e Dave Grohl com shows de 1989 a 1994.",
             "imagem": "https://m.media-amazon.com/images/I/71H9fJMHygL._SL500_.jpg",
@@ -116,6 +122,7 @@
             ]
           },
           {
+            "id": "nirvana-with-the-lights-out",
             "nome": "With the Lights Out (2004)",
             "nota": "Caixa com demos, ensaios e raridades: três CDs e um DVD.",
             "imagem": "https://m.media-amazon.com/images/I/81DP+J-jxuL._SL500_.jpg",
@@ -128,6 +135,7 @@
             ]
           },
           {
+            "id": "nirvana-sliver-the-best-of-the-box",
             "nome": "Sliver: The Best of the Box (2005)",
             "nota": "O resumo da caixa With the Lights Out num CD só, com três faixas inéditas.",
             "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_624096-MLB103143995076_012026-E--cd-nirvana-sliver-the-best-of-the-box-lacrado.webp",
@@ -140,6 +148,7 @@
             ]
           },
           {
+            "id": "nirvana-live-at-reading",
             "nome": "Live at Reading (2009)",
             "nota": "O show de 1992 em que Kurt entrou no palco numa cadeira de rodas.",
             "imagem": "https://m.media-amazon.com/images/I/81e5MBfOLhL._SL500_.jpg",
@@ -157,6 +166,7 @@
             ]
           },
           {
+            "id": "nirvana-live-at-the-paramount",
             "nome": "Live at the Paramount (2019)",
             "nota": "Seattle, Halloween de 1991, um mês depois de Nevermind sair.",
             "imagem": "https://m.media-amazon.com/images/I/61UNvczhucL._SL500_.jpg",
@@ -174,6 +184,7 @@
         "nome": "Achados raros",
         "itens": [
           {
+            "id": "nirvana-caixa-com-os-tres-discos-de-estudio",
             "nome": "Caixa com os três discos de estúdio",
             "nota": "Bleach, Nevermind e In Utero em vinil, numa caixa só.",
             "imagem": "https://m.media-amazon.com/images/I/81Ojlqq4lXL._SL500_.jpg",
@@ -186,6 +197,7 @@
             ]
           },
           {
+            "id": "nirvana-nevermind-edicao-de-30-anos",
             "nome": "Nevermind, edição de 30 anos",
             "nota": "Dois CDs: o disco remasterizado e um segundo com gravações ao vivo da turnê, de Amsterdã a Tóquio.",
             "imagem": "https://m.media-amazon.com/images/I/61ueIq-WsJL._SL500_.jpg",
@@ -198,6 +210,7 @@
             ]
           },
           {
+            "id": "nirvana-in-utero-edicao-de-30-anos-em-8-lps",
             "nome": "In Utero, edição de 30 anos em 8 LPs",
             "nota": "A caixa de colecionador: o disco remasterizado e shows da última turnê.",
             "imagem": "https://m.media-amazon.com/images/I/8130Vu4XDTL._SL500_.jpg",
@@ -215,6 +228,7 @@
         "nome": "Pra ler",
         "itens": [
           {
+            "id": "nirvana-mais-pesado-que-o-ceu",
             "nome": "Mais pesado que o céu",
             "nota": "A biografia de Kurt Cobain escrita por Charles R. Cross, jornalista de Seattle.",
             "imagem": "https://m.media-amazon.com/images/I/71N230VBKTL._SL500_.jpg",
@@ -227,6 +241,7 @@
             ]
           },
           {
+            "id": "nirvana-diarios-de-kurt-cobain",
             "nome": "Diários de Kurt Cobain",
             "nota": "Os cadernos do Kurt: letras, cartas e desenhos.",
             "imagem": "https://m.media-amazon.com/images/I/81ppb5WuUBL._SL500_.jpg",
@@ -239,6 +254,7 @@
             ]
           },
           {
+            "id": "nirvana-nirvana-a-verdadeira-historia",
             "nome": "Nirvana: a verdadeira história",
             "nota": "De Everett True, jornalista inglês que acompanhou a banda de perto.",
             "imagem": "https://m.media-amazon.com/images/I/51R+3A0TbSL._SL500_.jpg",
@@ -251,6 +267,7 @@
             ]
           },
           {
+            "id": "nirvana-nirvana-in-utero",
             "nome": "Nirvana: In Utero",
             "nota": "Gillian G. Gaar conta como foi feito o último disco de estúdio da banda.",
             "imagem": "https://m.media-amazon.com/images/I/51YzBOWlRUL._SL500_.jpg",
@@ -268,6 +285,7 @@
         "nome": "O equipamento",
         "itens": [
           {
+            "id": "nirvana-squier-sonic-mustang",
             "nome": "Squier Sonic Mustang",
             "nota": "A Mustang é a guitarra do clipe de Smells Like Teen Spirit. Esta é a versão de entrada, da Squier, marca da própria Fender.",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_997529-MLA99452387072_112025-O.webp",
@@ -280,6 +298,7 @@
             ]
           },
           {
+            "id": "nirvana-pedal-boss-ds-1-distortion",
             "nome": "Pedal Boss DS-1 Distortion",
             "nota": "A distorção laranja que mais aparece no chão do palco do Kurt.",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_921145-MLA99558120086_122025-O.webp",
@@ -292,6 +311,7 @@
             ]
           },
           {
+            "id": "nirvana-pedal-electro-harmonix-small-clone",
             "nome": "Pedal Electro-Harmonix Small Clone",
             "nota": "O chorus que faz a guitarra de Come as You Are soar debaixo d'água.",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_951980-MLA99954031907_112025-O.webp",
@@ -309,6 +329,7 @@
         "nome": "O visual",
         "itens": [
           {
+            "id": "nirvana-camiseta-do-nirvana-com-a-carinha",
             "nome": "Camiseta do Nirvana com a carinha",
             "nota": "A carinha de olhos em X, marca da banda nas camisetas desde os anos 90.",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_624693-MLA97095075606_112025-O.webp",
@@ -321,6 +342,7 @@
             ]
           },
           {
+            "id": "nirvana-cardiga-verde-de-botao",
             "nome": "Cardigã verde de botão",
             "nota": "No estilo do que o Kurt vestiu no Unplugged. O original foi leiloado em 2019 por 334 mil dólares.",
             "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_885263-CBT119516145271_102026-E--cardigan-masculino-de-trico-canelado-com-botoes.webp",
@@ -345,6 +367,7 @@
         "nome": "Discos de estúdio",
         "itens": [
           {
+            "id": "kiss-kiss",
             "nome": "Kiss (1974)",
             "nota": "O primeiro disco, com Strutter, Deuce e Black Diamond.",
             "imagem": "https://m.media-amazon.com/images/I/61R5gw6M4LL._SL500_.jpg",
@@ -362,6 +385,7 @@
             ]
           },
           {
+            "id": "kiss-hotter-than-hell",
             "nome": "Hotter Than Hell (1974)",
             "nota": "O segundo disco, lançado no mesmo ano do primeiro.",
             "imagem": "https://m.media-amazon.com/images/I/81pfbP--nBL._SL500_.jpg",
@@ -379,6 +403,7 @@
             ]
           },
           {
+            "id": "kiss-dressed-to-kill",
             "nome": "Dressed to Kill (1975)",
             "nota": "O disco de Rock and Roll All Nite.",
             "imagem": "https://m.media-amazon.com/images/I/71sKuWGpEPL._SL500_.jpg",
@@ -391,6 +416,7 @@
             ]
           },
           {
+            "id": "kiss-destroyer",
             "nome": "Destroyer (1976)",
             "nota": "Produzido por Bob Ezrin, com Detroit Rock City, Beth e Shout It Out Loud.",
             "imagem": "https://m.media-amazon.com/images/I/813yHC4q0yL._SL500_.jpg",
@@ -408,6 +434,7 @@
             ]
           },
           {
+            "id": "kiss-rock-and-roll-over",
             "nome": "Rock and Roll Over (1976)",
             "nota": "O disco de Calling Dr. Love e Hard Luck Woman.",
             "imagem": "https://m.media-amazon.com/images/I/81+NDY+7sCL._SL500_.jpg",
@@ -425,6 +452,7 @@
             ]
           },
           {
+            "id": "kiss-love-gun",
             "nome": "Love Gun (1977)",
             "nota": "Em Shock Me, Ace Frehley canta pela primeira vez num disco do Kiss.",
             "imagem": "https://m.media-amazon.com/images/I/61jATYeNqWL._SL500_.jpg",
@@ -442,6 +470,7 @@
             ]
           },
           {
+            "id": "kiss-dynasty",
             "nome": "Dynasty (1979)",
             "nota": "O disco de I Was Made for Lovin' You.",
             "imagem": "https://m.media-amazon.com/images/I/81AHZRXtRiL._SL500_.jpg",
@@ -459,6 +488,7 @@
             ]
           },
           {
+            "id": "kiss-unmasked",
             "nome": "Unmasked (1980)",
             "nota": "Peter Criss está na capa, mas não toca no disco.",
             "imagem": "https://m.media-amazon.com/images/I/81FeD9QscOL._SL500_.jpg",
@@ -476,6 +506,7 @@
             ]
           },
           {
+            "id": "kiss-music-from-the-elder",
             "nome": "Music from \"The Elder\" (1981)",
             "nota": "O disco conceitual, de novo com Bob Ezrin, que vendeu mal e virou cult.",
             "imagem": "https://m.media-amazon.com/images/I/81QBr5ABwHL._SL500_.jpg",
@@ -488,6 +519,7 @@
             ]
           },
           {
+            "id": "kiss-creatures-of-the-night",
             "nome": "Creatures of the Night (1982)",
             "nota": "A turnê deste disco trouxe o Kiss ao Maracanã, em junho de 1983.",
             "imagem": "https://m.media-amazon.com/images/I/810YEVqZ8FL._SL500_.jpg",
@@ -505,6 +537,7 @@
             ]
           },
           {
+            "id": "kiss-lick-it-up",
             "nome": "Lick It Up (1983)",
             "nota": "O primeiro com a banda sem maquiagem na capa.",
             "imagem": "https://m.media-amazon.com/images/I/71erBL1B5tL._SL500_.jpg",
@@ -517,6 +550,7 @@
             ]
           },
           {
+            "id": "kiss-animalize",
             "nome": "Animalize (1984)",
             "nota": "O disco de Heaven's on Fire.",
             "imagem": "https://m.media-amazon.com/images/I/81ArzLi4CdL._SL500_.jpg",
@@ -534,6 +568,7 @@
             ]
           },
           {
+            "id": "kiss-asylum",
             "nome": "Asylum (1985)",
             "nota": "O disco de Tears Are Falling.",
             "imagem": "https://m.media-amazon.com/images/I/71sd5ECsv2L._SL500_.jpg",
@@ -551,6 +586,7 @@
             ]
           },
           {
+            "id": "kiss-crazy-nights",
             "nome": "Crazy Nights (1987)",
             "nota": "O disco de Crazy Crazy Nights.",
             "imagem": "https://m.media-amazon.com/images/I/71LB-lgkUsL._SL500_.jpg",
@@ -563,6 +599,7 @@
             ]
           },
           {
+            "id": "kiss-hot-in-the-shade",
             "nome": "Hot in the Shade (1989)",
             "nota": "Tem Forever, a balada que Paul Stanley compôs com Michael Bolton.",
             "imagem": "https://m.media-amazon.com/images/I/81tEcEl10WL._SL500_.jpg",
@@ -575,6 +612,7 @@
             ]
           },
           {
+            "id": "kiss-revenge",
             "nome": "Revenge (1992)",
             "nota": "O primeiro depois da morte do baterista Eric Carr, em 1991.",
             "imagem": "https://m.media-amazon.com/images/I/71X-oRSmrkL._SL500_.jpg",
@@ -592,6 +630,7 @@
             ]
           },
           {
+            "id": "kiss-psycho-circus",
             "nome": "Psycho Circus (1998)",
             "nota": "O disco da volta da formação original, de maquiagem.",
             "imagem": "https://m.media-amazon.com/images/I/61BkGvAXk-L._SL500_.jpg",
@@ -609,6 +648,7 @@
             ]
           },
           {
+            "id": "kiss-sonic-boom",
             "nome": "Sonic Boom (2009)",
             "nota": "O primeiro disco de inéditas em onze anos.",
             "imagem": "https://m.media-amazon.com/images/I/91N0MbQ-mBL._SL500_.jpg",
@@ -621,6 +661,7 @@
             ]
           },
           {
+            "id": "kiss-monster",
             "nome": "Monster (2012)",
             "nota": "O último disco de estúdio da banda.",
             "imagem": "https://m.media-amazon.com/images/I/81sP-IpJIeL._SL500_.jpg",
@@ -643,6 +684,7 @@
         "nome": "Ao vivo e coletâneas",
         "itens": [
           {
+            "id": "kiss-alive",
             "nome": "Alive! (1975)",
             "nota": "O ao vivo que fez o Kiss estourar.",
             "imagem": "https://m.media-amazon.com/images/I/817kHgBkJsL._SL500_.jpg",
@@ -660,6 +702,7 @@
             ]
           },
           {
+            "id": "kiss-alive-ii",
             "nome": "Alive II (1977)",
             "nota": "Três lados ao vivo e um lado de músicas novas, gravadas em estúdio.",
             "imagem": "https://m.media-amazon.com/images/I/71bEzHz2X9L._SL500_.jpg",
@@ -677,6 +720,7 @@
             ]
           },
           {
+            "id": "kiss-double-platinum",
             "nome": "Double Platinum (1978)",
             "nota": "Coletânea dupla com os sucessos dos anos 70, remixados.",
             "imagem": "https://m.media-amazon.com/images/I/71SxkIfCubL._SL500_.jpg",
@@ -689,6 +733,7 @@
             ]
           },
           {
+            "id": "kiss-alive-iii",
             "nome": "Alive III (1993)",
             "nota": "Gravado na turnê de Revenge.",
             "imagem": "https://m.media-amazon.com/images/I/71vXKnU3Q-L._SL500_.jpg",
@@ -701,6 +746,7 @@
             ]
           },
           {
+            "id": "kiss-mtv-unplugged",
             "nome": "MTV Unplugged (1996)",
             "nota": "No fim do show, Ace Frehley e Peter Criss voltam ao palco com a banda.",
             "imagem": "https://m.media-amazon.com/images/I/71Mp8j31rRL._SL500_.jpg",
@@ -723,6 +769,7 @@
         "nome": "Achados raros",
         "itens": [
           {
+            "id": "kiss-destroyer-edicao-de-45-anos",
             "nome": "Destroyer, edição de 45 anos",
             "nota": "Dois CDs: o disco remasterizado, demos e versões raras.",
             "imagem": "https://m.media-amazon.com/images/I/81-CdSZUN3L._SL500_.jpg",
@@ -735,6 +782,7 @@
             ]
           },
           {
+            "id": "kiss-destroyer-caixa-de-45-anos",
             "nome": "Destroyer, caixa de 45 anos",
             "nota": "A caixa de colecionador: quatro CDs e um Blu-ray de áudio.",
             "imagem": "https://m.media-amazon.com/images/I/712aNliha5L._SL500_.jpg",
@@ -747,6 +795,7 @@
             ]
           },
           {
+            "id": "kiss-creatures-of-the-night-caixa-de-40-anos",
             "nome": "Creatures of the Night, caixa de 40 anos",
             "nota": "A caixa de colecionador do disco que trouxe o Kiss ao Maracanã.",
             "imagem": "https://m.media-amazon.com/images/I/81lGmk1tU4L._SL500_.jpg",
@@ -764,6 +813,7 @@
         "nome": "Pra ler",
         "itens": [
           {
+            "id": "kiss-kiss-por-tras-da-mascara",
             "nome": "Kiss: por trás da máscara",
             "nota": "A biografia oficial da banda, de David Leaf e Ken Sharp.",
             "imagem": "https://m.media-amazon.com/images/I/61YUQUFYlFL._SL500_.jpg",
@@ -776,6 +826,7 @@
             ]
           },
           {
+            "id": "kiss-uma-vida-sem-mascaras",
             "nome": "Uma vida sem máscaras",
             "nota": "As memórias de Paul Stanley.",
             "imagem": "https://m.media-amazon.com/images/I/81sUnm2yvWL._SL500_.jpg",
@@ -788,6 +839,7 @@
             ]
           },
           {
+            "id": "kiss-eric-carr-a-biografia",
             "nome": "Eric Carr: a biografia",
             "nota": "A história oral do baterista que entrou no lugar de Peter Criss.",
             "imagem": "https://m.media-amazon.com/images/I/71WPOB1JqCL._SL500_.jpg",
@@ -805,6 +857,7 @@
         "nome": "O equipamento",
         "itens": [
           {
+            "id": "kiss-ibanez-ps60",
             "nome": "Ibanez PS60",
             "nota": "A Iceman com a assinatura de Paul Stanley, modelo oficial da Ibanez.",
             "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_880356-MLA100045789571_122025-E.webp",
@@ -817,6 +870,7 @@
             ]
           },
           {
+            "id": "kiss-correia-planet-waves-destroyer",
             "nome": "Correia Planet Waves Destroyer",
             "nota": "Correia oficial da coleção Kiss, com a arte da capa de Destroyer.",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_620871-MLB115105427804_082026-O-correia-kiss-collection-destroyer-25lk03-planet-waves.webp",
@@ -834,6 +888,7 @@
         "nome": "O visual",
         "itens": [
           {
+            "id": "kiss-camiseta-do-kiss",
             "nome": "Camiseta do Kiss",
             "nota": "Estampa clássica da banda, de vendedor bem avaliado.",
             "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_764264-MLB109733049568_042026-E--camiseta-banda-rock-estampada-kiss-banda-musica-classica.webp",
@@ -846,6 +901,7 @@
             ]
           },
           {
+            "id": "kiss-tinta-para-pintura-facial",
             "nome": "Tinta para pintura facial",
             "nota": "Cinco cores de tinta cremosa para fazer a cara do seu integrante favorito.",
             "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_752435-MLB120361217685_102026-E.webp",
@@ -870,6 +926,7 @@
         "nome": "Discos de estúdio",
         "itens": [
           {
+            "id": "raul-seixas-sociedade-da-gra-ordem-kavernista-apresenta-sessao-das-10",
             "nome": "Sociedade da Grã-Ordem Kavernista Apresenta Sessão das 10 (1971)",
             "imagem": "https://m.media-amazon.com/images/I/81rCBX8BTjL._SL500_.jpg",
             "ofertas": [
@@ -882,6 +939,7 @@
             "nota": "O disco coletivo com Sérgio Sampaio, Míriam Batucada e Edy Star."
           },
           {
+            "id": "raul-seixas-krig-ha-bandolo",
             "nome": "Krig-ha, Bandolo! (1973)",
             "imagem": "https://m.media-amazon.com/images/I/71Y6wpGYUHL._SL500_.jpg",
             "ofertas": [
@@ -899,6 +957,7 @@
             "nota": "O primeiro disco solo, com Ouro de Tolo, Mosca na Sopa e Metamorfose Ambulante."
           },
           {
+            "id": "raul-seixas-gita",
             "nome": "Gita (1974)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_692092-MLA119431909918_112026-O.webp",
             "ofertas": [
@@ -911,6 +970,7 @@
             "nota": "Com Gita, Sociedade Alternativa e Medo da Chuva."
           },
           {
+            "id": "raul-seixas-novo-aeon",
             "nome": "Novo Aeon (1975)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_752757-MLA100045520993_122025-O.webp",
             "ofertas": [
@@ -928,6 +988,7 @@
             "nota": "O disco de Tente Outra Vez."
           },
           {
+            "id": "raul-seixas-ha-10-mil-anos-atras",
             "nome": "Há 10 Mil Anos Atrás (1976)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_758398-MLA99878963127_112025-O.webp",
             "ofertas": [
@@ -945,6 +1006,7 @@
             "nota": "Com a faixa-título e Meu Amigo Pedro."
           },
           {
+            "id": "raul-seixas-o-dia-em-que-a-terra-parou",
             "nome": "O Dia em que a Terra Parou (1977)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_796233-MLB122085783421_112026-O-cd-raul-seixas-o-dia-que-a-terra-parou.webp",
             "ofertas": [
@@ -957,6 +1019,7 @@
             "nota": "O disco de Maluco Beleza."
           },
           {
+            "id": "raul-seixas-mata-virgem",
             "nome": "Mata Virgem (1978)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_648089-MLA99594450368_122025-O.webp",
             "ofertas": [
@@ -968,6 +1031,7 @@
             ]
           },
           {
+            "id": "raul-seixas-por-quem-os-sinos-dobram",
             "nome": "Por Quem os Sinos Dobram (1979)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_902096-MLA99452392382_112025-O.webp",
             "ofertas": [
@@ -979,6 +1043,7 @@
             ]
           },
           {
+            "id": "raul-seixas-abre-te-sesamo",
             "nome": "Abre-te Sésamo (1980)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_791558-MLA99568362270_122025-O.webp",
             "ofertas": [
@@ -991,6 +1056,7 @@
             "nota": "O disco de Aluga-se e Rock das Aranhas."
           },
           {
+            "id": "raul-seixas-raul-seixas",
             "nome": "Raul Seixas (1983)",
             "imagem": "https://m.media-amazon.com/images/I/510CV2KITFL._SL500_.jpg",
             "ofertas": [
@@ -1003,6 +1069,7 @@
             "nota": "O disco de Carimbador Maluco."
           },
           {
+            "id": "raul-seixas-metro-linha-743",
             "nome": "Metrô Linha 743 (1984)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_651925-MLA99957211655_112025-O.webp",
             "ofertas": [
@@ -1015,6 +1082,7 @@
             "nota": "Com a faixa-título e Mamãe Eu Não Queria."
           },
           {
+            "id": "raul-seixas-uah-bap-lu-bap-lah-bein-bum-1987-e-a-pedra-do-genesis",
             "nome": "Uah-Bap-Lu-Bap-Lah-Béin-Bum! (1987) e A Pedra do Gênesis (1988)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_935984-MLA97746391013_112025-O.webp",
             "ofertas": [
@@ -1037,6 +1105,7 @@
             "nota": "Os dois discos num CD só; em vinil, cada um sai separado."
           },
           {
+            "id": "raul-seixas-a-panela-do-diabo",
             "nome": "A Panela do Diabo (1989)",
             "imagem": "https://m.media-amazon.com/images/I/81sCco1DdUL._SL500_.jpg",
             "ofertas": [
@@ -1054,6 +1123,7 @@
         "nome": "Ao vivo e coletâneas",
         "itens": [
           {
+            "id": "raul-seixas-ao-vivo-unico-e-exclusivo",
             "nome": "Ao Vivo: Único e Exclusivo",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_864003-MLA99449242984_112025-O.webp",
             "ofertas": [
@@ -1066,6 +1136,7 @@
             "nota": "Relançado em vinil de 180 gramas."
           },
           {
+            "id": "raul-seixas-raul-vivo",
             "nome": "Raul Vivo",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_844899-MLB52218162780_102022-O-lp--vinil--raul-seixas--raul-vivo--lacrado-180-gramas.webp",
             "ofertas": [
@@ -1078,6 +1149,7 @@
             "nota": "Vinil de 180 gramas."
           },
           {
+            "id": "raul-seixas-raul-rock-seixas",
             "nome": "Raul Rock Seixas (1977)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_799063-MLA99966293043_112025-O.webp",
             "ofertas": [
@@ -1095,6 +1167,7 @@
         "nome": "Achados raros",
         "itens": [
           {
+            "id": "raul-seixas-se-o-radio-nao-toca",
             "nome": "Se o Rádio Não Toca",
             "imagem": "https://m.media-amazon.com/images/I/71SXpR6h7OL._SL500_.jpg",
             "ofertas": [
@@ -1107,6 +1180,7 @@
             "nota": "LP duplo de 180 gramas, com gravações que não tinham saído em disco."
           },
           {
+            "id": "raul-seixas-documento",
             "nome": "Documento",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_937715-MLB85002533578_052025-O-raul-seixas--documento-lp-180-g-inedito-disco-de-vinil-raro.webp",
             "ofertas": [
@@ -1124,6 +1198,7 @@
         "nome": "Pra ler",
         "itens": [
           {
+            "id": "raul-seixas-raul-seixas-nao-diga-que-a-cancao-esta-perdida",
             "nome": "Raul Seixas: Não diga que a canção está perdida",
             "imagem": "https://m.media-amazon.com/images/I/91w9AOvKx3L._SL500_.jpg",
             "ofertas": [
@@ -1136,6 +1211,7 @@
             "nota": "A biografia escrita por Jotabê Medeiros."
           },
           {
+            "id": "raul-seixas-eu-sou-eu-fui-eu-vou",
             "nome": "Eu sou, eu fui, eu vou",
             "imagem": "https://m.media-amazon.com/images/I/81QIWD3GozL._SL500_.jpg",
             "ofertas": [
@@ -1148,6 +1224,7 @@
             "nota": "Uma biografia de Raul Seixas."
           },
           {
+            "id": "raul-seixas-o-bau-do-raul",
             "nome": "O baú do Raul",
             "imagem": "https://m.media-amazon.com/images/I/71lJI9BXljL._SL500_.jpg",
             "ofertas": [
@@ -1165,6 +1242,7 @@
         "nome": "O visual",
         "itens": [
           {
+            "id": "raul-seixas-camiseta-metamorfose-ambulante",
             "nome": "Camiseta Metamorfose Ambulante",
             "imagem": "https://down-br.img.susercontent.com/file/sg-11134201-825b9-mg18mlvjr9jc6c",
             "ofertas": [
@@ -1189,6 +1267,7 @@
         "nome": "Discos de estúdio",
         "itens": [
           {
+            "id": "ozzy-osbourne-blizzard-of-ozz",
             "nome": "Blizzard of Ozz (1980)",
             "imagem": "https://m.media-amazon.com/images/I/810lsKm3uOL._SL500_.jpg",
             "ofertas": [
@@ -1206,6 +1285,7 @@
             "nota": "O primeiro disco solo, com Randy Rhoads na guitarra: Crazy Train e Mr. Crowley."
           },
           {
+            "id": "ozzy-osbourne-diary-of-a-madman",
             "nome": "Diary of a Madman (1981)",
             "imagem": "https://m.media-amazon.com/images/I/81RzwWd-hcL._SL500_.jpg",
             "ofertas": [
@@ -1223,6 +1303,7 @@
             "nota": "O último disco de estúdio com Randy Rhoads, que morreu em março de 1982."
           },
           {
+            "id": "ozzy-osbourne-bark-at-the-moon",
             "nome": "Bark at the Moon (1983)",
             "imagem": "/img/capas/bark-at-the-moon.jpg",
             "ofertas": [
@@ -1240,6 +1321,7 @@
             "nota": "A estreia de Jake E. Lee na guitarra."
           },
           {
+            "id": "ozzy-osbourne-no-rest-for-the-wicked",
             "nome": "No Rest for the Wicked (1988)",
             "imagem": "https://m.media-amazon.com/images/I/81LK1DbfB2L._SL500_.jpg",
             "ofertas": [
@@ -1252,6 +1334,7 @@
             "nota": "A estreia de Zakk Wylde na guitarra."
           },
           {
+            "id": "ozzy-osbourne-no-more-tears",
             "nome": "No More Tears (1991)",
             "imagem": "https://m.media-amazon.com/images/I/61DqGCyZBEL._SL500_.jpg",
             "ofertas": [
@@ -1269,6 +1352,7 @@
             "nota": "O disco de Mama, I'm Coming Home e da faixa-título."
           },
           {
+            "id": "ozzy-osbourne-ozzmosis",
             "nome": "Ozzmosis (1995)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_711988-MLB116702610458_092026-O-cd-ozzy-osbourne-ozzmosis-1995-novo.webp",
             "ofertas": [
@@ -1280,6 +1364,7 @@
             ]
           },
           {
+            "id": "ozzy-osbourne-black-rain",
             "nome": "Black Rain (2007)",
             "imagem": "https://m.media-amazon.com/images/I/81sj-VY5C6L._SL500_.jpg",
             "ofertas": [
@@ -1291,6 +1376,7 @@
             ]
           },
           {
+            "id": "ozzy-osbourne-scream",
             "nome": "Scream (2010)",
             "imagem": "https://m.media-amazon.com/images/I/71xxjATAZuL._SL500_.jpg",
             "ofertas": [
@@ -1302,6 +1388,7 @@
             ]
           },
           {
+            "id": "ozzy-osbourne-ordinary-man",
             "nome": "Ordinary Man (2020)",
             "imagem": "https://m.media-amazon.com/images/I/813ndWLPzDL._SL500_.jpg",
             "ofertas": [
@@ -1318,6 +1405,7 @@
             ]
           },
           {
+            "id": "ozzy-osbourne-patient-number-9",
             "nome": "Patient Number 9 (2022)",
             "imagem": "https://m.media-amazon.com/images/I/81825YmD3HL._SL500_.jpg",
             "ofertas": [
@@ -1340,6 +1428,7 @@
         "nome": "Ao vivo e coletâneas",
         "itens": [
           {
+            "id": "ozzy-osbourne-tribute",
             "nome": "Tribute (1987)",
             "imagem": "https://m.media-amazon.com/images/I/71gtgaartWL._SL500_.jpg",
             "ofertas": [
@@ -1352,6 +1441,7 @@
             "nota": "Ao vivo com Randy Rhoads, gravado em 1981."
           },
           {
+            "id": "ozzy-osbourne-live-at-budokan",
             "nome": "Live at Budokan (2002)",
             "imagem": "https://m.media-amazon.com/images/I/71fynAYn6VL._SL500_.jpg",
             "ofertas": [
@@ -1363,6 +1453,7 @@
             ]
           },
           {
+            "id": "ozzy-osbourne-memoirs-of-a-madman",
             "nome": "Memoirs of a Madman (2014)",
             "imagem": "https://m.media-amazon.com/images/I/71uh7fDmcUL._SL500_.jpg",
             "ofertas": [
@@ -1380,6 +1471,7 @@
         "nome": "Achados raros",
         "itens": [
           {
+            "id": "ozzy-osbourne-back-to-the-beginning",
             "nome": "Back to the Beginning",
             "imagem": "https://m.media-amazon.com/images/I/61caW8HwBhL._SL500_.jpg",
             "ofertas": [
@@ -1397,6 +1489,7 @@
         "nome": "Pra ler",
         "itens": [
           {
+            "id": "ozzy-osbourne-eu-sou-ozzy",
             "nome": "Eu sou Ozzy",
             "imagem": "/img/capas/eu-sou-ozzy.jpg",
             "ofertas": [
@@ -1409,6 +1502,7 @@
             "nota": "A autobiografia. Tem o morcego, contado por quem mordeu."
           },
           {
+            "id": "ozzy-osbourne-o-ultimo-ritual",
             "nome": "O último ritual",
             "imagem": "https://m.media-amazon.com/images/I/61pRn6pw07L._SL500_.jpg",
             "ofertas": [
@@ -1426,6 +1520,7 @@
         "nome": "O equipamento",
         "itens": [
           {
+            "id": "ozzy-osbourne-jackson-js32t-rhoads",
             "nome": "Jackson JS32T Rhoads",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_929369-MLB107002559897_022026-O-guitar-jackson-js32t-rhoads-amaranth-fin-satin-black-2910147.webp",
             "ofertas": [
@@ -1450,6 +1545,7 @@
         "nome": "Discos de estúdio",
         "itens": [
           {
+            "id": "queen-queen",
             "nome": "Queen (1973)",
             "imagem": "https://m.media-amazon.com/images/I/71ag1-a3PRL._SL500_.jpg",
             "ofertas": [
@@ -1467,6 +1563,7 @@
             "nota": "A estreia, com Keep Yourself Alive."
           },
           {
+            "id": "queen-queen-ii",
             "nome": "Queen II (1974)",
             "imagem": "https://m.media-amazon.com/images/I/61VO5mwSWcL._SL500_.jpg",
             "ofertas": [
@@ -1484,6 +1581,7 @@
             "nota": "O disco de lado branco e lado preto, com Seven Seas of Rhye."
           },
           {
+            "id": "queen-sheer-heart-attack",
             "nome": "Sheer Heart Attack (1974)",
             "imagem": "https://m.media-amazon.com/images/I/51KZqPK4sZL._SL500_.jpg",
             "ofertas": [
@@ -1501,6 +1599,7 @@
             "nota": "O disco de Killer Queen e Now I'm Here."
           },
           {
+            "id": "queen-a-night-at-the-opera",
             "nome": "A Night at the Opera (1975)",
             "imagem": "https://m.media-amazon.com/images/I/71tMvc0xDPL._SL500_.jpg",
             "ofertas": [
@@ -1518,6 +1617,7 @@
             "nota": "O disco de Bohemian Rhapsody."
           },
           {
+            "id": "queen-a-day-at-the-races",
             "nome": "A Day at the Races (1976)",
             "imagem": "https://m.media-amazon.com/images/I/91JB7FKAsRL._SL500_.jpg",
             "ofertas": [
@@ -1535,6 +1635,7 @@
             "nota": "Somebody to Love e Tie Your Mother Down."
           },
           {
+            "id": "queen-news-of-the-world",
             "nome": "News of the World (1977)",
             "imagem": "https://m.media-amazon.com/images/I/81myCSpN7NL._SL500_.jpg",
             "ofertas": [
@@ -1552,6 +1653,7 @@
             "nota": "We Will Rock You e We Are the Champions, uma atrás da outra."
           },
           {
+            "id": "queen-jazz",
             "nome": "Jazz (1978)",
             "imagem": "https://m.media-amazon.com/images/I/813Dgu6gtFL._SL500_.jpg",
             "ofertas": [
@@ -1569,6 +1671,7 @@
             "nota": "Bicycle Race, Fat Bottomed Girls e Don't Stop Me Now."
           },
           {
+            "id": "queen-the-game",
             "nome": "The Game (1980)",
             "imagem": "https://m.media-amazon.com/images/I/613FglzYsoL._SL500_.jpg",
             "ofertas": [
@@ -1586,6 +1689,7 @@
             "nota": "Another One Bites the Dust e Crazy Little Thing Called Love."
           },
           {
+            "id": "queen-flash-gordon",
             "nome": "Flash Gordon (1980)",
             "imagem": "https://m.media-amazon.com/images/I/91bWjixgzeL._SL500_.jpg",
             "ofertas": [
@@ -1603,6 +1707,7 @@
             "nota": "A trilha sonora do filme de 1980."
           },
           {
+            "id": "queen-hot-space",
             "nome": "Hot Space (1982)",
             "imagem": "https://m.media-amazon.com/images/I/61bA243aXuL._SL500_.jpg",
             "ofertas": [
@@ -1620,6 +1725,7 @@
             "nota": "O disco de Under Pressure, com David Bowie."
           },
           {
+            "id": "queen-the-works",
             "nome": "The Works (1984)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_963741-MLA100071705215_122025-O.webp",
             "ofertas": [
@@ -1632,6 +1738,7 @@
             "nota": "Radio Ga Ga e I Want to Break Free."
           },
           {
+            "id": "queen-a-kind-of-magic",
             "nome": "A Kind of Magic (1986)",
             "imagem": "https://m.media-amazon.com/images/I/91hhy85e5hL._SL500_.jpg",
             "ofertas": [
@@ -1649,6 +1756,7 @@
             "nota": "As canções do filme Highlander, com Who Wants to Live Forever."
           },
           {
+            "id": "queen-the-miracle",
             "nome": "The Miracle (1989)",
             "imagem": "https://m.media-amazon.com/images/I/51UVVubhyGL._SL500_.jpg",
             "ofertas": [
@@ -1661,6 +1769,7 @@
             "nota": "O disco de I Want It All."
           },
           {
+            "id": "queen-innuendo",
             "nome": "Innuendo (1991)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_835638-MLA84590293406_052025-O.webp",
             "ofertas": [
@@ -1673,6 +1782,7 @@
             "nota": "O último lançado com Freddie vivo. Fecha com The Show Must Go On."
           },
           {
+            "id": "queen-made-in-heaven",
             "nome": "Made in Heaven (1995)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_866080-MLA121692393515_112026-O.webp",
             "ofertas": [
@@ -1690,6 +1800,7 @@
         "nome": "Ao vivo e coletâneas",
         "itens": [
           {
+            "id": "queen-live-killers",
             "nome": "Live Killers (1979)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_827465-MLB73044010735_112023-O-cd-duplo-queen--live-killers--novo-lacrado.webp",
             "ofertas": [
@@ -1702,6 +1813,7 @@
             "nota": "O primeiro ao vivo oficial, gravado na turnê europeia de 1979."
           },
           {
+            "id": "queen-a-night-at-the-odeon",
             "nome": "A Night at the Odeon",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_740407-MLA118849089255_102026-O.webp",
             "ofertas": [
@@ -1714,6 +1826,7 @@
             "nota": "O show de Natal de 1975 no Hammersmith Odeon, em Londres."
           },
           {
+            "id": "queen-queen-rock-montreal",
             "nome": "Queen Rock Montreal",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_702338-MLA99499901060_112025-O.webp",
             "ofertas": [
@@ -1726,6 +1839,7 @@
             "nota": "Os shows de 1981 no Forum de Montreal."
           },
           {
+            "id": "queen-on-air",
             "nome": "On Air",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_677147-MLA99954162749_112025-O.webp",
             "ofertas": [
@@ -1738,6 +1852,7 @@
             "nota": "As sessões gravadas para a rádio BBC."
           },
           {
+            "id": "queen-greatest-hits",
             "nome": "Greatest Hits",
             "imagem": "https://m.media-amazon.com/images/I/81x13dXElrL._SL500_.jpg",
             "ofertas": [
@@ -1754,6 +1869,7 @@
             ]
           },
           {
+            "id": "queen-greatest-hits-ii",
             "nome": "Greatest Hits II",
             "imagem": "https://m.media-amazon.com/images/I/81S175UvdoL._SL500_.jpg",
             "ofertas": [
@@ -1775,6 +1891,7 @@
         "nome": "Achados raros",
         "itens": [
           {
+            "id": "queen-queen-ii-edicao-de-colecionador",
             "nome": "Queen II, edição de colecionador",
             "imagem": "https://m.media-amazon.com/images/I/71rGUur5r7L._SL500_.jpg",
             "ofertas": [
@@ -1787,6 +1904,7 @@
             "nota": "Caixa com 5 CDs e 2 LPs de 180 g."
           },
           {
+            "id": "queen-red-special-em-miniatura",
             "nome": "Red Special em miniatura",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_923100-MLB113714821409_062026-O-guitarra-miniatura-brian-may-red-special-queen-axe-heaven.webp",
             "ofertas": [
@@ -1804,6 +1922,7 @@
         "nome": "Pra ler",
         "itens": [
           {
+            "id": "queen-freddie-mercury-a-biografia-definitiva",
             "nome": "Freddie Mercury: a biografia definitiva",
             "imagem": "https://m.media-amazon.com/images/I/91ozSyMVWaL._SL500_.jpg",
             "ofertas": [
@@ -1815,6 +1934,7 @@
             ]
           },
           {
+            "id": "queen-freddie-mercury-a-biografia",
             "nome": "Freddie Mercury: a biografia",
             "imagem": "https://m.media-amazon.com/images/I/815Ee5WqhVL._SL500_.jpg",
             "ofertas": [
@@ -1838,6 +1958,7 @@
         "nome": "Discos de estúdio",
         "itens": [
           {
+            "id": "the-beatles-please-please-me",
             "nome": "Please Please Me (1963)",
             "imagem": "https://m.media-amazon.com/images/I/81eir5QTKhL._SL500_.jpg",
             "ofertas": [
@@ -1855,6 +1976,7 @@
             "nota": "Gravado quase inteiro num só dia, 11 de fevereiro de 1963, e fechado com Twist and Shout."
           },
           {
+            "id": "the-beatles-with-the-beatles",
             "nome": "With the Beatles (1963)",
             "imagem": "https://m.media-amazon.com/images/I/91Nxj5UJZYL._SL500_.jpg",
             "ofertas": [
@@ -1872,6 +1994,7 @@
             "nota": "A capa em meia-sombra de Robert Freeman e All My Loving."
           },
           {
+            "id": "the-beatles-a-hard-day-s-night",
             "nome": "A Hard Day's Night (1964)",
             "imagem": "https://m.media-amazon.com/images/I/71Y21tXBYlL._SL500_.jpg",
             "ofertas": [
@@ -1889,6 +2012,7 @@
             "nota": "Trilha do primeiro filme e o primeiro disco só com canções de Lennon e McCartney."
           },
           {
+            "id": "the-beatles-beatles-for-sale",
             "nome": "Beatles for Sale (1964)",
             "imagem": "https://m.media-amazon.com/images/I/71HMiTAKIaL._SL500_.jpg",
             "ofertas": [
@@ -1906,6 +2030,7 @@
             "nota": "Eight Days a Week, No Reply e seis covers gravados na correria do fim de 1964."
           },
           {
+            "id": "the-beatles-help",
             "nome": "Help! (1965)",
             "imagem": "https://m.media-amazon.com/images/I/71Lo3XMoSlL._SL500_.jpg",
             "ofertas": [
@@ -1923,6 +2048,7 @@
             "nota": "Trilha do segundo filme, com Ticket to Ride e Yesterday."
           },
           {
+            "id": "the-beatles-rubber-soul",
             "nome": "Rubber Soul (1965)",
             "imagem": "https://m.media-amazon.com/images/I/91ym3sMcvRL._SL500_.jpg",
             "ofertas": [
@@ -1940,6 +2066,7 @@
             "nota": "A cítara de George em Norwegian Wood e a virada para o disco pensado inteiro."
           },
           {
+            "id": "the-beatles-revolver",
             "nome": "Revolver (1966)",
             "imagem": "https://m.media-amazon.com/images/I/81JiwCk0HiL._SL500_.jpg",
             "ofertas": [
@@ -1957,6 +2084,7 @@
             "nota": "De Taxman a Tomorrow Never Knows, com Eleanor Rigby no meio."
           },
           {
+            "id": "the-beatles-sgt-pepper-s-lonely-hearts-club-band",
             "nome": "Sgt. Pepper's Lonely Hearts Club Band (1967)",
             "imagem": "https://m.media-amazon.com/images/I/91wePXK9jfL._SL500_.jpg",
             "ofertas": [
@@ -1974,6 +2102,7 @@
             "nota": "A capa de Peter Blake e Jann Haworth e A Day in the Life no fim."
           },
           {
+            "id": "the-beatles-magical-mystery-tour",
             "nome": "Magical Mystery Tour (1967)",
             "imagem": "https://m.media-amazon.com/images/I/91Sx7bFxVmL._SL500_.jpg",
             "ofertas": [
@@ -1991,6 +2120,7 @@
             "nota": "Strawberry Fields Forever, Penny Lane e I Am the Walrus no mesmo disco."
           },
           {
+            "id": "the-beatles-the-beatles-o-album-branco",
             "nome": "The Beatles, o Álbum Branco (1968)",
             "imagem": "https://m.media-amazon.com/images/I/51Iol-xe43L._SL500_.jpg",
             "ofertas": [
@@ -2008,6 +2138,7 @@
             "nota": "Trinta faixas, de While My Guitar Gently Weeps a Helter Skelter."
           },
           {
+            "id": "the-beatles-yellow-submarine",
             "nome": "Yellow Submarine (1969)",
             "imagem": "https://m.media-amazon.com/images/I/81XVDEovgOL._SL500_.jpg",
             "ofertas": [
@@ -2025,6 +2156,7 @@
             "nota": "Trilha do desenho animado, com Hey Bulldog de um lado e a orquestra de George Martin do outro."
           },
           {
+            "id": "the-beatles-abbey-road",
             "nome": "Abbey Road (1969)",
             "imagem": "https://m.media-amazon.com/images/I/71fuxIMM+VL._SL500_.jpg",
             "ofertas": [
@@ -2042,6 +2174,7 @@
             "nota": "A faixa de pedestres, Come Together, Something e Here Comes the Sun."
           },
           {
+            "id": "the-beatles-let-it-be",
             "nome": "Let It Be (1970)",
             "imagem": "https://m.media-amazon.com/images/I/71zsSExZbrL._SL500_.jpg",
             "ofertas": [
@@ -2064,6 +2197,7 @@
         "nome": "Ao vivo e coletâneas",
         "itens": [
           {
+            "id": "the-beatles-past-masters",
             "nome": "Past Masters (1988)",
             "imagem": "https://m.media-amazon.com/images/I/515HsbFa2LL._SL500_.jpg",
             "ofertas": [
@@ -2081,6 +2215,7 @@
             "nota": "Os compactos que ficaram fora dos LPs: She Loves You, I Want to Hold Your Hand, Hey Jude."
           },
           {
+            "id": "the-beatles-live-at-the-bbc",
             "nome": "Live at the BBC (1994)",
             "imagem": "https://m.media-amazon.com/images/I/916bjmVvoGL._SL500_.jpg",
             "ofertas": [
@@ -2093,6 +2228,7 @@
             "nota": "As sessões de rádio da BBC entre 1962 e 1965, cheias de covers de rock'n'roll."
           },
           {
+            "id": "the-beatles-live-at-the-hollywood-bowl",
             "nome": "Live at the Hollywood Bowl (2016)",
             "imagem": "https://m.media-amazon.com/images/I/81F6-2UCP0L._SL500_.jpg",
             "ofertas": [
@@ -2110,6 +2246,7 @@
             "nota": "Os shows de 1964 e 1965 em Los Angeles, remasterizados por Giles Martin."
           },
           {
+            "id": "the-beatles-anthology-2",
             "nome": "Anthology 2 (1996)",
             "imagem": "https://m.media-amazon.com/images/I/81G6UluzXsL._SL500_.jpg",
             "ofertas": [
@@ -2122,6 +2259,7 @@
             "nota": "Ensaios e versões alternativas de 1965 a 1968, com Real Love."
           },
           {
+            "id": "the-beatles-anthology-3",
             "nome": "Anthology 3 (1996)",
             "imagem": "https://m.media-amazon.com/images/I/71udNoK-ObL._SL500_.jpg",
             "ofertas": [
@@ -2134,6 +2272,7 @@
             "nota": "As sobras do Álbum Branco, de Abbey Road e de Let It Be."
           },
           {
+            "id": "the-beatles-anthology-4",
             "nome": "Anthology 4 (2025)",
             "imagem": "https://m.media-amazon.com/images/I/61nto35RVML._SL500_.jpg",
             "ofertas": [
@@ -2151,6 +2290,7 @@
             "nota": "O volume novo, de 2025, com sobras que não couberam nos três primeiros."
           },
           {
+            "id": "the-beatles-1",
             "nome": "1 (2000)",
             "imagem": "https://m.media-amazon.com/images/I/51RicryqOEL._SL500_.jpg",
             "ofertas": [
@@ -2168,6 +2308,7 @@
             "nota": "Os 27 números um no Reino Unido ou nos Estados Unidos, num disco só."
           },
           {
+            "id": "the-beatles-19621966-o-album-vermelho",
             "nome": "1962–1966, o Álbum Vermelho",
             "imagem": "https://m.media-amazon.com/images/I/718bqjkGRVL._SL500_.jpg",
             "ofertas": [
@@ -2185,6 +2326,7 @@
             "nota": "A coletânea de 1973 da fase do iê-iê-iê, ampliada na edição de 2023."
           },
           {
+            "id": "the-beatles-19671970-o-album-azul",
             "nome": "1967–1970, o Álbum Azul",
             "imagem": "https://m.media-amazon.com/images/I/71HM5SZQE5L._SL500_.jpg",
             "ofertas": [
@@ -2202,6 +2344,7 @@
             "nota": "A fase psicodélica até o fim; a edição de 2023 fecha com Now and Then."
           },
           {
+            "id": "the-beatles-love",
             "nome": "Love (2006)",
             "imagem": "https://m.media-amazon.com/images/I/71EfM+aOsZL._SL500_.jpg",
             "ofertas": [
@@ -2214,6 +2357,7 @@
             "nota": "A colagem que George e Giles Martin montaram para o espetáculo do Cirque du Soleil."
           },
           {
+            "id": "the-beatles-let-it-be-naked",
             "nome": "Let It Be... Naked (2003)",
             "imagem": "https://m.media-amazon.com/images/I/811kBRrNcjL._SL500_.jpg",
             "ofertas": [
@@ -2226,6 +2370,7 @@
             "nota": "Let It Be sem as orquestras de Phil Spector, como Paul queria."
           },
           {
+            "id": "the-beatles-paul-is-live",
             "nome": "Paul Is Live (1993)",
             "nota": "O ao vivo de Paul com a capa que imita Abbey Road para zombar do boato da própria morte.",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_680833-MLA99469890342_112025-O.webp",
@@ -2243,6 +2388,7 @@
         "nome": "Achados raros",
         "itens": [
           {
+            "id": "the-beatles-anthology-collection-caixa-de-2025",
             "nome": "Anthology Collection, caixa de 2025",
             "imagem": "https://m.media-amazon.com/images/I/81+VPMCeKKL._SL500_.jpg",
             "ofertas": [
@@ -2255,6 +2401,7 @@
             "nota": "As quatro Anthology em 12 LPs de 180 g."
           },
           {
+            "id": "the-beatles-now-and-then-compacto-de-7-polegadas",
             "nome": "Now and Then, compacto de 7 polegadas",
             "imagem": "https://m.media-amazon.com/images/I/712fza+uugL._SL500_.jpg",
             "ofertas": [
@@ -2267,6 +2414,7 @@
             "nota": "A última canção dos Beatles, lançada em 2023 a partir de uma fita de John."
           },
           {
+            "id": "the-beatles-revolver-edicao-especial",
             "nome": "Revolver, edição especial",
             "imagem": "https://m.media-amazon.com/images/I/9199z3N8VxL._SL500_.jpg",
             "ofertas": [
@@ -2279,6 +2427,7 @@
             "nota": "A mixagem nova de 2022, com as sessões de gravação no segundo disco."
           },
           {
+            "id": "the-beatles-baixo-hofner-em-miniatura",
             "nome": "Baixo Höfner em miniatura",
             "imagem": "https://m.media-amazon.com/images/I/71kWqdPjBBL._SL500_.jpg",
             "ofertas": [
@@ -2296,6 +2445,7 @@
         "nome": "Pra ler",
         "itens": [
           {
+            "id": "the-beatles-tune-in-todos-esses-anos-volume-1",
             "nome": "Tune In: todos esses anos, volume 1",
             "imagem": "https://m.media-amazon.com/images/I/71jNDJ6RqwL._SL500_.jpg",
             "ofertas": [
@@ -2308,6 +2458,7 @@
             "nota": "Mark Lewisohn conta os Beatles até o fim de 1962, Cavern incluído."
           },
           {
+            "id": "the-beatles-john-paul-uma-historia-de-amor-em-cancoes",
             "nome": "John & Paul: uma história de amor em canções",
             "imagem": "https://m.media-amazon.com/images/I/81RvHa8yrwL._SL500_.jpg",
             "ofertas": [
@@ -2320,6 +2471,7 @@
             "nota": "Ian Leslie conta a parceria Lennon-McCartney canção por canção."
           },
           {
+            "id": "the-beatles-george-harrison-o-beatle-relutante",
             "nome": "George Harrison: o beatle relutante",
             "imagem": "https://m.media-amazon.com/images/I/810MplVY6WL._SL500_.jpg",
             "ofertas": [
@@ -2344,6 +2496,7 @@
         "nome": "Discos de estúdio",
         "itens": [
           {
+            "id": "led-zeppelin-led-zeppelin",
             "nome": "Led Zeppelin (1969)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_696392-MLA100085064597_122025-O.webp",
             "ofertas": [
@@ -2361,6 +2514,7 @@
             "nota": "A estreia, com Good Times Bad Times e Dazed and Confused."
           },
           {
+            "id": "led-zeppelin-led-zeppelin-ii",
             "nome": "Led Zeppelin II (1969)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_693674-MLA99992472127_112025-O.webp",
             "ofertas": [
@@ -2378,6 +2532,7 @@
             "nota": "O disco de Whole Lotta Love."
           },
           {
+            "id": "led-zeppelin-led-zeppelin-iii",
             "nome": "Led Zeppelin III (1970)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_628190-MLA99842226519_112025-O.webp",
             "ofertas": [
@@ -2395,6 +2550,7 @@
             "nota": "Immigrant Song de um lado, violões do outro."
           },
           {
+            "id": "led-zeppelin-led-zeppelin-iv",
             "nome": "Led Zeppelin IV (1971)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_667936-MLA99601479946_122025-O.webp",
             "ofertas": [
@@ -2412,6 +2568,7 @@
             "nota": "O disco sem nome na capa, com Black Dog e Stairway to Heaven."
           },
           {
+            "id": "led-zeppelin-houses-of-the-holy",
             "nome": "Houses of the Holy (1973)",
             "imagem": "https://m.media-amazon.com/images/P/B000002J0B.01._SCLZZZZZZZ_SL500_.jpg",
             "ofertas": [
@@ -2429,6 +2586,7 @@
             "nota": "O primeiro disco com título, e a faixa-título ficou de fora dele: saiu dois anos depois, em Physical Graffiti."
           },
           {
+            "id": "led-zeppelin-physical-graffiti",
             "nome": "Physical Graffiti (1975)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_950462-MLB72985350705_112023-O-cd-duplo-led-zeppelin--physical-graffiti--original-lacrado.webp",
             "ofertas": [
@@ -2446,6 +2604,7 @@
             "nota": "O álbum duplo de Kashmir."
           },
           {
+            "id": "led-zeppelin-presence",
             "nome": "Presence (1976)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_904892-MLB100489433682_122025-O-cd-led-zeppelin--presence-lacrado.webp",
             "ofertas": [
@@ -2463,6 +2622,7 @@
             "nota": "Abre com os dez minutos de Achilles Last Stand."
           },
           {
+            "id": "led-zeppelin-in-through-the-out-door",
             "nome": "In Through the Out Door (1979)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_982804-MLB80947873349_112024-O-cd-led-zeppelin--in-through-the-out-door-lacrado.webp",
             "ofertas": [
@@ -2480,6 +2640,7 @@
             "nota": "O último disco de estúdio lançado com John Bonham vivo, com All My Love."
           },
           {
+            "id": "led-zeppelin-coda",
             "nome": "Coda (1982)",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_677777-MLB70039746460_062023-O-cd-led-zeppelin--coda--lacrado.webp",
             "ofertas": [
@@ -2502,6 +2663,7 @@
         "nome": "Ao vivo e coletâneas",
         "itens": [
           {
+            "id": "led-zeppelin-the-song-remains-the-same",
             "nome": "The Song Remains the Same",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_872131-MLA99465980726_112025-O.webp",
             "ofertas": [
@@ -2514,6 +2676,7 @@
             "nota": "A trilha do filme de 1976, gravada no Madison Square Garden em julho de 1973."
           },
           {
+            "id": "led-zeppelin-how-the-west-was-won",
             "nome": "How the West Was Won",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_656635-MLA99376299058_112025-O.webp",
             "ofertas": [
@@ -2526,6 +2689,7 @@
             "nota": "Dois shows de junho de 1972 na Califórnia, lançados só em 2003."
           },
           {
+            "id": "led-zeppelin-celebration-day",
             "nome": "Celebration Day",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_879354-MLA100021210353_122025-O.webp",
             "ofertas": [
@@ -2538,6 +2702,7 @@
             "nota": "O show de 10 de dezembro de 2007 na O2 Arena, em Londres, com Jason Bonham na bateria."
           },
           {
+            "id": "led-zeppelin-mothership",
             "nome": "Mothership",
             "imagem": "https://http2.mlstatic.com/D_NQ_NP_787535-MLA99477044866_112025-O.webp",
             "ofertas": [
@@ -2555,6 +2720,7 @@
         "nome": "Pra ler",
         "itens": [
           {
+            "id": "led-zeppelin-led-zeppelin-a-biografia-de-bob-spitz",
             "nome": "Led Zeppelin: a biografia, de Bob Spitz",
             "imagem": "https://m.media-amazon.com/images/P/6555375914.01._SCLZZZZZZZ_SL500_.jpg",
             "ofertas": [
@@ -2567,6 +2733,7 @@
             "nota": "Edição brasileira da Belas Letras."
           },
           {
+            "id": "led-zeppelin-bonzo-john-bonham-e-a-ascensao-do-led-zeppelin-de-c-m-kushins",
             "nome": "Bonzo: John Bonham e a ascensão do Led Zeppelin, de C.M. Kushins",
             "imagem": "https://m.media-amazon.com/images/P/6555372737.01._SCLZZZZZZZ_SL500_.jpg",
             "ofertas": [
@@ -2579,6 +2746,7 @@
             "nota": "A biografia do baterista, pela Belas Letras."
           },
           {
+            "id": "led-zeppelin-led-zeppelin-iv-de-erik-davis",
             "nome": "Led Zeppelin IV, de Erik Davis",
             "imagem": "https://m.media-amazon.com/images/P/8560965920.01._SCLZZZZZZZ_SL500_.jpg",
             "ofertas": [

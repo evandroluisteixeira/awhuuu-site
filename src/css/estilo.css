@@ -723,3 +723,14 @@ a.patch:focus-visible{outline-color:var(--sangue)}
 .kit .loja-grade{background:none;border:0;gap:12px}
 .kit .loja-item{border:1px solid var(--linha)}
 .kit .loja-item .loja-preco,.vitrine-banda .loja-preco{font-size:22px!important}
+
+/* página fixa de produto (/p/<id>/) e achado no topo da página da banda */
+.produto-grade{display:grid;gap:14px 16px;margin-top:8px;grid-template-columns:104px 1fr;grid-template-areas:"foto tit" "acoes acoes";align-items:start}
+.produto-foto{grid-area:foto}.produto-tit{grid-area:tit}.produto-acoes{grid-area:acoes}
+.produto-foto img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#fff;padding:4px}
+.produto-tit .titulo-pag{font-size:clamp(28px,8vw,64px);margin:0 0 6px}
+.produto-tit .chamada-pag{font-size:15px;margin:0}
+.produto-ofertas{margin:4px 0 12px;max-width:520px}
+.produto-ofertas .loja-botao{font-size:16px;padding:14px 16px}
+@media (min-width:760px){.produto-grade{grid-template-columns:minmax(0,420px) 1fr;grid-template-areas:"foto tit" "foto acoes";gap:12px 32px}.produto-foto img{padding:12px}.produto-tit .chamada-pag{font-size:18px}}
+.achado-banda{margin-top:8px;margin-bottom:24px}

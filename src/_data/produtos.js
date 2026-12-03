@@ -1,0 +1,75 @@
+// Cadastro único de produtos: junta as vitrines das bandas (vitrines.json) e os achados do lobo
+// (achadosDoLobo.json). Cada produto vira a página fixa awhuuu.com.br/p/<id>/, com todas as ofertas.
+// O id vem do campo "id" do item da vitrine; o achado que não está em vitrine usa o próprio id.
+// Endereço fixo: se um link de loja mudar, troca só o url no JSON; o /p/<id>/ continua o mesmo.
+import { readFileSync } from "node:fs";
+const ler = (f) => JSON.parse(readFileSync(new URL(f, import.meta.url), "utf8"));
+
+
+function loja(url) {
+  if (/meli\.la|mercadoli[vb]re/.test(url)) return "Mercado Livre";
+  if (/amazon\./.test(url)) return "Amazon";
+  if (/shopee/.test(url)) return "Shopee";
+  if (/umapenca/.test(url)) return "Uma Penca";
+  try { return new URL(url).hostname.replace(/^www\./, ""); } catch (e) { return "Loja"; }
+}
+
+function imagem(src) {
+  return src && !src.startsWith("http") ? src.replace(/^src/, "") : src;
+}
+
+export default function () {
+  const vitrines = ler("./vitrines.json");
+  const { achados } = ler("./achadosDoLobo.json");
+  const nomeBanda = Object.fromEntries(ler("./bandas.json").bandas.map((b) => [b.slug, b.nome]));
+  const lista = [];
+  const porId = {};
+
+  for (const [slug, v] of Object.entries(vitrines)) {
+    if (slug.startsWith("_")) continue;
+    for (const sec of v.secoes) {
+      for (const it of sec.itens) {
+        const p = {
+          id: it.id,
+          nome: it.nome,
+          nota: it.nota || "",
+          imagem: it.imagem,
+          banda: slug,
+          bandaNome: nomeBanda[slug] || slug,
+          secao: sec.nome,
+          precos_em: v.precos_em,
+          ofertas: it.ofertas.map((o) => ({ ...o, loja: loja(o.url) })),
+          achados: []
+        };
+        lista.push(p);
+        porId[p.id] = p;
+      }
+    }
+  }
+
+  for (const a of achados) {
+    const oferta = { rotulo: "Achado do lobo", preco: a.preco, url: a.url, loja: a.loja || loja(a.url), precos_em: a.preco_em };
+    const alvo = a.produto && porId[a.produto];
+    if (alvo) {
+      alvo.achados.push(a.id);
+      if (!alvo.ofertas.some((o) => o.url === a.url)) alvo.ofertas.unshift(oferta);
+      continue;
+    }
+    const p = {
+      id: a.id,
+      nome: a.nome,
+      nota: a.detalhe || "",
+      imagem: imagem(a.foto),
+      banda: a.banda || null,
+      bandaNome: a.banda ? nomeBanda[a.banda] || a.banda : null,
+      secao: null,
+      precos_em: a.preco_em,
+      ofertas: [oferta],
+      achados: [a.id]
+    };
+    lista.push(p);
+    porId[p.id] = p;
+  }
+
+  return { lista, porId };
+}

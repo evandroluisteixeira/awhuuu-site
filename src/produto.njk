@@ -1,0 +1,38 @@
+---js
+{
+  // Página fixa de cada produto: awhuuu.com.br/p/<id>/ (dados em src/_data/produtos.js).
+  // É o destino dos links das redes e do direct do Instagram; a pessoa escolhe a loja aqui.
+  layout: "base.njk",
+  pagination: { data: "produtos.lista", size: 1, alias: "p" },
+  permalink: (data) => `/p/${data.p.id}/`,
+  eleventyExcludeFromCollections: true,
+  eleventyComputed: {
+    title: (data) => data.p.nome + (data.p.bandaNome && !data.p.nome.includes(data.p.bandaNome) ? ` (${data.p.bandaNome})` : "") + ": onde comprar",
+    descricao: (data) => (data.p.nota ? data.p.nota + " " : "") + "As lojas que o lobo conferiu, com preço e link.",
+    capa_social: (data) => data.p.imagem
+  }
+}
+---
+<section class="secao" style="border-top:0">
+  <div class="faixa produto-pag">
+    <p class="rotulo">{% if p.bandaNome %}<a href="/bandas/{{ p.banda }}/">{{ p.bandaNome }}</a>{% else %}Achados do lobo{% endif %}</p>
+    <div class="produto-grade">
+      <div class="produto-foto">
+        {% if p.imagem %}<img src="{{ p.imagem }}" alt="{{ p.nome }}" width="480" height="480" referrerpolicy="no-referrer">{% endif %}
+      </div>
+      <div class="produto-tit">
+        <h1 class="titulo-pag">{{ p.nome }}</h1>
+        {% if p.nota %}<p class="chamada-pag">{{ p.nota }}</p>{% endif %}
+      </div>
+      <div class="produto-acoes">
+        <div class="loja-lojas produto-ofertas">
+          {% for o in p.ofertas %}
+          <a class="loja-botao" href="{{ o.url }}" target="_blank" rel="sponsored noopener" data-umami-event="oferta" data-umami-event-produto="{{ p.id }}" data-umami-event-loja="{{ o.loja }}">{{ o.rotulo }} · {{ o.preco }} · {{ o.loja }}</a>
+          {% endfor %}
+        </div>
+        <p class="aviso miudo">Preço conferido em {{ p.ofertas[0].precos_em or p.precos_em }}{% if p.ofertas.length > 1 and p.ofertas[0].precos_em and p.precos_em != p.ofertas[0].precos_em %} (as outras ofertas, em {{ p.precos_em }}){% endif %}; pode ter mudado na loja. {{ site.aviso_afiliados }}</p>
+        {% if p.bandaNome %}<p><a class="botao contorno" href="/bandas/{{ p.banda }}/#leve-pra-casa">Mais de {{ p.bandaNome }}</a></p>{% else %}<p><a class="botao contorno" href="/links/">Outros achados do lobo</a></p>{% endif %}
+      </div>
+    </div>
+  </div>
+</section>
