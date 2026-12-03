@@ -6,11 +6,11 @@ date: 2026-12-25T20:00:00-03:00
 resumo: "A maior lua cheia de 2026 chegou na véspera do Natal. A segunda Sexta de Lua Cheia pede fita para a noite: onze faixas de Natal que não pedem desculpa por ter guitarra, do Phil Spector ao punk do ABC paulista."
 capa: /img/capas/noite-feliz-lua-cheia.webp
 capa_alt: "Ilustração do lobisomem gravando uma fita cassete sentado no chão, ao lado da vampira escrevendo a lista das músicas, entre discos e fitas, com a lua cheia vermelha na janela"
-spotify_playlist: 3tJgms9XOykwUzHDM3Z8G3
+spotify_playlist: 4DW5TApyWeBrAeQGTtc8Iu
 youtube_playlist: PLa0f_4zRBlVo
 links_ouvir:
   - nome: "Abrir no Spotify"
-    url: "https://open.spotify.com/playlist/3tJgms9XOykwUzHDM3Z8G3"
+    url: "https://open.spotify.com/playlist/4DW5TApyWeBrAeQGTtc8Iu"
   - nome: "Abrir no YouTube"
     url: "https://www.youtube.com/playlist?list=PLa0f_4zRBlVo"
 faixas:

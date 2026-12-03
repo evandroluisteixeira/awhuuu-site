@@ -29,7 +29,7 @@ Regra de foco: o que não está aqui não está sendo feito.
 ## Datas a lembrar (os lembretes agendados foram apagados em 2/12; quem abrir o chat confere aqui)
 - 11/12 e 18/12: Último Bonde de sexta (carrossel dos shows do fim de semana, a partir de src/_data/agenda.json). O de 11/12 foi rascunhado em 2/12 em img/posts/dezembro/bonde-1112 (3 cartões + legenda.txt, 4 shows, nenhum em SC); refazer na rodada de 7/12 com scripts/bonde_carrossel.py e agendar com o Evandro.
 - 17/12: "Raul, Exu e o rock de encruzilhada" volta a ser só para pagantes no Substack (o Evandro tem evento na agenda).
-- Até 24/12: a playlist do Spotify 3tJgms9XOykwUzHDM3Z8G3 dava 404 em 3/12 (privada ou apagada). Perguntado ao Evandro: ele torna pública ou eu crio outra pelo conector. Se não resolver até 24/12, tirar spotify_playlist e o link "Abrir no Spotify" de src/materias/noite-feliz-lua-cheia.md.
+- Playlist da fita de Natal (25/12) resolvida em 3/12: nova playlist 4DW5TApyWeBrAeQGTtc8Iu, criada pelo conector do Spotify na conta do Evandro e tornada pública por ele (playlist privada não abre no player do site: dá 404). As 11 faixas estão certas, mas fora da ordem da matéria (reordenar à mão no app, se ele quiser).
 - 28/12: balanço de dezembro (métricas, Clube, afiliados) e pauta de janeiro.
 
 ## Radar (ideias, sem prazo)
