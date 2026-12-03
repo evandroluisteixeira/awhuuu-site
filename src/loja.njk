@@ -38,7 +38,8 @@ descricao: Discos, livros, instrumentos e roupas que aparecem nos textos do Awhu
     {% if shopee and shopee.secoes and shopee.secoes.length %}
     <section class="loja-shopee" aria-labelledby="shopee-titulo" style="margin:0 0 48px">
       <h2 id="shopee-titulo" class="sub-pag">Achados da Shopee</h2>
-      <p>Couro, coturno, spikes e o que se usa pra tocar. O lobo escolhe a dedo, só peça com muita venda. Preços de {{ shopee.atualizado }}; confira na loja antes de comprar.</p>
+      <p>Couro, coturno, spikes, camiseta de banda e o que se usa pra tocar. O lobo escolhe a dedo, só peça com muita venda. Preços de {{ shopee.atualizado }}; confira na loja antes de comprar.</p>
+      {% if shopee.vitrine %}<p><a class="loja-botao" href="{{ shopee.vitrine }}" target="_blank" rel="sponsored noopener">Ver a vitrine completa do lobo na Shopee</a></p>{% endif %}
       {% for sec in shopee.secoes %}
       <h3 class="loja-cat" style="margin-top:28px">{{ sec.nome }}</h3>
       <ul class="loja-grade">

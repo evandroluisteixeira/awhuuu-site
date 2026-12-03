@@ -1,6 +1,6 @@
 {
- "_leia": "Montada à mão em 2/12 (a API da Shopee ainda não foi liberada). Quando o acesso sair, scripts/shopee_vitrine.py passa a gerar este arquivo sozinho toda segunda. Preços conferidos na data de 'atualizado'.",
- "atualizado": "02/12/2026",
+ "_leia": "Montada à mão em 2/12 (a API da Shopee ainda não foi liberada). Quando o acesso sair, scripts/shopee_vitrine.py passa a gerar este arquivo sozinho toda segunda. Preços conferidos na data de 'atualizado'. Em 3/12 entraram os produtos da vitrine de afiliado do Evandro (collshp.com/awhuuu): seções Camisetas de banda e Pra tocar. A coleção é lida no navegador do app: a página carrega os itens pela API dela.",
+ "atualizado": "03/12/2026",
  "manual": true,
  "secoes": [
   {
@@ -67,6 +67,51 @@
    ]
   },
   {
+   "nome": "Camisetas de banda",
+   "itens": [
+    {
+     "id": "slipknot-camiseta-shopee",
+     "nome": "Camiseta do Slipknot, pentagrama vermelho",
+     "preco": "R$ 23,99",
+     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-820ld-motz98hekgsl41.webp",
+     "url": "https://s.shopee.com.br/50b6KYmXtW",
+     "vendas_txt": "mais de 3 mil vendidos · nota 4,9"
+    },
+    {
+     "id": "misfits-camiseta-shopee",
+     "nome": "Camiseta do Misfits, 100% algodão",
+     "preco": "R$ 24,90",
+     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-820mg-mlnm5bc9ni126e.webp",
+     "url": "https://s.shopee.com.br/6VPu7G46de",
+     "vendas_txt": "mais de 2 mil vendidos · nota 4,94"
+    },
+    {
+     "id": "kiss-camiseta-destroyer-shopee",
+     "nome": "Camiseta do Kiss, estampa do Destroyer (adulto e infantil)",
+     "preco": "R$ 25,65",
+     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-m23vd4l1lp0188.webp",
+     "url": "https://s.shopee.com.br/1W1EA2tECB",
+     "vendas_txt": "194 vendidos · nota 4,89"
+    },
+    {
+     "id": "nirvana-camiseta-plus-size-shopee",
+     "nome": "Camiseta do Nirvana, do P ao plus size",
+     "preco": "R$ 45,77",
+     "imagem": "https://down-zl-br.img.susercontent.com/3a409f95d10b54f09a6e9638fb51ad3c.webp",
+     "url": "https://s.shopee.com.br/2qWbkY8s0U",
+     "vendas_txt": "136 vendidos · nota 4,96"
+    },
+    {
+     "id": "cannibal-corpse-camiseta-shopee",
+     "nome": "Camiseta do Cannibal Corpse",
+     "preco": "R$ 45,90",
+     "imagem": "https://down-zl-br.img.susercontent.com/sg-11134201-7rdxx-md0z6i2jh43kbe.webp",
+     "url": "https://s.shopee.com.br/7pvHhnAccc",
+     "vendas_txt": "5 vendidos · nota 5"
+    }
+   ]
+  },
+  {
    "nome": "Pra tocar",
    "itens": [
     {
@@ -84,8 +129,97 @@
      "imagem": "https://down-zl-br.img.susercontent.com/cn-11134207-7ras8-m6rplrnh0wi3b2.webp",
      "url": "https://s.shopee.com.br/8fUOM1HUwY",
      "vendas_txt": "173 vendidos"
+    },
+    {
+     "id": "violao-iniciante-aco-shopee",
+     "nome": "Violão acústico para iniciantes, cordas de aço",
+     "preco": "R$ 191,91",
+     "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-820le-mtfatooilvcxf8.webp",
+     "url": "https://s.shopee.com.br/7fbrNALm7U",
+     "vendas_txt": "mais de 21 mil vendidos · nota 4,81"
+    },
+    {
+     "id": "guitarra-konig",
+     "nome": "Guitarra Stratocaster Konig, 6 cordas, completa com cabo P10",
+     "preco": "R$ 471,04",
+     "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-820m0-mvvv16qbglj530.webp",
+     "url": "https://s.shopee.com.br/114xR1ZSVq",
+     "vendas_txt": "mais de 8 mil vendidos · nota 4,91"
+    },
+    {
+     "id": "cordas-ernie-ball-super-slinky-shopee",
+     "nome": "Cordas Ernie Ball Super Slinky 009 para guitarra",
+     "preco": "R$ 15,39",
+     "imagem": "https://down-zl-br.img.susercontent.com/sg-11134201-22110-tj0ws9v4syjv31.webp",
+     "url": "https://s.shopee.com.br/1gKePbPJMM",
+     "vendas_txt": "mais de 4 mil vendidos · nota 4,86"
+    },
+    {
+     "id": "guitarra-queens-stratocaster-shopee",
+     "nome": "Guitarra Stratocaster Queen's, 6 cordas, com cabo P10",
+     "preco": "R$ 505,91",
+     "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-820la-mo9pmb1mwsubd0.webp",
+     "url": "https://s.shopee.com.br/7Afam93xxX",
+     "vendas_txt": "mais de 2 mil vendidos · nota 4,9"
+    },
+    {
+     "id": "gaita-swan-blues-shopee",
+     "nome": "Gaita harmônica de blues Swan, em dó, 10 furos",
+     "preco": "R$ 30,99",
+     "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-820la-mrfq3ijo2mthbc.webp",
+     "url": "https://s.shopee.com.br/8VAyN3ZdJf",
+     "vendas_txt": "684 vendidos · nota 4,8"
+    },
+    {
+     "id": "kit-violao-38-joyflash-shopee",
+     "nome": "Kit violão eletroacústico 38 para iniciantes, com afinador e cordas",
+     "preco": "R$ 366,70",
+     "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-820m1-mqzu4irh5hc44d.webp",
+     "url": "https://s.shopee.com.br/1LhnpbqfIR",
+     "vendas_txt": "420 vendidos · nota 4,95"
+    },
+    {
+     "id": "violao-eletroacustico-38-kit-shopee",
+     "nome": "Violão eletroacústico 38 para iniciantes, com equalizador, capa, correia e afinador",
+     "preco": "R$ 361",
+     "imagem": "https://down-aka-br.img.susercontent.com/sg-11134201-8259z-msz0mg2rfsaped.webp",
+     "url": "https://s.shopee.com.br/5LDwb4GWui",
+     "vendas_txt": "355 vendidos · nota 4,73"
+    },
+    {
+     "id": "tagima-vegas-gran-reserva-shopee",
+     "nome": "Violão de nylon Tagima Vegas Gran Reserva, todo em sapele, com cutaway",
+     "preco": "R$ 828",
+     "imagem": "https://down-zl-br.img.susercontent.com/sg-11134201-7raux-mb2v9slwn4ae50.webp",
+     "url": "https://s.shopee.com.br/1gKePZDKh3",
+     "vendas_txt": "200 vendidos · nota 4,86"
+    },
+    {
+     "id": "cuvave-cube-baby-shopee",
+     "nome": "Cuvave Cube Bebé, pedal multiefeitos portátil com interface de gravação",
+     "preco": "R$ 190",
+     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-820lt-mqy7ufi6wow5d6.webp",
+     "url": "https://s.shopee.com.br/9Kk5Ug6504",
+     "vendas_txt": "70 vendidos · nota 4,79"
+    },
+    {
+     "id": "tagima-tg-510-shopee",
+     "nome": "Guitarra Tagima Woodstock TG-510, HSS, escala escura, preta",
+     "preco": "R$ 962,13",
+     "imagem": "https://down-aka-br.img.susercontent.com/sg-11134201-8259y-mqpbjyxe79xnc0.webp",
+     "url": "https://s.shopee.com.br/8fUOZIb5xL",
+     "vendas_txt": "64 vendidos · nota 5"
+    },
+    {
+     "id": "bateria-eletronica-iniciante-shopee",
+     "nome": "Bateria eletrônica para iniciantes, 4 pads silenciosos, 200 sons, pedais e banco",
+     "preco": "R$ 1.158,28",
+     "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-820la-mtqcujjwqqdddd.webp",
+     "url": "https://s.shopee.com.br/2LaL1gP3y0",
+     "vendas_txt": "52 vendidos · nota 4,97"
     }
    ]
   }
- ]
+ ],
+ "vitrine": "https://collshp.com/awhuuu"
 }

@@ -706,6 +706,182 @@
      "url": "https://www.amazon.com.br/dp/1469633663?tag=awhuuu-20"
     }
    ]
+  },
+  {
+   "id": "guitarra-queens-stratocaster-shopee",
+   "nome": "Guitarra Stratocaster Queen's, 6 cordas, com cabo P10",
+   "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-820la-mo9pmb1mwsubd0.webp",
+   "ofertas": [
+    {
+     "rotulo": "Produto",
+     "url": "https://s.shopee.com.br/7Afam93xxX"
+    }
+   ]
+  },
+  {
+   "id": "kiss-camiseta-destroyer-shopee",
+   "nome": "Camiseta do Kiss, estampa do Destroyer (adulto e infantil)",
+   "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-m23vd4l1lp0188.webp",
+   "ofertas": [
+    {
+     "rotulo": "Camiseta",
+     "url": "https://s.shopee.com.br/1W1EA2tECB"
+    }
+   ],
+   "banda": "kiss"
+  },
+  {
+   "id": "violao-eletroacustico-38-kit-shopee",
+   "nome": "Violão eletroacústico 38 para iniciantes, com equalizador, capa, correia e afinador",
+   "imagem": "https://down-aka-br.img.susercontent.com/sg-11134201-8259z-msz0mg2rfsaped.webp",
+   "ofertas": [
+    {
+     "rotulo": "Produto",
+     "url": "https://s.shopee.com.br/5LDwb4GWui"
+    }
+   ]
+  },
+  {
+   "id": "tagima-vegas-gran-reserva-shopee",
+   "nome": "Violão de nylon Tagima Vegas Gran Reserva, todo em sapele, com cutaway",
+   "imagem": "https://down-zl-br.img.susercontent.com/sg-11134201-7raux-mb2v9slwn4ae50.webp",
+   "ofertas": [
+    {
+     "rotulo": "Produto",
+     "url": "https://s.shopee.com.br/1gKePZDKh3"
+    }
+   ]
+  },
+  {
+   "id": "misfits-camiseta-shopee",
+   "nome": "Camiseta do Misfits, 100% algodão",
+   "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-820mg-mlnm5bc9ni126e.webp",
+   "ofertas": [
+    {
+     "rotulo": "Camiseta",
+     "url": "https://s.shopee.com.br/6VPu7G46de"
+    }
+   ]
+  },
+  {
+   "id": "guitarra-konig",
+   "ofertas": [
+    {
+     "rotulo": "Guitarra",
+     "url": "https://s.shopee.com.br/114xR1ZSVq"
+    }
+   ]
+  },
+  {
+   "id": "nirvana-camiseta-plus-size-shopee",
+   "nome": "Camiseta do Nirvana, do P ao plus size",
+   "imagem": "https://down-zl-br.img.susercontent.com/3a409f95d10b54f09a6e9638fb51ad3c.webp",
+   "ofertas": [
+    {
+     "rotulo": "Camiseta",
+     "url": "https://s.shopee.com.br/2qWbkY8s0U"
+    }
+   ],
+   "banda": "nirvana"
+  },
+  {
+   "id": "tagima-tg-510-shopee",
+   "nome": "Guitarra Tagima Woodstock TG-510, HSS, escala escura, preta",
+   "imagem": "https://down-aka-br.img.susercontent.com/sg-11134201-8259y-mqpbjyxe79xnc0.webp",
+   "ofertas": [
+    {
+     "rotulo": "Produto",
+     "url": "https://s.shopee.com.br/8fUOZIb5xL"
+    }
+   ]
+  },
+  {
+   "id": "bateria-eletronica-iniciante-shopee",
+   "nome": "Bateria eletrônica para iniciantes, 4 pads silenciosos, 200 sons, pedais e banco",
+   "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-820la-mtqcujjwqqdddd.webp",
+   "ofertas": [
+    {
+     "rotulo": "Produto",
+     "url": "https://s.shopee.com.br/2LaL1gP3y0"
+    }
+   ]
+  },
+  {
+   "id": "slipknot-camiseta-shopee",
+   "nome": "Camiseta do Slipknot, pentagrama vermelho",
+   "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-820ld-motz98hekgsl41.webp",
+   "ofertas": [
+    {
+     "rotulo": "Camiseta",
+     "url": "https://s.shopee.com.br/50b6KYmXtW"
+    }
+   ]
+  },
+  {
+   "id": "gaita-swan-blues-shopee",
+   "nome": "Gaita harmônica de blues Swan, em dó, 10 furos",
+   "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-820la-mrfq3ijo2mthbc.webp",
+   "ofertas": [
+    {
+     "rotulo": "Produto",
+     "url": "https://s.shopee.com.br/8VAyN3ZdJf"
+    }
+   ]
+  },
+  {
+   "id": "cannibal-corpse-camiseta-shopee",
+   "nome": "Camiseta do Cannibal Corpse",
+   "imagem": "https://down-zl-br.img.susercontent.com/sg-11134201-7rdxx-md0z6i2jh43kbe.webp",
+   "ofertas": [
+    {
+     "rotulo": "Camiseta",
+     "url": "https://s.shopee.com.br/7pvHhnAccc"
+    }
+   ]
+  },
+  {
+   "id": "violao-iniciante-aco-shopee",
+   "nome": "Violão acústico para iniciantes, cordas de aço",
+   "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-820le-mtfatooilvcxf8.webp",
+   "ofertas": [
+    {
+     "rotulo": "Produto",
+     "url": "https://s.shopee.com.br/7fbrNALm7U"
+    }
+   ]
+  },
+  {
+   "id": "cordas-ernie-ball-super-slinky-shopee",
+   "nome": "Cordas Ernie Ball Super Slinky 009 para guitarra",
+   "imagem": "https://down-zl-br.img.susercontent.com/sg-11134201-22110-tj0ws9v4syjv31.webp",
+   "ofertas": [
+    {
+     "rotulo": "Produto",
+     "url": "https://s.shopee.com.br/1gKePbPJMM"
+    }
+   ]
+  },
+  {
+   "id": "kit-violao-38-joyflash-shopee",
+   "nome": "Kit violão eletroacústico 38 para iniciantes, com afinador e cordas",
+   "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-820m1-mqzu4irh5hc44d.webp",
+   "ofertas": [
+    {
+     "rotulo": "Produto",
+     "url": "https://s.shopee.com.br/1LhnpbqfIR"
+    }
+   ]
+  },
+  {
+   "id": "cuvave-cube-baby-shopee",
+   "nome": "Cuvave Cube Bebé, pedal multiefeitos portátil com interface de gravação",
+   "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-820lt-mqy7ufi6wow5d6.webp",
+   "ofertas": [
+    {
+     "rotulo": "Produto",
+     "url": "https://s.shopee.com.br/9Kk5Ug6504"
+    }
+   ]
   }
  ]
 }
