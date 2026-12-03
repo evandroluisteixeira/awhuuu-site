@@ -1,0 +1,31 @@
+# Confere toda segunda os links do Mercado Livre (meli.la) do site, sem gastar créditos do Claude.
+# O relatório (produto e preço de cada link) fica no resumo da execução, em Actions > Links do Mercado Livre.
+# Se algum link abrir o perfil sem produto (anúncio fora do ar), a execução fica vermelha e o GitHub avisa por e-mail.
+name: Links do Mercado Livre
+
+on:
+  schedule:
+    - cron: "47 10 * * 1"   # segunda, por volta das 7h47 de Brasília (o GitHub pode atrasar)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Conferir os links
+        run: python scripts/verifica_links.py --md relatorio-links.md
+      - name: Guardar o relatório
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: relatorio-links
+          path: relatorio-links.md
+          retention-days: 30
