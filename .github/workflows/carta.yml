@@ -1,0 +1,37 @@
+# Carta da Lua Cheia (Substack, só assinantes): todo dia 25 monta o rascunho do mês seguinte
+# a partir da agenda e dos achados, sem créditos do Claude. Fica em substack/carta-AAAA-MM.md;
+# o Evandro completa as seções marcadas e cola num post só para assinantes pagos.
+name: Carta do mês
+
+on:
+  schedule:
+    - cron: "17 11 25 * *"   # dia 25, por volta das 8h17 de Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dados-do-site
+  cancel-in-progress: false
+
+jobs:
+  carta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Montar a carta
+        run: python scripts/carta_mensal.py
+      - name: Gravar
+        run: |
+          git add substack/
+          if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
+          git config user.name "carta-awhuuu[bot]"
+          git config user.email "carta@awhuuu.com.br"
+          git commit -m "Carta da Lua Cheia: rascunho do mês que vem"
+          git pull --rebase -q origin main
+          git push

@@ -31,6 +31,15 @@ Regra de foco: o que não está aqui não está sendo feito.
 - Relatório do Clube: com 0 inscritos não há relatório semanal; a contagem entra no balanço de 28/12 (uma consulta na tabela interessados). Se passar de 10 inscritos, vale uma ação semanal no GitHub.
 - Conferência de preços de segunda: agora é o robô; o chat só repõe o que o relatório marcar.
 
+## Substack e apoio (4/12, aprovado pelo Evandro)
+- Caminho em três fases. Fase 0 (agora): um canal só de apoio recorrente, o Substack pago (R$ 15/mês, R$ 150/ano, Primeira Fila); melhorar divulgação, conteúdo e experiência do assinante. Fase 1 (gatilho: ~1.000 seguidores somados e algumas centenas na newsletter): primeira campanha pontual pequena, zine impresso "Mapa do rock de SC" (Benfeitoria ou Catarse). Fase 2: Noite AWHUUU (show com bandas locais numa casa do mapa) e o Clube da Lua Cheia em plataforma de assinatura (margem apertada: refazer a conta). Taxas e MEI: confirmar nas páginas oficiais e com contador antes da Fase 1.
+- Pacote do assinante pago (pedido do Evandro): (1) Carta da Lua Cheia mensal, AUTOMÁTICA: `scripts/carta_mensal.py` + `.github/workflows/carta.yml` (dia 25, sem Claude) gera substack/carta-AAAA-MM.md com os shows do mês por estado e linha e os achados do mês; o Evandro completa e cola no Substack (não há API de publicação). (2) Indicações do mês: artistas novos ou esquecidos, um por linha. (3) Playlist exclusiva do mês no Spotify (conector) e no Apple Music se ele tiver conta (a exclusividade é só o link estar no post pago). (4) Cupons: depende de as lojas liberarem (ver painéis de ML, Shopee e Magalu; Amazon não dá cupom a afiliado); Uma Penca pode ter desconto próprio para assinante. (5) Lista dos achados do lobo. (6) Resumo de notícias por linha (pode virar ação com Gemini lendo RSS de sites de música; ainda não feito).
+- Rascunhos prontos: substack/carta-2026-12.md (29 shows em SC, 57 fora, 29 achados) e carta-2027-01.md (ainda magra; cresce com a agenda semanal).
+
+## TikTok: lives e vídeos de disco (4/12)
+- LIVE só com 1.000 seguidores. Tela parada, sala vazia, vídeo em repetição ou "disco tocando sozinho" contam como LIVE de baixa qualidade e geram advertência; música gravada com direitos silencia ou derruba a live. Precisa de alguém em tempo real, mas não precisa ser o rosto: voz + mãos mostrando discos e encartes funciona.
+- Conta comercial do TikTok só usa a Biblioteca de Música Comercial (sem as músicas dos discos). Vídeos da coleção: falar do disco com a voz do Evandro e trilha própria (ferramentas/video/trilhas) ou riffs gravados por ele.
+
 ## Vendas: achados do lobo (desde 2/12)
 - Um produto por dia ao meio-dia: Reels no IG, TikTok e Reels no FB; o mesmo vídeo vai para os Stories (IG e FB) às 12h05.
 - Fonte única: `src/_data/achadosDoLobo.json` (preço conferido, link de afiliado, foto, personagem). Ele gera os vídeos (`python3 ferramentas/video/produto.py src/_data/achadosDoLobo.json pasta/ [id ...]`, 10 s, sem IA) e o bloco "Achados do lobo" no alto de /links/ (aparece a partir da data do post).
