@@ -3,7 +3,7 @@
  "posts": [
   {
    "quando": "2026-12-04T12:00",
-   "redes": "Instagram + Facebook",
+   "redes": "Facebook",
    "tipo": "Carrossel",
    "legenda": "Último Bonde de dezembro. Este fim de semana tem metal extremo escandinavo em Floripa e no Vale do Itajaí, Tagore na Célula Showcase, e show no Frostbier e no Desgosto. No ano que vem, Rush em Curitiba e Slash em São José.\n\nConfira sempre com a casa antes de sair: show muda de data. Agenda completa, com ingresso e filtro por cidade: awhuuu.com.br/agenda/\n\nTem show de rock na sua cidade? Manda pra gente. 🐺\n#rock #floripa #florianopolis #santacatarina #showderock #metal #awhuuu",
    "comentario": "",
@@ -14,7 +14,7 @@
     "https://static.metricool.com/planner/202611/8390628-file-14857141941919240664.jpeg",
     "https://static.metricool.com/planner/202611/8390628-file-2546714140167047893.jpeg"
    ],
-   "obs": "Falhou no Metricool: postar assim que puder."
+   "obs": "Falhou no Metricool. No Instagram já saiu (Buffer, 12h17); falta só o Facebook."
   },
   {
    "quando": "2026-12-04T18:00",
@@ -24,17 +24,6 @@
    "comentario": "",
    "midias": [
     "https://static.metricool.com/planner/202611/8390628-file-202773079843039974.mp4"
-   ],
-   "obs": ""
-  },
-  {
-   "quando": "2026-12-04T18:30",
-   "redes": "TikTok",
-   "tipo": "Vídeo",
-   "legenda": "Vai voltar pro vinil? Fuja da maleta 🔧 Três toca-discos honestos, com preço de loja brasileira. Guia completo no link da bio. Qual foi o primeiro disco que você tocou no seu? #vinil #tocadiscos #discodevinil #awhuuu",
-   "comentario": "",
-   "midias": [
-    "https://static.metricool.com/planner/202611/8390628-file-4826691821024365774.mp4"
    ],
    "obs": ""
   },
@@ -308,5 +297,8 @@
    ],
    "obs": ""
   }
+ ],
+ "so_facebook": [
+  "kiss-destroyer"
  ]
 }

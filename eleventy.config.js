@@ -123,6 +123,11 @@ export default function (eleventyConfig) {
         midias: [RAW + "img/posts/achados/" + a.id + ".mp4"],
         obs: (a.palavra ? `A palavra ${a.palavra} já está no Beacons. ` : "") + "Depois de publicar, toque em compartilhar no story."
       });
+      if (((postar && postar.so_facebook) || []).includes(a.id)) {
+        const ult = lista[lista.length - 1];
+        ult.redes = "Facebook";
+        ult.obs = "No Instagram já saiu (Buffer); falta só o Facebook.";
+      }
     }
     return lista.sort((x, y) => (x.quando < y.quando ? -1 : 1));
   });
