@@ -38,6 +38,11 @@ Regra de foco: o que não está aqui não está sendo feito.
   A opção mais orgânica de trilha é o Evandro gravar riffs próprios; o nativo.py aceita qualquer mp3.
 - Shopee (3/12): a vitrine de afiliado do Evandro é https://collshp.com/awhuuu (abre no navegador do app; o painel affiliate.shopee.com.br não abre em nenhum navegador automático). Os 16 produtos à venda dela entraram em src/_data/shopee.json (/loja/: seções Camisetas de banda e Pra tocar) e no catalogo.json (página /p/ para cada um; a guitarra Konig ganhou a oferta da Shopee, R$ 471,04, ao lado do ML). Ficaram de fora: vinil do Raul Há Dez Mil Anos Atrás (esgotado) e a Les Paul MXT (R$ 1.012, não veio na leitura). Botão "Ver a vitrine completa" na /loja/ e link na /links/. Para reler: abrir collshp.com/awhuuu no navegador do app, instalar gancho em JSON.parse logo após abrir e rolar a lista (resposta storefrontProductList: link, linkName, preço/100000).
 
+## Anúncios Meta de dezembro (lembrete de 4/12)
+- Especificação completa e textos em docs/anuncios-dezembro.md; imagens enviadas ao Evandro em 4/12.
+- Rascunho no Gerenciador de Anúncios começou em 4/12, mas o computador do Evandro desconectou na tela de criação: nada ficou salvo. Retomar quando o app estiver aberto, ou o Evandro monta pela especificação.
+- Antes de publicar: atualizar os preços de 28/11 das matérias Kit do lobo e Presente de lobo.
+
 ## Datas a lembrar (os lembretes agendados foram apagados em 2/12; quem abrir o chat confere aqui)
 - 11/12 e 18/12: Último Bonde de sexta (carrossel dos shows do fim de semana, a partir de src/_data/agenda.json). O de 11/12 foi rascunhado em 2/12 em img/posts/dezembro/bonde-1112 (3 cartões + legenda.txt, 4 shows, nenhum em SC); refazer na rodada de 7/12 com scripts/bonde_carrossel.py e agendar com o Evandro.
 - 17/12: "Raul, Exu e o rock de encruzilhada" volta a ser só para pagantes no Substack (o Evandro tem evento na agenda).
