@@ -35,6 +35,20 @@ label{font-size:13px;color:#b9b2a2}
 <main>
 <h1>Publicação automática 🐺</h1>
 <p class="ajuda">Tudo aqui sai sozinho. O robô do GitHub monta a fila a partir das matérias, dos achados e dos posts avulsos, e toda hora completa o Buffer até 10 posts agendados; o Buffer publica na hora certa no Instagram, no Facebook e no TikTok. <strong>Ninguém precisa postar à mão.</strong> Esta página é só para acompanhar: ✅ = já está no Buffer; ⏳ = na fila, entra no Buffer quando abrir vaga; ⚠️ = a hora passou antes de entrar (não sai atrasado).</p>
+<h2>Grupos do Facebook (você posta)</h2>
+<p class="ajuda">Grupo não aceita post automático de página. Uma vez por semana, copie o texto e cole nos grupos de cena. Leia as regras de cada grupo antes do primeiro post e comente em posts de outras pessoas também: grupo que só recebe link costuma apagar.</p>
+<div class="post">
+<div class="cab"><span class="hora">Último Bonde {{ grupos_semana.periodo }}</span><span class="rede">GRUPOS</span></div>
+<textarea id="gtxt" readonly>{{ grupos_semana.texto }}</textarea>
+<button onclick="navigator.clipboard.writeText(document.getElementById('gtxt').value);this.textContent='Copiado ✓'">Copiar texto</button>
+<p class="obs">Postar em:
+{% for g in grupos.grupos %}{% if g.uso == "agenda" or (g.nome in grupos_semana.grupos_extra) %}<br>· <a href="{{ g.url }}" target="_blank" rel="noopener" style="color:#f4d49a">{{ g.nome }}</a>{% endif %}{% endfor %}</p>
+</div>
+<div class="post">
+<div class="cab"><span class="hora">Matérias</span><span class="rede">GRUPOS</span></div>
+<p class="obs">Quando sair matéria do tema, poste o link dela com uma frase sua:
+{% for g in grupos.grupos %}{% if g.uso == "materias" or (g.uso == "so_se" and g.quando and "matéria" in g.quando) %}<br>· <a href="{{ g.url }}" target="_blank" rel="noopener" style="color:#f4d49a">{{ g.nome }}</a> — {{ g.obs }}{% if g.quando %} (só se: {{ g.quando }}){% endif %}{% endif %}{% endfor %}</p>
+</div>
 {% set dias = [] %}
 {% for p in fila | postagens(fila_estado) %}
   {% set dia = p.quando.slice(0,10) %}

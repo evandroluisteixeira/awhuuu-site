@@ -1,0 +1,17 @@
+{
+ "_leia": "Grupos do Facebook mapeados pelo Evandro (4/12). Grupo não aceita publicação automática de página: quem posta é o Evandro, com o texto pronto do painel /bastidor/postar/. Uso 'agenda' = recebe o Último Bonde; 'materias' = recebe matéria do tema; 'so_se' = só quando houver show/tema daquele recorte. Antes do primeiro post em cada grupo, ler as regras (muitos proíbem link sem conversa).",
+ "grupos": [
+  {"nome": "Coluna do Metal", "url": "https://facebook.com/groups/colunadometal", "categoria": "Metal / Som Pesado", "uso": "agenda", "obs": "Comunidade ligada ao portal Toca Cultural"},
+  {"nome": "Bandas Novas (ArteCult)", "url": "https://facebook.com/groups/bandasnovas", "categoria": "Rock independente / autoral", "uso": "agenda", "obs": "Divulgação de bandas novas e festivais independentes"},
+  {"nome": "Arrepio Produções - Grupo", "url": "https://facebook.com/groups/560799587417672", "categoria": "Rock / Heavy / Black Metal autoral", "uso": "agenda", "obs": "Cena independente e underground"},
+  {"nome": "Cena Rock / Metal Brasil (AJNA)", "url": "https://facebook.com/groups/1241546242537612", "categoria": "Heavy Metal / Hardcore / Rock", "uso": "agenda", "obs": "Divulgação de bandas e shows pelo Brasil"},
+  {"nome": "Comunidade Death Metal / Underground", "url": "https://facebook.com/groups/159610798712141", "categoria": "Death / Metal extremo", "uso": "so_se", "quando": "show de metal extremo na agenda ou matéria da linha Pesada", "obs": "Cena metal extremo"},
+  {"nome": "SP da Garoa - Rock Alternativo", "url": "https://facebook.com/groups/spdagaroa", "categoria": "Rock alternativo / cena SP", "uso": "so_se", "quando": "show em SP no Bonde da semana", "obs": "Cena alternativa paulistana"},
+  {"nome": "Viva a Música Feita no RS", "url": "https://facebook.com/groups/716557361810086", "categoria": "Rock gaúcho / cena RS", "uso": "so_se", "quando": "show no RS no Bonde da semana", "obs": "Lançamentos, shows e memória do RS"},
+  {"nome": "Memória Underground (MUSIN)", "url": "https://facebook.com/groups/555817721453083", "categoria": "Underground / vinil / memória", "uso": "materias", "obs": "Acervo, vinil, CDs, livros e história underground"},
+  {"nome": "Alta Tensão / Canal Vinil", "url": "https://facebook.com/groups/234909093576666", "categoria": "Heavy Metal / vinil / colecionismo", "uso": "materias", "obs": "Rock pesado e vinil (Ozzy, Kiss, Zeppelin)"},
+  {"nome": "História do Rock UFABC", "url": "https://facebook.com/groups/rockUFABC", "categoria": "História do rock", "uso": "materias", "obs": "Curso de extensão; combina com Sister Rosetta, Cavern, Hound Dog, Paul is dead"},
+  {"nome": "Punk Scholars Network Brasil", "url": "https://facebook.com/groups/1805785976388985", "categoria": "Punk / pesquisa", "uso": "materias", "obs": "Rede acadêmica; combina com CBGB e matérias de punk"},
+  {"nome": "Putos BRothers / Rock Nacional", "url": "https://facebook.com/groups/PutosBRothersBandOficial", "categoria": "Rock nacional / Raul / clássicos", "uso": "materias", "obs": "Combina com Raul, Legião, Madame Satã, Circo Voador"}
+ ]
+}

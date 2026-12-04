@@ -33,7 +33,7 @@ jobs:
         run: python scripts/bonde_semana.py ${{ github.event.inputs.sexta }}
       - name: Gravar
         run: |
-          git add img/posts/bonde src/_data/posts_avulsos.json
+          git add img/posts/bonde src/_data/posts_avulsos.json src/_data/grupos_semana.json
           if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
           git config user.name "bonde-awhuuu[bot]"
           git config user.email "bonde@awhuuu.com.br"

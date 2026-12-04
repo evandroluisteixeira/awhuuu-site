@@ -50,7 +50,15 @@ def main():
         hora = f", {s['hora']}" if s.get("hora") else ""
         local = f", no {s['local']}" if s.get("local") and not s["local"].lower().startswith(("rua", "r.", "av", "alameda", "rodovia")) else ""
         linhas.append(f"{DIAS[d.weekday()]} {d.day} · {s['banda']}{local}, {s['cidade']}{hora}")
-        arrobas = [perfis[k] for k in (norm(s.get("banda")), norm(s.get("local"))) if k in perfis]
+        arrobas = []
+        for alvo in (norm(s.get("banda")), norm(s.get("local"))):
+            if not alvo:
+                continue
+            if alvo in perfis:
+                arrobas.append(perfis[alvo])
+            else:  # nome parecido: "The Bunker 663" x "Bunker 663"
+                parecido = [v for k, v in perfis.items() if len(k) >= 6 and (k in alvo or alvo in k)]
+                arrobas += parecido[:1]
         arrobas = [a for i, a in enumerate(arrobas) if a not in arrobas[:i]]
         marcados += [a for a in arrobas if a not in marcados]
         linhas_ig.append(linhas[-1] + "".join(f" @{a}" for a in arrobas))
@@ -73,6 +81,14 @@ def main():
          "titulo": f"Último Bonde {periodo}"},
     ]
     av["posts"].sort(key=lambda x: (x["quando"], x["rede"]))
+    # texto pronto para os grupos do Facebook (quem posta é o Evandro; aparece em /bastidor/postar/)
+    ufs = {s.get("estado") for s in shows}
+    grupos_txt = (f"Agenda de rock ao vivo deste fim de semana, {periodo}, do Último Bonde do Awhuuu!:\n\n" + "\n".join(linhas)
+                  + "\n\nA agenda completa, com filtro por cidade e link dos ingressos: https://awhuuu.com.br/agenda/\n"
+                  + "Sabe de show que não está aí? Comenta que a gente coloca.")
+    extras = (["SP da Garoa - Rock Alternativo"] if "SP" in ufs else []) + (["Viva a Música Feita no RS"] if "RS" in ufs else [])
+    json.dump({"sexta": sexta.isoformat(), "periodo": periodo, "texto": grupos_txt, "grupos_extra": extras},
+              open(os.path.join(RAIZ, "src", "_data", "grupos_semana.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(av, open(AVULSOS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"Último Bonde {periodo}: {len(shows)} shows, 3 posts na fila. Marcados no Instagram: {', '.join('@' + a for a in marcados) or 'nenhum'}")
     return 0
