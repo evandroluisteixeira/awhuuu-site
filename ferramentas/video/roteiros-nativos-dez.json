@@ -1,33 +1,227 @@
 [
- {"id":"mosh-refrao","clipes":[{"arquivo":"img/posts/nativos/fontes/mosh-parado.mp4","inicio":0.5,"duracao":2.8},{"arquivo":"img/posts/nativos/fontes/mosh.mp4"}],
-  "textos":[{"texto":"Antes do refrão","de":0,"ate":2.8,"pos":"topo","tamanho":96},
-            {"texto":"Depois do refrão","de":2.8,"ate":7.5,"pos":"topo","tamanho":96,"estilo":"vermelho"},
-            {"texto":"Marca o amigo que vira bicho no show","de":7.5,"ate":99,"pos":"base","tamanho":64}],
-  "trilha":"ferramentas/video/trilhas/punk.mp3","som_original":0.0},
- {"id":"mondo-morcego","clipes":[{"arquivo":"img/posts/nativos/fontes/morcego.mp4"}],
-  "textos":[{"texto":"Des Moines, 1982. Jogaram um morcego no palco.","de":0,"ate":3.6,"pos":"topo","tamanho":74},
-            {"texto":"O Ozzy achou que era de borracha. E mordeu.","de":3.6,"ate":7,"pos":"topo","tamanho":74},
-            {"texto":"Não era. Saiu do show direto pra vacina antirrábica.","de":7,"ate":99,"pos":"topo","tamanho":70,"estilo":"vermelho"},
-            {"texto":"Conhece história mais bizarra do rock?","de":7,"ate":99,"pos":"base","tamanho":58}],
-  "trilha":"ferramentas/video/trilhas/galope.mp3","som_original":0.0},
- {"id":"radio-do-lobo","clipes":[{"arquivo":"img/posts/nativos/fontes/radio.mp4"}],"repetir":2,
-  "textos":[{"texto":"Rádio do Lobo","de":0,"ate":4,"pos":"topo","tamanho":110,"estilo":"vermelho"},
-            {"texto":"Chuva, lua cheia e um disco girando.","de":4,"ate":12,"pos":"topo","tamanho":64},
-            {"texto":"Qual disco tá tocando aí hoje?","de":12,"ate":99,"pos":"base","tamanho":64}],
-  "trilha":"ferramentas/video/trilhas/lama.mp3","som_original":1.0,"volume_trilha":0.6},
- {"id":"fita-de-natal","clipes":[{"arquivo":"img/posts/nativos/fontes/fita.mp4"}],
-  "textos":[{"texto":"Montando a fita de Natal do lobo","de":0,"ate":4,"pos":"topo","tamanho":84},
-            {"texto":"Regra: só entra música de Natal com guitarra.","de":4,"ate":99,"pos":"topo","tamanho":64,"estilo":"vermelho"},
-            {"texto":"Qual não pode faltar? Comenta","de":6.5,"ate":99,"pos":"base","tamanho":64}],
-  "trilha":"ferramentas/video/trilhas/estrada.mp3","som_original":0.0},
- {"id":"paul-is-dead-boato","clipes":[{"arquivo":"img/posts/nativos/fontes/tabloide.mp4","deitado":true,"corte_x":0.62}],
-  "textos":[{"texto":"Outubro de 1969. Corre um boato: Paul McCartney morreu em 1966.","de":0,"ate":4,"pos":"topo","tamanho":68},
-            {"texto":"E os Beatles teriam escondido as pistas nos discos.","de":4,"ate":99,"pos":"topo","tamanho":68,"estilo":"vermelho"},
-            {"texto":"A história inteira, dia 29, no site","de":5.5,"ate":99,"pos":"base","tamanho":58}],
-  "trilha":"ferramentas/video/trilhas/lama.mp3","som_original":0.0},
- {"id":"ultimo-bonde","clipes":[{"arquivo":"img/posts/nativos/fontes/bonde.mp4"}],
-  "textos":[{"texto":"Último bonde pro fim de semana","de":0,"ate":4.5,"pos":"topo","tamanho":88},
-            {"texto":"Tem show de rock perto de você? A agenda tá no site.","de":4.5,"ate":99,"pos":"topo","tamanho":62,"estilo":"vermelho"},
-            {"texto":"Vai em qual? Comenta a cidade","de":6.5,"ate":99,"pos":"base","tamanho":62}],
-  "trilha":"ferramentas/video/trilhas/estrada.mp3","som_original":0.5,"volume_trilha":0.7}
+ {
+  "id": "mosh-refrao",
+  "clipes": [
+   {
+    "arquivo": "img/posts/nativos/fontes/mosh-parado.mp4",
+    "inicio": 0.5,
+    "duracao": 2.8
+   },
+   {
+    "arquivo": "img/posts/nativos/fontes/mosh.mp4"
+   }
+  ],
+  "textos": [
+   {
+    "texto": "Antes do refrão",
+    "de": 0,
+    "ate": 2.8,
+    "pos": "topo",
+    "tamanho": 96
+   },
+   {
+    "texto": "Depois do refrão",
+    "de": 2.8,
+    "ate": 7.5,
+    "pos": "topo",
+    "tamanho": 96,
+    "estilo": "vermelho"
+   },
+   {
+    "texto": "Marca o amigo que vira bicho no show",
+    "de": 7.5,
+    "ate": 99,
+    "pos": "base",
+    "tamanho": 64
+   }
+  ],
+  "trilha": "ferramentas/video/trilhas/matilha.mp3",
+  "som_original": 0.0,
+  "volume_trilha": 0.9
+ },
+ {
+  "id": "mondo-morcego",
+  "clipes": [
+   {
+    "arquivo": "img/posts/nativos/fontes/morcego.mp4"
+   }
+  ],
+  "textos": [
+   {
+    "texto": "Des Moines, 1982. Jogaram um morcego no palco.",
+    "de": 0,
+    "ate": 3.6,
+    "pos": "topo",
+    "tamanho": 74
+   },
+   {
+    "texto": "O Ozzy achou que era de borracha. E mordeu.",
+    "de": 3.6,
+    "ate": 7,
+    "pos": "topo",
+    "tamanho": 74
+   },
+   {
+    "texto": "Não era. Saiu do show direto pra vacina antirrábica.",
+    "de": 7,
+    "ate": 99,
+    "pos": "topo",
+    "tamanho": 70,
+    "estilo": "vermelho"
+   },
+   {
+    "texto": "Conhece história mais bizarra do rock?",
+    "de": 7,
+    "ate": 99,
+    "pos": "base",
+    "tamanho": 58
+   }
+  ],
+  "trilha": "ferramentas/video/trilhas/funeral.mp3",
+  "som_original": 0.0,
+  "volume_trilha": 0.9
+ },
+ {
+  "id": "radio-do-lobo",
+  "clipes": [
+   {
+    "arquivo": "img/posts/nativos/fontes/radio.mp4"
+   }
+  ],
+  "repetir": 2,
+  "textos": [
+   {
+    "texto": "Rádio do Lobo",
+    "de": 0,
+    "ate": 4,
+    "pos": "topo",
+    "tamanho": 110,
+    "estilo": "vermelho"
+   },
+   {
+    "texto": "Chuva, lua cheia e um disco girando.",
+    "de": 4,
+    "ate": 12,
+    "pos": "topo",
+    "tamanho": 64
+   },
+   {
+    "texto": "Qual disco tá tocando aí hoje?",
+    "de": 12,
+    "ate": 99,
+    "pos": "base",
+    "tamanho": 64
+   }
+  ],
+  "trilha": "ferramentas/video/trilhas/uivo.mp3",
+  "som_original": 1.0,
+  "volume_trilha": 0.8
+ },
+ {
+  "id": "fita-de-natal",
+  "clipes": [
+   {
+    "arquivo": "img/posts/nativos/fontes/fita.mp4"
+   }
+  ],
+  "textos": [
+   {
+    "texto": "Montando a fita de Natal do lobo",
+    "de": 0,
+    "ate": 4,
+    "pos": "topo",
+    "tamanho": 84
+   },
+   {
+    "texto": "Regra: só entra música de Natal com guitarra.",
+    "de": 4,
+    "ate": 99,
+    "pos": "topo",
+    "tamanho": 64,
+    "estilo": "vermelho"
+   },
+   {
+    "texto": "Qual não pode faltar? Comenta",
+    "de": 6.5,
+    "ate": 99,
+    "pos": "base",
+    "tamanho": 64
+   }
+  ],
+  "trilha": "ferramentas/video/trilhas/pantano.mp3",
+  "som_original": 0.0,
+  "volume_trilha": 0.9
+ },
+ {
+  "id": "paul-is-dead-boato",
+  "clipes": [
+   {
+    "arquivo": "img/posts/nativos/fontes/tabloide.mp4",
+    "deitado": true,
+    "corte_x": 0.62
+   }
+  ],
+  "textos": [
+   {
+    "texto": "Outubro de 1969. Corre um boato: Paul McCartney morreu em 1966.",
+    "de": 0,
+    "ate": 4,
+    "pos": "topo",
+    "tamanho": 68
+   },
+   {
+    "texto": "E os Beatles teriam escondido as pistas nos discos.",
+    "de": 4,
+    "ate": 99,
+    "pos": "topo",
+    "tamanho": 68,
+    "estilo": "vermelho"
+   },
+   {
+    "texto": "A história inteira, dia 29, no site",
+    "de": 5.5,
+    "ate": 99,
+    "pos": "base",
+    "tamanho": 58
+   }
+  ],
+  "trilha": "ferramentas/video/trilhas/funeral.mp3",
+  "som_original": 0.0,
+  "volume_trilha": 0.9
+ },
+ {
+  "id": "ultimo-bonde",
+  "clipes": [
+   {
+    "arquivo": "img/posts/nativos/fontes/bonde.mp4"
+   }
+  ],
+  "textos": [
+   {
+    "texto": "Último bonde pro fim de semana",
+    "de": 0,
+    "ate": 4.5,
+    "pos": "topo",
+    "tamanho": 88
+   },
+   {
+    "texto": "Tem show de rock perto de você? A agenda tá no site.",
+    "de": 4.5,
+    "ate": 99,
+    "pos": "topo",
+    "tamanho": 62,
+    "estilo": "vermelho"
+   },
+   {
+    "texto": "Vai em qual? Comenta a cidade",
+    "de": 6.5,
+    "ate": 99,
+    "pos": "base",
+    "tamanho": 62
+   }
+  ],
+  "trilha": "ferramentas/video/trilhas/pantano.mp3",
+  "som_original": 0.5,
+  "volume_trilha": 0.9
+ }
 ]
