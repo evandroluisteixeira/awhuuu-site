@@ -19,7 +19,7 @@ descricao: Kits de presente de rock por faixa de preço, de R$ 50 a R$ 200, com 
       <header class="kit-cab">
         <p class="kit-faixa">{{ k.faixa }}</p>
         <h2 id="kit-{{ loop.index }}">{{ k.nome }}</h2>
-        <p class="kit-total">Tudo junto: R$ {{ k.total }}</p>
+        {%- set tot = k.itens | totalKit(kits.precos_em) %}{% if tot %}<p class="kit-total">Tudo junto: {{ tot }}</p>{% endif %}
         {% if k.texto %}<p class="kit-texto">{{ k.texto }}</p>{% endif %}
       </header>
       <ul class="loja-grade">
@@ -27,7 +27,7 @@ descricao: Kits de presente de rock por faixa de preço, de R$ 50 a R$ 200, com 
         <li class="loja-item">
           <img src="{{ i.imagem }}" alt="{{ i.nome }}" width="300" height="300" loading="lazy" referrerpolicy="no-referrer">
           <h3>{{ i.nome }}</h3>
-          <p class="loja-preco">R$ {{ i.preco }}</p>
+          {%- set pv = i.url | precoVivo("R$ " + i.preco, kits.precos_em) %}<p class="loja-preco">{{ "esgotado, veja outras lojas" if i.esgotado else pv.txt }}</p>
           <p class="loja-origem">{{ "no" if i.loja == "Mercado Livre" else "na" }} {{ i.loja }}</p>
           <div class="loja-lojas"><a class="loja-botao" href="{{ i.url }}" target="_blank" rel="sponsored noopener">Comprar</a></div>
         </li>
@@ -36,7 +36,7 @@ descricao: Kits de presente de rock por faixa de preço, de R$ 50 a R$ 200, com 
     </section>
     {% endfor %}
 
-    <p class="aviso miudo">Preços conferidos em {{ kits.precos_em }}; podem mudar na loja. {{ site.aviso_afiliados }}</p>
+    <p class="aviso miudo">Preços conferidos pelo lobo duas vezes por semana; na loja eles podem ter mudado. Preço da Amazon só na própria Amazon. {{ site.aviso_afiliados }}</p>
     <p><a class="botao contorno" href="/loja/">Ver a Loja do lobo</a></p>
   </div>
 </section>

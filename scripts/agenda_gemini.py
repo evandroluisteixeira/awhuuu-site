@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Busca semanal de shows de rock com a IA do Google (Gemini, plano gratuito).
+"""Busca semanal de shows de rock: Sympla (fonte principal, sem IA) + sites das casas lidos pelo Gemini (plano gratuito).
 
 Roda no GitHub Actions (.github/workflows/agenda.yml), sem gastar créditos do Claude.
 Pede ao Gemini, com busca do Google, shows de rock confirmados em página oficial,
@@ -110,6 +110,93 @@ def coletar(regiao_idx, casas):
     return eventos, textos, falhas
 
 
+# ---- Sympla (fonte principal desde 4/12/2026) ----
+# A busca do site da Sympla usa um endpoint público que devolve JSON com nome, data, casa, cidade,
+# gênero ("subtheme": "ROCK"), etiquetas e foto. Não é API oficial: se mudar, o resumo da execução avisa
+# ("Sympla: 0 eventos") e a busca segue só com os sites das casas.
+SYMPLA = "https://www.sympla.com.br/api/discovery-bff/search?"
+SYMPLA_SC = ["florianopolis", "sao jose", "palhoca", "joinville", "blumenau", "balneario camboriu", "itajai",
+             "criciuma", "chapeco", "jaragua do sul", "lages", "tubarao"]
+SYMPLA_BR = [["curitiba", "porto alegre", "londrina", "caxias do sul", "maringa"],
+             ["sao paulo", "rio de janeiro", "belo horizonte", "campinas", "santos"],
+             ["salvador", "recife", "fortaleza", "belem", "natal"],
+             ["brasilia", "goiania", "campo grande", "cuiaba", "ribeirao preto"]]
+SYMPLA_TERMOS = ["rock", "metal", "punk", "tributo"]
+GENEROS = ["heavy metal", "thrash", "death metal", "black metal", "doom", "stoner", "metal", "hardcore", "punk rock", "punk",
+           "grunge", "post-punk", "pós-punk", "indie rock", "rock alternativo", "rockabilly", "blues", "hard rock",
+           "rock nacional", "classic rock", "rock"]
+NAO_SHOW = ("boate", "dj", "karaoke", "karaokê", "curso", "workshop", "oficina", "palestra", "aula", "tantric", "tântric")
+MAX_POR_CIDADE = 12
+# festas e tributos fora do rock que a Sympla às vezes marca como ROCK
+FORA_DO_ROCK = ("britney", "michael jackson", "mj the show", "tinder", "cringe", "pop anos", "flashback", "retrô", "retro ",
+                "sertanej", "pagode", "samba", "funk", "forró", "forro", "axé", "k-pop", "kpop", "taylor swift", "beyonc",
+                "madonna", "lady gaga", "abba", "infantil", "kids", "little rockers", "réveillon", "reveillon", "happy new year",
+                "o rappa", "skank", "john mayer", "pista", "baile")
+ENDERECO = re.compile(r"(rua|r\.|av\.|av|avenida|alameda|rodovia|estrada|travessa|praça|servidão)(\s|$)", re.I)
+
+
+def _sympla_eh_show(e):
+    tags = [str(t).lower() for t in (e.get("tags") or [])]
+    texto = (e.get("name", "") + " " + " ".join(tags)).lower()
+    if str(e.get("event_status", "PUBLICADO")) != "PUBLICADO":
+        return False
+    rock = e.get("subtheme") == "ROCK" or any(g in texto for g in ROCK)
+    if not rock:
+        return False
+    fmt = str(e.get("format") or "").lower()
+    ao_vivo = any(k in texto for k in ("ao vivo", "show", "banda", "tributo", "cover", "turnê", "tour", "festival"))
+    if fmt == "boate" and not ao_vivo:
+        return False
+    if any(k in tags for k in NAO_SHOW) and not ao_vivo:
+        return False
+    if any(k in texto for k in ("curso", "workshop", "oficina", "palestra", "tântric", "tantric")):
+        return False
+    if any(k in texto for k in FORA_DO_ROCK):
+        return False
+    return True
+
+
+def buscar_sympla(hoje, limite, cidades):
+    import urllib.parse
+    vistos, achados, erros = set(), [], 0
+    for cidade in cidades:
+        por_cidade = []
+        for termo in SYMPLA_TERMOS:
+            url = SYMPLA + urllib.parse.urlencode({"q": termo, "location": cidade, "limit": 100})
+            try:
+                dados = json.loads(baixar(url, 3_000_000))
+            except Exception:
+                erros += 1
+                continue
+            for e in (dados.get("events") or {}).get("data", []):
+                if e.get("id") in vistos or not _sympla_eh_show(e):
+                    continue
+                try:
+                    inicio = dt.datetime.fromisoformat(str(e.get("start_date", "")).replace("Z", "+00:00")) - dt.timedelta(hours=3)
+                except ValueError:
+                    continue
+                if not (hoje <= inicio.date() <= limite):
+                    continue
+                vistos.add(e.get("id"))
+                loc = e.get("location") or {}
+                tags = " ".join(str(t).lower() for t in (e.get("tags") or [])) + " " + e.get("name", "").lower()
+                gen = next((g for g in GENEROS if g in tags), "rock")
+                nome = re.sub(r"\s*[|\-–]\s*(%s)\b.*$" % re.escape(loc.get("city", "") or "@@"), "", e.get("name", "").strip(), flags=re.I)
+                local = loc.get("name") or ""
+                por_cidade.append({
+                    "banda": nome[:120], "data": inicio.date().isoformat(),
+                    "hora": f"{inicio.hour}h" + (f"{inicio.minute:02d}" if inicio.minute else ""),
+                    "local": local, "cidade": loc.get("city") or e.get("city", ""), "estado": loc.get("state") or e.get("state", ""),
+                    "preco": "", "link_ingresso": e.get("url") or e.get("event_url", ""),
+                    "cartaz_url": ((e.get("images") or {}).get("lg") or ""), "credito": "Divulgação (Sympla)",
+                    "texto": f"Show de {gen}{' em ' + local if local and not ENDERECO.match(local) else ''}. Ingressos pela Sympla.",
+                    "_fonte": "sympla"})
+            time.sleep(1)
+        por_cidade.sort(key=lambda x: x["data"])
+        achados += por_cidade[:MAX_POR_CIDADE]
+    return achados, erros
+
+
 def norm(t):
     t = unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9 ]+", " ", t).strip()
@@ -201,6 +288,11 @@ def main():
     existentes = {(s.get("data"), norm(s.get("banda"))) for s in agenda["shows"]}
     ja_listados = "; ".join(f'{s["data"]} {s["banda"]}' for s in agenda["shows"] if s.get("data", "") >= hoje.isoformat())
 
+    limite_sympla = hoje + dt.timedelta(days=60)
+    cidades = SYMPLA_SC + SYMPLA_BR[hoje.isocalendar()[1] % 4]
+    da_sympla, erros_sympla = buscar_sympla(hoje, limite_sympla, cidades)
+    resumo(f"Sympla: {len(da_sympla)} shows de rock em {len(cidades)} cidades (SC toda semana; fora de SC: {', '.join(SYMPLA_BR[hoje.isocalendar()[1] % 4])}); consultas com erro: {erros_sympla}")
+
     eventos, textos, falhas = coletar(hoje.isocalendar()[1] % 4, casas)
     resumo(f"Páginas lidas: {len(textos)}; eventos estruturados achados: {len(eventos)}; fontes com falha: {len(falhas)}")
     for f in falhas[:10]:
@@ -233,32 +325,42 @@ MATERIAL:
                                    "link_ingresso": ev["link"], "texto": ""})
 
     novos, recusados = [], []
-    for c in candidatos:
-        if len(novos) >= MAX_NOVOS:
-            break
+    links_existentes = {s.get("link_ingresso") for s in agenda["shows"] if s.get("link_ingresso")}
+    for c in da_sympla + candidatos:
+        sympla = c.get("_fonte") == "sympla"
+        if not sympla and sum(1 for n in novos if not n.get("_s")) >= MAX_NOVOS:
+            continue
+        if c.get("link_ingresso") in links_existentes:
+            continue
         data = str(c.get("data", ""))
-        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", data) or not (hoje.isoformat() <= data <= limite.isoformat()):
+        prazo = limite_sympla if sympla else limite
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", data) or not (hoje.isoformat() <= data <= prazo.isoformat()):
             recusados.append((c.get("banda"), "data fora do prazo"))
             continue
         chave = (data, norm(c.get("banda")))
         if chave in existentes:
             continue
-        if not pagina_confirma(c.get("link_ingresso", ""), c):
+        if not sympla and not pagina_confirma(c.get("link_ingresso", ""), c):
             recusados.append((c.get("banda"), "link não abriu ou não confirma o show"))
             continue
         show = {k: "" for k in CAMPOS}
         show.update({k: str(c.get(k, "") or "").strip() for k in
-                     ("banda", "data", "hora", "local", "cidade", "estado", "preco", "link_ingresso", "texto")})
-        show.update({"pais": "Brasil", "destaque": False, "publicidade": False})
+                     ("banda", "data", "hora", "local", "cidade", "estado", "preco", "link_ingresso", "texto", "cartaz_url", "credito")})
+        show.update({"pais": "Brasil", "destaque": False, "publicidade": False, "link_evento": show["link_ingresso"]})
+        if sympla:
+            show["_s"] = True
         novos.append(show)
+        links_existentes.add(show["link_ingresso"])
         existentes.add(chave)
 
     resumo(f"## Agenda: busca semanal ({hoje.isoformat()}, região em foco: {regiao})")
-    resumo(f"Sugeridos pelo Gemini: {len(candidatos)}. Aprovados: {len(novos)}. Recusados: {len(recusados)}.")
+    resumo(f"Da Sympla: {len(da_sympla)}. Sugeridos pelo Gemini (sites das casas): {len(candidatos)}. Novos na agenda: {len(novos)}. Recusados: {len(recusados)}.")
     for s in novos:
         resumo(f"- {s['data']} · {s['banda']} · {s['cidade']}/{s['estado']} · {s['link_ingresso']}")
     for b, motivo in recusados[:20]:
         resumo(f"- recusado: {b} ({motivo})")
+    for s_ in novos:
+        s_.pop("_s", None)
     if novos:
         agenda["shows"].extend(novos)
         agenda["shows"].sort(key=lambda s: s.get("data", ""))

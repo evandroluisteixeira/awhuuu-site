@@ -3,6 +3,7 @@
 // O id vem do campo "id" do item da vitrine; o achado que não está em vitrine usa o próprio id.
 // Endereço fixo: se um link de loja mudar, troca só o url no JSON; o /p/<id>/ continua o mesmo.
 import { readFileSync } from "node:fs";
+import { arrumaOfertas } from "../../lib/precos.js";
 const ler = (f) => JSON.parse(readFileSync(new URL(f, import.meta.url), "utf8"));
 
 
@@ -95,6 +96,13 @@ export default function () {
     };
     lista.push(p);
     porId[p.id] = p;
+  }
+
+  // preço e estoque vivos (lib/precos.js): esgotadas saem, a mais barata vem primeiro
+  for (const p of lista) {
+    const { ativas, esgotadas } = arrumaOfertas(p.ofertas, p.precos_em);
+    p.ofertas = ativas;
+    p.esgotadas = esgotadas;
   }
 
   return { lista, porId };

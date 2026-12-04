@@ -1,0 +1,1224 @@
+{
+ "_leia": "Gravado sozinho pelo GitHub Actions (scripts/precos_estoque.py, .github/workflows/precos.yml), segunda e quinta de manhã, sem créditos do Claude. Não editar à mão. Chave = link da loja. disponivel=false: anúncio fora do ar ou esgotado (a oferta some do site). preco: o preço lido na loja. visto: dia da leitura. Amazon não entra (o contrato só permite preço vindo da API oficial). Regras em lib/precos.js.",
+ "atualizado": "2026-12-04",
+ "ofertas": {
+  "https://meli.la/11e6hSS": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 949,71",
+   "visto": "4/12",
+   "nome": "Guitarra Tagima Stratocaster TW Series TG-530 Verde Surf Brilhante Bordo"
+  },
+  "https://meli.la/126FRAN": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 35",
+   "visto": "4/12",
+   "nome": "CD The Beatles Please Please Me – Álbum de Rock em Caixa Acrílica"
+  },
+  "https://meli.la/12GihyR": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 120",
+   "visto": "4/12",
+   "nome": "Queen - Innuendo - Versão em CD Standard do Álbum"
+  },
+  "https://meli.la/12dFGzC": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 45,96",
+   "visto": "4/12",
+   "nome": "Cd - Beatles - Help! Remaster - Digipack E Lacrado"
+  },
+  "https://meli.la/12r8Jsi": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 299,90",
+   "visto": "4/12",
+   "nome": "Vinil Ozzy Osbourne Bark At The Moon Cobalt Blue"
+  },
+  "https://meli.la/12rcLFb": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 79,99",
+   "visto": "4/12",
+   "nome": "Cd Queen - The Game"
+  },
+  "https://meli.la/135xY9z": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 149",
+   "visto": "4/12",
+   "nome": "Dvd C/ Luva Rock Brasilia - Canal Brasil "
+  },
+  "https://meli.la/13TmvXP": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 270",
+   "visto": "4/12",
+   "nome": "Lp Led Zeppelin - Coda 1982 / 2021 C/ Livreto Argentino Estandar"
+  },
+  "https://meli.la/13jVyYx": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 199,99",
+   "visto": "4/12",
+   "nome": "Cd Queen - Rock Montreal (2cd) - Importado Queen Versão Do Álbum Standard"
+  },
+  "https://meli.la/14Vgotm": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 199,90",
+   "visto": "4/12",
+   "nome": "Kiss - Unmasked (cd Novo, Remaster) Importado Eu"
+  },
+  "https://meli.la/14qUqtm": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 44,90",
+   "visto": "4/12",
+   "nome": "Cd Raul Seixas: Gita - Lacrado! Versão do álbum Estandar"
+  },
+  "https://meli.la/15DeBte": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 71,43",
+   "visto": "4/12",
+   "nome": "Calça Skinny Preta Rasgada Masculina Jeans C/ Elastano Lycra Preto 42"
+  },
+  "https://meli.la/15SEz4A": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 68",
+   "visto": "4/12",
+   "nome": "CD Queen News of the World Rock Físico EMI 1993 Brasil"
+  },
+  "https://meli.la/16bLBsW": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 54,77",
+   "visto": "4/12",
+   "nome": "Cd Raul Seixas - Por Quem Os Sinos Dobram"
+  },
+  "https://meli.la/17S5qPJ": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 2.458",
+   "visto": "4/12",
+   "nome": "Guitarra elétrica Squier by Fender Affinity Series Stratocaster de choupo lake placid blue"
+  },
+  "https://meli.la/18NttN3": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 45",
+   "visto": "4/12",
+   "nome": "CD Raul Seixas Raul Rock Seixas 1977 Rock Brasileiro 10 Faixas"
+  },
+  "https://meli.la/18Tne5k": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 120",
+   "visto": "4/12",
+   "nome": "CD Raul Seixas Uah Bap Lu Pedra Do Gênesis Rock Físico 1999"
+  },
+  "https://meli.la/18d6x5D": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 67,82",
+   "visto": "4/12",
+   "nome": "CD - Kiss - Revenge - Importado"
+  },
+  "https://meli.la/19B83iP": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 315,22",
+   "visto": "4/12",
+   "nome": "Queen A Day At The Races Vinil Lp 2022"
+  },
+  "https://meli.la/1AEYUH6": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 295",
+   "visto": "4/12",
+   "nome": "Raul Seixas - Documento Lp 180 G Inédito Disco De Vinil Raro"
+  },
+  "https://meli.la/1ASQwtc": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 49",
+   "visto": "4/12",
+   "nome": "Camiseta Nirvana Camisa Banda Punk Rock Grunge Anos 90"
+  },
+  "https://meli.la/1CLtUc2": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 45,99",
+   "visto": "4/12",
+   "nome": "Cd The Beatles - 1 - Digifile - Lacrado De Fábrica"
+  },
+  "https://meli.la/1CR3aLt": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 315,79",
+   "visto": "4/12",
+   "nome": "Kiss Unmasked Vinil Lp 2014"
+  },
+  "https://meli.la/1CV48H8": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 205,10",
+   "visto": "4/12",
+   "nome": "Queen - Queen (180g) (remastered) Vinyl Lp"
+  },
+  "https://meli.la/1CuDMNb": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 59,90",
+   "visto": "4/12",
+   "nome": "Cd Duplo Queen - Live Killers - Novo Lacrado***"
+  },
+  "https://meli.la/1DKqABW": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 44,90",
+   "visto": "4/12",
+   "nome": "Cd Ozzy Osbourne - Blizzard Of Ozz Remasterizado"
+  },
+  "https://meli.la/1Deee1a": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 50",
+   "visto": "4/12",
+   "nome": "Cd Ira! - Vivendo E Não Aprendendo Novo Remasterizado"
+  },
+  "https://meli.la/1DkiMf6": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 100",
+   "visto": "4/12",
+   "nome": "Cd Nirvana - Live At Reading (lacrado/digipack) Estandar"
+  },
+  "https://meli.la/1E944ob": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 43,81",
+   "visto": "4/12",
+   "nome": "Kiss - Creatures Of The Night (CD)"
+  },
+  "https://meli.la/1ECvNGr": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 3.549",
+   "visto": "4/12",
+   "nome": "Toca-discos Jbl Spinner Bluetooth Acionamento Por Correia Cor Preto"
+  },
+  "https://meli.la/1EQxDxd": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 34,90",
+   "visto": "4/12",
+   "nome": "Cd Led Zeppelin - Led Zeppelin - Lacrado"
+  },
+  "https://meli.la/1FD5in4": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 226,49",
+   "visto": "4/12",
+   "nome": "Led Zeppelin - Presence Vinyl Lp"
+  },
+  "https://meli.la/1Fue3DH": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 34,90",
+   "visto": "4/12",
+   "nome": "The Beatles - A hard day's night- cd 1964 produzido por EMI"
+  },
+  "https://meli.la/1GT3Div": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 299",
+   "visto": "4/12",
+   "nome": "Relançamento Raul Seixas - Novo Aeon Lp Dourado Translúcido Esfuma Standard"
+  },
+  "https://meli.la/1HDPFwB": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 218,78",
+   "visto": "4/12",
+   "nome": "Beatles - Live At The Hollywood Bowl Vinyl Lp"
+  },
+  "https://meli.la/1HHVZVi": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 289,61",
+   "visto": "4/12",
+   "nome": "Ozzy Osbourne Scream 2 Discos Vinil Lp 2025"
+  },
+  "https://meli.la/1JGJmRK": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 1.498",
+   "visto": "4/12",
+   "nome": "Monitor De Áudio R1280db Wood 42w Rms Edifier"
+  },
+  "https://meli.la/1KC4szy": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 250",
+   "visto": "4/12",
+   "nome": "Vinil Raul Seixas - A Pedra Do Gênesis 1988 / Lp Fumê Trans Standard"
+  },
+  "https://meli.la/1KDubuD": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 310,66",
+   "visto": "4/12",
+   "nome": "Kiss - Mtv Unplugged Vinyl Lp"
+  },
+  "https://meli.la/1KT1MnH": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 68",
+   "visto": "4/12",
+   "nome": "Cd Queen - Hot Space"
+  },
+  "https://meli.la/1KX4mE8": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 44,90",
+   "visto": "4/12",
+   "nome": "Cd Raul Seixas - Há 10 Mil Anos Atrás Raul Seixas"
+  },
+  "https://meli.la/1MdXcSc": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 42,90",
+   "visto": "4/12",
+   "nome": "Cd Queen Greatest Hits Ii"
+  },
+  "https://meli.la/1MneyoV": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 46,45",
+   "visto": "4/12",
+   "nome": "Big Mama Thornton - Very Best Of Cd"
+  },
+  "https://meli.la/1P2M7Xb": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 47,90",
+   "visto": "4/12",
+   "nome": "Gargantilha Choker De Couro Spikes Argolas Fivela Punk Rock Preto"
+  },
+  "https://meli.la/1PNUQMA": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 26,35",
+   "visto": "4/12",
+   "nome": "Camiseta Banda Rock Estampada Kiss Banda Musica Classica Preto Gg"
+  },
+  "https://meli.la/1RYMJaw": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 31,97",
+   "visto": "4/12",
+   "nome": "Corrente Lixada Dupla Masculino Punk Rock Prateado Moto Off Prateado"
+  },
+  "https://meli.la/1RkBQzg": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 54,55",
+   "visto": "4/12",
+   "nome": "Kiss - Love Gun Cd"
+  },
+  "https://meli.la/1RroVBB": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 74,90",
+   "visto": "4/12",
+   "nome": "Cinto Unissex Couro Sintético Punk Rock Com Pirâmide Preto Preto Geométrico Cromado G 122 "
+  },
+  "https://meli.la/1Rztybo": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 48,95",
+   "visto": "4/12",
+   "nome": "Ozzy Osbourne  Diary Of A Madman Cd Faixa Bônus Frete Grátis Estandar"
+  },
+  "https://meli.la/1SKnwsL": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 1.290",
+   "visto": "4/12",
+   "nome": "Guitarra Fender Squier Debut Stratocaster Sunburst"
+  },
+  "https://meli.la/1T9U36X": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 34,90",
+   "visto": "4/12",
+   "nome": "Cd Kiss Monster - Original Lacrado"
+  },
+  "https://meli.la/1WJPgxY": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 224,64",
+   "visto": "4/12",
+   "nome": "Led Zeppelin - Led Zeppelin Ii (180g) Vinyl Lp"
+  },
+  "https://meli.la/1WVo7xf": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 3.899",
+   "visto": "4/12",
+   "nome": "Toca Discos Audio-Technica Acionamento Direto Analógico e Digital AT-LP120XUSB-BK preto"
+  },
+  "https://meli.la/1WgSKh1": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 511,56",
+   "visto": "4/12",
+   "nome": "Pedal de efeito Boss Distortion DS-1"
+  },
+  "https://meli.la/1XCT1nr": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 299",
+   "visto": "4/12",
+   "nome": "Kiss - Vinil Kiss 1st Lp - 180 Gramas - Lacrado - Europeu"
+  },
+  "https://meli.la/1XLZXQR": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 39,96",
+   "visto": "4/12",
+   "nome": "Cd - Nirvana - Unplugged In New York - Lacrado"
+  },
+  "https://meli.la/1Y1SepZ": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 432,90",
+   "visto": "4/12",
+   "nome": "Guitarra Miniatura Brian May Red Special Queen Axe Heaven"
+  },
+  "https://meli.la/1Ys6b1d": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 270,75",
+   "visto": "4/12",
+   "nome": "Queen The Game Vinil Lp 2018"
+  },
+  "https://meli.la/1YtUDJn": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 233,87",
+   "visto": "4/12",
+   "nome": "Nirvana - In Utero (180g/33-1/3 Rpm) Vinyl Lp"
+  },
+  "https://meli.la/1aowc1a": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 218,78",
+   "visto": "4/12",
+   "nome": "Kiss - Psycho Circus Vinyl Lp"
+  },
+  "https://meli.la/1bViLfF": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 576,85",
+   "visto": "4/12",
+   "nome": "The Beatles 1962-1966 3 Discos Vinil Lp 2023"
+  },
+  "https://meli.la/1brX3k5": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 290",
+   "visto": "4/12",
+   "nome": "The Beatles With The Beatles Vinil Lp Rock 2012 Disco"
+  },
+  "https://meli.la/1dBQVDr": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 99,90",
+   "visto": "4/12",
+   "nome": "Dvd - Madame Satã - 2002 Original Lacrado"
+  },
+  "https://meli.la/1ewfSfs": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 68",
+   "visto": "4/12",
+   "nome": "Cd Queen - Kind Of Magic - Lacrado Estandar"
+  },
+  "https://meli.la/1fATSzk": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 109,99",
+   "visto": "4/12",
+   "nome": "Correia Kiss Collection Destroyer 25lk03 Planet Waves"
+  },
+  "https://meli.la/1ft7Sjd": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 42,51",
+   "visto": "4/12",
+   "nome": "Blizzard Of Ozz Ozzy Osbourne Cd"
+  },
+  "https://meli.la/1hMawxj": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 208",
+   "visto": "4/12",
+   "nome": "Vinil / Lp Raul Seixas - Ao Vivo Único E Exclusivo"
+  },
+  "https://meli.la/1hP4ARf": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 34,90",
+   "visto": "4/12",
+   "nome": "Cd The Beatles - Rubber Soul - (digifile)"
+  },
+  "https://meli.la/1hSkuWd": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 469,91",
+   "visto": "4/12",
+   "nome": "Guitarra Elétrica Konig St Stratocaster Brilhante 6c"
+  },
+  "https://meli.la/1i5NkZN": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 843,72",
+   "visto": "4/12",
+   "nome": "Kit Guitarra Stratocaster Iniciante Estudante Bravo Music Beg100 Elétrica Com Acessórios O"
+  },
+  "https://meli.la/1ireHvy": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 39,95",
+   "visto": "4/12",
+   "nome": "Cd Ozzy Osbourne - Ordinary Man - Lacrado De Fábrica"
+  },
+  "https://meli.la/1iyXpq3": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 149,90",
+   "visto": "4/12",
+   "nome": "Cd Kiss Alive Iii Original Lacrado"
+  },
+  "https://meli.la/1jBnxKf": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 149",
+   "visto": "4/12",
+   "nome": "Led Zeppelin - The Song Remains The Same - cd 2018 produzido por Warner"
+  },
+  "https://meli.la/1jLh4ab": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 39,90",
+   "visto": "4/12",
+   "nome": "Cd Kiss - Hotter Than Hell (novo E Lacrado) Remasterizado"
+  },
+  "https://meli.la/1kG6yPG": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 39,90",
+   "visto": "4/12",
+   "nome": "Cd Ozzy Osbourne - No More Tears (lacrado"
+  },
+  "https://meli.la/1mPBL1c": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 130",
+   "visto": "4/12",
+   "nome": "Ozzy Osbourne - Live at Budokan- cd"
+  },
+  "https://meli.la/1mYWBCV": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 55",
+   "visto": "4/12",
+   "nome": "Nirvana - Incesticide (import) (cd Lacrado)"
+  },
+  "https://meli.la/1mgiXNy": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 213,66",
+   "visto": "4/12",
+   "nome": "Álbum De Música Kiss Alive Ii Casablanca 2 Discos"
+  },
+  "https://meli.la/1nqAqGk": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 297,10",
+   "visto": "4/12",
+   "nome": "Nirvana - Live At Reading Vinyl Lp"
+  },
+  "https://meli.la/1oPq1TK": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 329,90",
+   "visto": "4/12",
+   "nome": "Vinil Ozzy Osbourne Diary Of A Madman Heavy Metal Sony Music"
+  },
+  "https://meli.la/1pqn1p3": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 149,95",
+   "visto": "4/12",
+   "nome": "Cd Raul Seixas- O Dia Que A Terra Parou Estandar"
+  },
+  "https://meli.la/1qS4ZEa": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 252,28",
+   "visto": "4/12",
+   "nome": "Led Zeppelin Iii Vinil Lp 2014"
+  },
+  "https://meli.la/1qYc44s": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 34,90",
+   "visto": "4/12",
+   "nome": "Cd Led Zeppelin - Coda - Lacrado"
+  },
+  "https://meli.la/1rs62mm": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 46,90",
+   "visto": "4/12",
+   "nome": "Raul Seixas Cd Krig-ha, Bandol"
+  },
+  "https://meli.la/1rycgXh": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 120",
+   "visto": "4/12",
+   "nome": "Cd Led Zeppelin - Presence (lacrado) Estandar"
+  },
+  "https://meli.la/1sEq1EF": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 158",
+   "visto": "4/12",
+   "nome": "Cd Kiss - Double Platinum (the Remasters Importado Alemanha) Cd"
+  },
+  "https://meli.la/1sGGhac": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 50",
+   "visto": "4/12",
+   "nome": "Cd Queen - The Works (lacrado/nacional"
+  },
+  "https://meli.la/1tM2exM": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 45",
+   "visto": "4/12",
+   "nome": "CD Raul Seixas Abre-te Sésamo 1980 MPB Sony Music Brasil"
+  },
+  "https://meli.la/1tob8pD": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 37,96",
+   "visto": "4/12",
+   "nome": "Cd Queen Greatest Hits (original E Lacrado)"
+  },
+  "https://meli.la/1uenrw3": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 120",
+   "visto": "4/12",
+   "nome": "Cd Led Zeppelin - In Through The Out Door (lacrado) Estandar"
+  },
+  "https://meli.la/1vSiBFp": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 140",
+   "visto": "4/12",
+   "nome": "CD Kiss Dynasty 1997 Rock Pop Físico 9 Canções Importado EUA"
+  },
+  "https://meli.la/1wMQDcj": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 2.186",
+   "visto": "4/12",
+   "nome": "Toca-discos Audio-technica At-lp70x Cor At-Lp70x Black Gray"
+  },
+  "https://meli.la/1xyTSgY": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 164,90",
+   "visto": "4/12",
+   "nome": "CD Kiss Rock And Roll Over 1976 Remasters Edição Europeia"
+  },
+  "https://meli.la/1yFNmP6": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 78",
+   "visto": "4/12",
+   "nome": "Cd Duplp Queen On Air Novo Original Lacrado"
+  },
+  "https://meli.la/1yiiuU9": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 612,24",
+   "visto": "4/12",
+   "nome": "Guitarra Elétrica Giannini Standard G-100 Choupo Tremolo 3 Captadores"
+  },
+  "https://meli.la/1yjHPYq": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 160",
+   "visto": "4/12",
+   "nome": "Cd Ozzy Osbourne Ozzmosis 1995 Novo Estandar"
+  },
+  "https://meli.la/1zC8a5n": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 349,90",
+   "visto": "4/12",
+   "nome": "Lp  Led Zeppelin  Houses Of The Holy - Remaster Ltd Edition"
+  },
+  "https://meli.la/1zmFfuL": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 61,90",
+   "visto": "4/12",
+   "nome": "Nirvana Nirvana - In Utero"
+  },
+  "https://meli.la/22CfW6X": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 259,09",
+   "visto": "4/12",
+   "nome": "Kiss - Music From The Elder (half-speed Master/clear"
+  },
+  "https://meli.la/22WBWLc": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 299,99",
+   "visto": "4/12",
+   "nome": "Lp - Vinil - Raul Seixas - Raul Vivo - Lacrado, 180 Gramas."
+  },
+  "https://meli.la/22arwaY": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 275,40",
+   "visto": "4/12",
+   "nome": "Lp/ Vinil Raul Seixas - Há 10 Mil Anos Atrás (laranja)"
+  },
+  "https://meli.la/24cQrHm": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 1.656",
+   "visto": "4/12",
+   "nome": "Amplificador Para Guitarra Katana Mini Boss Cor Preto"
+  },
+  "https://meli.la/25XQa2r": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 1.263",
+   "visto": "4/12",
+   "nome": "Audio-Technica AT-LP60x-BK Cor preta"
+  },
+  "https://meli.la/25wbafL": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 34,90",
+   "visto": "4/12",
+   "nome": "Cd The Beatles Sgt Peppers Lonely Heats Club Band Digisleeve Estandar"
+  },
+  "https://meli.la/26gtZGY": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 49,95",
+   "visto": "4/12",
+   "nome": "CD Rock Queen Made In Heaven 2011 Remaster"
+  },
+  "https://meli.la/274cYC9": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 174,92",
+   "visto": "4/12",
+   "nome": "Big Mama Thornton - Best Of Big Mama Thornton 1951-58"
+  },
+  "https://meli.la/27Lcx86": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 34,90",
+   "visto": "4/12",
+   "nome": "CD The Beatles: Abbey Road em Digisleeve"
+  },
+  "https://meli.la/28G86v9": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 233,87",
+   "visto": "4/12",
+   "nome": "Kiss - Dressed To Kill Vinyl Lp"
+  },
+  "https://meli.la/2AWTCa7": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 199",
+   "visto": "4/12",
+   "nome": "Led Zeppelin Celebration Day - 2 Cds 1 Dvd (digipack)"
+  },
+  "https://meli.la/2AYUWhN": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 78,48",
+   "visto": "4/12",
+   "nome": "Various Artists - Christmas Gift For You From Phil Spector"
+  },
+  "https://meli.la/2BKiQJU": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 5.481",
+   "visto": "4/12",
+   "nome": "Guitar Jackson Js32t Rhoads Amaranth Fin Satin Black 2910147 Destro Black Amaranto"
+  },
+  "https://meli.la/2BR4KmV": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 297,10",
+   "visto": "4/12",
+   "nome": "Nirvana - Live At The Paramount (2 Lp/180g) Vinyl Lp"
+  },
+  "https://meli.la/2BsNJ1f": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 84,99",
+   "visto": "4/12",
+   "nome": "Cd Raul Seixas - Metrô Linha 743 (lacrado)"
+  },
+  "https://meli.la/2BwsW7T": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 246,93",
+   "visto": "4/12",
+   "nome": "Nirvana Nevermind Vinyl Lp Album Album Sellado Lp0035"
+  },
+  "https://meli.la/2Cmaa7D": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 199",
+   "visto": "4/12",
+   "nome": "Jaqueta Couro Krayani Borata Masculina Motoqueiro"
+  },
+  "https://meli.la/2CqdqnZ": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 175",
+   "visto": "4/12",
+   "nome": "Box Cd Led Zeppelin - How The West Was Won"
+  },
+  "https://meli.la/2EcanGN": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 49,90",
+   "visto": "4/12",
+   "nome": "Legião Urbana Cd Legião Urbana - Que País É Este 1978/1987"
+  },
+  "https://meli.la/2GsYysW": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 44,90",
+   "visto": "4/12",
+   "nome": "Cd Raul Seixas: Novo Aeon - Lacrado! Versão do álbum Estandar"
+  },
+  "https://meli.la/2H8vhnE": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 500,90",
+   "visto": "4/12",
+   "nome": "Beatles - Anthology 4 (180g/3lp) Vinyl Lp"
+  },
+  "https://meli.la/2HdXcxF": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 315,22",
+   "visto": "4/12",
+   "nome": "Queen Ii Vinil Lp 2022"
+  },
+  "https://meli.la/2Hsjk8F": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 188",
+   "visto": "4/12",
+   "nome": "Cd (duplo) Led Zepplin Mothership Importado Lacrado Remasterizado"
+  },
+  "https://meli.la/2KVEhWE": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 39,96",
+   "visto": "4/12",
+   "nome": "Cd - The Beatles - Love - Lacrado"
+  },
+  "https://meli.la/2KWuAgh": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 124",
+   "visto": "4/12",
+   "nome": "Cd Titãs - Sonífera Ilha Primeiro Álbum ( Lacrado )"
+  },
+  "https://meli.la/2KvKVvk": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 3.020",
+   "visto": "4/12",
+   "nome": "Guitarra elétrica Ibanez PS Series PS60 iceman de choupo 2018 black com diapasão de amaran"
+  },
+  "https://meli.la/2N57ii4": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 132",
+   "visto": "4/12",
+   "nome": "Cd Elvis Presley - 30 #1 Hits"
+  },
+  "https://meli.la/2NT1Quw": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 245,37",
+   "visto": "4/12",
+   "nome": "Lp Raul Seixas - Uah-bap-lu-bap-lah-béin-bum! - (1987) Vinil Estandar"
+  },
+  "https://meli.la/2PMjBWc": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 278,29",
+   "visto": "4/12",
+   "nome": "Ozzy Osbourne - No More Tears (2lp) Vinyl Lp"
+  },
+  "https://meli.la/2PRLXHg": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 34,90",
+   "visto": "4/12",
+   "nome": "CD The Beatles With The Beatles Ed. Limitada Digipack Remasterizado"
+  },
+  "https://meli.la/2Q1ou3C": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 481,87",
+   "visto": "4/12",
+   "nome": "Beatles - Beatles 1967-1970 (2023 Edition) (half-speed)"
+  },
+  "https://meli.la/2QfT1wa": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 275,98",
+   "visto": "4/12",
+   "nome": "The Beatles Let It Be Vinil 180g Remasterizado"
+  },
+  "https://meli.la/2SVP7nm": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 125",
+   "visto": "4/12",
+   "nome": "Cd Nirvana - Sliver ( The Best Of The Box ) Lacrado Estandar"
+  },
+  "https://meli.la/2TJkXXx": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 37,95",
+   "visto": "4/12",
+   "nome": "Ozzy Osbourne - Patient Number 9 (CD)"
+  },
+  "https://meli.la/2Va1mCk": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 315,67",
+   "visto": "4/12",
+   "nome": "Ozzy Osbourne Memoirs Of A Madman 2 Discos Vinil Lp 2014"
+  },
+  "https://meli.la/2W2i2pC": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 43,96",
+   "visto": "4/12",
+   "nome": "Cd - Flash Gordon - Trilha Do Filme C/ Queen - Lacrado"
+  },
+  "https://meli.la/2X9q37E": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 243,33",
+   "visto": "4/12",
+   "nome": "Ozzy Osbourne - Patient Number 9 Vinyl Lp"
+  },
+  "https://meli.la/2XfKzHo": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 119",
+   "visto": "4/12",
+   "nome": "Cd Queen - A Night At The Odeon (lacrado)"
+  },
+  "https://meli.la/2XypXot": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 44,95",
+   "visto": "4/12",
+   "nome": "Cd Led Zeppelin - Led Zeppelin Iv"
+  },
+  "https://meli.la/2ZmrYWh": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 1.044",
+   "visto": "4/12",
+   "nome": "Pedal Chorus Electro-Harmonix Small Clone Análogo para Guitarra 9V"
+  },
+  "https://meli.la/2a6Y3ZT": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 233,87",
+   "visto": "4/12",
+   "nome": "Nirvana - Unplugged In N.y. Vinyl Lp"
+  },
+  "https://meli.la/2bAEQFc": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 158,77",
+   "visto": "4/12",
+   "nome": "Keith Moon - Fletcher, Tony - Editora Belas Letras - Capa Mole"
+  },
+  "https://meli.la/2bHUdFU": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 34,90",
+   "visto": "4/12",
+   "nome": "Cd The Beatles For Sale - Digisleeve Original Lacrado"
+  },
+  "https://meli.la/2bqMMiF": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 39,90",
+   "visto": "4/12",
+   "nome": "Paul McCartney CD Rock Paul Is Live Album"
+  },
+  "https://meli.la/2cmbrqJ": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 194,91",
+   "visto": "4/12",
+   "nome": "Beatles - Past Masters Vol.1 & 2 Cd"
+  },
+  "https://meli.la/2cnUxBt": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 243,95",
+   "visto": "4/12",
+   "nome": "Led Zeppelin - In Through The Out Door (180g) Vinyl Lp"
+  },
+  "https://meli.la/2f6bc1h": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 75",
+   "visto": "4/12",
+   "nome": "Led Zeppelin Iv - Led Zeppelin, De Erik Davis. Editora Cobogó, Capa Mole, Edição 1ª Edição"
+  },
+  "https://meli.la/2fdQ6oQ": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 51,90",
+   "visto": "4/12",
+   "nome": "Bracelete Pulseira Couro Spike Tachas Punk Rock Metal Preto 24.3 Cm"
+  },
+  "https://meli.la/2gJrLqA": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 218,78",
+   "visto": "4/12",
+   "nome": "Kiss - Rock & Roll Over Vinyl Lp"
+  },
+  "https://meli.la/2gtC4da": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 205,10",
+   "visto": "4/12",
+   "nome": "Led Zeppelin - Led Zeppelin Iv (180g) Vinyl Lp"
+  },
+  "https://meli.la/2iQkrwo": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 79",
+   "visto": "4/12",
+   "nome": "Queen - A Day At The Races Cd Lacrado Estandar"
+  },
+  "https://meli.la/2jcJwQS": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 115,64",
+   "visto": "4/12",
+   "nome": "Cardigan Masculino De Tricô Canelado Com Botões Verde L"
+  },
+  "https://meli.la/2kA6A16": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 129,90",
+   "visto": "4/12",
+   "nome": "Cd Kiss - Mtv Unplugged - Ed. Millennium Ao Vivo - Lacrado Edição Limitada"
+  },
+  "https://meli.la/2mvippg": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 2.202",
+   "visto": "4/12",
+   "nome": "Guitarra elétrica Sunburst de 2 cores Fender Squier Sonic Mustang 0373652503"
+  },
+  "https://meli.la/2n68M2A": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 34,90",
+   "visto": "4/12",
+   "nome": "Cd The Beatles - Let It Be Original Lacrado"
+  },
+  "https://meli.la/2n826hC": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 49,95",
+   "visto": "4/12",
+   "nome": "Cd The Beatles - Live At The Hollywood Bowl - Digipack "
+  },
+  "https://meli.la/2npw9Zk": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 22,79",
+   "visto": "4/12",
+   "nome": "Tinta Facial Cremosa Maquiagem Artística Colormake 5 Cores"
+  },
+  "https://meli.la/2nzhHVX": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 218,78",
+   "visto": "4/12",
+   "nome": "Kiss - Lick It Up Vinyl Lp"
+  },
+  "https://meli.la/2o1eaF3": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 34,90",
+   "visto": "4/12",
+   "nome": "Kiss - Destroyer (CD) - Polygram"
+  },
+  "https://meli.la/2oHhPqa": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 279",
+   "visto": "4/12",
+   "nome": "Vinil Queen Sheer Heart Attack Rock, para Colecionadores"
+  },
+  "https://meli.la/2rTh4Ds": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 72",
+   "visto": "4/12",
+   "nome": "Cd Queen - Miracle - Lacrado Estandar"
+  },
+  "https://meli.la/2t3wZpD": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 78",
+   "visto": "4/12",
+   "nome": "CD Queen - Jazz"
+  },
+  "https://meli.la/2uFvTVg": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 218,78",
+   "visto": "4/12",
+   "nome": "Kiss - Animalize Vinyl Lp"
+  },
+  "https://meli.la/2uWBg4i": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 264,05",
+   "visto": "4/12",
+   "nome": "The Beatles - Please Please Me (stereo) (180g) Vinyl Lp"
+  },
+  "https://meli.la/2uiqrwa": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 74,90",
+   "visto": "4/12",
+   "nome": "Cd Duplo Led Zeppelin - Physical Graffiti - Original Lacrado"
+  },
+  "https://meli.la/2xhsaT3": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 78,77",
+   "visto": "4/12",
+   "nome": "Ramones - Brain Drain (CD)"
+  },
+  "https://meli.la/2xo3CUf": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 237,64",
+   "visto": "4/12",
+   "nome": "Ozzy Osbourne - Black Rain (2lp) Vinyl Lp"
+  },
+  "https://meli.la/2xxcUXS": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 203,97",
+   "visto": "4/12",
+   "nome": "Sister Rosetta Tharpe - Shout, Sister, Shout: The Rock N"
+  },
+  "https://meli.la/2yT2uZp": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 358,41",
+   "visto": "4/12",
+   "nome": "Bota Coturno Punk Rock Cano Alto Em Couro 5 Fivelas Fulgore"
+  },
+  "https://meli.la/2ydrBuB": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 72,01",
+   "visto": "4/12",
+   "nome": "Sister Rosetta Tharpe - Absolutely Essential 3 Cd"
+  },
+  "https://meli.la/2zMVvjm": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 39,95",
+   "visto": "4/12",
+   "nome": "Cd Led Zeppelin 3,original,novo,lacrado,frete Grátis+brinde"
+  },
+  "https://meli.la/31xhr5b": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 50,01",
+   "visto": "4/12",
+   "nome": "Cd Led Zeppelin 2,original,novo,lacrado,frete Gratis+brinde"
+  },
+  "https://meli.la/324a42t": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 325,53",
+   "visto": "4/12",
+   "nome": "Beatles - Past Masters 1 & 2 Vinyl Lp"
+  },
+  "https://meli.la/334pVz1": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 79,99",
+   "visto": "4/12",
+   "nome": "Saia Xadrez Rodada Plissada Preto Com Vermelho Emo Core"
+  },
+  "https://meli.la/336GTMx": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 43,12",
+   "visto": "4/12",
+   "nome": "CD Raul Seixas Mata Virgem 1978 MPB Clássico Brasileiro"
+  },
+  "https://meli.la/344P1qq": {
+   "loja": "Mercado Livre",
+   "disponivel": true,
+   "preco": "R$ 34,90",
+   "visto": "4/12",
+   "nome": "Cd The Beatles - Revolver Original Lacrado"
+  }
+ }
+}

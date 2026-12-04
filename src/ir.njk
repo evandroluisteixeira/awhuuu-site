@@ -16,10 +16,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer-when-downgrade">
-{%- set amazon = "amazon" in a.url %}
+{%- set v = a.url | precoVivo(a.preco, a.preco_em) %}
+{%- set destino = ("/p/" + (a.produto or a.id) + "/") if v.esgotado else a.url %}
+{%- set amazon = "amazon" in destino %}
 {%- if not amazon %}
-<meta http-equiv="refresh" content="1; url={{ a.url }}">
-<script>location.replace({{ a.url | dump | safe }});</script>
+<meta http-equiv="refresh" content="1; url={{ destino }}">
+<script>location.replace({{ destino | dump | safe }});</script>
 {%- endif %}
 <title>{{ a.nome }}: {{ a.loja }}</title>
 <style>
@@ -32,9 +34,9 @@ a{display:inline-block;margin-top:1rem;padding:.8rem 1.4rem;background:#d5060c;c
 <body>
 <main>
 <p>Achado do lobo 🐺<br><strong>{{ a.nome }}</strong></p>
-<p>{% if amazon %}{{ a.preco }} na {{ a.loja }}{% else %}Indo para {{ a.loja }}…{% endif %}</p>
-<a href="{{ a.url }}" rel="sponsored noopener">Ir para a loja</a>
-<small>Link de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais. Preço conferido em {{ a.preco_em }}; pode ter mudado na loja.</small>
+<p>{% if v.esgotado %}Esgotou nessa loja. Indo para as outras…{% elif amazon %}Na {{ a.loja }}{% else %}Indo para {{ a.loja }}…{% endif %}</p>
+<a href="{{ destino }}" rel="sponsored noopener">Ir para a loja</a>
+<small>Link de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais. O preço vale o que está na loja.</small>
 </main>
 </body>
 </html>

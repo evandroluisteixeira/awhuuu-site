@@ -12,7 +12,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: agenda
+  group: dados-do-site
   cancel-in-progress: false
 
 jobs:

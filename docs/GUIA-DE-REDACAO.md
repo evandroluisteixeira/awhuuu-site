@@ -217,6 +217,11 @@ Toda publicação sobre música também ganha playlist: no Spotify (perfil do Ev
 
 ## Preço: comparar antes de pôr o link (desde 28/11)
 
+**Preço vivo (desde 4/12, ver `docs/LOJAS.md`):** o site não mostra mais preço digitado à mão por mais de 10 dias. Mercado Livre é lido sozinho segunda e quinta (`precos.yml`); oferta esgotada some e o produto cai para a próxima loja. Por isso:
+- **Amazon nunca mostra preço** (no site, no texto da matéria, em carrossel, vídeo ou anúncio): o contrato de Associados só permite preço vindo da API oficial. Escrever "na Amazon", sem número.
+- **Preço não vai no corpo do texto** nem gravado em vídeo ou imagem de produto novo: o número envelhece e não há como corrigir o que já saiu. Quem mostra o preço é o cartão do produto e a página `/p/<id>/`, que se atualizam. Nos vídeos e anúncios, usar "preço do dia no link" ou "a partir de" com a data.
+- **Toda loja onde o produto existe entra no cadastro**, não só a mais barata: o cliente escolhe. A página `/p/<id>/` mostra todas, da mais barata para a mais cara, com data, e marca "menor preço" quando a comparação é permitida (sem Amazon na lista).
+
 - **Todo disco e todo livro passa pela comparação Amazon × Mercado Livre**, em CD e em vinil. Fica o mais barato com vendedor confiável. A diferença pode ser enorme: em 28/11 o CD do *Unplugged* custava R$ 136 na Amazon (importado) e R$ 30 no Mercado Livre (nacional, lacrado, +500 vendidos).
 - **No Mercado Livre, conferir o anúncio por dentro.** O filtro "Novo" deixa passar usado (um LP do *Bleach* anunciado como novo era usado, sem encarte). Ler a descrição, ver estoque e vendas.
 - **CD barato de vendedor internacional (Compra Internacional) fica de fora.** CD a R$ 50 vindo de fora, "novo sem caixa", tem cara de cópia. Vinil importado pode entrar, com o rótulo "Vinil importado" no botão, porque a entrega demora mais.

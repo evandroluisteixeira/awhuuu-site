@@ -1,6 +1,7 @@
 // Configuração do site Awhuuu! (Eleventy 3)
 import markdownIt from "markdown-it";
 import cadastroProdutos from "./src/_data/produtos.js";
+import { vivo, rotuloPreco, numero } from "./lib/precos.js";
 const mdBox = markdownIt({ html: true, typographer: true });
 // Matérias com data futura só aparecem no dia: o site é reconstruído todo dia
 // (veja .github/workflows/deploy.yml). Para ver tudo localmente: MOSTRAR_FUTURO=1 npm run dev
@@ -14,7 +15,9 @@ function comProduto(a) {
   if (!a || !String(a.url || "").startsWith("p:")) return a;
   const id = a.url.slice(2);
   const p = PRODUTOS[id];
-  if (!p || !p.ofertas.length) throw new Error(`Produto "${id}" não existe no cadastro (vitrines.json, achadosDoLobo.json ou catalogo.json).`);
+  if (!p) throw new Error(`Produto "${id}" não existe no cadastro (vitrines.json, achadosDoLobo.json ou catalogo.json).`);
+  // todas as lojas esgotadas (precos.json): o link vai para a página do produto, que avisa e aponta a banda
+  if (!p.ofertas.length) return { ...a, produto: id, url: `/p/${id}/`, imagem: a.imagem || p.imagem || "", ofertas: [], esgotado: true };
   // loja e rotulo (opcionais) escolhem a oferta: "CD" acha "CD" e "CD duplo", nunca "Vinil".
   // Se o item pede uma oferta que saiu do cadastro, o link vai para a página do produto, e não para outra oferta qualquer.
   const pedido = a.loja || a.rotulo;
@@ -83,7 +86,35 @@ export default function (eleventyConfig) {
       .filter((a) => MOSTRAR_FUTURO || new Date(a.data).getTime() <= limite)
       .sort((x, y) => (x.data < y.data ? 1 : -1))
       .slice(0, max)
-      .map((a) => ({ ...a, img: a.foto.startsWith("http") ? a.foto.replace("._SL1000_.", "._SL300_.") : a.foto.replace(/^src/, "") }));
+      .map((a) => {
+        const img = a.foto.startsWith("http") ? a.foto.replace("._SL1000_.", "._SL300_.") : a.foto.replace(/^src/, "");
+        const v = vivo(a.url, a.preco, a.preco_em);
+        const pid = a.produto || a.id;
+        const prod = PRODUTOS[pid];
+        // loja do achado esgotou: o link vai para a página do produto, que mostra as outras lojas
+        if (v.esgotado) {
+          const outra = prod && prod.ofertas[0];
+          return { ...a, img, url: `/p/${pid}/`, preco: outra ? outra.preco_txt : "esgotado", loja: outra ? outra.loja : a.loja, esgotado: true };
+        }
+        return { ...a, img, preco: rotuloPreco(v), preco_em: v.em };
+      });
+  });
+  // preço vivo de uma oferta solta (ir.njk, kits): {{ url | precoVivo(preco, data) }}
+  eleventyConfig.addFilter("precoVivo", (url, preco, em) => {
+    const v = vivo(url, preco, em);
+    return { ...v, txt: rotuloPreco(v) };
+  });
+  eleventyConfig.addFilter("numeroPreco", numero);
+  // total do kit com preços vivos; vazio se algum item está sem preço (Amazon, vencido, esgotado)
+  eleventyConfig.addFilter("totalKit", (itens, em) => {
+    let soma = 0;
+    for (const i of (itens || []).map(comProduto)) {
+      const v = vivo(i.url, i.preco != null ? "R$ " + i.preco : "", em);
+      const n = numero(v.preco);
+      if (i.esgotado || n == null) return "";
+      soma += n;
+    }
+    return "R$ " + soma.toFixed(2).replace(".", ",").replace(",00", "");
   });
 
   // shows de hoje em diante (horário de Brasília), destaques primeiro

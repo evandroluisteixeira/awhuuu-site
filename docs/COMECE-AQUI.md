@@ -9,14 +9,16 @@ Personagens: o lobo, a vampira e a criatura.
 
 ## Prioridade atual (desde 2/12/2026)
 VENDER. Divulgar produtos de afiliado e do Seller nas redes (vídeos curtos de produto) e no site.
-Matérias continuam, mas em segundo lugar.
+Matérias correm junto, no mesmo padrão de qualidade (Evandro, 2/12).
 
 ## Onde está cada coisa (abrir só quando precisar)
 - docs/ESTADO.md: o que está em andamento, o radar e as datas a lembrar. Atualizar ao fim de cada tarefa.
 - docs/PADROES.md: regras de publicação, horários e o formato de cada tipo de post.
 - docs/GUIA-DE-REDACAO.md: voz, preços, regras de imagem e de links.
 - src/_data/vitrines.json: produtos das páginas de banda. src/_data/kits.json: kits de presente. src/_data/links.json: página de links da bio.
-- scripts/agenda_gemini.py e .github/workflows/agenda.yml: agenda semanal automática, sem Claude.
+- docs/LOJAS.md: as quatro lojas de afiliado (como gerar link, comissão, o que é lido sozinho) e o mecanismo de preço e estoque.
+- scripts/precos_estoque.py e .github/workflows/precos.yml: preço e estoque, segunda e quinta, sem Claude (src/_data/precos.json; regras em lib/precos.js).
+- scripts/agenda_gemini.py e .github/workflows/agenda.yml: agenda semanal automática, sem Claude (Sympla + sites das casas).
 - scripts/shopee_vitrine.py e .github/workflows/shopee.yml: vitrine Shopee semanal, sem Claude (buscas em src/_data/shopeeBuscas.json).
 - /home/claude/arte/arte.py (ferramentas/arte no repositório): gerador das artes dos posts.
 
@@ -28,6 +30,6 @@ Matérias continuam, mas em segundo lugar.
 ## Regras que não mudam
 - Só o Evandro publica textos longos no Substack, aprova gastos e cria tarefas agendadas.
 - Nunca digitar senha, cartão, CPF ou dado bancário; não criar contas; não resolver captcha.
-- Sempre o menor preço com vendedor confiável, comparando as lojas.
+- Todas as lojas onde o produto existe, com vendedor confiável; a página do produto mostra da mais barata para a mais cara e o cliente escolhe. Amazon sem preço (contrato).
 - Imagem própria em cada matéria, gerada pelo Evandro a partir da descrição.
 - Gastar pouco: um chat por tarefa, começando por este arquivo.

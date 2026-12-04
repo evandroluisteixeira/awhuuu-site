@@ -25,12 +25,21 @@
         {% if p.nota %}<p class="chamada-pag">{{ p.nota }}</p>{% endif %}
       </div>
       <div class="produto-acoes">
-        <div class="loja-lojas produto-ofertas">
+        {% if p.ofertas.length %}
+        <ul class="produto-ofertas-lista">
           {% for o in p.ofertas %}
-          <a class="loja-botao" href="{{ o.url }}" target="_blank" rel="sponsored noopener" data-umami-event="oferta" data-umami-event-produto="{{ p.id }}" data-umami-event-loja="{{ o.loja }}">{{ [o.rotulo, o.preco, o.loja] | select | join(" · ") }}</a>
+          <li class="produto-oferta{% if o.menor %} menor{% endif %}">
+            <span class="po-loja">{{ o.loja }}{% if o.rotulo and o.rotulo != "Achado do lobo" %} · {{ o.rotulo }}{% endif %}</span>
+            <span class="po-preco">{{ o.preco_txt }}{% if o.menor %} <em>menor preço</em>{% endif %}</span>
+            <span class="po-data">{% if o.amazon %}preço atualizado na loja{% elif o.precos_em %}conferido em {{ o.precos_em }}{% else %}confira na loja{% endif %}</span>
+            <a class="loja-botao" href="{{ o.url }}" target="_blank" rel="sponsored noopener" data-umami-event="oferta" data-umami-event-produto="{{ p.id }}" data-umami-event-loja="{{ o.loja }}">Ver {{ "no" if o.loja == "Mercado Livre" else "na" }} {{ o.loja }}</a>
+          </li>
           {% endfor %}
-        </div>
-        <p class="aviso miudo">{% set quando = p.ofertas[0].precos_em or p.precos_em %}{% if quando %}Preço conferido em {{ quando }}{% if p.ofertas.length > 1 and p.ofertas[0].precos_em and p.precos_em and p.precos_em != p.ofertas[0].precos_em %} (as outras ofertas, em {{ p.precos_em }}){% endif %}; pode ter mudado na loja.{% else %}Confira o preço na loja antes de comprar.{% endif %} {{ site.aviso_afiliados }}</p>
+        </ul>
+        <p class="aviso miudo">Você escolhe a loja. O lobo confere os preços duas vezes por semana; na loja eles podem ter mudado. Preço da Amazon só na própria Amazon. {{ site.aviso_afiliados }}</p>
+        {% else %}
+        <p class="chamada-pag"><strong>Esgotado nas lojas que o lobo acompanha.</strong> Assim que voltar, aparece aqui.</p>
+        {% endif %}
         {% if p.bandaNome %}<p><a class="botao contorno" href="/bandas/{{ p.banda }}/#leve-pra-casa">Mais de {{ p.bandaNome }}</a></p>{% else %}<p><a class="botao contorno" href="/links/">Outros achados do lobo</a></p>{% endif %}
       </div>
     </div>

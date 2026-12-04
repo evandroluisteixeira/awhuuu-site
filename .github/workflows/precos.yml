@@ -1,0 +1,62 @@
+# Preços e estoque das lojas (Mercado Livre e Magalu), segunda e quinta de manhã, sem créditos do Claude.
+# Grava src/_data/precos.json e publica o site: oferta esgotada some e o produto cai para a próxima loja.
+# Relatório em Actions > Preços e estoque. Se houver REPOSIÇÃO URGENTE (achado das próximas duas semanas
+# com a loja esgotada, ou produto sem nenhuma loja no ar), a execução fica vermelha e o GitHub avisa por e-mail.
+# Substitui o antigo "Links do Mercado Livre" (links.yml).
+name: Preços e estoque
+
+on:
+  schedule:
+    - cron: "53 9 * * 1,4"   # segunda e quinta, por volta das 6h53 de Brasília (o GitHub pode atrasar)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: dados-do-site
+  cancel-in-progress: false
+
+jobs:
+  precos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Ler preços e estoque
+        id: leitura
+        run: python scripts/precos_estoque.py --md relatorio-precos.md
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - name: Conferir se o site compila
+        run: npm ci && npx @11ty/eleventy --quiet
+      - name: Gravar e publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet src/_data/precos.json; then echo "Nada mudou."; exit 0; fi
+          git config user.name "precos-awhuuu[bot]"
+          git config user.email "precos@awhuuu.com.br"
+          git add src/_data/precos.json
+          git commit -m "Preços e estoque: leitura de $(date +%d/%m)"
+          git pull --rebase -q origin main
+          git push
+          gh workflow run deploy.yml --ref main
+      - name: Guardar o relatório
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: relatorio-precos
+          path: relatorio-precos.md
+          retention-days: 60
+      - name: Avisar se há reposição urgente
+        if: steps.leitura.outputs.urgente == 'sim'
+        run: |
+          echo "::error::Reposição urgente: veja a seção REPOSIÇÃO URGENTE no resumo desta execução."
+          exit 1
