@@ -1,0 +1,8 @@
+{
+ "_leia": "Perfis do Instagram de casas, bandas e produtoras. O robô do Último Bonde marca esses perfis na legenda do Instagram quando o show aparece. Chave: nome como aparece na agenda (maiúscula e acento não importam). Valor: o @ sem a arroba. Só cadastre @ conferido.",
+ "perfis": {
+  "Hangar 7 Music Bar": "hangar7musicbar",
+  "Hangar 7": "hangar7musicbar",
+  "Woodstock Music Bar": "woodstock_music_bar"
+ }
+}

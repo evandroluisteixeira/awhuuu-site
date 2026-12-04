@@ -39,13 +39,21 @@ def main():
     if not shows:
         print("Sem shows no fim de semana: nada a publicar.")
         return 0
-    linhas = []
+    def norm(t):
+        return unicodedata.normalize("NFKD", (t or "").lower()).encode("ascii", "ignore").decode().strip()
+    perfis_arq = os.path.join(RAIZ, "src", "_data", "perfis.json")
+    perfis = {norm(k): v.lstrip("@") for k, v in json.load(open(perfis_arq, encoding="utf-8"))["perfis"].items()} if os.path.exists(perfis_arq) else {}
+    linhas, linhas_ig, marcados = [], [], []
     cidades = []
     for s in shows:
         d = dt.date.fromisoformat(s["data"])
         hora = f", {s['hora']}" if s.get("hora") else ""
         local = f", no {s['local']}" if s.get("local") and not s["local"].lower().startswith(("rua", "r.", "av", "alameda", "rodovia")) else ""
         linhas.append(f"{DIAS[d.weekday()]} {d.day} · {s['banda']}{local}, {s['cidade']}{hora}")
+        arrobas = [perfis[k] for k in (norm(s.get("banda")), norm(s.get("local"))) if k in perfis]
+        arrobas = [a for i, a in enumerate(arrobas) if a not in arrobas[:i]]
+        marcados += [a for a in arrobas if a not in marcados]
+        linhas_ig.append(linhas[-1] + "".join(f" @{a}" for a in arrobas))
         sem_acento = unicodedata.normalize("NFKD", s["cidade"].lower()).encode("ascii", "ignore").decode()
         tag = "#" + "".join(ch for ch in sem_acento if ch.isalnum())
         if tag not in cidades:
@@ -53,7 +61,8 @@ def main():
     periodo = f"de {sexta.day} a {domingo.day}/{domingo.month}"
     corpo = f"O bonde passa uma vez só. Rock ao vivo neste fim de semana, {periodo}:\n\n" + "\n".join(linhas)
     tags = "#rockaovivo #agendarock #showderock " + " ".join(cidades[:4]) + " #awhuuu"
-    ig = corpo + "\n\nIngressos e a agenda completa, com filtro por cidade: link na bio.\nTem show de rock na sua cidade? Manda pra gente. 🐺\n\n" + tags
+    corpo_ig = f"O bonde passa uma vez só. Rock ao vivo neste fim de semana, {periodo}:\n\n" + "\n".join(linhas_ig)
+    ig = corpo_ig + "\n\nIngressos e a agenda completa, com filtro por cidade: link na bio.\nTem show de rock na sua cidade? Manda pra gente. 🐺\n\n" + tags
     fb = corpo + "\n\nIngressos e a agenda completa, com filtro por cidade: https://awhuuu.com.br/agenda/\nTem show de rock na sua cidade? Manda pra gente. 🐺\n\n" + tags
     tt = f"Último Bonde: rock ao vivo {periodo} 🐺 Agenda completa no link da bio. {tags}"
     q = f"{sexta.isoformat()}T12:00"
@@ -65,7 +74,7 @@ def main():
     ]
     av["posts"].sort(key=lambda x: (x["quando"], x["rede"]))
     json.dump(av, open(AVULSOS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"Último Bonde {periodo}: {len(shows)} shows, 3 posts na fila.")
+    print(f"Último Bonde {periodo}: {len(shows)} shows, 3 posts na fila. Marcados no Instagram: {', '.join('@' + a for a in marcados) or 'nenhum'}")
     return 0
 
 

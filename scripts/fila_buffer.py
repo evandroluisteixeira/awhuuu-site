@@ -115,6 +115,15 @@ def montar_fila():
         fila.append({"id": f"achado:{a['id']}:facebook", "quando": quando(a["data"]).isoformat(), "rede": "facebook", "tipo": "reel",
                      "texto": base + f"🛒 Link direto: {SITE}/p/{pid}/{aviso}\n\n{tag} #achadinhos #rock #awhuuu",
                      "midias": [video], "titulo": f"Achado do lobo: {a['nome']}"[:90]})
+        # TESTE (4/12, com o Evandro): achado no TikTok só segunda, quarta e sexta, 13h30 (o Bonde de sexta sai no TikTok às 12h30).
+        # O TikTok não deixa link clicável abaixo de 1.000 seguidores e o Buffer não liga o selo
+        # de conteúdo comercial: a legenda avisa por escrito que o link é de afiliado.
+        dia = quando(a["data"])
+        if dia.weekday() in (0, 2, 4) and dia.date() >= dt.date(2026, 12, 7):
+            aviso_tt = "" if proprio else " #publi Link de afiliado: o Awhuuu! ganha comissão e você não paga nada a mais."
+            fila.append({"id": f"achado:{a['id']}:tiktok", "quando": (dia + dt.timedelta(minutes=90)).isoformat(), "rede": "tiktok",
+                         "tipo": "post", "texto": f"Achado do lobo: {a['nome']}. {(a.get('detalhe') or '').rstrip('. ')}. Onde comprar: awhuuu.com.br/links (endereço no perfil).{aviso_tt} {tag} #rock #awhuuu"[:2100],
+                         "midias": [video], "titulo": f"Achado do lobo: {a['nome']}"[:90]})
 
     # 3. avulsos
     av = os.path.join(DADOS, "posts_avulsos.json")
