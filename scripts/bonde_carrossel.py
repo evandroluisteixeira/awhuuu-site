@@ -49,6 +49,39 @@ ag = json.load(open(repo/'src/_data/agenda.json'))
 shows = sorted([s for s in ag['shows'] if ini <= s.get('data', '') <= fim and not s.get('publicidade')],
                key=lambda s: (s['data'], s.get('hora', '')))
 
+# Nome limpo: tira "Banda - ", a data repetida e o nome da casa quando vem colado no título; hora como "20h".
+import re as _re
+def _limpa(s):
+    s = dict(s)
+    n = _re.sub(r'^\s*(banda|show)\s*[-–:]\s*', '', s.get('banda', ''), flags=_re.I)
+    n = _re.sub(r'[,|\-–]?\s*\d{1,2}/\d{1,2}(/\d{2,4})?\s*$', '', n).strip()
+    loc = s.get('local', '')
+    if loc and len(loc) > 3:
+        n = _re.sub(r'\s+(no|na|em|@)\s+' + _re.escape(loc) + r'.*$', '', n, flags=_re.I).strip()
+    if n.isupper() and len(n) > 4:
+        n = n.title()
+    s['banda'] = n.strip(' -,') or s.get('banda', '')
+    h = s.get('hora', '')
+    m = _re.match(r'^(\d{1,2}):(\d{2})', h)
+    if m:
+        s['hora'] = f"{int(m.group(1))}h" + (m.group(2) if m.group(2) != '00' else '')
+    return s
+shows = [_limpa(s) for s in shows]
+
+# Cabem 6 shows na página da lista: Santa Catarina primeiro, depois o resto do país, na ordem das datas.
+MAX_SHOWS = 6
+if len(shows) > MAX_SHOWS:
+    sc = [s for s in shows if s.get('estado') == 'SC']
+    shows = sorted((sc + [s for s in shows if s.get('estado') != 'SC'])[:MAX_SHOWS], key=lambda s: (s['data'], s.get('hora', '')))
+if not titulo_lista:
+    ufs = {s.get('estado') for s in shows}
+    if ufs == {'SC'} or len({s['cidade'] for s in shows}) <= 3:
+        titulo_lista = None
+    elif 'SC' in ufs:
+        titulo_lista = 'Santa Catarina e pelo Brasil'
+    else:
+        titulo_lista = 'Pelo Brasil'
+
 def dia(d):
     dt = datetime.date.fromisoformat(d)
     return f"{DIAS[dt.weekday()]} {dt.day}"
@@ -82,7 +115,7 @@ capa = f"""<html><head><meta charset='utf-8'><style>{base_css}
 
 linhas = ''
 for s in shows:
-    nome = html.escape(s['banda'])
+    nome = html.escape(s['banda'] if len(s['banda']) <= 34 else s['banda'][:32].rstrip() + '…')
     sub = []
     hora = s.get('hora', '').replace(':00', 'h').replace(':', 'h')
     sub.append(f"{html.escape(s['local'])}, {html.escape(s['cidade'])} ({s['estado']})")
@@ -93,11 +126,11 @@ lista = pagina(f"""<div class='cab'><div class='k'>ESTE FIM DE SEMANA</div><h2>{
 f""".cab{{position:absolute;top:210px;left:72px;right:72px}}
 .k{{font-family:Stencil;font-size:40px;color:{VERM}}}
 .cab h2{{font-family:Anton;font-size:76px;line-height:1.05;margin-top:10px}}
-.ls{{position:absolute;top:470px;left:72px;right:72px}}
-.l{{display:grid;grid-template-columns:200px 1fr;border-top:1px solid #3a3330;padding:26px 0 24px}}
+.ls{{position:absolute;top:440px;left:72px;right:72px}}
+.l{{display:grid;grid-template-columns:190px 1fr;border-top:1px solid #3a3330;padding:18px 0 16px}}
 .d{{font-family:Stencil;font-size:34px;color:{VERM};padding-top:6px}}
-.n{{font-family:Anton;font-size:50px;line-height:1.08}}
-.s{{font-family:Mono;font-size:24px;color:{TAN};margin-top:8px;line-height:1.35}}""")
+.n{{font-family:Anton;font-size:44px;line-height:1.08;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+.s{{font-family:Mono;font-size:22px;color:{TAN};margin-top:6px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}""")
 
 cta = pagina(f"""<div class='lua'></div><div class='c'><h2>TEM SHOW DE ROCK NA SUA CIDADE?</h2><p>Manda pra gente. Agenda completa, com ingresso e filtro por cidade: link na bio.</p></div>""", 3,
 f""".lua{{position:absolute;top:160px;left:290px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#d9b47c 0 9%,transparent 10%),radial-gradient(circle at 62% 45%,#d8af78 0 10%,transparent 11%),radial-gradient(circle at 42% 70%,#dcb882 0 7%,transparent 8%),#ecd3a2;filter:blur(1px)}}
@@ -112,4 +145,5 @@ with sync_playwright() as p:
         pg.set_content(h); pg.wait_for_timeout(400)
         pg.screenshot(path=str(out/f"{i:02d}.jpg"), type='jpeg', quality=90)
     b.close()
+json.dump(shows, open(out/'shows.json', 'w'), ensure_ascii=False, indent=1)
 print(len(shows), 'shows ->', out)

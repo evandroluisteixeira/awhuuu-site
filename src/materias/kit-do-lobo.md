@@ -4,18 +4,18 @@ editoria: trapos-e-bugigangas
 numero: 1
 assina: lobo
 date: 2026-12-05T20:00:00-03:00
-resumo: "Coturno, jaqueta, calça rasgada ou saia xadrez, cinto de pirâmide, choker, bracelete e corrente. De onde veio cada peça e quanto custa na semana da Black Friday."
+resumo: "Coturno, jaqueta, calça rasgada ou saia xadrez, cinto de pirâmide, choker, bracelete e corrente. De onde veio cada peça e onde comprar."
 capa: /img/capas/trapos-e-bugigangas.webp
 capa_alt: "Ilustração de um lobisomem de jaqueta de couro ajustando uma choker de spikes diante de um espelho rachado, com saia xadrez, calças rasgadas, coturnos e correntes ao redor e a lua cheia na janela"
 ficha:
   - campo: Para quem
     valor: quem quer montar (ou completar) o visual rock sem gastar muito
   - campo: Tudo junto
-    valor: uns R$ 810 com coturno, jaqueta e calça; uns R$ 185 só com os acessórios
+    valor: dá para começar com menos de R$ 100 (cinto e corrente) e ir montando aos poucos
   - campo: A regra
     valor: se for gastar numa peça só, gaste no pé
   - campo: Preços vistos em
-    valor: 28 de novembro de 2026, semana da Black Friday, no Mercado Livre (mudam toda semana; confira na loja)
+    valor: o preço do dia aparece no botão de cada peça; o lobo confere duas vezes por semana
 acervo:
   imagem: "/img/personagens/matilha-sofa.webp"
   alt: "Ilustração do lobisomem, da vampira e da criatura costurada sentados num sofá de porão, de jaqueta de couro, choker, coturno e colete de patches, ouvindo um disco sob a lua cheia"
@@ -59,7 +59,7 @@ pergunta: "Qual peça do seu visual já tem mais história que você?"
 
 O visual rock nunca começou numa vitrine. Começou no que dava para arrumar: jaqueta de motoqueiro comprada de segunda mão, botina de operário, alfinete segurando a calça rasgada, tacha pregada à mão no cinto. A loja veio depois, e quase sempre correndo atrás da rua.
 
-Este guia monta o kit peça por peça, de baixo para cima, com o preço da semana da Black Friday e a história de cada uma. Porque vestir um coturno é bom; saber que ele nasceu para carteiro e operário inglês é melhor ainda.
+Este guia monta o kit peça por peça, de baixo para cima, com a história de cada uma e o link para comprar (o preço do dia fica no botão). Porque vestir um coturno é bom; saber que ele nasceu para carteiro e operário inglês é melhor ainda.
 
 {% box "Pra entender: as cinco palavras da etiqueta" %}
 - **Couro legítimo:** pele animal curtida. Pesa mais, custa mais, amacia com o uso e dura anos.
@@ -75,7 +75,7 @@ Tudo começa no chão. A bota mais famosa do rock nasceu como calçado de trabal
 
 {% video "https://www.youtube.com/watch?v=ohgwc9lwopE", "A história da bota Dr. Martens, da fábrica ao palco", "Racked" %}
 
-O coturno do kit é outro desenho, de cano alto com cinco fivelas, mas a regra é a mesma: **couro legítimo**, que amacia com o uso e dura. Estava a **R$ 358** no Mercado Livre, com nota 5 nas avaliações. É a peça mais cara do kit e a que mais compensa. Quem não usa couro animal acha modelos sintéticos parecidos, por menos.
+O coturno do kit é outro desenho, de cano alto com cinco fivelas, mas a regra é a mesma: **couro legítimo**, que amacia com o uso e dura. Está no Mercado Livre, com nota 5 nas avaliações. É a peça mais cara do kit e a que mais compensa. Quem não usa couro animal acha modelos sintéticos parecidos, por menos.
 
 {% produto "Coturno de couro com 5 fivelas", "p:coturno-cinco-fivelas", "https://http2.mlstatic.com/D_NQ_NP_618352-MLB53825050501_022023-P.webp", "Couro legítimo e cano alto: a base que dura anos." %}
 
@@ -85,14 +85,14 @@ A jaqueta de motoqueiro tem pai, data e até charuto. Em 1928, Irving Schott, de
 
 {% video "https://www.youtube.com/watch?v=v4ExmQghF7k", "Como uma jaqueta de motoqueiro Schott é feita, na fábrica", "BRANDMADE.TV" %}
 
-Uma Perfecto de verdade custa caro. A do kit é a versão de entrada: **couro ecológico**, forrada, modelagem masculina, a **R$ 199** no Mercado Livre, com mais de mil vendidas e nota 4,7. Couro ecológico é mais leve e mais barato que o legítimo; em troca, dura menos. Para quem está montando o visual agora, é a porta certa.
+Uma Perfecto de verdade custa caro. A do kit é a versão de entrada: **couro ecológico**, forrada, modelagem masculina, no Mercado Livre, com mais de mil vendidas e nota 4,7. Couro ecológico é mais leve e mais barato que o legítimo; em troca, dura menos. Para quem está montando o visual agora, é a porta certa.
 
 {% produto "Jaqueta motoqueiro de couro ecológico", "p:jaqueta-motoqueiro-couro-ecologico", "https://http2.mlstatic.com/D_NQ_NP_918075-MLB111510674830_062026-P.webp", "O desenho de 1928 pelo preço de um ingresso de show." %}
 
 ## Pernas: calça ou saia
 
-- **Calça skinny preta rasgada**, jeans com elastano, a **R$ 66** no Pix. É o anúncio mais vendido do kit: mais de 50 mil unidades, nota 4,7. O básico do básico.
-- **Saia xadrez plissada preta e vermelha**, a **R$ 48** no Pix, da loja Cabide do Rock.
+- **Calça skinny preta rasgada**, jeans com elastano. É o anúncio mais vendido do kit: mais de 50 mil unidades, nota 4,7. O básico do básico.
+- **Saia xadrez plissada preta e vermelha**, da loja Cabide do Rock.
 
 {% produto "Calça skinny preta rasgada", "p:calca-skinny-rasgada", "https://http2.mlstatic.com/D_NQ_NP_795719-MLB108102615694_032026-P.webp", "A calça preta que aguenta show, ônibus e o dia seguinte." %}
 
@@ -108,16 +108,16 @@ O visual punk londrino tem endereço: o número 430 da King's Road, em Londres. 
 
 O museu de Melbourne que guarda uma calça da Seditionaries descreve o detalhe que importa: alfinetes, correntes e rasgos feitos à mão. O punk sempre foi faça-você-mesmo, e os acessórios são a parte do kit em que isso ainda vale. Os quatro, no Pix:
 
-- **Cinto de pirâmides**, couro sintético: **R$ 71**. Mais de mil vendidos, nota 4,7.
-- **Choker de couro com spikes e argolas:** **R$ 43**. Nota 4,8.
-- **Bracelete de couro com spikes:** **R$ 49**. Nota 5.
-- **Corrente dupla para calça:** **R$ 22**. A peça mais barata do kit e a que mais faz barulho.
+- **Cinto de pirâmides**, couro sintético. Mais de mil vendidos, nota 4,7.
+- **Choker de couro com spikes e argolas.** Nota 4,8.
+- **Bracelete de couro com spikes.** Nota 5.
+- **Corrente dupla para calça.** A peça mais barata do kit e a que mais faz barulho.
 
 {% produto "Cinto de pirâmides", "p:cinto-de-piramides", "https://http2.mlstatic.com/D_NQ_NP_931038-MLB79245405588_092024-P.webp", "A tacha de quatro faces que transforma qualquer calça preta." %}
 
 {% produto "Choker de couro com spikes", "p:choker-spikes", "https://http2.mlstatic.com/D_NQ_NP_926037-MLB31795454147_082019-P.webp", "Spike e argola: o pescoço do punk e do metal." %}
 
-Só os acessórios saem por uns R$ 185 e já mudam qualquer camiseta preta.
+Só os acessórios já mudam qualquer camiseta preta.
 
 ## Antes de comprar
 
@@ -132,7 +132,7 @@ Se o dinheiro estiver curto, comece pelo **cinto de pirâmides e pela corrente**
 
 ## Resumo da lua
 
-- **Menos de R$ 100:** cinto de pirâmides + corrente.
-- **Uns R$ 185:** os quatro acessórios.
-- **Uns R$ 545:** coturno + cinto + corrente + choker + bracelete.
-- **Uns R$ 810:** o kit completo, com jaqueta e calça.
+- **Bolso curto (menos de R$ 100):** cinto de pirâmides + corrente.
+- **Um passo a mais:** os quatro acessórios.
+- **O investimento:** coturno + os acessórios.
+- **O kit completo:** tudo isso, mais jaqueta e calça.

@@ -1,0 +1,42 @@
+# Último Bonde automático: toda quinta monta o carrossel dos shows do fim de semana (agenda do site)
+# e põe na fila; o robô de publicação leva para o Buffer (sexta, 12h). Sem créditos do Claude.
+name: Último Bonde
+
+on:
+  schedule:
+    - cron: "17 13 * * 4"   # quinta, por volta das 10h17 de Brasília
+  workflow_dispatch:
+    inputs:
+      sexta:
+        description: "Data da sexta (AAAA-MM-DD); vazio = a próxima"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dados-do-site
+  cancel-in-progress: false
+
+jobs:
+  bonde:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Instalar o navegador que desenha as artes
+        run: pip install playwright && python -m playwright install --with-deps chromium
+      - name: Montar o carrossel e pôr na fila
+        run: python scripts/bonde_semana.py ${{ github.event.inputs.sexta }}
+      - name: Gravar
+        run: |
+          git add img/posts/bonde src/_data/posts_avulsos.json
+          if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
+          git config user.name "bonde-awhuuu[bot]"
+          git config user.email "bonde@awhuuu.com.br"
+          git commit -m "Último Bonde: carrossel do fim de semana na fila"
+          git pull --rebase -q origin main
+          git push

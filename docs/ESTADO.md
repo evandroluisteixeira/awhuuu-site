@@ -74,11 +74,13 @@ Regra de foco: o que não está aqui não está sendo feito.
 ## Anúncios Meta de dezembro (lembrete de 4/12)
 - Especificação completa e textos em docs/anuncios-dezembro.md; imagens enviadas ao Evandro em 4/12.
 - Rascunho no Gerenciador de Anúncios começou em 4/12, mas o computador do Evandro desconectou na tela de criação: nada ficou salvo. Retomar quando o app estiver aberto, ou o Evandro monta pela especificação.
-- Antes de publicar: atualizar os preços de 28/11 das matérias Kit do lobo e Presente de lobo.
+- Preços das matérias Kit do lobo e Presente de lobo: tirados do texto em 4/12 (sem "Black Friday", sem preço da Amazon; ficam só faixas como "menos de R$ 100" e os preços fixos dos produtos próprios). O preço do dia está nos cartões. O Evandro põe o patrocínio no ar em 5/12 (fatura do cartão), pela especificação em docs/anuncios-dezembro.md.
 
 ## Datas a lembrar (os lembretes agendados foram apagados em 2/12; quem abrir o chat confere aqui)
-- 11/12 e 18/12: Último Bonde de sexta (carrossel dos shows do fim de semana, a partir de src/_data/agenda.json). O de 11/12 foi rascunhado em 2/12 em img/posts/dezembro/bonde-1112 (3 cartões + legenda.txt, 4 shows, nenhum em SC); refazer na rodada de 7/12 com scripts/bonde_carrossel.py e agendar com o Evandro.
+- ÚLTIMO BONDE AUTOMÁTICO (4/12): .github/workflows/bonde.yml toda quinta ~10h17 roda scripts/bonde_semana.py: carrossel de 3 cartões (6 shows no máximo, SC primeiro) em img/posts/bonde/<sexta>/ e 3 posts em posts_avulsos.json (IG e FB sexta 12h, TikTok 12h30); o robô de publicação leva ao Buffer. O de 11/12 já foi gerado em 4/12 (4 shows em SC). Conferir na quinta 17/12 a primeira rodada automática.
+- (antigo) 11/12 e 18/12: Último Bonde de sexta (carrossel dos shows do fim de semana, a partir de src/_data/agenda.json). O de 11/12 foi rascunhado em 2/12 em img/posts/dezembro/bonde-1112 (3 cartões + legenda.txt, 4 shows, nenhum em SC); refazer na rodada de 7/12 com scripts/bonde_carrossel.py e agendar com o Evandro.
 - 17/12: "Raul, Exu e o rock de encruzilhada" volta a ser só para pagantes no Substack (o Evandro tem evento na agenda).
+- Apple Music: o Evandro tem conta, mas playlist exclusiva lá fica para depois (4/12: "se for só pra dispersar, não agora").
 - Playlist da fita de Natal (25/12) resolvida em 3/12: nova playlist 4DW5TApyWeBrAeQGTtc8Iu, criada pelo conector do Spotify na conta do Evandro e tornada pública por ele (playlist privada não abre no player do site: dá 404). As 11 faixas estão certas, mas fora da ordem da matéria (reordenar à mão no app, se ele quiser).
 - Semana de 7/12 (créditos renovados): matérias de janeiro, um chat por matéria.
 - Até 31/12: limpar a fila de janeiro do Metricool (ver PUBLICAÇÃO).
