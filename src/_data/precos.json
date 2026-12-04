@@ -257,7 +257,7 @@
   "https://meli.la/1JGJmRK": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 1.498",
+   "preco": "R$ 1.499",
    "visto": "4/12",
    "nome": "Monitor De Áudio R1280db Wood 42w Rms Edifier"
   },
@@ -285,7 +285,7 @@
   "https://meli.la/1KX4mE8": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 44,90",
+   "preco": "R$ 42",
    "visto": "4/12",
    "nome": "Cd Raul Seixas - Há 10 Mil Anos Atrás Raul Seixas"
   },
@@ -656,7 +656,7 @@
   "https://meli.la/1yFNmP6": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 78",
+   "preco": "R$ 78,99",
    "visto": "4/12",
    "nome": "Cd Duplp Queen On Air Novo Original Lacrado"
   },
@@ -1219,6 +1219,69 @@
    "preco": "R$ 34,90",
    "visto": "4/12",
    "nome": "Cd The Beatles - Revolver Original Lacrado"
+  },
+  "https://www.magazinevoce.com.br/magazineawhuuu/amplificador-de-guitarra-fender-frontman-20g-20w-6-garantia-de-2-anos/p/cf7g603927/im/ampg/": {
+   "loja": "Magalu",
+   "disponivel": true,
+   "preco": "R$ 1.437,08",
+   "visto": "4/12",
+   "nome": "Amplificador de Guitarra Fender Frontman 20G 20W - 6\" - Garantia de 2 Anos"
+  },
+  "https://www.magazinevoce.com.br/magazineawhuuu/caixa-de-som-42w-rms-bivolt-para-home-audio-r1280t-edifier-madeira/p/hf8864b3e3/ea/cxsm/": {
+   "loja": "Magalu",
+   "disponivel": true,
+   "preco": "R$ 1.149",
+   "visto": "4/12",
+   "nome": "Caixa de som 42W RMS, Bivolt, para Home Audio R1280T EDIFIER Madeira"
+  },
+  "https://www.magazinevoce.com.br/magazineawhuuu/guitarra-fender-squier-debut-stratocaster-sunburst/p/cfde0136a6/im/iigu/": {
+   "loja": "Magalu",
+   "disponivel": true,
+   "preco": "R$ 1.424,05",
+   "visto": "4/12",
+   "nome": "Guitarra Fender Squier Debut Stratocaster Sunburst"
+  },
+  "https://www.magazinevoce.com.br/magazineawhuuu/guitarra-stratocaster-affinity-series-3-color-sunburst-0378000500-squier-by-fender/p/ae7g0b4dk8/im/iigu/": {
+   "loja": "Magalu",
+   "disponivel": true,
+   "preco": "R$ 2.204,10",
+   "visto": "4/12",
+   "nome": "Guitarra Stratocaster Affinity Series 3-Color Sunburst 0378000500 - Squier By Fender"
+  },
+  "https://www.magazinevoce.com.br/magazineawhuuu/guitarra-yamaha-pacifica-012-preta/p/802202900/im/iigu/?seller_id=aserenata": {
+   "loja": "Magalu",
+   "disponivel": true,
+   "preco": "R$ 1.835,40",
+   "visto": "4/12",
+   "nome": "Guitarra Yamaha Pacifica 012 Preta"
+  },
+  "https://www.magazinevoce.com.br/magazineawhuuu/toca-discos-audio-technica-atlp70xbgc-acionamento-por-correia-automatico-preto-e-cinza-audio/p/egkg0ekhg8/ea/auvt/": {
+   "loja": "Magalu",
+   "disponivel": true,
+   "preco": "R$ 2.268",
+   "visto": "4/12",
+   "nome": "Toca Discos Audio Technica ATLP70XBGC Acionamento Por Correia Automatico Preto e Cinza"
+  },
+  "https://www.magazinevoce.com.br/magazineawhuuu/toca-discos-audiotechnica-atlp120xusb-direct-drive-usb-profissional-preto-audio-technica/p/bchc7809hd/ea/auvt/": {
+   "loja": "Magalu",
+   "disponivel": true,
+   "preco": "R$ 3.799,05",
+   "visto": "4/12",
+   "nome": "Toca Discos AudioTechnica ATLP120XUSB Direct Drive USB Profissional Preto"
+  },
+  "https://www.magazinevoce.com.br/magazineawhuuu/toca-discos-jbl-spinner-bluetooth-acionamento-por-correia-cor-preto-110v-220v/p/db82dkkd53/ea/auvt/": {
+   "loja": "Magalu",
+   "disponivel": true,
+   "preco": "R$ 3.399,99",
+   "visto": "4/12",
+   "nome": "Toca-discos Jbl Spinner Bluetooth Acionamento Por Correia Cor Preto 110v/220v"
+  },
+  "https://www.magazinevoce.com.br/magazineawhuuu/toca-discos-vinil-audio-technica-automatico-at-lp60x-bk/p/hdad87hck0/ea/auvt/": {
+   "loja": "Magalu",
+   "disponivel": true,
+   "preco": "R$ 1.376,55",
+   "visto": "4/12",
+   "nome": "Toca-Discos Vinil Audio-Technica Automático AT-LP60X-BK"
   }
  }
 }
