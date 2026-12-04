@@ -208,7 +208,7 @@
   "https://meli.la/1ECvNGr": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 3.549",
+   "preco": "R$ 3.599",
    "visto": "4/12",
    "nome": "Toca-discos Jbl Spinner Bluetooth Acionamento Por Correia Cor Preto"
   },
@@ -257,7 +257,7 @@
   "https://meli.la/1JGJmRK": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 1.499",
+   "preco": "R$ 1.498",
    "visto": "4/12",
    "nome": "Monitor De Áudio R1280db Wood 42w Rms Edifier"
   },
@@ -285,7 +285,7 @@
   "https://meli.la/1KX4mE8": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 42",
+   "preco": "R$ 44,90",
    "visto": "4/12",
    "nome": "Cd Raul Seixas - Há 10 Mil Anos Atrás Raul Seixas"
   },
@@ -1234,6 +1234,13 @@
    "visto": "4/12",
    "nome": "Caixa de som 42W RMS, Bivolt, para Home Audio R1280T EDIFIER Madeira"
   },
+  "https://www.magazinevoce.com.br/magazineawhuuu/caixa-de-som-monitor-de-audio-r1280db-bluetooth-bivolt-42w-rms-edifier-madeira/p/bba8f282jd/in/mnpc/": {
+   "loja": "Magalu",
+   "disponivel": false,
+   "preco": "",
+   "visto": "4/12",
+   "nome": ""
+  },
   "https://www.magazinevoce.com.br/magazineawhuuu/guitarra-fender-squier-debut-stratocaster-sunburst/p/cfde0136a6/im/iigu/": {
    "loja": "Magalu",
    "disponivel": true,
@@ -1247,6 +1254,13 @@
    "preco": "R$ 2.204,10",
    "visto": "4/12",
    "nome": "Guitarra Stratocaster Affinity Series 3-Color Sunburst 0378000500 - Squier By Fender"
+  },
+  "https://www.magazinevoce.com.br/magazineawhuuu/guitarra-tagima-strato-3s-escala-clara-escudo-awh-tg-530-owh/p/hd39kb0f72/im/iigu/": {
+   "loja": "Magalu",
+   "disponivel": false,
+   "preco": "",
+   "visto": "4/12",
+   "nome": ""
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/guitarra-yamaha-pacifica-012-preta/p/802202900/im/iigu/?seller_id=aserenata": {
    "loja": "Magalu",
