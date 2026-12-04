@@ -10,7 +10,7 @@ Nenhuma venda registrada até 4/12 em nenhuma das quatro.
 | Mercado Livre | afiliado `evandroteixeira81` | meli.la, pelo botão Compartilhar do app ou do navegador do app | lido sozinho, segunda e quinta | robô (`precos.yml`) |
 | Amazon | Associados, tag `awhuuu-20` | `amazon.com.br/dp/<ASIN>?tag=awhuuu-20` | **sem preço** ("ver preço") | ninguém precisa: o preço fica na Amazon |
 | Shopee | afiliado, ID 18311181383 (e-mail pessoal); vitrine collshp.com/awhuuu | s.shopee.com.br, pelo "Obter link" no painel | preço manual, some depois de 10 dias | Evandro/chat até sair a Open API (pedida em 4/12) |
-| Magalu | Influencer, loja `magazineawhuuu` (magazinevoce.com.br); Seller à parte | qualquer produto aberto dentro da loja | preço manual, some depois de 10 dias | Evandro/chat (o Magalu põe captcha para robô) |
+| Magalu | Influencer, loja `magazineawhuuu` (magazinevoce.com.br); Seller à parte | qualquer produto aberto dentro da loja | lido sozinho, segunda e quinta (do GitHub abre; daqui do chat dá captcha) | robô (`precos.yml`) |
 | Uma Penca | loja própria (camiseta, caneca, ecobag) | link da loja | preço fixo, digitado em `loja.json` | Evandro quando mudar |
 
 Senhas: o Evandro trocou a senha da Shopee em 4/12. Se uma sessão pedir login de novo, avisar o Evandro; nunca digitar senha.
@@ -22,7 +22,7 @@ Senhas: o Evandro trocou a senha da Shopee em 4/12. Se uma sessão pedir login d
 3. O site (regras em `lib/precos.js`) usa esse arquivo em toda página de produto, vitrine de banda, kit, achado e `/ir/`:
    - **esgotado ou fora do ar:** a oferta some; o produto cai para a próxima loja; o achado e o `/ir/<id>/` passam a levar a `/p/<id>/`; sem nenhuma loja, a página diz "esgotado nas lojas que o lobo acompanha";
    - **preço lido:** é o que aparece, com a data da leitura;
-   - **preço manual** (Shopee, Magalu): aparece por 10 dias a partir da data registrada; depois, "ver preço";
+   - **preço manual** (Shopee): aparece por 10 dias a partir da data registrada; depois, "ver preço";
    - **Amazon:** nunca mostra número.
 4. O relatório sai em Actions > Preços e estoque. Se houver **REPOSIÇÃO URGENTE** (achado das próximas duas semanas com a loja esgotada, ou produto sem nenhuma loja), a execução fica vermelha e o GitHub manda e-mail.
 5. **Reposição:** abrir o relatório, achar outro anúncio (de preferência página de catálogo `/p/MLB...`, com vários vendedores), trocar o `url` no JSON. Os endereços `/p/<id>/` e `/ir/<id>/` dos posts continuam valendo. Dá para fazer sem Claude, pelo editor do GitHub.
@@ -60,7 +60,7 @@ Até lá, os vídeos de achado que já mostram preço da Amazon (semanas 3 e 4 d
 
 ### Magalu
 - Influencer: link = produto aberto dentro da loja `magazineawhuuu`; busca em /magazineawhuuu/busca/<termo>/. Comissão de eletrônicos baixa (~2%).
-- O site do Magalu põe captcha para robô: não se contorna. Preço é manual.
+- Lido pelo robô do GitHub (em 4/12: 9 de 11 com preço, 2 saíram da loja). Do chat o Magalu responde com captcha: não se contorna.
 - Seller (Marketplace): conta de vendedor, só vale com fornecedor ou dropshipping. No radar.
 
 ## Rotina de organização (sem pressa, até as vendas começarem)

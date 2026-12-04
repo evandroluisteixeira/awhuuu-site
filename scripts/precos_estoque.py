@@ -26,6 +26,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -180,6 +181,11 @@ def main():
         loja = "Mercado Livre" if "meli.la" in u else "Magalu"
         try:
             r = ler_ml(u) if loja == "Mercado Livre" else ler_magalu(u)
+        except urllib.error.HTTPError as e:
+            if e.code not in (404, 410):  # outro erro: fica a leitura anterior
+                falhas.append((u, loja, f"HTTP {e.code}"))
+                continue
+            r = {"disponivel": False, "nome": ""}  # página do produto não existe mais
         except Exception as e:  # erro de rede não muda nada: fica a leitura anterior
             falhas.append((u, loja, f"{e.__class__.__name__}: {str(e)[:80]}"))
             continue
