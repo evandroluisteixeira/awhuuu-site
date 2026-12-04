@@ -1,5 +1,6 @@
 ---
 title: "Legião no Mané Garrincha: a noite em que Brasília perdeu sua banda"
+carrossel: dezembro/legiao
 editoria: hora-do-lobo
 numero: 4
 assina: evandro

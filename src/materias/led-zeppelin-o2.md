@@ -1,5 +1,6 @@
 ---
 title: "Led Zeppelin na O2: a noite que Robert Plant não deixou virar turnê"
+carrossel: semana2/zeppelin
 editoria: hora-do-lobo
 numero: 2
 assina: evandro

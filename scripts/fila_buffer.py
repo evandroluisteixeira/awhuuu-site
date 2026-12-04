@@ -1,0 +1,217 @@
+#!/usr/bin/env python3
+"""Publicação automática nas redes, sem créditos do Claude e sem ninguém postar à mão.
+
+Roda no GitHub Actions toda hora (.github/workflows/publicar.yml):
+  1. Monta a FILA a partir do próprio site:
+     - matérias com o campo `carrossel` (pasta em img/posts/): carrossel no Instagram e no Facebook na hora
+       da matéria, e a versão vertical (pasta tiktok/) no TikTok meia hora depois;
+     - achados do lobo (src/_data/achadosDoLobo.json): Reel no Instagram e no Facebook ao meio-dia;
+     - posts avulsos (src/_data/posts_avulsos.json): guias, produtos, vídeos nativos, avisos.
+     Grava a fila em src/_data/fila.json (a página /bastidor/postar/ mostra a fila e o que já foi).
+  2. Mantém o Buffer cheio: conta quantos posts estão agendados lá (o plano grátis aceita 10) e agenda os
+     próximos da fila até completar 10. O Buffer publica na hora certa. Cada item agendado fica registrado em
+     src/_data/fila_estado.json, para nunca ir duas vezes.
+Item cuja hora já passou sem ter entrado no Buffer não é publicado atrasado: fica marcado como "perdido" no estado.
+
+Precisa do segredo BUFFER_API_KEY (Buffer > Settings > API > Personal key), que o Evandro grava em
+GitHub > Settings > Secrets and variables > Actions. Sem a chave, só monta a fila (útil para conferir).
+
+Uso local: python3 scripts/fila_buffer.py [--so-fila] [--simular]
+"""
+import datetime as dt
+import glob
+import json
+import os
+import re
+import sys
+import urllib.request
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DADOS = os.path.join(RAIZ, "src", "_data")
+RAW = "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/"
+SITE = "https://awhuuu.com.br"
+API = "https://api.buffer.com"
+ORG = "6b06eba7e9318a348b74c223"
+CANAIS = {"instagram": "6b06ecd68541f09ecb9d8ebf", "facebook": "6b12df298541f09ecb44c72b", "tiktok": "6b06edc68541f09ecb9d9c42"}
+LIMITE_BUFFER = 10          # posts agendados ao mesmo tempo no plano grátis
+FOLGA_MIN = 10              # só agenda o que sai daqui a pelo menos 10 minutos
+BRT = dt.timezone(dt.timedelta(hours=-3))
+EDITORIAS = {"rota-666": "Rota 666", "hora-do-lobo": "Hora do Lobo", "mondo-bizarro": "Mondo Bizarro",
+             "as-imortais": "As Imortais", "remendo": "Remendo", "fita-gasta": "Fita Gasta", "pedrada-do-dia": "Pedrada do Dia",
+             "garagem": "Garagem", "trapos-e-bugigangas": "Trapos e Bugigangas"}
+TAGS_ED = {"rota-666": "#historiadorock #casasdeshow", "hora-do-lobo": "#showhistorico #aovivo",
+           "mondo-bizarro": "#lendasdorock #historiasdorock", "as-imortais": "#mulheresnorock",
+           "remendo": "#cover #versoes", "fita-gasta": "#playlist #discos"}
+
+
+def agora():
+    return dt.datetime.now(BRT)
+
+
+def quando(s):
+    """'2026-12-09T23:58' ou '2026-12-09T23:58:00-03:00' -> datetime com fuso de Brasília."""
+    s = str(s)[:16]
+    return dt.datetime.fromisoformat(s).replace(tzinfo=BRT)
+
+
+def frente(texto):
+    """Campos simples do topo de uma matéria (title, date, resumo, editoria, carrossel...)."""
+    m = re.match(r"---\n(.*?)\n---", texto, re.S)
+    campos = {}
+    for linha in (m.group(1) if m else "").splitlines():
+        mm = re.match(r"^([a-z_]+):\s*(.*)$", linha)
+        if mm and mm.group(2):
+            v = mm.group(2).strip()
+            if len(v) >= 2 and v[0] == v[-1] == '"':
+                v = v[1:-1].replace('\\"', '"')
+            campos[mm.group(1)] = v
+    return campos
+
+
+def imagens(pasta):
+    base = os.path.join(RAIZ, "img", "posts", pasta)
+    return [RAW + f"img/posts/{pasta}/{n}" for n in sorted(os.listdir(base)) if n.lower().endswith((".jpg", ".jpeg", ".png"))] if os.path.isdir(base) else []
+
+
+def montar_fila():
+    fila = []
+
+    # 1. matérias com carrossel
+    for f in glob.glob(os.path.join(RAIZ, "src", "materias", "*.md")):
+        c = frente(open(f, encoding="utf-8").read())
+        if not c.get("carrossel") or not c.get("date") or c.get("rascunho") == "true":
+            continue
+        slug = os.path.splitext(os.path.basename(f))[0]
+        ed = c.get("editoria", "")
+        url = f"{SITE}/{ed}/{slug}/" if ed else SITE
+        nome_ed = EDITORIAS.get(ed, "")
+        tags = f"#rock {TAGS_ED.get(ed, '#historiadorock')} #awhuuu"
+        resumo = c.get("legenda") or c.get("resumo") or c.get("title", "")
+        q = quando(c["date"])
+        fotos, fotos_tt = imagens(c["carrossel"]), imagens(c["carrossel"] + "/tiktok")
+        cab = f"{nome_ed}. " if nome_ed else ""
+        if fotos:
+            fila.append({"id": f"materia:{slug}:instagram", "quando": q.isoformat(), "rede": "instagram", "tipo": "post",
+                         "texto": f"{resumo}\n\n{cab}A história completa no link da bio. Arrasta →\n💬 Comenta LOBO e o link chega no seu direct.\n\n{tags}",
+                         "midias": fotos[:10]})
+            fila.append({"id": f"materia:{slug}:facebook", "quando": q.isoformat(), "rede": "facebook", "tipo": "post",
+                         "texto": f"{resumo}\n\n{cab}A história completa: {url}\n\n{tags}", "midias": fotos[:10]})
+        if fotos_tt:
+            fila.append({"id": f"materia:{slug}:tiktok", "quando": (q + dt.timedelta(minutes=30)).isoformat(), "rede": "tiktok", "tipo": "post",
+                         "texto": f"{c.get('title', '')} 🐺 História completa no link da bio. {tags}", "titulo": c.get("title", "")[:90],
+                         "midias": fotos_tt[:35]})
+
+    # 2. achados do lobo
+    for a in json.load(open(os.path.join(DADOS, "achadosDoLobo.json"), encoding="utf-8"))["achados"]:
+        proprio = "umapenca" in a.get("url", "") or "penca" in a.get("loja", "").lower()
+        aviso = "" if proprio else "\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais."
+        tag = "#" + re.sub(r"[^a-z0-9]", "", (a.get("banda") or a["id"]).lower())
+        video = RAW + f"img/posts/achados/{a['id']}.mp4"
+        pid = a.get("produto") or a["id"]
+        base = f"Achado do lobo: {a['nome']}.\n\n{a.get('detalhe', '')}\n\n"
+        fila.append({"id": f"achado:{a['id']}:instagram", "quando": quando(a["data"]).isoformat(), "rede": "instagram", "tipo": "reel",
+                     "texto": base + f"💬 Comenta {a.get('palavra') or 'LOBO'} e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links{aviso}\n\n{tag} #achadinhos #rock #awhuuu",
+                     "midias": [video]})
+        fila.append({"id": f"achado:{a['id']}:facebook", "quando": quando(a["data"]).isoformat(), "rede": "facebook", "tipo": "reel",
+                     "texto": base + f"🛒 Link direto: {SITE}/p/{pid}/{aviso}\n\n{tag} #achadinhos #rock #awhuuu",
+                     "midias": [video], "titulo": f"Achado do lobo: {a['nome']}"[:90]})
+
+    # 3. avulsos
+    av = os.path.join(DADOS, "posts_avulsos.json")
+    if os.path.exists(av):
+        for p in json.load(open(av, encoding="utf-8"))["posts"]:
+            midias = p.get("midias") or imagens(p.get("pasta", ""))
+            fila.append({**p, "quando": quando(p["quando"]).isoformat(), "midias": midias})
+
+    fila.sort(key=lambda x: (x["quando"], x["rede"]))
+    return fila
+
+
+def gql(chave, consulta, variaveis=None):
+    req = urllib.request.Request(API, data=json.dumps({"query": consulta, "variables": variaveis or {}}).encode(),
+                                 headers={"Authorization": f"Bearer {chave}", "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        resp = json.load(r)
+    if resp.get("errors"):
+        raise RuntimeError(json.dumps(resp["errors"], ensure_ascii=False)[:500])
+    return resp["data"]
+
+
+def agendados(chave):
+    d = gql(chave, """query($org: OrganizationId!) { posts(input: {organizationId: $org, filter: {status: [scheduled, sending]}}, first: 50) { edges { node { id dueAt } } } }""", {"org": ORG})
+    return [e["node"] for e in d["posts"]["edges"]]
+
+
+def criar(chave, item):
+    meta = {}
+    if item["rede"] == "instagram":
+        meta = {"instagram": {"type": item.get("tipo", "post"), "shouldShareToFeed": True, **({"isAiGenerated": True} if item.get("ia") else {})}}
+    elif item["rede"] == "facebook":
+        meta = {"facebook": {"type": item.get("tipo", "post")}}
+    elif item["rede"] == "tiktok":
+        meta = {"tiktok": {k: v for k, v in (("title", item.get("titulo")), ("isAiGenerated", True if item.get("ia") else None)) if v}}
+    assets = []
+    for u in item["midias"]:
+        if u.lower().endswith(".mp4"):
+            v = {"url": u}
+            if item.get("titulo") and item["rede"] != "tiktok":
+                v["metadata"] = {"title": item["titulo"]}
+            assets.append({"video": v})
+        else:
+            assets.append({"image": {"url": u, "metadata": {"altText": ""}}})
+    entrada = {"channelId": CANAIS[item["rede"]], "text": item["texto"], "schedulingType": "automatic", "mode": "customScheduled",
+               "dueAt": dt.datetime.fromisoformat(item["quando"]).astimezone(dt.timezone.utc).isoformat().replace("+00:00", "Z"),
+               "assets": assets, "metadata": meta}
+    d = gql(chave, """mutation($input: CreatePostInput!) { createPost(input: $input) { ... on PostActionSuccess { post { id dueAt } } ... on MutationError { message } } }""", {"input": entrada})
+    r = d["createPost"]
+    if "post" not in r:
+        raise RuntimeError(r.get("message", "erro desconhecido"))
+    return r["post"]["id"]
+
+
+def resumo(linha):
+    print(linha)
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8").write(linha + "\n")
+
+
+def main():
+    args = sys.argv[1:]
+    fila = montar_fila()
+    json.dump({"_leia": "Gerado por scripts/fila_buffer.py a cada hora. Não editar: mude a matéria, o achado ou src/_data/posts_avulsos.json.",
+               "posts": fila}, open(os.path.join(DADOS, "fila.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    caminho_estado = os.path.join(DADOS, "fila_estado.json")
+    estado = json.load(open(caminho_estado, encoding="utf-8")) if os.path.exists(caminho_estado) else {"itens": {}}
+    feitos = estado.setdefault("itens", {})
+    t0 = agora()
+    pendentes = [i for i in fila if i["id"] not in feitos]
+    for i in pendentes:  # hora passou sem entrar no Buffer: não publica atrasado
+        if dt.datetime.fromisoformat(i["quando"]) < t0 + dt.timedelta(minutes=FOLGA_MIN):
+            feitos[i["id"]] = {"situacao": "perdido", "em": t0.isoformat(timespec="minutes")}
+    pendentes = [i for i in pendentes if i["id"] not in feitos]
+    resumo(f"## Fila de publicação ({t0:%d/%m %H:%M})\nNa fila: {len(fila)}. A agendar: {len(pendentes)}.")
+    chave = os.environ.get("BUFFER_API_KEY", "")
+    if "--so-fila" in args or not chave:
+        if not chave:
+            resumo("Sem BUFFER_API_KEY: só montei a fila. Grave a chave nos Secrets do GitHub para publicar sozinho.")
+    else:
+        ocupados = len(agendados(chave))
+        vagas = max(0, LIMITE_BUFFER - ocupados)
+        resumo(f"Buffer: {ocupados} agendados, {vagas} vagas.")
+        for i in pendentes[:vagas]:
+            if "--simular" in args:
+                resumo(f"- (simulação) {i['quando'][:16]} {i['rede']} {i['id']}")
+                continue
+            try:
+                bid = criar(chave, i)
+                feitos[i["id"]] = {"situacao": "no_buffer", "buffer": bid, "em": t0.isoformat(timespec="minutes")}
+                resumo(f"- agendado: {i['quando'][:16]} {i['rede']} {i['id']}")
+            except Exception as e:
+                resumo(f"- ERRO em {i['id']}: {str(e)[:200]}")
+                break
+    json.dump(estado, open(caminho_estado, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

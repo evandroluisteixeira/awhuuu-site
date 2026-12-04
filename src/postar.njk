@@ -8,7 +8,7 @@ eleventyExcludeFromCollections: true
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Postar à mão · Awhuuu!</title>
+<title>Publicação automática · Awhuuu!</title>
 <style>
 body{margin:0;background:#0a0a0a;color:#f4d49a;font:15px/1.45 system-ui,sans-serif}
 main{max-width:720px;margin:0 auto;padding:16px}
@@ -33,39 +33,33 @@ label{font-size:13px;color:#b9b2a2}
 </head>
 <body>
 <main>
-<h1>Postar à mão 🐺</h1>
-<p class="ajuda">O Metricool gratuito só publica 20 posts por mês. O Buffer gratuito leva até 10 posts na fila (Instagram, Facebook e TikTok); o que aparece apagado já está lá. O resto sai daqui: baixe os arquivos (toque e segure para salvar no celular), copie a legenda e agende no Instagram (ou no Meta Business Suite) com <strong>"Compartilhar no Facebook"</strong> ligado; o TikTok, no app ou no TikTok Studio. Marque "feito" para apagar da lista (fica salvo neste aparelho). Os achados podem ser agendados de uma vez para a semana.</p>
+<h1>Publicação automática 🐺</h1>
+<p class="ajuda">Tudo aqui sai sozinho. O robô do GitHub monta a fila a partir das matérias, dos achados e dos posts avulsos, e toda hora completa o Buffer até 10 posts agendados; o Buffer publica na hora certa no Instagram, no Facebook e no TikTok. <strong>Ninguém precisa postar à mão.</strong> Esta página é só para acompanhar: ✅ = já está no Buffer; ⏳ = na fila, entra no Buffer quando abrir vaga; ⚠️ = a hora passou antes de entrar (não sai atrasado).</p>
 {% set dias = [] %}
-{% for p in postar | postagens(achadosDoLobo) %}
+{% for p in fila | postagens(fila_estado) %}
   {% set dia = p.quando.slice(0,10) %}
   {% if dia != ultimoDia %}<h2 data-dia="{{ dia }}">{{ dia.slice(8,10) }}/{{ dia.slice(5,7) }}</h2>{% set ultimoDia = dia %}{% endif %}
   {% set id = "p" + loop.index %}
-  <section class="post{% if p.buffer %} buffer{% endif %}" id="{{ id }}" data-quando="{{ p.quando }}">
+  <section class="post{% if p.situacao == 'no_buffer' %} buffer{% endif %}" id="{{ id }}" data-quando="{{ p.quando }}">
     <div class="cab"><span class="hora">{{ p.quando.slice(11,16) }}</span><span class="rede">{{ p.redes }}</span><span class="tipo">{{ p.tipo }}</span></div>
-    {% if p.buffer %}<p class="obs">✅ Já está no Buffer (sai sozinho). Não precisa postar.</p>{% endif %}{% if p.obs and not p.buffer %}<p class="obs">{{ p.obs }}</p>{% endif %}
+    <p class="obs">{% if p.situacao == "no_buffer" %}✅ No Buffer, sai sozinho{% elif p.situacao == "perdido" %}⚠️ A hora passou antes de entrar no Buffer{% else %}⏳ Na fila{% endif %}</p>
     <div class="midias">{% for u in p.midias %}{% if ".mp4" in u %}<a href="{{ u }}" target="_blank" rel="noopener">vídeo {{ loop.index }}</a>{% else %}<a href="{{ u }}" target="_blank" rel="noopener" style="background-image:url('{{ u }}')" aria-label="imagem {{ loop.index }}"></a>{% endif %}{% endfor %}</div>
     <textarea readonly>{{ p.legenda }}</textarea>
     <button data-copia="leg">Copiar legenda</button>
     {% if p.comentario %}<textarea readonly class="com" style="min-height:40px">{{ p.comentario }}</textarea><button data-copia="com" class="sec">Copiar 1º comentário</button>{% endif %}
-    <label><input type="checkbox" class="feito"> feito</label>
+    
   </section>
 {% endfor %}
 </main>
 <script>
 (function(){
-  var chave="awhuuu-postar-feitos", feitos={};
-  try{feitos=JSON.parse(localStorage.getItem(chave)||"{}")}catch(e){}
-  var agora=new Date(), hoje=agora.toISOString().slice(0,10);
+  var agora=new Date();
   document.querySelectorAll(".post").forEach(function(s){
-    var q=s.dataset.quando, t=new Date(q+":00-03:00");
-    if(q.slice(0,10)<hoje && !(feitos[q+s.querySelector('textarea').value.slice(0,30)])){ if(t<agora-36e5*36){s.remove();return;} }
-    if(t<agora) s.classList.add("atrasado");
-    var k=q+s.querySelector('textarea').value.slice(0,30), cb=s.querySelector(".feito");
-    if(feitos[k]){cb.checked=true;s.classList.add("feito");}
-    cb.addEventListener("change",function(){feitos[k]=cb.checked; if(!cb.checked)delete feitos[k]; s.classList.toggle("feito",cb.checked); try{localStorage.setItem(chave,JSON.stringify(feitos))}catch(e){}});
+    var t=new Date(s.dataset.quando+":00-03:00");
+    if(t<agora-36e5*24){s.remove();return;}
     s.querySelectorAll("button[data-copia]").forEach(function(b){b.addEventListener("click",function(){
       var ta=b.dataset.copia=="com"?s.querySelector("textarea.com"):s.querySelector("textarea");
-      (navigator.clipboard?navigator.clipboard.writeText(ta.value):Promise.reject()).then(function(){b.textContent="Copiado ✓";setTimeout(function(){b.textContent=b.dataset.copia=="com"?"Copiar 1º comentário":"Copiar legenda"},1500)},function(){ta.select();document.execCommand("copy")});
+      (navigator.clipboard?navigator.clipboard.writeText(ta.value):Promise.reject()).then(function(){b.textContent="Copiado ✓"},function(){ta.select();document.execCommand("copy")});
     })});
   });
   document.querySelectorAll("h2[data-dia]").forEach(function(h){var n=h.nextElementSibling; if(!n||n.tagName!="SECTION")h.remove();});

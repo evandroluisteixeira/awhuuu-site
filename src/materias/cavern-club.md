@@ -1,5 +1,6 @@
 ---
 title: "Cavern Club: o porão que foi enterrado e reconstruído tijolo por tijolo"
+carrossel: dezembro/cavern
 editoria: rota-666
 numero: 3
 date: 2026-12-14T20:00:00-03:00

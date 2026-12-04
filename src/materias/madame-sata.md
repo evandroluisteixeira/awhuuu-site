@@ -1,5 +1,6 @@
 ---
 title: "Madame Satã: o porão do Bixiga onde São Paulo virou dark"
+carrossel: dezembro/madame
 editoria: rota-666
 numero: 4
 date: 2026-12-28T20:00:00-03:00

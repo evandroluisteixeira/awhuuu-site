@@ -1,0 +1,39 @@
+# Publicação automática: toda hora monta a fila (matérias, achados, posts avulsos) e completa o Buffer
+# até 10 posts agendados. O Buffer publica na hora certa no Instagram, no Facebook e no TikTok.
+# Sem créditos do Claude e sem ninguém postar à mão. Precisa do segredo BUFFER_API_KEY.
+name: Publicar nas redes
+
+on:
+  schedule:
+    - cron: "41 * * * *"   # toda hora, no minuto 41
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dados-do-site
+  cancel-in-progress: false
+
+jobs:
+  fila:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Montar a fila e completar o Buffer
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python scripts/fila_buffer.py
+      - name: Gravar o estado
+        run: |
+          git add src/_data/fila.json src/_data/fila_estado.json
+          if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
+          git config user.name "publicar-awhuuu[bot]"
+          git config user.email "publicar@awhuuu.com.br"
+          git commit -m "Fila de publicação: estado de $(date -u +%d/%m\ %H:%M) UTC"
+          git pull --rebase -q origin main
+          git push

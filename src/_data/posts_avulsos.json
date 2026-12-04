@@ -1,0 +1,524 @@
+{
+ "_leia": "Posts que não saem de matéria nem de achado (guias, produtos, vídeos do lobo, avisos). Um item por rede: id, quando (hora de Brasília), rede (instagram, facebook, tiktok), tipo (post, reel), texto, midias (endereços) ou pasta (img/posts/<pasta>), titulo (TikTok e vídeo do Facebook), ia (true se feito com IA). O robô (scripts/fila_buffer.py) agenda sozinho no Buffer.",
+ "posts": [
+  {
+   "quando": "2026-12-05T18:00",
+   "midias": [
+    "https://static.metricool.com/planner/202611/8390628-file-11767462996568993870.mp4"
+   ],
+   "id": "avulso:20261205T1800:facebook",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "Primeira guitarra? Antes de comprar, assiste isso. 🎸\n\nQuatro guitarras honestas, dois amplis, a armadilha da tomada e a escolha do lobo. Preço de loja brasileira.\n\nQual foi a sua primeira guitarra? 👇\n#guitarra #primeiraguitarra #guitarrista #squier #yamahapacifica #awhuuu"
+  },
+  {
+   "quando": "2026-12-05T18:00",
+   "midias": [
+    "https://static.metricool.com/planner/202611/8390628-file-11767462996568993870.mp4"
+   ],
+   "id": "avulso:20261205T1800:instagram",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "Primeira guitarra? Antes de comprar, assiste isso. 🎸\n\nQuatro guitarras honestas, dois amplis, a armadilha da tomada e a escolha do lobo. Preço de loja brasileira. 💬 Comenta LOBO e o link do guia chega no seu direct (no Instagram). Ou pelo link na bio.\n\nQual foi a sua primeira guitarra? 👇\n#guitarra #primeiraguitarra #guitarrista #squier #yamahapacifica #awhuuu"
+  },
+  {
+   "quando": "2026-12-05T18:30",
+   "midias": [
+    "https://static.metricool.com/planner/202611/8390628-file-14615498003716437098.mp4"
+   ],
+   "id": "avulso:20261205T1830:tiktok",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Primeira guitarra? Assiste antes de comprar 🎸 Quatro guitarras honestas, dois amplis e a escolha do lobo. Guia completo no link da bio. Qual foi a sua primeira? #guitarra #primeiraguitarra #guitarrista #awhuuu"
+  },
+  {
+   "quando": "2026-12-05T20:00",
+   "midias": [
+    "https://static.metricool.com/planner/202611/8390628-file-17280387134430307370.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-8974968816469975024.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-995394507502126468.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-14927035817449639098.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-10726105324832833805.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-14485513144674295674.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-9077223064461627755.jpeg"
+   ],
+   "id": "avulso:20261205T2000:facebook",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "🧷 Estreia de TRAPOS E BUGIGANGAS, a editoria do visual.\n\nO visual rock nunca foi sobre etiqueta. Foi sobre o que dava para arrumar: jaqueta de brechó, alfinete na calça, tacha pregada à mão no cinto.\n\nO kit do lobo, peça por peça: coturno, jaqueta de motoqueiro, calça rasgada ou saia xadrez, e a bugiganga que muda qualquer camiseta preta. Com o preço da semana e a história de cada peça.\n\nDinheiro curto? Cinto de pirâmides e corrente: menos de R$ 100 e o visual já está de pé.\n\n\n\nQual peça nunca sai do seu guarda-roupa? 👇\n\nTodos os links: https://awhuuu.com.br/trapos-e-bugigangas/kit-do-lobo/\n\n#visualrock #punk #coturno #jaquetadecouro #rockstyle #awhuuu"
+  },
+  {
+   "quando": "2026-12-05T20:00",
+   "midias": [
+    "https://static.metricool.com/planner/202611/8390628-file-17280387134430307370.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-8974968816469975024.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-995394507502126468.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-14927035817449639098.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-10726105324832833805.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-14485513144674295674.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-9077223064461627755.jpeg"
+   ],
+   "id": "avulso:20261205T2000:instagram",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "🧷 Estreia de TRAPOS E BUGIGANGAS, a editoria do visual.\n\nO visual rock nunca foi sobre etiqueta. Foi sobre o que dava para arrumar: jaqueta de brechó, alfinete na calça, tacha pregada à mão no cinto.\n\nO kit do lobo, peça por peça: coturno, jaqueta de motoqueiro, calça rasgada ou saia xadrez, e a bugiganga que muda qualquer camiseta preta. Com o preço da semana e a história de cada peça. Arrasta →\n\nDinheiro curto? Cinto de pirâmides e corrente: menos de R$ 100 e o visual já está de pé.\n\n💬 Comenta LOBO e o link do kit chega no seu direct. Ou pelo link na bio.\n\nQual peça nunca sai do seu guarda-roupa? 👇\n\n#visualrock #punk #coturno #jaquetadecouro #rockstyle #awhuuu"
+  },
+  {
+   "quando": "2026-12-05T20:30",
+   "midias": [
+    "https://static.metricool.com/planner/202611/8390628-file-6386488638706644142.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-3716003980624625121.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-13333304641914226978.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-8437710337579797351.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-3421860822340277543.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-16304039441564408490.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-12592914958304445670.jpeg"
+   ],
+   "id": "avulso:20261205T2030:tiktok",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "O kit do lobo 🧷 Da bota à corrente, peça por peça, com o preço da semana. Começa pelo cinto de pirâmides e pela corrente: menos de R$ 100. Links no link da bio. Qual peça nunca sai do seu guarda-roupa? #visualrock #punk #coturno #rockstyle #awhuuu"
+  },
+  {
+   "quando": "2026-12-05T21:30",
+   "midias": [
+    "https://static.metricool.com/planner/202612/8390628-file-9102559326866532713.mp4"
+   ],
+   "id": "avulso:20261205T2130:instagram",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "Rádio do Lobo no ar. Chuva, lua cheia e um disco girando. Qual disco tá tocando aí hoje? 🐺🌕 #rock #vinil #lofi #lobisomem #awhuuu",
+   "ia": true
+  },
+  {
+   "quando": "2026-12-05T21:30",
+   "midias": [
+    "https://static.metricool.com/planner/202612/8390628-file-9102559326866532713.mp4"
+   ],
+   "id": "avulso:20261205T2130:tiktok",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Rádio do Lobo no ar. Chuva, lua cheia e um disco girando. Qual disco tá tocando aí hoje? 🐺🌕 #rock #vinil #lofi #lobisomem #awhuuu",
+   "ia": true
+  },
+  {
+   "quando": "2026-12-06T12:00",
+   "midias": [
+    "https://static.metricool.com/planner/202611/8390628-file-14947411659970865075.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-12683243486741931161.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-5525231316765982939.jpeg"
+   ],
+   "id": "avulso:20261206T1200:facebook",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Duas vezes por mês, uma carta do lobo no seu e-mail: um texto longo sobre rock, contado sem pressa, com as fontes no fim.\n\nUma delas é aberta e chega de graça. A outra é de quem assina, e quem assina mantém o lobo uivando. Na Primeira Fila, o sócio fundador ganha a camiseta do lobo.\n\nSem spam, só uivo: awhuuu.substack.com 🐺\n#rock #newsletter #rocknroll #musica #awhuuu"
+  },
+  {
+   "quando": "2026-12-06T12:00",
+   "midias": [
+    "https://static.metricool.com/planner/202611/8390628-file-14947411659970865075.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-12683243486741931161.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-5525231316765982939.jpeg"
+   ],
+   "id": "avulso:20261206T1200:instagram",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Duas vezes por mês, uma carta do lobo no seu e-mail: um texto longo sobre rock, contado sem pressa, com as fontes no fim.\n\nUma delas é aberta e chega de graça. A outra é de quem assina, e quem assina mantém o lobo uivando. Na Primeira Fila, o sócio fundador ganha a camiseta do lobo.\n\nSem spam, só uivo: awhuuu.substack.com 🐺\n#rock #newsletter #rocknroll #musica #awhuuu"
+  },
+  {
+   "quando": "2026-12-06T19:00",
+   "midias": [
+    "https://static.metricool.com/planner/202612/8390628-file-390768564092761239.mp4"
+   ],
+   "id": "avulso:20261206T1900:instagram",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "Antes do refrão: gente civilizada. Depois do refrão: matilha. Marca o amigo que vira bicho no show 🐺🤘 #moshpit #rock #punk #show #awhuuu",
+   "ia": true
+  },
+  {
+   "quando": "2026-12-06T19:00",
+   "midias": [
+    "https://static.metricool.com/planner/202612/8390628-file-390768564092761239.mp4"
+   ],
+   "id": "avulso:20261206T1900:tiktok",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Antes do refrão: gente civilizada. Depois do refrão: matilha. Marca o amigo que vira bicho no show 🐺🤘 #moshpit #rock #punk #show #awhuuu",
+   "ia": true
+  },
+  {
+   "quando": "2026-12-06T20:00",
+   "midias": [
+    "https://static.metricool.com/planner/202611/8390628-file-15454349249981479653.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-6678370834095813563.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-11571813117693074091.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-15335035370299438858.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-5161211032528711910.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-1929978968320972036.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-2435271086091335187.jpeg"
+   ],
+   "id": "avulso:20261206T2000:facebook",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Presente de roqueiro tem duas armadilhas: a camiseta da banda que a pessoa odeia e o aparelho que vira enfeite em fevereiro.\n\nO guia de Natal do lobo separa por bolso: bugiganga de menos de cem reais, disco embaixo da árvore, livro, toca-discos, primeira guitarra e o presente que chega por e-mail na véspera.\n\nPreço muda rápido em dezembro: confira na loja.\nQual foi o melhor presente de rock que você já ganhou? 🐺\n#rock #presentedenatal #vinil #guitarra #rocknroll #awhuuu"
+  },
+  {
+   "quando": "2026-12-06T20:00",
+   "midias": [
+    "https://static.metricool.com/planner/202611/8390628-file-15454349249981479653.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-6678370834095813563.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-11571813117693074091.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-15335035370299438858.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-5161211032528711910.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-1929978968320972036.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-2435271086091335187.jpeg"
+   ],
+   "id": "avulso:20261206T2000:instagram",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Presente de roqueiro tem duas armadilhas: a camiseta da banda que a pessoa odeia e o aparelho que vira enfeite em fevereiro.\n\nO guia de Natal do lobo separa por bolso: bugiganga de menos de cem reais, disco embaixo da árvore, livro, toca-discos, primeira guitarra e o presente que chega por e-mail na véspera. Arrasta →\n\nPreço muda rápido em dezembro: confira na loja. 💬 Comenta LOBO e o link do guia chega no seu direct. Ou pelo link na bio.\nQual foi o melhor presente de rock que você já ganhou? 🐺\n#rock #presentedenatal #vinil #guitarra #rocknroll #awhuuu"
+  },
+  {
+   "quando": "2026-12-06T20:30",
+   "midias": [
+    "https://static.metricool.com/planner/202611/8390628-file-3802501935428943045.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-9602335612439597427.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-7038982441416464569.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-11098011433557430826.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-14773868293360676962.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-8835587875066029585.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-5217693460658805155.jpeg"
+   ],
+   "id": "avulso:20261206T2030:tiktok",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Presente de lobo 🐺 Do acessório de R$ 22 à primeira guitarra, separado por bolso. Guia completo no link da bio. Qual foi o melhor presente de rock que você já ganhou?\ncapa: ilustração feita com IA\n#rock #presentedenatal #vinil #awhuuu"
+  },
+  {
+   "quando": "2026-12-07T18:00",
+   "midias": [
+    "https://static.metricool.com/planner/202611/8390628-file-15222600049139009745.mp4"
+   ],
+   "id": "avulso:20261207T1800:facebook",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "O kit do lobo, da bota à corrente. 🧷\n\nCoturno, jaqueta de motoqueiro, calça rasgada ou saia xadrez e a bugiganga que muda qualquer camiseta preta. A história de cada peça.\n\nQual peça nunca sai do seu guarda-roupa? 👇\n#visualrock #punk #coturno #jaquetadecouro #rockstyle #awhuuu"
+  },
+  {
+   "quando": "2026-12-07T18:00",
+   "midias": [
+    "https://static.metricool.com/planner/202611/8390628-file-15222600049139009745.mp4"
+   ],
+   "id": "avulso:20261207T1800:instagram",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "O kit do lobo, da bota à corrente. 🧷\n\nCoturno, jaqueta de motoqueiro, calça rasgada ou saia xadrez e a bugiganga que muda qualquer camiseta preta. A história de cada peça. 💬 Comenta LOBO e o link do guia chega no seu direct (no Instagram). Ou pelo link na bio.\n\nQual peça nunca sai do seu guarda-roupa? 👇\n#visualrock #punk #coturno #jaquetadecouro #rockstyle #awhuuu"
+  },
+  {
+   "quando": "2026-12-07T18:30",
+   "midias": [
+    "https://static.metricool.com/planner/202611/8390628-file-16751680138428343271.mp4"
+   ],
+   "id": "avulso:20261207T1830:tiktok",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "O kit do lobo 🧷 Da bota à corrente. Começa pelo cinto de pirâmides e pela corrente: menos de R$ 100. Guia no link da bio. Qual peça nunca sai do seu guarda-roupa? #visualrock #punk #rockstyle #awhuuu"
+  },
+  {
+   "quando": "2026-12-07T20:00",
+   "midias": [
+    "https://static.metricool.com/planner/202612/8390628-file-10153484954876839658.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-12583687716581525961.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-5824149073967428549.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-17108061461867680293.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-3099407818557267383.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-57218134119386699.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-410601599542759775.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-17089719266066491830.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-17738453368359709215.jpeg"
+   ],
+   "id": "avulso:20261207T2000:facebook",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Começou como uma lona de circo na areia do Arpoador. Pousou na Lapa, virou a nave do rock brasileiro dos anos 80, foi derrubada pela prefeitura em 1996 e voltou em 2004 por ordem da Justiça.\n\nBlitz, Barão, Paralamas e Legião tocaram ali para plateias pequenas antes de lotar a mesma lona.\n\nRota 666, parada 2. A história completa no link da bio.\nQual casa de show da sua cidade merecia virar lenda? 🐺\n#rock #rocknacional #circovoador #lapa #riodejaneiro #anos80 #awhuuu"
+  },
+  {
+   "quando": "2026-12-07T20:00",
+   "midias": [
+    "https://static.metricool.com/planner/202612/8390628-file-10153484954876839658.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-12583687716581525961.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-5824149073967428549.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-17108061461867680293.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-3099407818557267383.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-57218134119386699.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-410601599542759775.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-17089719266066491830.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-17738453368359709215.jpeg"
+   ],
+   "id": "avulso:20261207T2000:instagram",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Começou como uma lona de circo na areia do Arpoador. Pousou na Lapa, virou a nave do rock brasileiro dos anos 80, foi derrubada pela prefeitura em 1996 e voltou em 2004 por ordem da Justiça.\n\nBlitz, Barão, Paralamas e Legião tocaram ali para plateias pequenas antes de lotar a mesma lona.\n\nRota 666, parada 2. A história completa no link da bio. Arrasta →\nQual casa de show da sua cidade merecia virar lenda? 🐺\n#rock #rocknacional #circovoador #lapa #riodejaneiro #anos80 #awhuuu"
+  },
+  {
+   "quando": "2026-12-08T12:00",
+   "midias": [
+    "https://static.metricool.com/planner/202611/8390628-file-9937026541259072797.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-18270906915309320069.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-12314748197734877917.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-17399091832677779465.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-15564420937900585588.jpeg"
+   ],
+   "id": "avulso:20261208T1200:facebook",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "O mesmo disco pode custar bem menos no CD. Vinil é ritual, mas o CD toca no carro, no som da sala, e o encarte continua lá pra ler.\n\n\n\nVocê ainda compra CD? 🐺\n#vinil #cd #nirvana #kiss #awhuuu"
+  },
+  {
+   "quando": "2026-12-08T12:00",
+   "midias": [
+    "https://static.metricool.com/planner/202611/8390628-file-9937026541259072797.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-18270906915309320069.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-12314748197734877917.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-17399091832677779465.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-15564420937900585588.jpeg"
+   ],
+   "id": "avulso:20261208T1200:instagram",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "O mesmo disco pode custar bem menos no CD. Vinil é ritual, mas o CD toca no carro, no som da sala, e o encarte continua lá pra ler. Arrasta →\n\n💬 Comenta LOBO e o link chega no seu direct. Ou pela Loja do lobo, no link na bio.\n\nVocê ainda compra CD? 🐺\n#vinil #cd #nirvana #kiss #awhuuu"
+  },
+  {
+   "quando": "2026-12-08T12:30",
+   "midias": [
+    "https://static.metricool.com/planner/202611/8390628-file-629536542742038602.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-5932959801025208067.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-13216733241858113185.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-8291309725041068922.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-10099967665930833243.jpeg"
+   ],
+   "id": "avulso:20261208T1230:tiktok",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "CD ou vinil? 💿 Vinil para o ritual, CD para o carro. Links no link da bio. Você ainda compra CD? #vinil #cd #awhuuu"
+  },
+  {
+   "quando": "2026-12-08T20:00",
+   "midias": [
+    "https://static.metricool.com/planner/202612/8390628-file-4464235313493515387.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-10046560931909384076.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-5568313810131004084.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-4272257888145920693.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-3376248655108000228.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-13917428762370843909.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-1760188822625815302.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-7222387734595147490.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-13264529111422851831.jpeg"
+   ],
+   "id": "avulso:20261208T2000:facebook",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Flint, Michigan, 1967. Keith Moon faz 21 anos, a festa vira guerra de bolo, a polícia chega. Na versão dele, um Lincoln Continental termina no fundo da piscina do hotel, com ele dentro.\n\nO problema: os colegas negam. \"Ele nem sabia dirigir\", disse John Entwistle. E na lenda o Lincoln ainda virou Rolls-Royce.\n\nMondo Bizarro, caso 2. A história completa no site, site.\nQual lenda do rock você prefere não saber se é verdade? 🐺\n#rock #thewho #keithmoon #rocknroll #lendasdorock #awhuuu"
+  },
+  {
+   "quando": "2026-12-08T20:00",
+   "midias": [
+    "https://static.metricool.com/planner/202612/8390628-file-4464235313493515387.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-10046560931909384076.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-5568313810131004084.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-4272257888145920693.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-3376248655108000228.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-13917428762370843909.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-1760188822625815302.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-7222387734595147490.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-13264529111422851831.jpeg"
+   ],
+   "id": "avulso:20261208T2000:instagram",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Flint, Michigan, 1967. Keith Moon faz 21 anos, a festa vira guerra de bolo, a polícia chega. Na versão dele, um Lincoln Continental termina no fundo da piscina do hotel, com ele dentro.\n\nO problema: os colegas negam. \"Ele nem sabia dirigir\", disse John Entwistle. E na lenda o Lincoln ainda virou Rolls-Royce.\n\nMondo Bizarro, caso 2. A história completa no site, link na bio.\nQual lenda do rock você prefere não saber se é verdade? 🐺\n#rock #thewho #keithmoon #rocknroll #lendasdorock #awhuuu"
+  },
+  {
+   "quando": "2026-12-08T20:30",
+   "midias": [
+    "https://static.metricool.com/planner/202612/8390628-file-7114869912731801073.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-12906937840429644058.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-9975196874083374509.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-11233181202235090204.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-15024602519972688884.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-5023820777531589866.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-613928811835087940.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-13777852427877072434.jpeg",
+    "https://static.metricool.com/planner/202611/8390628-file-17138401606979336863.jpeg"
+   ],
+   "id": "avulso:20261208T2030:tiktok",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Keith Moon jurava que afundou um Lincoln na piscina do hotel no aniversário de 21 anos. Os colegas juram que não. Qual lenda do rock você prefere não saber se é verdade? 🐺 #thewho #keithmoon #rocknroll #lendasdorock #awhuuu"
+  },
+  {
+   "id": "avulso:20261209T1900:instagram",
+   "quando": "2026-12-09T19:00",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "Ele jurou que achou que era de borracha. 🦇 Des Moines, 1982: o morcego, o Ozzy e a lenda que nunca mais saiu dele. Qual história bizarra do rock você conhece? #ozzyosbourne #mondobizarro #historiasdorock #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/nativos/mondo-morcego.mp4"
+   ],
+   "ia": true
+  },
+  {
+   "id": "avulso:20261209T1900:tiktok",
+   "quando": "2026-12-09T19:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Ele jurou que achou que era de borracha. 🦇 Des Moines, 1982: o morcego, o Ozzy e a lenda que nunca mais saiu dele. Qual história bizarra do rock você conhece? #ozzyosbourne #mondobizarro #historiasdorock #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/nativos/mondo-morcego.mp4"
+   ],
+   "titulo": "Ozzy e o morcego",
+   "ia": true
+  },
+  {
+   "id": "avulso:20261210T1700:facebook",
+   "quando": "2026-12-10T17:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Amigo secreto de roqueiro sem errar o presente 🎁 Ideias até R$ 50, com disco, acessório e o link da loja de cada um.\n\nTodos os links: https://awhuuu.com.br/presentes/\n\nQual você daria? 🐺\n#amigosecreto #presentedenatal #rock #awhuuu",
+   "pasta": "produtos/amigo-secreto"
+  },
+  {
+   "id": "avulso:20261210T1700:instagram",
+   "quando": "2026-12-10T17:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Amigo secreto de roqueiro sem errar o presente 🎁 Ideias até R$ 50, com disco, acessório e o link da loja de cada um. Arrasta →\n\n💬 Comenta LOBO e o link chega no seu direct. Ou pela página Presentes, no link na bio.\n\nQual você daria? 🐺\n#amigosecreto #presentedenatal #rock #awhuuu",
+   "pasta": "produtos/amigo-secreto"
+  },
+  {
+   "id": "avulso:20261210T1700:tiktok",
+   "quando": "2026-12-10T17:30",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Amigo secreto de roqueiro 🎁 Ideias até R$ 50. Links no link da bio. Qual você daria? #amigosecreto #presentedenatal #rock #awhuuu",
+   "pasta": "produtos/amigo-secreto/tiktok",
+   "titulo": "Amigo secreto de roqueiro"
+  },
+  {
+   "id": "avulso:20261212T1700:facebook",
+   "quando": "2026-12-12T17:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "A loja do lobo 🐺 Camiseta Lobo da Lua Cheia, caneca preta e ecobag, mais os achados das lojas parceiras, tudo num lugar só.\n\nhttps://awhuuu.com.br/loja/\n\n#rock #camisetaderock #presentedenatal #awhuuu",
+   "pasta": "natal/loja"
+  },
+  {
+   "id": "avulso:20261212T1700:instagram",
+   "quando": "2026-12-12T17:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "A loja do lobo 🐺 Camiseta Lobo da Lua Cheia, caneca preta e ecobag, mais os achados das lojas parceiras, tudo num lugar só. Arrasta →\n\n💬 Comenta LOBO e o link chega no seu direct. Ou pelo link na bio.\n\n#rock #camisetaderock #presentedenatal #awhuuu",
+   "pasta": "natal/loja"
+  },
+  {
+   "id": "avulso:20261212T1700:tiktok",
+   "quando": "2026-12-12T17:30",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "A loja do lobo 🐺 Camiseta, caneca, ecobag e os achados. Link na bio. #rock #camisetaderock #awhuuu",
+   "pasta": "natal/loja/tiktok",
+   "titulo": "A loja do lobo"
+  },
+  {
+   "id": "avulso:20261212T1800:instagram",
+   "quando": "2026-12-12T18:00",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "Último Bonde saindo 🐺🌙 Sexta à noite, a matilha procura onde tem rock. Agenda do fim de semana no link da bio. #rock #showderock #agenda #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/nativos/ultimo-bonde.mp4"
+   ],
+   "ia": true
+  },
+  {
+   "id": "avulso:20261212T1800:tiktok",
+   "quando": "2026-12-12T18:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Último Bonde saindo 🐺🌙 Sexta à noite, a matilha procura onde tem rock. Agenda do fim de semana no link da bio. #rock #showderock #agenda #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/nativos/ultimo-bonde.mp4"
+   ],
+   "titulo": "Último Bonde",
+   "ia": true
+  },
+  {
+   "id": "avulso:20261213T1800:facebook",
+   "quando": "2026-12-13T18:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "Presente de roqueiro sem armadilha 🎁 O guia de Natal do lobo separa por bolso, da bugiganga à primeira guitarra.\n\nGuia completo: https://awhuuu.com.br/trapos-e-bugigangas/presente-de-lobo/\n\n#presentedenatal #rock #vinil #guitarra #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/guia/reel.mp4"
+   ],
+   "titulo": "Guia de Natal do lobo"
+  },
+  {
+   "id": "avulso:20261213T1800:instagram",
+   "quando": "2026-12-13T18:00",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "Presente de roqueiro sem armadilha 🎁 O guia de Natal do lobo separa por bolso, da bugiganga à primeira guitarra. 💬 Comenta LOBO e o link do guia chega no seu direct. Ou pelo link na bio.\n\n#presentedenatal #rock #vinil #guitarra #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/guia/reel.mp4"
+   ]
+  },
+  {
+   "id": "avulso:20261219T1900:instagram",
+   "quando": "2026-12-19T19:00",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "A fita de Natal do lobo tá rodando 🎄📼 Lado A, lado B e nenhuma música de shopping. Playlist no link da bio. #natal #playlist #rock #fitacassete #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/nativos/fita-de-natal.mp4"
+   ],
+   "ia": true
+  },
+  {
+   "id": "avulso:20261219T1900:tiktok",
+   "quando": "2026-12-19T19:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "A fita de Natal do lobo tá rodando 🎄📼 Lado A, lado B e nenhuma música de shopping. Playlist no link da bio. #natal #playlist #rock #fitacassete #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/nativos/fita-de-natal.mp4"
+   ],
+   "titulo": "A fita de Natal do lobo",
+   "ia": true
+  },
+  {
+   "id": "avulso:20261227T1900:instagram",
+   "quando": "2026-12-27T19:00",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "Outubro de 1969: corre o boato de que Paul McCartney tinha morrido em 1966 e os Beatles esconderam as pistas nos discos. A história inteira sai dia 29 no awhuuu.com.br 🕯️ #paulisdead #beatles #historiasdorock #misterio #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/nativos/paul-is-dead-boato.mp4"
+   ],
+   "ia": true
+  },
+  {
+   "id": "avulso:20261227T1900:tiktok",
+   "quando": "2026-12-27T19:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Outubro de 1969: corre o boato de que Paul McCartney tinha morrido em 1966 e os Beatles esconderam as pistas nos discos. A história inteira sai dia 29 no awhuuu.com.br 🕯️ #paulisdead #beatles #historiasdorock #misterio #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/nativos/paul-is-dead-boato.mp4"
+   ],
+   "titulo": "Paul is dead: o boato",
+   "ia": true
+  }
+ ]
+}

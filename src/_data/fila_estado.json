@@ -1,0 +1,41 @@
+{
+ "_leia": "Gerado pelo robô. Itens da fila já agendados no Buffer (no_buffer), ou cuja hora passou (perdido).",
+ "itens": {
+  "achado:jaqueta-couro:facebook": {
+   "situacao": "no_buffer",
+   "em": "2026-12-04T12:45"
+  },
+  "achado:jaqueta-couro:instagram": {
+   "situacao": "no_buffer",
+   "em": "2026-12-04T12:45"
+  },
+  "avulso:20261205T1800:facebook": {
+   "situacao": "no_buffer",
+   "em": "2026-12-04T12:45"
+  },
+  "avulso:20261205T1800:instagram": {
+   "situacao": "no_buffer",
+   "em": "2026-12-04T12:45"
+  },
+  "avulso:20261205T1830:tiktok": {
+   "situacao": "no_buffer",
+   "em": "2026-12-04T12:45"
+  },
+  "achado:nirvana-unplugged:facebook": {
+   "situacao": "perdido",
+   "em": "2026-12-04T12:52-03:00"
+  },
+  "achado:nirvana-unplugged:instagram": {
+   "situacao": "perdido",
+   "em": "2026-12-04T12:52-03:00"
+  },
+  "achado:kiss-destroyer:facebook": {
+   "situacao": "perdido",
+   "em": "2026-12-04T12:52-03:00"
+  },
+  "achado:kiss-destroyer:instagram": {
+   "situacao": "perdido",
+   "em": "2026-12-04T12:52-03:00"
+  }
+ }
+}

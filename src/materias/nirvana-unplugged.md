@@ -1,5 +1,6 @@
 ---
 title: "Nirvana Unplugged: lírios, velas e nenhuma segunda chance"
+carrossel: dezembro/unplugged
 editoria: hora-do-lobo
 numero: 3
 assina: evandro

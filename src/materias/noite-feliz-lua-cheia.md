@@ -1,5 +1,6 @@
 ---
 title: "Noite feliz, lua cheia: a fita de Natal do lobo"
+carrossel: natal/fita
 editoria: fita-gasta
 numero: 2
 date: 2026-12-25T20:00:00-03:00

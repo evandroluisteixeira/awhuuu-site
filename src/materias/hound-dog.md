@@ -1,5 +1,6 @@
 ---
 title: "Hound Dog: a música que todo mundo costurou e só Big Mama Thornton não recebeu"
+carrossel: dezembro/hounddog
 editoria: remendo
 numero: 1
 assina: criatura

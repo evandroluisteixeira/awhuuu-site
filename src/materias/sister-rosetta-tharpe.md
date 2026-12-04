@@ -1,5 +1,6 @@
 ---
 title: "Sister Rosetta Tharpe: a noiva que tocou guitarra no meio do estádio"
+carrossel: dezembro/rosetta
 editoria: as-imortais
 numero: 1
 assina: vampira

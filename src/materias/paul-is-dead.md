@@ -1,5 +1,6 @@
 ---
 title: "Paul está morto: a maior pegadinha da história do rock"
+carrossel: dezembro/paul
 editoria: mondo-bizarro
 numero: 4
 date: 2026-12-29T20:00:00-03:00

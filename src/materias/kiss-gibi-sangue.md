@@ -1,5 +1,6 @@
 ---
 title: "O gibi do Kiss impresso com sangue da banda"
+carrossel: dezembro/kiss
 editoria: mondo-bizarro
 numero: 3
 date: 2026-12-17T20:00:00-03:00
