@@ -126,6 +126,26 @@
    "situacao": "no_buffer",
    "buffer": "6b12e5591417299ecc04530d",
    "em": "2026-12-04T13:07-03:00"
+  },
+  "avulso:20261205T2130:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b134d31553e4aa09ccbce19",
+   "em": "2026-12-04T20:30-03:00"
+  },
+  "avulso:20261206T1900:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b134d327dfe7571aa0c8eab",
+   "em": "2026-12-04T20:30-03:00"
+  },
+  "avulso:20261206T2000:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b134d33a9e9f3efc0e17605",
+   "em": "2026-12-04T20:30-03:00"
+  },
+  "achado:ozzy-blizzard:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b134d33553e4aa09ccbd03f",
+   "em": "2026-12-04T20:30-03:00"
   }
  }
 }
