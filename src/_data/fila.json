@@ -147,6 +147,17 @@
    "midias": [
     "https://static.metricool.com/planner/202612/8390628-file-9102559326866532713.mp4"
    ],
+   "id": "avulso:20261205T2130:facebook",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "Rádio do Lobo no ar. Chuva, lua cheia e um disco girando. Qual disco tá tocando aí hoje? 🐺🌕 #rock #vinil #lofi #lobisomem #awhuuu",
+   "titulo": "Rádio do Lobo no ar. Chuva, lua cheia e um disco girando. Qual disco tá tocando aí hoje? 🐺"
+  },
+  {
+   "quando": "2026-12-05T21:30:00-03:00",
+   "midias": [
+    "https://static.metricool.com/planner/202612/8390628-file-9102559326866532713.mp4"
+   ],
    "id": "avulso:20261205T2130:instagram",
    "rede": "instagram",
    "tipo": "reel",
@@ -208,6 +219,17 @@
    "rede": "instagram",
    "tipo": "post",
    "texto": "Duas vezes por mês, uma carta do lobo no seu e-mail: um texto longo sobre rock, contado sem pressa, com as fontes no fim.\n\nUma delas é aberta e chega de graça. A outra é de quem assina, e quem assina mantém o lobo uivando. Na Primeira Fila, o sócio fundador ganha a camiseta do lobo.\n\nSem spam, só uivo: awhuuu.substack.com 🐺\n#rock #newsletter #rocknroll #musica #awhuuu"
+  },
+  {
+   "quando": "2026-12-06T19:00:00-03:00",
+   "midias": [
+    "https://static.metricool.com/planner/202612/8390628-file-390768564092761239.mp4"
+   ],
+   "id": "avulso:20261206T1900:facebook",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "Antes do refrão: gente civilizada. Depois do refrão: matilha. Marca o amigo que vira bicho no show 🐺🤘 #moshpit #rock #punk #show #awhuuu",
+   "titulo": "Antes do refrão: gente civilizada. Depois do refrão: matilha. Marca o amigo que vira bicho"
   },
   {
    "quando": "2026-12-06T19:00:00-03:00",
@@ -299,6 +321,17 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/ozzy-blizzard.mp4"
    ]
+  },
+  {
+   "id": "achado:ozzy-blizzard:tiktok",
+   "quando": "2026-12-07T13:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Achado do lobo: Ozzy Osbourne — Blizzard of Ozz. CD · a estreia solo, com Crazy Train. Onde comprar: awhuuu.com.br/links (endereço no perfil). #publi Link de afiliado: o Awhuuu! ganha comissão e você não paga nada a mais. #ozzyosbourne #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/ozzy-blizzard.mp4"
+   ],
+   "titulo": "Achado do lobo: Ozzy Osbourne — Blizzard of Ozz"
   },
   {
    "quando": "2026-12-07T18:00:00-03:00",
@@ -503,6 +536,28 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/led-zeppelin-iv.mp4"
    ]
+  },
+  {
+   "id": "achado:led-zeppelin-iv:tiktok",
+   "quando": "2026-12-09T13:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Achado do lobo: Led Zeppelin — Led Zeppelin IV. CD · Black Dog, Rock and Roll e Stairway to Heaven. Onde comprar: awhuuu.com.br/links (endereço no perfil). #publi Link de afiliado: o Awhuuu! ganha comissão e você não paga nada a mais. #ledzeppelin #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/led-zeppelin-iv.mp4"
+   ],
+   "titulo": "Achado do lobo: Led Zeppelin — Led Zeppelin IV"
+  },
+  {
+   "id": "avulso:20261209T1900:facebook",
+   "quando": "2026-12-09T19:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "Ele jurou que achou que era de borracha. 🦇 Des Moines, 1982: o morcego, o Ozzy e a lenda que nunca mais saiu dele. Qual história bizarra do rock você conhece? #ozzyosbourne #mondobizarro #historiasdorock #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/nativos/mondo-morcego.mp4"
+   ],
+   "titulo": "Ele jurou que achou que era de borracha. 🦇 Des Moines, 1982: o morcego, o Ozzy e a lenda q"
   },
   {
    "id": "avulso:20261209T1900:instagram",
@@ -719,6 +774,19 @@
    "titulo": "Achado do lobo: Elvis Presley — 30 #1 Hits"
   },
   {
+   "id": "bonde:2026-12-11:facebook",
+   "quando": "2026-12-11T12:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "O bonde passa uma vez só. Rock ao vivo neste fim de semana, de 11 a 13/12:\n\nSEX 11 · Tempestade, no Tribus Bar, Balneário Camboriú, 19h\nSEX 11 · Palhaço do Rock, no Tork N Roll, Curitiba, 20h\nSEX 11 · Somaa e Pesoleve, no Hangar 7 Music Bar, Joinville, 21h\nSÁB 12 · Autoral fest, no Woodstock Music Bar, Campinas, 16h\nSÁB 12 · Tres Caras, no Tribus Bar, Balneário Camboriú, 19h\nSÁB 12 · Show Cover Mamonas Assasinas - Butias Perigosos, no The Frostbier Pub, Florianópolis, 21h30\n\nIngressos e a agenda completa, com filtro por cidade: https://awhuuu.com.br/agenda/\nTem show de rock na sua cidade? Manda pra gente. 🐺\n\n#rockaovivo #agendarock #showderock #balneariocamboriu #curitiba #joinville #campinas #awhuuu",
+   "pasta": "bonde/2026-12-11",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-11/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-11/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-11/03.jpg"
+   ]
+  },
+  {
    "id": "achado:elvis-30-hits:instagram",
    "quando": "2026-12-11T12:00:00-03:00",
    "rede": "instagram",
@@ -727,6 +795,44 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/elvis-30-hits.mp4"
    ]
+  },
+  {
+   "id": "bonde:2026-12-11:instagram",
+   "quando": "2026-12-11T12:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "O bonde passa uma vez só. Rock ao vivo neste fim de semana, de 11 a 13/12:\n\nSEX 11 · Tempestade, no Tribus Bar, Balneário Camboriú, 19h\nSEX 11 · Palhaço do Rock, no Tork N Roll, Curitiba, 20h\nSEX 11 · Somaa e Pesoleve, no Hangar 7 Music Bar, Joinville, 21h @hangar7musicbar\nSÁB 12 · Autoral fest, no Woodstock Music Bar, Campinas, 16h @woodstock_music_bar\nSÁB 12 · Tres Caras, no Tribus Bar, Balneário Camboriú, 19h\nSÁB 12 · Show Cover Mamonas Assasinas - Butias Perigosos, no The Frostbier Pub, Florianópolis, 21h30\n\nIngressos e a agenda completa, com filtro por cidade: link na bio.\nTem show de rock na sua cidade? Manda pra gente. 🐺\n\n#rockaovivo #agendarock #showderock #balneariocamboriu #curitiba #joinville #campinas #awhuuu",
+   "pasta": "bonde/2026-12-11",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-11/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-11/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-11/03.jpg"
+   ]
+  },
+  {
+   "id": "bonde:2026-12-11:tiktok",
+   "quando": "2026-12-11T12:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Último Bonde: rock ao vivo de 11 a 13/12 🐺 Agenda completa no link da bio. #rockaovivo #agendarock #showderock #balneariocamboriu #curitiba #joinville #campinas #awhuuu",
+   "pasta": "bonde/2026-12-11",
+   "titulo": "Último Bonde de 11 a 13/12",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-11/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-11/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-11/03.jpg"
+   ]
+  },
+  {
+   "id": "achado:elvis-30-hits:tiktok",
+   "quando": "2026-12-11T13:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Achado do lobo: Elvis Presley — 30 #1 Hits. CD · de Heartbreak Hotel a Hound Dog. Onde comprar: awhuuu.com.br/links (endereço no perfil). #publi Link de afiliado: o Awhuuu! ganha comissão e você não paga nada a mais. #elvispresley #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/elvis-30-hits.mp4"
+   ],
+   "titulo": "Achado do lobo: Elvis Presley — 30 #1 Hits"
   },
   {
    "id": "materia:hound-dog:facebook",
@@ -851,6 +957,17 @@
    ]
   },
   {
+   "id": "avulso:20261212T1800:facebook",
+   "quando": "2026-12-12T18:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "Último Bonde saindo 🐺🌙 Sexta à noite, a matilha procura onde tem rock. Agenda do fim de semana no link da bio. #rock #showderock #agenda #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/nativos/ultimo-bonde.mp4"
+   ],
+   "titulo": "Último Bonde saindo 🐺🌙 Sexta à noite, a matilha procura onde tem rock. Agenda do fim de se"
+  },
+  {
    "id": "avulso:20261212T1800:instagram",
    "quando": "2026-12-12T18:00:00-03:00",
    "rede": "instagram",
@@ -935,6 +1052,17 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/baixo-hofner-mini.mp4"
    ]
+  },
+  {
+   "id": "achado:baixo-hofner-mini:tiktok",
+   "quando": "2026-12-14T13:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Achado do lobo: Baixo Höfner em miniatura. O baixo-violino de Paul McCartney, de colecionador. Onde comprar: awhuuu.com.br/links (endereço no perfil). #publi Link de afiliado: o Awhuuu! ganha comissão e você não paga nada a mais. #thebeatles #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/baixo-hofner-mini.mp4"
+   ],
+   "titulo": "Achado do lobo: Baixo Höfner em miniatura"
   },
   {
    "id": "materia:cavern-club:facebook",
@@ -1032,6 +1160,17 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/cardiga-kurt.mp4"
    ]
+  },
+  {
+   "id": "achado:cardiga-kurt:tiktok",
+   "quando": "2026-12-16T13:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Achado do lobo: Cardigã verde de tricô. O do Unplugged saiu por 334 mil dólares; este não. Onde comprar: awhuuu.com.br/links (endereço no perfil). #publi Link de afiliado: o Awhuuu! ganha comissão e você não paga nada a mais. #nirvana #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/cardiga-kurt.mp4"
+   ],
+   "titulo": "Achado do lobo: Cardigã verde de tricô"
   },
   {
    "id": "materia:nirvana-unplugged:facebook",
@@ -1186,6 +1325,17 @@
    ]
   },
   {
+   "id": "achado:toca-discos-at-lp60x:tiktok",
+   "quando": "2026-12-18T13:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Achado do lobo: Toca-discos Audio-Technica AT-LP60X. Automático, bivolt · presente de Natal. Onde comprar: awhuuu.com.br/links (endereço no perfil). #publi Link de afiliado: o Awhuuu! ganha comissão e você não paga nada a mais. #tocadiscosatlp60x #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/toca-discos-at-lp60x.mp4"
+   ],
+   "titulo": "Achado do lobo: Toca-discos Audio-Technica AT-LP60X"
+  },
+  {
    "id": "achado:paul-is-live:facebook",
    "quando": "2026-12-19T12:00:00-03:00",
    "rede": "facebook",
@@ -1205,6 +1355,17 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/paul-is-live.mp4"
    ]
+  },
+  {
+   "id": "avulso:20261219T1900:facebook",
+   "quando": "2026-12-19T19:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "A fita de Natal do lobo tá rodando 🎄📼 Lado A, lado B e nenhuma música de shopping. Playlist no link da bio. #natal #playlist #rock #fitacassete #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/nativos/fita-de-natal.mp4"
+   ],
+   "titulo": "A fita de Natal do lobo tá rodando 🎄📼 Lado A, lado B e nenhuma música de shopping. Playlis"
   },
   {
    "id": "avulso:20261219T1900:instagram",
@@ -1272,6 +1433,17 @@
    ]
   },
   {
+   "id": "achado:choker-spikes:tiktok",
+   "quando": "2026-12-21T13:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Achado do lobo: Choker de couro com spikes. Argolas e fivela · presente punk que cabe no bolso. Onde comprar: awhuuu.com.br/links (endereço no perfil). #publi Link de afiliado: o Awhuuu! ganha comissão e você não paga nada a mais. #chokerspikes #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/choker-spikes.mp4"
+   ],
+   "titulo": "Achado do lobo: Choker de couro com spikes"
+  },
+  {
    "id": "achado:ramones-brain-drain:facebook",
    "quando": "2026-12-22T12:00:00-03:00",
    "rede": "facebook",
@@ -1314,6 +1486,17 @@
    ]
   },
   {
+   "id": "achado:warren-zevon-excitable-boy:tiktok",
+   "quando": "2026-12-23T13:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Achado do lobo: Warren Zevon — Excitable Boy. Vinil · tem Werewolves of London, para a lua cheia de Natal. Onde comprar: awhuuu.com.br/links (endereço no perfil). #publi Link de afiliado: o Awhuuu! ganha comissão e você não paga nada a mais. #warrenzevonexcitableboy #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/warren-zevon-excitable-boy.mp4"
+   ],
+   "titulo": "Achado do lobo: Warren Zevon — Excitable Boy"
+  },
+  {
    "id": "achado:pogues-if-i-should-fall-from-grace-with-god:facebook",
    "quando": "2026-12-24T12:00:00-03:00",
    "rede": "facebook",
@@ -1354,6 +1537,17 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/edifier-r1280t.mp4"
    ]
+  },
+  {
+   "id": "achado:edifier-r1280t:tiktok",
+   "quando": "2026-12-25T13:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Achado do lobo: Caixas de som Edifier R1280T. Caixas ativas · para o toca-discos que chegou no Natal. Onde comprar: awhuuu.com.br/links (endereço no perfil). #publi Link de afiliado: o Awhuuu! ganha comissão e você não paga nada a mais. #edifierr1280t #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/edifier-r1280t.mp4"
+   ],
+   "titulo": "Achado do lobo: Caixas de som Edifier R1280T"
   },
   {
    "id": "materia:noite-feliz-lua-cheia:facebook",
@@ -1438,6 +1632,17 @@
    ]
   },
   {
+   "id": "avulso:20261227T1900:facebook",
+   "quando": "2026-12-27T19:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "Outubro de 1969: corre o boato de que Paul McCartney tinha morrido em 1966 e os Beatles esconderam as pistas nos discos. A história inteira sai dia 29 no awhuuu.com.br 🕯️ #paulisdead #beatles #historiasdorock #misterio #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/nativos/paul-is-dead-boato.mp4"
+   ],
+   "titulo": "Outubro de 1969: corre o boato de que Paul McCartney tinha morrido em 1966 e os Beatles es"
+  },
+  {
    "id": "avulso:20261227T1900:instagram",
    "quando": "2026-12-27T19:00:00-03:00",
    "rede": "instagram",
@@ -1480,6 +1685,17 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/dvd-madame-sata-2002.mp4"
    ]
+  },
+  {
+   "id": "achado:dvd-madame-sata-2002:tiktok",
+   "quando": "2026-12-28T13:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Achado do lobo: Madame Satã, de Karim Aïnouz. DVD · o filme de 2002, com Lázaro Ramos. Onde comprar: awhuuu.com.br/links (endereço no perfil). #publi Link de afiliado: o Awhuuu! ganha comissão e você não paga nada a mais. #dvdmadamesata2002 #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/dvd-madame-sata-2002.mp4"
+   ],
+   "titulo": "Achado do lobo: Madame Satã, de Karim Aïnouz"
   },
   {
    "id": "materia:madame-sata:facebook",
@@ -1634,6 +1850,17 @@
    ]
   },
   {
+   "id": "achado:livro-memorias-de-um-legionario:tiktok",
+   "quando": "2026-12-30T13:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Achado do lobo: Dado Villa-Lobos — Memórias de um legionário. Livro digital · a Legião contada pelo guitarrista. Onde comprar: awhuuu.com.br/links (endereço no perfil). #publi Link de afiliado: o Awhuuu! ganha comissão e você não paga nada a mais. #legiaourbana #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/livro-memorias-de-um-legionario.mp4"
+   ],
+   "titulo": "Achado do lobo: Dado Villa-Lobos — Memórias de um legionário"
+  },
+  {
    "id": "materia:legiao-mane-garrincha:facebook",
    "quando": "2026-12-30T23:58:00-03:00",
    "rede": "facebook",
@@ -1729,6 +1956,17 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/raul-gita.mp4"
    ]
+  },
+  {
+   "id": "achado:raul-gita:tiktok",
+   "quando": "2027-01-01T13:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Achado do lobo: Raul Seixas — Gita. CD · tem Sociedade Alternativa, para começar o ano. Onde comprar: awhuuu.com.br/links (endereço no perfil). #publi Link de afiliado: o Awhuuu! ganha comissão e você não paga nada a mais. #raulseixas #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/raul-gita.mp4"
+   ],
+   "titulo": "Achado do lobo: Raul Seixas — Gita"
   },
   {
    "id": "achado:queen-greatest-hits-cd:facebook",
