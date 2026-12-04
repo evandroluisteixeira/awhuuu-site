@@ -14,7 +14,8 @@
     "https://static.metricool.com/planner/202611/8390628-file-14857141941919240664.jpeg",
     "https://static.metricool.com/planner/202611/8390628-file-2546714140167047893.jpeg"
    ],
-   "obs": "Falhou no Metricool. No Instagram já saiu (Buffer, 12h17); falta só o Facebook."
+   "obs": "Publicado no Instagram e no Facebook pelo Buffer em 4/12.",
+   "buffer": true
   },
   {
    "quando": "2026-12-04T18:00",
@@ -25,7 +26,8 @@
    "midias": [
     "https://static.metricool.com/planner/202611/8390628-file-202773079843039974.mp4"
    ],
-   "obs": ""
+   "obs": "",
+   "buffer": true
   },
   {
    "quando": "2026-12-04T20:00",
@@ -43,7 +45,8 @@
     "https://static.metricool.com/planner/202611/8390628-file-17199218549907948660.jpeg",
     "https://static.metricool.com/planner/202611/8390628-file-10177870927828111678.jpeg"
    ],
-   "obs": ""
+   "obs": "",
+   "buffer": true
   },
   {
    "quando": "2026-12-04T20:30",
@@ -61,7 +64,8 @@
     "https://static.metricool.com/planner/202611/8390628-file-5204713313987603863.jpeg",
     "https://static.metricool.com/planner/202611/8390628-file-17730576267343272175.jpeg"
    ],
-   "obs": ""
+   "obs": "",
+   "buffer": true
   },
   {
    "quando": "2026-12-05T18:00",
@@ -72,7 +76,8 @@
    "midias": [
     "https://static.metricool.com/planner/202611/8390628-file-11767462996568993870.mp4"
    ],
-   "obs": ""
+   "obs": "",
+   "buffer": true
   },
   {
    "quando": "2026-12-05T18:30",
@@ -83,7 +88,8 @@
    "midias": [
     "https://static.metricool.com/planner/202611/8390628-file-14615498003716437098.mp4"
    ],
-   "obs": ""
+   "obs": "",
+   "buffer": true
   },
   {
    "quando": "2026-12-05T20:00",
@@ -298,7 +304,8 @@
    "obs": ""
   }
  ],
- "so_facebook": [
-  "kiss-destroyer"
+ "achados_no_buffer": [
+  "kiss-destroyer",
+  "jaqueta-couro"
  ]
 }

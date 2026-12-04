@@ -16,7 +16,7 @@ h1{font-size:22px;margin:8px 0}
 .ajuda{color:#b9b2a2;font-size:14px}
 h2{font-size:17px;margin:28px 0 8px;border-bottom:1px solid #2a2a28;padding-bottom:4px;position:sticky;top:0;background:#0a0a0a}
 .post{border:1px solid #2a2a28;padding:12px;margin:10px 0}
-.post.feito{opacity:.35}
+.post.feito,.post.buffer{opacity:.35}
 .post.atrasado{border-color:#d5060c}
 .cab{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
 .hora{font-weight:700;font-size:18px}
@@ -34,15 +34,15 @@ label{font-size:13px;color:#b9b2a2}
 <body>
 <main>
 <h1>Postar à mão 🐺</h1>
-<p class="ajuda">O Metricool gratuito só publica 20 posts por mês. O resto sai daqui: baixe os arquivos (toque e segure para salvar no celular), copie a legenda e agende no Instagram (ou no Meta Business Suite) com <strong>"Compartilhar no Facebook"</strong> ligado; o TikTok, no app ou no TikTok Studio. Marque "feito" para apagar da lista (fica salvo neste aparelho). Os achados podem ser agendados de uma vez para a semana.</p>
+<p class="ajuda">O Metricool gratuito só publica 20 posts por mês. O Buffer gratuito leva até 10 posts na fila (Instagram, Facebook e TikTok); o que aparece apagado já está lá. O resto sai daqui: baixe os arquivos (toque e segure para salvar no celular), copie a legenda e agende no Instagram (ou no Meta Business Suite) com <strong>"Compartilhar no Facebook"</strong> ligado; o TikTok, no app ou no TikTok Studio. Marque "feito" para apagar da lista (fica salvo neste aparelho). Os achados podem ser agendados de uma vez para a semana.</p>
 {% set dias = [] %}
 {% for p in postar | postagens(achadosDoLobo) %}
   {% set dia = p.quando.slice(0,10) %}
   {% if dia != ultimoDia %}<h2 data-dia="{{ dia }}">{{ dia.slice(8,10) }}/{{ dia.slice(5,7) }}</h2>{% set ultimoDia = dia %}{% endif %}
   {% set id = "p" + loop.index %}
-  <section class="post" id="{{ id }}" data-quando="{{ p.quando }}">
+  <section class="post{% if p.buffer %} buffer{% endif %}" id="{{ id }}" data-quando="{{ p.quando }}">
     <div class="cab"><span class="hora">{{ p.quando.slice(11,16) }}</span><span class="rede">{{ p.redes }}</span><span class="tipo">{{ p.tipo }}</span></div>
-    {% if p.obs %}<p class="obs">{{ p.obs }}</p>{% endif %}
+    {% if p.buffer %}<p class="obs">✅ Já está no Buffer (sai sozinho). Não precisa postar.</p>{% endif %}{% if p.obs and not p.buffer %}<p class="obs">{{ p.obs }}</p>{% endif %}
     <div class="midias">{% for u in p.midias %}{% if ".mp4" in u %}<a href="{{ u }}" target="_blank" rel="noopener">vídeo {{ loop.index }}</a>{% else %}<a href="{{ u }}" target="_blank" rel="noopener" style="background-image:url('{{ u }}')" aria-label="imagem {{ loop.index }}"></a>{% endif %}{% endfor %}</div>
     <textarea readonly>{{ p.legenda }}</textarea>
     <button data-copia="leg">Copiar legenda</button>
