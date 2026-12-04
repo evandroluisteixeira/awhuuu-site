@@ -14,6 +14,25 @@ Este é o documento-mestre: diz **qual é o modelo** de cada tipo de publicaçã
 8. **Imagem própria para cada matéria.** Nada de reaproveitar a ilustração genérica da editoria: antes de agendar, pedir ao Evandro uma imagem específica, com uma descrição pronta do que gerar (lugar, época, personagem, objetos que contam a história). A capa da matéria e a capa do carrossel são a mesma imagem. (Evandro, 30/11, depois do CBGB)
 9. **Publicação do site:** duas tarefas agendadas disparam o site às 20h01 e às 23h59, porque o agendamento do GitHub atrasa horas. (30/11)
 
+## Linhas: as tribos do rock (provisório, Evandro, 4/12)
+
+O rock é múltiplo, e o AWHUUU dá espaço também para o som obscuro que a mídia de rock tradicional não cobre. As linhas não são editorias novas: são **etiquetas** que atravessam todas as editorias (Rota, Hora, Mondo, Pedrada, Fita, Garagem, Trapos, Imortais, Remendo). Elas vão se desenhar pelo material reunido e, principalmente, pela resposta do público.
+
+| Linha | O que cabe | Quem apresenta |
+|---|---|---|
+| Clássica | os gigantes dos anos 50 a 80, rock brasileiro histórico | lobo |
+| Pesada | metal em todas as vertentes, hardcore, extremo | lobo (até surgir personagem próprio) |
+| Sombra | gótico, post-punk, darkwave, deathrock, industrial | vampira |
+| Porão | underground, autoral, cena local, bandas obscuras e esquecidas | a definir |
+| Alternativa e pop | indie, grunge, emo, pop punk, nu metal | a definir |
+
+- **Cada matéria leva o campo `linha`** no topo (uma ou duas), e a legenda dos posts leva a hashtag da linha (#rockclassico, #metal, #goth / #postpunk, #underground, #alternativo).
+- **Medida:** no balanço do mês, comparar por linha o alcance, os salvamentos e os comentários (Metricool) e os cliques em produto (Umami, evento "oferta"). A linha que responder ganha mais pauta.
+- **Personagem novo só depois que a linha provar resposta** (dois meses acima da média), desenhado para o estilo.
+- **Ofertas:** som obscuro quase não tem disco em Amazon e Mercado Livre. Ali, a venda passa por roupa e acessório (Trapos e Bugigangas, Shopee), vinil importado, livros e o Clube ("assine um estilo").
+- **Agenda:** desde 4/12 a busca da Sympla traz também as noites de DJ góticas e post-punk (são boa parte dessa cena).
+- **Contatos:** o Evandro está fazendo amizade nas redes com perfis góticos e obscuros, bandas, movimentos e casas. Eles também são fonte de pauta.
+
 ## Horários
 
 | O quê | Quando |

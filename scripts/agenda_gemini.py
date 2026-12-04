@@ -121,8 +121,8 @@ SYMPLA_BR = [["curitiba", "porto alegre", "londrina", "caxias do sul", "maringa"
              ["sao paulo", "rio de janeiro", "belo horizonte", "campinas", "santos"],
              ["salvador", "recife", "fortaleza", "belem", "natal"],
              ["brasilia", "goiania", "campo grande", "cuiaba", "ribeirao preto"]]
-SYMPLA_TERMOS = ["rock", "metal", "punk", "tributo"]
-GENEROS = ["heavy metal", "thrash", "death metal", "black metal", "doom", "stoner", "metal", "hardcore", "punk rock", "punk",
+SYMPLA_TERMOS = ["rock", "metal", "punk", "tributo", "gótico", "post-punk"]
+GENEROS = ["deathrock", "darkwave", "post-punk", "pós-punk", "gótico", "goth", "heavy metal", "thrash", "death metal", "black metal", "doom", "stoner", "metal", "hardcore", "punk rock", "punk",
            "grunge", "post-punk", "pós-punk", "indie rock", "rock alternativo", "rockabilly", "blues", "hard rock",
            "rock nacional", "classic rock", "rock"]
 NAO_SHOW = ("boate", "dj", "karaoke", "karaokê", "curso", "workshop", "oficina", "palestra", "aula", "tantric", "tântric")
@@ -135,11 +135,20 @@ FORA_DO_ROCK = ("britney", "michael jackson", "mj the show", "tinder", "cringe",
 ENDERECO = re.compile(r"(rua|r\.|av\.|av|avenida|alameda|rodovia|estrada|travessa|praça|servidão)(\s|$)", re.I)
 
 
+# Cena sombria (gótico, post-punk, darkwave...): vive muito em noite de DJ; entra mesmo sem banda ao vivo.
+SOMBRA = ("gótic", "gotic", "goth", "post-punk", "pós-punk", "post punk", "darkwave", "dark wave", "deathrock",
+          "coldwave", "batcave", "industrial", "ebm", "minimal wave", "synthwave dark", "dark night", "noite dark")
+
+
 def _sympla_eh_show(e):
     tags = [str(t).lower() for t in (e.get("tags") or [])]
     texto = (e.get("name", "") + " " + " ".join(tags)).lower()
     if str(e.get("event_status", "PUBLICADO")) != "PUBLICADO":
         return False
+    if any(k in texto for k in ("kink", "fetiche", "fetish", "swing", "sensual")):
+        return False
+    if any(k in texto for k in SOMBRA) and not any(k in texto for k in ("curso", "workshop", "oficina", "palestra")):
+        return True
     rock = e.get("subtheme") == "ROCK" or any(g in texto for g in ROCK)
     if not rock:
         return False
@@ -189,7 +198,7 @@ def buscar_sympla(hoje, limite, cidades):
                     "local": local, "cidade": loc.get("city") or e.get("city", ""), "estado": loc.get("state") or e.get("state", ""),
                     "preco": "", "link_ingresso": e.get("url") or e.get("event_url", ""),
                     "cartaz_url": ((e.get("images") or {}).get("lg") or ""), "credito": "Divulgação (Sympla)",
-                    "texto": f"Show de {gen}{' em ' + local if local and not ENDERECO.match(local) else ''}. Ingressos pela Sympla.",
+                    "texto": f"{'Noite' if (str(e.get('format') or '').lower() == 'boate' or 'dj' in tags.split()) else 'Show'} de {gen}{' em ' + local if local and not ENDERECO.match(local) else ''}. Ingressos pela Sympla.",
                     "_fonte": "sympla"})
             time.sleep(1)
         por_cidade.sort(key=lambda x: x["data"])
