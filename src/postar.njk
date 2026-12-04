@@ -1,0 +1,75 @@
+---
+permalink: /bastidor/postar/
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Postar à mão · Awhuuu!</title>
+<style>
+body{margin:0;background:#0a0a0a;color:#f4d49a;font:15px/1.45 system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:16px}
+h1{font-size:22px;margin:8px 0}
+.ajuda{color:#b9b2a2;font-size:14px}
+h2{font-size:17px;margin:28px 0 8px;border-bottom:1px solid #2a2a28;padding-bottom:4px;position:sticky;top:0;background:#0a0a0a}
+.post{border:1px solid #2a2a28;padding:12px;margin:10px 0}
+.post.feito{opacity:.35}
+.post.atrasado{border-color:#d5060c}
+.cab{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
+.hora{font-weight:700;font-size:18px}
+.rede{background:#f4d49a;color:#0a0a0a;padding:1px 6px;font-size:12px;font-weight:700}
+.tipo{color:#b9b2a2;font-size:13px}
+.obs{color:#d99e62;font-size:13px;margin:6px 0}
+.midias{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.midias a{display:block;width:64px;height:64px;background:#1a1a1a center/cover;border:1px solid #2a2a28;color:#f4d49a;font-size:11px;text-align:center;line-height:64px;text-decoration:none}
+textarea{width:100%;box-sizing:border-box;background:#141414;color:#f4d49a;border:1px solid #2a2a28;font:13px/1.4 system-ui;min-height:90px}
+button{background:#d5060c;color:#fff;border:0;padding:8px 12px;font-weight:700;margin:4px 6px 0 0;cursor:pointer}
+button.sec{background:#2a2a28}
+label{font-size:13px;color:#b9b2a2}
+</style>
+</head>
+<body>
+<main>
+<h1>Postar à mão 🐺</h1>
+<p class="ajuda">O Metricool gratuito só publica 20 posts por mês. O resto sai daqui: baixe os arquivos (toque e segure para salvar no celular), copie a legenda e agende no Instagram (ou no Meta Business Suite) com <strong>"Compartilhar no Facebook"</strong> ligado; o TikTok, no app ou no TikTok Studio. Marque "feito" para apagar da lista (fica salvo neste aparelho). Os achados podem ser agendados de uma vez para a semana.</p>
+{% set dias = [] %}
+{% for p in postar | postagens(achadosDoLobo) %}
+  {% set dia = p.quando.slice(0,10) %}
+  {% if dia != ultimoDia %}<h2 data-dia="{{ dia }}">{{ dia.slice(8,10) }}/{{ dia.slice(5,7) }}</h2>{% set ultimoDia = dia %}{% endif %}
+  {% set id = "p" + loop.index %}
+  <section class="post" id="{{ id }}" data-quando="{{ p.quando }}">
+    <div class="cab"><span class="hora">{{ p.quando.slice(11,16) }}</span><span class="rede">{{ p.redes }}</span><span class="tipo">{{ p.tipo }}</span></div>
+    {% if p.obs %}<p class="obs">{{ p.obs }}</p>{% endif %}
+    <div class="midias">{% for u in p.midias %}{% if ".mp4" in u %}<a href="{{ u }}" target="_blank" rel="noopener">vídeo {{ loop.index }}</a>{% else %}<a href="{{ u }}" target="_blank" rel="noopener" style="background-image:url('{{ u }}')" aria-label="imagem {{ loop.index }}"></a>{% endif %}{% endfor %}</div>
+    <textarea readonly>{{ p.legenda }}</textarea>
+    <button data-copia="leg">Copiar legenda</button>
+    {% if p.comentario %}<textarea readonly class="com" style="min-height:40px">{{ p.comentario }}</textarea><button data-copia="com" class="sec">Copiar 1º comentário</button>{% endif %}
+    <label><input type="checkbox" class="feito"> feito</label>
+  </section>
+{% endfor %}
+</main>
+<script>
+(function(){
+  var chave="awhuuu-postar-feitos", feitos={};
+  try{feitos=JSON.parse(localStorage.getItem(chave)||"{}")}catch(e){}
+  var agora=new Date(), hoje=agora.toISOString().slice(0,10);
+  document.querySelectorAll(".post").forEach(function(s){
+    var q=s.dataset.quando, t=new Date(q+":00-03:00");
+    if(q.slice(0,10)<hoje && !(feitos[q+s.querySelector('textarea').value.slice(0,30)])){ if(t<agora-36e5*36){s.remove();return;} }
+    if(t<agora) s.classList.add("atrasado");
+    var k=q+s.querySelector('textarea').value.slice(0,30), cb=s.querySelector(".feito");
+    if(feitos[k]){cb.checked=true;s.classList.add("feito");}
+    cb.addEventListener("change",function(){feitos[k]=cb.checked; if(!cb.checked)delete feitos[k]; s.classList.toggle("feito",cb.checked); try{localStorage.setItem(chave,JSON.stringify(feitos))}catch(e){}});
+    s.querySelectorAll("button[data-copia]").forEach(function(b){b.addEventListener("click",function(){
+      var ta=b.dataset.copia=="com"?s.querySelector("textarea.com"):s.querySelector("textarea");
+      (navigator.clipboard?navigator.clipboard.writeText(ta.value):Promise.reject()).then(function(){b.textContent="Copiado ✓";setTimeout(function(){b.textContent=b.dataset.copia=="com"?"Copiar 1º comentário":"Copiar legenda"},1500)},function(){ta.select();document.execCommand("copy")});
+    })});
+  });
+  document.querySelectorAll("h2[data-dia]").forEach(function(h){var n=h.nextElementSibling; if(!n||n.tagName!="SECTION")h.remove();});
+})();
+</script>
+</body>
+</html>

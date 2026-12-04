@@ -105,6 +105,27 @@ export default function (eleventyConfig) {
     return { ...v, txt: rotuloPreco(v) };
   });
   eleventyConfig.addFilter("numeroPreco", numero);
+  // Página de postagem à mão (/bastidor/postar/): posts do postar.json + um Reel por achado do lobo.
+  eleventyConfig.addFilter("postagens", (postar, ach) => {
+    const RAW = "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/";
+    const lista = ((postar && postar.posts) || []).map((p) => ({ ...p }));
+    for (const a of (ach && ach.achados) || []) {
+      const proprio = /uma ?penca/i.test(a.loja || "") || /umapenca/.test(a.url || "");
+      const tag = "#" + String(a.banda || a.id).replace(/-/g, "");
+      lista.push({
+        quando: a.data.slice(0, 16),
+        redes: "Instagram + Facebook",
+        tipo: "Reel (achado do lobo)",
+        legenda: `Achado do lobo: ${a.nome}.\n\n${a.detalhe || ""}\n\n💬 Comenta ${a.palavra || "LOBO"} e o link chega no seu direct (no Instagram). Ou pelo link na bio: awhuuu.com.br/links` +
+          (proprio ? "" : "\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.") +
+          `\n\n${tag} #achadinhos #rock #awhuuu`,
+        comentario: `🛒 Link direto: https://awhuuu.com.br/p/${a.produto || a.id}/`,
+        midias: [RAW + "img/posts/achados/" + a.id + ".mp4"],
+        obs: (a.palavra ? `A palavra ${a.palavra} já está no Beacons. ` : "") + "Depois de publicar, toque em compartilhar no story."
+      });
+    }
+    return lista.sort((x, y) => (x.quando < y.quando ? -1 : 1));
+  });
   // total do kit com preços vivos; vazio se algum item está sem preço (Amazon, vencido, esgotado)
   eleventyConfig.addFilter("totalKit", (itens, em) => {
     let soma = 0;
