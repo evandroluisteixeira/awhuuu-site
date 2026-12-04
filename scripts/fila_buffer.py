@@ -8,8 +8,8 @@ Roda no GitHub Actions toda hora (.github/workflows/publicar.yml):
      - achados do lobo (src/_data/achadosDoLobo.json): Reel no Instagram e no Facebook ao meio-dia;
      - posts avulsos (src/_data/posts_avulsos.json): guias, produtos, vídeos nativos, avisos.
      Grava a fila em src/_data/fila.json (a página /bastidor/postar/ mostra a fila e o que já foi).
-  2. Mantém o Buffer cheio: conta quantos posts estão agendados lá (o plano grátis aceita 10) e agenda os
-     próximos da fila até completar 10. O Buffer publica na hora certa. Cada item agendado fica registrado em
+  2. Mantém o Buffer cheio: conta quantos posts estão agendados lá em cada rede (o plano grátis aceita 10 por rede)
+     e agenda os próximos da fila até completar 10 em cada uma. O Buffer publica na hora certa. Cada item agendado fica registrado em
      src/_data/fila_estado.json, para nunca ir duas vezes.
 Item cuja hora já passou sem ter entrado no Buffer não é publicado atrasado: fica marcado como "perdido" no estado.
 
@@ -33,7 +33,7 @@ SITE = "https://awhuuu.com.br"
 API = "https://api.buffer.com"
 ORG = "6b06eba7e9318a348b74c223"
 CANAIS = {"instagram": "6b06ecd68541f09ecb9d8ebf", "facebook": "6b12df298541f09ecb44c72b", "tiktok": "6b06edc68541f09ecb9d9c42"}
-LIMITE_BUFFER = 10          # posts agendados ao mesmo tempo no plano grátis
+LIMITE_BUFFER = 10          # posts agendados ao mesmo tempo, por rede, no plano grátis
 FOLGA_MIN = 10              # só agenda o que sai daqui a pelo menos 10 minutos
 BRT = dt.timezone(dt.timedelta(hours=-3))
 EDITORIAS = {"rota-666": "Rota 666", "hora-do-lobo": "Hora do Lobo", "mondo-bizarro": "Mondo Bizarro",
@@ -138,7 +138,7 @@ def gql(chave, consulta, variaveis=None):
 
 
 def agendados(chave):
-    d = gql(chave, """query($org: OrganizationId!) { posts(input: {organizationId: $org, filter: {status: [scheduled, sending]}}, first: 50) { edges { node { id dueAt } } } }""", {"org": ORG})
+    d = gql(chave, """query($org: OrganizationId!) { posts(input: {organizationId: $org, filter: {status: [scheduled, sending]}}, first: 100) { edges { node { id dueAt channelId } } } }""", {"org": ORG})
     return [e["node"] for e in d["posts"]["edges"]]
 
 
@@ -195,10 +195,20 @@ def main():
         if not chave:
             resumo("Sem BUFFER_API_KEY: só montei a fila. Grave a chave nos Secrets do GitHub para publicar sozinho.")
     else:
-        ocupados = len(agendados(chave))
-        vagas = max(0, LIMITE_BUFFER - ocupados)
-        resumo(f"Buffer: {ocupados} agendados, {vagas} vagas.")
-        for i in pendentes[:vagas]:
+        ag = agendados(chave)
+        rede_de = {v: k for k, v in CANAIS.items()}
+        vagas = {r: LIMITE_BUFFER for r in CANAIS}
+        for p in ag:
+            r = rede_de.get(p.get("channelId"))
+            if r:
+                vagas[r] -= 1
+        resumo("Buffer, vagas por rede: " + ", ".join(f"{r} {max(0, v)}" for r, v in vagas.items()))
+        escolhidos = []
+        for i in pendentes:
+            if vagas.get(i["rede"], 0) > 0:
+                escolhidos.append(i)
+                vagas[i["rede"]] -= 1
+        for i in escolhidos:
             if "--simular" in args:
                 resumo(f"- (simulação) {i['quando'][:16]} {i['rede']} {i['id']}")
                 continue

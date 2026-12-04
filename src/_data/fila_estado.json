@@ -36,6 +36,16 @@
   "achado:kiss-destroyer:instagram": {
    "situacao": "perdido",
    "em": "2026-12-04T12:52-03:00"
+  },
+  "avulso:20261206T1200:instagram": {
+   "situacao": "no_buffer",
+   "em": "2026-12-04T13:10",
+   "obs": "já estava no Buffer desde 25/11"
+  },
+  "avulso:20261207T2000:instagram": {
+   "situacao": "no_buffer",
+   "em": "2026-12-04T13:10",
+   "obs": "já estava no Buffer desde 25/11"
   }
  }
 }
