@@ -151,6 +151,31 @@
    "situacao": "no_buffer",
    "buffer": "6b139666eaa13026b63cdcb8",
    "em": "2026-12-05T01:43-03:00"
+  },
+  "avulso:20261207T1800:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b14898c6f7991d6c5e8407c",
+   "em": "2026-12-05T19:00-03:00"
+  },
+  "avulso:20261207T2000:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b14898d1835e1e9e9edcee8",
+   "em": "2026-12-05T19:00-03:00"
+  },
+  "achado:queen-opera:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b14898d8f3fff7d72924f10",
+   "em": "2026-12-05T19:00-03:00"
+  },
+  "achado:queen-opera:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b14898e1835e1e9e9edd008",
+   "em": "2026-12-05T19:00-03:00"
+  },
+  "avulso:20261208T2030:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b1489916f7991d6c5e8440c",
+   "em": "2026-12-05T19:00-03:00"
   }
  }
 }
