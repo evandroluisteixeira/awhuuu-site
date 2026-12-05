@@ -146,6 +146,11 @@
    "situacao": "no_buffer",
    "buffer": "6b134d33553e4aa09ccbd03f",
    "em": "2026-12-04T20:30-03:00"
+  },
+  "achado:ozzy-blizzard:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b139666eaa13026b63cdcb8",
+   "em": "2026-12-05T01:43-03:00"
   }
  }
 }
