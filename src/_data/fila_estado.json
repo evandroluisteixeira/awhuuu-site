@@ -206,6 +206,31 @@
    "situacao": "no_buffer",
    "buffer": "6b14d66b917a597feb83c97f",
    "em": "2026-12-06T00:28-03:00"
+  },
+  "achado:led-zeppelin-iv:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b15cb9fe86a979a5a5ca626",
+   "em": "2026-12-06T17:54-03:00"
+  },
+  "achado:led-zeppelin-iv:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b15cb9f5a62e4e01aeba38f",
+   "em": "2026-12-06T17:54-03:00"
+  },
+  "avulso:20261209T1900:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b15cba05a62e4e01aeba3d7",
+   "em": "2026-12-06T17:54-03:00"
+  },
+  "avulso:20261209T1900:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b15cba016ab0e50caabfd0b",
+   "em": "2026-12-06T17:54-03:00"
+  },
+  "materia:led-zeppelin-o2:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b15cba15a62e4e01aeba450",
+   "em": "2026-12-06T17:54-03:00"
   }
  }
 }
