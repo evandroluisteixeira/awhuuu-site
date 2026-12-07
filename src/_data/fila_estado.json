@@ -231,6 +231,36 @@
    "situacao": "no_buffer",
    "buffer": "6b15cba15a62e4e01aeba450",
    "em": "2026-12-06T17:54-03:00"
+  },
+  "materia:led-zeppelin-o2:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b161f8f33eb5c4cdc660032",
+   "em": "2026-12-06T23:53-03:00"
+  },
+  "materia:led-zeppelin-o2:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b161f9033eb5c4cdc66005e",
+   "em": "2026-12-06T23:53-03:00"
+  },
+  "achado:guitarra-konig:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b161f90214dac020930f322",
+   "em": "2026-12-06T23:53-03:00"
+  },
+  "achado:guitarra-konig:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b161f9133eb5c4cdc66009c",
+   "em": "2026-12-06T23:53-03:00"
+  },
+  "avulso:20261210T1700:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b161f921a952c2c384225e7",
+   "em": "2026-12-06T23:53-03:00"
+  },
+  "materia:sister-rosetta-tharpe:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b161f9333eb5c4cdc66011d",
+   "em": "2026-12-06T23:53-03:00"
   }
  }
 }
