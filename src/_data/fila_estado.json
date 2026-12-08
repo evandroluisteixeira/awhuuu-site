@@ -306,6 +306,31 @@
    "situacao": "no_buffer",
    "buffer": "6b177da22b7208a761420828",
    "em": "2026-12-08T00:46-03:00"
+  },
+  "bonde:2026-12-11:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b1827e84f6c5b0e95b84a45",
+   "em": "2026-12-08T12:53-03:00"
+  },
+  "bonde:2026-12-11:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b1827e856f97376bf16550a",
+   "em": "2026-12-08T12:53-03:00"
+  },
+  "materia:hound-dog:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b1827e8d136b16f6383142f",
+   "em": "2026-12-08T12:53-03:00"
+  },
+  "materia:hound-dog:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b1827e9d136b16f63831486",
+   "em": "2026-12-08T12:53-03:00"
+  },
+  "avulso:20261212T1700:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b1827ea3fa2347817b20235",
+   "em": "2026-12-08T12:53-03:00"
   }
  }
 }
