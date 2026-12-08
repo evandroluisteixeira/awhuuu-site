@@ -12,8 +12,8 @@
 3. Cada item tem: status, responsável, prazo, última atualização e evidência/link.
 4. Status permitidos: `A fazer` | `Em andamento` | `Aguardando Evandro` | `Aguardando aprovação` | `Agendado` | `Concluído` | `Bloqueado`
 5. Responsáveis:
-   - **Muse pré-produção** — rascunho, revisão e handoff. Não publica, não agenda, não numera Pedrada, não mexe em Buffer/Metricool.
-   - **Claude operação (“Administração da Awhuuu!”)** — site, Buffer, Metricool, Substack e loja. Única conversa que mexe na operação.
+   - **Muse** — pré-produção e execução quando Evandro pedir: rascunho, revisão, handoff, publicação e edição. Tudo que Muse fizer entra neste painel no mesmo dia, com data e evidência, para o Claude saber. Numeração de Pedrada continua sendo da operação, salvo decisão nova do Evandro.
+   - **Claude operação (“Administração da Awhuuu!”)** — site, Buffer, Metricool, Substack e loja. Lê este painel no início e atualiza no fim.
    - **Evandro** — aprova, publica no Substack, decide dinheiro e patrocínio.
 6. Decisão nova entra aqui no mesmo dia. Se uma conversa disser diferente deste arquivo, vale o arquivo até o Evandro decidir.
 
