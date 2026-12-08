@@ -21,7 +21,7 @@
 
 | Item | Tipo | Status | Responsável | Prazo | Última atualização | Evidência / link | Próximo passo |
 |---|---|---|---|---|---|---|---|
-| Shopee API — verificar se liberada e ativar vitrine automática | Vendas | Aguardando verificação | Claude operação | 09/12/2026 | 08/12/2026 | docs/ESTADO.md 04/12; Evandro: “já deve estar liberado” | Confirmar acesso e ligar vitrine automática |
+| Shopee API — verificar se liberada e ativar vitrine automática | Vendas | Aguardando aprovação | Claude operação | 11/12/2026 | 08/12/2026 | Protocolo 2128839626528604249 — resposta Shopee 04/12: liberação solicitada, em até 5 dias úteis no portal do afiliado; sem suporte da Shopee para uso da API, docs na Central do Afiliado | Conferir portal do afiliado em 11/12; se liberado, gravar SHOPEE_APP_ID/SECRET e rodar Vitrine Shopee |
 | Resposta automática de boas-vindas para quem curte/segue | Comunidade | A fazer | Muse pré-produção (rascunho) | — | 08/12/2026 | Histórico colado 08/12 | Preparar texto e avaliar ferramenta (não é o Beacons de comentário) |
 | Verificar Google Ads | Tráfego | A fazer | Claude operação | — | 08/12/2026 | Histórico colado 08/12 | Checar conta, objetivo e verba antes de criar campanha |
 | Anúncios Instagram Ozzy e Raul — disco não aparece na grade | Anúncios | A fazer | Muse pré-produção (rascunho) / Claude operação | — | 08/12/2026 | Histórico colado 08/12 — seguir padrão Kiss/Nirvana | Refazer capa/primeiro quadro com o disco em destaque |
