@@ -261,6 +261,51 @@
    "situacao": "no_buffer",
    "buffer": "6b161f9333eb5c4cdc66011d",
    "em": "2026-12-06T23:53-03:00"
+  },
+  "avulso:20261210T1700:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b177d9dfefd84487b3bfbbc",
+   "em": "2026-12-08T00:46-03:00"
+  },
+  "avulso:20261210T1700:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b177d9eca111b1e87286afc",
+   "em": "2026-12-08T00:46-03:00"
+  },
+  "materia:sister-rosetta-tharpe:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b177d9e8f7a00e624eef1da",
+   "em": "2026-12-08T00:46-03:00"
+  },
+  "materia:sister-rosetta-tharpe:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b177d9f633bd0885babf218",
+   "em": "2026-12-08T00:46-03:00"
+  },
+  "achado:elvis-30-hits:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b177d9f8f7a00e624eef209",
+   "em": "2026-12-08T00:46-03:00"
+  },
+  "achado:elvis-30-hits:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b177da0633bd0885babf247",
+   "em": "2026-12-08T00:46-03:00"
+  },
+  "bonde:2026-12-11:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b177da02b7208a7614207d7",
+   "em": "2026-12-08T00:46-03:00"
+  },
+  "achado:elvis-30-hits:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b177da1633bd0885babf288",
+   "em": "2026-12-08T00:46-03:00"
+  },
+  "materia:hound-dog:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b177da22b7208a761420828",
+   "em": "2026-12-08T00:46-03:00"
   }
  }
 }
