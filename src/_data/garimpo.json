@@ -3057,95 +3057,21 @@
      }
     ]
    }
-  ]
+  ],
+  "type-o-negative": []
  },
  "relatorio": {
-  "ac-dc": {
-   "anuncios_vistos": 350,
-   "produtos": 7,
-   "ofertas": 7,
-   "descartes": {
-    "anúncio suspeito": 104,
-    "outra banda": 112,
-    "disco fora da discografia": 10,
-    "vendedor com nota baixa": 42,
-    "não é CD nem vinil": 61
-   }
-  },
-  "the-beatles": {
-   "anuncios_vistos": 333,
-   "produtos": 10,
-   "ofertas": 14,
-   "descartes": {
-    "disco fora da discografia": 74,
-    "outra banda": 44,
-    "não é CD nem vinil": 64,
-    "anúncio suspeito": 72,
-    "preço fora da faixa": 8,
-    "vendedor com nota baixa": 19
-   }
-  },
-  "black-sabbath": {
-   "anuncios_vistos": 304,
-   "produtos": 14,
-   "ofertas": 16,
-   "descartes": {
-    "vendedor com nota baixa": 65,
-    "disco fora da discografia": 41,
-    "outra banda": 38,
-    "anúncio suspeito": 100,
-    "não é CD nem vinil": 19
-   }
-  },
-  "the-clash": {
-   "anuncios_vistos": 294,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "anúncio suspeito": 70,
-    "disco fora da discografia": 4,
-    "não é CD nem vinil": 28,
-    "outra banda": 188,
-    "vendedor com nota baixa": 4
-   }
-  },
-  "elvis-presley": {
-   "anuncios_vistos": 370,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 134,
-    "disco fora da discografia": 52,
-    "anúncio suspeito": 95,
-    "não é CD nem vinil": 78,
-    "vendedor com nota baixa": 8,
-    "preço fora da faixa": 3
-   }
-  },
-  "kiss": {
-   "anuncios_vistos": 528,
-   "produtos": 3,
+  "david-bowie": {
+   "anuncios_vistos": 345,
+   "produtos": 4,
    "ofertas": 4,
    "descartes": {
-    "outra banda": 211,
-    "disco fora da discografia": 40,
-    "não é CD nem vinil": 235,
-    "preço fora da faixa": 6,
+    "outra banda": 134,
+    "disco fora da discografia": 21,
     "vendedor com nota baixa": 9,
-    "anúncio suspeito": 17
-   }
-  },
-  "led-zeppelin": {
-   "anuncios_vistos": 508,
-   "produtos": 4,
-   "ofertas": 6,
-   "descartes": {
-    "disco fora da discografia": 40,
-    "vendedor com nota baixa": 27,
-    "anúncio suspeito": 68,
-    "outra banda": 319,
-    "não é CD nem vinil": 25,
-    "preço fora da faixa": 4
+    "preço fora da faixa": 2,
+    "anúncio suspeito": 117,
+    "não é CD nem vinil": 45
    }
   },
   "legiao-urbana": {
@@ -3154,45 +3080,10 @@
    "ofertas": 1,
    "descartes": {
     "disco fora da discografia": 23,
-    "outra banda": 72,
+    "outra banda": 73,
     "vendedor com nota baixa": 5,
-    "anúncio suspeito": 80,
-    "não é CD nem vinil": 37
-   }
-  },
-  "metallica": {
-   "anuncios_vistos": 298,
-   "produtos": 6,
-   "ofertas": 7,
-   "descartes": {
-    "disco fora da discografia": 28,
-    "não é CD nem vinil": 43,
-    "anúncio suspeito": 128,
-    "vendedor com nota baixa": 21,
-    "outra banda": 60
-   }
-  },
-  "os-mutantes": {
-   "anuncios_vistos": 457,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 435,
-    "disco fora da discografia": 7,
-    "anúncio suspeito": 14,
-    "não é CD nem vinil": 1
-   }
-  },
-  "nirvana": {
-   "anuncios_vistos": 186,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {
-    "disco fora da discografia": 6,
-    "anúncio suspeito": 49,
-    "outra banda": 72,
-    "vendedor com nota baixa": 4,
-    "não é CD nem vinil": 53
+    "anúncio suspeito": 78,
+    "não é CD nem vinil": 38
    }
   },
   "ozzy-osbourne": {
@@ -3200,9 +3091,9 @@
    "produtos": 3,
    "ofertas": 3,
    "descartes": {
-    "outra banda": 122,
+    "outra banda": 123,
     "vendedor com nota baixa": 24,
-    "não é CD nem vinil": 36,
+    "não é CD nem vinil": 35,
     "disco fora da discografia": 12,
     "anúncio suspeito": 63
    }
@@ -3220,89 +3111,15 @@
     "preço fora da faixa": 2
    }
   },
-  "queen": {
-   "anuncios_vistos": 488,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {
-    "não é CD nem vinil": 298,
-    "anúncio suspeito": 18,
-    "outra banda": 131,
-    "disco fora da discografia": 38,
-    "preço fora da faixa": 2
-   }
-  },
-  "ramones": {
-   "anuncios_vistos": 193,
-   "produtos": 9,
-   "ofertas": 9,
-   "descartes": {
-    "não é CD nem vinil": 6,
-    "outra banda": 117,
-    "vendedor com nota baixa": 17,
-    "disco fora da discografia": 10,
-    "preço fora da faixa": 2,
-    "anúncio suspeito": 16
-   }
-  },
-  "raul-seixas": {
-   "anuncios_vistos": 229,
-   "produtos": 4,
-   "ofertas": 4,
-   "descartes": {
-    "outra banda": 82,
-    "disco fora da discografia": 34,
-    "não é CD nem vinil": 17,
-    "vendedor com nota baixa": 18,
-    "anúncio suspeito": 68
-   }
-  },
-  "rita-lee": {
-   "anuncios_vistos": 393,
-   "produtos": 3,
-   "ofertas": 3,
-   "descartes": {
-    "outra banda": 278,
-    "disco fora da discografia": 11,
-    "vendedor com nota baixa": 26,
-    "não é CD nem vinil": 54,
-    "anúncio suspeito": 20
-   }
-  },
-  "the-rolling-stones": {
-   "anuncios_vistos": 439,
+  "type-o-negative": {
+   "anuncios_vistos": 140,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "outra banda": 161,
-    "anúncio suspeito": 129,
-    "vendedor com nota baixa": 25,
-    "disco fora da discografia": 68,
-    "não é CD nem vinil": 56
-   }
-  },
-  "sepultura": {
-   "anuncios_vistos": 340,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "vendedor com nota baixa": 13,
-    "anúncio suspeito": 10,
-    "disco fora da discografia": 6,
-    "outra banda": 307,
-    "não é CD nem vinil": 4
-   }
-  },
-  "titas": {
-   "anuncios_vistos": 708,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {
-    "outra banda": 653,
-    "vendedor com nota baixa": 4,
-    "anúncio suspeito": 3,
-    "disco fora da discografia": 9,
-    "não é CD nem vinil": 38
+    "vendedor com nota baixa": 5,
+    "outra banda": 83,
+    "anúncio suspeito": 42,
+    "não é CD nem vinil": 10
    }
   }
  }
