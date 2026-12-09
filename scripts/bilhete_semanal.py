@@ -141,7 +141,7 @@ def main():
         M += ["## Da loja do lobo", "", f"**[{peca['nome']}]({peca['link']})** · {peca.get('texto', '')} Feita sob demanda pela Uma Penca, entrega para todo o Brasil.", ""]
 
     M += ["---", "",
-          "**Quer mais do que o bilhete?** A assinatura do Awhuuu! (R$ 15 por mês ou R$ 150 por ano) leva a matéria da semana antes do site, "
+          "**Quer mais do que o bilhete?** A assinatura do Awhuuu! leva a matéria da semana antes do site, "
           "a Carta da Lua Cheia todo mês, com a agenda inteira e os achados do mês, e o texto longo só para assinantes. "
           "A Primeira Fila ainda manda a camiseta do lobo para a sua casa.", "",
           f"Responda este e-mail com o show que você vai ver. O lobo lê tudo. 🐺", ""]
@@ -193,7 +193,7 @@ def main():
             H.append(f"<a href='{e(peca['link'])}'><img src='{e(img)}' alt='{e(peca.get('imagem_alt', peca['nome']))}'></a>")
         H.append(f"<p>{e(peca.get('texto', ''))} Feita sob demanda pela Uma Penca, entrega para todo o Brasil.</p>")
     H += ["<hr>",
-          "<p><strong>Quer mais do que o bilhete?</strong> A assinatura do Awhuuu! (R$ 15 por mês ou R$ 150 por ano) leva a matéria da semana antes do site, "
+          "<p><strong>Quer mais do que o bilhete?</strong> A assinatura do Awhuuu! leva a matéria da semana antes do site, "
           "a Carta da Lua Cheia todo mês, com a agenda inteira e os achados do mês, e o texto longo só para assinantes. "
           "A Primeira Fila ainda manda a camiseta do lobo para a sua casa.</p>",
           f"<p><a href='{SUBSTACK}/subscribe'>Assinar o Awhuuu!</a></p>",
