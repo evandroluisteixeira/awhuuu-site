@@ -13,7 +13,9 @@
    100,
    700
   ],
-  "itens_por_banda_max": 24
+  "itens_por_banda_max": 24,
+  "bandas_por_rodada_fundo": 20,
+  "discos_por_banda_fundo": 15
  },
  "bandas": {
   "iron-maiden": [
@@ -530,6 +532,40 @@
     ]
    },
    {
+    "id": "the-beatles-please-please-me",
+    "banda": "the-beatles",
+    "disco": "Please Please Me",
+    "ano": "1963",
+    "nome": "Please Please Me (1963)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-the-beatles-please-please-me-emi/wdcdsmusic/f6d2c9dca3a411f0a0ba42010a480899/e7dbac5447c25dcf66e3e986f1ac9fa9.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 55,99",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-beatles-please-please-me-emi/p/fa65151235/li/lltj/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "Wdcdsmusic",
+      "nota_vendedor": 5,
+      "anuncio": "cd the beatles*/please please me"
+     },
+     {
+      "rotulo": "Vinil",
+      "preco": "R$ 433,96",
+      "preco_pix": "R$ 379,53",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-the-beatles-please-please-me-novo/p/ek4e05h2ah/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "nocnocestadosunidos",
+      "nota_vendedor": 5,
+      "anuncio": "LP The Beatles Please Please Me Novo"
+     }
+    ]
+   },
+   {
     "id": "the-beatles-beatles-for-sale",
     "banda": "the-beatles",
     "disco": "Beatles for Sale",
@@ -651,15 +687,37 @@
      },
      {
       "rotulo": "Vinil",
-      "preco": "R$ 597,99",
-      "preco_pix": "R$ 544,55",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-the-beatles-rubber-soul-180g-novo/p/ha40ecafg2/ms/clro/",
+      "preco": "R$ 394,36",
+      "preco_pix": "R$ 352,03",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-the-beatles-rubber-soul-novo/p/ccd9j7e0ge/ms/clro/",
       "loja": "Magalu",
       "precos_em": "2026-12-09",
       "origem": "garimpo",
       "vendedor": "nocnocestadosunidos",
       "nota_vendedor": 5,
-      "anuncio": "Vinil The Beatles Rubber Soul 180g Novo"
+      "anuncio": "LP The Beatles Rubber Soul Novo"
+     }
+    ]
+   },
+   {
+    "id": "the-beatles-sgt-peppers-lonely-hearts-club-band",
+    "banda": "the-beatles",
+    "disco": "Sgt. Pepper’s Lonely Hearts Club Band",
+    "ano": "1967",
+    "nome": "Sgt. Pepper’s Lonely Hearts Club Band (1967)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/lp-the-beatles-sgt-pepper-s-lonely-hearts-club-band-2017/nocnocestadosunidos/buybox-cpb076w8y6bb/e42c0e383ec8c78babca7dcdb493e09e.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "Vinil",
+      "preco": "R$ 479,12",
+      "preco_pix": "R$ 429,04",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-the-beatles-sgt-pepper-s-lonely-hearts-club-band-2017/p/cfc39fb8b5/md/cfma/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "nocnocestadosunidos",
+      "nota_vendedor": 5,
+      "anuncio": "LP The Beatles Sgt. Pepper's Lonely Hearts Club Band 2017"
      }
     ]
    },
@@ -814,6 +872,116 @@
     ]
    },
    {
+    "id": "black-sabbath-sabbath-bloody-sabbath",
+    "banda": "black-sabbath",
+    "disco": "Sabbath Bloody Sabbath",
+    "ano": "1973",
+    "nome": "Sabbath Bloody Sabbath (1973)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-black-sabbath-sabbath-bloody-sabbath-952762/wdcdsmusic/2a074212538f11f0a7b042010a480899/96768d7e0c3f6aafa64e8cb4a006469b.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 45,99",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-sabbath-bloody-sabbath-952762/p/gbd0h920kf/li/ldar/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "Wdcdsmusic",
+      "nota_vendedor": 5,
+      "anuncio": "CD Black Sabbath - Sabbath Bloody Sabbath - 952762"
+     }
+    ]
+   },
+   {
+    "id": "black-sabbath-sabotage",
+    "banda": "black-sabbath",
+    "disco": "Sabotage",
+    "ano": "1975",
+    "nome": "Sabotage (1975)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-black-sabbath-sabotage-952762/wdcdsmusic/bcb1dde60a7f11eca77a4201ac185013/e8673d8f20fceeeabded271cac93e417.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 40,99",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-sabotage-952762/p/hgc34j14f6/li/ldar/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "Wdcdsmusic",
+      "nota_vendedor": 5,
+      "anuncio": "CD Black Sabbath - Sabotage - 952762"
+     }
+    ]
+   },
+   {
+    "id": "black-sabbath-technical-ecstasy",
+    "banda": "black-sabbath",
+    "disco": "Technical Ecstasy",
+    "ano": "1976",
+    "nome": "Technical Ecstasy (1976)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-black-sabbath-technical-ecstasy-bmg/wdcdsmusic/0237841c539011f092e042010a480899/c4fe43081bc577303f9525f56bf189c2.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 45,99",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-technical-ecstasy-bmg/p/dk81d1dhd2/li/hqlv/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "Wdcdsmusic",
+      "nota_vendedor": 5,
+      "anuncio": "Cd black sabbath technical ecstasy - BMG"
+     }
+    ]
+   },
+   {
+    "id": "black-sabbath-never-say-die",
+    "banda": "black-sabbath",
+    "disco": "Never Say Die!",
+    "ano": "1978",
+    "nome": "Never Say Die! (1978)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-black-sabbath-never-say-die-abril-music/wdcdsmusic/4b86cc6e538f11f0babe42010a480899/1c677e0af03465979cea667d4b42580f.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 50,99",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-never-say-die-abril-music/p/ge5442e96k/li/leso/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "Wdcdsmusic",
+      "nota_vendedor": 5,
+      "anuncio": "Cd black sabbath never say die - ABRIL MUSIC"
+     }
+    ]
+   },
+   {
+    "id": "black-sabbath-heaven-and-hell",
+    "banda": "black-sabbath",
+    "disco": "Heaven and Hell",
+    "ano": "1980",
+    "nome": "Heaven and Hell (1980)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-black-sabbath-heaven-and-hell-voice-music/wdcdsmusic/6b2cedf0538f11f09bfc42010a480899/f15fa411958314aae44fadb06c4774de.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 45,99",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-heaven-and-hell-voice-music/p/da2hg8g7jb/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "Wdcdsmusic",
+      "nota_vendedor": 5,
+      "anuncio": "Cd black sabbath heaven and hell - Voice Music"
+     }
+    ]
+   },
+   {
     "id": "black-sabbath-mob-rules",
     "banda": "black-sabbath",
     "disco": "Mob Rules",
@@ -832,6 +1000,28 @@
       "vendedor": "Wdcdsmusic",
       "nota_vendedor": 5,
       "anuncio": "cd black sabbath*/ mob rules"
+     }
+    ]
+   },
+   {
+    "id": "black-sabbath-seventh-star",
+    "banda": "black-sabbath",
+    "disco": "Seventh Star",
+    "ano": "1986",
+    "nome": "Seventh Star (1986)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-black-sabbath-featuring-tony-iommi-seventh-star-abril-music/wdcdsmusic/436b2dda539011f08a6942010a480899/21712203b49782d9f4a9ec0c69f678ab.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 78,99",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-featuring-tony-iommi-seventh-star-abril-music/p/kebhc54k0f/li/hqlv/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "Wdcdsmusic",
+      "nota_vendedor": 5,
+      "anuncio": "Cd Black Sabbath - Featuring Tony Iommi Seventh Star - Abril Music"
      }
     ]
    },
@@ -1183,7 +1373,7 @@
     ]
    },
    {
-    "id": "led-zeppelin-led-zeppelin-iv",
+    "id": "led-zeppelin-",
     "banda": "led-zeppelin",
     "disco": "[Led Zeppelin IV]",
     "ano": "1971",
@@ -1261,7 +1451,30 @@
     ]
    }
   ],
-  "legiao-urbana": [],
+  "legiao-urbana": [
+   {
+    "id": "legiao-urbana-que-pais-e-este",
+    "banda": "legiao-urbana",
+    "disco": "Que país é este: 1978/1987",
+    "ano": "1987",
+    "nome": "Que país é este: 1978/1987 (1987)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/legiao-urbana-que-pais-e-este-cd-digipack-emi-music/xandymusic/ec0edb8a418411f0ada842010a480899/540ccee0ccd63caee16082a2b9069c7e.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 49,99",
+      "preco_pix": "R$ 43,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/legiao-urbana-que-pais-e-este-cd-digipack-emi-music/p/ca34536fke/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "Legião Urbana Que País é Este Cd Digipack - EMI MUSIC"
+     }
+    ]
+   }
+  ],
   "little-richard": [],
   "living-colour": [],
   "mamonas-assassinas": [],
@@ -2356,8 +2569,164 @@
     ]
    }
   ],
-  "raul-seixas": [],
-  "rita-lee": [],
+  "raul-seixas": [
+   {
+    "id": "raul-seixas-raul-rock-seixas",
+    "banda": "raul-seixas",
+    "disco": "Raul Rock Seixas",
+    "ano": "1977",
+    "nome": "Raul Rock Seixas (1977)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-raul-seixas-raul-rock-seixas-lacrado-universal-music/wdcdsmusic/6f29a4d2119211f0b21642010a480843/ff8a86796203b7ca767f609de909983e.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 45,99",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-raul-seixas-raul-rock-seixas-lacrado-universal-music/p/ebkda087da/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "Wdcdsmusic",
+      "nota_vendedor": 5,
+      "anuncio": "Cd Raul Seixas*/ Raul Rock Seixas (lacrado)"
+     }
+    ]
+   },
+   {
+    "id": "raul-seixas-mata-virgem",
+    "banda": "raul-seixas",
+    "disco": "Mata virgem",
+    "ano": "1978",
+    "nome": "Mata virgem (1978)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-raul-seixas-mata-virgem-warner/xandymusic/d877f1803ce611f09e0e42010a480899/1b5f94352e2ae0366f97d52a5c672361.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 49,99",
+      "preco_pix": "R$ 43,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-raul-seixas-mata-virgem-warner/p/bbe7cejahb/ms/rnri/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "CD Raul Seixas Mata Virgem - WARNER"
+     }
+    ]
+   },
+   {
+    "id": "raul-seixas-por-quem-os-sinos-dobram",
+    "banda": "raul-seixas",
+    "disco": "Por quem os sinos dobram",
+    "ano": "1979",
+    "nome": "Por quem os sinos dobram (1979)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-raul-seixas-por-quem-os-sinos-dobram-warner/xandymusic/802f4d003ce811f0994342010a480899/bfadacf9ae227f8473c31324cadb93c7.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 49,99",
+      "preco_pix": "R$ 43,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-raul-seixas-por-quem-os-sinos-dobram-warner/p/db74bbk91e/ms/rnri/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "Cd Raul Seixas - Por Quem Os Sinos Dobram - WARNER"
+     }
+    ]
+   },
+   {
+    "id": "raul-seixas-a-panela-do-diabo",
+    "banda": "raul-seixas",
+    "disco": "A panela do Diabo",
+    "ano": "1989",
+    "nome": "A panela do Diabo (1989)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-raul-seixas-marcelo-nova-a-panela-do-diabo-warner-music/xandymusic/d3ce2b663ce811f0a38b42010a480899/eacc18bd644e0953154012857cc65e6f.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 49,99",
+      "preco_pix": "R$ 43,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-raul-seixas-marcelo-nova-a-panela-do-diabo-warner-music/p/ja62aj696c/ms/rnri/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "Cd raul seixas & marcelo nova - a panela do diabo"
+     }
+    ]
+   }
+  ],
+  "rita-lee": [
+   {
+    "id": "rita-lee-build-up",
+    "banda": "rita-lee",
+    "disco": "Build Up",
+    "ano": "1970",
+    "nome": "Build Up (1970)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-rita-lee-build-up-1970/xandymusic/b213d53a3d8711f0b1d142010a480899/19ccb5717fefbc2a4e03f27b79c7aed2.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 99,99",
+      "preco_pix": "R$ 87,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-rita-lee-build-up-1970/p/fdecd6k817/ms/mspp/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "CD Rita Lee - Build Up (1970)"
+     }
+    ]
+   },
+   {
+    "id": "rita-lee-saude",
+    "banda": "rita-lee",
+    "disco": "Saúde",
+    "ano": "1981",
+    "nome": "Saúde (1981)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-rita-lee-rita-lee-1981-saude/xandymusic/dab9e9023d8711f0a75342010a480899/1b0b272b7c47fc0547de3073d65ccfe7.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 99,99",
+      "preco_pix": "R$ 87,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-rita-lee-rita-lee-1981-saude/p/jea7egfjj7/ms/mspp/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "CD Rita Lee - Rita Lee (1981 - Saúde)"
+     }
+    ]
+   },
+   {
+    "id": "rita-lee-rita-lee-e-roberto-de-carvalho",
+    "banda": "rita-lee",
+    "disco": "Rita Lee e Roberto de Carvalho",
+    "ano": "1990",
+    "nome": "Rita Lee e Roberto de Carvalho (1990)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-rita-lee-rita-lee-e-roberto-de-carvalho-1982/xandymusic/fc3917603d8711f0b05742010a480899/5ede842fac03c608a594b4ffccf6ec7d.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 129,99",
+      "preco_pix": "R$ 114,39",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-rita-lee-rita-lee-e-roberto-de-carvalho-1982/p/cf6je7bf30/ms/mspp/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "CD Rita Lee - Rita Lee e Roberto de Carvalho (1982)"
+     }
+    ]
+   }
+  ],
   "the-rolling-stones": [],
   "the-runaways": [],
   "rush": [
@@ -2483,7 +2852,30 @@
     ]
    }
   ],
-  "titas": [],
+  "titas": [
+   {
+    "id": "titas-as-dez-mais",
+    "banda": "titas",
+    "disco": "As dez mais",
+    "ano": "1999",
+    "nome": "As dez mais (1999)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-titas-as-dez-mais-warner/wdcdsmusic/e726e528696911ecbe334201ac18503a/fbf2ba9dc65a21533f5a61cc77d9196f.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 30,99",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-titas-as-dez-mais-warner/p/jdf4hd592e/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "Wdcdsmusic",
+      "nota_vendedor": 5,
+      "anuncio": "CD Titãs - As Dez Mais - WARNER"
+     }
+    ]
+   }
+  ],
   "tom-ze": [],
   "the-warning": [
    {
@@ -2509,839 +2901,408 @@
     ]
    }
   ],
-  "the-who": []
+  "the-who": [],
+  "ac-dc": [
+   {
+    "id": "ac-dc-high-voltage",
+    "banda": "ac-dc",
+    "disco": "High Voltage",
+    "ano": "1975",
+    "nome": "High Voltage (1975)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ac-dc-high-voltage-atco/wdcdsmusic/3940c848181911edb3ec4201ac185079/51cd54283e75b101949db03e88d196c6.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 45,99",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-high-voltage-atco/p/gj1k0kedgh/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "Wdcdsmusic",
+      "nota_vendedor": 5,
+      "anuncio": "Cd Ac/Dc High Voltage - Atco"
+     }
+    ]
+   },
+   {
+    "id": "ac-dc-highway-to-hell",
+    "banda": "ac-dc",
+    "disco": "Highway to Hell",
+    "ano": "1979",
+    "nome": "Highway to Hell (1979)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ac-dc-highway-to-hell-importado-atco-records/wdcdsmusic/64749a58e38d11ee84f44201ac185040/dfdc2829f08fbedb2098ae4e7f606214.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 50,99",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-highway-to-hell-importado-atco-records/p/ca6f6jgha7/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "Wdcdsmusic",
+      "nota_vendedor": 5,
+      "anuncio": "Cd AC/DC Highway To Hell (importado) - ATCO Records"
+     }
+    ]
+   },
+   {
+    "id": "ac-dc-back-in-black",
+    "banda": "ac-dc",
+    "disco": "Back in Black",
+    "ano": "1980",
+    "nome": "Back in Black (1980)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ac-dc-back-in-black-lc-acrilico/wdcdsmusic/2f2ae438181411eda72b4201ac185079/4fe5e245f6577b8a7468950f8f796c88.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 45,99",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-back-in-black-lc-acrilico/p/kacd6acd2k/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "Wdcdsmusic",
+      "nota_vendedor": 5,
+      "anuncio": "Cd Ac Dc Back In Black LC acrilico"
+     }
+    ]
+   },
+   {
+    "id": "ac-dc-for-those-about-to-rock",
+    "banda": "ac-dc",
+    "disco": "For Those About to Rock (We Salute You)",
+    "ano": "1981",
+    "nome": "For Those About to Rock (We Salute You) (1981)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ac-dc-for-those-about-to-rock-953093/xandymusic/57bca6803cbe11f0b88842010a480899/c1b8af964a444eea298a36fb5765a99c.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 49,99",
+      "preco_pix": "R$ 43,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-for-those-about-to-rock-953093/p/he0k3b1chd/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "CD Ac Dc - For Those About To Rock - 953093"
+     }
+    ]
+   },
+   {
+    "id": "ac-dc-fly-on-the-wall",
+    "banda": "ac-dc",
+    "disco": "Fly on the Wall",
+    "ano": "1985",
+    "nome": "Fly on the Wall (1985)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ac-dc-fly-on-the-wall-953093/xandymusic/7b499ec83cbe11f0909d42010a480899/445ca1bd8ec11f21bb889b4d22be0fcf.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 49,99",
+      "preco_pix": "R$ 43,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-fly-on-the-wall-953093/p/kfg88f7eeg/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "CD Ac Dc - Fly On The Wall - 953093"
+     }
+    ]
+   },
+   {
+    "id": "ac-dc-black-ice",
+    "banda": "ac-dc",
+    "disco": "Black Ice",
+    "ano": "2008",
+    "nome": "Black Ice (2008)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ac-dc-black-ice-953093/xandymusic/716489743cbc11f09f9942010a480899/4d4adb46b701b28660602d79d33ee441.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 49,99",
+      "preco_pix": "R$ 43,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-black-ice-953093/p/bh5jkk56bk/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "CD Ac Dc - Black Ice - 953093"
+     }
+    ]
+   },
+   {
+    "id": "ac-dc-rock-or-bust",
+    "banda": "ac-dc",
+    "disco": "Rock or Bust",
+    "ano": "2014",
+    "nome": "Rock or Bust (2014)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ac-dc-rock-or-bust-953093/xandymusic/8c51b1a83cbc11f0bb5142010a480899/17a94f872b1ea62d83747f367451cc15.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 49,99",
+      "preco_pix": "R$ 43,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-rock-or-bust-953093/p/gde8ek91k5/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "CD Ac Dc - Rock Or Bust - 953093"
+     }
+    ]
+   }
+  ]
  },
  "relatorio": {
-  "against-me": {
-   "anuncios_vistos": 40,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 40
-   }
-  },
-  "alice-in-chains": {
-   "anuncios_vistos": 71,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {
-    "outra banda": 10,
-    "disco fora da discografia": 8,
-    "vendedor com nota baixa": 2,
-    "não é CD nem vinil": 13,
-    "anúncio suspeito": 36
-   }
-  },
-  "alien-weaponry": {
-   "anuncios_vistos": 113,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 113
-   }
-  },
-  "angra": {
-   "anuncios_vistos": 7,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 3,
-    "vendedor com nota baixa": 1,
-    "anúncio suspeito": 2,
-    "não é CD nem vinil": 1
-   }
-  },
-  "arandu-arakuaa": {
-   "anuncios_vistos": 117,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 117
-   }
-  },
-  "arch-enemy": {
-   "anuncios_vistos": 54,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {
-    "vendedor com nota baixa": 4,
-    "não é CD nem vinil": 3,
-    "anúncio suspeito": 9,
-    "outra banda": 36
-   }
-  },
-  "bad-brains": {
-   "anuncios_vistos": 58,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 57,
-    "anúncio suspeito": 1
-   }
-  },
-  "barao-vermelho": {
-   "anuncios_vistos": 10,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "disco fora da discografia": 5,
-    "outra banda": 4,
-    "anúncio suspeito": 1
-   }
-  },
-  "the-beatles": {
-   "anuncios_vistos": 81,
-   "produtos": 8,
-   "ofertas": 11,
-   "descartes": {
-    "disco fora da discografia": 36,
-    "outra banda": 13,
-    "não é CD nem vinil": 6,
-    "anúncio suspeito": 3,
-    "preço fora da faixa": 2,
-    "vendedor com nota baixa": 6
-   }
-  },
-  "big-mama-thornton": {
-   "anuncios_vistos": 10,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 10
-   }
-  },
-  "bikini-kill": {
-   "anuncios_vistos": 116,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 116
-   }
-  },
-  "black-sabbath": {
-   "anuncios_vistos": 65,
-   "produtos": 8,
-   "ofertas": 10,
-   "descartes": {
-    "vendedor com nota baixa": 20,
-    "disco fora da discografia": 14,
-    "outra banda": 12,
-    "anúncio suspeito": 6,
-    "não é CD nem vinil": 1
-   }
-  },
-  "bo-diddley": {
-   "anuncios_vistos": 64,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 64
-   }
-  },
-  "cazuza": {
-   "anuncios_vistos": 44,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 31,
-    "anúncio suspeito": 1,
-    "disco fora da discografia": 9,
-    "vendedor com nota baixa": 3
-   }
-  },
-  "chuck-berry": {
-   "anuncios_vistos": 9,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 6,
-    "anúncio suspeito": 2,
-    "disco fora da discografia": 1
-   }
-  },
-  "the-clash": {
-   "anuncios_vistos": 68,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "anúncio suspeito": 21,
-    "disco fora da discografia": 3,
-    "não é CD nem vinil": 9,
-    "outra banda": 33,
-    "vendedor com nota baixa": 2
-   }
-  },
-  "crypta": {
-   "anuncios_vistos": 5,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 3,
-    "não é CD nem vinil": 2
-   }
-  },
-  "the-cure": {
-   "anuncios_vistos": 79,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 68,
-    "não é CD nem vinil": 1,
-    "disco fora da discografia": 8,
-    "anúncio suspeito": 1,
-    "vendedor com nota baixa": 1
-   }
-  },
-  "colera": {
-   "anuncios_vistos": 120,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 111,
-    "disco fora da discografia": 4,
-    "vendedor com nota baixa": 5
-   }
-  },
-  "david-bowie": {
-   "anuncios_vistos": 62,
-   "produtos": 4,
-   "ofertas": 4,
-   "descartes": {
-    "outra banda": 46,
-    "disco fora da discografia": 8,
-    "vendedor com nota baixa": 3,
-    "preço fora da faixa": 1
-   }
-  },
-  "deep-purple": {
-   "anuncios_vistos": 62,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {
-    "anúncio suspeito": 27,
-    "disco fora da discografia": 19,
-    "vendedor com nota baixa": 4,
-    "não é CD nem vinil": 1,
-    "outra banda": 9
-   }
-  },
-  "elvis-presley": {
-   "anuncios_vistos": 84,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 25,
-    "disco fora da discografia": 19,
-    "anúncio suspeito": 15,
-    "não é CD nem vinil": 20,
-    "vendedor com nota baixa": 5
-   }
-  },
-  "europe": {
-   "anuncios_vistos": 59,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 59
-   }
-  },
-  "fishbone": {
-   "anuncios_vistos": 120,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 120
-   }
-  },
-  "foo-fighters": {
-   "anuncios_vistos": 90,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {
-    "anúncio suspeito": 9,
-    "disco fora da discografia": 8,
-    "vendedor com nota baixa": 6,
-    "outra banda": 61,
-    "não é CD nem vinil": 5
-   }
-  },
-  "gilberto-gil": {
-   "anuncios_vistos": 70,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 66,
-    "não é CD nem vinil": 1,
-    "anúncio suspeito": 1,
-    "disco fora da discografia": 2
-   }
-  },
-  "gojira": {
-   "anuncios_vistos": 18,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "anúncio suspeito": 1,
-    "vendedor com nota baixa": 1,
-    "outra banda": 16
-   }
-  },
-  "inocentes": {
-   "anuncios_vistos": 20,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "disco fora da discografia": 1,
-    "outra banda": 16,
-    "anúncio suspeito": 2,
-    "não é CD nem vinil": 1
-   }
-  },
-  "ira": {
-   "anuncios_vistos": 120,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 108,
-    "disco fora da discografia": 6,
-    "anúncio suspeito": 4,
-    "não é CD nem vinil": 1,
-    "vendedor com nota baixa": 1
-   }
-  },
-  "iron-maiden": {
-   "anuncios_vistos": 80,
-   "produtos": 15,
-   "ofertas": 15,
-   "descartes": {
-    "disco fora da discografia": 16,
-    "vendedor com nota baixa": 22,
-    "outra banda": 1,
-    "preço fora da faixa": 1,
-    "não é CD nem vinil": 19
-   }
-  },
-  "jimi-hendrix": {
-   "anuncios_vistos": 42,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "anúncio suspeito": 10,
-    "outra banda": 10,
-    "disco fora da discografia": 14,
-    "não é CD nem vinil": 8
-   }
-  },
-  "joan-jett": {
-   "anuncios_vistos": 9,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 2,
-    "não é CD nem vinil": 2,
-    "disco fora da discografia": 5
-   }
-  },
-  "joy-division": {
-   "anuncios_vistos": 4,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "disco fora da discografia": 4
-   }
-  },
-  "judas-priest": {
-   "anuncios_vistos": 33,
-   "produtos": 3,
-   "ofertas": 3,
-   "descartes": {
-    "disco fora da discografia": 7,
-    "não é CD nem vinil": 3,
-    "vendedor com nota baixa": 11,
-    "anúncio suspeito": 7,
-    "outra banda": 2
-   }
-  },
-  "kiss": {
-   "anuncios_vistos": 120,
-   "produtos": 3,
-   "ofertas": 4,
-   "descartes": {
-    "outra banda": 29,
-    "disco fora da discografia": 31,
-    "não é CD nem vinil": 46,
-    "preço fora da faixa": 2,
-    "vendedor com nota baixa": 4,
-    "anúncio suspeito": 3
-   }
-  },
-  "led-zeppelin": {
-   "anuncios_vistos": 60,
-   "produtos": 4,
-   "ofertas": 6,
-   "descartes": {
-    "disco fora da discografia": 19,
-    "vendedor com nota baixa": 8,
-    "anúncio suspeito": 7,
-    "outra banda": 14,
-    "não é CD nem vinil": 2,
-    "preço fora da faixa": 2
-   }
-  },
-  "legiao-urbana": {
-   "anuncios_vistos": 24,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "disco fora da discografia": 7,
-    "outra banda": 9,
-    "vendedor com nota baixa": 1,
-    "anúncio suspeito": 4,
-    "não é CD nem vinil": 3
-   }
-  },
-  "little-richard": {
-   "anuncios_vistos": 9,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 7,
-    "disco fora da discografia": 2
-   }
-  },
-  "living-colour": {
-   "anuncios_vistos": 61,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 61
-   }
-  },
-  "mamonas-assassinas": {
-   "anuncios_vistos": 28,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "disco fora da discografia": 5,
-    "anúncio suspeito": 1,
-    "outra banda": 21,
-    "não é CD nem vinil": 1
-   }
-  },
-  "as-mercenarias": {
-   "anuncios_vistos": 120,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 120
-   }
-  },
-  "metallica": {
-   "anuncios_vistos": 78,
-   "produtos": 6,
-   "ofertas": 7,
-   "descartes": {
-    "não é CD nem vinil": 12,
-    "disco fora da discografia": 22,
-    "anúncio suspeito": 11,
-    "vendedor com nota baixa": 11,
-    "outra banda": 13
-   }
-  },
-  "motorhead": {
-   "anuncios_vistos": 47,
+  "ac-dc": {
+   "anuncios_vistos": 350,
    "produtos": 7,
    "ofertas": 7,
    "descartes": {
-    "anúncio suspeito": 3,
-    "preço fora da faixa": 1,
-    "disco fora da discografia": 14,
-    "vendedor com nota baixa": 8,
-    "outra banda": 8,
-    "não é CD nem vinil": 4
+    "anúncio suspeito": 104,
+    "outra banda": 112,
+    "disco fora da discografia": 10,
+    "vendedor com nota baixa": 42,
+    "não é CD nem vinil": 61
    }
   },
-  "os-mutantes": {
-   "anuncios_vistos": 90,
+  "the-beatles": {
+   "anuncios_vistos": 333,
+   "produtos": 10,
+   "ofertas": 14,
+   "descartes": {
+    "disco fora da discografia": 74,
+    "outra banda": 44,
+    "não é CD nem vinil": 64,
+    "anúncio suspeito": 72,
+    "preço fora da faixa": 8,
+    "vendedor com nota baixa": 19
+   }
+  },
+  "black-sabbath": {
+   "anuncios_vistos": 304,
+   "produtos": 14,
+   "ofertas": 16,
+   "descartes": {
+    "vendedor com nota baixa": 65,
+    "disco fora da discografia": 41,
+    "outra banda": 38,
+    "anúncio suspeito": 100,
+    "não é CD nem vinil": 19
+   }
+  },
+  "the-clash": {
+   "anuncios_vistos": 294,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "outra banda": 87,
-    "disco fora da discografia": 3
+    "anúncio suspeito": 70,
+    "disco fora da discografia": 4,
+    "não é CD nem vinil": 28,
+    "outra banda": 188,
+    "vendedor com nota baixa": 4
    }
   },
-  "nacao-zumbi": {
-   "anuncios_vistos": 8,
+  "elvis-presley": {
+   "anuncios_vistos": 370,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "outra banda": 4,
-    "vendedor com nota baixa": 2,
-    "disco fora da discografia": 1,
-    "anúncio suspeito": 1
-   }
-  },
-  "nervosa": {
-   "anuncios_vistos": 98,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {
-    "outra banda": 94,
-    "disco fora da discografia": 2,
-    "vendedor com nota baixa": 1
-   }
-  },
-  "nirvana": {
-   "anuncios_vistos": 19,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {
-    "disco fora da discografia": 4,
-    "anúncio suspeito": 2,
-    "outra banda": 5,
-    "vendedor com nota baixa": 2,
-    "não é CD nem vinil": 5
-   }
-  },
-  "ozzy-osbourne": {
-   "anuncios_vistos": 31,
-   "produtos": 3,
-   "ofertas": 3,
-   "descartes": {
-    "outra banda": 5,
+    "outra banda": 134,
+    "disco fora da discografia": 52,
+    "anúncio suspeito": 95,
+    "não é CD nem vinil": 78,
     "vendedor com nota baixa": 8,
-    "não é CD nem vinil": 10,
-    "disco fora da discografia": 4,
-    "anúncio suspeito": 1
+    "preço fora da faixa": 3
    }
   },
-  "os-paralamas-do-sucesso": {
-   "anuncios_vistos": 23,
-   "produtos": 2,
-   "ofertas": 2,
-   "descartes": {
-    "anúncio suspeito": 3,
-    "disco fora da discografia": 7,
-    "vendedor com nota baixa": 10,
-    "outra banda": 1
-   }
-  },
-  "patti-smith": {
-   "anuncios_vistos": 61,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {
-    "outra banda": 50,
-    "não é CD nem vinil": 3,
-    "anúncio suspeito": 6
-   }
-  },
-  "pearl-jam": {
-   "anuncios_vistos": 23,
+  "kiss": {
+   "anuncios_vistos": 528,
    "produtos": 3,
    "ofertas": 4,
    "descartes": {
-    "não é CD nem vinil": 4,
-    "anúncio suspeito": 3,
-    "outra banda": 3,
-    "vendedor com nota baixa": 6,
-    "disco fora da discografia": 3
+    "outra banda": 211,
+    "disco fora da discografia": 40,
+    "não é CD nem vinil": 235,
+    "preço fora da faixa": 6,
+    "vendedor com nota baixa": 9,
+    "anúncio suspeito": 17
    }
   },
-  "pink-floyd": {
-   "anuncios_vistos": 72,
-   "produtos": 8,
-   "ofertas": 8,
+  "led-zeppelin": {
+   "anuncios_vistos": 508,
+   "produtos": 4,
+   "ofertas": 6,
    "descartes": {
-    "vendedor com nota baixa": 14,
-    "outra banda": 10,
-    "não é CD nem vinil": 9,
-    "anúncio suspeito": 8,
-    "disco fora da discografia": 15,
-    "preço fora da faixa": 1
+    "disco fora da discografia": 40,
+    "vendedor com nota baixa": 27,
+    "anúncio suspeito": 68,
+    "outra banda": 319,
+    "não é CD nem vinil": 25,
+    "preço fora da faixa": 4
    }
   },
-  "pitty": {
-   "anuncios_vistos": 27,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "anúncio suspeito": 8,
-    "disco fora da discografia": 2,
-    "outra banda": 11,
-    "vendedor com nota baixa": 6
-   }
-  },
-  "pixies": {
-   "anuncios_vistos": 3,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 3
-   }
-  },
-  "plebe-rude": {
-   "anuncios_vistos": 4,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 3,
-    "vendedor com nota baixa": 1
-   }
-  },
-  "queen": {
-   "anuncios_vistos": 120,
+  "legiao-urbana": {
+   "anuncios_vistos": 221,
    "produtos": 1,
    "ofertas": 1,
    "descartes": {
-    "não é CD nem vinil": 47,
-    "outra banda": 31,
-    "anúncio suspeito": 6,
-    "disco fora da discografia": 34,
-    "preço fora da faixa": 1
+    "disco fora da discografia": 23,
+    "outra banda": 72,
+    "vendedor com nota baixa": 5,
+    "anúncio suspeito": 80,
+    "não é CD nem vinil": 37
    }
   },
-  "radiohead": {
-   "anuncios_vistos": 16,
+  "metallica": {
+   "anuncios_vistos": 298,
+   "produtos": 6,
+   "ofertas": 7,
+   "descartes": {
+    "disco fora da discografia": 28,
+    "não é CD nem vinil": 43,
+    "anúncio suspeito": 128,
+    "vendedor com nota baixa": 21,
+    "outra banda": 60
+   }
+  },
+  "os-mutantes": {
+   "anuncios_vistos": 457,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 435,
+    "disco fora da discografia": 7,
+    "anúncio suspeito": 14,
+    "não é CD nem vinil": 1
+   }
+  },
+  "nirvana": {
+   "anuncios_vistos": 186,
+   "produtos": 1,
+   "ofertas": 1,
+   "descartes": {
+    "disco fora da discografia": 6,
+    "anúncio suspeito": 49,
+    "outra banda": 72,
+    "vendedor com nota baixa": 4,
+    "não é CD nem vinil": 53
+   }
+  },
+  "ozzy-osbourne": {
+   "anuncios_vistos": 263,
    "produtos": 3,
    "ofertas": 3,
    "descartes": {
-    "outra banda": 5,
-    "anúncio suspeito": 5,
-    "não é CD nem vinil": 2,
-    "disco fora da discografia": 1
+    "outra banda": 122,
+    "vendedor com nota baixa": 24,
+    "não é CD nem vinil": 36,
+    "disco fora da discografia": 12,
+    "anúncio suspeito": 63
    }
   },
-  "rage-against-the-machine": {
-   "anuncios_vistos": 56,
-   "produtos": 0,
-   "ofertas": 0,
+  "pink-floyd": {
+   "anuncios_vistos": 331,
+   "produtos": 8,
+   "ofertas": 8,
    "descartes": {
-    "não é CD nem vinil": 7,
-    "disco fora da discografia": 2,
-    "anúncio suspeito": 30,
-    "outra banda": 17
+    "vendedor com nota baixa": 28,
+    "outra banda": 63,
+    "não é CD nem vinil": 56,
+    "anúncio suspeito": 135,
+    "disco fora da discografia": 16,
+    "preço fora da faixa": 2
    }
   },
-  "raimundos": {
-   "anuncios_vistos": 37,
-   "produtos": 2,
-   "ofertas": 2,
+  "queen": {
+   "anuncios_vistos": 488,
+   "produtos": 1,
+   "ofertas": 1,
    "descartes": {
-    "disco fora da discografia": 6,
-    "outra banda": 26,
-    "anúncio suspeito": 2,
-    "vendedor com nota baixa": 1
+    "não é CD nem vinil": 298,
+    "anúncio suspeito": 18,
+    "outra banda": 131,
+    "disco fora da discografia": 38,
+    "preço fora da faixa": 2
    }
   },
   "ramones": {
-   "anuncios_vistos": 50,
+   "anuncios_vistos": 193,
    "produtos": 9,
    "ofertas": 9,
    "descartes": {
-    "não é CD nem vinil": 1,
-    "outra banda": 18,
-    "vendedor com nota baixa": 8,
+    "não é CD nem vinil": 6,
+    "outra banda": 117,
+    "vendedor com nota baixa": 17,
     "disco fora da discografia": 10,
-    "preço fora da faixa": 1,
-    "anúncio suspeito": 2
-   }
-  },
-  "ratos-de-porao": {
-   "anuncios_vistos": 73,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {
-    "vendedor com nota baixa": 14,
-    "anúncio suspeito": 24,
-    "outra banda": 28,
-    "disco fora da discografia": 4,
-    "não é CD nem vinil": 1
+    "preço fora da faixa": 2,
+    "anúncio suspeito": 16
    }
   },
   "raul-seixas": {
-   "anuncios_vistos": 12,
-   "produtos": 0,
-   "ofertas": 0,
+   "anuncios_vistos": 229,
+   "produtos": 4,
+   "ofertas": 4,
    "descartes": {
-    "outra banda": 3,
-    "disco fora da discografia": 4,
-    "não é CD nem vinil": 2,
-    "vendedor com nota baixa": 3
+    "outra banda": 82,
+    "disco fora da discografia": 34,
+    "não é CD nem vinil": 17,
+    "vendedor com nota baixa": 18,
+    "anúncio suspeito": 68
    }
   },
   "rita-lee": {
-   "anuncios_vistos": 64,
-   "produtos": 0,
-   "ofertas": 0,
+   "anuncios_vistos": 393,
+   "produtos": 3,
+   "ofertas": 3,
    "descartes": {
-    "outra banda": 59,
-    "disco fora da discografia": 2,
-    "vendedor com nota baixa": 3
+    "outra banda": 278,
+    "disco fora da discografia": 11,
+    "vendedor com nota baixa": 26,
+    "não é CD nem vinil": 54,
+    "anúncio suspeito": 20
    }
   },
   "the-rolling-stones": {
-   "anuncios_vistos": 69,
+   "anuncios_vistos": 439,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "outra banda": 24,
-    "anúncio suspeito": 19,
-    "vendedor com nota baixa": 7,
-    "disco fora da discografia": 19
-   }
-  },
-  "the-runaways": {
-   "anuncios_vistos": 19,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 19
-   }
-  },
-  "rush": {
-   "anuncios_vistos": 82,
-   "produtos": 2,
-   "ofertas": 2,
-   "descartes": {
-    "não é CD nem vinil": 73,
-    "vendedor com nota baixa": 1,
-    "disco fora da discografia": 3,
-    "outra banda": 3
-   }
-  },
-  "secos-molhados": {
-   "anuncios_vistos": 95,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "disco fora da discografia": 2,
-    "outra banda": 93
+    "outra banda": 161,
+    "anúncio suspeito": 129,
+    "vendedor com nota baixa": 25,
+    "disco fora da discografia": 68,
+    "não é CD nem vinil": 56
    }
   },
   "sepultura": {
-   "anuncios_vistos": 23,
+   "anuncios_vistos": 340,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "vendedor com nota baixa": 7,
-    "anúncio suspeito": 6,
+    "vendedor com nota baixa": 13,
+    "anúncio suspeito": 10,
     "disco fora da discografia": 6,
-    "outra banda": 4
-   }
-  },
-  "sex-pistols": {
-   "anuncios_vistos": 62,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {
-    "outra banda": 58,
-    "disco fora da discografia": 2,
-    "anúncio suspeito": 1
-   }
-  },
-  "simple-plan": {
-   "anuncios_vistos": 89,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 83,
-    "anúncio suspeito": 6
-   }
-  },
-  "siouxsie-and-the-banshees": {
-   "anuncios_vistos": 120,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "não é CD nem vinil": 2,
-    "anúncio suspeito": 16,
-    "outra banda": 102
-   }
-  },
-  "sister-rosetta-tharpe": {
-   "anuncios_vistos": 4,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "não é CD nem vinil": 2,
-    "outra banda": 2
-   }
-  },
-  "slash": {
-   "anuncios_vistos": 31,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 12,
-    "disco fora da discografia": 9,
-    "anúncio suspeito": 3,
-    "não é CD nem vinil": 7
-   }
-  },
-  "soundgarden": {
-   "anuncios_vistos": 6,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "vendedor com nota baixa": 2,
-    "anúncio suspeito": 1,
-    "disco fora da discografia": 1,
-    "outra banda": 1,
-    "não é CD nem vinil": 1
-   }
-  },
-  "system-of-a-down": {
-   "anuncios_vistos": 8,
-   "produtos": 2,
-   "ofertas": 2,
-   "descartes": {
-    "outra banda": 1,
-    "anúncio suspeito": 2,
-    "preço fora da faixa": 1,
-    "não é CD nem vinil": 1,
-    "disco fora da discografia": 1
+    "outra banda": 307,
+    "não é CD nem vinil": 4
    }
   },
   "titas": {
-   "anuncios_vistos": 119,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 107,
-    "vendedor com nota baixa": 1,
-    "anúncio suspeito": 1,
-    "disco fora da discografia": 9,
-    "não é CD nem vinil": 1
-   }
-  },
-  "tom-ze": {
-   "anuncios_vistos": 64,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 62,
-    "não é CD nem vinil": 1,
-    "disco fora da discografia": 1
-   }
-  },
-  "the-warning": {
-   "anuncios_vistos": 6,
+   "anuncios_vistos": 708,
    "produtos": 1,
    "ofertas": 1,
    "descartes": {
-    "outra banda": 4,
-    "não é CD nem vinil": 1
-   }
-  },
-  "the-who": {
-   "anuncios_vistos": 73,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "outra banda": 68,
-    "não é CD nem vinil": 3,
-    "disco fora da discografia": 2
+    "outra banda": 653,
+    "vendedor com nota baixa": 4,
+    "anúncio suspeito": 3,
+    "disco fora da discografia": 9,
+    "não é CD nem vinil": 38
    }
   }
  }
