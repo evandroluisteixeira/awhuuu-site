@@ -111,19 +111,20 @@ def montar_fila():
         base = f"Achado do lobo: {a['nome']}.\n\n{a.get('detalhe', '')}\n\n"
         fila.append({"id": f"achado:{a['id']}:instagram", "quando": quando(a["data"]).isoformat(), "rede": "instagram", "tipo": "reel",
                      "texto": base + f"💬 Comenta {a.get('palavra') or 'LOBO'} e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links{aviso}\n\n{tag} #achadinhos #rock #awhuuu",
-                     "midias": [video]})
+                     "midias": [video], "capa_ms": CAPA_ACHADO_MS})
         fila.append({"id": f"achado:{a['id']}:facebook", "quando": quando(a["data"]).isoformat(), "rede": "facebook", "tipo": "reel",
                      "texto": base + f"🛒 Link direto: {SITE}/p/{pid}/{aviso}\n\n{tag} #achadinhos #rock #awhuuu",
                      "midias": [video], "titulo": f"Achado do lobo: {a['nome']}"[:90]})
         # TESTE (4/12, com o Evandro): achado no TikTok só segunda, quarta e sexta, 13h30 (o Bonde de sexta sai no TikTok às 12h30).
-        # O TikTok não deixa link clicável abaixo de 1.000 seguidores e o Buffer não liga o selo
-        # de conteúdo comercial: a legenda avisa por escrito que o link é de afiliado.
+        # O TikTok não deixa link clicável abaixo de 1.000 seguidores. Desde 9/12 o post vai marcado como
+        # conteúdo comercial pela API (isBrandedContent; produto próprio = isBrandOrganic) e a legenda também avisa.
         dia = quando(a["data"])
         if dia.weekday() in (0, 2, 4) and dia.date() >= dt.date(2026, 12, 7):
             aviso_tt = "" if proprio else " #publi Link de afiliado: o Awhuuu! ganha comissão e você não paga nada a mais."
             fila.append({"id": f"achado:{a['id']}:tiktok", "quando": (dia + dt.timedelta(minutes=90)).isoformat(), "rede": "tiktok",
                          "tipo": "post", "texto": f"Achado do lobo: {a['nome']}. {(a.get('detalhe') or '').rstrip('. ')}. Onde comprar: awhuuu.com.br/links (endereço no perfil).{aviso_tt} {tag} #rock #awhuuu"[:2100],
-                         "midias": [video], "titulo": f"Achado do lobo: {a['nome']}"[:90]})
+                         "midias": [video], "titulo": f"Achado do lobo: {a['nome']}"[:90],
+                         "capa_ms": CAPA_ACHADO_MS, "comercial": "proprio" if proprio else "afiliado"})
 
     # 3. avulsos
     av = os.path.join(DADOS, "posts_avulsos.json")
@@ -134,6 +135,12 @@ def montar_fila():
 
     fila.sort(key=lambda x: (x["quando"], x["rede"]))
     return fila
+
+
+# Capa dos vídeos de achado (9/12, pedido do Evandro): o vídeo abre com o lobisomem e o disco só entra
+# em ~1,5 s; sem capa escolhida, Instagram e TikTok mostram o 1º quadro na grade. 2,5 s = disco, nome e preço.
+# O Buffer só aplica capa no Instagram e no TikTok (no Facebook não há esse campo).
+CAPA_ACHADO_MS = 2500
 
 
 def gql(chave, consulta, variaveis=None):
@@ -158,13 +165,20 @@ def criar(chave, item):
     elif item["rede"] == "facebook":
         meta = {"facebook": {"type": item.get("tipo", "post")}}
     elif item["rede"] == "tiktok":
-        meta = {"tiktok": {k: v for k, v in (("title", item.get("titulo")), ("isAiGenerated", True if item.get("ia") else None)) if v}}
+        meta = {"tiktok": {k: v for k, v in (("title", item.get("titulo")), ("isAiGenerated", True if item.get("ia") else None),
+                                               ("isBrandedContent", True if item.get("comercial") == "afiliado" else None),
+                                               ("isBrandOrganic", True if item.get("comercial") == "proprio" else None)) if v}}
     assets = []
     for u in item["midias"]:
         if u.lower().endswith(".mp4"):
             v = {"url": u}
+            md = {}
             if item.get("titulo") and item["rede"] != "tiktok":
-                v["metadata"] = {"title": item["titulo"]}
+                md["title"] = item["titulo"]
+            if item.get("capa_ms") is not None and item["rede"] in ("instagram", "tiktok"):
+                md["thumbnailOffset"] = int(item["capa_ms"])
+            if md:
+                v["metadata"] = md
             assets.append({"video": v})
         else:
             assets.append({"image": {"url": u, "metadata": {"altText": ""}}})

@@ -197,11 +197,6 @@
    "buffer": "6b14d66a1c202fc1dc4cb2e2",
    "em": "2026-12-06T00:28-03:00"
   },
-  "achado:led-zeppelin-iv:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b14d66b1c202fc1dc4cb30d",
-   "em": "2026-12-06T00:28-03:00"
-  },
   "avulso:20261209T1900:tiktok": {
    "situacao": "no_buffer",
    "buffer": "6b14d66b917a597feb83c97f",
@@ -210,11 +205,6 @@
   "achado:led-zeppelin-iv:facebook": {
    "situacao": "no_buffer",
    "buffer": "6b15cb9fe86a979a5a5ca626",
-   "em": "2026-12-06T17:54-03:00"
-  },
-  "achado:led-zeppelin-iv:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b15cb9f5a62e4e01aeba38f",
    "em": "2026-12-06T17:54-03:00"
   },
   "avulso:20261209T1900:facebook": {
@@ -245,11 +235,6 @@
   "achado:guitarra-konig:facebook": {
    "situacao": "no_buffer",
    "buffer": "6b161f90214dac020930f322",
-   "em": "2026-12-06T23:53-03:00"
-  },
-  "achado:guitarra-konig:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b161f9133eb5c4cdc66009c",
    "em": "2026-12-06T23:53-03:00"
   },
   "avulso:20261210T1700:tiktok": {
@@ -287,19 +272,9 @@
    "buffer": "6b177d9f8f7a00e624eef209",
    "em": "2026-12-08T00:46-03:00"
   },
-  "achado:elvis-30-hits:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b177da0633bd0885babf247",
-   "em": "2026-12-08T00:46-03:00"
-  },
   "bonde:2026-12-11:tiktok": {
    "situacao": "no_buffer",
    "buffer": "6b177da02b7208a7614207d7",
-   "em": "2026-12-08T00:46-03:00"
-  },
-  "achado:elvis-30-hits:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b177da1633bd0885babf288",
    "em": "2026-12-08T00:46-03:00"
   },
   "materia:hound-dog:tiktok": {
@@ -335,11 +310,6 @@
   "achado:giannini-g100:facebook": {
    "situacao": "no_buffer",
    "buffer": "6b18b7b69deff8d778d80279",
-   "em": "2026-12-08T23:06-03:00"
-  },
-  "achado:giannini-g100:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b18b7b603621d50715912a3",
    "em": "2026-12-08T23:06-03:00"
   },
   "avulso:20261212T1800:tiktok": {
