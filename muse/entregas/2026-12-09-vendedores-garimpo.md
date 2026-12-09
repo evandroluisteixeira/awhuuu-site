@@ -25,7 +25,7 @@ Observação sobre a nota de reputação do Magalu: ela oscila muito entre snaps
 - Avaliação de comprador lida (CD Bruce Dickinson — The Mandrake Project): "Qualidade ótima no geral, mas o digifile não é o melhor formato, pois prejudica a mídia" — queixa do formato digipack do produto, não do vendedor. **Nenhum sinal de réplica, fanmade, CD-R ou produto diferente.**
 - Veredito: **confiável**. Loja nova (2025), mas com volume (+1 mil vendidos), entrega no prazo em todos os snapshots e nenhuma reclamação de autenticidade encontrada.
 
-## nocnocestadosunidos — 25 ofertas — **vetar (prazo de entrega)**
+## nocnocestadosunidos — 25 ofertas — **manter com ressalva**
 
 - Loja: nocnoc Estados Unidos, Montevidéu/Uruguai (ID UY218022090016). Lojista Magalu desde 2024. **Vendido e entregue pelo próprio vendedor** — diferente dos outros dois, a entrega NÃO é do Magalu.
 - Nota no garimpo (09/12): 5,0. Nas páginas lidas hoje (LP The Beatles — Please Please Me; LP Sgt. Pepper's 2017): nota 5,0, +50 mil produtos vendidos, "Entrega: No prazo". Snapshots antigos, porém, mostravam nota **2,5–2,6** com "Entrega: Atrasos pontuais".
@@ -33,7 +33,7 @@ Observação sobre a nota de reputação do Magalu: ela oscila muito entre snaps
 - Reclame Aqui (empresa Nocnoc, leitura em 09/12/2026): reputação **Regular**, nota média **6,3/10** nos últimos 6 meses, 47,2% voltariam a fazer negócio, e **824 reclamações só na categoria "Atraso na entrega"**. Entre elas, uma compra feita **no app da Magalu com a nocnocestadosunidos em 01/06/2026 que após 17 dias ainda não tinha sido enviada**, e outra de pedido "quase 2 meses parado no mesmo lugar".
 - Avaliações de compradores no Magalu confirmam o padrão: "Comprei alguns perfumes, infelizmente esses dois atrasaram uns 15 dias do prazo"; "Produto original, demora um pouco pra chegar pois é encomenda internacional. Algo completamente aceitável devido ao preço."
 - Autenticidade: **nenhuma evidência de réplica ou falso** — compradores afirmam "o mais importante é que é original" / "Produto original". O problema é só prazo (e o imposto por cima do preço anunciado).
-- Veredito: **vetar** no garimpo, pelo motivo prazo: entrega internacional longa com reclamações recorrentes e documentadas de atraso, inclusive em compra feita pelo Magalu. Linha correspondente em `2026-12-09-vetos-garimpo.csv`.
+- Veredito: **manter com ressalva** (decisão do Evandro, 09/12/2026). As evidências de atraso acima são fato — entrega internacional longa, com reclamações recorrentes e documentadas, inclusive em compra feita pelo Magalu, e imposto por cima do preço anunciado — mas o Evandro decidiu **não vetar**: muitas ofertas do garimpo são internacionais e desprezá-las esvaziaria a vitrine (só faria sentido vetar se houvesse um esquema próprio de dropshipping). As ofertas do nocnocestadosunidos continuam sendo oferecidas, com ressalva ao comprador sobre o prazo de entrega maior e sobre a empresa intermediadora — quem entrega é o próprio vendedor (Montevidéu/UY), não o Magalu, e é essa intermediadora que responde pela segurança da entrega. Sem linha em `2026-12-09-vetos-garimpo.csv`.
 
 ---
 
@@ -43,6 +43,6 @@ Observação sobre a nota de reputação do Magalu: ela oscila muito entre snaps
 |---|---|---|---|
 | Wdcdsmusic | 61 | 5,0 | Monitorar (histórico de atraso em snapshots antigos; sem problema de autenticidade) |
 | xandymusic | 51 | 4,7 | Confiável |
-| nocnocestadosunidos | 25 | 5,0 | **Vetar** — prazo de entrega internacional com reclamações recorrentes de atraso |
+| nocnocestadosunidos | 25 | 5,0 | **Manter com ressalva** — prazo de entrega internacional longo e reclamações recorrentes de atraso (fato registrado), mas ofertas mantidas por decisão do Evandro (09/12/2026), com ressalva ao comprador sobre o prazo e a empresa intermediadora |
 
 Nenhum dos três apresentou evidência de réplica, fanmade, CD-R ou produto diferente do anunciado nas avaliações lidas.
