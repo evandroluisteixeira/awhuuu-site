@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: dados-do-site
@@ -32,6 +33,8 @@ jobs:
       - name: Montar o carrossel e pôr na fila
         run: python scripts/bonde_semana.py ${{ github.event.inputs.sexta }}
       - name: Gravar
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git add img/posts/bonde src/_data/posts_avulsos.json src/_data/grupos_semana.json
           if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
@@ -40,3 +43,6 @@ jobs:
           git commit -m "Último Bonde: carrossel do fim de semana na fila"
           git pull --rebase -q origin main
           git push
+          # o GitHub atrasa os agendamentos de hora em hora: o Bonde chama o robô de publicação na hora
+          gh workflow run publicar.yml --ref main || true
+          gh workflow run deploy.yml --ref main || true

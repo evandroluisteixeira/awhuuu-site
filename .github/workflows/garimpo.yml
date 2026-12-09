@@ -30,3 +30,4 @@ jobs:
           git commit -m "Garimpo do lobo: produtos do Magalu atualizados"
           git pull --rebase origin main && git push origin main
           gh workflow run deploy.yml --ref main
+          gh workflow run publicar.yml --ref main || true
