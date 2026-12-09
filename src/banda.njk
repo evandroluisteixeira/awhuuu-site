@@ -76,6 +76,26 @@
   </section>
   {% endif %}
 
+  {%- set garimpados = produtos.lista | selectattr("banda", "equalto", banda.slug) | selectattr("garimpo") | list %}
+  {% if garimpados.length and site.afiliados_ativos %}
+  <section class="faixa vitrine-banda" id="garimpo" aria-labelledby="gar-tit">
+    <h2 id="gar-tit">Garimpo do lobo</h2>
+    <p class="vit-chamada">Discos de {{ banda.nome }} que o lobo encontrou nas lojas parceiras, conferidos contra a discografia oficial e com vendedor bem avaliado. A lista se atualiza sozinha duas vezes por semana.</p>
+    <ul class="loja-grade">
+      {% for pv in garimpados %}
+      <li class="loja-item">
+        {% if pv.imagem %}<img src="{{ pv.imagem }}" alt="{{ pv.nome }}" width="300" height="300" loading="lazy" referrerpolicy="no-referrer">{% else %}<span class="loja-sem-foto" aria-hidden="true">{{ pv.nome }}</span>{% endif %}
+        <h4>{{ pv.nome }}</h4>
+        {% if pv.ofertas.length %}<div class="loja-lojas">{% for o in pv.ofertas %}<a class="loja-botao{% if o.menor %} menor{% endif %}" href="{{ o.url }}" target="_blank" rel="sponsored noopener" data-umami-event="oferta" data-umami-event-produto="{{ pv.id }}" data-umami-event-loja="{{ o.loja }}">{{ [o.rotulo, o.preco_txt or o.preco, o.loja] | select | join(" · ") }}</a>{% endfor %}</div>
+        <a class="produto-mais" href="/p/{{ pv.id }}/">Ver o produto</a>
+        {% else %}<p class="miudo">Esgotado nas lojas que o lobo acompanha.</p>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="aviso miudo">Preço do dia lido na loja; pode ter mudado. {{ site.aviso_afiliados }}</p>
+  </section>
+  {% endif %}
+
   <div class="faixa casa-grade">
     <div>
       {% if banda.texto %}<p class="casa-texto">{{ banda.texto }}</p>{% endif %}

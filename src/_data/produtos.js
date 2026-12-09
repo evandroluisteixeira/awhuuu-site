@@ -98,6 +98,36 @@ export default function () {
     porId[p.id] = p;
   }
 
+  // garimpo automático (scripts/garimpo.py): disco que já existe ganha a oferta nova; disco novo vira produto
+  let garimpo = { bandas: {} };
+  try { garimpo = ler("./garimpo.json"); } catch (e) { /* sem garimpo ainda */ }
+  for (const [slug, itens] of Object.entries(garimpo.bandas || {})) {
+    for (const g of itens) {
+      const alvo = porId[g.id];
+      if (alvo) {
+        for (const o of g.ofertas) {
+          if (!alvo.ofertas.some((x) => x.url === o.url || (x.loja === "Magalu" && x.rotulo === o.rotulo))) alvo.ofertas.push({ ...o });
+        }
+        if (!alvo.imagem && g.imagem) alvo.imagem = g.imagem;
+        continue;
+      }
+      const p = {
+        id: g.id,
+        nome: g.nome,
+        nota: "",
+        imagem: g.imagem,
+        banda: slug,
+        bandaNome: nomeBanda[slug] || slug,
+        secao: "Garimpo do lobo",
+        garimpo: true,
+        ofertas: g.ofertas.map((o) => ({ ...o })),
+        achados: []
+      };
+      lista.push(p);
+      porId[p.id] = p;
+    }
+  }
+
   // preço e estoque vivos (lib/precos.js): esgotadas saem, a mais barata vem primeiro
   for (const p of lista) {
     const { ativas, esgotadas } = arrumaOfertas(p.ofertas, p.precos_em);

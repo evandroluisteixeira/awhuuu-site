@@ -1,0 +1,32 @@
+name: Garimpo do lobo
+on:
+  schedule:
+    - cron: "37 9 * * 1,4"   # segunda e quinta ~6h37 (antes da leitura de preços)
+  workflow_dispatch:
+    inputs:
+      bandas:
+        description: "slugs separados por espaço (vazio = todas)"
+        required: false
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: dados-do-site
+  cancel-in-progress: false
+jobs:
+  garimpo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/garimpo.py ${{ github.event.inputs.bandas }}
+      - name: Publica
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "awhuuu-robo"; git config user.email "robo@awhuuu.com.br"
+          git add src/_data/garimpo.json
+          if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
+          git commit -m "Garimpo do lobo: produtos do Magalu atualizados"
+          git pull --rebase origin main && git push origin main
+          gh workflow run deploy.yml --ref main
