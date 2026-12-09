@@ -361,6 +361,21 @@
    "situacao": "no_buffer",
    "buffer": "6b1991eea4524766a8d828b9",
    "em": "2026-12-09T14:37-03:00"
+  },
+  "avulso:20261212T1800:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b19d58b03c5bc798ebe0629",
+   "em": "2026-12-09T19:26-03:00"
+  },
+  "avulso:20261212T1800:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b19d58b03c5bc798ebe062b",
+   "em": "2026-12-09T19:26-03:00"
+  },
+  "materia:cavern-club:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b19d58cc48a8497395fbdab",
+   "em": "2026-12-09T19:26-03:00"
   }
  }
 }
