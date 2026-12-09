@@ -356,6 +356,11 @@
    "situacao": "no_buffer",
    "buffer": "6b1973907602ba67a6508a4e",
    "em": "2026-12-09T12:28-03:00"
+  },
+  "achado:baixo-hofner-mini:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b1991eea4524766a8d828b9",
+   "em": "2026-12-09T14:37-03:00"
   }
  }
 }

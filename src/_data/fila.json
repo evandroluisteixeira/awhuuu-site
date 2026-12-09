@@ -850,6 +850,40 @@
    "comercial": "afiliado"
   },
   {
+   "id": "avulso:20261212T1800:facebook",
+   "quando": "2026-12-11T18:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "Último Bonde saindo 🐺🌙 Sexta à noite, a matilha procura onde tem rock. Agenda do fim de semana no link da bio. #rock #showderock #agenda #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/nativos/ultimo-bonde.mp4"
+   ],
+   "titulo": "Último Bonde saindo 🐺🌙 Sexta à noite, a matilha procura onde tem rock. Agenda do fim de se"
+  },
+  {
+   "id": "avulso:20261212T1800:instagram",
+   "quando": "2026-12-11T18:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "Último Bonde saindo 🐺🌙 Sexta à noite, a matilha procura onde tem rock. Agenda do fim de semana no link da bio. #rock #showderock #agenda #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/nativos/ultimo-bonde.mp4"
+   ],
+   "ia": true
+  },
+  {
+   "id": "avulso:20261212T1800:tiktok",
+   "quando": "2026-12-11T18:00:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Último Bonde saindo 🐺🌙 Sexta à noite, a matilha procura onde tem rock. Agenda do fim de semana no link da bio. #rock #showderock #agenda #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/nativos/ultimo-bonde.mp4"
+   ],
+   "titulo": "Último Bonde",
+   "ia": true
+  },
+  {
    "id": "materia:hound-dog:facebook",
    "quando": "2026-12-11T20:00:00-03:00",
    "rede": "facebook",
@@ -971,40 +1005,6 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/loja/tiktok/04.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/loja/tiktok/05.jpg"
    ]
-  },
-  {
-   "id": "avulso:20261212T1800:facebook",
-   "quando": "2026-12-12T18:00:00-03:00",
-   "rede": "facebook",
-   "tipo": "reel",
-   "texto": "Último Bonde saindo 🐺🌙 Sexta à noite, a matilha procura onde tem rock. Agenda do fim de semana no link da bio. #rock #showderock #agenda #awhuuu",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/nativos/ultimo-bonde.mp4"
-   ],
-   "titulo": "Último Bonde saindo 🐺🌙 Sexta à noite, a matilha procura onde tem rock. Agenda do fim de se"
-  },
-  {
-   "id": "avulso:20261212T1800:instagram",
-   "quando": "2026-12-12T18:00:00-03:00",
-   "rede": "instagram",
-   "tipo": "reel",
-   "texto": "Último Bonde saindo 🐺🌙 Sexta à noite, a matilha procura onde tem rock. Agenda do fim de semana no link da bio. #rock #showderock #agenda #awhuuu",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/nativos/ultimo-bonde.mp4"
-   ],
-   "ia": true
-  },
-  {
-   "id": "avulso:20261212T1800:tiktok",
-   "quando": "2026-12-12T18:00:00-03:00",
-   "rede": "tiktok",
-   "tipo": "post",
-   "texto": "Último Bonde saindo 🐺🌙 Sexta à noite, a matilha procura onde tem rock. Agenda do fim de semana no link da bio. #rock #showderock #agenda #awhuuu",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/nativos/ultimo-bonde.mp4"
-   ],
-   "titulo": "Último Bonde",
-   "ia": true
   },
   {
    "id": "achado:kit-guitarra-bravo:facebook",
