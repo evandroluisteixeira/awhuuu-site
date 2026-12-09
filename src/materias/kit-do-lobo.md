@@ -11,7 +11,7 @@ ficha:
   - campo: Para quem
     valor: quem quer montar (ou completar) o visual rock sem gastar muito
   - campo: Tudo junto
-    valor: dá para começar com menos de R$ 100 (cinto e corrente) e ir montando aos poucos
+    valor: dá para começar com cerca de R$ 100 (cinto e corrente) e ir montando aos poucos
   - campo: A regra
     valor: se for gastar numa peça só, gaste no pé
   - campo: Preços vistos em
@@ -128,11 +128,11 @@ Só os acessórios já mudam qualquer camiseta preta.
 
 ## A escolha do lobo
 
-Se o dinheiro estiver curto, comece pelo **cinto de pirâmides e pela corrente**: juntos dão menos de R$ 100 e transformam uma camiseta preta lisa em visual. Se for para investir numa peça só, que seja **o coturno**, que dura anos, combina com qualquer calça e envelhece bonito. O resto vai chegando aos poucos, como sempre foi no punk: uma tacha de cada vez.
+Se o dinheiro estiver curto, comece pelo **cinto de pirâmides e pela corrente**: juntos ficam perto de R$ 100 e transformam uma camiseta preta lisa em visual. Se for para investir numa peça só, que seja **o coturno**, que dura anos, combina com qualquer calça e envelhece bonito. O resto vai chegando aos poucos, como sempre foi no punk: uma tacha de cada vez.
 
 ## Resumo da lua
 
-- **Bolso curto (menos de R$ 100):** cinto de pirâmides + corrente.
+- **Bolso curto (perto de R$ 100):** cinto de pirâmides + corrente.
 - **Um passo a mais:** os quatro acessórios.
 - **O investimento:** coturno + os acessórios.
 - **O kit completo:** tudo isso, mais jaqueta e calça.
