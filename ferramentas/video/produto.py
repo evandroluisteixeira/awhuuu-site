@@ -18,7 +18,9 @@ O arquivo é src/_data/achadosDoLobo.json (ou uma lista solta de fichas). Cada f
       "personagem": "src/img/personagens/vampira-loja-de-discos.webp",
       "chamada": "LINK NA BIO",         # opcional
       "trilha": "ferramentas/video/trilhas/riff1.mp3",  # opcional: áudio próprio ou livre de direitos
-      "trilha_inicio": 0                # opcional: segundo da trilha onde começar
+      "trilha_inicio": 0,               # opcional: segundo da trilha onde começar
+      "selo": "CD",                     # opcional: vai no carimbo no lugar do preço (vídeo sem preço)
+      "loja_video": "na loja Magalu"    # opcional: linha da loja no vídeo, no lugar de "loja"
     }
 
 Grava <id>.mp4 e <id>-capa.jpg (quadro para capa do Reels/TikTok).
@@ -194,7 +196,8 @@ class Video:
         a = ease((t - 1.4) / 0.35)
         if a > 0 and hasattr(self, 'y_preco'):
             fp = fonte('anton', 140)
-            txt = f['preco']
+            # achado automático (scripts/achados_auto.py): sem preço gravado, o carimbo diz o formato (CD, VINIL)
+            txt = f.get('selo') or f['preco']
             tw = d.textlength(txt, font=fp)
             etq = Image.new('RGBA', (int(tw + 90), 196), (0, 0, 0, 0))
             de = ImageDraw.Draw(etq)
@@ -207,8 +210,8 @@ class Video:
                 etq.putalpha(etq.getchannel('A').point(lambda v: int(v * a)))
             im.alpha_composite(etq, (W // 2 - etq.width // 2, self.y_preco))
             fl = fonte('mono', 34)
-            loja = f.get('loja', '')
-            if loja and f.get('preco_em'):
+            loja = f.get('loja_video') or f.get('loja', '')
+            if loja and f.get('preco_em') and not f.get('selo'):
                 loja = f"{loja} · preço de {f['preco_em']}"
             if loja:
                 lw = d.textlength(loja, font=fl)

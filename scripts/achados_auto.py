@@ -1,0 +1,261 @@
+"""Achados do lobo automáticos (sem Claude, roda no GitHub Actions depois do garimpo).
+
+Mantém a fila de achados cheia alguns dias à frente: para cada dia sem achado, escolhe um disco do
+garimpo (src/_data/garimpo.json, loja Magalu do Awhuuu!, link já de afiliado, vendedor conferido),
+grava o achado em src/_data/achadosDoLobo.json e gera o vídeo em img/posts/achados/<id>.mp4
+(ferramentas/video/produto.py). O robô de publicação (scripts/fila_buffer.py) leva ao Buffer.
+
+Combinado com o Evandro em 9/12: um por dia, ao meio-dia; vídeo SEM preço gravado (o carimbo diz
+CD ou VINIL; o preço do dia fica no site); comentário com LOBO (o Beacons já responde LOBO -> /links/,
+onde o achado do dia é o primeiro).
+
+Regras de escolha (REGRAS abaixo):
+- só dias a partir do dia seguinte ao último achado e de amanhã; até HORIZONTE dias à frente;
+- preço do garimpo com no máximo 5 dias; CD entre R$ 25 e R$ 90, vinil até R$ 350; nota do vendedor >= 4,6;
+- o mesmo produto não volta em 180 dias; a mesma banda não volta em 10 dias;
+- sábado é dia de vinil (se houver um bom); nos outros dias, CD;
+- bandas com vitrine (as das matérias) e discos que já estavam na vitrine pesam mais; uma banda brasileira por semana, no mínimo;
+- empate: o mais barato.
+
+Antes de escolher, confere os achados automáticos que ainda não saíram: preço atualizado pelo garimpo;
+se o disco sumiu do garimpo e o post ainda não foi para o Buffer, o achado sai e outro entra no lugar.
+
+Uso: python3 scripts/achados_auto.py [--hoje AAAA-MM-DD] [--sem-video] [--previa PASTA]
+"""
+import datetime as dt
+import json
+import os
+import random
+import re
+import subprocess
+import sys
+
+RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+DADOS = os.path.join(RAIZ, "src", "_data")
+ARQ = os.path.join(DADOS, "achadosDoLobo.json")
+VIDEOS = os.path.join(RAIZ, "img", "posts", "achados")
+BR = dt.timezone(dt.timedelta(hours=-3))
+
+HORIZONTE = 9
+REGRAS = {"cd": (25, 90), "vinil": (0, 350), "nota_min": 4.6, "dias_preco": 5,
+          "repete_produto_dias": 180, "repete_banda_dias": 10}
+PERSONAGENS = ["src/img/personagens/vampira-loja-de-discos.webp", "src/img/personagens/lobo-vinil-lua.webp",
+               "src/img/personagens/matilha-sofa.webp", "src/img/personagens/lobo-guitarra-quarto.webp",
+               "src/img/personagens/vampira-loja-de-discos-2.webp", "src/img/personagens/lobo-uivo-telhado.webp",
+               "src/img/personagens/criatura-fitas.webp"]
+TRILHAS = ["galope.mp3", "lama.mp3", "estrada.mp3", "punk.mp3", "pantano.mp3", "matilha.mp3"]
+
+
+def ler(nome):
+    return json.load(open(os.path.join(DADOS, nome), encoding="utf-8"))
+
+
+def preco_num(txt):
+    m = re.search(r"([\d.]+,\d{2}|[\d.]+)", txt or "")
+    return float(m.group(1).replace(".", "").replace(",", ".")) if m else None
+
+
+def data_preco(txt, hoje):
+    """garimpo grava ISO (2026-12-09); aceita também d/m."""
+    if not txt:
+        return None
+    if re.match(r"\d{4}-\d{2}-\d{2}", txt):
+        return dt.date.fromisoformat(txt[:10])
+    d, m = (int(x) for x in txt.split("/")[:2])
+    ano = hoje.year if m <= hoje.month + 1 else hoje.year - 1
+    return dt.date(ano, m, d)
+
+
+def dia_do(achado):
+    return dt.datetime.fromisoformat(achado["data"]).date()
+
+
+def candidatos(garimpo, bandas, hoje):
+    out = []
+    for slug, itens in garimpo.get("bandas", {}).items():
+        b = bandas.get(slug)
+        if not b:
+            continue
+        anos = sorted(int(d["ano"]) for d in b.get("discografia") or [] if str(d.get("ano", "")).isdigit())
+        for it in itens:
+            for o in it["ofertas"]:
+                fmt = "vinil" if o["rotulo"].lower().startswith("vinil") else "cd"
+                p = preco_num(o["preco"])
+                quando = data_preco(o.get("precos_em"), hoje)
+                lo, hi = REGRAS[fmt]
+                if p is None or not (lo <= p <= hi):
+                    continue
+                if not quando or (hoje - quando).days > REGRAS["dias_preco"]:
+                    continue
+                if (o.get("nota_vendedor") or 0) < REGRAS["nota_min"]:
+                    continue
+                out.append({"item": it, "oferta": o, "fmt": fmt, "preco": p, "banda": b, "primeiro": bool(anos) and str(anos[0]) == str(it.get("ano"))})
+    return out
+
+
+def escolher(cands, dia, achados, vitrine, curados, rnd):
+    recentes = [a for a in achados if abs((dia_do(a) - dia).days) < REGRAS["repete_banda_dias"]]
+    bandas_rec = {a.get("banda") for a in recentes}
+    prod_rec = {a.get("produto") or a["id"] for a in achados if abs((dia_do(a) - dia).days) < REGRAS["repete_produto_dias"]}
+    semana = [a for a in achados if 0 < (dia - dia_do(a)).days < 7]
+    falta_br = not any(a.get("pais") == "Brasil" or a.get("banda") in ("raul-seixas", "legiao-urbana") for a in semana)
+    quer = "vinil" if dia.weekday() == 5 else "cd"
+    melhores = []
+    for c in cands:
+        b = c["banda"]
+        if b["slug"] in bandas_rec or c["item"]["id"] in prod_rec:
+            continue
+        nota = 0.0
+        nota += 3 if c["fmt"] == quer else 0
+        nota += 2 if b["slug"] in vitrine else 0
+        nota += 1.5 if falta_br and b.get("pais") == "Brasil" else 0
+        nota += 0.5 if c["primeiro"] else 0
+        nota += 1 if c["item"]["id"] in curados else 0  # disco que já estava escolhido a dedo na vitrine
+        nota += (c["oferta"].get("nota_vendedor") or 0) - 4.6
+        nota -= c["preco"] / (60 if c["fmt"] == "cd" else 250)
+        nota += rnd.random() * 0.6  # variedade: duas rodadas não escolhem sempre igual
+        melhores.append((nota, c))
+    melhores.sort(key=lambda x: -x[0])
+    return melhores[0][1] if melhores else None
+
+
+def montar(c, dia, n):
+    it, o, b = c["item"], c["oferta"], c["banda"]
+    fmt = "CD" if c["fmt"] == "cd" else "Vinil"
+    ano = it.get("ano")
+    if c["primeiro"] and ano:
+        detalhe = f"{fmt} · o primeiro disco, de {ano}"
+    elif ano:
+        detalhe = f"{fmt} · disco de {ano}"
+    else:
+        detalhe = fmt
+    foto = re.sub(r"/\d+x\d+/", "/800x800/", it.get("imagem") or "")
+    return {
+        "id": f"{it['id']}-{c['fmt']}",
+        "data": f"{dia.isoformat()}T12:00:00-03:00",
+        "nome": f"{b['nome']} — {it['disco']}",
+        "detalhe": detalhe,
+        "preco": o["preco"],
+        "loja": "Magalu",
+        "url": o["url"],
+        "foto": foto,
+        "personagem": PERSONAGENS[n % len(PERSONAGENS)],
+        "trilha": "ferramentas/video/trilhas/" + TRILHAS[n % len(TRILHAS)],
+        "preco_em": f"{int(o['precos_em'][8:10])}/{int(o['precos_em'][5:7])}" if re.match(r"\d{4}-", o.get("precos_em", "")) else o.get("precos_em"),
+        "chamada": "COMENTA LOBO",
+        "trilha_inicio": 0,
+        "palavra": "LOBO",
+        "banda": b["slug"],
+        "pais": b.get("pais"),
+        "produto": it["id"],
+        "selo": fmt.upper(),
+        "loja_video": "na loja Magalu do Awhuuu! · preço do dia no link",
+        "auto": True,
+    }
+
+
+def render(achado, pasta):
+    os.makedirs(pasta, exist_ok=True)
+    tmp = os.path.join(pasta, "_ficha.json")
+    json.dump([achado], open(tmp, "w", encoding="utf-8"), ensure_ascii=False)
+    try:
+        subprocess.run([sys.executable, os.path.join(RAIZ, "ferramentas", "video", "produto.py"), tmp, pasta], check=True)
+        return True
+    except subprocess.CalledProcessError as e:
+        print(f"  vídeo falhou para {achado['id']}: {e}")
+        return False
+    finally:
+        os.remove(tmp)
+
+
+def main():
+    args = sys.argv[1:]
+    hoje = dt.datetime.now(BR).date()
+    if "--hoje" in args:
+        hoje = dt.date.fromisoformat(args[args.index("--hoje") + 1])
+    sem_video = "--sem-video" in args
+    previa = args[args.index("--previa") + 1] if "--previa" in args else None
+
+    doc = json.load(open(ARQ, encoding="utf-8"))
+    achados = doc["achados"]
+    garimpo = ler("garimpo.json")
+    bandas = {b["slug"]: b for b in ler("bandas.json")["bandas"]}
+    vit = ler("vitrines.json")
+    vitrine = {k for k in vit if not k.startswith("_")}
+    curados = {it["id"] for k, v in vit.items() if not k.startswith("_") for s in v["secoes"] for it in s["itens"]}
+    try:
+        estado = ler("fila_estado.json")["itens"]
+    except Exception:
+        estado = {}
+    ofertas_vivas = {o["url"]: o for v in garimpo.get("bandas", {}).values() for i in v for o in i["ofertas"]}
+    linhas = []
+
+    # 1. achados automáticos que ainda não saíram: preço novo, ou sai se o disco sumiu do garimpo
+    manter = []
+    for a in achados:
+        if not a.get("auto") or dia_do(a) < hoje:
+            manter.append(a)
+            continue
+        viva = ofertas_vivas.get(a["url"])
+        no_buffer = any(k.startswith(f"achado:{a['id']}:") for k in estado)
+        if viva:
+            a["preco"] = viva["preco"]
+            pe = viva.get("precos_em", "")
+            a["preco_em"] = f"{int(pe[8:10])}/{int(pe[5:7])}" if re.match(r"\d{4}-", pe) else pe
+            manter.append(a)
+        elif no_buffer or dia_do(a) <= hoje + dt.timedelta(days=1):
+            manter.append(a)  # já agendado: fica; a página do produto mostra outras lojas se esgotar
+            linhas.append(f"- ⚠️ {a['data'][:10]} {a['nome']}: sumiu do garimpo, mas já está agendado")
+        else:
+            linhas.append(f"- ↩️ {a['data'][:10]} {a['nome']}: sumiu do garimpo, sai e outro entra")
+            for ext in (".mp4", "-capa.jpg"):
+                p = os.path.join(VIDEOS, a["id"] + ext)
+                if os.path.exists(p):
+                    os.remove(p)
+    achados[:] = manter
+
+    # 2. dias sem achado até o horizonte
+    ocupados = {dia_do(a) for a in achados}
+    ultimo = max(ocupados) if ocupados else hoje
+    dias = [hoje + dt.timedelta(days=k) for k in range(1, HORIZONTE + 1)]
+    dias = [d for d in dias if d not in ocupados]
+    if previa:
+        dias = [ultimo + dt.timedelta(days=k) for k in range(1, 4)]
+
+    cands = candidatos(garimpo, bandas, hoje)
+    novos = []
+    for d in dias:
+        rnd = random.Random(d.toordinal())
+        c = escolher(cands, d, achados + novos, vitrine, curados, rnd)
+        if not c:
+            linhas.append(f"- ❌ {d}: nenhum disco do garimpo passou nas regras")
+            continue
+        a = montar(c, d, d.toordinal())
+        if any(x["id"] == a["id"] for x in achados + novos):
+            a["id"] += f"-{d.strftime('%m%d')}"
+        novos.append(a)
+
+    feitos = []
+    for a in novos:
+        ok = True if sem_video else render(a, previa or VIDEOS)
+        if ok:
+            feitos.append(a)
+            linhas.append(f"- ✅ {a['data'][:10]} {a['nome']} ({a['detalhe']}, {a['preco']} em {a['preco_em']})")
+
+    if previa:
+        json.dump(feitos, open(os.path.join(previa, "previa.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    else:
+        achados.extend(feitos)
+        achados.sort(key=lambda x: x["data"])
+        with open(ARQ, "w", encoding="utf-8") as f:
+            json.dump(doc, f, ensure_ascii=False, indent=1)
+            f.write("\n")
+
+    rel = f"## Achados automáticos ({hoje.strftime('%d/%m')})\n" + ("\n".join(linhas) if linhas else "- nada a fazer: a fila está cheia até " + str(hoje + dt.timedelta(days=HORIZONTE)))
+    print(rel)
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8").write(rel + "\n")
+
+
+if __name__ == "__main__":
+    main()

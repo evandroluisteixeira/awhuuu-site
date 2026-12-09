@@ -58,7 +58,7 @@ export default function () {
       continue;
     }
     const p = {
-      id: a.id,
+      id: a.produto || a.id, // o post do Facebook aponta para /p/<produto ou id>/
       nome: a.nome,
       nota: a.detalhe || "",
       imagem: imagem(a.foto),

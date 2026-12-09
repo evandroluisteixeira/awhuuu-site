@@ -7,6 +7,9 @@ on:
       bandas:
         description: "slugs separados por espaço (vazio = todas)"
         required: false
+      previa:
+        description: "sim = só gera 3 vídeos de prévia dos achados automáticos (artefato), sem gravar"
+        required: false
 permissions:
   contents: write
   actions: write
@@ -20,14 +23,32 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/garimpo.py ${{ github.event.inputs.bandas }}
+      # achados do lobo automáticos (9/12, aprovado pelo Evandro): escolhe do garimpo e faz o vídeo
+      - name: Ferramentas do vídeo
+        run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q pillow numpy
+          mkdir -p ferramentas/arte/fontes && cd ferramentas/arte/fontes
+          for f in anton/Anton-Regular.ttf spacemono/SpaceMono-Regular.ttf spacemono/SpaceMono-Bold.ttf blackopsone/BlackOpsOne-Regular.ttf; do
+            curl -sfLO "https://raw.githubusercontent.com/google/fonts/main/ofl/$f"; done
+      - name: Achados automáticos
+        run: |
+          if [ "${{ github.event.inputs.previa }}" = "sim" ]; then python3 scripts/achados_auto.py --previa previa_achados
+          else python3 scripts/achados_auto.py; fi
+      - if: github.event.inputs.previa == 'sim'
+        uses: actions/upload-artifact@v4
+        with:
+          name: previa-achados
+          path: previa_achados
       - name: Publica
+        if: github.event.inputs.previa != 'sim'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "awhuuu-robo"; git config user.email "robo@awhuuu.com.br"
-          git add src/_data/garimpo.json
+          git add src/_data/garimpo.json src/_data/achadosDoLobo.json img/posts/achados
           if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
-          git commit -m "Garimpo do lobo: produtos do Magalu atualizados"
+          git commit -m "Garimpo do lobo: produtos do Magalu e achados automáticos atualizados"
           git pull --rebase origin main && git push origin main
           gh workflow run deploy.yml --ref main
           gh workflow run publicar.yml --ref main || true
