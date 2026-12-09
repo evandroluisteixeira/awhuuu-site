@@ -31,7 +31,7 @@
       <p class="rotulo"><a href="/bandas/">Bandas e artistas</a></p>
       <h1>{{ banda.nome }}</h1>
       <p class="linha-fina">{% if banda.pais_iso %}<span class="bandeira" role="img" aria-label="{{ banda.pais }}">{{ banda.pais_iso | bandeira }}</span> {% endif %}{{ [banda.cidade, banda.pais] | select | join(", ") }}</p>
-      {% if banda.modelo == "v2" %}<p class="banda-meta">{% if banda.inicio %}<span>{{ banda.inicio | string | truncate(4, true, "") }}–{{ (banda.fim | string | truncate(4, true, "")) if banda.fim else "hoje" }}</span>{% endif %}{% if banda.escala %}<span class="selo-escala">{{ banda.escala }}</span>{% endif %}{% if banda.selo %}<span class="selo-escala">{{ banda.selo }}</span>{% endif %}</p>{% endif %}
+      {% if banda.modelo == "v2" or banda.escala %}<p class="banda-meta">{% if banda.inicio and not pessoa %}<span>{{ banda.inicio | string | truncate(4, true, "") }}–{{ (banda.fim | string | truncate(4, true, "")) if banda.fim else "hoje" }}</span>{% endif %}{% if banda.escala %}<span class="selo-escala">{{ banda.escala }}</span>{% endif %}{% if banda.selo %}<span class="selo-escala">{{ banda.selo }}</span>{% endif %}</p>{% endif %}
       {% if banda.estilos.length %}<ul class="estilos-lista">{% for e in banda.estilos %}<li>{{ e }}</li>{% endfor %}</ul>{% endif %}
       {% if banda.foto_credito %}<p class="miudo">Imagem: {{ banda.foto_credito }}</p>{% elif banda.logo and not img and banda.logo_fonte %}<p class="miudo">Logotipo: <a href="{{ banda.logo_fonte }}" target="_blank" rel="noopener">Wikimedia Commons</a>, {{ banda.logo_licenca }}.</p>{% endif %}
     </div>
@@ -118,7 +118,7 @@
 
   <div class="faixa casa-grade">
     <div{% if banda.modelo == "v2" %} id="descobrir"{% endif %}>
-      {% if banda.texto %}<p class="casa-texto">{{ banda.texto }}</p>{% endif %}
+      {% if banda.texto %}{% for par in banda.texto.split("\n\n") %}<p class="casa-texto">{{ par }}</p>{% endfor %}{% endif %}
 
       <dl class="ficha ficha-banda">
         {% if banda.inicio %}<div><dt>{{ "Nascimento" if pessoa else "Formação" }}</dt><dd>{{ banda.inicio | dataParcial }}</dd></div>{% endif %}
