@@ -43,6 +43,7 @@
   </nav>
   {% endif %}
 
+  <div id="comprar"></div>
   {%- set achBanda = [] %}
   {%- for a in achadosDoLobo | achadosNoAr(60) %}{% if a.banda == banda.slug and achBanda.length < 2 %}{% set achBanda = (achBanda.push(a), achBanda) %}{% endif %}{% endfor %}
   {% if achBanda.length and site.afiliados_ativos %}
@@ -71,49 +72,42 @@
         {% if it.imagem %}<img src="{{ it.imagem }}" alt="{{ it.nome }}" width="300" height="300" loading="lazy" referrerpolicy="no-referrer">{% else %}<span class="loja-sem-foto" aria-hidden="true">{{ it.nome }}</span>{% endif %}
         <h4>{{ it.nome }}</h4>
         {% if it.nota %}<p>{{ it.nota }}</p>{% endif %}
-        {%- set pv = produtos.porId[it.id] %}{% set ofs = pv.ofertas if pv else it.ofertas %}
-        {% if ofs.length %}<div class="loja-lojas">{% for o in ofs %}<a class="loja-botao{% if o.menor %} menor{% endif %}" href="{{ o.url }}" target="_blank" rel="sponsored noopener">{{ [o.rotulo, o.preco_txt or o.preco, o.loja] | select | join(" · ") }}</a>{% endfor %}</div>
-        {% if pv and pv.ofertas.length > 1 %}<a class="produto-mais" href="/p/{{ it.id }}/">Comparar lojas</a>{% endif %}
+        {%- set pv = produtos.porId[it.id] %}
+        {% if pv and pv.ofertas.length %}<div class="loja-lojas"><a class="loja-botao" href="/p/{{ pv.id }}/" data-umami-event="ver-produto" data-umami-event-produto="{{ pv.id }}">Ver nas lojas{% if pv.ofertas.length > 1 %} ({{ pv.ofertas.length }}){% endif %}</a></div>
+        {% elif not pv and it.ofertas and it.ofertas.length %}<div class="loja-lojas">{% for o in it.ofertas %}<a class="loja-botao" href="{{ o.url }}" target="_blank" rel="sponsored noopener">Ver {{ "no" if o.loja == "Mercado Livre" else "na" }} {{ o.loja }}</a>{% endfor %}</div>
         {% else %}<p class="miudo">Esgotado nas lojas que o lobo acompanha.</p>{% endif %}
       </li>
       {% endfor %}
     </ul>
     {% endfor %}
-    <p class="aviso miudo">Preços conferidos pelo lobo duas vezes por semana; na loja eles podem ter mudado. Preço da Amazon só na própria Amazon. {{ site.aviso_afiliados }}</p>
+    <p class="aviso miudo">Cada produto tem uma página com as lojas lado a lado e o preço do dia. {{ site.aviso_afiliados }}</p>
   </section>
   {% endif %}
 
-  {%- set garimpados = produtos.lista | comAttr("banda", banda.slug) | selectattr("garimpo") | list %}
-  {% if garimpados.length and site.afiliados_ativos %}
-  <section class="faixa vitrine-banda" id="garimpo" aria-labelledby="gar-tit">
-    <h2 id="gar-tit">Garimpo do lobo</h2>
-    <p class="vit-chamada">Discos de {{ banda.nome }} que o lobo encontrou nas lojas parceiras, conferidos contra a discografia oficial e com vendedor bem avaliado. A lista se atualiza sozinha duas vezes por semana.</p>
+  {%- set vitIds = [] %}{% if vit %}{% for sec in vit.secoes %}{% for it in sec.itens %}{% set vitIds = (vitIds.push(it.id), vitIds) %}{% endfor %}{% endfor %}{% endif %}
+  {%- set nasLojas = produtos.lista | comAttr("banda", banda.slug) | foraDe(vitIds) %}
+  {% if nasLojas.length and site.afiliados_ativos %}
+  <section class="faixa vitrine-banda" id="nas-lojas" aria-labelledby="gar-tit">
+    <h2 id="gar-tit">{{ "Mais de " + banda.nome + " nas lojas" if vit else banda.nome + " nas lojas" }}</h2>
+    <p class="vit-chamada">Discos e livros de {{ banda.nome }} que o lobo achou nas lojas parceiras, conferidos contra a discografia oficial e com vendedor bem avaliado. A lista se atualiza sozinha duas vezes por semana.</p>
     <ul class="loja-grade">
-      {% for pv in garimpados %}
+      {% for pv in nasLojas %}
       <li class="loja-item">
         {% if pv.imagem %}<img src="{{ pv.imagem }}" alt="{{ pv.nome }}" width="300" height="300" loading="lazy" referrerpolicy="no-referrer">{% else %}<span class="loja-sem-foto" aria-hidden="true">{{ pv.nome }}</span>{% endif %}
         <h4>{{ pv.nome }}</h4>
-        {% if pv.ofertas.length %}<div class="loja-lojas">{% for o in pv.ofertas %}<a class="loja-botao{% if o.menor %} menor{% endif %}" href="{{ o.url }}" target="_blank" rel="sponsored noopener" data-umami-event="oferta" data-umami-event-produto="{{ pv.id }}" data-umami-event-loja="{{ o.loja }}">{{ [o.rotulo, o.preco_txt or o.preco, o.loja] | select | join(" · ") }}</a>{% endfor %}</div>
-        <a class="produto-mais" href="/p/{{ pv.id }}/">Ver o produto</a>
+        {% if pv and pv.ofertas.length %}<div class="loja-lojas"><a class="loja-botao" href="/p/{{ pv.id }}/" data-umami-event="ver-produto" data-umami-event-produto="{{ pv.id }}">Ver nas lojas{% if pv.ofertas.length > 1 %} ({{ pv.ofertas.length }}){% endif %}</a></div>
         {% else %}<p class="miudo">Esgotado nas lojas que o lobo acompanha.</p>{% endif %}
       </li>
       {% endfor %}
     </ul>
-    <p class="aviso miudo">Preço do dia lido na loja; pode ter mudado. {{ site.aviso_afiliados }}</p>
+    <p class="aviso miudo">Cada produto tem uma página com as lojas lado a lado e o preço do dia. {{ site.aviso_afiliados }}</p>
   </section>
   {% endif %}
 
-  {% if banda.modelo == "v2" and banda.discografia and banda.discografia.length %}
-  {%- set dv = banda | discosQueVendem(produtos.lista) %}
-  <section class="faixa vitrine-banda" id="comprar" aria-labelledby="disc-tit">
-    <h2 id="disc-tit">A discografia nas lojas</h2>
-    <p class="vit-chamada">Os discos de estúdio de {{ banda.nome }}. Quando o lobo já achou o disco numa loja parceira, o botão leva à página dele, com as lojas lado a lado; o preço fica lá.</p>
-    <ul class="disco-lojas">
-      {% for d in dv %}
-      <li><span class="dl-ano">{{ d.ano }}</span> <span class="dl-titulo">{{ d.titulo }}</span>
-        {% if d.produto %}<a class="loja-botao" href="/p/{{ d.produto }}/">Ver nas lojas</a>{% else %}<span class="miudo">ainda não garimpado</span>{% endif %}</li>
-      {% endfor %}
-    </ul>
+  {%- set dv = banda | discosQueVendem(produtos.lista) %}{% set faltam = dv | comAttr("produto", "") %}
+  {% if banda.discografia and banda.discografia.length and faltam.length and (nasLojas.length or vit) %}
+  <section class="faixa disco-falta" aria-label="Discos que o lobo ainda procura">
+    <p class="miudo"><strong>Ainda não achados nas lojas parceiras:</strong> {% for d in faltam %}<em>{{ d.titulo }}</em> ({{ d.ano }}){% if not loop.last %}, {% endif %}{% endfor %}. O garimpo procura toda segunda e quinta.</p>
   </section>
   {% endif %}
 

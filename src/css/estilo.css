@@ -770,3 +770,5 @@ a.patch:focus-visible{outline-color:var(--sangue)}
 .logo-banda.fundo-claro{background:var(--osso);padding:8px 12px;border-radius:4px}
 .midia-hub figcaption,.midia-hub figcaption a{font-size:12px;line-height:1.35;opacity:.75}
 .lugar-foto{max-width:320px;margin-bottom:8px}.lugares-materia{margin:32px 0}
+.presente-link{text-decoration:none;color:inherit;display:block}.presente-link h3{font-size:1rem}.faixa-presente{margin:28px 0}
+.por-banda{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}.por-banda a{display:inline-block;border:1px solid rgba(255,255,255,.25);padding:6px 12px;text-decoration:none}.por-banda span{opacity:.6;font-size:.85em;margin-left:4px}

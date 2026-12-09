@@ -127,6 +127,7 @@ export default function (eleventyConfig) {
     return { ...v, txt: rotuloPreco(v) };
   });
   eleventyConfig.addFilter("numeroPreco", numero);
+  eleventyConfig.addFilter("precoBR", (n) => Number(n).toFixed(2).replace(".", ",").replace(/\B(?=(\d{3})+(?!\d))/g, "."));
   // página do produto (/p/<id>/) de um link de loja, ou "" se o link não está no cadastro
   eleventyConfig.addFilter("paginaDoLink", (url) => { const id = produtoDoLink(url); return id ? `/p/${id}/` : ""; });
   // Painel da publicação automática (/bastidor/postar/): a fila montada por scripts/fila_buffer.py
@@ -202,6 +203,35 @@ export default function (eleventyConfig) {
   });
   // Nunjucks ignora o 2º e o 3º argumento de selectattr ("id", "equalto", x): filtra só por "tem o campo".
   // Use comAttr(lista, "campo", valor) para filtrar por igualdade.
+  // Presentes por faixa de preço: o menor preço vivo de cada produto (sem Amazon, sem esgotado), do cadastro inteiro.
+  eleventyConfig.addFilter("faixasDePresente", (lista, faixas) => {
+    const tipo = (p) => {
+      const r = String((p.ofertas[0] || {}).rotulo || "").toLowerCase();
+      const sec = String(p.secao || "").toLowerCase();
+      if (/^(cd|vinil|lp|compacto|caixa|box)/.test(r)) return "Discos";
+      if (/^(livro|e-book)/.test(r) || sec === "pra ler") return "Livros";
+      if (/^(guitarra|amplificador|toca-discos|caixas|vitrola|pedal|correia)/.test(r) || sec === "o equipamento") return "Pra tocar e ouvir";
+      if (/^(coturno|jaqueta|cal|saia|cinto|bracelete|corrente|pulseira|camiseta|choker)/.test(r) || sec === "o visual") return "Visual";
+      return "Outros";
+    };
+    const itens = [];
+    for (const p of lista || []) {
+      const precos = (p.ofertas || []).filter((o) => !o.amazon && !o.esgotado).map((o) => numero(o.preco_txt || o.preco)).filter((n) => n != null && n > 0);
+      if (!precos.length || !p.imagem) continue;
+      itens.push({ id: p.id, nome: p.nome, banda: p.bandaNome || "", imagem: p.imagem, tipo: tipo(p), menor: Math.min(...precos), lojas: p.ofertas.length });
+    }
+    return (faixas || []).map((f) => ({
+      ...f,
+      itens: itens.filter((i) => i.menor > (f.de || 0) && i.menor <= (f.ate || Infinity)).sort((a, b) => a.menor - b.menor),
+    }));
+  });
+  // Loja: bandas com produto à venda, com a contagem (para o índice "Por banda")
+  eleventyConfig.addFilter("bandasComProduto", (lista) => {
+    const m = new Map();
+    for (const p of lista || []) if (p.banda && p.ofertas && p.ofertas.length) m.set(p.banda, { slug: p.banda, nome: p.bandaNome || p.banda, n: ((m.get(p.banda) || {}).n || 0) + 1 });
+    return [...m.values()].sort((a, b) => a.nome.localeCompare(b.nome, "pt"));
+  });
+  eleventyConfig.addFilter("foraDe", (lista, ids) => (lista || []).filter((i) => !(ids || []).includes(i.id)));
   eleventyConfig.addFilter("comAttr", (lista, campo, valor) => (lista || []).filter((i) => i && i[campo] === valor));
   // Modelo v2 da página de banda (piloto: The Doors). Bandeira pelo código ISO do país.
   eleventyConfig.addFilter("bandeira", (iso) =>

@@ -14,6 +14,37 @@ descricao: Kits de presente de rock por faixa de preço, de R$ 50 a R$ 200, com 
       <p class="chamada-pag">{{ kits.chamada }}</p>
     </div>
 
+    {%- set faixas = produtos.lista | faixasDePresente([{"slug": "ate-50", "nome": "Até R$ 50", "ate": 50}, {"slug": "ate-100", "nome": "De R$ 50 a R$ 100", "de": 50, "ate": 100}, {"slug": "ate-200", "nome": "De R$ 100 a R$ 200", "de": 100, "ate": 200}, {"slug": "acima-200", "nome": "Acima de R$ 200", "de": 200}]) %}
+    <nav class="loja-portas" aria-label="Faixas de preço">
+      {% for f in faixas %}{% if f.itens.length %}<a class="botao{% if not loop.first %} contorno{% endif %}" href="#{{ f.slug }}">{{ f.nome }}</a>{% endif %}{% endfor %}
+      <a class="botao contorno" href="#kits">Kits prontos</a>
+    </nav>
+    <div class="loja-filtro" role="group" aria-label="Filtrar por tipo">
+      <button type="button" aria-pressed="true" data-cat="">Tudo</button>
+      {% for t in ["Discos", "Livros", "Pra tocar e ouvir", "Visual", "Outros"] %}<button type="button" aria-pressed="false" data-cat="{{ t }}">{{ t }}</button>{% endfor %}
+    </div>
+    <p class="aviso miudo">O preço é o menor do dia entre as lojas parceiras (sem a Amazon, que só mostra preço na própria loja); toque no produto para ver as lojas lado a lado. {{ site.aviso_afiliados }}</p>
+
+    {% for f in faixas %}{% if f.itens.length %}
+    <section class="faixa-presente" id="{{ f.slug }}" aria-labelledby="t-{{ f.slug }}">
+      <h2 id="t-{{ f.slug }}" class="sub-pag">{{ f.nome }} <small class="miudo">{{ f.itens.length }} ideias</small></h2>
+      <ul class="loja-grade presentes-grade">
+        {% for i in f.itens %}
+        <li class="loja-item" data-cat="{{ i.tipo }}"{% if loop.index > 24 %} data-extra hidden{% endif %}>
+          <a href="/p/{{ i.id }}/?de=presentes" class="presente-link">
+            <img src="{{ i.imagem }}" alt="{{ i.nome }}" width="300" height="300" loading="lazy" referrerpolicy="no-referrer">
+            <p class="loja-cat">{{ i.tipo }}{% if i.banda %} · {{ i.banda }}{% endif %}</p>
+            <h3>{{ i.nome }}</h3>
+            <p class="loja-preco">a partir de R$ {{ i.menor | precoBR }}</p>
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+      {% if f.itens.length > 24 %}<p><button type="button" class="botao contorno ver-mais" data-faixa="{{ f.slug }}">Ver mais {{ f.itens.length - 24 }}</button></p>{% endif %}
+    </section>
+    {% endif %}{% endfor %}
+
+    <h2 id="kits" class="sub-pag">Kits prontos do lobo</h2>
     {% for k in kits.kits %}
     <section class="kit" aria-labelledby="kit-{{ loop.index }}">
       <header class="kit-cab">
@@ -41,3 +72,11 @@ descricao: Kits de presente de rock por faixa de preço, de R$ 50 a R$ 200, com 
     <p><a class="botao contorno" href="/loja/">Ver a Loja do lobo</a></p>
   </div>
 </section>
+<script>
+(function(){
+  var bs=document.querySelectorAll('.loja-filtro button'), its=document.querySelectorAll('.presentes-grade .loja-item');
+  function aplica(c){its.forEach(function(i){var extra=i.hasAttribute('data-extra')&&!i.closest('section').classList.contains('aberta');i.hidden=extra||(!!c&&i.dataset.cat!==c);});}
+  bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});aplica(b.dataset.cat);});});
+  document.querySelectorAll('.ver-mais').forEach(function(v){v.addEventListener('click',function(){v.closest('section').classList.add('aberta');v.remove();var at=document.querySelector('.loja-filtro [aria-pressed=true]');aplica(at?at.dataset.cat:'');});});
+})();
+</script>

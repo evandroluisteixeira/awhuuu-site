@@ -17,7 +17,7 @@ descricao: Discos, livros, instrumentos e roupas que aparecem nos textos do Awhu
       {% if loja.proprios and loja.proprios.ativo %}<a class="botao contorno" href="#proprios-titulo">Loja própria do Awhuuu!</a>{% endif %}
       <a class="botao contorno" href="#dos-textos">Discos, livros e equipamento</a>
       {% if shopee and shopee.secoes and shopee.secoes.length %}<a class="botao contorno" href="#shopee-titulo">Achados da Shopee</a>{% endif %}
-      <a class="botao contorno" href="/bandas/">Por banda</a>
+      <a class="botao contorno" href="#por-banda">Por banda</a>
     </nav>
     <p class="aviso miudo">{{ site.aviso_afiliados }} Cada produto tem uma página com as lojas lado a lado, do preço menor para o maior.</p>
 
@@ -92,6 +92,15 @@ descricao: Discos, livros, instrumentos e roupas que aparecem nos textos do Awhu
     </ul>
     {% else %}
     <p>Os primeiros achados chegam com as próximas matérias.</p>
+    {% endif %}
+
+    {%- set bcp = produtos.lista | bandasComProduto %}
+    {% if bcp.length %}
+    <section id="por-banda" aria-labelledby="pb-tit" style="margin:48px 0">
+      <h2 id="pb-tit" class="sub-pag">Por banda</h2>
+      <p>Os discos, livros e o visual de cada banda ficam na página dela, com as lojas lado a lado.</p>
+      <ul class="por-banda">{% for b in bcp %}<li><a href="/bandas/{{ b.slug }}/#comprar">{{ b.nome }} <span>{{ b.n }}</span></a></li>{% endfor %}</ul>
+    </section>
     {% endif %}
 
     <p class="aviso-loja">{{ loja.aviso }}</p>
