@@ -56,6 +56,18 @@
       "de_onde": "Raul, Exu e o rock de encruzilhada (Substack)",
       "de_onde_link": "https://awhuuu.substack.com/p/raul-exu-e-o-rock-de-encruzilhada",
       "ativo": true
+    },
+    {
+      "nome": "Vitrola Raveo Spazio",
+      "categoria": "Instrumento e equipamento",
+      "texto": "Toca disco, CD, fita K7 e rádio num móvel só. Duas lojas lado a lado: você escolhe.",
+      "lojas": [
+        {
+          "url": "p:vitrola-raveo-spazio"
+        }
+      ],
+      "imagem": "https://a-static.mlcdn.com.br/500x500/vitrola-hi-fi-raveo-spazio-bluetooth-gravador-toca-discos-25w-marrom-26409/kabum/358098/9df29564de1c4743d3a8ef041d497c34.jpg",
+      "ativo": true
     }
   ],
   "proprios": {
