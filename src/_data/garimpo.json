@@ -1,0 +1,517 @@
+{
+ "_leia": "Gravado sozinho por scripts/garimpo.py (GitHub Actions, segunda e quinta). Não editar à mão: para tirar um produto, ponha o id ou um trecho do link em garimpo_vetos.json.",
+ "gerado_em": "2026-12-09",
+ "regras": {
+  "nota_vendedor_min": 4.5,
+  "vendas_vendedor_min": 500,
+  "dias_de_casa_min": 180,
+  "faixa_cd": [
+   20,
+   200
+  ],
+  "faixa_vinil": [
+   100,
+   700
+  ],
+  "itens_por_banda_max": 24
+ },
+ "bandas": {
+  "iron-maiden": [
+   {
+    "id": "iron-maiden-iron-maiden",
+    "banda": "iron-maiden",
+    "disco": "Iron Maiden",
+    "ano": "1980",
+    "nome": "Iron Maiden (1980)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-iron-maiden-1980-remastered-digipack-warner/xandymusic/8a96b4303b4011f0919642010a480899/3a68ccca16f9b470d1678d4a3f1543bf.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 78,99",
+      "preco_pix": "R$ 69,51",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-1980-remastered-digipack-warner/p/hfjd1c74j1/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "CD Iron Maiden 1980 REMASTERED Digipack - WARNER"
+     }
+    ]
+   },
+   {
+    "id": "iron-maiden-killers",
+    "banda": "iron-maiden",
+    "disco": "Killers",
+    "ano": "1981",
+    "nome": "Killers (1981)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/iron-maiden-killers-cd-warner-music/wdcdsmusic/84be3e6801f911ec98364201ac185013/7ab137669ab137863bfbe48b266a03ef.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 55,99",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/iron-maiden-killers-cd-warner-music/p/de32je9kfb/ms/heme/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "Wdcdsmusic",
+      "nota_vendedor": 5,
+      "anuncio": "Iron maiden killers cd - Warner Music"
+     }
+    ]
+   },
+   {
+    "id": "iron-maiden-the-number-of-the-beast",
+    "banda": "iron-maiden",
+    "disco": "The Number of the Beast",
+    "ano": "1982",
+    "nome": "The Number of the Beast (1982)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-iron-maiden-the-number-of-the-beast-1-emi-records/wdcdsmusic/aa15ac3a4e0f11f08deb42010a480899/a5eabe0fa61d8c7090444c0df799f1e2.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 55,99",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-the-number-of-the-beast-1-emi-records/p/hkk84c1f9h/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "Wdcdsmusic",
+      "nota_vendedor": 5,
+      "anuncio": "CD Iron Maiden - The Number Of The Beast - 1"
+     }
+    ]
+   },
+   {
+    "id": "iron-maiden-piece-of-mind",
+    "banda": "iron-maiden",
+    "disco": "Piece of Mind",
+    "ano": "1983",
+    "nome": "Piece of Mind (1983)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-iron-maiden-piece-of-mind-enhanced-cd-emi-music/xandymusic/587f6c0e3b3f11f091ab42010a480899/89d25738983dbe109af59b0eb16885ae.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 78,99",
+      "preco_pix": "R$ 69,51",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-piece-of-mind-enhanced-cd-emi-music/p/kk312bk45a/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "Cd iron maiden - piece of mind- enhanced cd"
+     }
+    ]
+   },
+   {
+    "id": "iron-maiden-powerslave",
+    "banda": "iron-maiden",
+    "disco": "Powerslave",
+    "ano": "1984",
+    "nome": "Powerslave (1984)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-iron-maiden-powerslave-1984-acrilico-emi/wdcdsmusic/bd112e64882811f1bf0542010a480d1f/1f5a46286f436c6ab2ad8aa1097d0679.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 45,99",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-powerslave-1984-acrilico-emi/p/jad6055dg1/ms/heme/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "Wdcdsmusic",
+      "nota_vendedor": 5,
+      "anuncio": "Cd Iron Maiden*/ Powerslave (1984) Acrilico"
+     }
+    ]
+   },
+   {
+    "id": "iron-maiden-somewhere-in-time",
+    "banda": "iron-maiden",
+    "disco": "Somewhere in Time",
+    "ano": "1986",
+    "nome": "Somewhere in Time (1986)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-iron-maiden-somewhere-in-time-remastered-digipack-warner-warner-music/xandymusic/a79401963b4011f0952542010a480899/9012f099f8b510f06106660b9527692b.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 78,99",
+      "preco_pix": "R$ 69,51",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-somewhere-in-time-remastered-digipack-warner-warner-music/p/fa5fe926b3/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "CD Iron Maiden Somewhere In Time Remastered Digipack - WARNER"
+     }
+    ]
+   },
+   {
+    "id": "iron-maiden-seventh-son-of-a-seventh-son",
+    "banda": "iron-maiden",
+    "disco": "Seventh Son of a Seventh Son",
+    "ano": "1988",
+    "nome": "Seventh Son of a Seventh Son (1988)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-iron-maiden-seventh-son-of-a-seventh-son-remastered-2015-digipack-lacrado-warner-music/xandymusic/a41dd9f03b4111f084d842010a480899/e45d97f6a2a10a5b2e63f2c7a7eb3700.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 99,99",
+      "preco_pix": "R$ 74,79",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-seventh-son-of-a-seventh-son-remastered-2015-digipack-lacrado-warner-music/p/bdf8fbh88d/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "CD Iron Maiden / Seventh Son Of A Seventh Son Remastered 2015 / DIGIPACK / LACRADO"
+     }
+    ]
+   },
+   {
+    "id": "iron-maiden-no-prayer-for-the-dying",
+    "banda": "iron-maiden",
+    "disco": "No Prayer for the Dying",
+    "ano": "1990",
+    "nome": "No Prayer for the Dying (1990)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-iron-maiden-no-prayer-for-the-dying-warner/wdcdsmusic/b5db1384fae911f09d8842010a480d47/6757962b7128f976410c115f09cff3b7.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 55,99",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-no-prayer-for-the-dying-warner/p/ek065he27g/ms/heme/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "Wdcdsmusic",
+      "nota_vendedor": 5,
+      "anuncio": "CD Iron Maiden No Prayer For The Dying - Warner"
+     }
+    ]
+   },
+   {
+    "id": "iron-maiden-fear-of-the-dark",
+    "banda": "iron-maiden",
+    "disco": "Fear of the Dark",
+    "ano": "1992",
+    "nome": "Fear of the Dark (1992)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-iron-maiden-fear-of-the-dark-warner-music/wdcdsmusic/918c5e700a7f11ec8a034201ac185013/74e1f3a495052099e6706b530c5b7814.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 55,99",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-fear-of-the-dark-warner-music/p/fe89f2dc78/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "Wdcdsmusic",
+      "nota_vendedor": 5,
+      "anuncio": "cd iron maiden*/ fear of the dark"
+     }
+    ]
+   },
+   {
+    "id": "iron-maiden-virtual-xi",
+    "banda": "iron-maiden",
+    "disco": "Virtual XI",
+    "ano": "1998",
+    "nome": "Virtual XI (1998)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-iron-maiden-virtual-xi-remastered-digipack-warner/xandymusic/f21824723b4011f0b96a42010a480899/ae7738dc0d8d76a673ca795010191bbe.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 78,99",
+      "preco_pix": "R$ 69,51",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-virtual-xi-remastered-digipack-warner/p/be630k9dbd/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "CD Iron Maiden Virtual XI REMASTERED Digipack - WARNER"
+     }
+    ]
+   },
+   {
+    "id": "iron-maiden-brave-new-world",
+    "banda": "iron-maiden",
+    "disco": "Brave New World",
+    "ano": "2000",
+    "nome": "Brave New World (2000)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-iron-maiden-brave-new-world-remastered-digipack-warner-warner-music/xandymusic/eb02a5ee3b4111f0bc4542010a480899/ff36bd002746f8ed78327565f8170d45.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 99,99",
+      "preco_pix": "R$ 74,79",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-brave-new-world-remastered-digipack-warner-warner-music/p/cgbkabbfc2/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "CD Iron Maiden Brave New World REMASTERED DIGIPACK - WARNER"
+     }
+    ]
+   },
+   {
+    "id": "iron-maiden-dance-of-death",
+    "banda": "iron-maiden",
+    "disco": "Dance of Death",
+    "ano": "2003",
+    "nome": "Dance of Death (2003)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-iron-maiden-dance-of-death-remastered-digipack-warner/xandymusic/8099cb423b4111f0b6a642010a480899/aa088f8b23d2f463438aecced6fab98a.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 78,99",
+      "preco_pix": "R$ 69,51",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-dance-of-death-remastered-digipack-warner/p/kbkj61f0d5/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "CD Iron Maiden Dance of Death REMASTERED DIGIPACK - WARNER"
+     }
+    ]
+   },
+   {
+    "id": "iron-maiden-the-final-frontier",
+    "banda": "iron-maiden",
+    "disco": "The Final Frontier",
+    "ano": "2010",
+    "nome": "The Final Frontier (2010)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-iron-maiden-the-final-frontier-2010-remastered-warner-music/xandymusic/c6aaed323b4111f0ba3c42010a480899/01b0e1295f3804a88750bb81f2511a08.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 78,99",
+      "preco_pix": "R$ 69,51",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-the-final-frontier-2010-remastered-warner-music/p/jd3hfgb8bc/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "Cd iron maiden - the final frontier 2010 remastered* - WARNER MUSIC"
+     }
+    ]
+   },
+   {
+    "id": "iron-maiden-the-book-of-souls",
+    "banda": "iron-maiden",
+    "disco": "The Book of Souls",
+    "ano": "2015",
+    "nome": "The Book of Souls (2015)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-iron-maiden-the-book-of-souls-duplo-remastered-digipack-warner/xandymusic/ed91918a3ca911f0ba2442010a480899/5e8c5b5929d9beed581498bbe83618f1.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 78,99",
+      "preco_pix": "R$ 69,51",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-the-book-of-souls-duplo-remastered-digipack-warner/p/cgd8f4g344/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "CD Iron Maiden The Book Of Souls Duplo Remastered Digipack - WARNER"
+     }
+    ]
+   },
+   {
+    "id": "iron-maiden-senjutsu",
+    "banda": "iron-maiden",
+    "disco": "Senjutsu",
+    "ano": "2021",
+    "nome": "Senjutsu (2021)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-iron-maiden-senjutsu-cd-duplo-warner-music/xandymusic/4e11db183cab11f083c942010a480899/6b7bbaed012bcf7b3dcc0fff35d939d9.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 69,99",
+      "preco_pix": "R$ 61,59",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-senjutsu-cd-duplo-warner-music/p/hjek95h09f/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "Cd Iron Maiden - Senjutsu - cd Duplo - Warner Music"
+     }
+    ]
+   }
+  ],
+  "kiss": [
+   {
+    "id": "kiss-destroyer",
+    "banda": "kiss",
+    "disco": "Destroyer",
+    "ano": "1976",
+    "nome": "Destroyer (1976)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-kiss-destroyer-the-remasters-mercury/wdcdsmusic/ee8e26067dcd11f0a65a42010a480899/64c92afd0b943498beefbe190b78532c.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 45,99",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-kiss-destroyer-the-remasters-mercury/p/ce4201h3c4/ms/blue/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "Wdcdsmusic",
+      "nota_vendedor": 5,
+      "anuncio": "Cd Kiss - Destroyer - The Remasters - Mercury"
+     }
+    ]
+   },
+   {
+    "id": "kiss-love-gun",
+    "banda": "kiss",
+    "disco": "Love Gun",
+    "ano": "1977",
+    "nome": "Love Gun (1977)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-kiss-love-gun-cd-remastered-version-estojo-acrilico-importado-lacrado-universal-music/xandymusic/e6114efa3af111f08f2742010a480899/4c5c407c9a1b0e11ff9d06a1ef457095.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 149,99",
+      "preco_pix": "R$ 131,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-kiss-love-gun-cd-remastered-version-estojo-acrilico-importado-lacrado-universal-music/p/ha77kk24de/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "CD Kiss / Love Gun CD Remastered Version / ESTOJO ACRÍLICO / IMPORTADO / LACRADO"
+     }
+    ]
+   },
+   {
+    "id": "kiss-creatures-of-the-night",
+    "banda": "kiss",
+    "disco": "Creatures of the Night",
+    "ano": "1982",
+    "nome": "Creatures of the Night (1982)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-kiss-creatures-of-the-night-40th-anniv-2022-remaster-estojo-acrilico-imp-lacrado-universal-music/xandymusic/147e38763af111f0bac042010a480899/6f3fa6795f90ef97f68059fe726d237a.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 149,99",
+      "preco_pix": "R$ 131,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-kiss-creatures-of-the-night-40th-anniv-2022-remaster-estojo-acrilico-imp-lacrado-universal-music/p/bb8f14373c/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "CD Kiss / Creatures Of The Night 40th Anniv. 2022 Remaster / ESTOJO ACRÍLICO / Imp. / LACRADO"
+     },
+     {
+      "rotulo": "Vinil",
+      "preco": "R$ 427,19",
+      "preco_pix": "R$ 379,53",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-de-vinil-kiss-creatures-of-the-night-edicao-do-40o-aniversario-universal-music-group/p/jfb8ga6eej/ms/haro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "nocnocestadosunidos",
+      "nota_vendedor": 5,
+      "anuncio": "LP de vinil KISS Creatures Of The Night, edição do 40º aniversário"
+     }
+    ]
+   },
+   {
+    "id": "kiss-animalize",
+    "banda": "kiss",
+    "disco": "Animalize",
+    "ano": "1984",
+    "nome": "Animalize (1984)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-kiss-animalize-estojo-acrilico-importado-lacrado-universal-music/xandymusic/731455885927/66c71f9b24e6f285aa1496eaec5b003a.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 199,99",
+      "preco_pix": "R$ 131,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-kiss-animalize-estojo-acrilico-importado-lacrado-universal-music/p/ea85165j99/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "CD Kiss / Animalize / ESTOJO ACRÍLICO / Importado / LACRADO"
+     }
+    ]
+   }
+  ],
+  "nirvana": [
+   {
+    "id": "nirvana-nevermind",
+    "banda": "nirvana",
+    "disco": "Nevermind",
+    "ano": "1991",
+    "nome": "Nevermind (1991)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-duplo-nirvana-nevermind-30th-anniversary-edition-2cd/xandymusic/80c19d9a3b4411f0af9c42010a480899/98571cf0a77edf417bcd92d63ebf21a9.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 99,99",
+      "preco_pix": "R$ 87,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-duplo-nirvana-nevermind-30th-anniversary-edition-2cd/p/be49k1e30f/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "CD Duplo Nirvana - Nevermind 30th Anniversary Edition - 2CD"
+     }
+    ]
+   }
+  ]
+ },
+ "relatorio": {
+  "iron-maiden": {
+   "anuncios_vistos": 80,
+   "produtos": 15,
+   "ofertas": 15,
+   "descartes": {
+    "disco fora da discografia": 16,
+    "vendedor com nota baixa": 22,
+    "outra banda": 1,
+    "preço fora da faixa": 1,
+    "não é CD nem vinil": 19
+   }
+  },
+  "kiss": {
+   "anuncios_vistos": 120,
+   "produtos": 4,
+   "ofertas": 5,
+   "descartes": {
+    "outra banda": 29,
+    "disco fora da discografia": 31,
+    "não é CD nem vinil": 46,
+    "vendedor com nota baixa": 4,
+    "preço fora da faixa": 1,
+    "anúncio suspeito": 3
+   }
+  },
+  "nirvana": {
+   "anuncios_vistos": 19,
+   "produtos": 1,
+   "ofertas": 1,
+   "descartes": {
+    "disco fora da discografia": 4,
+    "anúncio suspeito": 2,
+    "outra banda": 5,
+    "vendedor com nota baixa": 2,
+    "não é CD nem vinil": 5
+   }
+  }
+ }
+}
