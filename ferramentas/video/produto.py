@@ -115,7 +115,7 @@ class Video:
         g[..., 3] = (np.clip(0.30 + 0.55 * y ** 1.4, 0, 0.9) * 255).astype('uint8')
         self.veu = Image.fromarray(np.repeat(g, 1, axis=0))
         # foto do produto num quadro de papel
-        foto = abrir(ficha['foto'])
+        foto = abrir(ficha.get('foto_video') or ficha['foto'])
         if foto.mode == 'RGBA':
             branco = Image.new('RGBA', foto.size, (255, 255, 255, 255))
             branco.alpha_composite(foto)
@@ -250,7 +250,7 @@ def render(ficha, saida):
            *(['-ss', str(ficha.get('trilha_inicio', 0)), '-i', os.path.join(RAIZ, ficha['trilha'])] if ficha.get('trilha')
              else ['-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo']),
            '-af', f'afade=t=in:d=0.3,afade=t=out:st={DUR - 1.2}:d=1.2', '-t', str(DUR),
-           '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '24',
+           '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', str(ficha.get('crf', 24)),
            '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '64k', '-movflags', '+faststart', mp4]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     n = int(DUR * FPS)

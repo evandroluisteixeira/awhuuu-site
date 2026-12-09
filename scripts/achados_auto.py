@@ -29,6 +29,9 @@ import random
 import re
 import subprocess
 import sys
+import time
+import urllib.parse
+import urllib.request
 import urllib.request
 
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -152,6 +155,7 @@ def montar(c, dia, n):
         "selo": fmt.upper(),
         "loja_video": "na loja Magalu do Awhuuu! · preço do dia no link",
         "auto": True,
+        "crf": 30,  # ~1,2 MB por vídeo (o repositório guarda todos; com 24 seriam ~4,5 MB)
     }
 
 
@@ -180,11 +184,56 @@ def baixar_foto(achado, pasta):
     return False
 
 
-def render(achado, pasta):
+UA = {"User-Agent": "AwhuuuSite/1.0 ( https://awhuuu.com.br )"}
+
+
+def pega(u, tentativas=5):
+    for i in range(tentativas):
+        try:
+            return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30).read()
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 502, 503) and i < tentativas - 1:
+                time.sleep(2 + 3 * i)  # MusicBrainz limita a 1 pedido por segundo
+                continue
+            raise
+
+
+def capa_do_disco(banda, disco):
+    """Capa do disco pelo Cover Art Archive (acervo aberto ligado ao MusicBrainz). A foto do anúncio
+    do Magalu fica no site; a CDN dela recusa downloads vindos dos servidores do GitHub."""
+    mb = banda.get("musicbrainz")
+    if not mb:
+        return None
+    titulo = re.split(r"[:(\[]", disco)[0].strip().replace("’", "'")
+    q = f'releasegroup:"{titulo}" AND arid:{mb}'
+    try:
+        d = json.loads(pega("https://musicbrainz.org/ws/2/release-group/?" + urllib.parse.urlencode({"query": q, "fmt": "json", "limit": 5})))
+    except Exception as e:
+        print(f"  MusicBrainz: {e}")
+        return None
+    grupos = sorted(d.get("release-groups", []), key=lambda r: (r.get("primary-type") != "Album", -int(r.get("score", 0))))
+    for rg in grupos[:3]:
+        time.sleep(1.1)
+        try:
+            dados = pega(f"https://coverartarchive.org/release-group/{rg['id']}/front-500", 2)
+            if len(dados) > 2000:
+                return dados
+        except Exception:
+            continue
+    return None
+
+
+def render(achado, pasta, banda, disco):
     os.makedirs(pasta, exist_ok=True)
-    if not baixar_foto(achado, pasta):
-        print(f"  sem foto para {achado['id']}")
+    dados = capa_do_disco(banda, disco)
+    if not dados:
+        print(f"  sem capa para {achado['id']}")
         return False
+    fotos = os.path.join(pasta, "fotos")
+    os.makedirs(fotos, exist_ok=True)
+    caminho = os.path.join(fotos, achado["id"] + ".jpg")
+    open(caminho, "wb").write(dados)
+    achado["foto_video"] = os.path.relpath(caminho, RAIZ)
     tmp = os.path.join(pasta, "_ficha.json")
     json.dump([achado], open(tmp, "w", encoding="utf-8"), ensure_ascii=False)
     try:
@@ -252,26 +301,26 @@ def main():
         dias = [ultimo + dt.timedelta(days=k) for k in range(1, 4)]
 
     cands = candidatos(garimpo, bandas, hoje)
-    novos = []
+    feitos = []
     for d in dias:
         rnd = random.Random(d.toordinal())
-        c = escolher(cands, d, achados + novos, vitrine, curados, rnd)
+        fora = set()
+        for _ in range(6):
+            c = escolher([x for x in cands if (x["item"]["id"], x["fmt"]) not in fora], d, achados + feitos, vitrine, curados, rnd)
+            if not c:
+                break
+            a = montar(c, d, d.toordinal())
+            if any(x["id"] == a["id"] for x in achados + feitos):
+                a["id"] += f"-{d.strftime('%m%d')}"
+            if sem_video or render(a, previa or VIDEOS, c["banda"], c["item"]["disco"]):
+                feitos.append(a)
+                linhas.append(f"- ✅ {a['data'][:10]} {a['nome']} ({a['detalhe']}, {a['preco']} em {a['preco_em']})")
+                break
+            fora.add((c["item"]["id"], c["fmt"]))
+        else:
+            c = None
         if not c:
-            linhas.append(f"- ❌ {d}: nenhum disco do garimpo passou nas regras")
-            continue
-        a = montar(c, d, d.toordinal())
-        if any(x["id"] == a["id"] for x in achados + novos):
-            a["id"] += f"-{d.strftime('%m%d')}"
-        novos.append(a)
-
-    feitos = []
-    for a in novos:
-        ok = True if sem_video else render(a, previa or VIDEOS)
-        if not ok:
-            linhas.append(f"- ❌ {a['data'][:10]} {a['nome']}: vídeo não saiu (foto ou ffmpeg); o dia fica para a próxima rodada")
-        if ok:
-            feitos.append(a)
-            linhas.append(f"- ✅ {a['data'][:10]} {a['nome']} ({a['detalhe']}, {a['preco']} em {a['preco_em']})")
+            linhas.append(f"- ❌ {d}: nenhum disco do garimpo passou nas regras (ou sem capa); fica para a próxima rodada")
 
     if previa:
         json.dump(feitos, open(os.path.join(previa, "previa.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
