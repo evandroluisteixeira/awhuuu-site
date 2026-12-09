@@ -1,0 +1,39 @@
+# Bilhete do Lobo (Substack, aberto): toda quarta monta o e-mail da sexta a partir do site,
+# sem créditos do Claude. Fica em substack/bilhete-AAAA-MM-DD.md e .html; o Evandro (ou o Claude,
+# pelo navegador) abre o .html, copia e cola num post do Substack. Proposta de 9/12/2026.
+name: Bilhete do Lobo
+
+on:
+  schedule:
+    - cron: "23 13 * * 3"   # quarta, por volta das 10h23 de Brasília (depois da agenda de segunda e do garimpo)
+  workflow_dispatch:
+    inputs:
+      sexta:
+        description: "AAAA-MM-DD da sexta (vazio = a próxima)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dados-do-site
+  cancel-in-progress: false
+
+jobs:
+  bilhete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Montar o bilhete
+        run: python scripts/bilhete_semanal.py ${{ github.event.inputs.sexta }}
+      - name: Gravar
+        run: |
+          git config user.name "awhuuu-robo"; git config user.email "robo@awhuuu.com.br"
+          git add substack/bilhete-*
+          git diff --cached --quiet && exit 0
+          git commit -m "Bilhete do Lobo da semana (robô)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
