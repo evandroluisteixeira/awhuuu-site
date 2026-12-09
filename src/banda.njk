@@ -9,8 +9,8 @@
   },
   permalink: (data) => `/bandas/${data.banda.slug}/`,
   eleventyComputed: {
-    title: (data) => `${data.banda.nome}: links oficiais, shows e lançamentos`,
-    descricao: (data) => data.banda.texto || `${data.banda.nome}${data.banda.pais ? " (" + data.banda.pais + ")" : ""}: links oficiais, próximos shows, lançamentos e matérias no Awhuuu!.`
+    title: (data) => data.seo.tituloBanda(data.banda, data.produtos),
+    descricao: (data) => data.seo.descBanda(data.banda, data.produtos)
   }
 }
 ---

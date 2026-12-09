@@ -69,7 +69,7 @@ Regra de foco: o que não está aqui não está sendo feito.
   - radio-do-lobo sex 5/12 21h30 (uuid 5620680803833826455)
   - mosh-refrao sáb 6/12 19h (uuid 6942281443366093860)
   - mondo-morcego ter 9/12 19h (uuid -5518311357608737842)
-  - ultimo-bonde sex 12/12 18h (uuid -7299660604741040163)
+  - ultimo-bonde sex 11/12 18h (adiantado de sáb 12/12 em 9/12: a legenda diz "Sexta à noite") (uuid -7299660604741040163)
   - fita-de-natal sex 19/12 19h (uuid 1115322285294765906)
   - paul-is-dead-boato dom 27/12 19h (uuid -9178593916868605203; a legenda promete a matéria no site dia 29)
   A opção mais orgânica de trilha é o Evandro gravar riffs próprios; o nativo.py aceita qualquer mp3.

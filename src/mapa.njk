@@ -80,7 +80,7 @@ descricao: "Os lugares das histórias do Awhuuu!: clubes, palcos e esquinas onde
     var caixa = document.createElement('div'); caixa.className = 'balao';
     var ed = document.createElement('p'); ed.className = 'ed'; ed.textContent = 'Casa de rock · ' + c.cidade;
     var h = document.createElement('h3'); h.textContent = c.nome;
-    var a = document.createElement('a'); a.href = '/casas/' + c.slug + '/'; a.textContent = 'Ver a casa e os shows →';
+    var a = document.createElement('a'); a.href = ['', 'casas', c.slug, ''].join('/'); a.textContent = 'Ver a casa e os shows →';
     [ed, h, a].forEach(function (x) { caixa.appendChild(x); });
     return L.marker([+c.lat, +c.lng], { icon: L.divIcon({ className: 'pino casa', html: '<span>♪</span>', iconSize: [34, 34], iconAnchor: [17, 17], popupAnchor: [0, -18] }), title: c.nome }).addTo(mapa).bindPopup(caixa);
   });

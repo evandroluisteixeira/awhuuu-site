@@ -746,3 +746,11 @@ a.patch:focus-visible{outline-color:var(--sangue)}
 .produto-oferta .loja-botao{grid-column:1/-1}
 .produto-oferta.menor{border-color:var(--sangue);border-width:2px}
 .loja-botao.menor{outline:2px solid var(--sangue);outline-offset:-2px}
+
+/* Página de produto: mais discos da mesma banda (links internos, 9/12) */
+.irmaos{list-style:none;margin:1rem 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.75rem}
+.irmaos a{display:flex;flex-direction:column;gap:.35rem;padding:.6rem;border:1px solid var(--linha);text-decoration:none;color:inherit;height:100%}
+.irmaos a:hover,.irmaos a:focus-visible{border-color:var(--sangue)}
+.irmaos img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;background:#111}
+.irmaos span{font-weight:700;line-height:1.2}
+.irmaos small{opacity:.7;font-family:var(--mono);font-size:.75rem;color:var(--cinza)}

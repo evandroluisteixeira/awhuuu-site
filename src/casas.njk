@@ -75,7 +75,7 @@ descricao: "Bares, porões e casas de show onde o rock acontece no Brasil: ender
     var ed = document.createElement('p'); ed.className = 'ed'; ed.textContent = [c.tipo, c.cidade].filter(Boolean).join(' · ');
     var h = document.createElement('h3'); h.textContent = c.nome;
     var e = document.createElement('p'); e.className = 'end'; e.textContent = (c.endereco || '') + (c.aproximado ? ' · pino aproximado' : '');
-    var a = document.createElement('a'); a.href = '/casas/' + c.slug + '/'; a.textContent = 'Ver a casa →';
+    var a = document.createElement('a'); a.href = ['', 'casas', c.slug, ''].join('/'); a.textContent = 'Ver a casa →';
     [ed, h, e, a].forEach(function (x) { caixa.appendChild(x); });
     return L.marker([+c.lat, +c.lng], { icon: icone, title: c.nome }).addTo(mapa).bindPopup(caixa);
   });

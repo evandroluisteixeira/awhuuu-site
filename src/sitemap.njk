@@ -32,6 +32,11 @@ eleventyExcludeFromCollections: true
   <url><loc>{{ site.url }}/pra-quem/</loc></url>
   <url><loc>{{ site.url }}/quem-escreve/</loc></url>
   <url><loc>{{ site.url }}/loja/</loc></url>
+  <url><loc>{{ site.url }}/presentes/</loc></url>
+  {#- Páginas de produto (9/12): só as que têm loja no ar; esgotado sai do sitemap até voltar. #}
+  {%- for p in produtos.lista %}{% if p.ofertas.length %}
+  <url><loc>{{ site.url }}/p/{{ p.id }}/</loc></url>
+  {%- endif %}{% endfor %}
   <url><loc>{{ site.url }}/privacidade/</loc></url>
   {%- for e in editorias %}
   <url><loc>{{ site.url }}/editoria/{{ e.slug }}/</loc></url>

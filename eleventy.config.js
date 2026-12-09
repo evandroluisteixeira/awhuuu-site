@@ -1,7 +1,9 @@
+import { readFileSync } from "node:fs";
 // Configuração do site Awhuuu! (Eleventy 3)
 import markdownIt from "markdown-it";
 import cadastroProdutos from "./src/_data/produtos.js";
 import { vivo, rotuloPreco, numero } from "./lib/precos.js";
+import * as seo from "./lib/seo.js";
 const mdBox = markdownIt({ html: true, typographer: true });
 // Matérias com data futura só aparecem no dia: o site é reconstruído todo dia
 // (veja .github/workflows/deploy.yml). Para ver tudo localmente: MOSTRAR_FUTURO=1 npm run dev
@@ -35,6 +37,9 @@ function publicada(item) {
 }
 
 export default function (eleventyConfig) {
+  // Títulos, descrições e JSON-LD de /p/ e /bandas/ para busca de compra (lib/seo.js, 9/12).
+  eleventyConfig.addGlobalData("seo", () => ({ ...seo }));
+  seo.registraBandas(JSON.parse(readFileSync(new URL("./src/_data/bandas.json", import.meta.url), "utf8")));
   eleventyConfig.addPassthroughCopy({ "src/img": "img" });
   eleventyConfig.addPassthroughCopy({ "src/css": "css" });
   eleventyConfig.addPassthroughCopy({ "src/js": "js" });
