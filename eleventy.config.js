@@ -181,6 +181,9 @@ export default function (eleventyConfig) {
     const texto = String(corpo || "").replace(/<[^>]+>/g, " ");
     return lista.filter((b) => rel.includes(b.slug) || bandaBate(b, cab) || ((vitrines || {})[b.slug] && bandaBate(b, texto)));
   });
+  // Nunjucks ignora o 2º e o 3º argumento de selectattr ("id", "equalto", x): filtra só por "tem o campo".
+  // Use comAttr(lista, "campo", valor) para filtrar por igualdade.
+  eleventyConfig.addFilter("comAttr", (lista, campo, valor) => (lista || []).filter((i) => i && i[campo] === valor));
   eleventyConfig.addFilter("lancamentosDe", (itens, slug) => (itens || []).filter((i) => i.slug === slug));
   const MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
   eleventyConfig.addFilter("dataParcial", (d) => {

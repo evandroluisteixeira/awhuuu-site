@@ -76,7 +76,7 @@
   </section>
   {% endif %}
 
-  {%- set garimpados = produtos.lista | selectattr("banda", "equalto", banda.slug) | selectattr("garimpo") | list %}
+  {%- set garimpados = produtos.lista | comAttr("banda", banda.slug) | selectattr("garimpo") | list %}
   {% if garimpados.length and site.afiliados_ativos %}
   <section class="faixa vitrine-banda" id="garimpo" aria-labelledby="gar-tit">
     <h2 id="gar-tit">Garimpo do lobo</h2>
