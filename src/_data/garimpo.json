@@ -3058,68 +3058,87 @@
     ]
    }
   ],
-  "type-o-negative": []
+  "type-o-negative": [],
+  "the-doors": [
+   {
+    "id": "the-doors-strange-days",
+    "banda": "the-doors",
+    "disco": "Strange Days",
+    "ano": "1967",
+    "nome": "Strange Days (1967)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-the-doors-strange-days-2-cds-comemorativa-50-anos-warner-music/xandymusic/f75fc44e3ff511f091df42010a480899/b693a3664c24761b7e7d620df6fdbccf.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 69,99",
+      "preco_pix": "R$ 61,59",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-doors-strange-days-2-cds-comemorativa-50-anos-warner-music/p/gee65ae77a/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "CD THE DOORS - STRANGE DAYS (2 CDs) COMEMORATIVA 50 ANOS - WARNER MUSIC"
+     }
+    ]
+   },
+   {
+    "id": "the-doors-the-soft-parade",
+    "banda": "the-doors",
+    "disco": "The Soft Parade",
+    "ano": "1969",
+    "nome": "The Soft Parade (1969)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-the-doors-the-soft-parade-warner-music/xandymusic/4037e99e3ff611f097ee42010a480899/b4621b8a4eb7cb31870e84937f7dd4e8.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 59,99",
+      "preco_pix": "R$ 52,79",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-doors-the-soft-parade-warner-music/p/gda3c7e393/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "CD The Doors - The Soft Parade - Warner Music"
+     }
+    ]
+   },
+   {
+    "id": "the-doors-morrison-hotel",
+    "banda": "the-doors",
+    "disco": "Morrison Hotel",
+    "ano": "1970",
+    "nome": "Morrison Hotel (1970)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-the-doors-morrison-hotel-40th-anniversary-estojo-acrilico-importado-lacrado-warner-music/xandymusic/8ac5b642877311f1b76a42010a480d1f/67dbb6773f44d2c32b505797c0334e6a.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 149,99",
+      "preco_pix": "R$ 131,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-doors-morrison-hotel-40th-anniversary-estojo-acrilico-importado-lacrado-warner-music/p/fc11dkhh5c/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-09",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 4.7,
+      "anuncio": "Cd the doors - morrison hotel (40th anniversary) - estojo acrílico - importado - lacrado"
+     }
+    ]
+   }
+  ]
  },
  "relatorio": {
-  "david-bowie": {
-   "anuncios_vistos": 345,
-   "produtos": 4,
-   "ofertas": 4,
-   "descartes": {
-    "outra banda": 134,
-    "disco fora da discografia": 21,
-    "vendedor com nota baixa": 9,
-    "preço fora da faixa": 2,
-    "anúncio suspeito": 117,
-    "não é CD nem vinil": 45
-   }
-  },
-  "legiao-urbana": {
-   "anuncios_vistos": 221,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {
-    "disco fora da discografia": 23,
-    "outra banda": 73,
-    "vendedor com nota baixa": 5,
-    "anúncio suspeito": 78,
-    "não é CD nem vinil": 38
-   }
-  },
-  "ozzy-osbourne": {
-   "anuncios_vistos": 263,
+  "the-doors": {
+   "anuncios_vistos": 234,
    "produtos": 3,
    "ofertas": 3,
    "descartes": {
-    "outra banda": 123,
-    "vendedor com nota baixa": 24,
-    "não é CD nem vinil": 35,
-    "disco fora da discografia": 12,
-    "anúncio suspeito": 63
-   }
-  },
-  "pink-floyd": {
-   "anuncios_vistos": 331,
-   "produtos": 8,
-   "ofertas": 8,
-   "descartes": {
-    "vendedor com nota baixa": 28,
-    "outra banda": 63,
-    "não é CD nem vinil": 56,
-    "anúncio suspeito": 135,
-    "disco fora da discografia": 16,
-    "preço fora da faixa": 2
-   }
-  },
-  "type-o-negative": {
-   "anuncios_vistos": 140,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {
-    "vendedor com nota baixa": 5,
-    "outra banda": 83,
-    "anúncio suspeito": 42,
-    "não é CD nem vinil": 10
+    "outra banda": 188,
+    "não é CD nem vinil": 5,
+    "disco fora da discografia": 17,
+    "anúncio suspeito": 14,
+    "vendedor com nota baixa": 4
    }
   }
  }
