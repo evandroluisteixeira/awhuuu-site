@@ -132,7 +132,7 @@ f""".cab{{position:absolute;top:210px;left:72px;right:72px}}
 .n{{font-family:Anton;font-size:44px;line-height:1.08;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 .s{{font-family:Mono;font-size:22px;color:{TAN};margin-top:6px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}""")
 
-cta = pagina(f"""<div class='lua'></div><div class='c'><h2>TEM SHOW DE ROCK NA SUA CIDADE?</h2><p>Manda pra gente. Agenda completa, com ingresso e filtro por cidade: link na bio.</p></div>""", 3,
+cta = pagina(f"""<div class='lua'></div><div class='c'><h2>A AGENDA INTEIRA ESTÁ NO SITE</h2><p>Todos os shows, com filtro por cidade, mapa das casas e link do ingresso: awhuuu.com.br/agenda</p></div>""", 3,
 f""".lua{{position:absolute;top:160px;left:290px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#d9b47c 0 9%,transparent 10%),radial-gradient(circle at 62% 45%,#d8af78 0 10%,transparent 11%),radial-gradient(circle at 42% 70%,#dcb882 0 7%,transparent 8%),#ecd3a2;filter:blur(1px)}}
 .c{{position:absolute;top:780px;left:72px;right:72px;text-align:center}}
 .c h2{{font-family:Anton;font-size:92px;line-height:1.05}}

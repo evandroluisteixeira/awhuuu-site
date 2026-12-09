@@ -18,22 +18,22 @@
   "link_evento": "https://www.sympla.com.br/evento/banda-tempestade/3675070"
  },
  {
-  "banda": "Palhaço do Rock",
+  "banda": "Grungenation Festival",
   "data": "2026-12-11",
-  "hora": "20h",
-  "local": "Tork N Roll",
-  "cidade": "Curitiba",
-  "estado": "PR",
+  "hora": "19h",
+  "local": "Na Figueredo",
+  "cidade": "Belém",
+  "estado": "PA",
   "pais": "Brasil",
   "preco": "",
-  "link_ingresso": "https://meaple.com.br/palhacodorock/cwb",
+  "link_ingresso": "https://www.sympla.com.br/evento/grungenation-festival/3664049",
   "cartaz": "",
-  "cartaz_url": "",
-  "credito": "",
-  "texto": "Show de rock no Tork N Roll. Ingressos à venda na Meaple.",
+  "cartaz_url": "https://images.sympla.com.br/6b048614e1707-lg.jpg",
+  "credito": "Divulgação (Sympla)",
+  "texto": "Noite de grunge em Na Figueredo. Ingressos pela Sympla.",
   "destaque": false,
   "publicidade": false,
-  "link_evento": ""
+  "link_evento": "https://www.sympla.com.br/evento/grungenation-festival/3664049"
  },
  {
   "banda": "Somaa e Pesoleve",
@@ -52,24 +52,6 @@
   "destaque": false,
   "publicidade": false,
   "link_evento": "https://www.sympla.com.br/evento/somaa-e-pesoleve-no-hangar-7-music-bar-11-12/3668641"
- },
- {
-  "banda": "Autoral fest",
-  "data": "2026-12-12",
-  "hora": "16h",
-  "local": "Woodstock Music Bar",
-  "cidade": "Campinas",
-  "estado": "SP",
-  "pais": "Brasil",
-  "preco": "",
-  "link_ingresso": "https://www.sympla.com.br/evento/autoral-fest/3668277",
-  "cartaz": "",
-  "cartaz_url": "https://images.sympla.com.br/6b08a93cb0432-lg.jpg",
-  "credito": "Divulgação (Sympla)",
-  "texto": "Show de metal em Woodstock Music Bar. Ingressos pela Sympla.",
-  "destaque": false,
-  "publicidade": false,
-  "link_evento": "https://www.sympla.com.br/evento/autoral-fest/3668277"
  },
  {
   "banda": "Tres Caras",
@@ -106,5 +88,23 @@
   "destaque": false,
   "publicidade": false,
   "link_evento": "https://www.sympla.com.br/evento/show-cover-mamonas-assasinas-butias-perigosos/3649060"
+ },
+ {
+  "banda": "OS NAUFRAGADOS com PINEAPLE XPS",
+  "data": "2026-12-12",
+  "hora": "22h",
+  "local": "Ahoy! Tavern Club",
+  "cidade": "Blumenau",
+  "estado": "SC",
+  "pais": "Brasil",
+  "preco": "",
+  "link_ingresso": "https://www.sympla.com.br/evento/os-naufragados-com-pineaple-xps-no-ahoy-tavern-club/3672740",
+  "cartaz": "",
+  "cartaz_url": "https://images.sympla.com.br/6b16ea72e2e28-lg.jpg",
+  "credito": "Divulgação (Sympla)",
+  "texto": "Show de rock em Ahoy! Tavern Club. Ingressos pela Sympla.",
+  "destaque": false,
+  "publicidade": false,
+  "link_evento": "https://www.sympla.com.br/evento/os-naufragados-com-pineaple-xps-no-ahoy-tavern-club/3672740"
  }
 ]

@@ -70,8 +70,8 @@ def main():
     corpo = f"O bonde passa uma vez só. Rock ao vivo neste fim de semana, {periodo}:\n\n" + "\n".join(linhas)
     tags = "#rockaovivo #agendarock #showderock " + " ".join(cidades[:4]) + " #awhuuu"
     corpo_ig = f"O bonde passa uma vez só. Rock ao vivo neste fim de semana, {periodo}:\n\n" + "\n".join(linhas_ig)
-    ig = corpo_ig + "\n\nIngressos e a agenda completa, com filtro por cidade: link na bio.\nTem show de rock na sua cidade? Manda pra gente. 🐺\n\n" + tags
-    fb = corpo + "\n\nIngressos e a agenda completa, com filtro por cidade: https://awhuuu.com.br/agenda/\nTem show de rock na sua cidade? Manda pra gente. 🐺\n\n" + tags
+    ig = corpo_ig + "\n\nIngressos e a agenda completa, com filtro por cidade: link na bio.\nQual desses tem a sua cara? 🐺\n\n" + tags
+    fb = corpo + "\n\nIngressos e a agenda completa, com filtro por cidade: https://awhuuu.com.br/agenda/\nQual desses tem a sua cara? 🐺\n\n" + tags
     tt = f"Último Bonde: rock ao vivo {periodo} 🐺 Agenda completa no link da bio. {tags}"
     q = f"{sexta.isoformat()}T12:00"
     av["posts"] += [
@@ -85,7 +85,7 @@ def main():
     ufs = {s.get("estado") for s in shows}
     grupos_txt = (f"Agenda de rock ao vivo deste fim de semana, {periodo}, do Último Bonde do Awhuuu!:\n\n" + "\n".join(linhas)
                   + "\n\nA agenda completa, com filtro por cidade e link dos ingressos: https://awhuuu.com.br/agenda/\n"
-                  + "Sabe de show que não está aí? Comenta que a gente coloca.")
+                  + "Também tem o mapa das casas de rock: https://awhuuu.com.br/mapa/")
     extras = (["SP da Garoa - Rock Alternativo"] if "SP" in ufs else []) + (["Viva a Música Feita no RS"] if "RS" in ufs else [])
     json.dump({"sexta": sexta.isoformat(), "periodo": periodo, "texto": grupos_txt, "grupos_extra": extras},
               open(os.path.join(RAIZ, "src", "_data", "grupos_semana.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

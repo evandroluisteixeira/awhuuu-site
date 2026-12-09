@@ -272,25 +272,10 @@
    "buffer": "6b177d9f8f7a00e624eef209",
    "em": "2026-12-08T00:46-03:00"
   },
-  "bonde:2026-12-11:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b177da02b7208a7614207d7",
-   "em": "2026-12-08T00:46-03:00"
-  },
   "materia:hound-dog:tiktok": {
    "situacao": "no_buffer",
    "buffer": "6b177da22b7208a761420828",
    "em": "2026-12-08T00:46-03:00"
-  },
-  "bonde:2026-12-11:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b1827e84f6c5b0e95b84a45",
-   "em": "2026-12-08T12:53-03:00"
-  },
-  "bonde:2026-12-11:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b1827e856f97376bf16550a",
-   "em": "2026-12-08T12:53-03:00"
   },
   "materia:hound-dog:facebook": {
    "situacao": "no_buffer",

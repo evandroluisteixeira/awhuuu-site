@@ -131,7 +131,10 @@ MAX_POR_CIDADE = 12
 FORA_DO_ROCK = ("britney", "michael jackson", "mj the show", "tinder", "cringe", "pop anos", "flashback", "retrô", "retro ",
                 "sertanej", "pagode", "samba", "funk", "forró", "forro", "axé", "k-pop", "kpop", "taylor swift", "beyonc",
                 "madonna", "lady gaga", "abba", "infantil", "kids", "little rockers", "réveillon", "reveillon", "happy new year",
-                "o rappa", "skank", "john mayer", "pista", "baile")
+                "o rappa", "skank", "john mayer", "pista", "baile",
+                # MPB e afins que a busca por "tributo" traz (9/12: "Elis em Nós" entrou no Último Bonde)
+                "mpb", "elis", "canta elis", "bossa nova", "chorinho", "choro ", "djavan", "caetano", "gal costa",
+                "chico buarque", "milton nascimento", "tim maia", "roberto carlos", "marisa monte", "jazz e bossa")
 ENDERECO = re.compile(r"(rua|r\.|av\.|av|avenida|alameda|rodovia|estrada|travessa|praça|servidão)(\s|$)", re.I)
 
 

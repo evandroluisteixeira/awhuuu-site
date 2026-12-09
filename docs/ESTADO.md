@@ -91,6 +91,15 @@ Regra de foco: o que não está aqui não está sendo feito.
 - 28/12: balanço de dezembro (métricas, Clube, afiliados, painéis das quatro lojas).
 - 3/1: últimos achados agendados; a semana de 4/1 precisa de achados novos (sem preço gravado no vídeo).
 
+## Regras de comunicação (9/12, Evandro)
+- NADA de chamada para bandas ou público mandarem/cadastrarem show ("manda pra gente", "divulgue sua banda", formulário). Bandas e shows entram só por busca automática, quando relevante. As chamadas levam a pessoa para as áreas do site: matérias, agenda, mapa, casas, bandas, jogos, loja, clube.
+- Mensagem automática da Meta (Resposta instantânea + Perguntas frequentes, IG e Messenger), texto aprovado em 9/12 (os links levam ?de=dm para medir):
+  - Boas-vindas: "Awhuuu! 🐺 Você chegou na toca. No site tem rock pra todo gosto: matérias, agenda de shows, mapa das casas, bandas, jogos, a loja e o Clube da Lua Cheia. Começa por aqui: awhuuu.com.br/?de=dm. E me conta: que som te trouxe até aqui?"
+  - Botão "Agenda de shows": "Shows de rock em SC e pelo Brasil, com filtro por cidade e link do ingresso: awhuuu.com.br/agenda/?de=dm. E o mapa das casas de rock: awhuuu.com.br/mapa/?de=dm"
+  - Botão "Histórias do rock": "As matérias com as histórias estranhas, os discos e os lugares do rock: awhuuu.com.br/materias/?de=dm. E as páginas das bandas: awhuuu.com.br/bandas/?de=dm"
+  - Botão "Loja e achados": "A loja do lobo e os achados do dia: awhuuu.com.br/loja/?de=dm e awhuuu.com.br/links/?de=dm. Nos links de lojas parceiras o Awhuuu! ganha uma comissão e você não paga nada a mais."
+  - Botão "Jogos e Clube": "Jogos de rock pra testar o que você sabe: awhuuu.com.br/jogos/?de=dm. E o Clube da Lua Cheia: awhuuu.com.br/clube/?de=dm"
+
 ## Radar (ideias, sem prazo)
 - LINHAS DO ROCK (4/12): nichos dentro do nicho, ver PADROES.md "Linhas". Pauta de janeiro já deve vir etiquetada por linha e incluir Sombra e Porão. Madame Satã (28/12) é o primeiro teste da linha Sombra: medir a resposta no balanço.
 - Magalu Marketplace: a conta é de vendedor, não de afiliado. Só vale com fornecedor ou dropshipping (CDs, discos, roupa, instrumentos). Estudar fornecedores, nota fiscal pelo MEI e margem antes de qualquer passo.
