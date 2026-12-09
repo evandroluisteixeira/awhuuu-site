@@ -40,11 +40,17 @@ lugares:
     nota: "O clube da Sunset Strip onde os Doors foram a banda residente a partir de maio de 1966 — e de onde foram demitidos em 21 de agosto de 1966, depois da versão edipiana de 'The End'."
     lat: 34.0908
     lng: -118.3857
+    foto: /img/bandas/the-doors/whisky-a-go-go.webp
+    foto_credito: "O Whisky a Go Go hoje (2015). Foto: Ken Lund, CC BY-SA 2.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Whisky_A_Go_Go_Sunset_Strip.jpg"
   - nome: Sunset Sound Recorders
     endereco: "6650 Sunset Blvd, Hollywood, Los Angeles, Califórnia, EUA"
     nota: "O estúdio onde o disco de estreia foi gravado em fita de quatro canais, no fim de agosto de 1966, com Paul A. Rothchild produzindo e Bruce Botnick na engenharia."
     lat: 34.0980
     lng: -118.3325
+    foto: /img/materias/the-doors-60-anos/sunset-sound.webp
+    foto_credito: "O Sunset Sound hoje (2014), sem letreiro, como sempre foi. Foto: Coolcaesar, CC BY-SA 4.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Sunsetsoundrecorders.JPG"
 achados:
   - nome: "Vinil: The Doors (1967), o disco de estreia"
     url: "p:the-doors-the-doors"

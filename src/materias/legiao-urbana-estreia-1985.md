@@ -38,11 +38,17 @@ lugares:
     nota: "Os blocos de moradia estudantil onde a turma de Renato Russo, Bonfá e Dado se reunia — o porão onde a Legião nasceu."
     lat: -15.7631
     lng: -47.8708
+    foto: /img/materias/legiao-urbana-estreia-1985/colina-unb.webp
+    foto_credito: "Os blocos da Colina, na UnB, projetados por Lelé (2015). Foto: Willemarcel, CC BY-SA 4.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Colina,_conjunto_residencial_em_Bras%C3%ADlia.jpg"
   - nome: Catedral de Brasília
     endereco: "Eixo Monumental, Brasília, DF"
     nota: "O cartão-postal da cidade que a banda cantou sem nunca precisar citar: a capital de concreto que moldou o tédio e a urgência das letras."
     lat: -15.7983
     lng: -47.8755
+    foto: /img/materias/legiao-urbana-estreia-1985/catedral-de-brasilia.webp
+    foto_credito: "Catedral de Brasília, de Oscar Niemeyer (2015). Foto: Marinelson Almeida, CC BY 2.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Catedral_de_Brasilia_(17952859898).jpg"
 achados:
   - nome: "CD: Legião Urbana (1985), o disco de estreia"
     url: "p:legiao-urbana-legiao-urbana"
