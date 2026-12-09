@@ -67,32 +67,50 @@ lugares:
     lat: 42.2808
     lng: -83.7430
     aproximado: true
+    foto: /img/materias/paul-is-dead/michigan-daily-student-publications.webp
+    foto_credito: "O prédio das publicações estudantis da Universidade de Michigan, casa do Michigan Daily (2013). Foto: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:University_of_Michigan_August_2013_206_(Stanford_Lipsey_Student_Publications).jpg"
   - nome: Rádio WKNR-FM (1969)
     endereco: Detroit, Michigan (EUA)
     nota: "Onde o DJ Russ Gibb passou uma hora no ar discutindo a 'morte' de Paul McCartney, em 12 de outubro de 1969. O pino marca a cidade."
     lat: 42.3314
     lng: -83.0458
     aproximado: true
+    foto: /img/materias/paul-is-dead/wknr-detroit-skyline.webp
+    foto_credito: "Detroit hoje (2018): não há foto livre da emissora, que não existe mais com esse nome. Foto: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Detroit_December_2018_23_(downtown_skyline).jpg"
   - nome: Drake University
     endereco: Des Moines, Iowa (EUA)
     nota: "O jornal da universidade perguntou, em 17 de setembro de 1969, se Paul McCartney estava morto."
     lat: 41.6031
     lng: -93.6537
+    foto: /img/materias/paul-is-dead/drake-university-old-main.webp
+    foto_credito: "Old Main, na Drake University, em Des Moines. Foto: Docccc, CC BY-SA 4.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Old_Main_Front.png"
   - nome: Faixa de pedestres de Abbey Road
     endereco: Abbey Road, St John's Wood, Londres (Inglaterra)
     nota: "A travessia da capa de Abbey Road, fotografada em 8 de agosto de 1969, com o Fusca LMW 281F estacionado na calçada."
     lat: 51.5321
     lng: -0.1774
+    foto: /img/materias/paul-is-dead/abbey-road-faixa-de-pedestres.webp
+    foto_credito: "A faixa de Abbey Road e o estúdio, em Londres. Foto: Josephenus P. Riley, CC BY 2.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Abbey_Road_zebra_crossing_%26_Abbey_Road_Studios.jpg"
   - nome: Estádio do Maracanã
     endereco: Rio de Janeiro (RJ)
     nota: "Onde o 'morto' tocou para 184 mil pessoas em abril de 1990, recorde mundial de público pagante na época."
     lat: -22.9121
     lng: -43.2302
+    foto: /img/materias/paul-is-dead/maracana.webp
+    foto_credito: "O Maracanã em 2013. Foto: Rob / BBM Explorer, CC BY 2.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Maracana_Stadium_2013.jpg"
   - nome: Estádio da Ressacada
     endereco: Florianópolis (SC)
     nota: "Paul tocou aqui em 25 de abril de 2012 e voltou em 19 de outubro de 2024, para 33 mil pessoas."
     lat: -27.6683
     lng: -48.5378
+    foto: /img/materias/paul-is-dead/ressacada.webp
+    foto_credito: "A Ressacada, em Florianópolis. Foto: Mdsantos85, CC BY-SA 4.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Ressacada_5.jpg"
 achados:
   - nome: "CD: Abbey Road, o disco da capa que virou 'prova' (1969)"
     url: "p:the-beatles-abbey-road"

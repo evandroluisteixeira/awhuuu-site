@@ -63,17 +63,26 @@ lugares:
     nota: "Onde a Legião Urbana fez o show tumultuado de 18 de junho de 1988, para cerca de 50 mil pessoas. O estádio daquela noite foi demolido; no lugar está o Estádio Nacional, reconstruído para a Copa de 2014."
     lat: -15.7835
     lng: -47.8992
+    foto: /img/materias/legiao-mane-garrincha/estadio-mane-garrincha-hoje.webp
+    foto_credito: "O Mané Garrincha reconstruído, como é hoje; não há foto livre do estádio de 1988. Foto: Túllio F, CC BY-SA 4.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Nacional_de_Bras%C3%ADlia_Man%C3%A9_Garrincha_-_Bras%C3%ADlia_01.jpg"
   - nome: Ginásio Nilson Nelson
     endereco: Eixo Monumental, Brasília (DF)
     nota: "Onde a Legião lotou o ginásio antes do Mané Garrincha. Era o tamanho de casa que a produção preferia para o show de 1988."
     lat: -15.7867
     lng: -47.8968
     aproximado: true
+    foto: /img/materias/legiao-mane-garrincha/ginasio-nilson-nelson-2009.webp
+    foto_credito: "O Ginásio Nilson Nelson em 2009. Foto: Cayambe, CC BY-SA 3.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Bras%C3%ADlia_Gin%C3%A1sio_Nilson_Nelson_2009.jpg"
   - nome: Teatro Nacional Cláudio Santoro
     endereco: Setor Cultural Norte, Brasília (DF)
     nota: "Segundo o Olhar Brasília, a Legião tocou aqui em dezembro de 1986, no lançamento do disco Dois."
     lat: -15.7924
     lng: -47.8794
+    foto: /img/materias/legiao-mane-garrincha/teatro-nacional-claudio-santoro.webp
+    foto_credito: "O Teatro Nacional Cláudio Santoro. Foto: Dasfour2022, CC BY-SA 4.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Teatro_Nacional_Cl%C3%A1udio_Santoro.jpg"
 achados:
   - nome: "CD: Que País É Este (1987), o disco da turnê"
     url: "p:legiao-urbana-que-pais-e-este"
