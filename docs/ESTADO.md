@@ -100,6 +100,10 @@ Regra de foco: o que não está aqui não está sendo feito.
   - Botão "Loja e achados": "A loja do lobo e os achados do dia: awhuuu.com.br/loja/?de=dm e awhuuu.com.br/links/?de=dm. Nos links de lojas parceiras o Awhuuu! ganha uma comissão e você não paga nada a mais."
   - Botão "Jogos e Clube": "Jogos de rock pra testar o que você sabe: awhuuu.com.br/jogos/?de=dm. E o Clube da Lua Cheia: awhuuu.com.br/clube/?de=dm"
 
+## Garimpo do lobo (9/12): seleção automática de produtos
+- scripts/garimpo.py + .github/workflows/garimpo.yml (segunda e quinta ~6h37, sem Claude; à mão: Actions > Garimpo do lobo > Run workflow, campo "bandas" opcional). Fonte: busca dentro da loja Magalu do Awhuuu! (magazinevoce.com.br/magazineawhuuu/busca/<termo>/, dados no __NEXT_DATA__; o link do produto já é de afiliado). Regras na constante REGRAS do script; vetos em src/_data/garimpo_vetos.json. Saída: src/_data/garimpo.json, que src/_data/produtos.js junta ao catálogo (oferta nova no produto existente, ou produto novo com garimpo=true) e src/banda.njk mostra em "Garimpo do lobo".
+- Fontes testadas em 9/12 pelo GitHub: Magalu OK; Mercado Livre API e lista.mercadolivre bloqueados (403/página vazia); MusicBrainz OK com nova tentativa (não usado: bandas.json já tem discografia). Shopee entra pela API de afiliados quando liberada.
+
 ## Radar (ideias, sem prazo)
 - LINHAS DO ROCK (4/12): nichos dentro do nicho, ver PADROES.md "Linhas". Pauta de janeiro já deve vir etiquetada por linha e incluir Sombra e Porão. Madame Satã (28/12) é o primeiro teste da linha Sombra: medir a resposta no balanço.
 - Magalu Marketplace: a conta é de vendedor, não de afiliado. Só vale com fornecedor ou dropshipping (CDs, discos, roupa, instrumentos). Estudar fornecedores, nota fiscal pelo MEI e margem antes de qualquer passo.
