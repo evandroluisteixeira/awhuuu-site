@@ -7,7 +7,7 @@ src/_data/garimpo.json. O site (src/_data/produtos.js) junta isso sozinho:
   - disco que já está no site ganha a oferta do Magalu ao lado das outras lojas;
   - disco novo vira página /p/<id>/ e aparece na página da banda, em "Garimpo do lobo".
 
-Controle do Evandro: src/_data/garimpo_vetos.json (ids de produto ou trechos de URL que o robô
+Controle do Evandro: src/_data/garimpo_vetos.json (ids de produto, trechos de URL ou nome do vendedor que o robô
 deve ignorar) e as constantes de REGRAS abaixo.
 Shopee entra aqui quando a API de afiliados for liberada (mesma saída, outra fonte).
 
@@ -159,7 +159,8 @@ def avaliar(p, banda, discos, vetos, hoje):
     if "/magazineawhuuu/" not in url:
         return None, "link fora da loja"
     pid = f"{banda['slug']}-{slug(re.split(r'[:(\[]', achado['titulo'])[0])}"
-    if pid in vetos or any(v_ and v_ in url for v_ in vetos):
+    vend = {norm(str(v.get("description") or "")), norm(str(v.get("id") or ""))} - {""}
+    if pid in vetos or any(v_ and v_ in url for v_ in vetos) or any(norm(v_) in vend for v_ in vetos):
         return None, "vetado"
     img = (p.get("image") or "").replace("{w}x{h}", "500x500")
     return {

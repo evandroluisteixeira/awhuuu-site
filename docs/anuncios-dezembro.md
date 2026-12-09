@@ -1,5 +1,7 @@
 # Campanhas Meta de dezembro (tráfego para as matérias)
 
+> ATUALIZAÇÃO 9/12: proposta de uma campanha só, Presente de lobo, R$ 150 vitalício de 9/12 até 18/12 às 23h59 (mesmo texto, título, público e link abaixo). Kit do lobo fica de reserva. Faixas de preço das duas matérias conferidas em 9/12.
+
 Combinado com o Evandro em 28/11. Montar como rascunho; o Evandro paga e publica depois que a matéria estiver no ar. Sem anúncio de produto próprio.
 
 Conta: Awhuuu Anúncios (act 1664328555336353; o id antigo 120252203576620573 redireciona para ela). Antes de publicar, a conta pede para completar a "Visão geral da conta" (pagamento). Sugestão: limite de gasto da conta em R$ 150.
