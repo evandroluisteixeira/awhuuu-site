@@ -16,7 +16,7 @@ Regra de foco: o que não está aqui não está sendo feito.
 ## PUBLICAÇÃO: limite do Metricool (4/12) — LER ANTES DE AGENDAR
 - O Metricool gratuito publica só 20 posts por mês (cada rede conta 1; rascunho não conta; o contador zera no dia 1). O de dezembro acabou em 3/12 à noite; desde então tudo falha com "You have reached your Metricool account limit" (achado do Kiss e Último Bonde de 4/12 12h já falharam). Não foi a ligação do Instagram à conta pessoal do Evandro na Meta: o erro é de limite, e os posts do Instagram de 3/12 saíram normalmente.
 - PUBLICAÇÃO AUTOMÁTICA (4/12; o Evandro não quer postar à mão, é requisito fundamental): `.github/workflows/publicar.yml` roda `scripts/fila_buffer.py` toda hora, sem Claude. Ele monta a fila (src/_data/fila.json) a partir de: matérias com o campo `carrossel: <pasta em img/posts>` (IG e FB na hora da matéria, TikTok 30 min depois, legenda do `resumo` ou do campo `legenda`); achados do lobo (Reel IG e FB ao meio-dia); src/_data/posts_avulsos.json (guias, produtos, vídeos nativos). Depois completa o Buffer até 10 agendados POR REDE (limite do grátis; confirmado em 4/12) pela API do Buffer (chave grátis, segredo BUFFER_API_KEY). Estado em src/_data/fila_estado.json. Item cuja hora passou sem entrar fica "perdido" (não sai atrasado). Painel: awhuuu.com.br/bastidor/postar/ (só para acompanhar). Para publicar algo novo: escrever a matéria com `carrossel`, ou o achado, ou um item em posts_avulsos.json. Nada de Metricool para publicar. Circo Voador e Keith Moon (7 e 8/12) estão nos avulsos com as legendas do Metricool; as outras matérias usam o resumo.
-- ATÉ 31/12: tirar do Metricool (passar para rascunho ou apagar) todos os posts agendados de janeiro (achados de 1 a 3/1 e stories), senão a cota grátis de 1/1 publica em dobro com o Buffer. Publicação agora é só pelo Buffer (robô).
+- FEITO 9/12: os posts de janeiro do Metricool (achados de 1 a 3/1 e stories) estão em rascunho; não publicam em dobro com o Buffer. Publicação agora é só pelo Buffer (robô).
 - BUFFER (4/12, com o Evandro): YouTube desconectado e página do Facebook "Awhuuu" conectada (canal 6b12df298541f09ecb44c72b). Canais: Instagram 6b06ecd68541f09ecb9d8ebf, Facebook 6b12df298541f09ecb44c72b, TikTok 6b06edc68541f09ecb9d9c42. Plano grátis: até 10 posts agendados de cada vez; primeiro comentário só no pago (no Facebook o link vai na legenda). Em 4/12 publicados na hora: achado do Kiss (IG e FB), Último Bonde (FB; o IG já tinha saído 12h17), toca-discos em vídeo no TikTok. Fila de 4/12 18h a 5/12 18h30 (10 posts). (A rotina antiga de completar o Buffer no chat e postar à mão acabou: o robô publicar.yml faz isso.)
 
 ## Preço, estoque e lojas (4/12, com o Evandro)
@@ -87,7 +87,7 @@ Regra de foco: o que não está aqui não está sendo feito.
 - Apple Music: o Evandro tem conta, mas playlist exclusiva lá fica para depois (4/12: "se for só pra dispersar, não agora").
 - Playlist da fita de Natal (25/12) resolvida em 3/12: nova playlist 4DW5TApyWeBrAeQGTtc8Iu, criada pelo conector do Spotify na conta do Evandro e tornada pública por ele (playlist privada não abre no player do site: dá 404). As 11 faixas estão certas, mas fora da ordem da matéria (reordenar à mão no app, se ele quiser).
 - Semana de 7/12 (créditos renovados): matérias de janeiro, um chat por matéria.
-- Até 31/12: limpar a fila de janeiro do Metricool (ver PUBLICAÇÃO).
+- (feito 9/12) Fila de janeiro do Metricool em rascunho.
 - 28/12: balanço de dezembro (métricas, Clube, afiliados, painéis das quatro lojas).
 - 3/1: últimos achados agendados; a semana de 4/1 precisa de achados novos (sem preço gravado no vídeo).
 
@@ -116,6 +116,10 @@ Regra de foco: o que não está aqui não está sendo feito.
 ## Mercado Livre: como o link de afiliado funciona (9/12, conferido no Gerador)
 - O Gerador de links (mercadolivre.com.br/afiliados/linkbuilder) aceita várias URLs de uma vez. As duas opções, "Link curto" (meli.la) e "Link completo", levam ao perfil social do afiliado (mercadolivre.com.br/social/evandroteixeira81) com o produto em destaque, não à página do produto. É o desenho oficial do programa ("as pessoas que acessarem seus links podem encontrar o produto recomendado no seu perfil social"). Gerar um link também põe o produto em "Minhas recomendações".
 - O link montado à mão (URL do produto + matt_word/matt_tool) abre o produto direto, mas não é gerado pelo programa e a comissão não está comprovada. Decisão da operação: usar só os links oficiais; no site, o Magalu (link direto ao produto) vem ao lado e a página /p/ mostra as lojas lado a lado.
+
+## Busca no Google (9/12)
+- Search Console na conta Google do Awhuuu! (no Chrome do Evandro é a conta u/2; a u/1 é de outra pessoa, não usar). Propriedade https://awhuuu.com.br/.
+- lib/seo.js gera título, descrição e JSON-LD das páginas /p/ e /bandas/ (busca de compra, sem preço no texto). O sitemap leva as /p/ com loja no ar. Rever no balanço de 28/12 quantas /p/ entraram no índice.
 
 ## Radar (ideias, sem prazo)
 - LINHAS DO ROCK (4/12): nichos dentro do nicho, ver PADROES.md "Linhas". Pauta de janeiro já deve vir etiquetada por linha e incluir Sombra e Porão. Madame Satã (28/12) é o primeiro teste da linha Sombra: medir a resposta no balanço.
