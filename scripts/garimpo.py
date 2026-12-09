@@ -34,7 +34,7 @@ REGRAS = {
     "nota_vendedor_min": 4.5,      # nota do vendedor no Magalu (0 a 5)
     "vendas_vendedor_min": 500,    # vendas totais do vendedor
     "dias_de_casa_min": 180,       # vendedor no Magalu há pelo menos ~6 meses
-    "faixa_cd": (20, 200),         # preço aceitável (R$, no cartão)
+    "faixa_cd": (20, 150),         # preço aceitável (R$, no cartão)
     "faixa_vinil": (100, 700),
     "itens_por_banda_max": 24,
 }
