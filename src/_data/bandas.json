@@ -2905,6 +2905,217 @@
       "logo_fundo": "claro"
     },
     {
+      "nome": "The Doors",
+      "slug": "the-doors",
+      "tipo": "banda",
+      "cena": "clássica",
+      "modelo": "v2",
+      "pais": "Estados Unidos",
+      "pais_iso": "US",
+      "cidade": "Los Angeles (formada em Venice)",
+      "inicio": "1965",
+      "fim": "1973",
+      "estilos": [
+        "rock psicodélico",
+        "blues rock",
+        "acid rock"
+      ],
+      "escala": "internacional",
+      "selo": "",
+      "texto": "Banda formada em 1965 em Venice, Los Angeles, por dois estudantes de cinema da UCLA, Jim Morrison (voz) e Ray Manzarek (teclados), com Robby Krieger na guitarra e John Densmore na bateria. O nome vem de The Doors of Perception, de Aldous Huxley. Já nasceu fora do padrão: sem baixista, com Manzarek fazendo as linhas de baixo com a mão esquerda num Rhodes Piano Bass enquanto tocava órgão com a direita, a guitarra de formação flamenca de Krieger, tocada sem palheta, e a poesia xamânica de Morrison. Estreou em 4 de janeiro de 1967 com Break On Through, Light My Fire e os onze minutos de The End. Em cinco anos foram seis álbuns com Morrison, do Verão do Amor ao blues sujo de L.A. Woman. Morrison morreu em Paris em 3 de julho de 1971, aos 27 anos. O trio lançou mais dois discos e encerrou em 1973; em 1978, os três voltaram ao estúdio para musicar as poesias que Jim tinha gravado, em An American Prayer.",
+      "site": "https://thedoors.com",
+      "instagram": "https://www.instagram.com/thedoors/",
+      "youtube": "https://www.youtube.com/channel/UCYgJ2M1mq8Ae0QOm_VQU4VQ",
+      "youtube_canal": "UCYgJ2M1mq8Ae0QOm_VQU4VQ",
+      "spotify": "https://open.spotify.com/artist/22WZ7M8sxp5THdruNY3gXt",
+      "bandcamp": "",
+      "foto": "",
+      "foto_credito": "",
+      "foto_fonte": "",
+      "nomes_na_agenda": [
+        "The Doors"
+      ],
+      "musicbrainz": "9efff43b-3b29-4082-824e-bc82f646f93d",
+      "wikidata": "Q45354",
+      "ativa": true,
+      "foto_url": "",
+      "integrantes": [
+        {
+          "nome": "Jim Morrison",
+          "funcao": "voz",
+          "desde": "1965",
+          "ate": "1971"
+        },
+        {
+          "nome": "Ray Manzarek",
+          "funcao": "teclados e baixo de teclado",
+          "desde": "1965",
+          "ate": "1973"
+        },
+        {
+          "nome": "Robby Krieger",
+          "funcao": "guitarra",
+          "desde": "1965",
+          "ate": "1973"
+        },
+        {
+          "nome": "John Densmore",
+          "funcao": "bateria",
+          "desde": "1965",
+          "ate": "1973"
+        }
+      ],
+      "discografia": [
+        {
+          "titulo": "The Doors",
+          "ano": "1967"
+        },
+        {
+          "titulo": "Strange Days",
+          "ano": "1967"
+        },
+        {
+          "titulo": "Waiting for the Sun",
+          "ano": "1968"
+        },
+        {
+          "titulo": "The Soft Parade",
+          "ano": "1969"
+        },
+        {
+          "titulo": "Morrison Hotel",
+          "ano": "1970"
+        },
+        {
+          "titulo": "L.A. Woman",
+          "ano": "1971"
+        },
+        {
+          "titulo": "Other Voices",
+          "ano": "1971"
+        },
+        {
+          "titulo": "Full Circle",
+          "ano": "1972"
+        },
+        {
+          "titulo": "An American Prayer",
+          "ano": "1978"
+        }
+      ],
+      "setlistfm": "https://www.setlist.fm/setlists/the-doors-bd6adba.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Residências no Whisky a Go Go e no Ondine",
+          "anos": "1966–1967",
+          "nota": "Os clubes de Los Angeles e Nova York onde a banda se formou no palco, antes do primeiro disco.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Doors"
+        },
+        {
+          "nome": "Hollywood Bowl",
+          "anos": "5/7/1968",
+          "nota": "O show filmado clássico, em Los Angeles, com o kit laranja de Densmore e o Gibson G-101 de Manzarek.",
+          "fonte": "https://www.setlist.fm/setlists/the-doors-bd6adba.html"
+        },
+        {
+          "nome": "Europa com Jefferson Airplane",
+          "anos": "setembro de 1968",
+          "nota": "A única turnê europeia com Morrison: Londres, Frankfurt, Copenhague e Amsterdã.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Doors"
+        },
+        {
+          "nome": "The Warehouse, Nova Orleans",
+          "anos": "12/12/1970",
+          "nota": "O último show de Jim Morrison, na turnê de L.A. Woman, encurtada a poucas datas.",
+          "fonte": "https://www.setlist.fm/setlists/the-doors-bd6adba.html"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Ray Manzarek",
+          "instrumento": "teclados e baixo",
+          "equipamento": "Vox Continental (até ~set/1967), depois Gibson G-101; Fender Rhodes Piano Bass sobre o órgão",
+          "regulagem": "Linhas de baixo com a mão esquerda no Piano Bass em todos os shows; o G-101 tinha pedal de pitch bend de meio tom, usado em Not to Touch the Earth",
+          "fonte": "https://equipboard.com/pros/ray-manzarek?gear=keyboards-and-synthesizers"
+        },
+        {
+          "integrante": "Robby Krieger",
+          "instrumento": "guitarra",
+          "equipamento": "Gibson SG Special 1964 vermelha com P-90 (roubada, nunca achada); depois SG Standard 1968; Les Paul Custom 1954 para slide; Fender Twin Reverb no estúdio",
+          "regulagem": "Tocava sem palheta, com os dedos, pela formação de violão flamenco",
+          "fonte": "https://equipboard.com/pros/robby-krieger"
+        },
+        {
+          "integrante": "John Densmore",
+          "instrumento": "bateria",
+          "equipamento": "Gretsch White Marine Pearl até o fim de 1967; depois Ludwig Downbeat Mod Orange, caixa Ludwig Supraphonic, pratos Zildjian",
+          "regulagem": "Kit pequeno, de quatro peças, a carreira toda",
+          "fonte": "https://www.musicradar.com/news/drums/john-densmore-talks-drumming-classic-tracks-and-his-book-the-doors-unhinged-601088"
+        },
+        {
+          "integrante": "Jim Morrison",
+          "instrumento": "voz",
+          "equipamento": "Microfone Electro-Voice 676 a partir de 1968; antes, Shure",
+          "regulagem": "Informação do chefe de equipamento da banda, Vince Treanor, não de fonte oficial",
+          "fonte": "https://equipboard.com/items/electro-voice-676"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "O nome vem do livro The Doors of Perception, de Aldous Huxley.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Doors"
+        },
+        {
+          "fato": "A banda nunca teve baixista: ao vivo, o baixo era a mão esquerda de Manzarek; no estúdio, músicos de sessão, como Jerry Scheff em L.A. Woman.",
+          "fonte": "http://www.richieunterberger.com/wordpress/2019/01/"
+        },
+        {
+          "fato": "O disco de estreia chegou ao 2º lugar da Billboard, atrás só de Sgt. Pepper's; o único nº 1 da banda nos EUA foi Waiting for the Sun.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Doors_discography"
+        },
+        {
+          "fato": "Doug Lubahn, baixista de sessão em três discos, recusou o convite para entrar na banda.",
+          "fonte": "http://www.richieunterberger.com/wordpress/2019/01/"
+        }
+      ],
+      "perfis": [
+        {
+          "rede": "instagram",
+          "arroba": "thedoors",
+          "url": "https://www.instagram.com/thedoors/",
+          "status": "confirmado",
+          "conferido_em": "2026-12-09",
+          "fonte": "link no site oficial"
+        },
+        {
+          "rede": "facebook",
+          "arroba": "thedoors",
+          "url": "https://www.facebook.com/thedoors",
+          "status": "confirmado",
+          "conferido_em": "2026-12-09",
+          "fonte": "link no site oficial"
+        },
+        {
+          "rede": "tiktok",
+          "arroba": "thedoors",
+          "url": "https://www.tiktok.com/@thedoors",
+          "status": "confirmado",
+          "conferido_em": "2026-12-09",
+          "fonte": "link no site oficial"
+        },
+        {
+          "rede": "youtube",
+          "arroba": "The Doors",
+          "url": "https://www.youtube.com/channel/UCYgJ2M1mq8Ae0QOm_VQU4VQ",
+          "status": "confirmado",
+          "conferido_em": "2026-12-09",
+          "fonte": "link no site oficial"
+        }
+      ],
+      "comunidades": [],
+      "tributos_ligados": []
+    },
+    {
       "nome": "Elvis Presley",
       "slug": "elvis-presley",
       "tipo": "artista",

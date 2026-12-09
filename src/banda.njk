@@ -30,11 +30,17 @@
     <div class="cab-banda-texto">
       <p class="rotulo"><a href="/bandas/">Bandas e artistas</a></p>
       <h1>{{ banda.nome }}</h1>
-      <p class="linha-fina">{{ [banda.cidade, banda.pais] | select | join(", ") }}</p>
+      <p class="linha-fina">{% if banda.pais_iso %}<span class="bandeira" role="img" aria-label="{{ banda.pais }}">{{ banda.pais_iso | bandeira }}</span> {% endif %}{{ [banda.cidade, banda.pais] | select | join(", ") }}</p>
+      {% if banda.modelo == "v2" %}<p class="banda-meta">{% if banda.inicio %}<span>{{ banda.inicio | string | truncate(4, true, "") }}–{{ (banda.fim | string | truncate(4, true, "")) if banda.fim else "hoje" }}</span>{% endif %}{% if banda.escala %}<span class="selo-escala">{{ banda.escala }}</span>{% endif %}{% if banda.selo %}<span class="selo-escala">{{ banda.selo }}</span>{% endif %}</p>{% endif %}
       {% if banda.estilos.length %}<ul class="estilos-lista">{% for e in banda.estilos %}<li>{{ e }}</li>{% endfor %}</ul>{% endif %}
       {% if banda.foto_credito %}<p class="miudo">Imagem: {{ banda.foto_credito }}</p>{% elif banda.logo and not img and banda.logo_fonte %}<p class="miudo">Logotipo: <a href="{{ banda.logo_fonte }}" target="_blank" rel="noopener">Wikimedia Commons</a>, {{ banda.logo_licenca }}.</p>{% endif %}
     </div>
   </header>
+  {% if banda.modelo == "v2" %}
+  <nav class="faixa atalhos-banda" aria-label="Nesta página">
+    <a href="#comprar">Comprar</a><a href="#descobrir">Descobrir</a><a href="#palco">Palco</a>{% if banda.setups and banda.setups.length %}<a href="#bancada">Bancada</a>{% endif %}<a href="#comunidade">Comunidade</a>
+  </nav>
+  {% endif %}
 
   {%- set achBanda = [] %}
   {%- for a in achadosDoLobo | achadosNoAr(60) %}{% if a.banda == banda.slug and achBanda.length < 2 %}{% set achBanda = (achBanda.push(a), achBanda) %}{% endif %}{% endfor %}
@@ -96,8 +102,22 @@
   </section>
   {% endif %}
 
+  {% if banda.modelo == "v2" and banda.discografia and banda.discografia.length %}
+  {%- set dv = banda | discosQueVendem(produtos.lista) %}
+  <section class="faixa vitrine-banda" id="comprar" aria-labelledby="disc-tit">
+    <h2 id="disc-tit">A discografia nas lojas</h2>
+    <p class="vit-chamada">Os discos de estúdio de {{ banda.nome }}. Quando o lobo já achou o disco numa loja parceira, o botão leva à página dele, com as lojas lado a lado; o preço fica lá.</p>
+    <ul class="disco-lojas">
+      {% for d in dv %}
+      <li><span class="dl-ano">{{ d.ano }}</span> <span class="dl-titulo">{{ d.titulo }}</span>
+        {% if d.produto %}<a class="loja-botao" href="/p/{{ d.produto }}/">Ver nas lojas</a>{% else %}<span class="miudo">ainda não garimpado</span>{% endif %}</li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
   <div class="faixa casa-grade">
-    <div>
+    <div{% if banda.modelo == "v2" %} id="descobrir"{% endif %}>
       {% if banda.texto %}<p class="casa-texto">{{ banda.texto }}</p>{% endif %}
 
       <dl class="ficha ficha-banda">
@@ -105,6 +125,13 @@
         {% if banda.fim %}<div><dt>{{ "Morte" if pessoa else "Fim" }}</dt><dd>{{ banda.fim | dataParcial }}</dd></div>{% endif %}
         {% if banda.cidade or banda.pais %}<div><dt>Origem</dt><dd>{{ [banda.cidade, banda.pais] | select | join(", ") }}</dd></div>{% endif %}
       </dl>
+
+      {% if banda.curiosidades and banda.curiosidades.length %}
+      <section class="curiosidades" aria-labelledby="cur-tit">
+        <h2 id="cur-tit">Para saber</h2>
+        <ul class="lista-simples">{% for c in banda.curiosidades %}<li>{{ c.fato }} {% if c.fonte %}<a class="miudo" href="{{ c.fonte }}" target="_blank" rel="noopener">fonte</a>{% endif %}</li>{% endfor %}</ul>
+      </section>
+      {% endif %}
 
       {%- set lt = banda | linhaDoTempo %}
       {% if lt and (lt.membros.length or lt.discos.length) %}
@@ -138,7 +165,7 @@
       <ul class="lt-lista">{% for i in banda.integrantes %}<li><strong>{{ i.nome }}</strong> {{ i.funcao }}</li>{% endfor %}</ul>
       {% endif %}
 
-      <h2>Próximos shows</h2>
+      <h2{% if banda.modelo == "v2" %} id="palco"{% endif %}>Próximos shows</h2>
       {% if shows.length %}
       <ol class="casa-shows">
         {% for s in shows %}
@@ -152,7 +179,21 @@
         {% endfor %}
       </ol>
       {% else %}
-      <p class="vazio">Nenhum show na nossa agenda agora. A agenda cobre o Brasil e as grandes turnês, e é atualizada toda segunda.</p>
+      <p class="vazio">{% if banda.fim %}A banda encerrou as atividades em {{ banda.fim | string | truncate(4, true, "") }}.{% else %}Nenhum show na nossa agenda agora. A agenda cobre o Brasil e as grandes turnês, e é atualizada toda segunda.{% endif %}</p>
+      {% endif %}
+
+      {% if banda.turnes_marcantes and banda.turnes_marcantes.length %}
+      <h3>Shows e turnês que marcaram</h3>
+      <ul class="lista-simples turnes">{% for t in banda.turnes_marcantes %}<li><strong>{{ t.nome }}</strong> <span class="miudo">{{ t.anos }}</span><br>{{ t.nota }}{% if t.fonte %} <a class="miudo" href="{{ t.fonte }}" target="_blank" rel="noopener">fonte</a>{% endif %}</li>{% endfor %}</ul>
+      {% endif %}
+      {% if banda.setlistfm %}<p><a class="botao contorno" href="{{ banda.setlistfm }}" target="_blank" rel="noopener">Setlists no setlist.fm</a></p>{% endif %}
+
+      {% if banda.setups and banda.setups.length %}
+      <section class="bancada" id="bancada" aria-labelledby="banc-tit">
+        <h2 id="banc-tit">Bancada: o equipamento</h2>
+        <p class="miudo">O que cada integrante usava, com a fonte de cada informação. Para quem toca e quer chegar perto do som.</p>
+        <dl class="ficha setups">{% for st in banda.setups %}<div><dt>{{ st.integrante }}<small>{{ st.instrumento }}</small></dt><dd>{{ st.equipamento }}.{% if st.regulagem %} {{ st.regulagem }}.{% endif %}{% if st.fonte %} <a class="miudo" href="{{ st.fonte }}" target="_blank" rel="noopener">fonte</a>{% endif %}</dd></div>{% endfor %}</dl>
+      </section>
       {% endif %}
 
       {% if lanc.length %}
@@ -181,7 +222,7 @@
       {% include "compartilhar.njk" %}
     </div>
 
-    <aside class="casa-lado">
+    <aside class="casa-lado"{% if banda.modelo == "v2" %} id="comunidade"{% endif %}>
       <h2 class="sub-lado">Links oficiais</h2>
       <p class="botoes coluna">
         {% if banda.site %}<a class="botao" href="{{ banda.site }}" target="_blank" rel="noopener">Site oficial</a>{% endif %}
@@ -189,7 +230,16 @@
         {% if banda.youtube %}<a class="botao contorno" href="{{ banda.youtube }}" target="_blank" rel="noopener">YouTube</a>{% endif %}
         {% if banda.spotify %}<a class="botao contorno" href="{{ banda.spotify }}" target="_blank" rel="noopener">Spotify</a>{% endif %}
         {% if banda.bandcamp %}<a class="botao contorno" href="{{ banda.bandcamp }}" target="_blank" rel="noopener">Bandcamp</a>{% endif %}
+        {% for pf in banda.perfis or [] %}{% if pf.status == "confirmado" and pf.rede not in ["instagram", "youtube"] %}<a class="botao contorno" href="{{ pf.url }}" target="_blank" rel="noopener">{{ {"facebook": "Facebook", "tiktok": "TikTok", "x": "X", "threads": "Threads"}[pf.rede] or pf.rede }}</a>{% endif %}{% endfor %}
       </p>
+      {% if banda.comunidades and banda.comunidades.length %}
+      <h2 class="sub-lado">Comunidade</h2>
+      <ul class="lista-simples">{% for c in banda.comunidades %}<li><a href="{{ c.url }}" target="_blank" rel="noopener">{{ c.nome }}</a> <span class="miudo">{{ c.tipo }}</span></li>{% endfor %}</ul>
+      {% endif %}
+      {% if banda.tributos_ligados and banda.tributos_ligados.length %}
+      <h2 class="sub-lado">Tributos na cena</h2>
+      <ul class="lista-simples">{% for t in banda.tributos_ligados %}{% set tb = bandas.bandas | comAttr("slug", t) | first %}{% if tb %}<li><a href="/bandas/{{ tb.slug }}/">{{ tb.nome }}</a></li>{% endif %}{% endfor %}</ul>
+      {% endif %}
       {% if site.afiliados_ativos %}<p><a class="botao contorno" href="https://www.amazon.com.br/s?k={{ banda.nome | urlencode }}+cd+vinil&tag=awhuuu-20" target="_blank" rel="noopener sponsored">Discos na Amazon</a><br><small>Link de afiliado.</small></p>{% endif %}
       {% if banda.musicbrainz %}<p class="miudo">Dados de origem e discografia: <a href="https://musicbrainz.org/artist/{{ banda.musicbrainz }}" target="_blank" rel="noopener">MusicBrainz</a>. Viu um erro? <a href="{{ site.redes[0].url }}" target="_blank" rel="noopener">Avisa a gente</a>.</p>{% endif %}
     </aside>

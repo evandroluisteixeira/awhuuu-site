@@ -202,6 +202,20 @@ export default function (eleventyConfig) {
   // Nunjucks ignora o 2º e o 3º argumento de selectattr ("id", "equalto", x): filtra só por "tem o campo".
   // Use comAttr(lista, "campo", valor) para filtrar por igualdade.
   eleventyConfig.addFilter("comAttr", (lista, campo, valor) => (lista || []).filter((i) => i && i[campo] === valor));
+  // Modelo v2 da página de banda (piloto: The Doors). Bandeira pelo código ISO do país.
+  eleventyConfig.addFilter("bandeira", (iso) =>
+    /^[A-Za-z]{2}$/.test(iso || "") ? String.fromCodePoint(...iso.toUpperCase().split("").map((c) => 0x1f1a5 + c.charCodeAt(0))) : "");
+  // Discografia que vende: cada disco de estúdio com a página do produto, quando ele existe no cadastro
+  eleventyConfig.addFilter("discosQueVendem", (banda, lista) => {
+    const norm = (t) => String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+      .replace(/\(\d{4}\)|\b(cd|vinil|lp|duplo|remaster(izado)?)\b|[^a-z0-9]+/g, " ").replace(/\s+/g, " ").trim();
+    const daBanda = (lista || []).filter((p) => p.banda === banda.slug);
+    return (banda.discografia || []).map((d) => {
+      const alvo = norm(d.titulo);
+      const p = daBanda.find((x) => norm(x.nome) === alvo);
+      return { ...d, produto: p ? p.id : "", imagem: p ? p.imagem : "" };
+    });
+  });
   eleventyConfig.addFilter("lancamentosDe", (itens, slug) => (itens || []).filter((i) => i.slug === slug));
   const MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
   eleventyConfig.addFilter("dataParcial", (d) => {
