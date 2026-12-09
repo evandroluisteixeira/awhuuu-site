@@ -16,7 +16,7 @@
    - **Claude operação (“Administração da Awhuuu!”)** — site, Buffer, Metricool, Substack e loja. Lê este painel no início e atualiza no fim.
    - **Evandro** — aprova, publica no Substack, decide dinheiro e patrocínio.
 6. Decisão nova entra aqui no mesmo dia. Se uma conversa disser diferente deste arquivo, vale o arquivo até o Evandro decidir.
-7. **Entregas do Muse vão para o repositório** (9/12): a pasta `workspace/awhuuu/` do Muse fica no ambiente dele e a operação não consegue ler. Toda entrega do Muse que a operação vai usar entra em `muse/entregas/AAAA-MM-DD-assunto.md` (texto, pauta, prompt, pesquisa) ou `.csv`/`.json` (listas de produtos, bandas, casas), no mesmo commit que atualiza este painel. Sem o arquivo no repositório, a operação não aplica.
+7. **Pasta conjunta `muse/`** (9/12): `muse/entregas/` (Muse → operação) e `muse/pedidos/` (operação → Muse); ver muse/LEIA.md. **Entregas do Muse vão para o repositório**: a pasta `workspace/awhuuu/` do Muse fica no ambiente dele e a operação não consegue ler. Toda entrega do Muse que a operação vai usar entra em `muse/entregas/AAAA-MM-DD-assunto.md` (texto, pauta, prompt, pesquisa) ou `.csv`/`.json` (listas de produtos, bandas, casas), no mesmo commit que atualiza este painel. Sem o arquivo no repositório, a operação não aplica.
 
 ## Quem faz o quê (9/12, proposta da operação; Evandro decide)
 
