@@ -346,6 +346,16 @@
    "situacao": "no_buffer",
    "buffer": "6b19632cdbc5704602a08203",
    "em": "2026-12-09T11:18-03:00"
+  },
+  "avulso:20261212T1700:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b19739020c8418ff30cad24",
+   "em": "2026-12-09T12:28-03:00"
+  },
+  "avulso:20261212T1700:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b1973907602ba67a6508a4e",
+   "em": "2026-12-09T12:28-03:00"
   }
  }
 }
