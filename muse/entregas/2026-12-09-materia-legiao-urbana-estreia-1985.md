@@ -1,7 +1,8 @@
 ---
+# Revisão da operação (09/12): linha trocada de porao para classica. Falta o produto principal (o disco de 1985) antes de agendar.
 title: "2 de janeiro de 1985: a Legião Urbana estreia na sombra do Rock in Rio"
 editoria: rota-666
-linha: porao
+linha: classica
 numero:
 assina: evandro
 date: 2027-01-02T20:00:00-03:00
@@ -157,7 +158,7 @@ Se você é da cena de hoje — de Brasília, de Floripa, de qualquer porão com
 - **Vídeos:** inserir os links reais dos clipes oficiais ("Será", "Geração Coca-Cola", "Ainda é Cedo") nos lugares marcados `LINK-DO-YOUTUBE`, conferindo o canal oficial da banda.
 - **Spotify:** inserir o link oficial de "Ainda é Cedo" e criar as playlists públicas com os links no frontmatter.
 - **Foto com crédito:** a foto da capa do disco é de Maurício Valladares (divulgação EMI) — só usar em peça com o arquivo da pasta "Awhuuu! · Capas". Foto de licença livre da Catedral/UnB pode entrar no corpo com o bloco `{% figura %}` e crédito do Wikimedia Commons.
-- **Assinatura:** a linha Porão ainda não tem personagem definido (PADROES); a matéria está assinada pelo Evandro. Se a operação preferir outro `assina`, trocar no frontmatter.
+- **Assinatura e linha (revisão da operação, 09/12):** a linha passou de Porão para **Clássica** (rock brasileiro histórico, pelos PADROES). Fica assinada pelo Evandro, em primeira pessoa. Atenção à vizinhança: a Legião também aparece em 30/12 (Mané Garrincha); o Evandro decide se mantém as duas na mesma semana ou empurra esta para a segunda quinzena de janeiro. Produto principal (*Legião Urbana*, 1985) ainda não existe no site: garimpar antes de agendar.
 - **Matéria-irmã:** a Rota 666 do punk da periferia de São Paulo (Inocentes, Cólera, Ratos de Porão), já prevista no calendário de diversidade para janeiro, conversa com esta pauta — a operação pode programar as duas no mesmo mês, sem duplicar o tema.
 
 ---

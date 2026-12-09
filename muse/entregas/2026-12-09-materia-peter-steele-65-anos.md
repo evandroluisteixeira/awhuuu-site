@@ -1,13 +1,14 @@
 ---
+# Revisão da operação (09/12): editoria trocada de as-imortais (mulheres do rock) para hora-do-lobo; a vampira segue como apresentadora da linha Sombra. Prompts corrigidos com as lições do teste (baixo elétrico, paleta da casa, imagem de referência, sem sol e lua juntos).
 title: "Dois metros de voz grave: Peter Steele faria 65 anos"
-editoria: as-imortais
+editoria: hora-do-lobo
 linha: sombra
 numero:
 assina: vampira
 date: 2027-01-04T20:00:00-03:00
 resumo: "Peter Steele nasceu em 4 de janeiro de 1962, no Brooklyn. De dia, dirigia caminhão de lixo para a prefeitura de Nova York; à noite, era a voz mais grave do metal gótico. Nesta semana ele faria 65 anos — e a vampira abre a cripta para contar a história do gigante que escrevia canções de amor como quem pede desculpas."
 capa: /img/capas/peter-steele-65-anos.webp
-capa_alt: "Ilustração: uma vampira de vestido preto diante de um portão de cemitério do Brooklyn ao amanhecer, segurando um contrabaixo verde maior que ela, com corvos no fio de alta tensão."
+capa_alt: "Ilustração: uma vampira de vestido preto diante de um portão de cemitério do Brooklyn sob a lua, segurando um baixo elétrico verde maior que ela, com corvos no fio de alta tensão."
 ficha:
   - campo: Quando
     valor: "4 de janeiro de 1962, nascimento de Peter Steele (Petrus Thomas Ratajczyk), em Red Hook, Brooklyn, Nova York. Morreu em 14 de abril de 2010, aos 48 anos; o anúncio da época atribuiu a morte a falência cardíaca. Em 4 de janeiro de 2027, faria 65 anos."
@@ -130,21 +131,21 @@ Faria 65 anos nesta semana. Não fez. Mas a voz continua onde sempre esteve: no 
 
 ### (a) Prompt de imagem da capa (matéria + carrossel, a mesma imagem)
 
-> Ilustração editorial sombria e elegante, paleta preto, verde-escuro e osso: um portão de ferro de cemitério do Brooklyn ao amanhecer, névoa baixa entre lápides antigas, e uma vampira de vestido preto longo encostada no portão, segurando um contrabaixo verde desproporcionalmente grande. Corvos pousados num fio de alta tensão. Clima gótico sem caricatura, sem texto, sem pessoas reais. Proporção 4:5.
+> Ilustração editorial sombria e elegante, traço de gravura com hachuras, papel envelhecido, preto, vermelho-sangue e osso/sépia, com um único detalhe em verde (imagem de referência da personagem: src/img/personagens/vampira-loja-de-discos.webp): um portão de ferro de cemitério do Brooklyn sob a lua, sem sol no céu, névoa baixa entre lápides antigas, e uma vampira de vestido preto longo encostada no portão, segurando um baixo elétrico verde (electric bass guitar) desproporcionalmente grande. Corvos pousados num fio de alta tensão. Clima gótico sem caricatura, sem texto, sem pessoas reais. Proporção 4:5.
 
-**Nota de capa:** capa ilustrada com a personagem da casa (regra da casa para a linha Sombra). **Não** usar foto de Peter Steele na capa nem em card de carrossel/Reel: foto de artista só com arquivo vindo da pasta "Awhuuu! · Capas" do Drive do Evandro — **pendência registrada abaixo** (a capa de *Bloody Kisses* tem foto de pessoas; nos Achados, a capa original do disco entra pelo cadastro do produto, como manda a regra).
+**Nota de capa:** capa ilustrada com a personagem da casa (regra da casa para a linha Sombra). **Não** usar foto de Peter Steele na capa nem em card de carrossel/Reel: foto de artista só com arquivo vindo da pasta "Awhuuu! · Capas" do Drive do Evandro — **pendência registrada abaixo** (a capa original de *Bloody Kisses* pode e deve aparecer nas peças de divulgação e no cartão do produto, mesmo tendo gente nela: regra do Evandro de 28/11; o que segue proibido é foto de artista fora da pasta do Drive).
 
 ### (b) Prompts com os personagens da casa
 
 > **Vampira (apresentadora da linha Sombra):** a vampira do Awhuuu! ao volante de um caminhão de lixo verde, de madrugada, com fones de ouvido e uma xícara de café no painel, skyline de Nova York ao fundo; ilustração, paleta preto/verde/osso, humor seco, sem texto.
 >
-> **Vampira na fila da estação (card do carrossel):** a vampira escrevendo num caderninho, sentada sobre a caçamba de um caminhão parado numa fila de caminhões ao amanhecer, com um morcego dormindo de cabeça para baixo num galho ao lado; ilustração, sem texto.
+> **Vampira na fila da estação (card do carrossel):** a vampira escrevendo num caderninho, sentada sobre a caçamba de um caminhão parado numa fila de caminhões à noite, com um morcego dormindo de cabeça para baixo num galho ao lado; ilustração, sem texto.
 >
 > **Lobo e criatura (card de encerramento):** o lobo e a criatura costurada, de preto, segurando uma vela cada um diante de um portão de cemitério, em silêncio respeitoso; ilustração, sem texto.
 
 ### (c) Prompt de animação/vídeo
 
-> Animação curta e lenta (8–10 s) a partir da ilustração da capa: a névoa se move entre as lápides, um corvo bate as asas e voa para fora do quadro, a vela (ou a luz do amanhecer) tremula, e a vampira vira a cabeça devagar para a câmera. Versão vertical 9:16 e versão 4:5 com a mesma arte, sem texto sobre a imagem, ritmo de cortejo — nada de movimento brusco.
+> Animação curta e lenta (8–10 s) a partir da ilustração da capa: a névoa se move entre as lápides, um corvo bate as asas e voa para fora do quadro, a vela tremula, e a vampira vira a cabeça devagar para a câmera. Versão vertical 9:16 e versão 4:5 com a mesma arte, sem texto sobre a imagem, ritmo de cortejo — nada de movimento brusco. Pedir "keep the engraved woodcut look on her face" para o rosto não perder o traço no fim.
 
 ---
 
@@ -167,6 +168,6 @@ _Sugestões do Muse (09/12) para a revisão do Evandro com o Claude — ponto de
 - **Linha do tempo visual:** 4/1/1962, nascimento → anos de parques e caminhões → 1989/90, nasce o Type O → 17/8/1993, *Bloody Kisses* → ago/1995, a *Playgirl* → nov/1995, primeiro ouro da Roadrunner → dez/2000, platina → 28/3/2008, a última entrevista → 14/4/2010, a morte → 4/1/2027, os 65 anos que não vieram.
 - **Cartões de citação (três):** o nascimento contado por ele ("Nasci com 23 polegadas e meia... foi como parir uma abóbora"), o "horário de vampiro" ("acordo às quatro da tarde e durmo às oito da manhã...") e a dedicatória do encarte de *Bloody Kisses* ("a todos que amaram incondicionalmente, apenas para ter o coração arrancado sem anestesia") — o último, em cartão sóbrio, fecha bem o carrossel.
 - **Imagem de meio de texto:** a vampira ao volante do caminhão de lixo verde (prompt já escrito na seção de personagens) pode ilustrar a seção "O funcionário público e o caminhão de lixo" no corpo da matéria, e não só as peças de divulgação.
-- **Cartão do produto com a capa original:** *Bloody Kisses* entra com a capa original do disco **somente** no cartão do produto/Achados, pelo cadastro (produto ainda a criar — ver pendências). Nada da capa em capa de matéria, carrossel ou Reel, porque ela tem foto de pessoas.
+- **Cartão do produto com a capa original:** *Bloody Kisses* entra com a capa original do disco **somente** no cartão do produto/Achados, pelo cadastro (produto ainda a criar — ver pendências). A capa original do disco também pode entrar no carrossel e no Reel (regra do Evandro de 28/11: capa de disco aparece em todas as peças, mesmo com gente); só a capa da matéria segue ilustrada.
 - **Foto de Peter Steele:** qualquer foto real dele (corpo, carrossel ou Reel) é **pendência da pasta "Awhuuu! · Capas" do Drive** — já registrada nas pendências; sem o arquivo, a matéria vive de ilustração, como está.
 - **Adaptação para carrossel:** capa da vampira no portão → o caminhão e a fila da estação → cartão de citação do "horário de vampiro" → *Bloody Kisses* e o ouro/platina da Roadrunner → a *Playgirl* e o arrependimento → a última entrevista → cartão final com a vela e a dedicatória do encarte.
