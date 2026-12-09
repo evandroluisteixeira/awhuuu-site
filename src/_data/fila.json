@@ -20,7 +20,8 @@
    "texto": "Achado do lobo: Nirvana — MTV Unplugged in New York.\n\nCD novo e lacrado · o acústico de 1993\n\n💬 Comenta NIRVANA e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#nirvana #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/nirvana-unplugged.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "achado:kiss-destroyer:facebook",
@@ -41,7 +42,8 @@
    "texto": "Achado do lobo: Kiss — Destroyer.\n\nCD · o disco de Detroit Rock City e Beth\n\n💬 Comenta KISS e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#kiss #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/kiss-destroyer.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "achado:jaqueta-couro:facebook",
@@ -62,7 +64,8 @@
    "texto": "Achado do lobo: Jaqueta de couro legítimo.\n\nCouro bovino · 554 vendidas, nota 4,8\n\n💬 Comenta JAQUETA e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#jaquetacouro #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/jaqueta-couro.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "quando": "2026-12-05T18:00:00-03:00",
@@ -206,7 +209,8 @@
    "texto": "Achado do lobo: Raul Seixas — Krig-ha, Bandolo!.\n\nCD · Ouro de Tolo e Metamorfose Ambulante\n\n💬 Comenta RAUL e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#raulseixas #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/raul-krig-ha.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "quando": "2026-12-06T12:00:00-03:00",
@@ -320,7 +324,8 @@
    "texto": "Achado do lobo: Ozzy Osbourne — Blizzard of Ozz.\n\nCD · a estreia solo, com Crazy Train\n\n💬 Comenta OZZY e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#ozzyosbourne #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/ozzy-blizzard.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "achado:ozzy-blizzard:tiktok",
@@ -331,7 +336,9 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/ozzy-blizzard.mp4"
    ],
-   "titulo": "Achado do lobo: Ozzy Osbourne — Blizzard of Ozz"
+   "titulo": "Achado do lobo: Ozzy Osbourne — Blizzard of Ozz",
+   "capa_ms": 2500,
+   "comercial": "afiliado"
   },
   {
    "quando": "2026-12-07T18:00:00-03:00",
@@ -432,7 +439,8 @@
    "texto": "Achado do lobo: Queen — A Night at the Opera.\n\nCD remasterizado · vendido pela Amazon\n\n💬 Comenta QUEEN e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#queen #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/queen-opera.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "quando": "2026-12-08T12:00:00-03:00",
@@ -535,7 +543,8 @@
    "texto": "Achado do lobo: Led Zeppelin — Led Zeppelin IV.\n\nCD · Black Dog, Rock and Roll e Stairway to Heaven\n\n💬 Comenta ZEPPELIN e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#ledzeppelin #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/led-zeppelin-iv.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "achado:led-zeppelin-iv:tiktok",
@@ -546,7 +555,9 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/led-zeppelin-iv.mp4"
    ],
-   "titulo": "Achado do lobo: Led Zeppelin — Led Zeppelin IV"
+   "titulo": "Achado do lobo: Led Zeppelin — Led Zeppelin IV",
+   "capa_ms": 2500,
+   "comercial": "afiliado"
   },
   {
    "id": "avulso:20261209T1900:facebook",
@@ -656,7 +667,8 @@
    "texto": "Achado do lobo: Guitarra Konig ST Stratocaster.\n\nMais vendida em elétricas · R$ 499,90 no cartão\n\n💬 Comenta KONIG e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#guitarrakonig #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/guitarra-konig.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "avulso:20261210T1700:facebook",
@@ -794,7 +806,8 @@
    "texto": "Achado do lobo: Elvis Presley — 30 #1 Hits.\n\nCD · de Heartbreak Hotel a Hound Dog\n\n💬 Comenta ELVIS e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#elvispresley #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/elvis-30-hits.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "bonde:2026-12-11:instagram",
@@ -832,7 +845,9 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/elvis-30-hits.mp4"
    ],
-   "titulo": "Achado do lobo: Elvis Presley — 30 #1 Hits"
+   "titulo": "Achado do lobo: Elvis Presley — 30 #1 Hits",
+   "capa_ms": 2500,
+   "comercial": "afiliado"
   },
   {
    "id": "materia:hound-dog:facebook",
@@ -908,7 +923,8 @@
    "texto": "Achado do lobo: Guitarra Giannini G-100.\n\nStrato de 3 captadores · loja oficial Top Music\n\n💬 Comenta GIANNINI e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#gianninig100 #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/giannini-g100.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "avulso:20261212T1700:facebook",
@@ -1009,7 +1025,8 @@
    "texto": "Achado do lobo: Kit Guitarra Bravo BEG100.\n\nGuitarra, capa, cabo, correia e afinador · pra começar\n\n💬 Comenta BRAVO e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#kitguitarrabravo #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/kit-guitarra-bravo.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "avulso:20261213T1800:facebook",
@@ -1051,7 +1068,8 @@
    "texto": "Achado do lobo: Baixo Höfner em miniatura.\n\nO baixo-violino de Paul McCartney, de colecionador\n\n💬 Comenta BEATLES e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#thebeatles #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/baixo-hofner-mini.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "achado:baixo-hofner-mini:tiktok",
@@ -1062,7 +1080,9 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/baixo-hofner-mini.mp4"
    ],
-   "titulo": "Achado do lobo: Baixo Höfner em miniatura"
+   "titulo": "Achado do lobo: Baixo Höfner em miniatura",
+   "capa_ms": 2500,
+   "comercial": "afiliado"
   },
   {
    "id": "materia:cavern-club:facebook",
@@ -1138,7 +1158,8 @@
    "texto": "Achado do lobo: The Beatles — Álbum Branco.\n\nVinil duplo · trinta faixas, de 1968\n\n💬 Comenta BEATLES e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#thebeatles #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/beatles-album-branco.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "achado:cardiga-kurt:facebook",
@@ -1159,7 +1180,8 @@
    "texto": "Achado do lobo: Cardigã verde de tricô.\n\nO do Unplugged saiu por 334 mil dólares; este não\n\n💬 Comenta NIRVANA e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#nirvana #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/cardiga-kurt.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "achado:cardiga-kurt:tiktok",
@@ -1170,7 +1192,9 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/cardiga-kurt.mp4"
    ],
-   "titulo": "Achado do lobo: Cardigã verde de tricô"
+   "titulo": "Achado do lobo: Cardigã verde de tricô",
+   "capa_ms": 2500,
+   "comercial": "afiliado"
   },
   {
    "id": "materia:nirvana-unplugged:facebook",
@@ -1246,7 +1270,8 @@
    "texto": "Achado do lobo: Kiss — Love Gun.\n\nCD · o disco do mês do gibi de sangue, 1977\n\n💬 Comenta KISS e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#kiss #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/kiss-love-gun.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "materia:kiss-gibi-sangue:facebook",
@@ -1322,7 +1347,8 @@
    "texto": "Achado do lobo: Toca-discos Audio-Technica AT-LP60X.\n\nAutomático, bivolt · presente de Natal\n\n💬 Comenta LP60 e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#tocadiscosatlp60x #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/toca-discos-at-lp60x.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "achado:toca-discos-at-lp60x:tiktok",
@@ -1333,7 +1359,9 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/toca-discos-at-lp60x.mp4"
    ],
-   "titulo": "Achado do lobo: Toca-discos Audio-Technica AT-LP60X"
+   "titulo": "Achado do lobo: Toca-discos Audio-Technica AT-LP60X",
+   "capa_ms": 2500,
+   "comercial": "afiliado"
   },
   {
    "id": "achado:paul-is-live:facebook",
@@ -1354,7 +1382,8 @@
    "texto": "Achado do lobo: Paul McCartney — Paul Is Live.\n\nCD · a capa que zomba do boato da própria morte\n\n💬 Comenta BEATLES e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#thebeatles #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/paul-is-live.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "avulso:20261219T1900:facebook",
@@ -1409,7 +1438,8 @@
    "texto": "Achado do lobo: A Christmas Gift for You from Phil Spector.\n\nCD · o Natal de 1963, com Darlene Love\n\n💬 Comenta SPECTOR e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#natalphilspector #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/natal-phil-spector.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "achado:choker-spikes:facebook",
@@ -1430,7 +1460,8 @@
    "texto": "Achado do lobo: Choker de couro com spikes.\n\nArgolas e fivela · presente punk que cabe no bolso\n\n💬 Comenta CHOKER e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#chokerspikes #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/choker-spikes.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "achado:choker-spikes:tiktok",
@@ -1441,7 +1472,9 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/choker-spikes.mp4"
    ],
-   "titulo": "Achado do lobo: Choker de couro com spikes"
+   "titulo": "Achado do lobo: Choker de couro com spikes",
+   "capa_ms": 2500,
+   "comercial": "afiliado"
   },
   {
    "id": "achado:ramones-brain-drain:facebook",
@@ -1462,7 +1495,8 @@
    "texto": "Achado do lobo: Ramones — Brain Drain.\n\nCD · fecha com a música de Natal dos Ramones\n\n💬 Comenta RAMONES e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#ramones #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/ramones-brain-drain.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "achado:warren-zevon-excitable-boy:facebook",
@@ -1483,7 +1517,8 @@
    "texto": "Achado do lobo: Warren Zevon — Excitable Boy.\n\nVinil · tem Werewolves of London, para a lua cheia de Natal\n\n💬 Comenta ZEVON e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#warrenzevonexcitableboy #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/warren-zevon-excitable-boy.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "achado:warren-zevon-excitable-boy:tiktok",
@@ -1494,7 +1529,9 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/warren-zevon-excitable-boy.mp4"
    ],
-   "titulo": "Achado do lobo: Warren Zevon — Excitable Boy"
+   "titulo": "Achado do lobo: Warren Zevon — Excitable Boy",
+   "capa_ms": 2500,
+   "comercial": "afiliado"
   },
   {
    "id": "achado:pogues-if-i-should-fall-from-grace-with-god:facebook",
@@ -1515,7 +1552,8 @@
    "texto": "Achado do lobo: The Pogues — If I Should Fall from Grace with God.\n\nCD · tem Fairytale of New York\n\n💬 Comenta POGUES e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#poguesifishouldfallfromgracewithgod #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/pogues-if-i-should-fall-from-grace-with-god.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "achado:edifier-r1280t:facebook",
@@ -1536,7 +1574,8 @@
    "texto": "Achado do lobo: Caixas de som Edifier R1280T.\n\nCaixas ativas · para o toca-discos que chegou no Natal\n\n💬 Comenta EDIFIER e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#edifierr1280t #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/edifier-r1280t.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "achado:edifier-r1280t:tiktok",
@@ -1547,7 +1586,9 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/edifier-r1280t.mp4"
    ],
-   "titulo": "Achado do lobo: Caixas de som Edifier R1280T"
+   "titulo": "Achado do lobo: Caixas de som Edifier R1280T",
+   "capa_ms": 2500,
+   "comercial": "afiliado"
   },
   {
    "id": "materia:noite-feliz-lua-cheia:facebook",
@@ -1608,7 +1649,8 @@
    "texto": "Achado do lobo: Legião Urbana — Que País É Este.\n\nCD · as músicas de 1978 que só saíram em 1987\n\n💬 Comenta LEGIÃO e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#legiaourbana #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/legiao-urbana-que-pais-e-este.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "achado:david-bowie-ziggy-stardust:facebook",
@@ -1629,7 +1671,8 @@
    "texto": "Achado do lobo: David Bowie — Ziggy Stardust.\n\nVinil · edição de 50 anos, tem Moonage Daydream\n\n💬 Comenta BOWIE e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#davidbowie #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/david-bowie-ziggy-stardust.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "avulso:20261227T1900:facebook",
@@ -1684,7 +1727,8 @@
    "texto": "Achado do lobo: Madame Satã, de Karim Aïnouz.\n\nDVD · o filme de 2002, com Lázaro Ramos\n\n💬 Comenta MADAME e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#dvdmadamesata2002 #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/dvd-madame-sata-2002.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "achado:dvd-madame-sata-2002:tiktok",
@@ -1695,7 +1739,9 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/dvd-madame-sata-2002.mp4"
    ],
-   "titulo": "Achado do lobo: Madame Satã, de Karim Aïnouz"
+   "titulo": "Achado do lobo: Madame Satã, de Karim Aïnouz",
+   "capa_ms": 2500,
+   "comercial": "afiliado"
   },
   {
    "id": "materia:madame-sata:facebook",
@@ -1771,7 +1817,8 @@
    "texto": "Achado do lobo: The Beatles — Abbey Road.\n\nCD · a capa que virou \"prova\" da morte de Paul\n\n💬 Comenta BEATLES e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#thebeatles #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/abbey-road.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "materia:paul-is-dead:facebook",
@@ -1847,7 +1894,8 @@
    "texto": "Achado do lobo: Dado Villa-Lobos — Memórias de um legionário.\n\nLivro digital · a Legião contada pelo guitarrista\n\n💬 Comenta DADO e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#legiaourbana #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/livro-memorias-de-um-legionario.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "achado:livro-memorias-de-um-legionario:tiktok",
@@ -1858,7 +1906,9 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/livro-memorias-de-um-legionario.mp4"
    ],
-   "titulo": "Achado do lobo: Dado Villa-Lobos — Memórias de um legionário"
+   "titulo": "Achado do lobo: Dado Villa-Lobos — Memórias de um legionário",
+   "capa_ms": 2500,
+   "comercial": "afiliado"
   },
   {
    "id": "materia:legiao-mane-garrincha:facebook",
@@ -1934,7 +1984,8 @@
    "texto": "Achado do lobo: Camiseta Lobo da Lua Cheia.\n\nDa loja do Awhuuu! · para o Réveillon de preto\n\n💬 Comenta CAMISETA e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\n\n#camisetalobodaluacheia #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/camiseta-lobo-da-lua-cheia.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "achado:raul-gita:facebook",
@@ -1955,7 +2006,8 @@
    "texto": "Achado do lobo: Raul Seixas — Gita.\n\nCD · tem Sociedade Alternativa, para começar o ano\n\n💬 Comenta RAUL e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#raulseixas #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/raul-gita.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "achado:raul-gita:tiktok",
@@ -1966,7 +2018,9 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/raul-gita.mp4"
    ],
-   "titulo": "Achado do lobo: Raul Seixas — Gita"
+   "titulo": "Achado do lobo: Raul Seixas — Gita",
+   "capa_ms": 2500,
+   "comercial": "afiliado"
   },
   {
    "id": "achado:queen-greatest-hits-cd:facebook",
@@ -1987,7 +2041,8 @@
    "texto": "Achado do lobo: Queen — Greatest Hits.\n\nCD · tem Don't Stop Me Now\n\n💬 Comenta QUEEN e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#queen #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/queen-greatest-hits-cd.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   },
   {
    "id": "achado:led-zeppelin-i:facebook",
@@ -2008,7 +2063,8 @@
    "texto": "Achado do lobo: Led Zeppelin — Led Zeppelin.\n\nCD · o primeiro disco, para o primeiro fim de semana do ano\n\n💬 Comenta ZEPPELIN e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#ledzeppelin #achadinhos #rock #awhuuu",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/led-zeppelin-i.mp4"
-   ]
+   ],
+   "capa_ms": 2500
   }
  ]
 }

@@ -316,6 +316,36 @@
    "situacao": "no_buffer",
    "buffer": "6b18b7b7ee4647a4ea493495",
    "em": "2026-12-08T23:06-03:00"
+  },
+  "achado:led-zeppelin-iv:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b1943e173ef17ce773b14a0",
+   "em": "2026-12-09T09:04-03:00"
+  },
+  "achado:led-zeppelin-iv:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b1943e1f3e8b9b7ac0bad92",
+   "em": "2026-12-09T09:04-03:00"
+  },
+  "achado:guitarra-konig:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b1943e273ef17ce773b155d",
+   "em": "2026-12-09T09:04-03:00"
+  },
+  "achado:elvis-30-hits:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b1943e373ef17ce773b15ae",
+   "em": "2026-12-09T09:04-03:00"
+  },
+  "achado:elvis-30-hits:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b1943e3feb2b80ed48ae5f3",
+   "em": "2026-12-09T09:04-03:00"
+  },
+  "achado:giannini-g100:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b1943e4476b8ea7be09a32e",
+   "em": "2026-12-09T09:04-03:00"
   }
  }
 }
