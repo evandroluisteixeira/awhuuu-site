@@ -13,6 +13,22 @@ const MOSTRAR_FUTURO = process.env.MOSTRAR_FUTURO === "1";
 // Produto pelo endereço fixo: nas matérias o link é "p:<id>" e a loja vem do cadastro (src/_data/produtos.js).
 // Devolve a oferta principal, a foto e todas as ofertas; o resto do item fica como está.
 const PRODUTOS = cadastroProdutos().porId;
+// Link de loja -> id do produto (/p/<id>/): a Loja e os kits mandam para a página do produto, onde o cliente compara as lojas.
+const chaveLink = (url) => {
+  const u = String(url || "");
+  const asin = (u.match(/amazon\.com\.br\/(?:[^?]*\/)?dp\/([A-Z0-9]{10})/) || [])[1];
+  return asin ? "amz:" + asin : u.split("?")[0].split("#")[0].replace(/\/$/, "");
+};
+const PRODUTO_DO_LINK = new Map();
+for (const p of Object.values(PRODUTOS)) {
+  for (const o of [...(p.ofertas || []), ...(p.esgotadas || [])]) if (o && o.url && !PRODUTO_DO_LINK.has(chaveLink(o.url))) PRODUTO_DO_LINK.set(chaveLink(o.url), p.id);
+}
+const produtoDoLink = (url) => {
+  const u = String(url || "");
+  if (u.startsWith("p:")) return PRODUTOS[u.slice(2)] ? u.slice(2) : "";
+  return PRODUTO_DO_LINK.get(chaveLink(u)) || "";
+};
+
 function comProduto(a) {
   if (!a || !String(a.url || "").startsWith("p:")) return a;
   const id = a.url.slice(2);
@@ -110,6 +126,8 @@ export default function (eleventyConfig) {
     return { ...v, txt: rotuloPreco(v) };
   });
   eleventyConfig.addFilter("numeroPreco", numero);
+  // página do produto (/p/<id>/) de um link de loja, ou "" se o link não está no cadastro
+  eleventyConfig.addFilter("paginaDoLink", (url) => { const id = produtoDoLink(url); return id ? `/p/${id}/` : ""; });
   // Painel da publicação automática (/bastidor/postar/): a fila montada por scripts/fila_buffer.py
   // (src/_data/fila.json) com a situação de cada item (src/_data/fila_estado.json).
   eleventyConfig.addFilter("postagens", (fila, estado) => {
@@ -272,6 +290,7 @@ export default function (eleventyConfig) {
           return r.ofertas ? r.ofertas.map((o) => ({ loja: nomeLoja(o.url), url: o.url })) : [{ loja: l.loja || nomeLoja(l.url), url: l.url }];
         }),
         de_onde: d.de_onde || "", de_onde_link: d.de_onde_link || "", destaque: true,
+        pagina: (() => { const id = (d.lojas || []).map((l) => produtoDoLink(l.url)).find(Boolean); return id ? `/p/${id}/` : ""; })(),
       });
       const ult = itens[itens.length - 1];
       if (!ult.imagem) ult.imagem = ult.lojas.map((l) => fotoDe(l.url)).find(Boolean) || "";
@@ -290,8 +309,10 @@ export default function (eleventyConfig) {
         }
         const nome = limpa(a.nome);
         const categoria = a.categoria || categoriaDe(a.nome, m.data.editoria);
-        const chave = m.fileSlug + "|" + categoria + "|" + nome.toLowerCase();
-        let it = porChave.get(chave);
+        const idProd = a.produto || produtoDoLink(a.url);
+        const chave = idProd ? "p:" + idProd : categoria + "|" + nome.toLowerCase();
+        let it = porChave.get(chave) || (idProd && itens.find((x) => x.pagina === `/p/${idProd}/`));
+        if (it && !porChave.has(chave)) porChave.set(chave, it);
         if (!it) {
           it = { nome, categoria, texto: "", imagem: "", lojas: [], de_onde: m.data.title, de_onde_link: m.url, data: m.date };
           porChave.set(chave, it);
@@ -299,10 +320,19 @@ export default function (eleventyConfig) {
         }
         if (!it.imagem) it.imagem = a.imagem || fotoDe(a.url);
         for (const o of a.ofertas || [{ url: a.url }]) if (!it.lojas.some((l) => l.url === o.url)) it.lojas.push({ loja: nomeLoja(o.url), url: o.url });
-        if (a.produto) it.pagina = "/p/" + a.produto + "/";
+        if (idProd) it.pagina = "/p/" + idProd + "/";
       }
     }
-    return itens.filter((i) => i.lojas.length);
+    // Loja própria (Uma Penca) só aparece no bloco "Coisas do Awhuuu!"; um cartão por produto.
+    const vistos = new Set();
+    return itens.filter((i) => {
+      i.lojas = i.lojas.filter((l) => !/umapenca\.com/.test(l.url));
+      if (!i.lojas.length) return false;
+      const k = i.pagina || i.categoria + "|" + i.nome.toLowerCase();
+      if (vistos.has(k)) return false;
+      vistos.add(k);
+      return true;
+    });
   });
 
   eleventyConfig.addFilter("mapaMaterias", (materias) => Object.fromEntries((materias || []).map((m) => [m.fileSlug, { url: m.url, titulo: m.data.title }])));

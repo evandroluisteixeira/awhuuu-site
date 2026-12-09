@@ -755,3 +755,4 @@ a.patch:focus-visible{outline-color:var(--sangue)}
 .irmaos span{font-weight:700;line-height:1.2}
 .irmaos small{opacity:.7;font-family:var(--mono);font-size:.75rem;color:var(--cinza)}
 .po-aviso{display:block;grid-column:1/-1;font-size:.8rem;color:var(--sepia);line-height:1.35}
+.loja-portas{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}.loja-portas .botao{font-size:17px;padding:10px 16px}

@@ -63,6 +63,8 @@ Presente de roqueiro tem duas armadilhas. A primeira é a camiseta da banda que 
 
 Ele junta o que passou pelos guias e matérias do mês, e separa por bolso. O preço do dia fica no botão de cada produto, com todas as lojas lado a lado.
 
+Prefere o presente já montado? Os [kits do lobo](/presentes/?de=guia), separados por faixa de preço, estão na Loja.
+
 {% box "Pra entender: três perguntas antes de embrulhar" %}
 - **Onde a pessoa vai tocar o disco?** Sem toca-discos, vinil vira quadro. Se não tiver, o presente é o toca-discos.
 - **Qual o tamanho dela?** Roupa de loja pequena varia muito. Acessório não tem esse problema.
@@ -125,3 +127,5 @@ Se o lobo tivesse que escolher um presente só, com a cara deste mês, seria o *
 - **O presente grande:** o toca-discos AT-LP60X.
 - **O maior de todos:** a primeira guitarra com amplificador.
 - **Na véspera:** a assinatura de presente da Carta do Lobo.
+
+Tudo isso, em kits prontos por faixa de preço: [Presentes do lobo](/presentes/?de=guia).

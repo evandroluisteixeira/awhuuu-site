@@ -12,11 +12,21 @@ descricao: Discos, livros, instrumentos e roupas que aparecem nos textos do Awhu
     <h1 class="titulo-pag">{{ loja.titulo }}</h1>
     <p class="chamada-pag">{{ loja.chamada }}</p>
 
+    <nav class="loja-portas" aria-label="Seções da loja">
+      <a class="botao" href="/presentes/">Presentes por faixa de preço</a>
+      {% if loja.proprios and loja.proprios.ativo %}<a class="botao contorno" href="#proprios-titulo">Loja própria do Awhuuu!</a>{% endif %}
+      <a class="botao contorno" href="#dos-textos">Discos, livros e equipamento</a>
+      {% if shopee and shopee.secoes and shopee.secoes.length %}<a class="botao contorno" href="#shopee-titulo">Achados da Shopee</a>{% endif %}
+      <a class="botao contorno" href="/bandas/">Por banda</a>
+    </nav>
+    <p class="aviso miudo">{{ site.aviso_afiliados }} Cada produto tem uma página com as lojas lado a lado, do preço menor para o maior.</p>
+
     <div class="faixa estreita" style="padding:0;margin:0 0 40px">{% include "achados.njk" %}</div>
 
     {% if loja.proprios and loja.proprios.ativo %}
     <section class="loja-proprios" aria-labelledby="proprios-titulo">
       <h2 id="proprios-titulo" class="sub-pag">{{ loja.proprios.titulo }}</h2>
+      <p class="rotulo">Loja própria do Awhuuu!</p>
       <p>{{ loja.proprios.texto }}</p>
       {% if loja.proprios.itens.length %}
       <ul class="loja-grade">
@@ -49,7 +59,8 @@ descricao: Discos, livros, instrumentos e roupas que aparecem nos textos do Awhu
           <h3>{{ p.nome }}</h3>
           <p class="loja-preco">{{ (p.url | precoVivo(p.preco, p.preco_em or shopee.atualizado)).txt }}</p>
           {% if p.vendas_txt %}<p>{{ p.vendas_txt }}</p>{% elif p.vendas %}<p>Nota {{ p.nota }} · {{ p.vendas }} vendidos</p>{% endif %}
-          <div class="loja-lojas"><a class="loja-botao" href="{{ p.url }}" target="_blank" rel="sponsored noopener">Ver na Shopee</a></div>
+          {%- set pg = p.url | paginaDoLink %}
+          <div class="loja-lojas">{% if pg %}<a class="loja-botao" href="{{ pg }}">Comparar preços</a>{% else %}<a class="loja-botao" href="{{ p.url }}" target="_blank" rel="sponsored noopener">Ver na Shopee</a>{% endif %}</div>
         </li>
         {% endfor %}
       </ul>
@@ -58,6 +69,8 @@ descricao: Discos, livros, instrumentos e roupas que aparecem nos textos do Awhu
     </section>
     {% endif %}
     {% if itens.length %}
+    <h2 id="dos-textos" class="sub-pag">Discos, livros e equipamento dos textos</h2>
+    <p>O que aparece nas matérias do Awhuuu!. Toque em "Comparar preços" para ver as lojas lado a lado; os discos de cada banda também ficam na página dela.</p>
     <div class="loja-filtro" role="group" aria-label="Filtrar por tipo">
       <button type="button" aria-pressed="true" data-cat="">Tudo <span>{{ itens.length }}</span></button>
       {%- for c in loja.categorias %}{% set n = 0 %}{% for i in itens %}{% if i.categoria == c %}{% set n = n + 1 %}{% endif %}{% endfor %}{% if n %}
@@ -72,7 +85,7 @@ descricao: Discos, livros, instrumentos e roupas que aparecem nos textos do Awhu
         <p class="loja-cat">{{ i.categoria }}</p>
         <h3>{{ i.nome }}</h3>
         {% if i.texto %}<p>{{ i.texto }}</p>{% endif %}
-        <div class="loja-lojas">{% for l in i.lojas %}<a class="loja-botao" href="{{ l.url }}" target="_blank" rel="sponsored noopener">Ver {{ "no" if l.loja == "Mercado Livre" else "na" }} {{ l.loja }}</a>{% endfor %}</div>
+        <div class="loja-lojas">{% if i.pagina %}<a class="loja-botao" href="{{ i.pagina }}">Comparar preços{% if i.lojas.length > 1 %} em {{ i.lojas.length }} lojas{% endif %}</a>{% else %}{% for l in i.lojas %}<a class="loja-botao" href="{{ l.url }}" target="_blank" rel="sponsored noopener">Ver {{ "no" if l.loja == "Mercado Livre" else "na" }} {{ l.loja }}</a>{% endfor %}{% endif %}</div>
         {% if i.de_onde %}<p class="loja-origem">Do texto {% if i.de_onde_link %}<a href="{{ i.de_onde_link }}">{{ i.de_onde }}</a>{% else %}{{ i.de_onde }}{% endif %}</p>{% endif %}
       </li>
       {% endfor %}
@@ -82,6 +95,7 @@ descricao: Discos, livros, instrumentos e roupas que aparecem nos textos do Awhu
     {% endif %}
 
     <p class="aviso-loja">{{ loja.aviso }}</p>
+    <p class="aviso miudo">{{ site.aviso_afiliados }}</p>
   </div>
 </section>
 <script>

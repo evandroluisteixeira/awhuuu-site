@@ -29,7 +29,8 @@ descricao: Kits de presente de rock por faixa de preço, de R$ 50 a R$ 200, com 
           <h3>{{ i.nome }}</h3>
           {%- set pv = i.url | precoVivo("R$ " + i.preco, kits.precos_em) %}<p class="loja-preco">{{ "esgotado, veja outras lojas" if i.esgotado else pv.txt }}</p>
           <p class="loja-origem">{{ "no" if i.loja == "Mercado Livre" else "na" }} {{ i.loja }}</p>
-          <div class="loja-lojas"><a class="loja-botao" href="{{ i.url }}" target="_blank" rel="sponsored noopener">Comprar</a></div>
+          {%- set pg = ("/p/" + i.produto + "/") if i.produto else (i.url | paginaDoLink) %}
+          <div class="loja-lojas">{% if pg %}<a class="loja-botao" href="{{ pg }}">Comparar preços</a>{% else %}<a class="loja-botao" href="{{ i.url }}" target="_blank" rel="sponsored noopener">Comprar</a>{% endif %}</div>
         </li>
         {% endfor %}
       </ul>
