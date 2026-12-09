@@ -331,6 +331,21 @@
    "situacao": "no_buffer",
    "buffer": "6b1827ea3fa2347817b20235",
    "em": "2026-12-08T12:53-03:00"
+  },
+  "achado:giannini-g100:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b18b7b69deff8d778d80279",
+   "em": "2026-12-08T23:06-03:00"
+  },
+  "achado:giannini-g100:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b18b7b603621d50715912a3",
+   "em": "2026-12-08T23:06-03:00"
+  },
+  "avulso:20261212T1800:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b18b7b7ee4647a4ea493495",
+   "em": "2026-12-08T23:06-03:00"
   }
  }
 }
