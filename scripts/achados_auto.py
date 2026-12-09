@@ -29,6 +29,7 @@ import random
 import re
 import subprocess
 import sys
+import urllib.request
 
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DADOS = os.path.join(RAIZ, "src", "_data")
@@ -129,7 +130,7 @@ def montar(c, dia, n):
         detalhe = f"{fmt} · disco de {ano}"
     else:
         detalhe = fmt
-    foto = re.sub(r"/\d+x\d+/", "/800x800/", it.get("imagem") or "")
+    foto = it.get("imagem") or ""
     return {
         "id": f"{it['id']}-{c['fmt']}",
         "data": f"{dia.isoformat()}T12:00:00-03:00",
@@ -154,8 +155,36 @@ def montar(c, dia, n):
     }
 
 
+def baixar_foto(achado, pasta):
+    """A CDN do Magalu só serve alguns tamanhos e recusa pedidos sem cara de navegador: tenta do maior
+    para o menor e guarda a foto no repositório (o vídeo e o site usam a cópia)."""
+    url = achado["foto"]
+    if not url.startswith("http"):
+        return True
+    destino_rel = f"img/posts/achados/fotos/{achado['id']}.jpg"
+    destino = os.path.join(RAIZ, destino_rel) if pasta == VIDEOS else os.path.join(pasta, "fotos", achado["id"] + ".jpg")
+    os.makedirs(os.path.dirname(destino), exist_ok=True)
+    for tam in ("1000x1000", "800x800", "600x600", "500x500"):
+        u = re.sub(r"/\d+x\d+/", f"/{tam}/", url)
+        req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+                                                 "Referer": "https://www.magazinevoce.com.br/", "Accept": "image/avif,image/webp,image/*,*/*"})
+        try:
+            dados = urllib.request.urlopen(req, timeout=30).read()
+        except Exception as e:
+            print(f"  foto {tam}: {e}")
+            continue
+        if len(dados) > 2000:
+            open(destino, "wb").write(dados)
+            achado["foto"] = destino_rel if pasta == VIDEOS else destino
+            return True
+    return False
+
+
 def render(achado, pasta):
     os.makedirs(pasta, exist_ok=True)
+    if not baixar_foto(achado, pasta):
+        print(f"  sem foto para {achado['id']}")
+        return False
     tmp = os.path.join(pasta, "_ficha.json")
     json.dump([achado], open(tmp, "w", encoding="utf-8"), ensure_ascii=False)
     try:
@@ -238,6 +267,8 @@ def main():
     feitos = []
     for a in novos:
         ok = True if sem_video else render(a, previa or VIDEOS)
+        if not ok:
+            linhas.append(f"- ❌ {a['data'][:10]} {a['nome']}: vídeo não saiu (foto ou ffmpeg); o dia fica para a próxima rodada")
         if ok:
             feitos.append(a)
             linhas.append(f"- ✅ {a['data'][:10]} {a['nome']} ({a['detalhe']}, {a['preco']} em {a['preco_em']})")

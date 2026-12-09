@@ -22,7 +22,8 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/garimpo.py ${{ github.event.inputs.bandas }}
+      - if: github.event.inputs.previa != 'sim'
+        run: python3 scripts/garimpo.py ${{ github.event.inputs.bandas }}
       # achados do lobo automáticos (9/12, aprovado pelo Evandro): escolhe do garimpo e faz o vídeo
       - name: Ferramentas do vídeo
         run: |
