@@ -108,20 +108,27 @@ document.addEventListener('click',function(e){
 })();
 </script>
 {%- if site.analytics and site.analytics.meta_pixel %}
-<div class="consentimento" id="consentimento" role="dialog" aria-live="polite" aria-label="Cookies de anúncio" hidden>
-  <p>O Awhuuu! usa o pixel da Meta para medir os anúncios que faz no Instagram e no Facebook. Ele só entra se você deixar. <a href="/privacidade/#pixel">Saiba mais</a></p>
+<div class="consentimento" id="consentimento" role="dialog" aria-live="polite" aria-label="Cookies de medição" hidden>
+  <p>O Awhuuu! usa o pixel da Meta{% if site.analytics.ga4 %} e o Google Analytics{% endif %} para medir os anúncios e saber o que as pessoas leem e compram. Eles só entram se você deixar. <a href="/privacidade/#pixel">Saiba mais</a></p>
   <div class="consentimento-botoes">
     <button type="button" class="botao" data-escolha="sim">Pode usar</button>
     <button type="button" class="botao contorno" data-escolha="nao">Agora não</button>
   </div>
 </div>
 <script>
-/* Pixel da Meta, só com consentimento (LGPD). A escolha fica guardada neste navegador. */
+/* Pixel da Meta e Google Analytics, só com consentimento (LGPD). A escolha fica guardada neste navegador. */
 (function(){
-  var CHAVE='awhuuu-pixel', ID='{{ site.analytics.meta_pixel }}', caixa=document.getElementById('consentimento');
+  var CHAVE='awhuuu-pixel', ID='{{ site.analytics.meta_pixel }}', GA='{{ site.analytics.ga4 or "" }}', caixa=document.getElementById('consentimento');
+  function ligaGA(){
+    if(!GA || window.gtag) return;
+    var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id='+GA; document.head.appendChild(s);
+    window.dataLayer=window.dataLayer||[]; window.gtag=function(){dataLayer.push(arguments);};
+    gtag('js',new Date()); gtag('config',GA,{anonymize_ip:true});
+  }
   function le(){try{return localStorage.getItem(CHAVE);}catch(_){return null;}}
   function grava(v){try{localStorage.setItem(CHAVE,v);}catch(_){}}
   function liga(){
+    ligaGA();
     if(window.fbq) return;
     !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
     fbq('init',ID); fbq('track','PageView');
@@ -139,11 +146,16 @@ document.addEventListener('click',function(e){
   });
   /* Clique que sai para loja (afiliado ou loja própria) vira evento no pixel, para a Meta saber quais anúncios trazem gente que compra */
   document.addEventListener('click',function(e){
-    if(!window.fbq) return;
+    if(!window.fbq && !window.gtag) return;
     var a=e.target.closest&&e.target.closest('a[href^="http"]'); if(!a||a.host===location.host) return;
-    var h=a.hostname.replace(/^www\./,'');
-    if(/amazon\.|amzn\.|meli\.la|mercadolivre|mercadolibre|magazinevoce|magalu/.test(h)) fbq('trackCustom','CliqueLoja',{loja:h,tipo:'afiliado',pagina:location.pathname});
-    else if(/umapenca/.test(h)) fbq('trackCustom','CliqueLoja',{loja:h,tipo:'loja-propria',pagina:location.pathname});
+    var h=a.hostname.replace(/^www\./,''), tipo=null;
+    if(/amazon\.|amzn\.|meli\.la|mercadolivre|mercadolibre|magazinevoce|magalu|shopee\.|collshp/.test(h)) tipo='afiliado';
+    else if(/umapenca/.test(h)) tipo='loja-propria';
+    if(!tipo) return;
+    var dados={loja:h,tipo:tipo,pagina:location.pathname,produto:a.getAttribute('data-umami-event-produto')||''};
+    if(window.fbq) fbq('trackCustom','CliqueLoja',dados);
+    /* No Google Analytics o clique na loja é o evento clique_loja (marcar como evento-chave no painel do GA). */
+    if(window.gtag) gtag('event','clique_loja',dados);
   },true);
 })();
 </script>
