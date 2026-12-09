@@ -919,6 +919,55 @@
      "url": "https://www.magazinevoce.com.br/magazineawhuuu/album-de-vinil-the-doors-autointitulado-classic-rock-marca-propria/p/hke5jc6b61/ms/rnri/"
     }
    ]
+  },
+  {
+   "id": "legiao-urbana-legiao-urbana",
+   "nome": "Legião Urbana (1985)",
+   "banda": "legiao-urbana",
+   "nota": "O primeiro disco, de janeiro de 1985: Será, Geração Coca-Cola, Ainda É Cedo, Por Enquanto.",
+   "imagem": "https://a-static.mlcdn.com.br/470x352/cd-legiao-urbana-legiao-urbana-digipack-universal-music/maiadiscdistribuidoracdsdvs/15872454387/93b3e91ba6979e38dff8aa35e26a8caa.jpeg",
+   "ofertas": [
+    {
+     "rotulo": "CD digipack",
+     "preco": "R$ 78,90",
+     "precos_em": "9/12",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-legiao-urbana-legiao-urbana-digipack-universal-music/p/afd4cgd67e/ms/comu/?seller_id=maiadiscdistribuidoracdsdvs"
+    }
+   ]
+  },
+  {
+   "id": "david-bowie-blackstar",
+   "nome": "Blackstar (2016)",
+   "banda": "david-bowie",
+   "nota": "O último disco, lançado no aniversário de 69 anos, dois dias antes da morte de Bowie.",
+   "imagem": "https://a-static.mlcdn.com.br/470x352/cd-david-bowie-blackstar-sony-music/maiadiscdistribuidoracdsdvs/16031330481/1d387dcc34430cf677fac4c8cd169a67.jpeg",
+   "ofertas": [
+    {
+     "rotulo": "CD",
+     "preco": "R$ 78,90",
+     "precos_em": "9/12",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-david-bowie-blackstar-sony-music/p/fjhaje0gf5/ms/comu/?seller_id=maiadiscdistribuidoracdsdvs"
+    }
+   ]
+  },
+  {
+   "id": "pink-floyd-wish-you-were-here",
+   "nome": "Wish You Were Here (1975)",
+   "banda": "pink-floyd",
+   "ofertas": [
+    {
+     "rotulo": "CD digipack",
+     "preco": "R$ 72,36",
+     "precos_em": "9/12",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-pink-floyd-wish-you-were-here-digipack-sony-music/p/jhb4h46h74/ms/comu/?seller_id=maiadiscdistribuidoracdsdvs"
+    },
+    {
+     "rotulo": "CD",
+     "preco": "R$ 78,90",
+     "precos_em": "9/12",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-pink-floyd-wish-you-were-here-acrilica-columbia/p/ff75hjegha/ms/comu/"
+    }
+   ]
   }
  ]
 }
