@@ -762,3 +762,8 @@ a.patch:focus-visible{outline-color:var(--sangue)}
 .atalhos-banda{display:flex;flex-wrap:wrap;gap:6px 18px;padding-top:0;padding-bottom:0}.atalhos-banda a{font-family:var(--stencil);letter-spacing:.06em;text-decoration:none}
 .disco-lojas{list-style:none;padding:0;margin:0;display:grid;gap:8px}.disco-lojas li{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;border-bottom:1px solid rgba(255,255,255,.12);padding:6px 0}.dl-ano{opacity:.7;min-width:3em}.dl-titulo{flex:1;min-width:10em}
 .setups dt small{display:block;opacity:.7;font-size:.85em}
+.cartoes-hub{list-style:none;padding:0;margin:0 0 20px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.cartoes-hub li{border:1px solid rgba(255,255,255,.14);padding:12px;display:flex;flex-direction:column;gap:10px}
+.cartoes-hub p{margin:.3em 0 0;font-size:.92em}
+.midia-hub{margin:0}.midia-hub img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.midia-hub figcaption{margin-top:4px}
+.logo-banda{max-height:70px;max-width:260px;display:block;margin:0 0 8px}
