@@ -31,7 +31,7 @@
       {% if fotoCasa %}
       <figure class="casa-foto{% if casa.foto_inteira %} inteira{% endif %}">
         <img src="{{ fotoCasa }}" alt="{{ casa.foto_alt or ('Imagem de divulgação: ' + casa.nome) }}" referrerpolicy="no-referrer">
-        {% if creditoCasa %}<figcaption>{{ creditoCasa }}</figcaption>{% endif %}
+        {% if creditoCasa %}<figcaption>{% if casa.foto_fonte %}<a href="{{ casa.foto_fonte }}" target="_blank" rel="noopener">{{ creditoCasa }}</a>{% else %}{{ creditoCasa }}{% endif %}</figcaption>{% endif %}
       </figure>
       {% endif %}
       {% if casa.texto %}<p class="casa-texto">{{ casa.texto }}</p>{% endif %}

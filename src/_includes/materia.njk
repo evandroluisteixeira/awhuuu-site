@@ -82,6 +82,13 @@ layout: base.njk
     </section>
     {% endif %}
 
+    {% if lugares and lugares.length %}
+    <section class="lugares-materia" aria-labelledby="lug-tit">
+      <h2 id="lug-tit">{{ "O lugar desta história" if lugares.length == 1 else "Os lugares desta história" }}</h2>
+      <ul class="cartoes-hub">{% for l in lugares %}<li>{% if l.foto %}<figure class="midia-hub"><img src="{{ l.foto }}" alt="{{ l.foto_alt or l.nome }}" loading="lazy" referrerpolicy="no-referrer">{% if l.foto_credito %}<figcaption>{% if l.foto_fonte %}<a href="{{ l.foto_fonte }}" target="_blank" rel="noopener">{{ l.foto_credito }}</a>{% else %}{{ l.foto_credito }}{% endif %}</figcaption>{% endif %}</figure>{% endif %}<div><strong>{{ l.nome }}</strong>{% if l.endereco %} <span class="miudo">{{ l.endereco }}</span>{% endif %}{% if l.nota %}<p>{{ l.nota }}</p>{% endif %}{% if l.lat %}<p><a class="miudo" href="/mapa/">Ver no mapa do Awhuuu!</a></p>{% endif %}</div></li>{% endfor %}</ul>
+    </section>
+    {% endif %}
+
     {% if pergunta %}<p class="pergunta">{{ pergunta }} Responde no <a href="https://www.instagram.com/awhuuu.rock/" target="_blank" rel="noopener">Instagram</a>.</p>{% endif %}
 
     {% if fontes %}

@@ -31,6 +31,7 @@ descricao: "Os lugares das histórias do Awhuuu!: clubes, palcos e esquinas onde
           <span class="pino-num">{{ loop.index }}</span>
         </button>
         <div>
+          {% if l.foto %}<figure class="midia-hub lugar-foto"><img src="{{ l.foto }}" alt="{{ l.nome }}" loading="lazy" referrerpolicy="no-referrer">{% if l.foto_credito %}<figcaption>{% if l.foto_fonte %}<a href="{{ l.foto_fonte }}" target="_blank" rel="noopener">{{ l.foto_credito }}</a>{% else %}{{ l.foto_credito }}{% endif %}</figcaption>{% endif %}</figure>{% endif %}
           <h3>{{ l.nome }}</h3>
           {% if l.endereco %}<p class="end">{{ l.endereco }}{% if l.aproximado %} · local aproximado{% endif %}</p>{% endif %}
           {% if l.nota %}<p>{{ l.nota }}</p>{% endif %}

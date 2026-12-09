@@ -94,6 +94,7 @@ export default function (eleventyConfig) {
           nome: l.nome || m.data.title, endereco: l.endereco || "", nota: l.nota || "",
           aproximado: !!l.aproximado, lat, lng,
           titulo: m.data.title, url: m.url, editoria: ed.nome || "",
+          foto: l.foto || "", foto_credito: l.foto_credito || "", foto_fonte: l.foto_fonte || "",
         });
       }
     }

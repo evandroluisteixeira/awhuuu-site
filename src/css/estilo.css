@@ -769,3 +769,4 @@ a.patch:focus-visible{outline-color:var(--sangue)}
 .logo-banda{max-height:70px;max-width:260px;display:block;margin:0 0 8px}
 .logo-banda.fundo-claro{background:var(--osso);padding:8px 12px;border-radius:4px}
 .midia-hub figcaption,.midia-hub figcaption a{font-size:12px;line-height:1.35;opacity:.75}
+.lugar-foto{max-width:320px;margin-bottom:8px}.lugares-materia{margin:32px 0}
