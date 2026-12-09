@@ -37,6 +37,8 @@ REGRAS = {
     "faixa_cd": (20, 150),         # preço aceitável (R$, no cartão)
     "faixa_vinil": (100, 700),
     "itens_por_banda_max": 24,
+    "bandas_por_rodada_fundo": 20,   # bandas que recebem busca disco por disco em cada rodada (rodízio)
+    "discos_por_banda_fundo": 15,
 }
 SUSPEITOS = ("usado", "usada", "seminovo", "semi novo", "cd r", "cdr", "replica", "fanmade", "fan made", "autorado",
              "bootleg", "pirata", "karaoke", "tributo", "tribute", "cover", "nao oficial", "lacrado copia", "copia",
@@ -44,7 +46,8 @@ SUSPEITOS = ("usado", "usada", "seminovo", "semi novo", "cd r", "cdr", "replica"
 
 
 def norm(t):
-    t = unicodedata.normalize("NFKD", str(t or "")).encode("ascii", "ignore").decode().lower()
+    t = re.sub(r"['’`´]", "", str(t or ""))
+    t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
     return " " + re.sub(r"[^a-z0-9]+", " ", t).strip() + " "
 
 
@@ -64,7 +67,7 @@ def baixar(url):
 
 
 def buscar_magalu(termo):
-    u = f"{LOJA}/magazineawhuuu/busca/{urllib.parse.quote_plus(termo)}/"
+    u = f"{LOJA}/magazineawhuuu/busca/{urllib.parse.quote_plus(re.sub(r'[/?#]+', ' ', termo))}/"
     h = baixar(u)
     m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S)
     if not m:
@@ -108,9 +111,15 @@ def avaliar(p, banda, discos, vetos, hoje):
     if not fmt:
         return None, "não é CD nem vinil"
     # disco: o título mais longo da discografia que aparece inteiro no anúncio
+    # (também vale o título até os dois-pontos ou o parêntese: "Que país é este: 1978/1987" = "Que país é este")
+    variantes = []
+    for d in discos:
+        for t in {d["titulo"], re.split(r"[:(\[]", d["titulo"])[0]}:
+            if len(norm(t).strip()) >= 3:
+                variantes.append((t, d))
     achado = None
-    for d in sorted(discos, key=lambda x: -len(norm(x["titulo"]))):
-        dn = norm(d["titulo"])
+    for titulo, d in sorted(variantes, key=lambda x: -len(norm(x[0]))):
+        dn = norm(titulo)
         if len(dn.strip()) < 3:
             continue
         if dn == nome_b or dn == nome_b_sem_the:  # disco homônimo: exige o ano no anúncio
@@ -149,7 +158,7 @@ def avaliar(p, banda, discos, vetos, hoje):
     url = LOJA + (p.get("path") or p.get("url") or "")
     if "/magazineawhuuu/" not in url:
         return None, "link fora da loja"
-    pid = f"{banda['slug']}-{slug(achado['titulo'])}"
+    pid = f"{banda['slug']}-{slug(re.split(r'[:(\[]', achado['titulo'])[0])}"
     if pid in vetos or any(v_ and v_ in url for v_ in vetos):
         return None, "vetado"
     img = (p.get("image") or "").replace("{w}x{h}", "500x500")
@@ -177,12 +186,20 @@ def main():
                       "tirar um produto, ponha o id ou um trecho do link em garimpo_vetos.json.",
              "gerado_em": hoje.isoformat(), "regras": REGRAS, "bandas": dict(antigo.get("bandas", {})), "relatorio": {}}
     motivos_total = {}
+    rodada = int(hoje.strftime("%j")) // 3  # muda a cada rodada (segunda/quinta)
+    n = REGRAS["bandas_por_rodada_fundo"]
+    fundo = set(b["slug"] for i, b in enumerate(bandas) if (i // n) % max(1, -(-len(bandas) // n)) == rodada % max(1, -(-len(bandas) // n)))
+    if len(sys.argv) > 1:
+        fundo = set(b["slug"] for b in bandas)
     for b in bandas:
         escolhidos = {}
         motivos = {}
         vistos = 0
         try:
-            for termo in (f"{b['nome']} cd", f"{b['nome']} vinil"):
+            termos = [f"{b['nome']} cd", f"{b['nome']} vinil"]
+            if b["slug"] in fundo:
+                termos += [f"{b['nome']} {re.split(r'[:(]', d['titulo'])[0].strip()}" for d in b["discografia"][: REGRAS["discos_por_banda_fundo"]]]
+            for termo in termos:
                 for p in buscar_magalu(termo):
                     vistos += 1
                     item, motivo = avaliar(p, b, b["discografia"], vetos, hoje)
@@ -192,7 +209,7 @@ def main():
                     chave = (item["id"], item["oferta"]["rotulo"])
                     if chave not in escolhidos or item["_preco"] < escolhidos[chave]["_preco"]:
                         escolhidos[chave] = item
-                time.sleep(2)
+                time.sleep(1.5)
         except Exception as e:  # noqa: BLE001
             print(f"[{b['slug']}] busca falhou: {e} (mantém a lista anterior)")
             continue
@@ -201,6 +218,10 @@ def main():
         for (pid, _), it in sorted(escolhidos.items(), key=lambda kv: (kv[1]["ano"], kv[0][1])):
             pr = prods.setdefault(pid, {k: it[k] for k in ("id", "banda", "disco", "ano", "nome", "imagem")} | {"ofertas": []})
             pr["ofertas"].append(it["oferta"])
+        if b["slug"] not in fundo:  # rodada rasa: guarda o que a rodada funda achou antes, se ainda não reapareceu
+            for velho in antigo.get("bandas", {}).get(b["slug"], []):
+                if velho["id"] not in prods and (hoje - dt.date.fromisoformat(velho["ofertas"][0]["precos_em"][:10])).days <= 8:
+                    prods[velho["id"]] = velho
         lista = list(prods.values())[: REGRAS["itens_por_banda_max"]]
         saida["bandas"][b["slug"]] = lista
         saida["relatorio"][b["slug"]] = {"anuncios_vistos": vistos, "produtos": len(lista),
