@@ -767,3 +767,5 @@ a.patch:focus-visible{outline-color:var(--sangue)}
 .cartoes-hub p{margin:.3em 0 0;font-size:.92em}
 .midia-hub{margin:0}.midia-hub img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.midia-hub figcaption{margin-top:4px}
 .logo-banda{max-height:70px;max-width:260px;display:block;margin:0 0 8px}
+.logo-banda.fundo-claro{background:var(--osso);padding:8px 12px;border-radius:4px}
+.midia-hub figcaption,.midia-hub figcaption a{font-size:12px;line-height:1.35;opacity:.75}

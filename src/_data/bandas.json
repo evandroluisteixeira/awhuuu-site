@@ -2927,9 +2927,9 @@
       "youtube_canal": "UCYgJ2M1mq8Ae0QOm_VQU4VQ",
       "spotify": "https://open.spotify.com/artist/22WZ7M8sxp5THdruNY3gXt",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
-      "foto_fonte": "",
+      "foto": "/img/bandas/the-doors/the-doors.webp",
+      "foto_credito": "The Doors, foto promocional da Elektra Records, nov/1966. Foto: Joel Brodsky / Elektra Records, domínio público, via Wikimedia Commons",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Doors_electra_publicity_photo.JPG",
       "nomes_na_agenda": [
         "The Doors"
       ],
@@ -3007,7 +3007,11 @@
           "nome": "Residências no Whisky a Go Go e no Ondine",
           "anos": "1966–1967",
           "nota": "Os clubes de Los Angeles e Nova York onde a banda se formou no palco, antes do primeiro disco.",
-          "fonte": "https://en.wikipedia.org/wiki/The_Doors"
+          "fonte": "https://en.wikipedia.org/wiki/The_Doors",
+          "imagem": "/img/bandas/the-doors/whisky-a-go-go.webp",
+          "imagem_alt": "Fachada do Whisky a Go Go na Sunset Strip",
+          "imagem_credito": "O Whisky a Go Go hoje (2015). Foto: Ken Lund, CC BY-SA 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Whisky_A_Go_Go_Sunset_Strip.jpg"
         },
         {
           "nome": "Hollywood Bowl",
@@ -3036,28 +3040,44 @@
           "instrumento": "teclados e baixo",
           "equipamento": "Vox Continental (até ~set/1967), depois Gibson G-101; Fender Rhodes Piano Bass sobre o órgão",
           "regulagem": "Linhas de baixo com a mão esquerda no Piano Bass em todos os shows; o G-101 tinha pedal de pitch bend de meio tom, usado em Not to Touch the Earth",
-          "fonte": "https://equipboard.com/pros/ray-manzarek?gear=keyboards-and-synthesizers"
+          "fonte": "https://equipboard.com/pros/ray-manzarek?gear=keyboards-and-synthesizers",
+          "imagem": "/img/bandas/the-doors/rhodes-piano-bass.webp",
+          "imagem_alt": "Fender Rhodes Piano Bass",
+          "imagem_credito": "Fender Rhodes Piano Bass de 1965, o modelo que Manzarek tocava com a mão esquerda (exemplar do Museum of Making Music). Foto: doryfour, CC BY-SA 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Fender_Rhodes_Piano_Bass_(1965),_Ecco_Fonic_tape_echo,_Museum_of_Making_Music.jpg"
         },
         {
           "integrante": "Robby Krieger",
           "instrumento": "guitarra",
           "equipamento": "Gibson SG Special 1964 vermelha com P-90 (roubada, nunca achada); depois SG Standard 1968; Les Paul Custom 1954 para slide; Fender Twin Reverb no estúdio",
           "regulagem": "Tocava sem palheta, com os dedos, pela formação de violão flamenco",
-          "fonte": "https://equipboard.com/pros/robby-krieger"
+          "fonte": "https://equipboard.com/pros/robby-krieger",
+          "imagem": "/img/bandas/the-doors/gibson-sg.webp",
+          "imagem_alt": "Guitarra Gibson SG vermelha do começo dos anos 60",
+          "imagem_credito": "Gibson SG do começo dos anos 60, da família da guitarra de Krieger (ilustrativa, não é a dele). Foto: Sellenman, derivada por Clusternote, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:1962_Gibson_Les_Paul_(SG)_Standard_with_Sideway_Vibrola.jpg"
         },
         {
           "integrante": "John Densmore",
           "instrumento": "bateria",
           "equipamento": "Gretsch White Marine Pearl até o fim de 1967; depois Ludwig Downbeat Mod Orange, caixa Ludwig Supraphonic, pratos Zildjian",
           "regulagem": "Kit pequeno, de quatro peças, a carreira toda",
-          "fonte": "https://www.musicradar.com/news/drums/john-densmore-talks-drumming-classic-tracks-and-his-book-the-doors-unhinged-601088"
+          "fonte": "https://www.musicradar.com/news/drums/john-densmore-talks-drumming-classic-tracks-and-his-book-the-doors-unhinged-601088",
+          "imagem": "/img/bandas/the-doors/ludwig.webp",
+          "imagem_alt": "Bateria Ludwig vintage",
+          "imagem_credito": "Bateria Ludwig dos anos 60, a marca que Densmore adotou em 1967 (ilustrativa, não é a dele). Foto: marktristan, CC BY-SA 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Ludwig_Super_Classic_vintage_drum_kit.jpg"
         },
         {
           "integrante": "Jim Morrison",
           "instrumento": "voz",
           "equipamento": "Microfone Electro-Voice 676 a partir de 1968; antes, Shure",
           "regulagem": "Informação do chefe de equipamento da banda, Vince Treanor, não de fonte oficial",
-          "fonte": "https://equipboard.com/items/electro-voice-676"
+          "fonte": "https://equipboard.com/items/electro-voice-676",
+          "imagem": "/img/bandas/the-doors/shure-55s.webp",
+          "imagem_alt": "Microfone Shure Unidyne",
+          "imagem_credito": "Shure da linha Unidyne, o tipo de microfone dos primeiros shows (ilustrativo). Foto: Holger.Ellgaard, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Shure_mikrofon_55S.jpg"
         }
       ],
       "curiosidades": [
@@ -3113,7 +3133,11 @@
         }
       ],
       "comunidades": [],
-      "tributos_ligados": []
+      "tributos_ligados": [],
+      "logo": "/img/bandas/the-doors/logo.png",
+      "logo_fonte": "https://commons.wikimedia.org/wiki/File:The_Doors_Logo.png",
+      "logo_licenca": "domínio público (PD-textlogo); marca registrada de seus detentores",
+      "logo_fundo": "claro"
     },
     {
       "nome": "Elvis Presley",
