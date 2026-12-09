@@ -34,6 +34,7 @@
             <span class="po-loja">{{ o.loja }}{% if o.rotulo and o.rotulo != "Achado do lobo" %} · {{ o.rotulo }}{% endif %}</span>
             <span class="po-preco">{{ o.preco_txt }}{% if o.menor %} <em>menor preço</em>{% endif %}</span>
             <span class="po-data">{% if o.amazon %}preço atualizado na loja{% elif o.precos_em %}conferido em {{ o.precos_em }}{% else %}confira na loja{% endif %}</span>
+            {% if o.aviso %}<span class="po-aviso">{{ o.aviso }}</span>{% endif %}
             <a class="loja-botao" href="{{ o.url }}" target="_blank" rel="sponsored noopener" data-umami-event="oferta" data-umami-event-produto="{{ p.id }}" data-umami-event-loja="{{ o.loja }}">Ver {{ "no" if o.loja == "Mercado Livre" else "na" }} {{ o.loja }}</a>
           </li>
           {% endfor %}

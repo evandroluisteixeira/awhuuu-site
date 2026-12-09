@@ -10081,6 +10081,100 @@
       "logo_fonte": "",
       "logo_licenca": "",
       "logo_fundo": ""
+    },
+    {
+      "nome": "Type O Negative",
+      "slug": "type-o-negative",
+      "tipo": "banda",
+      "cena": "clássica",
+      "pais": "Estados Unidos",
+      "cidade": "Brooklyn, Nova York",
+      "inicio": "1989",
+      "fim": "2010-04-14",
+      "estilos": [
+        "gothic metal",
+        "doom metal"
+      ],
+      "texto": "",
+      "site": "",
+      "instagram": "",
+      "youtube": "",
+      "youtube_canal": "",
+      "spotify": "",
+      "bandcamp": "",
+      "foto": "",
+      "foto_credito": "",
+      "nomes_na_agenda": [],
+      "musicbrainz": "a63df8c3-28e4-41db-bac2-c6c6e8ff8f28",
+      "wikidata": "",
+      "ativa": true,
+      "foto_url": "",
+      "integrantes": [
+        {
+          "nome": "Peter Steele",
+          "funcao": "baixo, voz",
+          "desde": "1989",
+          "ate": "2010"
+        },
+        {
+          "nome": "Kenny Hickey",
+          "funcao": "guitarra, voz",
+          "desde": "1989",
+          "ate": "2010"
+        },
+        {
+          "nome": "Josh Silver",
+          "funcao": "teclados",
+          "desde": "1989",
+          "ate": "2010"
+        },
+        {
+          "nome": "Sal Abruscato",
+          "funcao": "bateria",
+          "desde": "1989",
+          "ate": "1993"
+        },
+        {
+          "nome": "Johnny Kelly",
+          "funcao": "bateria",
+          "desde": "1994",
+          "ate": "2010"
+        }
+      ],
+      "discografia": [
+        {
+          "titulo": "Slow, Deep and Hard",
+          "ano": "1991"
+        },
+        {
+          "titulo": "The Origin of the Feces",
+          "ano": "1992"
+        },
+        {
+          "titulo": "Bloody Kisses",
+          "ano": "1993"
+        },
+        {
+          "titulo": "October Rust",
+          "ano": "1996"
+        },
+        {
+          "titulo": "World Coming Down",
+          "ano": "1999"
+        },
+        {
+          "titulo": "Life Is Killing Me",
+          "ano": "2003"
+        },
+        {
+          "titulo": "Dead Again",
+          "ano": "2007"
+        }
+      ],
+      "logo": "",
+      "logo_fonte": "",
+      "logo_licenca": "",
+      "logo_fundo": ""
     }
   ]
 }

@@ -18,6 +18,26 @@ URL = "https://open-api.affiliate.shopee.com.br/graphql"
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 BUSCAS = os.path.join(RAIZ, "src", "_data", "shopeeBuscas.json")
 SAIDA = os.path.join(RAIZ, "src", "_data", "shopee.json")
+VETOS = os.path.join(RAIZ, "src", "_data", "garimpo_vetos.json")
+
+
+def _norm(t):
+    import unicodedata
+    t = re.sub(r"['’`´]", "", str(t or ""))
+    t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", " ", t).strip()
+
+
+# Vendedores vetados (mesmo arquivo do garimpo do Magalu; ex.: Total Cd's, CD Músicas, 9/12).
+try:
+    _VETOS = [v for v in json.load(open(VETOS, encoding="utf-8")).get("vetos", []) if v]
+except Exception:
+    _VETOS = []
+
+
+def vetado(n):
+    loja, link = _norm(n.get("shopName")), str(n.get("productLink") or n.get("offerLink") or "")
+    return any(_norm(v) == loja or (v in link) for v in _VETOS)
 
 APP_ID = os.environ.get("SHOPEE_APP_ID", "").strip()
 SECRET = os.environ.get("SHOPEE_SECRET", "").strip()
@@ -87,6 +107,9 @@ def main():
                 if not nome or excluir.search(nome) or n.get("itemId") in vistos:
                     continue
                 if num(n.get("ratingStar")) < nmin or num(n.get("sales")) < vmin:
+                    continue
+                if vetado(n):
+                    print(f"[veto] {n.get('shopName')}: {nome[:60]}")
                     continue
                 cand.append(n)
         # comissão mais alta primeiro; empate decide pelas vendas

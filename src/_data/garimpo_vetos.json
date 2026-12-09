@@ -1,4 +1,8 @@
 {
  "_leia": "Produtos que o garimpo automático deve ignorar. Pode ser o id do produto (ex.: iron-maiden-killers) ou um trecho do link do anúncio. Quem decide: Evandro (ou Muse/operação a pedido dele). Vale na próxima rodada.",
- "vetos": []
+ "vetos": [
+  "Armazém do Livro",
+  "Total Cd's",
+  "CD Músicas"
+ ]
 }

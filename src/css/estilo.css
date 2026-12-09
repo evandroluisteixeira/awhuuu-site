@@ -754,3 +754,4 @@ a.patch:focus-visible{outline-color:var(--sangue)}
 .irmaos img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;background:#111}
 .irmaos span{font-weight:700;line-height:1.2}
 .irmaos small{opacity:.7;font-family:var(--mono);font-size:.75rem;color:var(--cinza)}
+.po-aviso{display:block;grid-column:1/-1;font-size:.8rem;color:var(--sepia);line-height:1.35}

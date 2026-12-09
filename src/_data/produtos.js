@@ -101,12 +101,19 @@ export default function () {
   // garimpo automático (scripts/garimpo.py): disco que já existe ganha a oferta nova; disco novo vira produto
   let garimpo = { bandas: {} };
   try { garimpo = ler("./garimpo.json"); } catch (e) { /* sem garimpo ainda */ }
+  // Vendedor internacional (Nocnoc, Montevidéu): fica, mas o comprador é avisado do prazo e de quem entrega
+  // (decisão do Evandro, 9/12/2026; evidências em muse/entregas/2026-12-09-vendedores-garimpo.md).
+  const INTERNACIONAL = /nocnoc/i;
+  const comAviso = (o) => INTERNACIONAL.test(String(o.vendedor || ""))
+    ? { ...o, rotulo: /importado/i.test(o.rotulo || "") ? o.rotulo : `${o.rotulo || ""} importado`.trim(),
+        aviso: "Compra internacional: entrega da Nocnoc, vinda do Uruguai, com prazo maior; impostos podem ser cobrados à parte." }
+    : { ...o };
   for (const [slug, itens] of Object.entries(garimpo.bandas || {})) {
     for (const g of itens) {
       const alvo = porId[g.id];
       if (alvo) {
         for (const o of g.ofertas) {
-          if (!alvo.ofertas.some((x) => x.url === o.url || (x.loja === "Magalu" && x.rotulo === o.rotulo))) alvo.ofertas.push({ ...o });
+          if (!alvo.ofertas.some((x) => x.url === o.url || (x.loja === "Magalu" && x.rotulo === o.rotulo))) alvo.ofertas.push(comAviso(o));
         }
         if (!alvo.imagem && g.imagem) alvo.imagem = g.imagem;
         continue;
@@ -120,7 +127,7 @@ export default function () {
         bandaNome: nomeBanda[slug] || slug,
         secao: "Garimpo do lobo",
         garimpo: true,
-        ofertas: g.ofertas.map((o) => ({ ...o })),
+        ofertas: g.ofertas.map(comAviso),
         achados: []
       };
       lista.push(p);
