@@ -1007,6 +1007,22 @@
      "vendedor": "Bag_Discos"
     }
    ]
+  },
+  {
+   "id": "iron-maiden-the-number-of-the-beast",
+   "nome": "The Number of the Beast (1982)",
+   "banda": "iron-maiden",
+   "imagem": "/img/produtos/iron-maiden-the-number-of-the-beast.jpg",
+   "ofertas": [
+    {
+     "rotulo": "Vinil (lacrado)",
+     "url": "https://s.shopee.com.br/2BH7Rhblsz"
+    },
+    {
+     "rotulo": "CD (lacrado)",
+     "url": "https://s.shopee.com.br/2LaXe0b8Y2"
+    }
+   ]
   }
  ]
 }

@@ -41,7 +41,7 @@ fontes:
     url: "https://en.wikipedia.org/wiki/Bruce_Dickinson"
 pergunta: "Qual faixa desse disco você colocaria pra tocar primeiro?"
 achados:
-  - nome: "CD: The Number of the Beast"
+  - nome: "The Number of the Beast em CD e vinil"
     url: "p:iron-maiden-the-number-of-the-beast"
 ---
 Em 1982, gente nos Estados Unidos fez fogueira com disco do Iron Maiden. Grupos religiosos organizavam queimas públicas dos discos da banda. O motivo era um disco com o diabo na capa e o número 666 no título. Quem se deu ao trabalho de ouvir a faixa inteira descobriu outra coisa: uma canção sobre um pesadelo, cantada por alguém que está com medo. Steve Harris, o baixista que escreveu a música, resumiu anos depois: eles pegaram a coisa pelo lado errado.
