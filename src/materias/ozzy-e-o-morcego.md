@@ -48,6 +48,9 @@ lugares:
     nota: "Onde Ozzy mordeu o morcego, em 20 de janeiro de 1982. Hoje é um centro de convenções."
     lat: 41.5925
     lng: -93.62278
+    foto: /img/materias/ozzy-e-o-morcego/veterans-memorial-auditorium.webp
+    foto_credito: "O Veterans Memorial Auditorium em 2005. Foto: Iowahwyman, CC BY-SA 3.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:VetsAuditorium.jpg"
   - nome: Broadlawns Medical Center
     endereco: 1801 Hickman Road, Des Moines, Iowa (EUA)
     nota: "O hospital para onde Ozzy foi depois do show: vacina antirrábica, vacina antitetânica e um prontuário que virou manchete."

@@ -35,6 +35,9 @@ lugares:
     nota: "Onde Ramones, Television, Blondie, Talking Heads e Patti Smith fizeram nome. Fechou em 2006."
     lat: 40.72528
     lng: -73.99194
+    foto: /img/materias/cbgb/cbgb.webp
+    foto_credito: "A fachada do CBGB no 315 Bowery, em 2005, um ano antes de fechar. Foto: Adam Di Carlo, CC BY-SA 3.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:CBGB_club_facade.jpg"
 achados:
   - nome: "Livro: Mate-me por favor, a história sem censura do punk (L&PM)"
     url: "p:livro-mate-me-por-favor"

@@ -102,23 +102,35 @@ lugares:
     lat: 34.0522
     lng: -118.2437
     aproximado: true
+    foto: /img/materias/hound-dog/los-angeles.webp
+    foto_credito: "O centro de Los Angeles hoje. Foto: formulanone, CC BY-SA 2.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Downtown_Los_Angeles_Aerial_4163_(49531653592).jpg"
   - nome: Sun Studio
     endereco: 706 Union Avenue, Memphis, Tennessee (EUA)
     nota: "A gravadora de Sam Phillips, que lançou Bear Cat em 1953 e perdeu o processo por causa dela."
     lat: 35.1392
     lng: -90.0379
+    foto: /img/materias/hound-dog/sun-studio.webp
+    foto_credito: "O Sun Studio, na Union Avenue, em Memphis. Foto: dbking, CC BY 2.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Sun_Studio,_Memphis,_TN_(3636820842).jpg"
   - nome: Las Vegas
     endereco: Nevada (EUA)
     nota: "Onde Elvis viu Freddie Bell and the Bellboys tocarem a versão do cachorro, em abril de 1956. As fontes divergem sobre o hotel. O pino marca a cidade."
     lat: 36.1147
     lng: -115.1728
     aproximado: true
+    foto: /img/materias/hound-dog/sands-hotel-las-vegas.webp
+    foto_credito: "O letreiro do Sands em 1959. Foto: Desert Supply Company, domínio público, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:The_Sands_Hotel_and_Casino_in_1959.jpg"
   - nome: Nova York
     endereco: Nova York (EUA)
     nota: "Onde Elvis cantou para um basset hound na TV, em 1º de julho de 1956, e gravou Hound Dog no estúdio da RCA no dia seguinte. O pino marca a cidade."
     lat: 40.7128
     lng: -74.0060
     aproximado: true
+    foto: /img/materias/hound-dog/nova-york.webp
+    foto_credito: "Nova York vista do Central Park. Foto: dronepicr, CC BY 2.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Central_Park_New_York_skyline_(22224967665).jpg"
 achados:
   - nome: "CD: The Very Best of Big Mama Thornton, com o Hound Dog original"
     url: "p:big-mama-thornton-the-very-best-of"

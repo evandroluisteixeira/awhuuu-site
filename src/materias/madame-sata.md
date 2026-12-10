@@ -69,17 +69,26 @@ lugares:
     lat: -23.5600
     lng: -46.6433
     aproximado: true
+    foto: /img/materias/madame-sata/madame-entrada.webp
+    foto_credito: "O casarão da Rua Conselheiro Ramalho com o neon do Madame. Foto: Alex da Silva Rosa e Thifany Fernandes, CC BY-SA 4.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Entrada_Madame.jpg"
   - nome: Theatro Municipal de São Paulo
     endereco: Praça Ramos de Azevedo, Centro, São Paulo
     nota: "Na frente do teatro, os fundadores fizeram uma enquete para saber se o nome Madame Satã ia pegar."
     lat: -23.5453
     lng: -46.6387
+    foto: /img/materias/madame-sata/theatro-municipal-sp.webp
+    foto_credito: "O Theatro Municipal de São Paulo à noite. Foto: Wilfredo Rodríguez, CC0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Facade_of_the_Theatro_Municipal_de_S%C3%A3o_Paulo_at_night.jpg"
   - nome: Lapa
     endereco: Lapa, Rio de Janeiro (RJ)
     nota: "O bairro onde João Francisco dos Santos, o Madame Satã original, viveu desde os 13 anos e virou lenda da noite carioca. O pino marca o bairro."
     lat: -22.9133
     lng: -43.1802
     aproximado: true
+    foto: /img/materias/madame-sata/lapa-arcos.webp
+    foto_credito: "Os Arcos da Lapa com o bondinho de Santa Teresa. Foto: Wilfredo Rodríguez, CC0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Trams_on_Arcos_da_Lapa,_Rio_de_Janeiro,_Brazil.jpg"
 achados:
   - nome: "DVD: Madame Satã, de Karim Aïnouz, com Lázaro Ramos (2002)"
     url: "p:dvd-madame-sata-2002"

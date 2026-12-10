@@ -86,24 +86,36 @@ lugares:
     lat: 35.0076
     lng: -91.2510
     aproximado: true
+    foto: /img/materias/sister-rosetta-tharpe/cotton-plant.webp
+    foto_credito: "A placa na entrada de Cotton Plant, no Arkansas. Foto: Luke, CC BY-SA 2.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Cotton_Plant_AK_Pop._960.jpg"
   - nome: Griffith Stadium (demolido)
     endereco: Georgia Avenue, Washington (EUA)
     nota: "O estádio de beisebol onde ela se casou diante de mais de 20 mil pagantes, em 3 de julho de 1951. Hoje o terreno é do Hospital da Universidade Howard; o pino é aproximado."
     lat: 38.9172
     lng: -77.0204
     aproximado: true
+    foto: /img/materias/sister-rosetta-tharpe/griffith-stadium.webp
+    foto_credito: "O Griffith Stadium em 1925; foi demolido em 1965. Foto: Library of Congress, domínio público, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Griffith_Stadium_during_1925_World_Series.jpg"
   - nome: Estação Wilbraham Road (hoje parada de bonde de Chorlton)
     endereco: Chorlton, Manchester (Inglaterra)
     nota: "Onde ela tocou Didn't It Rain na chuva, em 7 de maio de 1964, para a TV Granada."
     lat: 53.4433
     lng: -2.2736
     aproximado: true
+    foto: /img/materias/sister-rosetta-tharpe/estacao-chorlton.webp
+    foto_credito: "A parada de bonde de Chorlton, no lugar da estação de Wilbraham Road. Foto: Dr Neil Clifton, CC BY-SA 2.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Chorlton,_Metrolink_station_-_geograph.org.uk_-_5484577.jpg"
   - nome: Casa de Sister Rosetta Tharpe
     endereco: 1102 Master Street, Filadélfia (EUA)
     nota: "Onde ela viveu até morrer, em 1973. Desde 2011 tem uma placa histórica do estado da Pensilvânia. O pino é aproximado."
     lat: 39.9718
     lng: -75.1557
     aproximado: true
+    foto: /img/materias/sister-rosetta-tharpe/placa-casa-sister-rosetta-tharpe.webp
+    foto_credito: "A placa histórica na frente da casa, na Master Street, em Filadélfia. Foto: Genevieveishungry, CC0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Sister_Rosetta_Tharpe.jpg"
 achados:
   - nome: "CD triplo: Absolutely Essential, gravações de Sister Rosetta Tharpe"
     url: "p:sister-rosetta-tharpe-absolutely-essential"

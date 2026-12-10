@@ -74,23 +74,35 @@ lugares:
     lat: 40.7638
     lng: -73.9918
     aproximado: true
+    foto: /img/materias/nirvana-unplugged/sony-music-studios.webp
+    foto_credito: "A entrada do Sony Music Studios, na West 54th Street, antes de o estúdio fechar. Foto: ToddHellsKitchen, CC BY-SA 2.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Sony_Music_Studio_(537506745).jpg"
   - nome: SST Rehearsal Facility
     endereco: Weehawken, Nova Jersey (EUA)
     nota: "Os dois dias de ensaio, tensos, antes da gravação. O pino marca a cidade."
     lat: 40.7695
     lng: -74.0204
     aproximado: true
+    foto: /img/materias/nirvana-unplugged/weehawken.webp
+    foto_credito: "Weehawken hoje: não há foto livre do espaço de ensaio. Foto: Kidfly182, CC BY 4.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Weehawken_New_Jersey_August_2024.jpg"
   - nome: Estádio do Morumbi
     endereco: São Paulo (SP)
     nota: "Onde o Nirvana tocou no Hollywood Rock em 16 de janeiro de 1993 e estreou ao vivo \"Heart-Shaped Box\"."
     lat: -23.6000
     lng: -46.7200
+    foto: /img/materias/nirvana-unplugged/estadio-morumbi.webp
+    foto_credito: "O Morumbi em 2018. Foto: Horcoff, CC BY 4.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Morumbi,_2018.jpg"
   - nome: Estúdio BMG Ariola
     endereco: Rio de Janeiro (RJ)
     nota: "Onde a banda gravou, de 19 a 21 de janeiro de 1993, demos do que viraria In Utero. O pino marca a cidade."
     lat: -22.9068
     lng: -43.1729
     aproximado: true
+    foto: /img/materias/nirvana-unplugged/barra-da-tijuca.webp
+    foto_credito: "A Barra da Tijuca hoje: não há foto livre do estúdio. Foto: Diego Baravelli, CC BY-SA 4.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Barra_by_Diego_Baravelli.jpg"
 achados:
   - nome: "CD: MTV Unplugged in New York"
     url: "p:nirvana-mtv-unplugged-in-new-york"

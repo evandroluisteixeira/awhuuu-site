@@ -93,11 +93,17 @@ lugares:
     nota: "Onde o Led Zeppelin fez seu último show completo, em 10 de dezembro de 2007, com Jason Bonham na bateria."
     lat: 51.5030
     lng: 0.0032
+    foto: /img/materias/led-zeppelin-o2/o2-arena.webp
+    foto_credito: "A O2 Arena, em Greenwich, vista do Tâmisa. Foto: Heuschrecke, CC BY-SA 3.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:O2_Arena.jpg"
   - nome: Beacon Theatre
     endereco: 2124 Broadway, Nova York (EUA)
     nota: "Onde Ahmet Ertegun caiu no camarim, em outubro de 2006, num show dos Rolling Stones. Morreu semanas depois, e o show da O2 nasceu da homenagem a ele."
     lat: 40.7805
     lng: -73.9812
+    foto: /img/materias/led-zeppelin-o2/beacon-theatre.webp
+    foto_credito: "O auditório do Beacon Theatre, na Broadway. Foto: Epicgenius, CC BY-SA 4.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Beacon_Theatre_Mar_2026_37.jpg"
 achados:
   - nome: "CD + DVD: Celebration Day, o show da O2 completo"
     url: "p:led-zeppelin-celebration-day"

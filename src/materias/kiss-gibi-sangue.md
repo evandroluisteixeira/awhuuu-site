@@ -78,23 +78,35 @@ lugares:
     nota: "Onde, segundo o documento autenticado, uma enfermeira tirou o sangue dos quatro em 21 de fevereiro de 1977."
     lat: 40.7229
     lng: -73.5904
+    foto: /img/materias/kiss-gibi-sangue/nassau-coliseum.webp
+    foto_credito: "O Nassau Coliseum hoje, depois da reforma de 2015–2017. Foto: Antony-22, CC BY-SA 4.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Nassau_Coliseum_2021.jpg"
   - nome: Gráfica da Borden Ink
     endereco: Depew, perto de Buffalo, Nova York (EUA)
     nota: "Onde o sangue foi despejado na tinta vermelha do gibi, em maio de 1977, diante de Stan Lee e de um tabelião. O pino marca a cidade."
     lat: 42.9040
     lng: -78.6920
     aproximado: true
+    foto: /img/materias/kiss-gibi-sangue/depew-main-street.webp
+    foto_credito: "Depew hoje: não há foto livre da antiga gráfica. Foto: Andre Carrotflower, CC BY-SA 4.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Main_Street,_Depew,_New_York_-_20210510.jpg"
   - nome: Estádio do Maracanã
     endereco: Rio de Janeiro (RJ)
     nota: "Primeiro show do Kiss no Brasil, em 18 de junho de 1983, o maior público da carreira da banda até então."
     lat: -22.9121
     lng: -43.2302
+    foto: /img/materias/kiss-gibi-sangue/maracana.webp
+    foto_credito: "O Maracanã em 2022. Foto: Arne Müseler, CC BY-SA 3.0 DE, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Maracana_2022.jpg"
   - nome: Hard Rock Live Florianópolis
     endereco: São José (SC), na Grande Florianópolis
     nota: "Onde o Kiss fez o último show no Brasil da turnê de despedida, em 25 de abril de 2023. O pino marca a cidade."
     lat: -27.6136
     lng: -48.6366
     aproximado: true
+    foto: /img/materias/kiss-gibi-sangue/hard-rock-live-arena-petry-2020.webp
+    foto_credito: "A casa em 2020, ainda como Arena Petry. Foto: Rachmaninoff, CC BY-SA 4.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Arena_Petry_fevereiro_2020.jpg"
 achados:
   - nome: "CD: Love Gun, o disco que o Kiss lançou no mesmo mês do gibi (1977)"
     url: "p:kiss-love-gun"
