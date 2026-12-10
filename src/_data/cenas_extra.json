@@ -13,6 +13,37 @@
       "foto_fonte": "https://commons.wikimedia.org/wiki/File:Teatro_do_CIC_Ademir_Rosa_-_1.jpg"
     }
   },
-  "lojas": {},
+  "lojas": {
+    "roots-records": {
+      "foto": "/img/cena/lojas/roots-records.webp",
+      "foto_credito": "Divulgação / Roots Records",
+      "foto_fonte": "https://www.instagram.com/p/DZqYELKPj6z/",
+      "foto_alt": "Prateleiras do acervo de LPs da Roots Records"
+    },
+    "tumba-do-farao-discos": {
+      "foto": "/img/cena/lojas/tumba-do-farao-discos.webp",
+      "foto_credito": "Divulgação / Tumba do Faraó Discos",
+      "foto_fonte": "https://www.instagram.com/p/DTwXYfrEZaI/",
+      "foto_alt": "Caixas de vinil na Tumba do Faraó Discos"
+    },
+    "sebo-desterrados": {
+      "foto": "/img/cena/lojas/sebo-desterrados.webp",
+      "foto_credito": "Divulgação / Sebo Desterrados",
+      "foto_fonte": "https://www.instagram.com/p/DHzwxdkMm9A/",
+      "foto_alt": "Fachada do Sebo Desterrados, na Rua Tiradentes"
+    },
+    "sebo-elemental": {
+      "foto": "/img/cena/lojas/sebo-elemental.webp",
+      "foto_credito": "Divulgação / Sebo Elemental",
+      "foto_fonte": "https://www.instagram.com/p/DKxQ2f8sUj2/",
+      "foto_alt": "LPs do acervo do Sebo Elemental"
+    },
+    "mosca-branca-records": {
+      "foto": "/img/cena/lojas/mosca-branca-records.webp",
+      "foto_credito": "Divulgação / Mosca Branca Records",
+      "foto_fonte": "https://www.instagram.com/p/DggWP0MhHie/",
+      "foto_alt": "Quatro LPs do catálogo da Mosca Branca Records"
+    }
+  },
   "tatuagem": {}
 }

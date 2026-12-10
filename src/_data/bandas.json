@@ -2430,13 +2430,14 @@
       "fim": "1986",
       "estilos": [
         "punk rock",
-        "dance-punk",
         "new wave",
-        "post-punk"
+        "post-punk",
+        "reggae",
+        "rock experimental"
       ],
-      "texto": "",
+      "texto": "Formado em Londres em 1976, no calor da primeira onda do punk britânico, o The Clash foi a banda que se recusou a ficar pequena dentro do gênero que ajudou a inventar. Joe Strummer (voz e guitarra rítmica), Mick Jones (guitarra solo e voz), Paul Simonon (baixo) e, a partir de 1977, o baterista Topper Headon assinaram com a CBS, lançaram uma estreia crua e urgente em 1977 e, disco a disco, foram abrindo o som: o reggae e o dub entraram já no primeiro álbum, e London Calling (1979), duplo, misturou punk, ska, rockabilly, soul e reggae numa obra que a Rolling Stone elegeria o melhor álbum dos anos 80. Vieram o triplo Sandinista! (1980), a temporada de 17 shows no Bonds Casino de Nova York, o sucesso americano de Combat Rock (1982) — \"Rock the Casbah\", \"Should I Stay or Should I Go\" — e os estádios, abrindo para o The Who. O preço veio em seguida: Headon foi demitido em 1982, Mick Jones em 1983, e a formação final, só com Strummer e Simonon da original, lançou Cut the Crap (1985) antes de a banda se desfazer, em 1986. Apelidados de \"The Only Band That Matters\" — a única banda que importa —, os Clash foram induzidos ao Rock and Roll Hall of Fame em 2003, semanas depois da morte de Strummer. Nunca tocaram no Brasil.",
       "site": "https://www.theclash.com/",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/the_clash/",
       "youtube": "https://www.youtube.com/channel/UCd3r4AlUO5QQrvF3iDHsjPw",
       "youtube_canal": "UCd3r4AlUO5QQrvF3iDHsjPw",
       "spotify": "https://open.spotify.com/artist/3RGLhK1IP9jnYFH4BRFJBS",
@@ -2451,56 +2452,62 @@
       "integrantes": [
         {
           "nome": "Joe Strummer",
-          "funcao": "",
+          "funcao": "voz e guitarra base",
           "desde": "1976",
           "ate": "1986"
         },
         {
           "nome": "Mick Jones",
-          "funcao": "",
+          "funcao": "guitarra solo e voz",
           "desde": "1976",
           "ate": "1983"
         },
         {
           "nome": "Paul Simonon",
-          "funcao": "",
+          "funcao": "baixo",
           "desde": "1976",
           "ate": "1986"
         },
         {
-          "nome": "Terry Chimes",
-          "funcao": "",
-          "desde": "1976",
-          "ate": "1983"
-        },
-        {
           "nome": "Topper Headon",
-          "funcao": "",
+          "funcao": "bateria",
           "desde": "1977",
           "ate": "1982"
         },
         {
+          "nome": "Keith Levene",
+          "funcao": "guitarra",
+          "desde": "1976",
+          "ate": "1976"
+        },
+        {
+          "nome": "Terry Chimes",
+          "funcao": "bateria (três passagens: 1976, 1977 e 1982–83)",
+          "desde": "1976",
+          "ate": "1983"
+        },
+        {
+          "nome": "Rob Harper",
+          "funcao": "bateria (Anarchy Tour)",
+          "desde": "1976",
+          "ate": "1977"
+        },
+        {
           "nome": "Nick Sheppard",
+          "funcao": "guitarra e voz",
+          "desde": "1983",
+          "ate": "1986"
+        },
+        {
+          "nome": "Vince White",
           "funcao": "guitarra",
           "desde": "1983",
           "ate": "1986"
         },
         {
           "nome": "Pete Howard",
-          "funcao": "",
+          "funcao": "bateria",
           "desde": "1983",
-          "ate": "1985"
-        },
-        {
-          "nome": "Keith Levene",
-          "funcao": "",
-          "desde": "",
-          "ate": "1986"
-        },
-        {
-          "nome": "Vince White",
-          "funcao": "",
-          "desde": "",
           "ate": "1986"
         }
       ],
@@ -2510,16 +2517,12 @@
           "ano": "1977"
         },
         {
-          "titulo": "Give ’Em Enough Rope",
+          "titulo": "Give 'Em Enough Rope",
           "ano": "1978"
         },
         {
           "titulo": "London Calling",
           "ano": "1979"
-        },
-        {
-          "titulo": "Sandinista Now!",
-          "ano": "1980"
         },
         {
           "titulo": "Sandinista!",
@@ -2532,10 +2535,6 @@
         {
           "titulo": "Cut the Crap",
           "ano": "1985"
-        },
-        {
-          "titulo": "Rat Patrol From Fort Bragg",
-          "ano": "2003"
         }
       ],
       "logo": "",
@@ -2544,7 +2543,141 @@
       "logo_fundo": "",
       "pais_iso": "GB",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "setlistfm": "https://www.setlist.fm/setlists/the-clash-bd6a53e.html",
+      "turnes_marcantes": [
+        {
+          "nome": "A estreia, Black Swan, Sheffield",
+          "anos": "4/7/1976",
+          "nota": "Abrindo para os Sex Pistols, com menos de um mês de ensaio.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Clash"
+        },
+        {
+          "nome": "Rock Against Racism, Victoria Park, Londres",
+          "anos": "30/4/1978",
+          "nota": "O show contra o racismo e a extrema direita, para dezenas de milhares de pessoas, com X-Ray Spex e Steel Pulse.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Clash"
+        },
+        {
+          "nome": "Pearl Harbor '79, a primeira turnê americana",
+          "anos": "fevereiro de 1979",
+          "nota": "A pedido da banda, quem abria os shows era Bo Diddley.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Clash"
+        },
+        {
+          "nome": "Palladium, Nova York",
+          "anos": "21/9/1979",
+          "nota": "Paul Simonon quebrou o baixo no palco, e a foto de Pennie Smith virou a capa de London Calling.",
+          "fonte": "https://en.wikipedia.org/wiki/Paul_Simonon"
+        },
+        {
+          "nome": "Bonds International Casino, Nova York",
+          "anos": "maio–junho de 1981",
+          "nota": "Oito datas viraram 17: os promotores venderam o dobro da lotação, os bombeiros cancelaram um show e a banda estendeu a temporada para honrar os ingressos.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Clash_at_Bonds_International_Casino"
+        },
+        {
+          "nome": "Shea Stadium, abrindo para o The Who",
+          "anos": "12–13/10/1982",
+          "nota": "A segunda noite virou o ao vivo Live at Shea Stadium (2008).",
+          "fonte": "https://en.wikipedia.org/wiki/The_Clash"
+        },
+        {
+          "nome": "US Festival, San Bernardino",
+          "anos": "28/5/1983",
+          "nota": "Para 140 mil pessoas; foi o último show de Mick Jones com a banda.",
+          "fonte": "https://www.setlist.fm/setlists/the-clash-bd6a53e.html"
+        },
+        {
+          "nome": "O último show, Atenas",
+          "anos": "27/7/1985",
+          "nota": "No festival Rock in Athens. O Clash nunca tocou no Brasil.",
+          "fonte": "https://www.setlist.fm/setlists/the-clash-bd6a53e.html"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Joe Strummer",
+          "instrumento": "guitarra",
+          "equipamento": "Fender Telecaster 1966, comprada em 1975 e repintada de preto",
+          "fonte": "https://guitar.com/features/artist-rigs/gear-used-by-joe-strummer-mick-jones-the-clash-london-calling/"
+        },
+        {
+          "integrante": "Joe Strummer",
+          "instrumento": "amplificação",
+          "equipamento": "Fender Twin Reverb até 1979, depois Music Man 212-HD",
+          "regulagem": "Sem pedais: a Tele direto no amplificador",
+          "fonte": "https://guitar.com/features/artist-rigs/gear-used-by-joe-strummer-mick-jones-the-clash-london-calling/"
+        },
+        {
+          "integrante": "Mick Jones",
+          "instrumento": "guitarra",
+          "equipamento": "Gibson Les Paul Junior com P-90 no começo; em London Calling, Les Paul Standard 1958, Les Paul Custom 1965 e duas Custom dos anos 70",
+          "fonte": "https://guitar.com/features/artist-rigs/gear-used-by-joe-strummer-mick-jones-the-clash-london-calling/"
+        },
+        {
+          "integrante": "Paul Simonon",
+          "instrumento": "baixo",
+          "equipamento": "Fender Precision branco pré-CBS com a palavra \"Pressure\" no corpo, num Ampeg SVT; o baixo que ele quebrou no Palladium",
+          "fonte": "https://en.wikipedia.org/wiki/Paul_Simonon"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "O nome foi ideia de Paul Simonon, que reparou que \"clash\" era a palavra que mais aparecia nas manchetes dos jornais.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Clash"
+        },
+        {
+          "fato": "No disco de estreia, o baterista Terry Chimes foi creditado como \"Tory Crimes\".",
+          "fonte": "https://en.wikipedia.org/wiki/The_Clash"
+        },
+        {
+          "fato": "A capa de London Calling copia de propósito a tipografia do primeiro disco de Elvis Presley.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Clash"
+        },
+        {
+          "fato": "Rock the Casbah, o maior sucesso nos Estados Unidos, foi composta por Topper Headon, que gravou ali bateria, piano e baixo.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Clash"
+        },
+        {
+          "fato": "Should I Stay or Should I Go só chegou ao 1º lugar no Reino Unido em 1991, nove anos depois de lançada.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Clash"
+        },
+        {
+          "fato": "Existe um International Clash Day: 7 de fevereiro, criado em 2013 pela rádio KEXP, de Seattle.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Clash"
+        },
+        {
+          "fato": "Em maio de 1985, já se desfazendo, a banda saiu tocando de graça nas ruas e pubs do norte da Inglaterra e da Escócia.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Clash"
+        }
+      ],
+      "perfis": [
+        {
+          "rede": "instagram",
+          "arroba": "the_clash",
+          "url": "https://www.instagram.com/the_clash/",
+          "status": "confirmado",
+          "conferido_em": "2026-12-10",
+          "fonte": "descrições dos vídeos oficiais"
+        },
+        {
+          "rede": "facebook",
+          "arroba": "theclash",
+          "url": "https://www.facebook.com/theclash",
+          "status": "confirmado",
+          "conferido_em": "2026-12-10",
+          "fonte": "descrições dos vídeos oficiais"
+        },
+        {
+          "rede": "x",
+          "arroba": "TheClash",
+          "url": "https://x.com/TheClash",
+          "status": "confirmado",
+          "conferido_em": "2026-12-10",
+          "fonte": "descrições dos vídeos oficiais"
+        }
+      ]
     },
     {
       "nome": "Crypta",
@@ -5741,16 +5874,17 @@
       "tipo": "artista",
       "cena": "clássica",
       "pais": "Estados Unidos",
-      "cidade": "",
+      "cidade": "Seattle",
       "inicio": "1942-11-27",
       "fim": "1970-09-18",
       "estilos": [
-        "blues rock",
-        "psychedelic rock",
         "rock",
-        "acid rock"
+        "psychedelic rock",
+        "hard rock",
+        "blues",
+        "R&B"
       ],
-      "texto": "",
+      "texto": "Jimi Hendrix nasceu Johnny Allen Hendrix em Seattle, aprendeu guitarra num violão usado de cinco dólares e passou a primeira metade dos anos 60 como músico de apoio no circuito do R&B americano — Isley Brothers, Little Richard, Curtis Knight — até que Chas Chandler, baixista dos Animals, o viu tocando num café de Nova York e o levou para Londres, em setembro de 1966. Lá, com Noel Redding no baixo e Mitch Mitchell na bateria, nasceu o Jimi Hendrix Experience: em poucos meses, \"Hey Joe\", \"Purple Haze\" e \"The Wind Cries Mary\" estavam no top 10 britânico, e Hendrix — canhoto tocando uma Stratocaster de destro virada de cabeça para baixo — virava a guitarra elétrica do avesso, com feedback, fuzz e wah-wah usados como linguagem.\n\nForam só três álbuns de estúdio em vida: Are You Experienced (1967), Axis: Bold as Love (1967) e o duplo Electric Ladyland (1968), seu único número 1 nos Estados Unidos. No palco, ele fez história três vezes: em Monterey (1967), onde incendiou a guitarra no fim de \"Wild Thing\" e conquistou o próprio país; em Woodstock (1969), fechando o festival numa segunda-feira de manhã com a releitura desfigurada do hino americano; e na virada de 1970, quando o álbum ao vivo Band of Gypsys, com Billy Cox e Buddy Miles, apontou a direção funk que ele não teve tempo de seguir.\n\nHendrix morreu em Londres em 18 de setembro de 1970, aos 27 anos, no auge — era o músico mais bem pago do mundo. Deixou um quarto álbum inacabado e um arquivo tão vasto que os lançamentos póstumos de estúdio já são mais de quatro vezes os que ele viu em vida. Em 1992, o Experience entrou para o Rock & Roll Hall of Fame, que o descreve como possivelmente o maior instrumentista da história do rock. Quatro anos de carreira bastaram: depois dele, a guitarra nunca mais foi a mesma.",
       "site": "https://www.jimihendrix.com/",
       "instagram": "https://www.instagram.com/jimihendrix/",
       "youtube": "https://www.youtube.com/channel/UCEqrtYLjy1o4hvaUI0J530w",
@@ -5764,22 +5898,73 @@
       "wikidata": "Q5928",
       "ativa": true,
       "foto_url": "",
-      "integrantes": [],
+      "integrantes": [
+        {
+          "nome": "Noel Redding",
+          "funcao": "baixo, The Jimi Hendrix Experience",
+          "desde": "1966",
+          "ate": "1969"
+        },
+        {
+          "nome": "Mitch Mitchell",
+          "funcao": "bateria, The Jimi Hendrix Experience e o trio de 1970",
+          "desde": "1966",
+          "ate": "1970"
+        },
+        {
+          "nome": "Billy Cox",
+          "funcao": "baixo, Gypsy Sun and Rainbows, Band of Gypsys e o trio de 1970",
+          "desde": "1969",
+          "ate": "1970"
+        },
+        {
+          "nome": "Larry Lee",
+          "funcao": "guitarra base, Gypsy Sun and Rainbows",
+          "desde": "1969",
+          "ate": "1969"
+        },
+        {
+          "nome": "Juma Sultan",
+          "funcao": "percussão, Gypsy Sun and Rainbows",
+          "desde": "1969",
+          "ate": "1969"
+        },
+        {
+          "nome": "Jerry Velez",
+          "funcao": "congas, Gypsy Sun and Rainbows",
+          "desde": "1969",
+          "ate": "1969"
+        },
+        {
+          "nome": "Buddy Miles",
+          "funcao": "bateria e voz, Band of Gypsys",
+          "desde": "1969",
+          "ate": "1970"
+        }
+      ],
       "discografia": [
         {
-          "titulo": "Strange Things",
+          "titulo": "Are You Experienced",
+          "ano": "1967"
+        },
+        {
+          "titulo": "Axis: Bold as Love",
+          "ano": "1967"
+        },
+        {
+          "titulo": "Electric Ladyland",
           "ano": "1968"
         },
         {
-          "titulo": "Flashing",
-          "ano": "1968"
-        },
-        {
-          "titulo": "Rainbow Bridge",
-          "ano": "1971"
+          "titulo": "Band of Gypsys",
+          "ano": "1970"
         },
         {
           "titulo": "The Cry of Love",
+          "ano": "1971"
+        },
+        {
+          "titulo": "Rainbow Bridge",
           "ano": "1971"
         },
         {
@@ -5787,11 +5972,15 @@
           "ano": "1972"
         },
         {
-          "titulo": "Midnight Lightning",
-          "ano": "1975"
+          "titulo": "Loose Ends",
+          "ano": "1974"
         },
         {
           "titulo": "Crash Landing",
+          "ano": "1975"
+        },
+        {
+          "titulo": "Midnight Lightning",
           "ano": "1975"
         },
         {
@@ -5799,8 +5988,24 @@
           "ano": "1980"
         },
         {
-          "titulo": "Welcome to the Electric Circus",
-          "ano": "1994"
+          "titulo": "Voodoo Soup",
+          "ano": "1995"
+        },
+        {
+          "titulo": "First Rays of the New Rising Sun",
+          "ano": "1997"
+        },
+        {
+          "titulo": "South Saturn Delta",
+          "ano": "1997"
+        },
+        {
+          "titulo": "Valleys of Neptune",
+          "ano": "2010"
+        },
+        {
+          "titulo": "People, Hell and Angels",
+          "ano": "2013"
         },
         {
           "titulo": "Both Sides of the Sky",
@@ -5813,7 +6018,99 @@
       "logo_fundo": "",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "setlistfm": "https://www.setlist.fm/setlists/jimi-hendrix-bd6ad56.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Monterey Pop Festival, Califórnia",
+          "anos": "18/6/1967",
+          "nota": "A estreia do Experience nos Estados Unidos; no fim de Wild Thing, ele pôs fogo na guitarra no palco.",
+          "fonte": "https://www.setlist.fm/setlist/the-jimi-hendrix-experience/1967/monterey-county-fairgrounds-monterey-ca-23d49c33.html"
+        },
+        {
+          "nome": "Woodstock, Bethel, Nova York",
+          "anos": "18/8/1969",
+          "nota": "Headliner do festival, tocou na segunda-feira de manhã, para quem ainda estava lá, com o sexteto Gypsy Sun and Rainbows; é o show do Star-Spangled Banner.",
+          "fonte": "https://www.jimihendrix.com/encyclopedia/?cat=08-18-1969"
+        },
+        {
+          "nome": "Band of Gypsys, Fillmore East, Nova York",
+          "anos": "31/12/1969 e 1/1/1970",
+          "nota": "Quatro shows com Billy Cox e Buddy Miles na virada do ano; os de 1º de janeiro viraram o disco, com Machine Gun.",
+          "fonte": "https://en.wikipedia.org/wiki/Band_of_Gypsys"
+        },
+        {
+          "nome": "Isle of Wight Festival, Inglaterra",
+          "anos": "31/8/1970",
+          "nota": "Com Cox e Mitchell, já de madrugada.",
+          "fonte": "https://www.setlist.fm/setlists/jimi-hendrix-bd6ad56.html"
+        },
+        {
+          "nome": "O último show, Fehmarn, Alemanha",
+          "anos": "6/9/1970",
+          "nota": "No Open Air Love & Peace Festival, 12 dias antes da morte. Ele nunca tocou no Brasil.",
+          "fonte": "https://www.setlist.fm/setlists/jimi-hendrix-bd6ad56.html"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Jimi Hendrix",
+          "instrumento": "guitarra",
+          "equipamento": "Fender Stratocaster de destro, virada de cabeça para baixo e reencordoada, porque ele era canhoto",
+          "regulagem": "O captador da ponte, invertido nessa posição, faz parte do timbre",
+          "fonte": "https://equipboard.com/pros/jimi-hendrix"
+        },
+        {
+          "integrante": "Jimi Hendrix",
+          "instrumento": "guitarra",
+          "equipamento": "A Stratocaster de Woodstock: Fender 1968 Olympic White, braço de maple, hoje no MoPOP, em Seattle",
+          "fonte": "https://equipboard.com/posts/jimi-hendrix-white-strat"
+        },
+        {
+          "integrante": "Jimi Hendrix",
+          "instrumento": "amplificação",
+          "equipamento": "Marshall Super Lead 100 W em pilhas, com os controles no máximo e o feedback usado como recurso",
+          "fonte": "https://equipboard.com/pros/jimi-hendrix"
+        },
+        {
+          "integrante": "Jimi Hendrix",
+          "instrumento": "pedais",
+          "equipamento": "Dallas Arbiter Fuzz Face, de germânio e depois de silício, modificado por Roger Mayer; e a Octavia que Mayer construiu para ele, ouvida no solo de Purple Haze",
+          "fonte": "https://equipboard.com/pros/jimi-hendrix"
+        },
+        {
+          "integrante": "Jimi Hendrix",
+          "instrumento": "pedais",
+          "equipamento": "Wah Vox, que abre Voodoo Child (Slight Return), e Uni-Vibe a partir de 1969, o som de Machine Gun",
+          "fonte": "https://equipboard.com/pros/jimi-hendrix"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "Era canhoto e tocava guitarras de destro viradas e reencordoadas.",
+          "fonte": "https://equipboard.com/pros/jimi-hendrix"
+        },
+        {
+          "fato": "Antes da fama, tocou como guitarrista de apoio dos Isley Brothers e de Little Richard.",
+          "fonte": "https://en.wikipedia.org/wiki/Jimi_Hendrix"
+        },
+        {
+          "fato": "Conheceu o baixista Billy Cox no Exército, onde os dois montaram uma banda de quartel, os King Kasuals.",
+          "fonte": "https://en.wikipedia.org/wiki/Jimi_Hendrix"
+        },
+        {
+          "fato": "A Stratocaster branca de Woodstock está exposta no MoPOP, em Seattle, a cidade onde ele nasceu.",
+          "fonte": "https://www.guitarworld.com/features/jimi-hendrix-fender-stratocasters"
+        },
+        {
+          "fato": "Discos da época em que ele era guitarrista de Curtis Knight foram vendidos como se fossem discos solo dele, e ele denunciou isso publicamente.",
+          "fonte": "https://en.wikipedia.org/wiki/Jimi_Hendrix_discography"
+        },
+        {
+          "fato": "O Jimi Hendrix Experience entrou no Rock & Roll Hall of Fame em 1992.",
+          "fonte": "https://en.wikipedia.org/wiki/Jimi_Hendrix"
+        }
+      ]
     },
     {
       "nome": "Joan Jett",
@@ -8071,19 +8368,19 @@
       "fim": "1994-04-05",
       "estilos": [
         "grunge",
-        "alternative rock",
-        "rock",
-        "noise rock"
+        "rock alternativo",
+        "punk rock",
+        "hard rock"
       ],
-      "texto": "",
+      "texto": "Formada em Aberdeen, no estado de Washington, em 1987, por Kurt Cobain e Krist Novoselic, o Nirvana saiu dos porões da cena de Seattle para virar, em menos de cinco anos, a banda que definiu uma geração. Depois da estreia crua de Bleach (1989), pelo selo independente Sub Pop, e da chegada do baterista Dave Grohl em 1990, o trio lançou Nevermind (1991): \"Smells Like Teen Spirit\" derrubou o hair metal, tirou Michael Jackson do topo da Billboard e vendeu cerca de 30 milhões de cópias no mundo — sem que a banda soubesse o que fazer com esse tamanho de sucesso. A resposta foi In Utero (1993), gravado com Steve Albini para soar áspero de propósito, e o MTV Unplugged gravado em novembro de 1993, a banda despida de distorção e maior do que nunca. A turnê europeia de 1994 foi interrompida em março; em 5 de abril de 1994, Cobain morreu, aos 27 anos, e o Nirvana acabou. Ficaram três discos de estúdio, um dos maiores catálogos do rock e uma influência que não arrefeceu: em 2014, no primeiro ano de elegibilidade, a banda entrou para o Rock and Roll Hall of Fame.",
       "site": "https://www.nirvana.com/",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/nirvana.official.band/",
       "youtube": "https://www.youtube.com/channel/UCFMZHIQMgBXTSxsr86Caazw",
       "youtube_canal": "UCFMZHIQMgBXTSxsr86Caazw",
       "spotify": "https://open.spotify.com/artist/6olE6TJLqED3rqDCT0FyPh",
       "bandcamp": "https://nirvana.bandcamp.com/",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/nirvana/nirvana.webp",
+      "foto_credito": "O Nirvana por volta de 1992. Foto: P.B. Rage, CC BY-SA 2.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
       "wikidata": "Q11649",
@@ -8091,32 +8388,32 @@
       "foto_url": "",
       "integrantes": [
         {
-          "nome": "Aaron Burckhard",
-          "funcao": "bateria",
+          "nome": "Kurt Cobain",
+          "funcao": "voz e guitarra",
           "desde": "1987",
-          "ate": "1987"
-        },
-        {
-          "nome": "Dale Crover",
-          "funcao": "bateria",
-          "desde": "1987",
-          "ate": "1990"
+          "ate": "1994"
         },
         {
           "nome": "Krist Novoselic",
-          "funcao": "acordeão, vozes, baixo",
+          "funcao": "baixo (acordeão no Unplugged)",
           "desde": "1987",
           "ate": "1994"
         },
         {
-          "nome": "Kurt Cobain",
-          "funcao": "voz, backing vocal, guitarra",
-          "desde": "1987",
+          "nome": "Dave Grohl",
+          "funcao": "bateria e backing vocal",
+          "desde": "1990",
           "ate": "1994"
         },
         {
-          "nome": "Chad Channing",
+          "nome": "Aaron Burckhard",
           "funcao": "bateria",
+          "desde": "1987",
+          "ate": "1988"
+        },
+        {
+          "nome": "Dale Crover",
+          "funcao": "bateria (interino, 1988 e 1990)",
           "desde": "1988",
           "ate": "1990"
         },
@@ -8127,21 +8424,33 @@
           "ate": "1988"
         },
         {
-          "nome": "Jason Everman",
-          "funcao": "backing vocal, guitarra",
-          "desde": "1989",
-          "ate": "1989"
+          "nome": "Chad Channing",
+          "funcao": "bateria",
+          "desde": "1988",
+          "ate": "1990"
         },
         {
           "nome": "Dan Peters",
-          "funcao": "bateria",
+          "funcao": "bateria (um show)",
           "desde": "1990",
           "ate": "1990"
         },
         {
-          "nome": "Dave Grohl",
-          "funcao": "backing vocal, bateria",
-          "desde": "1990",
+          "nome": "Jason Everman",
+          "funcao": "guitarra",
+          "desde": "1989",
+          "ate": "1989"
+        },
+        {
+          "nome": "Pat Smear",
+          "funcao": "guitarra (turnê)",
+          "desde": "1993",
+          "ate": "1994"
+        },
+        {
+          "nome": "Lori Goldston",
+          "funcao": "violoncelo (turnê e Unplugged)",
+          "desde": "1993",
           "ate": "1994"
         }
       ],
@@ -8157,10 +8466,6 @@
         {
           "titulo": "In Utero",
           "ano": "1993"
-        },
-        {
-          "titulo": "Trust No One",
-          "ano": "2002"
         }
       ],
       "logo": "/img/bandas/logos/nirvana.webp",
@@ -8169,7 +8474,225 @@
       "logo_fundo": "escuro",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "setlistfm": "https://www.setlist.fm/setlists/nirvana-7bd69ee8.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Reading Festival, Inglaterra",
+          "anos": "30/8/1992",
+          "nota": "Cobain entrou de cadeira de rodas e peruca de hospital, rindo dos boatos sobre a saúde dele, e a banda fez um dos shows mais lembrados da carreira.",
+          "fonte": "https://www.setlist.fm/setlists/nirvana-7bd69ee8.html",
+          "imagem": "/img/bandas/nirvana/turne-reading-1992.webp",
+          "imagem_alt": "O terreno do Reading Festival fora da época do festival",
+          "imagem_credito": "Little John's Farm, o terreno do Reading Festival. Foto: Graham Horn, CC BY-SA 2.0, via Geograph e Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Little_John%27s_Farm_-_geograph.org.uk_-_609217.jpg"
+        },
+        {
+          "nome": "Estádio Vélez Sarsfield, Buenos Aires",
+          "anos": "30/10/1992",
+          "nota": "A plateia atacou a banda de abertura, só de mulheres; Cobain respondeu ensaiando a introdução de Smells Like Teen Spirit a noite toda sem tocá-la.",
+          "fonte": "https://en.wikipedia.org/wiki/Nirvana_(band)",
+          "imagem": "/img/bandas/nirvana/turne-velez-1992.webp",
+          "imagem_alt": "O Estádio Vélez Sarsfield, em Buenos Aires",
+          "imagem_credito": "O Estádio José Amalfitani (Vélez Sarsfield). Foto: Furnarius, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Estadio_V%C3%A9lez_Sarsfield.jpg"
+        },
+        {
+          "nome": "Hollywood Rock, Morumbi, São Paulo",
+          "anos": "16/1/1993",
+          "nota": "110 mil pessoas, o maior público da carreira, num show caótico, cheio de covers de deboche.",
+          "fonte": "https://pt.wikipedia.org/wiki/Hollywood_Rock",
+          "imagem": "/img/bandas/nirvana/turne-morumbi-1993.webp",
+          "imagem_alt": "A fachada do Estádio do Morumbi",
+          "imagem_credito": "A fachada do Morumbi. Foto: Tomasz S., CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Cicero_pompeu_de_toledo_-_frontage_-_03.jpg"
+        },
+        {
+          "nome": "Hollywood Rock, Praça da Apoteose, Rio",
+          "anos": "23/1/1993",
+          "nota": "A segunda e última noite no Brasil, transmitida ao vivo pela TV.",
+          "fonte": "https://pt.wikipedia.org/wiki/Hollywood_Rock",
+          "imagem": "/img/bandas/nirvana/turne-apoteose-1993.webp",
+          "imagem_alt": "O arco da Praça da Apoteose",
+          "imagem_credito": "O arco da Praça da Apoteose, no Sambódromo do Rio. Foto: Jarod Burns, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:19-02-12_Rio_de_Janeiro_-_Sambadrome_Marqu%C3%AAs_de_Sapuca%C3%AD_01.jpg"
+        },
+        {
+          "nome": "MTV Unplugged, Nova York",
+          "anos": "18/11/1993",
+          "nota": "Com Pat Smear, Lori Goldston e os irmãos Kirkwood; Cobain pediu o cenário como um funeral, com lírios e velas.",
+          "fonte": "https://en.wikipedia.org/wiki/Nirvana_(band)"
+        },
+        {
+          "nome": "O último show, Terminal 1, Munique",
+          "anos": "1/3/1994",
+          "nota": "Fim da perna europeia da turnê de In Utero, cancelada dias depois.",
+          "fonte": "https://www.setlist.fm/setlists/nirvana-7bd69ee8.html",
+          "imagem": "/img/bandas/nirvana/turne-munique-terminal1-1994.webp",
+          "imagem_alt": "O Terminal 1 do aeroporto de Munique",
+          "imagem_credito": "O Terminal 1 do aeroporto de Munique. Foto: Henry Kellner, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Munich_Airport%2C_Terminal_1_5635.jpg"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Kurt Cobain",
+          "instrumento": "guitarra",
+          "equipamento": "Fender Mustang Competition 1969, Lake Placid Blue com faixa de corrida, a guitarra da era Nevermind",
+          "fonte": "https://equipboard.com/pros/kurt-cobain",
+          "imagem": "/img/bandas/nirvana/setup-mustang-1969-emp.webp",
+          "imagem_alt": "A Fender Mustang de Kurt Cobain em exposição",
+          "imagem_credito": "A Mustang de Cobain, a do clipe de Smells Like Teen Spirit, no EMP Museum. Foto: Razvan Orendovici, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Kurt_Cobain%2C_Smells_Like_Teen_Spirit_guitar%2C_EMP_Museum.jpg"
+        },
+        {
+          "integrante": "Kurt Cobain",
+          "instrumento": "guitarra",
+          "equipamento": "Fender Jaguar 1965 sunburst com humbuckers DiMarzio, a principal de palco e estúdio a partir de 1991",
+          "fonte": "https://equipboard.com/pros/kurt-cobain",
+          "imagem": "/img/bandas/nirvana/setup-fender-jaguar.webp",
+          "imagem_alt": "Guitarra Fender Jaguar",
+          "imagem_credito": "Uma Fender Jaguar, o modelo (ilustrativa). Foto: Karl Thomas Moore, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Fender_Jaguar_II.jpg"
+        },
+        {
+          "integrante": "Kurt Cobain",
+          "instrumento": "guitarra",
+          "equipamento": "Univox Hi-Flier, cópia de Mosrite, na era Bleach",
+          "fonte": "https://equipboard.com/pros/kurt-cobain",
+          "imagem": "/img/bandas/nirvana/setup-univox-hi-flier.webp",
+          "imagem_alt": "Guitarra Univox Hi-Flier",
+          "imagem_credito": "Uma Univox Hi-Flier, o modelo (ilustrativa). Foto: Patrick Mueller, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:UNIVOX_Hi-Flier_phase_4_from_c.1977.jpg"
+        },
+        {
+          "integrante": "Kurt Cobain",
+          "instrumento": "guitarra",
+          "equipamento": "Fender Jag-Stang, o modelo Jaguar e Mustang que ele desenhou com a Fender em 1993",
+          "fonte": "https://equipboard.com/pros/kurt-cobain",
+          "imagem": "/img/bandas/nirvana/setup-fender-jag-stang.webp",
+          "imagem_alt": "Guitarra Fender Jag-Stang",
+          "imagem_credito": "Uma Fender Jag-Stang de série (ilustrativa). Foto: Russell Bernice, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Fender_Jag-Stang.jpg"
+        },
+        {
+          "integrante": "Kurt Cobain",
+          "instrumento": "violão",
+          "equipamento": "Martin D-18E de 1959 com captador Bartolini, o violão do Unplugged; vendido em leilão em 2020 por US$ 6,01 milhões",
+          "fonte": "https://www.juliensauctions.com",
+          "imagem": "/img/bandas/nirvana/setup-martin-d18e-unplugged.webp",
+          "imagem_alt": "O violão Martin D-18E de Kurt Cobain em exposição",
+          "imagem_credito": "O Martin D-18E do Unplugged, em exposição. Foto: The wub, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Kurt_Cobain%27s_Martin_D-18E_guitar%2C_RCM_Museum.jpg"
+        },
+        {
+          "integrante": "Kurt Cobain",
+          "instrumento": "pedais",
+          "equipamento": "Boss DS-1 em Bleach e Nevermind; Boss DS-2 ao vivo a partir do fim de 1991 e na era In Utero",
+          "regulagem": "Ponto de partida citado em guias de timbre para o DS-1: Level no máximo, Tone perto de 4, Distortion perto de 7",
+          "fonte": "https://equipboard.com/pros/kurt-cobain",
+          "imagem": "/img/bandas/nirvana/setup-boss-ds1.webp",
+          "imagem_alt": "Pedal Boss DS-1",
+          "imagem_credito": "Boss DS-1 (ilustrativa). Foto: Matt Eason, CC BY 2.5, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Boss-DS-1.jpg"
+        },
+        {
+          "integrante": "Kurt Cobain",
+          "instrumento": "pedais",
+          "equipamento": "Electro-Harmonix Small Clone, o chorus de Come as You Are",
+          "fonte": "https://equipboard.com/pros/kurt-cobain",
+          "imagem": "/img/bandas/nirvana/setup-small-clone.webp",
+          "imagem_alt": "Pedal Electro-Harmonix Small Clone",
+          "imagem_credito": "Electro-Harmonix Small Clone (ilustrativa). Foto: Sky99, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Electro-Harmonix_SmallClone_Chorus_GuitarEffect_1189.jpg"
+        },
+        {
+          "integrante": "Kurt Cobain",
+          "instrumento": "pedais",
+          "equipamento": "Electro-Harmonix Big Muff em Lithium, segundo Butch Vig, e Tech 21 SansAmp como distorção de estúdio de In Utero",
+          "fonte": "https://equipboard.com/pros/kurt-cobain",
+          "imagem": "/img/bandas/nirvana/setup-big-muff.webp",
+          "imagem_alt": "Pedal Electro-Harmonix Big Muff",
+          "imagem_credito": "Electro-Harmonix Big Muff (ilustrativa). Foto: Skimel, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Electro_Harmonix_Big_Muff.jpg"
+        },
+        {
+          "integrante": "Kurt Cobain",
+          "instrumento": "amplificação",
+          "equipamento": "Pré Mesa/Boogie Studio .22 com potências Crown e, a partir de 1992, Crest 4801, em caixas Marshall 4x12",
+          "fonte": "https://equipboard.com/pros/kurt-cobain"
+        },
+        {
+          "integrante": "Krist Novoselic",
+          "instrumento": "baixo",
+          "equipamento": "Gibson Ripper L9-S, o baixo principal de Nevermind e In Utero",
+          "fonte": "https://equipboard.com/pros/krist-novoselic",
+          "imagem": "/img/bandas/nirvana/setup-gibson-ripper.webp",
+          "imagem_alt": "Baixo Gibson Ripper",
+          "imagem_credito": "Um Gibson Ripper, o modelo (ilustrativa). Foto: Spwood, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:GibsonRipperguitar.jpg"
+        },
+        {
+          "integrante": "Dave Grohl",
+          "instrumento": "bateria",
+          "equipamento": "Kits Tama nas eras Nevermind e In Utero",
+          "regulagem": "Modelo e medidas por fase ainda sem fonte firme",
+          "fonte": "https://equipboard.com/pros/dave-grohl",
+          "imagem": "/img/bandas/nirvana/setup-grohl-tama.webp",
+          "imagem_alt": "Bateria Tama",
+          "imagem_credito": "Uma bateria Tama (ilustrativa). Foto: Phillip Harrington, CC BY-SA 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Tama_drum_kit_(757809927).jpg"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "Antes de ser Nirvana, a banda se chamou Skid Row, Pen Cap Chew, Bliss e Ted Ed Fred.",
+          "fonte": "https://en.wikipedia.org/wiki/Nirvana_(band)"
+        },
+        {
+          "fato": "Bleach custou US$ 606,17 para gravar; quem emprestou o dinheiro, Jason Everman, saiu creditado como guitarrista sem ter tocado no disco.",
+          "fonte": "https://en.wikipedia.org/wiki/Nirvana_(band)"
+        },
+        {
+          "fato": "Smells Like Teen Spirit nasceu de uma frase que Kathleen Hanna, do Bikini Kill, escreveu na parede de Cobain; Teen Spirit era uma marca de desodorante.",
+          "fonte": "https://en.wikipedia.org/wiki/Nirvana_(band)"
+        },
+        {
+          "fato": "Entrou no Rock and Roll Hall of Fame em 2014, no primeiro ano em que podia ser indicada.",
+          "fonte": "https://en.wikipedia.org/wiki/Nirvana_(band)"
+        },
+        {
+          "fato": "O show do Morumbi, em 1993, teve o maior público da carreira: 110 mil pessoas.",
+          "fonte": "https://pt.wikipedia.org/wiki/Hollywood_Rock"
+        }
+      ],
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Nirvana_around_1992_(high_quality).jpg",
+      "perfis": [
+        {
+          "rede": "instagram",
+          "arroba": "nirvana.official.band",
+          "url": "https://www.instagram.com/nirvana.official.band/",
+          "status": "confirmado",
+          "conferido_em": "2026-12-10",
+          "fonte": "descrições dos vídeos oficiais"
+        },
+        {
+          "rede": "facebook",
+          "arroba": "Nirvana",
+          "url": "https://www.facebook.com/Nirvana",
+          "status": "confirmado",
+          "conferido_em": "2026-12-10",
+          "fonte": "descrições dos vídeos oficiais"
+        },
+        {
+          "rede": "x",
+          "arroba": "Nirvana",
+          "url": "https://x.com/Nirvana",
+          "status": "confirmado",
+          "conferido_em": "2026-12-10",
+          "fonte": "descrições dos vídeos oficiais"
+        }
+      ]
     },
     {
       "nome": "Ozzy Osbourne",
@@ -8177,30 +8700,144 @@
       "tipo": "artista",
       "cena": "clássica",
       "pais": "Inglaterra",
-      "cidade": "",
+      "cidade": "Birmingham",
       "inicio": "1948-12-03",
       "fim": "2025-07-22",
       "estilos": [
         "heavy metal",
         "hard rock",
-        "glam metal",
-        "pop rock"
+        "glam metal"
       ],
-      "texto": "",
+      "texto": "John Michael Osbourne (1948–2025), o Príncipe das Trevas, nasceu em Marston Green e cresceu em Aston, Birmingham — o mesmo bairro operário de onde saiu o Black Sabbath, a banda que ele ajudou a fundar em 1968 e que inventou o heavy metal. Demitido do Sabbath em abril de 1979, por abuso de álcool e drogas, Ozzy montou a própria banda com o guitarrista Randy Rhoads, o baixista Bob Daisley e o baterista Lee Kerslake, e estreou solo com Blizzard of Ozz (1980), o disco de \"Crazy Train\" e \"Mr. Crowley\". A morte de Rhoads num acidente de avião em março de 1982, no meio da turnê, quase encerrou a carreira; Ozzy seguiu, e cada guitarrista seguinte virou uma era: Jake E. Lee (Bark at the Moon), Zakk Wylde (No Rest for the Wicked, No More Tears), Gus G. e o retorno de Wylde. Criou o Ozzfest em 1996, virou estrela de reality com The Osbournes (2002), entrou duas vezes no Rock & Roll Hall of Fame — com o Sabbath em 2006 e solo em 2024 — e gravou até o fim: Ordinary Man (2020) e Patient Number 9 (2022), vencedor do Grammy de Melhor Álbum de Rock. Em 05/07/2025, sem conseguir andar por causa do Parkinson, cantou sentado num trono no Villa Park, em Birmingham, no show beneficente Back to the Beginning — primeiro um set solo, depois o último show do Black Sabbath com a formação original. Morreu dezessete dias depois, em 22/07/2025.",
       "site": "https://www.ozzy.com/",
       "instagram": "https://www.instagram.com/ozzyosbourne/",
       "youtube": "https://www.youtube.com/channel/UC3YEGIgrJGwQDjY-dxZ8Dpw",
       "youtube_canal": "UC3YEGIgrJGwQDjY-dxZ8Dpw",
       "spotify": "https://open.spotify.com/artist/6ZLTlhejhndI4Rh53vYhrY",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/ozzy-osbourne/ozzy-osbourne.webp",
+      "foto_credito": "Ozzy ao vivo em 2013, com o baixista Blasko. Foto: Harmony Gerber, CC BY 2.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "8aa5b65a-5b3c-4029-92bf-47a544356934",
       "wikidata": "Q133151",
       "ativa": true,
       "foto_url": "",
-      "integrantes": [],
+      "integrantes": [
+        {
+          "nome": "Randy Rhoads",
+          "funcao": "guitarra",
+          "desde": "1979",
+          "ate": "1982"
+        },
+        {
+          "nome": "Bob Daisley",
+          "funcao": "baixo",
+          "desde": "1979",
+          "ate": "1981"
+        },
+        {
+          "nome": "Lee Kerslake",
+          "funcao": "bateria",
+          "desde": "1979",
+          "ate": "1981"
+        },
+        {
+          "nome": "Rudy Sarzo",
+          "funcao": "baixo",
+          "desde": "1981",
+          "ate": "1982"
+        },
+        {
+          "nome": "Tommy Aldridge",
+          "funcao": "bateria",
+          "desde": "1981",
+          "ate": "1983"
+        },
+        {
+          "nome": "Jake E. Lee",
+          "funcao": "guitarra",
+          "desde": "1982",
+          "ate": "1987"
+        },
+        {
+          "nome": "Phil Soussan",
+          "funcao": "baixo",
+          "desde": "1985",
+          "ate": "1987"
+        },
+        {
+          "nome": "Randy Castillo",
+          "funcao": "bateria",
+          "desde": "1985",
+          "ate": "1993"
+        },
+        {
+          "nome": "John Sinclair",
+          "funcao": "teclados",
+          "desde": "1986",
+          "ate": "2002"
+        },
+        {
+          "nome": "Zakk Wylde",
+          "funcao": "guitarra (três passagens)",
+          "desde": "1987",
+          "ate": "2025"
+        },
+        {
+          "nome": "Mike Inez",
+          "funcao": "baixo",
+          "desde": "1989",
+          "ate": "1993"
+        },
+        {
+          "nome": "Deen Castronovo",
+          "funcao": "bateria",
+          "desde": "1993",
+          "ate": "1997"
+        },
+        {
+          "nome": "Joe Holmes",
+          "funcao": "guitarra",
+          "desde": "1995",
+          "ate": "2001"
+        },
+        {
+          "nome": "Robert Trujillo",
+          "funcao": "baixo",
+          "desde": "1996",
+          "ate": "2003"
+        },
+        {
+          "nome": "Mike Bordin",
+          "funcao": "bateria",
+          "desde": "1996",
+          "ate": "2010"
+        },
+        {
+          "nome": "Rob \"Blasko\" Nicholson",
+          "funcao": "baixo",
+          "desde": "2003",
+          "ate": "2025"
+        },
+        {
+          "nome": "Adam Wakeman",
+          "funcao": "teclados e guitarra",
+          "desde": "2004",
+          "ate": "2025"
+        },
+        {
+          "nome": "Gus G.",
+          "funcao": "guitarra",
+          "desde": "2009",
+          "ate": "2017"
+        },
+        {
+          "nome": "Tommy Clufetos",
+          "funcao": "bateria",
+          "desde": "2010",
+          "ate": "2025"
+        }
+      ],
       "discografia": [
         {
           "titulo": "Blizzard of Ozz",
@@ -8227,20 +8864,8 @@
           "ano": "1991"
         },
         {
-          "titulo": "No More Tears Demo Sessions",
-          "ano": "1992"
-        },
-        {
           "titulo": "Ozzmosis",
           "ano": "1995"
-        },
-        {
-          "titulo": "The Very Best of Ozzy",
-          "ano": "1997"
-        },
-        {
-          "titulo": "One Up the B‐Sides",
-          "ano": "1997"
         },
         {
           "titulo": "Down to Earth",
@@ -8259,19 +8884,11 @@
           "ano": "2010"
         },
         {
-          "titulo": "Live Montreal '81 King Biscuit Flower Hour",
-          "ano": "2018"
-        },
-        {
           "titulo": "Ordinary Man",
           "ano": "2020"
         },
         {
           "titulo": "Patient Number 9",
-          "ano": "2022"
-        },
-        {
-          "titulo": "Kansas City 1986: The Classic Missouri Broadcast",
           "ano": "2022"
         }
       ],
@@ -8281,7 +8898,194 @@
       "logo_fundo": "",
       "pais_iso": "GB",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "setlistfm": "https://www.setlist.fm/setlists/ozzy-osbourne-1bd681dc.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Retirement Sucks Tour: Pacaembu, São Paulo",
+          "anos": "2/9/1995",
+          "nota": "A primeira vinda ao Brasil, no Philips Monsters of Rock, com Alice Cooper, Megadeth e Faith No More no mesmo dia.",
+          "fonte": "https://www.ozzy.com/",
+          "imagem": "/img/bandas/ozzy-osbourne/turne-pacaembu-1995.webp",
+          "imagem_alt": "O Estádio do Pacaembu, em São Paulo",
+          "imagem_credito": "O Estádio do Pacaembu. Foto: Rodrigo Soldon, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Pacaembu_3.jpg"
+        },
+        {
+          "nome": "Retirement Sucks Tour: Metropolitan, Rio",
+          "anos": "6/9/1995",
+          "nota": "Quatro dias depois, o show no Rio.",
+          "fonte": "https://www.ozzy.com/",
+          "imagem": "/img/bandas/ozzy-osbourne/turne-metropolitan-rj-1995.webp",
+          "imagem_alt": "A casa de shows da Barra da Tijuca em noite de show",
+          "imagem_credito": "O antigo Metropolitan, já como Citibank Hall, em show do Oasis. Foto: Mariana Moreira, CC BY-SA 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Oasis_@_Citibank_Hall,_RJ_(3519954706).jpg"
+        },
+        {
+          "nome": "Scream World Tour no Brasil",
+          "anos": "30/3–9/4/2011",
+          "nota": "Cinco shows: Porto Alegre, São Paulo (Arena Anhembi), Brasília, Rio e Belo Horizonte.",
+          "fonte": "https://www.ozzy.com/",
+          "imagem": "/img/bandas/ozzy-osbourne/turne-anhembi-2011-2015.webp",
+          "imagem_alt": "Vista aérea do Anhembi, em São Paulo",
+          "imagem_credito": "O complexo do Anhembi visto do alto (2024). Foto: Pedu0303, CC0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Campo_de_Marte_e_Anhembi_2024.jpg"
+        },
+        {
+          "nome": "Monsters of Rock e Monsters Tour",
+          "anos": "abril de 2015",
+          "nota": "São Paulo, no dia de Ozzy, Judas Priest e Motörhead, depois Curitiba e Porto Alegre.",
+          "fonte": "https://www.setlist.fm/setlists/ozzy-osbourne-1bd681dc.html",
+          "imagem": "/img/bandas/ozzy-osbourne/turne-pedreira-2015-2018.webp",
+          "imagem_alt": "A Pedreira Paulo Leminski, em Curitiba",
+          "imagem_credito": "A Pedreira Paulo Leminski, em Curitiba. Foto: Gustavo L. Simianer Procat, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Pedreira_Paulo_Leminski_-_Curitiba_PR_(5517408663).jpg"
+        },
+        {
+          "nome": "No More Tours II no Brasil",
+          "anos": "2018",
+          "nota": "A turnê de despedida passou por São Paulo (Allianz Parque), Curitiba, Belo Horizonte (Mineirão) e Rio.",
+          "fonte": "https://www.setlist.fm/setlists/ozzy-osbourne-1bd681dc.html",
+          "imagem": "/img/bandas/ozzy-osbourne/turne-allianz-parque-2018.webp",
+          "imagem_alt": "O Allianz Parque em dia de jogo",
+          "imagem_credito": "O Allianz Parque, em São Paulo, em dia de jogo (2023). Foto: Genaron, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Palmeiras_2x1_Corinthians_-_Brasileir%C3%A3o_2023_-_Allianz_Parque.jpg"
+        },
+        {
+          "nome": "Back to the Beginning, Villa Park, Birmingham",
+          "anos": "5/7/2025",
+          "nota": "O último show: sem conseguir andar, cantou sentado num trono, com Zakk Wylde, Mike Inez, Tommy Clufetos e Adam Wakeman; depois, o último Black Sabbath com a formação original.",
+          "fonte": "https://en.wikipedia.org/wiki/Back_to_the_Beginning",
+          "imagem": "/img/bandas/ozzy-osbourne/turne-back-to-the-beginning-villa-park-2025.webp",
+          "imagem_alt": "O Villa Park lotado no Back to the Beginning",
+          "imagem_credito": "O Villa Park lotado no Back to the Beginning, 5 de julho de 2025. Foto: ImprovedWikiImprovment, CC0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Back_to_the_Beginning_2025_4.jpg"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Randy Rhoads",
+          "instrumento": "guitarra",
+          "equipamento": "Gibson Les Paul Custom 1974 Alpine White, a principal de estúdio e palco",
+          "regulagem": "Usava a chave seletora como killswitch",
+          "fonte": "https://equipboard.com/pros/randy-rhoads",
+          "imagem": "/img/bandas/ozzy-osbourne/setup-rhoads-les-paul-custom-1974.webp",
+          "imagem_alt": "Gibson Les Paul Custom de 1974",
+          "imagem_credito": "Uma Les Paul Custom de 1974, o modelo e o ano da dele (ilustrativa; a de Rhoads era branca). Foto: Ibanez Guy, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:1974_Gibson_Les_Paul_Custom.JPG"
+        },
+        {
+          "integrante": "Randy Rhoads",
+          "instrumento": "guitarra",
+          "equipamento": "Flying V de bolinhas feita por Karl Sandoval (1979), com captadores DiMarzio",
+          "fonte": "https://equipboard.com/pros/randy-rhoads"
+        },
+        {
+          "integrante": "Randy Rhoads",
+          "instrumento": "guitarra",
+          "equipamento": "Jackson Concorde, o protótipo desenhado com Grover Jackson em 1980–81 e origem do modelo Rhoads",
+          "fonte": "https://equipboard.com/pros/randy-rhoads",
+          "imagem": "/img/bandas/ozzy-osbourne/setup-jackson-rhoads.webp",
+          "imagem_alt": "Guitarra Jackson Rhoads",
+          "imagem_credito": "Uma Jackson Rhoads de série, descendente da Concorde (ilustrativa). Foto: Alexander Lesnitsky, CC0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Jackson_Rhoads_(2017-11_by_Alexander_Lesnitsky).jpg"
+        },
+        {
+          "integrante": "Randy Rhoads",
+          "instrumento": "amplificação",
+          "equipamento": "Marshall 1959 Super Lead 100 W, modificado para mais ganho; a Marshall relançou o modelo como 1959RR em 2008",
+          "fonte": "https://equipboard.com/pros/randy-rhoads",
+          "imagem": "/img/bandas/ozzy-osbourne/setup-rhoads-marshall-1959.webp",
+          "imagem_alt": "Pilhas de amplificadores Marshall",
+          "imagem_credito": "Amplificadores Marshall (ilustrativa). Foto: Jim J, domínio público, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Marshall_stacks_01_-_2017_NAMM_Show_(2017-01-22_11.00.36_by_Jim_J).jpg"
+        },
+        {
+          "integrante": "Randy Rhoads",
+          "instrumento": "pedais",
+          "equipamento": "MXR Distortion+ como boost, MXR EQ de 10 bandas, Stereo Chorus e Flanger",
+          "fonte": "https://equipboard.com/pros/randy-rhoads",
+          "imagem": "/img/bandas/ozzy-osbourne/setup-rhoads-mxr-distortion-plus.webp",
+          "imagem_alt": "Pedal MXR Distortion+ de 1979",
+          "imagem_credito": "Um MXR Distortion+ de 1979 (ilustrativa). Foto: tpeck111, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:1979_MXR_Distortion_%2B.jpg"
+        },
+        {
+          "integrante": "Zakk Wylde",
+          "instrumento": "guitarra",
+          "equipamento": "\"The Grail\", Gibson Les Paul Custom 1981 com a pintura de alvo e captadores EMG 81/85",
+          "fonte": "https://tonelify.com/guitarists/zakk-wylde"
+        },
+        {
+          "integrante": "Zakk Wylde",
+          "instrumento": "amplificação",
+          "equipamento": "Dois Marshall JCM800 2203 de 100 W em estéreo",
+          "fonte": "https://tonelify.com/guitarists/zakk-wylde",
+          "imagem": "/img/bandas/ozzy-osbourne/setup-zakk-marshall-jcm800.webp",
+          "imagem_alt": "Amplificador Marshall JCM800",
+          "imagem_credito": "Um Marshall JCM800, o modelo (ilustrativa). Foto: John2112, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Marshall_JCM800_amplifier.jpg"
+        },
+        {
+          "integrante": "Zakk Wylde",
+          "instrumento": "pedais",
+          "equipamento": "Boss SD-1, Boss CH-1 sempre ligado, wah Cry Baby e Dunlop Rotovibe",
+          "fonte": "https://tonelify.com/guitarists/zakk-wylde",
+          "imagem": "/img/bandas/ozzy-osbourne/setup-zakk-boss-ch1.webp",
+          "imagem_alt": "Pedal Boss CH-1 Super Chorus",
+          "imagem_credito": "Boss CH-1 Super Chorus, o chorus da lista (ilustrativa). Foto: Kuriosatempel, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Boss_CH-1_Super_Chorus.jpg"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "Em Des Moines, em 20/1/1982, mordeu a cabeça de um morcego jogado no palco achando que era de borracha, e tomou vacina antirrábica depois do show.",
+          "fonte": "https://en.wikipedia.org/wiki/Ozzy_Osbourne"
+        },
+        {
+          "fato": "Meses antes, numa reunião com a CBS em Los Angeles, mordeu a cabeça de uma pomba que devia soltar como gesto de paz.",
+          "fonte": "https://en.wikipedia.org/wiki/Ozzy_Osbourne"
+        },
+        {
+          "fato": "A banda solo se chamou Blizzard of Ozz nas primeiras semanas; o nome virou título do disco de estreia.",
+          "fonte": "https://en.wikipedia.org/wiki/Ozzy_Osbourne"
+        },
+        {
+          "fato": "Está duas vezes no Rock & Roll Hall of Fame: com o Black Sabbath (2006) e solo (2024).",
+          "fonte": "https://en.wikipedia.org/wiki/Ozzy_Osbourne"
+        },
+        {
+          "fato": "Patient Number 9, o último disco, ganhou o Grammy de Melhor Álbum de Rock em 2023.",
+          "fonte": "https://en.wikipedia.org/wiki/Ozzy_Osbourne"
+        },
+        {
+          "fato": "O reality The Osbournes (MTV, 2002–2005) fez da família um fenômeno da TV.",
+          "fonte": "https://en.wikipedia.org/wiki/Ozzy_Osbourne"
+        },
+        {
+          "fato": "Na turnê de The Ultimate Sin, em 1986, a banda de abertura nos Estados Unidos era o Metallica.",
+          "fonte": "https://en.wikipedia.org/wiki/Ozzy_Osbourne"
+        }
+      ],
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Ozzy_Osbourne_%26_Blasko.jpg",
+      "perfis": [
+        {
+          "rede": "x",
+          "arroba": "OzzyOsbourne",
+          "url": "https://x.com/OzzyOsbourne",
+          "status": "confirmado",
+          "conferido_em": "2026-12-10",
+          "fonte": "feed no site oficial"
+        },
+        {
+          "rede": "facebook",
+          "arroba": "ozzyosbourne",
+          "url": "https://www.facebook.com/ozzyosbourne",
+          "status": "confirmado",
+          "conferido_em": "2026-12-10",
+          "fonte": "rodapé do site oficial"
+        }
+      ]
     },
     {
       "nome": "Parafuso Silvestre",
@@ -10399,13 +11203,19 @@
       "tipo": "artista",
       "cena": "clássica",
       "pais": "Brasil",
-      "cidade": "",
+      "cidade": "Salvador",
       "inicio": "1945-06-28",
       "fim": "1989-08-21",
       "estilos": [
-        "rock"
+        "rock",
+        "rockabilly",
+        "baião",
+        "rock psicodélico",
+        "folk rock",
+        "country rock",
+        "blues"
       ],
-      "texto": "",
+      "texto": "Raul Santos Seixas (1945–1989), o Maluco Beleza, nasceu em Salvador e é o pai fundador do rock brasileiro. Menino que ouvia Luiz Gonzaga nas praças e Elvis Presley e Little Richard nos discos emprestados dos amigos do consulado americano, formou em 1963 a banda que viraria Os Panteras e estreou em disco em 1968 com Raulzito e os Panteras — um fracasso que o jogou de volta a Salvador e, depois, à cadeira de produtor da CBS, onde produziu meio elenco da Jovem Guarda enquanto compunha escondido a própria revolução. A virada veio em 1972–73: finalista do Festival Internacional da Canção, sensação do festival Phono 73 e, em 1973, Krig-ha, Bandolo!, o disco de \"Ouro de Tolo\", \"Mosca na Sopa\" e \"Metamorfose Ambulante\", que misturou rock'n'roll e baião como ninguém tinha feito no Brasil.\n\nCom o letrista Paulo Coelho, Raul ergueu a fase de ouro — Gita (1974), Novo Aeon (1975), Há 10 Mil Anos Atrás (1976) — e a Sociedade Alternativa, sua utopia mística inspirada em Aleister Crowley. A ditadura leu aquilo como conspiração: em 1974, Raul e Paulo Coelho foram presos e torturados pelo DOPS e exilados para os Estados Unidos; foi o sucesso de Gita nas rádios que forçou o regime a deixar Raul voltar. Nos anos 1980, entre internações pelo alcoolismo e trocas de gravadora, ele seguiu entregando discos que vendiam — Raul Seixas (1983), o do \"Carimbador Maluco\", Metrô Linha 743 (1984), Uah-Bap-Lu-Bap-Lah-Béin-Bum! (1987) — até a última parceria, com o discípulo Marcelo Nova: duas turnês pelo Brasil e A Panela do Diabo (1989), lançado dois dias antes de sua morte, em 21/08/1989. Foram 17 discos em 26 anos de carreira — e um culto que não parou de crescer desde então: até hoje, em show de qualquer banda no Brasil, alguém grita \"Toca Raul!\".",
       "site": "https://www.raulseixas.com.br/",
       "instagram": "https://www.instagram.com/raulseixasnaweb/",
       "youtube": "https://www.youtube.com/channel/UCF_ZemMVw8G6Kko3IeNtDCw",
@@ -10419,10 +11229,55 @@
       "wikidata": "Q1392583",
       "ativa": true,
       "foto_url": "",
-      "integrantes": [],
+      "integrantes": [
+        {
+          "nome": "Os Panteras",
+          "funcao": "a banda de Salvador (Mariano Lanat, Eládio Gilbraz e Carleba)",
+          "desde": "1963",
+          "ate": "1968"
+        },
+        {
+          "nome": "Paulo Coelho",
+          "funcao": "parceiro nas letras",
+          "desde": "1973",
+          "ate": "1978"
+        },
+        {
+          "nome": "Rick Ferreira",
+          "funcao": "guitarra, em todos os discos a partir de Gita",
+          "desde": "1974",
+          "ate": "1989"
+        },
+        {
+          "nome": "Cláudio Roberto",
+          "funcao": "parceiro de composição",
+          "desde": "1977",
+          "ate": "1989"
+        },
+        {
+          "nome": "Kika Seixas",
+          "funcao": "parceira em Metrô Linha 743",
+          "desde": "1984",
+          "ate": "1984"
+        },
+        {
+          "nome": "Marcelo Nova",
+          "funcao": "parceiro e banda Envergadura Moral nas últimas turnês",
+          "desde": "1987",
+          "ate": "1989"
+        }
+      ],
       "discografia": [
         {
-          "titulo": "Os 24 maiores sucessos da era do rock",
+          "titulo": "Raulzito e os Panteras",
+          "ano": "1968"
+        },
+        {
+          "titulo": "Sociedade da Grã-Ordem Kavernista Apresenta Sessão das 10",
+          "ano": "1971"
+        },
+        {
+          "titulo": "Os 24 Maiores Sucessos da Era do Rock",
           "ano": "1973"
         },
         {
@@ -10446,15 +11301,15 @@
           "ano": "1977"
         },
         {
-          "titulo": "O dia em que a Terra parou",
+          "titulo": "O Dia em que a Terra Parou",
           "ano": "1977"
         },
         {
-          "titulo": "Mata virgem",
+          "titulo": "Mata Virgem",
           "ano": "1978"
         },
         {
-          "titulo": "Por quem os sinos dobram",
+          "titulo": "Por Quem os Sinos Dobram",
           "ano": "1979"
         },
         {
@@ -10466,7 +11321,7 @@
           "ano": "1983"
         },
         {
-          "titulo": "Metrô linha 743",
+          "titulo": "Metrô Linha 743",
           "ano": "1984"
         },
         {
@@ -10474,16 +11329,12 @@
           "ano": "1987"
         },
         {
-          "titulo": "A pedra do Gênesis",
+          "titulo": "A Pedra do Gênesis",
           "ano": "1988"
         },
         {
-          "titulo": "A panela do Diabo",
+          "titulo": "A Panela do Diabo",
           "ano": "1989"
-        },
-        {
-          "titulo": "20 Anos Sem Raul",
-          "ano": "2009"
         }
       ],
       "logo": "",
@@ -10492,7 +11343,104 @@
       "logo_fundo": "",
       "pais_iso": "BR",
       "escala": "nacional",
-      "selo": ""
+      "selo": "",
+      "setlistfm": "https://www.setlist.fm/setlists/raul-seixas-6bd6d23e.html",
+      "turnes_marcantes": [
+        {
+          "nome": "VII Festival Internacional da Canção, Maracanãzinho",
+          "anos": "1972",
+          "nota": "Duas músicas finalistas, uma delas Let Me Sing, Let Me Sing, cantada por ele; o desempenho rendeu o contrato com a Philips.",
+          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas"
+        },
+        {
+          "nome": "Phono 73, Anhembi, São Paulo",
+          "anos": "12/5/1973",
+          "nota": "No festival da Phonogram, virou a sensação do elenco da gravadora; o show saiu no LP do evento.",
+          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas"
+        },
+        {
+          "nome": "Festival Ritmo Alucinante, Rio",
+          "anos": "1975",
+          "nota": "Leu um manifesto e cantou Sociedade Alternativa; o festival foi filmado e saiu em disco.",
+          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas"
+        },
+        {
+          "nome": "Praia do Gonzaga, Santos",
+          "anos": "1982",
+          "nota": "Show na praia para mais de 150 mil pessoas.",
+          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas"
+        },
+        {
+          "nome": "Turnês Anestesia e A Panela do Diabo, com Marcelo Nova",
+          "anos": "1988–1989",
+          "nota": "A volta aos palcos depois de três anos. O último show da carreira foi no Ginásio Nilson Nelson, em Brasília, em 13/8/1989.",
+          "fonte": "https://pt.wikipedia.org/wiki/A_Panela_do_Diabo"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Raul Seixas",
+          "instrumento": "guitarra",
+          "equipamento": "Gibson ES-335, de 1973 a 1977",
+          "regulagem": "Informação de fonte única",
+          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas"
+        },
+        {
+          "integrante": "Raul Seixas",
+          "instrumento": "violão",
+          "equipamento": "Violão Guild de 1954, de 1977 a 1989",
+          "regulagem": "Informação de fonte única",
+          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "Antes da fama, foi produtor da CBS e trabalhou com Jerry Adriani, Wanderléia e Renato e seus Blue Caps.",
+          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas"
+        },
+        {
+          "fato": "Os 24 Maiores Sucessos da Era do Rock (1973) saiu creditado a uma banda fictícia, a Rock Generation: a gravadora não deixou ele assinar.",
+          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas"
+        },
+        {
+          "fato": "Foi o primeiro artista brasileiro com um LP organizado por fã-clube: Let Me Sing My Rock-and-Roll (1985), do Raul Rock Club.",
+          "fonte": "https://www.allmusic.com/artist/raul-seixas-mn0000795781"
+        },
+        {
+          "fato": "Carimbador Maluco nasceu num especial infantil da Globo, o Plunct, Plact, Zuuum (1983).",
+          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas"
+        },
+        {
+          "fato": "Em 1974, por causa da Sociedade Alternativa, ele e Paulo Coelho foram presos e saíram do país para os Estados Unidos.",
+          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas"
+        },
+        {
+          "fato": "No Rock in Rio de 2013, Bruce Springsteen abriu o show cantando Sociedade Alternativa.",
+          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas"
+        },
+        {
+          "fato": "Em 2025, nos 80 anos do nascimento, a vida dele virou a série Raul Seixas: Eu Sou, no Globoplay.",
+          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas"
+        }
+      ],
+      "perfis": [
+        {
+          "rede": "facebook",
+          "arroba": "raulseixasnaweb",
+          "url": "https://www.facebook.com/raulseixasnaweb",
+          "status": "confirmado",
+          "conferido_em": "2026-12-10",
+          "fonte": "Last.fm e descrições oficiais da Universal"
+        },
+        {
+          "rede": "x",
+          "arroba": "raulseixasnaweb",
+          "url": "https://x.com/raulseixasnaweb",
+          "status": "confirmado",
+          "conferido_em": "2026-12-10",
+          "fonte": "Last.fm"
+        }
+      ]
     },
     {
       "nome": "Rita Lee",

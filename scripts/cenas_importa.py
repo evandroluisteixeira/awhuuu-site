@@ -77,6 +77,8 @@ def extra(tipo, nome, item, cidade=""):
             if f:
                 item["foto"] = f
                 item["foto_credito"] = c.get("credito") or ""
+                if c.get("foto_fonte"):
+                    item["foto_fonte"] = c["foto_fonte"]
     item.update(EXTRA.get(tipo, {}).get(slug(nome), {}))
     return item
 
