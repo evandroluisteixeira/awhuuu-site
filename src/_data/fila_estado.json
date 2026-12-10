@@ -1,438 +1,433 @@
 {
- "_leia": "Gerado pelo robô. Itens da fila já agendados no Buffer (no_buffer), ou cuja hora passou (perdido).",
- "itens": {
-  "achado:jaqueta-couro:facebook": {
-   "situacao": "no_buffer",
-   "em": "2026-12-04T12:45"
-  },
-  "achado:jaqueta-couro:instagram": {
-   "situacao": "no_buffer",
-   "em": "2026-12-04T12:45"
-  },
-  "avulso:20261205T1800:facebook": {
-   "situacao": "no_buffer",
-   "em": "2026-12-04T12:45"
-  },
-  "avulso:20261205T1800:instagram": {
-   "situacao": "no_buffer",
-   "em": "2026-12-04T12:45"
-  },
-  "avulso:20261205T1830:tiktok": {
-   "situacao": "no_buffer",
-   "em": "2026-12-04T12:45"
-  },
-  "achado:nirvana-unplugged:facebook": {
-   "situacao": "perdido",
-   "em": "2026-12-04T12:52-03:00"
-  },
-  "achado:nirvana-unplugged:instagram": {
-   "situacao": "perdido",
-   "em": "2026-12-04T12:52-03:00"
-  },
-  "achado:kiss-destroyer:facebook": {
-   "situacao": "perdido",
-   "em": "2026-12-04T12:52-03:00"
-  },
-  "achado:kiss-destroyer:instagram": {
-   "situacao": "perdido",
-   "em": "2026-12-04T12:52-03:00"
-  },
-  "avulso:20261206T1200:instagram": {
-   "situacao": "no_buffer",
-   "em": "2026-12-04T13:10",
-   "obs": "já estava no Buffer desde 25/11"
-  },
-  "avulso:20261207T2000:instagram": {
-   "situacao": "no_buffer",
-   "em": "2026-12-04T13:10",
-   "obs": "já estava no Buffer desde 25/11"
-  },
-  "avulso:20261205T2000:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b12e544955a075d98a9e049",
-   "em": "2026-12-04T13:07-03:00"
-  },
-  "avulso:20261205T2000:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b12e54410d0500bceb43e63",
-   "em": "2026-12-04T13:07-03:00"
-  },
-  "avulso:20261205T2030:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b12e54710d0500bceb43f1f",
-   "em": "2026-12-04T13:07-03:00"
-  },
-  "avulso:20261205T2130:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b12e5491417299ecc04405c",
-   "em": "2026-12-04T13:07-03:00"
-  },
-  "avulso:20261205T2130:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b12e54a10d0500bceb440c4",
-   "em": "2026-12-04T13:07-03:00"
-  },
-  "achado:raul-krig-ha:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b12e54a41f94409ba108c84",
-   "em": "2026-12-04T13:07-03:00"
-  },
-  "avulso:20261206T1200:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b12e54b545495889726c5c4",
-   "em": "2026-12-04T13:07-03:00"
-  },
-  "achado:raul-krig-ha:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b12e54caff190f1c33b495e",
-   "em": "2026-12-04T13:07-03:00"
-  },
-  "avulso:20261206T1900:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b12e54d10d0500bceb4464b",
-   "em": "2026-12-04T13:07-03:00"
-  },
-  "avulso:20261206T1900:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b12e54e955a075d98a9e437",
-   "em": "2026-12-04T13:07-03:00"
-  },
-  "avulso:20261206T2000:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b12e54f1417299ecc0444ef",
-   "em": "2026-12-04T13:07-03:00"
-  },
-  "avulso:20261206T2030:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b12e55210d0500bceb44855",
-   "em": "2026-12-04T13:07-03:00"
-  },
-  "achado:ozzy-blizzard:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b12e5531417299ecc0448c6",
-   "em": "2026-12-04T13:07-03:00"
-  },
-  "avulso:20261207T1800:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b12e555955a075d98a9e9d6",
-   "em": "2026-12-04T13:07-03:00"
-  },
-  "avulso:20261207T1830:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b12e557545495889726d645",
-   "em": "2026-12-04T13:07-03:00"
-  },
-  "avulso:20261208T1230:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b12e5591417299ecc04530d",
-   "em": "2026-12-04T13:07-03:00"
-  },
-  "avulso:20261205T2130:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b134d31553e4aa09ccbce19",
-   "em": "2026-12-04T20:30-03:00"
-  },
-  "avulso:20261206T1900:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b134d327dfe7571aa0c8eab",
-   "em": "2026-12-04T20:30-03:00"
-  },
-  "avulso:20261206T2000:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b134d33a9e9f3efc0e17605",
-   "em": "2026-12-04T20:30-03:00"
-  },
-  "achado:ozzy-blizzard:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b134d33553e4aa09ccbd03f",
-   "em": "2026-12-04T20:30-03:00"
-  },
-  "achado:ozzy-blizzard:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b139666eaa13026b63cdcb8",
-   "em": "2026-12-05T01:43-03:00"
-  },
-  "avulso:20261207T1800:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b14898c6f7991d6c5e8407c",
-   "em": "2026-12-05T19:00-03:00"
-  },
-  "avulso:20261207T2000:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b14898d1835e1e9e9edcee8",
-   "em": "2026-12-05T19:00-03:00"
-  },
-  "achado:queen-opera:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b14898d8f3fff7d72924f10",
-   "em": "2026-12-05T19:00-03:00"
-  },
-  "achado:queen-opera:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b14898e1835e1e9e9edd008",
-   "em": "2026-12-05T19:00-03:00"
-  },
-  "avulso:20261208T2030:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b1489916f7991d6c5e8440c",
-   "em": "2026-12-05T19:00-03:00"
-  },
-  "avulso:20261208T1200:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b14d6696f7991d6c50b1cfc",
-   "em": "2026-12-06T00:28-03:00"
-  },
-  "avulso:20261208T1200:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b14d6698f3fff7d72b55fa7",
-   "em": "2026-12-06T00:28-03:00"
-  },
-  "avulso:20261208T2000:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b14d66ab4760ec00e3f9f18",
-   "em": "2026-12-06T00:28-03:00"
-  },
-  "avulso:20261208T2000:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b14d66a1c202fc1dc4cb2e2",
-   "em": "2026-12-06T00:28-03:00"
-  },
-  "avulso:20261209T1900:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b14d66b917a597feb83c97f",
-   "em": "2026-12-06T00:28-03:00"
-  },
-  "achado:led-zeppelin-iv:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b15cb9fe86a979a5a5ca626",
-   "em": "2026-12-06T17:54-03:00"
-  },
-  "avulso:20261209T1900:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b15cba05a62e4e01aeba3d7",
-   "em": "2026-12-06T17:54-03:00"
-  },
-  "avulso:20261209T1900:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b15cba016ab0e50caabfd0b",
-   "em": "2026-12-06T17:54-03:00"
-  },
-  "materia:led-zeppelin-o2:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b15cba15a62e4e01aeba450",
-   "em": "2026-12-06T17:54-03:00"
-  },
-  "materia:led-zeppelin-o2:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b161f8f33eb5c4cdc660032",
-   "em": "2026-12-06T23:53-03:00"
-  },
-  "materia:led-zeppelin-o2:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b161f9033eb5c4cdc66005e",
-   "em": "2026-12-06T23:53-03:00"
-  },
-  "achado:guitarra-konig:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b161f90214dac020930f322",
-   "em": "2026-12-06T23:53-03:00"
-  },
-  "avulso:20261210T1700:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b161f921a952c2c384225e7",
-   "em": "2026-12-06T23:53-03:00"
-  },
-  "materia:sister-rosetta-tharpe:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b161f9333eb5c4cdc66011d",
-   "em": "2026-12-06T23:53-03:00"
-  },
-  "avulso:20261210T1700:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b177d9dfefd84487b3bfbbc",
-   "em": "2026-12-08T00:46-03:00"
-  },
-  "avulso:20261210T1700:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b177d9eca111b1e87286afc",
-   "em": "2026-12-08T00:46-03:00"
-  },
-  "materia:sister-rosetta-tharpe:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b177d9e8f7a00e624eef1da",
-   "em": "2026-12-08T00:46-03:00"
-  },
-  "materia:sister-rosetta-tharpe:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b177d9f633bd0885babf218",
-   "em": "2026-12-08T00:46-03:00"
-  },
-  "achado:elvis-30-hits:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b177d9f8f7a00e624eef209",
-   "em": "2026-12-08T00:46-03:00"
-  },
-  "materia:hound-dog:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b177da22b7208a761420828",
-   "em": "2026-12-08T00:46-03:00"
-  },
-  "materia:hound-dog:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b1827e8d136b16f6383142f",
-   "em": "2026-12-08T12:53-03:00"
-  },
-  "materia:hound-dog:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b1827e9d136b16f63831486",
-   "em": "2026-12-08T12:53-03:00"
-  },
-  "avulso:20261212T1700:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b1827ea3fa2347817b20235",
-   "em": "2026-12-08T12:53-03:00"
-  },
-  "achado:giannini-g100:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b18b7b69deff8d778d80279",
-   "em": "2026-12-08T23:06-03:00"
-  },
-  "avulso:20261212T1800:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b18b7b7ee4647a4ea493495",
-   "em": "2026-12-08T23:06-03:00"
-  },
-  "achado:led-zeppelin-iv:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b1943e173ef17ce773b14a0",
-   "em": "2026-12-09T09:04-03:00"
-  },
-  "achado:led-zeppelin-iv:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b1943e1f3e8b9b7ac0bad92",
-   "em": "2026-12-09T09:04-03:00"
-  },
-  "achado:guitarra-konig:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b1943e273ef17ce773b155d",
-   "em": "2026-12-09T09:04-03:00"
-  },
-  "achado:elvis-30-hits:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b1943e373ef17ce773b15ae",
-   "em": "2026-12-09T09:04-03:00"
-  },
-  "achado:elvis-30-hits:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b1943e3feb2b80ed48ae5f3",
-   "em": "2026-12-09T09:04-03:00"
-  },
-  "achado:giannini-g100:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b1943e4476b8ea7be09a32e",
-   "em": "2026-12-09T09:04-03:00"
-  },
-  "bonde:2026-12-11:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b19632b2e24f26c52606c4a",
-   "em": "2026-12-09T11:18-03:00"
-  },
-  "bonde:2026-12-11:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b19632c2da881bfe6bcdde1",
-   "em": "2026-12-09T11:18-03:00"
-  },
-  "bonde:2026-12-11:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b19632cdbc5704602a08203",
-   "em": "2026-12-09T11:18-03:00"
-  },
-  "avulso:20261212T1700:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b19739020c8418ff30cad24",
-   "em": "2026-12-09T12:28-03:00"
-  },
-  "avulso:20261212T1700:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b1973907602ba67a6508a4e",
-   "em": "2026-12-09T12:28-03:00"
-  },
-  "achado:baixo-hofner-mini:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b1991eea4524766a8d828b9",
-   "em": "2026-12-09T14:37-03:00"
-  },
-  "avulso:20261212T1800:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b19d58b03c5bc798ebe0629",
-   "em": "2026-12-09T19:26-03:00"
-  },
-  "avulso:20261212T1800:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b19d58b03c5bc798ebe062b",
-   "em": "2026-12-09T19:26-03:00"
-  },
-  "materia:cavern-club:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b19d58cc48a8497395fbdab",
-   "em": "2026-12-09T19:26-03:00"
-  },
-  "achado:kit-guitarra-bravo:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b1a3f55eaf8fcd7aca8f74f",
-   "em": "2026-12-10T02:57-03:00"
-  },
-  "achado:kit-guitarra-bravo:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b1a3f55563a660e279ed335",
-   "em": "2026-12-10T02:57-03:00"
-  },
-  "materia:the-number-of-the-beast:tiktok": {
-   "situacao": "no_buffer",
-   "buffer": "6b1a3f56263843d08b43341b",
-   "em": "2026-12-10T02:57-03:00"
-  },
-  "achado:nirvana-unplugged:story": {
-   "situacao": "perdido",
-   "em": "2026-12-10T15:16-03:00"
-  },
-  "achado:kiss-destroyer:story": {
-   "situacao": "perdido",
-   "em": "2026-12-10T15:16-03:00"
-  },
-  "achado:jaqueta-couro:story": {
-   "situacao": "perdido",
-   "em": "2026-12-10T15:16-03:00"
-  },
-  "achado:raul-krig-ha:story": {
-   "situacao": "perdido",
-   "em": "2026-12-10T15:16-03:00"
-  },
-  "achado:ozzy-blizzard:story": {
-   "situacao": "perdido",
-   "em": "2026-12-10T15:16-03:00"
-  },
-  "achado:queen-opera:story": {
-   "situacao": "perdido",
-   "em": "2026-12-10T15:16-03:00"
-  },
-  "achado:led-zeppelin-iv:story": {
-   "situacao": "perdido",
-   "em": "2026-12-10T15:16-03:00"
-  },
-  "materia:led-zeppelin-o2:story": {
-   "situacao": "perdido",
-   "em": "2026-12-10T15:16-03:00"
-  },
-  "achado:guitarra-konig:story": {
-   "situacao": "no_buffer",
-   "buffer": "6b1aec6a7e13a012529d1aae",
-   "em": "2026-12-10T15:16-03:00"
-  },
-  "avulso:20261213T1800:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b1aec6b469d3ea2d4f1adf5",
-   "em": "2026-12-10T15:16-03:00"
+  "_leia": "Gerado pelo robô. Itens da fila já agendados no Buffer (no_buffer), ou cuja hora passou (perdido).",
+  "itens": {
+    "achado:jaqueta-couro:facebook": {
+      "situacao": "no_buffer",
+      "em": "2026-12-04T12:45"
+    },
+    "achado:jaqueta-couro:instagram": {
+      "situacao": "no_buffer",
+      "em": "2026-12-04T12:45"
+    },
+    "avulso:20261205T1800:facebook": {
+      "situacao": "no_buffer",
+      "em": "2026-12-04T12:45"
+    },
+    "avulso:20261205T1800:instagram": {
+      "situacao": "no_buffer",
+      "em": "2026-12-04T12:45"
+    },
+    "avulso:20261205T1830:tiktok": {
+      "situacao": "no_buffer",
+      "em": "2026-12-04T12:45"
+    },
+    "achado:nirvana-unplugged:facebook": {
+      "situacao": "perdido",
+      "em": "2026-12-04T12:52-03:00"
+    },
+    "achado:nirvana-unplugged:instagram": {
+      "situacao": "perdido",
+      "em": "2026-12-04T12:52-03:00"
+    },
+    "achado:kiss-destroyer:facebook": {
+      "situacao": "perdido",
+      "em": "2026-12-04T12:52-03:00"
+    },
+    "achado:kiss-destroyer:instagram": {
+      "situacao": "perdido",
+      "em": "2026-12-04T12:52-03:00"
+    },
+    "avulso:20261206T1200:instagram": {
+      "situacao": "no_buffer",
+      "em": "2026-12-04T13:10",
+      "obs": "já estava no Buffer desde 25/11"
+    },
+    "avulso:20261207T2000:instagram": {
+      "situacao": "no_buffer",
+      "em": "2026-12-04T13:10",
+      "obs": "já estava no Buffer desde 25/11"
+    },
+    "avulso:20261205T2000:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b12e544955a075d98a9e049",
+      "em": "2026-12-04T13:07-03:00"
+    },
+    "avulso:20261205T2000:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b12e54410d0500bceb43e63",
+      "em": "2026-12-04T13:07-03:00"
+    },
+    "avulso:20261205T2030:tiktok": {
+      "situacao": "no_buffer",
+      "buffer": "6b12e54710d0500bceb43f1f",
+      "em": "2026-12-04T13:07-03:00"
+    },
+    "avulso:20261205T2130:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b12e5491417299ecc04405c",
+      "em": "2026-12-04T13:07-03:00"
+    },
+    "avulso:20261205T2130:tiktok": {
+      "situacao": "no_buffer",
+      "buffer": "6b12e54a10d0500bceb440c4",
+      "em": "2026-12-04T13:07-03:00"
+    },
+    "achado:raul-krig-ha:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b12e54a41f94409ba108c84",
+      "em": "2026-12-04T13:07-03:00"
+    },
+    "avulso:20261206T1200:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b12e54b545495889726c5c4",
+      "em": "2026-12-04T13:07-03:00"
+    },
+    "achado:raul-krig-ha:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b12e54caff190f1c33b495e",
+      "em": "2026-12-04T13:07-03:00"
+    },
+    "avulso:20261206T1900:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b12e54d10d0500bceb4464b",
+      "em": "2026-12-04T13:07-03:00"
+    },
+    "avulso:20261206T1900:tiktok": {
+      "situacao": "no_buffer",
+      "buffer": "6b12e54e955a075d98a9e437",
+      "em": "2026-12-04T13:07-03:00"
+    },
+    "avulso:20261206T2000:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b12e54f1417299ecc0444ef",
+      "em": "2026-12-04T13:07-03:00"
+    },
+    "avulso:20261206T2030:tiktok": {
+      "situacao": "no_buffer",
+      "buffer": "6b12e55210d0500bceb44855",
+      "em": "2026-12-04T13:07-03:00"
+    },
+    "achado:ozzy-blizzard:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b12e5531417299ecc0448c6",
+      "em": "2026-12-04T13:07-03:00"
+    },
+    "avulso:20261207T1800:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b12e555955a075d98a9e9d6",
+      "em": "2026-12-04T13:07-03:00"
+    },
+    "avulso:20261207T1830:tiktok": {
+      "situacao": "no_buffer",
+      "buffer": "6b12e557545495889726d645",
+      "em": "2026-12-04T13:07-03:00"
+    },
+    "avulso:20261208T1230:tiktok": {
+      "situacao": "no_buffer",
+      "buffer": "6b12e5591417299ecc04530d",
+      "em": "2026-12-04T13:07-03:00"
+    },
+    "avulso:20261205T2130:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b134d31553e4aa09ccbce19",
+      "em": "2026-12-04T20:30-03:00"
+    },
+    "avulso:20261206T1900:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b134d327dfe7571aa0c8eab",
+      "em": "2026-12-04T20:30-03:00"
+    },
+    "avulso:20261206T2000:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b134d33a9e9f3efc0e17605",
+      "em": "2026-12-04T20:30-03:00"
+    },
+    "achado:ozzy-blizzard:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b134d33553e4aa09ccbd03f",
+      "em": "2026-12-04T20:30-03:00"
+    },
+    "achado:ozzy-blizzard:tiktok": {
+      "situacao": "no_buffer",
+      "buffer": "6b139666eaa13026b63cdcb8",
+      "em": "2026-12-05T01:43-03:00"
+    },
+    "avulso:20261207T1800:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b14898c6f7991d6c5e8407c",
+      "em": "2026-12-05T19:00-03:00"
+    },
+    "avulso:20261207T2000:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b14898d1835e1e9e9edcee8",
+      "em": "2026-12-05T19:00-03:00"
+    },
+    "achado:queen-opera:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b14898d8f3fff7d72924f10",
+      "em": "2026-12-05T19:00-03:00"
+    },
+    "achado:queen-opera:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b14898e1835e1e9e9edd008",
+      "em": "2026-12-05T19:00-03:00"
+    },
+    "avulso:20261208T2030:tiktok": {
+      "situacao": "no_buffer",
+      "buffer": "6b1489916f7991d6c5e8440c",
+      "em": "2026-12-05T19:00-03:00"
+    },
+    "avulso:20261208T1200:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b14d6696f7991d6c50b1cfc",
+      "em": "2026-12-06T00:28-03:00"
+    },
+    "avulso:20261208T1200:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b14d6698f3fff7d72b55fa7",
+      "em": "2026-12-06T00:28-03:00"
+    },
+    "avulso:20261208T2000:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b14d66ab4760ec00e3f9f18",
+      "em": "2026-12-06T00:28-03:00"
+    },
+    "avulso:20261208T2000:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b14d66a1c202fc1dc4cb2e2",
+      "em": "2026-12-06T00:28-03:00"
+    },
+    "avulso:20261209T1900:tiktok": {
+      "situacao": "no_buffer",
+      "buffer": "6b14d66b917a597feb83c97f",
+      "em": "2026-12-06T00:28-03:00"
+    },
+    "achado:led-zeppelin-iv:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b15cb9fe86a979a5a5ca626",
+      "em": "2026-12-06T17:54-03:00"
+    },
+    "avulso:20261209T1900:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b15cba05a62e4e01aeba3d7",
+      "em": "2026-12-06T17:54-03:00"
+    },
+    "avulso:20261209T1900:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b15cba016ab0e50caabfd0b",
+      "em": "2026-12-06T17:54-03:00"
+    },
+    "materia:led-zeppelin-o2:tiktok": {
+      "situacao": "no_buffer",
+      "buffer": "6b15cba15a62e4e01aeba450",
+      "em": "2026-12-06T17:54-03:00"
+    },
+    "materia:led-zeppelin-o2:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b161f8f33eb5c4cdc660032",
+      "em": "2026-12-06T23:53-03:00"
+    },
+    "materia:led-zeppelin-o2:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b161f9033eb5c4cdc66005e",
+      "em": "2026-12-06T23:53-03:00"
+    },
+    "achado:guitarra-konig:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b161f90214dac020930f322",
+      "em": "2026-12-06T23:53-03:00"
+    },
+    "avulso:20261210T1700:tiktok": {
+      "situacao": "no_buffer",
+      "buffer": "6b161f921a952c2c384225e7",
+      "em": "2026-12-06T23:53-03:00"
+    },
+    "materia:sister-rosetta-tharpe:tiktok": {
+      "situacao": "no_buffer",
+      "buffer": "6b161f9333eb5c4cdc66011d",
+      "em": "2026-12-06T23:53-03:00"
+    },
+    "avulso:20261210T1700:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b177d9dfefd84487b3bfbbc",
+      "em": "2026-12-08T00:46-03:00"
+    },
+    "avulso:20261210T1700:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b177d9eca111b1e87286afc",
+      "em": "2026-12-08T00:46-03:00"
+    },
+    "materia:sister-rosetta-tharpe:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b177d9e8f7a00e624eef1da",
+      "em": "2026-12-08T00:46-03:00"
+    },
+    "materia:sister-rosetta-tharpe:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b177d9f633bd0885babf218",
+      "em": "2026-12-08T00:46-03:00"
+    },
+    "achado:elvis-30-hits:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b177d9f8f7a00e624eef209",
+      "em": "2026-12-08T00:46-03:00"
+    },
+    "materia:hound-dog:tiktok": {
+      "situacao": "no_buffer",
+      "buffer": "6b177da22b7208a761420828",
+      "em": "2026-12-08T00:46-03:00"
+    },
+    "materia:hound-dog:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b1827e8d136b16f6383142f",
+      "em": "2026-12-08T12:53-03:00"
+    },
+    "materia:hound-dog:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b1827e9d136b16f63831486",
+      "em": "2026-12-08T12:53-03:00"
+    },
+    "avulso:20261212T1700:tiktok": {
+      "situacao": "no_buffer",
+      "buffer": "6b1827ea3fa2347817b20235",
+      "em": "2026-12-08T12:53-03:00"
+    },
+    "achado:giannini-g100:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b18b7b69deff8d778d80279",
+      "em": "2026-12-08T23:06-03:00"
+    },
+    "avulso:20261212T1800:tiktok": {
+      "situacao": "no_buffer",
+      "buffer": "6b18b7b7ee4647a4ea493495",
+      "em": "2026-12-08T23:06-03:00"
+    },
+    "achado:led-zeppelin-iv:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b1943e173ef17ce773b14a0",
+      "em": "2026-12-09T09:04-03:00"
+    },
+    "achado:led-zeppelin-iv:tiktok": {
+      "situacao": "no_buffer",
+      "buffer": "6b1943e1f3e8b9b7ac0bad92",
+      "em": "2026-12-09T09:04-03:00"
+    },
+    "achado:guitarra-konig:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b1943e273ef17ce773b155d",
+      "em": "2026-12-09T09:04-03:00"
+    },
+    "achado:elvis-30-hits:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b1943e373ef17ce773b15ae",
+      "em": "2026-12-09T09:04-03:00"
+    },
+    "achado:elvis-30-hits:tiktok": {
+      "situacao": "no_buffer",
+      "buffer": "6b1943e3feb2b80ed48ae5f3",
+      "em": "2026-12-09T09:04-03:00"
+    },
+    "achado:giannini-g100:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b1943e4476b8ea7be09a32e",
+      "em": "2026-12-09T09:04-03:00"
+    },
+    "bonde:2026-12-11:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b19632b2e24f26c52606c4a",
+      "em": "2026-12-09T11:18-03:00"
+    },
+    "bonde:2026-12-11:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b19632c2da881bfe6bcdde1",
+      "em": "2026-12-09T11:18-03:00"
+    },
+    "bonde:2026-12-11:tiktok": {
+      "situacao": "no_buffer",
+      "buffer": "6b19632cdbc5704602a08203",
+      "em": "2026-12-09T11:18-03:00"
+    },
+    "avulso:20261212T1700:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b19739020c8418ff30cad24",
+      "em": "2026-12-09T12:28-03:00"
+    },
+    "avulso:20261212T1700:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b1973907602ba67a6508a4e",
+      "em": "2026-12-09T12:28-03:00"
+    },
+    "achado:baixo-hofner-mini:tiktok": {
+      "situacao": "no_buffer",
+      "buffer": "6b1991eea4524766a8d828b9",
+      "em": "2026-12-09T14:37-03:00"
+    },
+    "avulso:20261212T1800:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b19d58b03c5bc798ebe0629",
+      "em": "2026-12-09T19:26-03:00"
+    },
+    "avulso:20261212T1800:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b19d58b03c5bc798ebe062b",
+      "em": "2026-12-09T19:26-03:00"
+    },
+    "materia:cavern-club:tiktok": {
+      "situacao": "no_buffer",
+      "buffer": "6b19d58cc48a8497395fbdab",
+      "em": "2026-12-09T19:26-03:00"
+    },
+    "achado:kit-guitarra-bravo:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b1a3f55eaf8fcd7aca8f74f",
+      "em": "2026-12-10T02:57-03:00"
+    },
+    "achado:kit-guitarra-bravo:instagram": {
+      "situacao": "no_buffer",
+      "buffer": "6b1a3f55563a660e279ed335",
+      "em": "2026-12-10T02:57-03:00"
+    },
+    "materia:the-number-of-the-beast:tiktok": {
+      "situacao": "no_buffer",
+      "buffer": "6b1a3f56263843d08b43341b",
+      "em": "2026-12-10T02:57-03:00"
+    },
+    "achado:nirvana-unplugged:story": {
+      "situacao": "perdido",
+      "em": "2026-12-10T15:16-03:00"
+    },
+    "achado:kiss-destroyer:story": {
+      "situacao": "perdido",
+      "em": "2026-12-10T15:16-03:00"
+    },
+    "achado:jaqueta-couro:story": {
+      "situacao": "perdido",
+      "em": "2026-12-10T15:16-03:00"
+    },
+    "achado:raul-krig-ha:story": {
+      "situacao": "perdido",
+      "em": "2026-12-10T15:16-03:00"
+    },
+    "achado:ozzy-blizzard:story": {
+      "situacao": "perdido",
+      "em": "2026-12-10T15:16-03:00"
+    },
+    "achado:queen-opera:story": {
+      "situacao": "perdido",
+      "em": "2026-12-10T15:16-03:00"
+    },
+    "achado:led-zeppelin-iv:story": {
+      "situacao": "perdido",
+      "em": "2026-12-10T15:16-03:00"
+    },
+    "materia:led-zeppelin-o2:story": {
+      "situacao": "perdido",
+      "em": "2026-12-10T15:16-03:00"
+    },
+    "avulso:20261213T1800:facebook": {
+      "situacao": "no_buffer",
+      "buffer": "6b1aec6b469d3ea2d4f1adf5",
+      "em": "2026-12-10T15:16-03:00"
+    }
   }
- }
 }
