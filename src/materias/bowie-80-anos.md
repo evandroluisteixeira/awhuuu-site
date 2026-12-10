@@ -2,7 +2,7 @@
 title: "Oitenta anos de David Bowie: nascer, despedir-se e morrer em três dias de janeiro"
 editoria: hora-do-lobo
 linha: alternativa-e-pop
-numero: 5
+numero: 6
 assina: lobo
 date: 2027-01-08T23:58:00-03:00
 resumo: "David Bowie nasceu em 8 de janeiro de 1947, em Brixton. Sessenta e nove anos depois, no dia do aniversário, lançou Blackstar — e morreu dois dias depois, sem que quase ninguém soubesse que ele estava doente. Nesta semana, ele faria 80 anos. A Hora do Lobo fica acordada para contar como um homem transformou a própria despedida na última obra."

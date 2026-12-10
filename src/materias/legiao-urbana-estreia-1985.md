@@ -1,7 +1,7 @@
 ---
 title: "Janeiro de 1985: a Legião Urbana estreia na sombra do Rock in Rio"
 editoria: rota-666
-numero: 6
+numero: 7
 assina: evandro
 date: 2027-01-30T20:00:00-03:00
 resumo: "Dias antes de o Rock in Rio ligar as luzes e de o Colégio Eleitoral encerrar a ditadura, uma banda de Brasília lançou um disco gravado depois de brigar com três produtores. A EMI esperava vender 10 mil cópias. Vendeu 80 mil até o fim do ano — e o rock brasileiro mudou de sotaque."
