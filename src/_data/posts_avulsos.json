@@ -637,6 +637,17 @@
    "ia": true,
    "titulo": "Há 45 anos: Ozzy e o morcego de Des Moines",
    "texto": "Há 45 anos, Ozzy mordeu um morcego que achou que era de borracha 🐺 História completa no link da bio. #ozzyosbourne #heavymetal #awhuuu"
+  },
+  {
+   "id": "avulso:20261211T1100:story-comece-aqui",
+   "quando": "2026-12-11T11:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/destaques/story-comece-aqui.jpg"
+   ],
+   "titulo": "Story Comece aqui (destaque)"
   }
  ]
 }

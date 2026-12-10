@@ -96,6 +96,10 @@ def montar_fila():
                          "midias": fotos[:10]})
             fila.append({"id": f"materia:{slug}:facebook", "quando": q.isoformat(), "rede": "facebook", "tipo": "post",
                          "texto": f"{resumo}\n\n{cab}A história completa: {url}\n\n{tags}", "midias": fotos[:10]})
+        story = os.path.join(RAIZ, "img", "posts", c["carrossel"], "story.jpg")
+        if fotos and os.path.exists(story):  # story para os destaques (10/12): 3 h depois do post
+            fila.append({"id": f"materia:{slug}:story", "quando": (q + dt.timedelta(hours=3)).isoformat(), "rede": "instagram",
+                         "tipo": "story", "texto": "", "midias": [RAW + f"img/posts/{c['carrossel']}/story.jpg"]})
         if fotos_tt:
             fila.append({"id": f"materia:{slug}:tiktok", "quando": (q + dt.timedelta(minutes=30)).isoformat(), "rede": "tiktok", "tipo": "post",
                          "texto": f"{c.get('title', '')} 🐺 História completa no link da bio. {tags}", "titulo": c.get("title", "")[:90],
@@ -115,6 +119,9 @@ def montar_fila():
         fila.append({"id": f"achado:{a['id']}:facebook", "quando": quando(a["data"]).isoformat(), "rede": "facebook", "tipo": "reel",
                      "texto": base + f"🛒 Link direto: {SITE}/p/{pid}/{aviso}\n\n{tag} #achadinhos #rock #awhuuu",
                      "midias": [video], "titulo": f"Achado do lobo: {a['nome']}"[:90]})
+        # Story do achado (10/12): o mesmo vídeo às 17h, para o destaque "Achados"
+        fila.append({"id": f"achado:{a['id']}:story", "quando": (quando(a["data"]) + dt.timedelta(hours=5)).isoformat(), "rede": "instagram",
+                     "tipo": "story", "texto": "", "midias": [video]})
         # TESTE (4/12, com o Evandro): achado no TikTok só segunda, quarta e sexta, 13h30 (o Bonde de sexta sai no TikTok às 12h30).
         # O TikTok não deixa link clicável abaixo de 1.000 seguidores. Desde 9/12 o post vai marcado como
         # conteúdo comercial pela API (isBrandedContent; produto próprio = isBrandOrganic) e a legenda também avisa.
@@ -161,7 +168,7 @@ def agendados(chave):
 def criar(chave, item):
     meta = {}
     if item["rede"] == "instagram":
-        meta = {"instagram": {"type": item.get("tipo", "post"), "shouldShareToFeed": True, **({"isAiGenerated": True} if item.get("ia") else {})}}
+        meta = {"instagram": {"type": item.get("tipo", "post"), "shouldShareToFeed": item.get("tipo") != "story", **({"isAiGenerated": True} if item.get("ia") else {})}}
     elif item["rede"] == "facebook":
         meta = {"facebook": {"type": item.get("tipo", "post")}}
     elif item["rede"] == "tiktok":
@@ -241,6 +248,9 @@ def main():
                 resumo(f"- agendado: {i['quando'][:16]} {i['rede']} {i['id']}")
             except Exception as e:
                 resumo(f"- ERRO em {i['id']}: {str(e)[:200]}")
+                if i.get("tipo") == "story":  # story que falha não trava a fila dos posts
+                    feitos[i["id"]] = {"situacao": "erro", "erro": str(e)[:200], "em": t0.isoformat(timespec="minutes")}
+                    continue
                 break
     json.dump(estado, open(caminho_estado, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return 0

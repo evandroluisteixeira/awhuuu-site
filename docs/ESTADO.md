@@ -113,6 +113,12 @@ Regra de foco: o que não está aqui não está sendo feito.
 - Foto do vídeo: capa do disco pelo Cover Art Archive (acervo aberto do MusicBrainz), guardada em img/posts/achados/fotos/; a CDN de imagens do Magalu recusa downloads vindos do GitHub (403) e o robô não tenta contornar. No site e no card do achado continua a foto do anúncio do Magalu. Disco sem capa no acervo é trocado por outro.
 - Peso: vídeo automático em CRF 30 (~1,2 MB). O .git já tem ~620 MB (os vídeos à mão têm ~4,5 MB): se passar de 1 GB, mudar o envio dos vídeos para upload direto no Buffer.
 
+## Stories e destaques do Instagram (10/12, pedido do Evandro)
+- O robô (scripts/fila_buffer.py) agenda stories no Instagram: matéria com carrossel = story 3 h depois do post, se existir img/posts/<pasta>/story.jpg; achado = o mesmo vídeo às 17h. Story que falha no Buffer fica como "erro" no fila_estado.json e não trava a fila.
+- story.jpg: rodar `python3 ferramentas/arte/stories.py materias` depois de gerar um carrossel novo (só cria o que falta). Capas dos destaques: `stories.py capas` -> img/destaques/.
+- A API do Buffer não põe link sticker em story automático (o campo "link" do Instagram é do Shop Grid): o story diz "link na bio".
+- Destaque não se cria por API. Rotina do Muse (segunda): pôr os stories arquivados da semana nos destaques Matérias e Achados (pedido muse/pedidos/2026-12-10-destaques-instagram.md). Cena e Agenda esperam os stories próprios.
+
 ## Mercado Livre: como o link de afiliado funciona (9/12, conferido no Gerador)
 - O Gerador de links (mercadolivre.com.br/afiliados/linkbuilder) aceita várias URLs de uma vez. As duas opções, "Link curto" (meli.la) e "Link completo", levam ao perfil social do afiliado (mercadolivre.com.br/social/evandroteixeira81) com o produto em destaque, não à página do produto. É o desenho oficial do programa ("as pessoas que acessarem seus links podem encontrar o produto recomendado no seu perfil social"). Gerar um link também põe o produto em "Minhas recomendações".
 - O link montado à mão (URL do produto + matt_word/matt_tool) abre o produto direto, mas não é gerado pelo programa e a comissão não está comprovada. Decisão da operação: usar só os links oficiais; no site, o Magalu (link direto ao produto) vem ao lado e a página /p/ mostra as lojas lado a lado.
