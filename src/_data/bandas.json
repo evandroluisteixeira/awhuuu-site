@@ -1061,8 +1061,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/5zq0SGWxrmzpTSXkBEQzMj",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/barao-vermelho/barao-vermelho.webp",
+      "foto_credito": "O Barão Vermelho ao vivo em 2017, ano da volta com Rodrigo Suricato. Foto: Luis Parente, CC BY-SA 4.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "84ac395b-482b-48cb-b381-b9bc420b2dd3",
       "wikidata": "Q38361",
@@ -1190,7 +1190,99 @@
       "logo_fundo": "",
       "escala": "nacional",
       "selo": "",
-      "pais_iso": "BR"
+      "pais_iso": "BR",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Bar%C3%A3o_Vermelho_2017.jpg",
+      "setlistfm": "https://www.setlist.fm/setlists/barao-vermelho-73d6d231.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Rock in Rio I",
+          "anos": "15/1/1985",
+          "nota": "Cerca de 85 mil pessoas no dia da eleição de Tancredo Neves pelo Colégio Eleitoral; Cazuza fechou Pro Dia Nascer Feliz saudando \"um Brasil novo\". Saiu em CD e DVD em 2007.",
+          "fonte": "https://pt.wikipedia.org/wiki/Bar%C3%A3o_Vermelho",
+          "imagem": "/img/bandas/barao-vermelho/turne-rock-in-rio-1985.webp",
+          "imagem_alt": "Vista aérea da Cidade do Rock em 1985",
+          "imagem_credito": "A Cidade do Rock em janeiro de 1985. Foto: Sérgio Valle Duarte, CC BY 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:A_sepia_image_of_Rock_in_Rio_%2C_Blitz_on_stage.tif"
+        },
+        {
+          "nome": "Abertura dos Rolling Stones no Brasil",
+          "anos": "jan–fev/1995",
+          "nota": "Voodoo Lounge no Pacaembu e no Maracanã; na primeira noite, o Barão tocou sob tempestade. Antes, Carnaval (1988) já tinha rendido a abertura da turnê brasileira de Rod Stewart.",
+          "fonte": "https://pt.wikipedia.org/wiki/Bar%C3%A3o_Vermelho",
+          "imagem": "/img/bandas/barao-vermelho/turne-rolling-stones-1995-maracana.webp",
+          "imagem_alt": "Vista aérea do Maracanã",
+          "imagem_credito": "O Maracanã visto do alto. Foto: Pedro Lopez, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Maracan%C3%A3_Stadium.jpg"
+        },
+        {
+          "nome": "A volta com Suricato, no Circo Voador",
+          "anos": "2017",
+          "nota": "Retorno anunciado em 17/1/2017, com estreia na lona da Lapa.",
+          "fonte": "https://pt.wikipedia.org/wiki/Bar%C3%A3o_Vermelho",
+          "imagem": "/img/bandas/barao-vermelho/turne-retorno-circo-voador-2017.webp",
+          "imagem_alt": "Entrada do Circo Voador, na Lapa",
+          "imagem_credito": "A entrada do Circo Voador, na Lapa (2019). Foto: Mike Peel, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:At_Rio_de_Janeiro_2019_140.jpg"
+        },
+        {
+          "nome": "Barão 40, Do Tamanho da Vida e Encontro",
+          "anos": "2022–2026",
+          "nota": "O especial Barão 40 no Teatro Claro Rio (2022), a turnê Do Tamanho da Vida, nascida no Rock in Rio 2024 com a inédita de Cazuza e Barão, e a reunião Encontro, em 2026.",
+          "fonte": "https://pt.wikipedia.org/wiki/Bar%C3%A3o_Vermelho",
+          "imagem": "/img/bandas/barao-vermelho/turne-fase-atual-suricato.webp",
+          "imagem_alt": "O Barão Vermelho ao vivo com Rodrigo Suricato",
+          "imagem_credito": "O Barão ao vivo na fase com Suricato. Foto: FotografoWallacyFerrari, CC BY 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Bar%C3%A3oVermelhoeSuricato_(2).jpg"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Frejat",
+          "instrumento": "guitarra e violão",
+          "equipamento": "Giannini Craviola personalizada, no rack da turnê Encontro (2026) ao lado das Carlos Martau \"Frejat Signature\"",
+          "regulagem": "Fonte: vídeo de bastidores no Instagram do próprio Frejat",
+          "imagem": "/img/bandas/barao-vermelho/setup-frejat-craviola.webp",
+          "imagem_alt": "Violão Giannini Craviola",
+          "imagem_credito": "Giannini Craviola, o modelo (a da foto é de Luiz Bonfá, criador do desenho). Foto: GuitarAlchemy, CC0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Luiz_Bonf%C3%A1_Craviola_Guitar.jpg"
+        },
+        {
+          "integrante": "Frejat",
+          "instrumento": "guitarra",
+          "equipamento": "Fender Stratocaster vermelha",
+          "imagem": "/img/bandas/barao-vermelho/setup-frejat-stratocaster-vermelha.webp",
+          "imagem_alt": "Fender Stratocaster vermelha",
+          "imagem_credito": "Stratocaster vermelha, o tipo da dele (ilustrativa, não é a dele). Foto: Freebird, CC BY-SA 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Custom_70s_Stratocaster,_Dakota_Red_-_Hard_Relic.jpg"
+        },
+        {
+          "integrante": "Frejat",
+          "instrumento": "violão",
+          "equipamento": "Violão Yamaha CPX15, da série Compass",
+          "imagem": "/img/bandas/barao-vermelho/setup-frejat-yamaha-cpx.webp",
+          "imagem_alt": "Violão Yamaha CPX700",
+          "imagem_credito": "Yamaha CPX700, da mesma série Compass do CPX15 dele (ilustrativa). Foto: Drebben, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Yamaha_CPX700_(Compass_series).jpg"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "O nome é do ás alemão Manfred von Richthofen, o Barão Vermelho da Primeira Guerra, o mesmo inimigo aéreo do Snoopy nas tiras de Charles Schulz.",
+          "fonte": "https://pt.wikipedia.org/wiki/Bar%C3%A3o_Vermelho"
+        },
+        {
+          "fato": "Pro Dia Nascer Feliz estourou primeiro na voz de Ney Matogrosso, que ouviu a demo na casa de Cazuza e a gravou em 1983; o sucesso dele fez as rádios tocarem a original.",
+          "fonte": "https://pt.wikipedia.org/wiki/Bar%C3%A3o_Vermelho"
+        },
+        {
+          "fato": "A banda atuou no filme Bete Balanço (1984), de Lael Rodrigues, e fez a música-título: foi o que a revelou ao país.",
+          "fonte": "https://pt.wikipedia.org/wiki/Bar%C3%A3o_Vermelho"
+        },
+        {
+          "fato": "O primeiro LP foi gravado em 48 horas, depois que Ezequiel Neves levou a demo a Guto Graça Mello, da Som Livre.",
+          "fonte": "https://pt.wikipedia.org/wiki/Bar%C3%A3o_Vermelho"
+        }
+      ]
     },
     {
       "nome": "The Beatles",
@@ -1379,8 +1471,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/6bR0cgMtkCVpm0I5yrDNzO",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/big-mama-thornton/big-mama-thornton.webp",
+      "foto_credito": "Big Mama Thornton no concerto Blues Is a Woman, Avery Fisher Hall, Nova York, 1980. Foto: Barbara Weinberg Barefield, CC BY-SA 3.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "2993f855-403f-4c6a-bea9-088cd5d354dc",
       "wikidata": "Q237527",
@@ -1415,7 +1507,26 @@
       "logo_fundo": "",
       "escala": "internacional",
       "selo": "",
-      "pais_iso": "US"
+      "pais_iso": "US",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Blues_is_a_woman_Reitz_(Big_Mama_Thornton).jpg",
+      "turnes_marcantes": [
+        {
+          "nome": "Blues Is a Woman, Newport Jazz Festival",
+          "anos": "1980",
+          "nota": "O concerto das mulheres do blues no Avery Fisher Hall, em Nova York, ao lado de Adelaide Hall, Koko Taylor e Linda Hopkins. Ela é a segunda da direita, de terno e chapéu.",
+          "fonte": "https://en.wikipedia.org/wiki/Big_Mama_Thornton",
+          "imagem": "/img/bandas/big-mama-thornton/turne-blues-is-a-woman-1980.webp",
+          "imagem_alt": "Foto de grupo do concerto Blues Is a Woman, 1980",
+          "imagem_credito": "As artistas do Blues Is a Woman, 1980. Foto: Barbara Weinberg Barefield, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Blues_is_a_woman_Reitz.jpg"
+        },
+        {
+          "nome": "American Folk Blues Festival, Europa",
+          "anos": "1965 e 1972",
+          "nota": "As turnês europeias que renderam o disco In Europe, gravado em Londres em 1965.",
+          "fonte": "https://en.wikipedia.org/wiki/Big_Mama_Thornton"
+        }
+      ]
     },
     {
       "nome": "Bikini Kill",
@@ -1789,8 +1900,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/2bmixwMZXlkl2sbIbOfviq",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/bo-diddley/bo-diddley.webp",
+      "foto_credito": "Bo Diddley em retrato de divulgação de 1957, com a guitarra retangular. Foto: Chess Records, domínio público, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "bf659d74-0b61-488c-8a7d-594f43bed9e0",
       "wikidata": "Q208881",
@@ -1913,7 +2024,103 @@
       "logo_fundo": "",
       "escala": "internacional",
       "selo": "",
-      "pais_iso": "US"
+      "pais_iso": "US",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Bo_Diddley_(1957_publicity_portrait).jpg",
+      "setlistfm": "https://www.setlist.fm/setlists/bo-diddley-5bd6b71c.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Ed Sullivan Show",
+          "anos": "20/11/1955",
+          "nota": "A estreia na TV americana: escalado para cantar Sixteen Tons, tocou Bo Diddley e foi banido do programa.",
+          "fonte": "https://en.wikipedia.org/wiki/Bo_Diddley",
+          "imagem": "/img/bandas/bo-diddley/ed-sullivan-theater.webp",
+          "imagem_alt": "Fachada do Ed Sullivan Theater, em Nova York",
+          "imagem_credito": "O Ed Sullivan Theater, em Nova York, hoje. Foto: Epicgenius, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Ed_Sullivan_Theater_Nov_2021_03.jpg"
+        },
+        {
+          "nome": "Turnê britânica com os Rolling Stones abrindo",
+          "anos": "1963",
+          "nota": "Atração principal ao lado de Everly Brothers e Little Richard; os Stones, ainda desconhecidos, abriam.",
+          "fonte": "https://en.wikipedia.org/wiki/Bo_Diddley"
+        },
+        {
+          "nome": "London Rock and Roll Show, Wembley",
+          "anos": "5/8/1972",
+          "nota": "O grande show de revival em estádio: Road Runner, Bring It to Jerome, Mona, Bo Diddley e You Can't Judge a Book by the Cover.",
+          "fonte": "https://www.setlist.fm/setlists/bo-diddley-5bd6b71c.html",
+          "imagem": "/img/bandas/bo-diddley/wembley-stadium.webp",
+          "imagem_alt": "O antigo estádio de Wembley vazio",
+          "imagem_credito": "O antigo Wembley, demolido em 2002–2003. Foto: Geni, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Old_Wembley_Stadium_empty2rescan.jpg"
+        },
+        {
+          "nome": "Live Aid, Filadélfia",
+          "anos": "1985",
+          "nota": "No set de George Thorogood, com Albert Collins, em Who Do You Love?.",
+          "fonte": "https://en.wikipedia.org/wiki/Bo_Diddley",
+          "imagem": "/img/bandas/bo-diddley/jfk-stadium-philadelphia.webp",
+          "imagem_alt": "Vista aérea do estádio JFK, em Filadélfia",
+          "imagem_credito": "O estádio de Filadélfia visto do alto; demolido em 1992. Foto: Dallin Aerial Survey Collection, domínio público, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Municipal_Stadium_Philadelphia.jpg"
+        },
+        {
+          "nome": "Última apresentação, McComb",
+          "anos": "2/11/2007",
+          "nota": "Na cidade natal, na inauguração da placa dele no Mississippi Blues Trail.",
+          "fonte": "https://www.setlist.fm/setlists/bo-diddley-5bd6b71c.html",
+          "imagem": "/img/bandas/bo-diddley/mississippi-blues-trail-marker.webp",
+          "imagem_alt": "Placa de Bo Diddley no Mississippi Blues Trail",
+          "imagem_credito": "A placa dele no Mississippi Blues Trail, em McComb. Foto: Firecruise, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Bo_Diddley_Blues_Trail_Marker.jpg"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Bo Diddley",
+          "instrumento": "guitarra",
+          "equipamento": "A retangular da Gretsch, \"The Twang Machine\" (c. 1958–1960), que virou o modelo de produção Gretsch G6138",
+          "regulagem": "Corpo pequeno e reto para pular no palco; tremolo DeArmond Model 60 entre os primeiros efeitos de palco",
+          "fonte": "https://en.wikipedia.org/wiki/Gretsch_Jupiter_Thunderbird",
+          "imagem": "/img/bandas/bo-diddley/setup-twang-machine.webp",
+          "imagem_alt": "A guitarra retangular Twang Machine na exposição Play It Loud",
+          "imagem_credito": "A Twang Machine dele na exposição Play It Loud, no Metropolitan Museum (a guitarra dele). Foto: Eden, Janine and Jim, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Bo_Diddley%27s_Fred_Gretsch_%22Twang_Machine%22_(ca.1960)_-_Play_It_Loud._MET_(2019-05-13_18.36.00_by_Eden,_Janine_and_Jim).jpg"
+        },
+        {
+          "integrante": "Bo Diddley",
+          "instrumento": "guitarra",
+          "equipamento": "Guitarra retangular exposta no Rock & Roll Hall of Fame",
+          "regulagem": "A palhetada imitava os golpes de arco do violino que estudou na igreja",
+          "fonte": "https://en.wikipedia.org/wiki/Bo_Diddley",
+          "imagem": "/img/bandas/bo-diddley/setup-guitarra-retangular-rock-hall.webp",
+          "imagem_alt": "Guitarra retangular de Bo Diddley no Rock and Roll Hall of Fame",
+          "imagem_credito": "Uma retangular dele no Rock & Roll Hall of Fame. Foto: Sam Howzit, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Bo_Diddley%27s_Guitar_-_Rock_and_Roll_Hall_of_Fame_(2014-12-30_11.42.34_by_Sam_Howzit).jpg"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "O nome artístico não tem origem certa; a Britannica considera mais provável o diddley bow, instrumento de uma corda só do Sul dos EUA.",
+          "fonte": "https://www.britannica.com/biography/Bo-Diddley"
+        },
+        {
+          "fato": "O Bo Diddley beat vem da clave afro-cubana e do hambone, a percussão corporal de rua. Como ritmo não tem direito autoral nos EUA, ele nunca recebeu pelo uso dos outros.",
+          "fonte": "https://en.wikipedia.org/wiki/Bo_Diddley_beat"
+        },
+        {
+          "fato": "Fez ponta como dono de loja de penhores em Trocando as Bolas (1983), com Eddie Murphy e Dan Aykroyd.",
+          "fonte": "https://en.wikipedia.org/wiki/Bo_Diddley"
+        },
+        {
+          "fato": "No estúdio caseiro que montou em Washington produziu os Marquees, grupo do então motorista dele, um jovem Marvin Gaye.",
+          "fonte": "https://en.wikipedia.org/wiki/Bo_Diddley"
+        },
+        {
+          "fato": "Foi deputy sheriff por dois anos e meio no Novo México nos anos 1970 e doou três viaturas à polícia.",
+          "fonte": "https://en.wikipedia.org/wiki/Bo_Diddley"
+        }
+      ]
     },
     {
       "nome": "Cazuza",
@@ -1937,8 +2144,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/1PwOU6fFbmaGkK3wkbb8fU",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/cazuza/cazuza.webp",
+      "foto_credito": "Cazuza em entrevista à TVE-RS, 1988. Foto: TVE-RS/EBC, CC BY 3.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "e554daf4-4ad0-438f-a7f9-832519451fd2",
       "wikidata": "Q731775",
@@ -1973,7 +2180,59 @@
       "logo_fundo": "",
       "escala": "nacional",
       "selo": "",
-      "pais_iso": "BR"
+      "pais_iso": "BR",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Cazuza_fala_%C3%A0_TVE-RS_em_1988.png",
+      "setlistfm": "https://www.setlist.fm/setlists/cazuza-43d6c707.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Teatro Ipanema",
+          "anos": "15/5/1987",
+          "nota": "O show logo depois do diagnóstico de HIV, que virou o ao vivo póstumo O Poeta Está Vivo (2005).",
+          "fonte": "https://dicionariompb.com.br/artista/cazuza/",
+          "imagem": "/img/bandas/cazuza/teatro-ipanema.webp",
+          "imagem_alt": "Fachada do Teatro Ipanema, no Rio",
+          "imagem_credito": "O Teatro Ipanema (2018). Foto: Grock9, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Teatro_Ipanema1.jpg"
+        },
+        {
+          "nome": "Canecão — O Tempo Não Para",
+          "anos": "14–16/10/1988",
+          "nota": "A gravação do ao vivo de O Tempo Não Para, com direção de Ney Matogrosso: o documento central da carreira solo no palco.",
+          "fonte": "https://pt.wikipedia.org/wiki/Cazuza",
+          "imagem": "/img/bandas/cazuza/turne-canecao-1988.webp",
+          "imagem_alt": "Fachada do Canecão com o letreiro",
+          "imagem_credito": "A fachada do Canecão em 2008, o mesmo prédio do show de 1988. Foto: Tito Martins, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Canec%C3%A3o.jpg"
+        },
+        {
+          "nome": "Última apresentação, Olinda",
+          "anos": "24/1/1989",
+          "nota": "No Centro de Convenções de Pernambuco, já muito debilitado; precisou de oxigênio no camarim e o show foi encerrado.",
+          "fonte": "https://pt.wikipedia.org/wiki/Cazuza",
+          "imagem": "/img/bandas/cazuza/turne-olinda-centro-convencoes.webp",
+          "imagem_alt": "O Centro de Convenções de Pernambuco, em Olinda",
+          "imagem_credito": "O Centro de Convenções de Pernambuco hoje. Foto: Fronteira, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Atividades_dentro_e_fora_do_FIFE_2026,_Centro_de_Conven%C3%A7%C3%B5es_de_Pernambuco,_Olinda,_abril_de_2026_(8).jpg"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "Só as Mães São Felizes, homenagem a Jack Kerouac no disco Exagerado, teve a execução pública proibida pela censura.",
+          "fonte": "https://dicionariompb.com.br/artista/cazuza/"
+        },
+        {
+          "fato": "Brasil, feita com Nilo Romero e George Israel, virou abertura de Vale Tudo na voz de Gal Costa (1988) e voltou no remake de 2025.",
+          "fonte": "https://pt.wikipedia.org/wiki/Cazuza"
+        },
+        {
+          "fato": "A capa de Ideologia, montagem de Barrão fotografada por Flávio Colker, misturava suásticas e estrelas de Davi.",
+          "fonte": "https://pt.wikipedia.org/wiki/Cazuza"
+        },
+        {
+          "fato": "A exposição Cazuza Exagerado (2025), pelos 40 anos do disco, reúne mais de 700 itens do acervo guardado por Lucinha Araújo.",
+          "fonte": "https://pt.wikipedia.org/wiki/Sociedade_Viva_Cazuza"
+        }
+      ]
     },
     {
       "nome": "Chuck Berry",
@@ -1997,8 +2256,8 @@
       "youtube_canal": "UCjsrlAJyfzPeBIPbinoCnSQ",
       "spotify": "https://open.spotify.com/artist/293zczrfYafIItmnmM3coR",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/chuck-berry/chuck-berry.webp",
+      "foto_credito": "Chuck Berry no duckwalk, com a Gibson ES-350T, em foto de divulgação de c. 1958. Foto: Pickwick Records, domínio público, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "592a3b6d-c42b-4567-99c9-ecf63bd66499",
       "wikidata": "Q5921",
@@ -2093,7 +2352,72 @@
       "logo_fundo": "",
       "escala": "internacional",
       "selo": "",
-      "pais_iso": "US"
+      "pais_iso": "US",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Chuck_Berry_circa_1958.jpg",
+      "setlistfm": "https://www.setlist.fm/setlists/chuck-berry-63d6a2b7.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Pacotes de rock and roll dos anos 50",
+          "anos": "1955–1959",
+          "nota": "Dos clubes de St. Louis, como o Cosmopolitan Club, às turnês em pacote com Buddy Holly e os Everly Brothers e aos filmes Rock, Rock, Rock! e Go, Johnny, Go!.",
+          "fonte": "https://en.wikipedia.org/wiki/Chuck_Berry"
+        },
+        {
+          "nome": "Teatro Positivo, Curitiba",
+          "anos": "fase final",
+          "nota": "A passagem pelo Brasil registrada no setlist.fm, nas últimas turnês.",
+          "fonte": "https://www.setlist.fm/setlists/chuck-berry-63d6a2b7.html",
+          "imagem": "/img/bandas/chuck-berry/teatro-positivo-curitiba.webp",
+          "imagem_alt": "O Teatro Positivo, em Curitiba",
+          "imagem_credito": "O Teatro Positivo, em Curitiba. Foto: Ricardo Pipo, CC BY-SA 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Teatro_Positivo_-_Curitiba_PR.1.jpg"
+        },
+        {
+          "nome": "Duck Room, Blueberry Hill, St. Louis",
+          "anos": "1996–2014",
+          "nota": "209 shows mensais em 17 anos e meio, numa sala de 340 lugares batizada em homenagem ao duckwalk, fechados no aperto de mão. O último da vida dele foi lá, em 15/10/2014.",
+          "fonte": "https://rockhall.com/inductees/chuck-berry/",
+          "imagem": "/img/bandas/chuck-berry/blueberry-hill.webp",
+          "imagem_alt": "Vitrine do Blueberry Hill, em St. Louis",
+          "imagem_credito": "A vitrine do Blueberry Hill, em University City, St. Louis. Foto: Drew Bell, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:SteveDavis_BlueberryHill.JPG"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Chuck Berry",
+          "instrumento": "guitarra",
+          "equipamento": "Gibson ES-350T de 1959, apelidada \"Maybellene\", a guitarra dos clássicos da Chess",
+          "regulagem": "Doada por ele ao Smithsonian; antes dela, uma ES-350T com P-90",
+          "fonte": "https://equipboard.com/pros/chuck-berry",
+          "imagem": "/img/bandas/chuck-berry/setup-maybellene-es-350t.webp",
+          "imagem_alt": "A guitarra Maybellene, Gibson ES-350T de Chuck Berry",
+          "imagem_credito": "A própria Maybellene, no National Museum of African American History and Culture. Foto: Smithsonian, CC0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Maybellene,_Chuck_Berry%27s_guitar,_a_Gibson_ES-350T.jpg"
+        },
+        {
+          "integrante": "Chuck Berry",
+          "instrumento": "guitarra",
+          "equipamento": "Gibson ES-355 cherry com Maestro Vibrola, a guitarra de palco dos anos 70 em diante, e a ES-345",
+          "regulagem": "Usava o Varitone e a saída estéreo: um captador em cada amplificador, com cabo em Y",
+          "fonte": "https://equipboard.com/pros/chuck-berry",
+          "imagem": "/img/bandas/chuck-berry/setup-gibson-es-355.webp",
+          "imagem_alt": "Gibson ES-355 de 1959",
+          "imagem_credito": "Gibson ES-355 de 1959, o modelo (ilustrativa, não é a dele). Foto: Auge=mit, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Gibson_ES_355_59_GCS_AvR.png"
+        },
+        {
+          "integrante": "Chuck Berry",
+          "instrumento": "amplificador",
+          "equipamento": "Dois Fender Dual Showman Reverb de fábrica, sem alterações, exigidos em contrato",
+          "regulagem": "Nenhum pedal de efeito documentado",
+          "fonte": "https://equipboard.com/pros/chuck-berry",
+          "imagem": "/img/bandas/chuck-berry/setup-fender-showman.webp",
+          "imagem_alt": "Amplificador Fender Showman",
+          "imagem_credito": "Um Fender Showman, da família do amplificador do rider (ilustrativa). Foto: Dave Fey, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Fender_Showman_Ampi,_MIM_PHX.jpg"
+        }
+      ]
     },
     {
       "nome": "The Clash",
@@ -2506,8 +2830,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/6S6ll1Wa6FYvAgThEBX6qJ",
       "bandcamp": "https://c-o-l-e-r-a.bandcamp.com/",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/colera/colera.webp",
+      "foto_credito": "O Cólera ao vivo em São Paulo, 1985: Redson Pozzi, Pierre Pozzi e Val Pinheiro. Foto: Zani89, CC BY-SA 3.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "2df823c6-a100-489b-b670-59ebbfb4e0e3",
       "wikidata": "Q3391253",
@@ -2569,7 +2893,46 @@
       "logo_fundo": "",
       "escala": "nacional",
       "selo": "carreira internacional",
-      "pais_iso": "BR"
+      "pais_iso": "BR",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:C%C3%B3lera.jpg",
+      "turnes_marcantes": [
+        {
+          "nome": "Ao vivo no Lira Paulistana, com o Ratos de Porão",
+          "anos": "1985",
+          "nota": "O split ao vivo das duas bandas, no teatro que era o centro da vanguarda paulistana.",
+          "fonte": "https://pt.wikipedia.org/wiki/C%C3%B3lera_(banda)",
+          "imagem": "/img/bandas/colera/turne-lira-paulistana.webp",
+          "imagem_alt": "Fachada do Teatro Lira Paulistana, em São Paulo",
+          "imagem_credito": "O Teatro Lira Paulistana hoje (2024). Foto: Ederporto, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Teatro_Lira_Paulistana_-_S%C3%A3o_Paulo_-_20240717180000.jpg"
+        },
+        {
+          "nome": "European Tour '87",
+          "anos": "1987",
+          "nota": "A primeira turnê europeia de uma banda punk brasileira: 56 shows em 10 países em cinco meses, em squats e centros culturais. Vieram outras em 2004 e 2008.",
+          "fonte": "https://dicionariompb.com.br/grupo/colera/"
+        },
+        {
+          "nome": "Ao vivo no Hangar 110, com o Olho Seco",
+          "anos": "2015",
+          "nota": "O split ao vivo Sobreviventes, na casa que segurou o punk paulistano por duas décadas.",
+          "fonte": "https://pt.wikipedia.org/wiki/C%C3%B3lera_(banda)",
+          "imagem": "/img/bandas/colera/turne-hangar-110.webp",
+          "imagem_alt": "Interior do Hangar 110, em São Paulo",
+          "imagem_credito": "O Hangar 110, em São Paulo. Foto: Marco Gomes, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Tag_no_Hangar_110_(847635064).jpg"
+        },
+        {
+          "nome": "Rebellion Festival, Blackpool",
+          "anos": "2023",
+          "nota": "A quarta turnê europeia, por Portugal e Inglaterra, com o festival punk dos Winter Gardens.",
+          "fonte": "https://dicionariompb.com.br/grupo/colera/",
+          "imagem": "/img/bandas/colera/turne-rebellion-blackpool.webp",
+          "imagem_alt": "Os Winter Gardens, em Blackpool",
+          "imagem_credito": "Os Winter Gardens, casa do Rebellion Festival. Foto: Secretlondon, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Blackpool_-_Winter_Gardens_-_20221128113001.jpeg"
+        }
+      ]
     },
     {
       "nome": "David Bowie",
@@ -4183,7 +4546,81 @@
       "logo_fundo": "",
       "escala": "nacional",
       "selo": "",
-      "pais_iso": "BR"
+      "pais_iso": "BR",
+      "setlistfm": "https://www.setlist.fm/setlists/inocentes-4bd743ca.html",
+      "turnes_marcantes": [
+        {
+          "nome": "O Começo do Fim do Mundo, SESC Pompeia",
+          "anos": "nov/1982",
+          "nota": "O festival que juntou a cena punk paulista e virou a coletânea de 1983.",
+          "fonte": "https://pt.wikipedia.org/wiki/Inocentes_(banda)",
+          "imagem": "/img/bandas/inocentes/turne-sesc-pompeia-1982.webp",
+          "imagem_alt": "O SESC Pompeia, em São Paulo",
+          "imagem_credito": "O SESC Pompeia hoje. Foto: Joalpe, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:SESC_Pompeia_-_S%C3%A3o_Paulo_-_20220726141828.jpg"
+        },
+        {
+          "nome": "Aberturas para Ramones e Bad Religion",
+          "anos": "1994 e 2001",
+          "nota": "Três dias abrindo os Ramones no Olympia, em São Paulo, e depois o Bad Religion no Credicard Hall; no meio, o primeiro Close-Up Planet (1996) e o Abril Pro Rock (1997).",
+          "fonte": "https://pt.wikipedia.org/wiki/Inocentes_(banda)"
+        },
+        {
+          "nome": "Turnê europeia e Rebellion Festival",
+          "anos": "2019",
+          "nota": "Seis shows em cinco cidades da Inglaterra e da Finlândia; segundo Clemente, a primeira banda brasileira no palco principal do Rebellion.",
+          "fonte": "https://pt.wikipedia.org/wiki/Inocentes_(banda)",
+          "imagem": "/img/bandas/inocentes/turne-rebellion-blackpool-2019.webp",
+          "imagem_alt": "Os Winter Gardens, em Blackpool",
+          "imagem_credito": "Os Winter Gardens, casa do Rebellion Festival. Foto: Secretlondon, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Blackpool_-_Winter_Gardens_-_20221128113001.jpeg"
+        },
+        {
+          "nome": "The Town, Interlagos",
+          "anos": "7/9/2025",
+          "nota": "Encontro com Supla: Rotina, Expresso Oriente, Garotos do Subúrbio, Pátria Amada e Pânico em SP.",
+          "fonte": "https://www.setlist.fm/setlists/inocentes-4bd743ca.html",
+          "imagem": "/img/bandas/inocentes/turne-the-town-interlagos-2025.webp",
+          "imagem_alt": "O Autódromo de Interlagos visto do alto",
+          "imagem_credito": "O Autódromo de Interlagos (2023). Foto: Boaventuravinicius, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Aut%C3%B3dromo_de_Interlagos_em_Dezembro_de_2023.jpg"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Clemente Nascimento",
+          "instrumento": "voz e guitarra",
+          "equipamento": "Cabeçote Red Star Electrified sobre caixa Marshall JCM 800, no estúdio",
+          "regulagem": "Post do próprio Clemente (abr/2025), em gravação; não é rig de palco documentado",
+          "fonte": "https://pt.wikipedia.org/wiki/Inocentes_(banda)",
+          "imagem": "/img/bandas/inocentes/setup-marshall-jcm800.webp",
+          "imagem_alt": "Amplificador Marshall JCM800",
+          "imagem_credito": "Marshall JCM800, o modelo da caixa (ilustrativa, não é a dele). Foto: John2112, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Marshall_JCM800_amplifier.jpg"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "O nome teria vindo de Innocents, de John Cooper Clarke, da coletânea Streets.",
+          "fonte": "https://pt.wikipedia.org/wiki/Inocentes_(banda)"
+        },
+        {
+          "fato": "A banda é personagem do documentário Garotos do Subúrbio (1982), de Fernando Meirelles.",
+          "fonte": "https://pt.wikipedia.org/wiki/Inocentes_(banda)"
+        },
+        {
+          "fato": "As 13 faixas de Miséria e Fome foram censuradas em 1983; o disco só saiu inteiro em 1988.",
+          "fonte": "https://dicionariompb.com.br/grupo/inocentes/"
+        },
+        {
+          "fato": "A banda acabou no palco do Napalm, no fim de 1983, e voltou meses depois com ex-integrantes do Neuróticos.",
+          "fonte": "https://pt.wikipedia.org/wiki/Inocentes_(banda)"
+        },
+        {
+          "fato": "A história virou o livro Meninos em Fúria (2016), de Clemente com Marcelo Rubens Paiva.",
+          "fonte": "https://dicionariompb.com.br/grupo/inocentes/"
+        }
+      ]
     },
     {
       "nome": "Ira!",
@@ -4208,8 +4645,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/7L5YQQJPL1wrmrdigJavV7",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/ira/ira.webp",
+      "foto_credito": "O Ira! no formato acústico Ira! Folk, com Edgard Scandurra ao violão e Nasi. Foto: Victor de Andrade Lopes, CC BY-SA 4.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "1ccd14d3-c66e-4949-9308-655b8df1a523",
       "wikidata": "Q10303521",
@@ -4345,7 +4782,106 @@
       "logo_fundo": "",
       "escala": "nacional",
       "selo": "",
-      "pais_iso": "BR"
+      "pais_iso": "BR",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Ira!_Folk.jpg",
+      "setlistfm": "https://www.setlist.fm/setlists/ira-7bd6d23c.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Turnê do Japão",
+          "anos": "1996",
+          "nota": "Quatro shows no Japão, com fechamento no Club Cittá, em Kawasaki.",
+          "fonte": "https://pt.wikipedia.org/wiki/Ira!",
+          "imagem": "/img/bandas/ira/turne-club-citta-japao-1996.webp",
+          "imagem_alt": "O Club Cittá, em Kawasaki",
+          "imagem_credito": "O Club Cittá, em Kawasaki. Foto: Wideangle, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:CLUB_CITTA%27_Kawasaki.jpg"
+        },
+        {
+          "nome": "Rock in Rio III e VI",
+          "anos": "2001 e 2015",
+          "nota": "Em 2001, com o Ultraje a Rigor para cerca de 250 mil pessoas; em 2015, no Palco Sunset, com Tony Tornado e Rappin' Hood, em homenagem a Tim Maia.",
+          "fonte": "https://pt.wikipedia.org/wiki/Ira!",
+          "imagem": "/img/bandas/ira/turne-rock-in-rio.webp",
+          "imagem_alt": "Entrada da Cidade do Rock",
+          "imagem_credito": "A entrada da Cidade do Rock em 2013. Foto: Roberto Sabino, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Rock_in_Rio_2013_-_Entrada_(10949998455).jpg"
+        },
+        {
+          "nome": "Núcleo Base, a volta",
+          "anos": "2014–2015",
+          "nota": "A turnê do retorno, aberta na Virada Cultural de São Paulo, em frente à Estação da Luz.",
+          "fonte": "https://pt.wikipedia.org/wiki/Ira!",
+          "imagem": "/img/bandas/ira/turne-estacao-da-luz-2014.webp",
+          "imagem_alt": "A Estação da Luz, em São Paulo",
+          "imagem_credito": "A Estação da Luz (2015). Foto: Wilfredo Rodríguez, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_da_Luz_2015.jpg"
+        },
+        {
+          "nome": "Psicoacústica 30 anos, Circo Voador",
+          "anos": "10/11/2018",
+          "nota": "O disco de 1988 tocado na íntegra.",
+          "fonte": "https://www.setlist.fm/setlists/ira-7bd6d23c.html",
+          "imagem": "/img/bandas/ira/turne-circo-voador-2018.webp",
+          "imagem_alt": "O palco do Circo Voador",
+          "imagem_credito": "O palco do Circo Voador (na foto, O Terno, 2024). Foto: Leonardo Martinelli, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:O_Terno_no_Circo_Voador_em_2024.jpg"
+        },
+        {
+          "nome": "Estreia em Portugal",
+          "anos": "out/2026",
+          "nota": "Lisboa ao Vivo (2/10) e Hard Club, no Porto (3/10), com Núcleo Base, Dias de Luta e Tarde Vazia no repertório.",
+          "fonte": "https://www.setlist.fm/setlists/ira-7bd6d23c.html",
+          "imagem": "/img/bandas/ira/turne-hard-club-porto-2026.webp",
+          "imagem_alt": "O Mercado Ferreira Borges, sede do Hard Club, no Porto",
+          "imagem_credito": "O Mercado Ferreira Borges, sede do Hard Club, no Porto. Foto: Francisco Restivo, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:HardClub,_Mercado_Ferreira_Borges_(5417282620)_(2).jpg"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Edgard Scandurra",
+          "instrumento": "guitarra",
+          "equipamento": "Fender Stratocaster verde, a guitarra-símbolo dele por mais de 30 anos",
+          "regulagem": "Canhoto que toca sem inverter as cordas, graves para baixo, o que molda os arpejos de Envelheço na Cidade",
+          "fonte": "https://equipboard.com/pros/edgard-scandurra",
+          "imagem": "/img/bandas/ira/setup-edgard-scandurra.webp",
+          "imagem_alt": "Edgard Scandurra com a Stratocaster verde",
+          "imagem_credito": "Edgard Scandurra com a Strat verde. Foto: Diego Baravelli, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Edgard_Scandurra_by_Diego_Baravelli.jpg"
+        },
+        {
+          "integrante": "Edgard Scandurra",
+          "instrumento": "pedais",
+          "equipamento": "DigiTech DigiDelay, ao lado de EHX Ravish Sitar, Boss OC-2, Boss TU-2 e Dan'Amp Tremolo Lux (turnê de 2012)",
+          "fonte": "https://equipboard.com/pros/edgard-scandurra",
+          "imagem": "/img/bandas/ira/setup-digitech-digidelay.webp",
+          "imagem_alt": "Pedal DigiTech DigiDelay",
+          "imagem_credito": "DigiTech DigiDelay, o modelo (ilustrativa, não é o dele). Foto: Vsene, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:DigiTech_DigiDelay.jpg"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "O nome vem do IRA, o Exército Republicano Irlandês; o ponto de exclamação entrou para acabar com as confusões de leitura.",
+          "fonte": "https://pt.wikipedia.org/wiki/Ira!"
+        },
+        {
+          "fato": "Núcleo Base foi composta por Edgard em 1980, durante o serviço militar.",
+          "fonte": "https://pt.wikipedia.org/wiki/Ira!"
+        },
+        {
+          "fato": "A primeira tiragem de Psicoacústica (1988) vinha com óculos 3D para ver a capa em anaglifo; a reedição de 2015 manteve os óculos.",
+          "fonte": "https://pt.wikipedia.org/wiki/Psicoac%C3%BAstica_(%C3%A1lbum)"
+        },
+        {
+          "fato": "Flores em Você foi tema de abertura da novela O Outro (1987).",
+          "fonte": "https://pt.wikipedia.org/wiki/Ira!"
+        },
+        {
+          "fato": "A volta de 2014 nasceu de um show beneficente em 30/10/2013, no Espaço Traffô, em São Paulo.",
+          "fonte": "https://pt.wikipedia.org/wiki/Ira!"
+        }
+      ]
     },
     {
       "nome": "Iron Maiden",
@@ -5466,8 +6002,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/4xls23Ye9WR9yy3yYMpAMm",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/little-richard/little-richard.webp",
+      "foto_credito": "Little Richard em 1984, lendo a própria biografia. Foto: Ian Dryden, Los Angeles Times / UCLA Library, CC BY 4.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "95c2339b-8277-49a6-9aaf-08d8eeeaa0be",
       "wikidata": "Q82222",
@@ -5558,7 +6094,43 @@
       "logo_fundo": "",
       "escala": "internacional",
       "selo": "",
-      "pais_iso": "US"
+      "pais_iso": "US",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Little_Richard_1984.jpg",
+      "turnes_marcantes": [
+        {
+          "nome": "Turnê europeia com os Beatles abrindo",
+          "anos": "1962",
+          "nota": "Os Beatles abriram os shows dele, inclusive no Liverpool Empire, em outubro de 1962.",
+          "fonte": "https://en.wikipedia.org/wiki/Little_Richard",
+          "imagem": "/img/bandas/little-richard/turne-1962-liverpool-empire.webp",
+          "imagem_alt": "O Empire Theatre, em Liverpool",
+          "imagem_credito": "O Liverpool Empire Theatre hoje (2018). Foto: Rodhullandemu, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Empire_Theatre,_Liverpool_2018.jpg"
+        },
+        {
+          "nome": "London Rock and Roll Show, Wembley",
+          "anos": "1972",
+          "nota": "O revival em estádio, ao lado de Chuck Berry, Jerry Lee Lewis e Bo Diddley.",
+          "fonte": "https://en.wikipedia.org/wiki/Little_Richard",
+          "imagem": "/img/bandas/little-richard/turne-1972-wembley.webp",
+          "imagem_alt": "As torres gêmeas do antigo estádio de Wembley",
+          "imagem_credito": "As torres do antigo Wembley (1999), demolido em 2003. Domínio público, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Wembley_Stadium_Twin_Towers,_5_June_1999.jpg"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Little Richard",
+          "instrumento": "voz e piano",
+          "equipamento": "Piano, tocado de pé, em martelada",
+          "regulagem": "Nenhum modelo de piano documentado em fonte",
+          "fonte": "https://en.wikipedia.org/wiki/Little_Richard",
+          "imagem": "/img/bandas/little-richard/setup-piano.webp",
+          "imagem_alt": "Piano de cauda de concerto",
+          "imagem_credito": "Piano de concerto (ilustrativa do instrumento, sem modelo atribuído a ele). Foto: Steinway & Sons, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Steinway_%26_Sons_concert_grand_piano,_model_D-274,_manufactured_at_Steinway%27s_factory_in_Hamburg,_Germany.png"
+        }
+      ]
     },
     {
       "nome": "Living Colour",
@@ -5682,8 +6254,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/5Q9RKJrjHdfpWVxzv45XTJ",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/mamonas-assassinas/mamonas-assassinas.webp",
+      "foto_credito": "A banda ainda como Utopia, num palco de Guarulhos, antes de virar Mamonas Assassinas. Domínio público (Arquivo Histórico Municipal de Guarulhos), via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "3abca171-d700-4a1f-aa0f-d683c37ef74d",
       "wikidata": "Q2740228",
@@ -5727,13 +6299,79 @@
           "ano": "1995"
         }
       ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Mamonas_Assassinas_logo.jpg",
+      "logo": "/img/bandas/mamonas-assassinas/logo.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Mamonas_Assassinas_logo.jpg",
       "logo_licenca": "domínio público",
-      "logo_fundo": "escuro",
+      "logo_fundo": "claro",
       "escala": "nacional",
       "selo": "",
-      "pais_iso": "BR"
+      "pais_iso": "BR",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Fotografia_hist%C3%B3rica_de_Guarulhos_67.jpg",
+      "setlistfm": "https://www.setlist.fm/setlists/mamonas-assassinas-33d61891.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Thomeuzão, Guarulhos",
+          "anos": "6/1/1996",
+          "nota": "O ginásio lotado, cerca de 18 mil pessoas, do qual o Utopia fora praticamente expulso em 1992; abriram o show vestidos de Utopia.",
+          "fonte": "https://pt.wikipedia.org/wiki/Mamonas_Assassinas"
+        },
+        {
+          "nome": "Último show, Estádio Mané Garrincha",
+          "anos": "2/3/1996",
+          "nota": "O fecho da única turnê nacional, cerca de 190 shows em 180 dias segundo o Cravo Albin.",
+          "fonte": "https://www.setlist.fm/setlists/mamonas-assassinas-33d61891.html",
+          "imagem": "/img/bandas/mamonas-assassinas/turne-mane-garrincha.webp",
+          "imagem_alt": "O Estádio Mané Garrincha, em Brasília",
+          "imagem_credito": "O Estádio Mané Garrincha atual, reconstruído no mesmo lugar para a Copa de 2014. Foto: Túllio F, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Nacional_de_Bras%C3%ADlia_Man%C3%A9_Garrincha_-_Bras%C3%ADlia_01.jpg"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Bento Hinoto",
+          "instrumento": "guitarra",
+          "equipamento": "Tagima Bento Hinoto, a signature feita a pedido dele pelo fundador da Tagima; também Yamaha Session 520",
+          "fonte": "https://pt.wikipedia.org/wiki/Bento_Hinoto",
+          "imagem": "/img/bandas/mamonas-assassinas/setup-tagima.webp",
+          "imagem_alt": "Guitarra Tagima tocada na Expomusic",
+          "imagem_credito": "Uma Tagima na Expomusic 2014, a marca da signature dele (ilustrativa, não é o modelo dele). Foto: Paulo Guereta, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Tagima_electric_guitar_(Telecaster)_played_-_Expomusic_2014.jpg"
+        },
+        {
+          "integrante": "Bento Hinoto",
+          "instrumento": "guitarra",
+          "equipamento": "Rickenbacker",
+          "fonte": "https://pt.wikipedia.org/wiki/Bento_Hinoto",
+          "imagem": "/img/bandas/mamonas-assassinas/setup-rickenbacker.webp",
+          "imagem_alt": "Guitarra Rickenbacker 360",
+          "imagem_credito": "Rickenbacker 360 de 1989 (ilustrativa). Foto: Lee Paxton, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Rickenbacker_360_(1989).jpg"
+        },
+        {
+          "integrante": "Bento Hinoto",
+          "instrumento": "amplificador",
+          "equipamento": "Amplificadores Marshall",
+          "fonte": "https://pt.wikipedia.org/wiki/Bento_Hinoto",
+          "imagem": "/img/bandas/mamonas-assassinas/setup-marshall.webp",
+          "imagem_alt": "Pilhas de amplificadores Marshall",
+          "imagem_credito": "Pilhas de Marshall na NAMM 2017 (ilustrativa). Foto: Jim J, domínio público, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Marshall_stacks_01_-_2017_NAMM_Show_(2017-01-22_11.00.36_by_Jim_J).jpg"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "Pelados em Santos nasceu lenta, em vocal à Reginaldo Rossi, como \"Mina (Minha Pitchulinha)\"; a Brasília amarela entrou quando Dinho perguntou qual era o carro mais brega que conheciam.",
+          "fonte": "https://pt.wikipedia.org/wiki/Mamonas_Assassinas"
+        },
+        {
+          "fato": "O disco de estreia vendeu 25 mil cópias em 12 horas e 1 milhão em menos de 100 dias, a estreia mais vendida da história do Brasil.",
+          "fonte": "https://pt.wikipedia.org/wiki/Mamonas_Assassinas_(%C3%A1lbum)"
+        },
+        {
+          "fato": "O nome foi criado por Samuel Reoli, primeiro como \"Mamonas Assassinas do Espaço\"; e foi a banda que apelidou o produtor Rick Bonadio de Creuzebek.",
+          "fonte": "https://pt.wikipedia.org/wiki/Mamonas_Assassinas"
+        }
+      ]
     },
     {
       "nome": "As Mercenárias",
@@ -5755,8 +6393,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/21h33BkqOcNTY1b4qbEG6e",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/as-mercenarias/as-mercenarias.webp",
+      "foto_credito": "As Mercenárias ao vivo, na formação do retorno: Sandra Coutinho, Silvia Tape e Michelle Abu. Foto: Daniel Souza Luz, CC BY 2.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "b067ec4f-201e-4414-9c12-aec57113d4ed",
       "wikidata": "Q15279732",
@@ -5840,7 +6478,30 @@
       "logo_fundo": "",
       "escala": "nacional",
       "selo": "carreira internacional",
-      "pais_iso": "BR"
+      "pais_iso": "BR",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:As_Mercen%C3%A1rias_(16341840722).jpg",
+      "turnes_marcantes": [
+        {
+          "nome": "Turnê alemã — SO36 e ausland, Berlim",
+          "anos": "out/2026",
+          "nota": "A primeira turnê da banda na Alemanha, depois das reedições europeias da Munster Records: o SO36, em Kreuzberg, e o ausland, além de Hamburgo.",
+          "fonte": "https://ausland.berlin/artist/mercenarias",
+          "imagem": "/img/bandas/as-mercenarias/turne-so36-berlim.webp",
+          "imagem_alt": "Entrada do SO36, na Oranienstraße, em Berlim",
+          "imagem_credito": "A entrada do SO36, em Kreuzberg, Berlim. Foto: Georg Slickers, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Berlin-kreuzberg_so36_20051019_307.jpg"
+        },
+        {
+          "nome": "40 anos de Cadê as Armas?",
+          "anos": "2026",
+          "nota": "O disco de estreia de 1986 de volta ao palco, no SESC Avenida Paulista, em São Paulo.",
+          "fonte": "https://pt.wikipedia.org/wiki/As_Mercen%C3%A1rias",
+          "imagem": "/img/bandas/as-mercenarias/turne-sesc-avenida-paulista.webp",
+          "imagem_alt": "Prédio do SESC Avenida Paulista, em São Paulo",
+          "imagem_credito": "O SESC Avenida Paulista, em São Paulo. Foto: Rodrigo.Argenton, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Sesc_Avenida_Paulista_(18).jpg"
+        }
+      ]
     },
     {
       "nome": "Metallica",
@@ -6960,7 +7621,19 @@
       "logo_fundo": "",
       "escala": "cena local",
       "selo": "",
-      "pais_iso": "BR"
+      "pais_iso": "BR",
+      "turnes_marcantes": [
+        {
+          "nome": "Acústico no Teatro Ademir Rosa (CIC)",
+          "anos": "2022",
+          "nota": "O maior palco de Santa Catarina: o show com a Camerata Florianópolis (16/2) e a gravação do álbum acústico (29/3).",
+          "fonte": "https://www.instagram.com/parafusosilvestre/",
+          "imagem": "/img/bandas/parafuso-silvestre/turne-teatro-ademir-rosa.webp",
+          "imagem_alt": "Plateia e palco do Teatro Ademir Rosa, no CIC",
+          "imagem_credito": "O Teatro Ademir Rosa, no CIC, em Florianópolis. Foto: Ajmcbarreto, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Teatro_do_CIC_Ademir_Rosa_-_1.jpg"
+        }
+      ]
     },
     {
       "nome": "Os Paralamas do Sucesso",
@@ -7110,8 +7783,8 @@
       "youtube_canal": "UCZ75jeE46GMKNBvXXKiUCiA",
       "spotify": "https://open.spotify.com/artist/0vYkHhJ48Bs3jWcvZXvOrP",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/patti-smith/patti-smith.webp",
+      "foto_credito": "Patti Smith no palco do Rosengarten, em Mannheim, 1978. Foto: Klaus Hiltscher, CC BY-SA 2.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "d135874d-9cae-4fef-97e3-36acbd9f5a26",
       "wikidata": "Q557",
@@ -7164,13 +7837,123 @@
           "ano": "2012"
         }
       ],
-      "logo": "",
-      "logo_fonte": "",
-      "logo_licenca": "",
-      "logo_fundo": "",
+      "logo": "/img/bandas/patti-smith/logo.webp",
+      "logo_fonte": "https://commons.wikimedia.org/wiki/File:Patti_Smith_Group_(Logo).png",
+      "logo_licenca": "domínio público",
+      "logo_fundo": "claro",
       "escala": "internacional",
       "selo": "",
-      "pais_iso": "US"
+      "pais_iso": "US",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Patti_Smith_in_Rosengrten_1978.jpg",
+      "setlistfm": "https://www.setlist.fm/setlists/patti-smith-73d6a2c9.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Temporada no CBGB",
+          "anos": "1975",
+          "nota": "Dois meses de fins de semana dividindo as noites com o Television; foi num desses shows que Clive Davis a contratou para a Arista. Em 2006, ela fez o último show da casa.",
+          "fonte": "https://en.wikipedia.org/wiki/Patti_Smith",
+          "imagem": "/img/bandas/patti-smith/turne-cbgb-1975.webp",
+          "imagem_alt": "Fachada do CBGB, no Bowery",
+          "imagem_credito": "A fachada do CBGB em 2005. Foto: Adam Di Carlo, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:CBGB_club_facade.jpg"
+        },
+        {
+          "nome": "Horses 30 anos — Meltdown, Royal Festival Hall",
+          "anos": "25/6/2005",
+          "nota": "O disco inteiro no festival que ela mesma curou em Londres, com Tom Verlaine e Flea; virou Horses/Horses.",
+          "fonte": "https://en.wikipedia.org/wiki/Patti_Smith",
+          "imagem": "/img/bandas/patti-smith/turne-horses-30-royal-festival-hall.webp",
+          "imagem_alt": "O Royal Festival Hall, em Londres",
+          "imagem_credito": "O Royal Festival Hall, em Londres. Foto: Andreas Praefcke, CC BY 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Royal_Festival_Hall_2011-edit.jpg"
+        },
+        {
+          "nome": "Horses 40 anos — Roundhouse",
+          "anos": "2015",
+          "nota": "O álbum na ordem, do Electric Lady Studios, onde foi gravado, ao Roundhouse, em Londres, e ao Beacon Theatre.",
+          "fonte": "https://en.wikipedia.org/wiki/Patti_Smith",
+          "imagem": "/img/bandas/patti-smith/turne-horses-40-roundhouse.webp",
+          "imagem_alt": "O Roundhouse, em Camden",
+          "imagem_credito": "O Roundhouse, em Camden (2013). Foto: adam w, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:The_Roundhouse,_Camden_2013-10-20.jpg"
+        },
+        {
+          "nome": "Horses 50 — London Palladium",
+          "anos": "12–13/10/2025",
+          "nota": "O disco inteiro em todas as datas, um bloco de covers do Television em homenagem a Tom Verlaine e o bis com People Have the Power.",
+          "fonte": "https://www.setlist.fm/setlists/patti-smith-73d6a2c9.html",
+          "imagem": "/img/bandas/patti-smith/turne-horses-50-london-palladium.webp",
+          "imagem_alt": "Fachada do London Palladium",
+          "imagem_credito": "O London Palladium. Foto: Panhard, CC BY 2.5, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:The_London_Palladium_Theatre_2.jpg"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Patti Smith",
+          "instrumento": "guitarra",
+          "equipamento": "Fender Duo-Sonic, creditada nos encartes de Radio Ethiopia e Easter",
+          "regulagem": "Usada ao vivo sobretudo para ondas de ruído atonal",
+          "fonte": "https://en.wikipedia.org/wiki/Patti_Smith",
+          "imagem": "/img/bandas/patti-smith/setup-fender-duo-sonic.webp",
+          "imagem_alt": "Fender Duo-Sonic II de 1966",
+          "imagem_credito": "Fender Duo-Sonic II de 1966, o modelo (ilustrativa, não é a dela). Foto: Adrian Furby, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Fender_Duo-Sonic_II_(1966).jpg"
+        },
+        {
+          "integrante": "Patti Smith",
+          "instrumento": "clarineta",
+          "equipamento": "Clarineta, aprendida com Fred \"Sonic\" Smith nos anos de Detroit",
+          "fonte": "https://en.wikipedia.org/wiki/Patti_Smith",
+          "imagem": "/img/bandas/patti-smith/setup-clarineta.webp",
+          "imagem_alt": "Clarineta em si bemol",
+          "imagem_credito": "Clarineta em si bemol do Metropolitan Museum (ilustrativa). Foto: Metropolitan Museum of Art, CC0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Clarinet_in_B-flat_MET_O1777_53.223.jpg"
+        },
+        {
+          "integrante": "Lenny Kaye",
+          "instrumento": "guitarra",
+          "equipamento": "Fender Stratocaster, a guitarra da carreira toda",
+          "regulagem": "Nunca troca de captador: a banda lhe deu a \"Unicaster\", uma Strat só com o captador do meio",
+          "fonte": "https://equipboard.com/pros/lenny-kaye",
+          "imagem": "/img/bandas/patti-smith/setup-fender-stratocaster.webp",
+          "imagem_alt": "Fender Stratocaster de 1958",
+          "imagem_credito": "Fender Stratocaster de 1958 (ilustrativa, não é a dele). Foto: Lightburst, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:1958_Fender_Stratocaster.jpg"
+        },
+        {
+          "integrante": "Ivan Král",
+          "instrumento": "baixo e guitarra",
+          "equipamento": "Gibson Les Paul, creditada nos encartes do Group",
+          "fonte": "https://en.wikipedia.org/wiki/Patti_Smith",
+          "imagem": "/img/bandas/patti-smith/setup-gibson-les-paul.webp",
+          "imagem_alt": "Gibson Les Paul Standard de 1959 e 1960",
+          "imagem_credito": "Gibson Les Paul Standard de 1959 e 1960 (ilustrativa). Foto: Lightburst, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:1959_and_1960_Gibson_Les_Paul_Standard.jpg"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "Horses abre com Gloria precedida de um verso do poema dela \"Oath\": \"Jesus died for somebody's sins but not mine\".",
+          "fonte": "https://en.wikipedia.org/wiki/Patti_Smith"
+        },
+        {
+          "fato": "Só Garotos (Just Kids), a memória da vida com Robert Mapplethorpe, venceu o National Book Award de não ficção em 2010.",
+          "fonte": "https://www.britannica.com/biography/Patti-Smith"
+        },
+        {
+          "fato": "Em janeiro de 1977, abrindo para Bob Seger, caiu de um palco em Tampa e fraturou vértebras do pescoço; Easter (1978) foi o disco da volta.",
+          "fonte": "https://en.wikipedia.org/wiki/Patti_Smith"
+        },
+        {
+          "fato": "Cantou A Hard Rain's A-Gonna Fall no lugar de Bob Dylan na cerimônia do Nobel de 2016; tropeçou na letra, pediu desculpas e recomeçou.",
+          "fonte": "https://en.wikipedia.org/wiki/Patti_Smith"
+        },
+        {
+          "fato": "Horses entrou em 2009 para o National Recording Registry da Biblioteca do Congresso dos EUA.",
+          "fonte": "https://www.britannica.com/biography/Patti-Smith"
+        }
+      ]
     },
     {
       "nome": "Pearl Jam",
@@ -7648,8 +8431,8 @@
       "youtube_canal": "",
       "spotify": "",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/plebe-rude/plebe-rude.webp",
+      "foto_credito": "A Plebe Rude em show acústico na Fnac de Brasília, 2006. Foto: Luferom (presumido), CC BY-SA 2.5, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "465a30ad-9523-4949-93fb-78df96e0bd0d",
       "wikidata": "Q7204339",
@@ -7733,7 +8516,69 @@
       "logo_fundo": "",
       "escala": "nacional",
       "selo": "",
-      "pais_iso": "BR"
+      "pais_iso": "BR",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Plebe_rude_017.jpg",
+      "setlistfm": "https://www.setlist.fm/setlists/plebe-rude-6bd7366a.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Lollapalooza Brasil",
+          "anos": "2012",
+          "nota": "Um dos marcos de palco da fase recente, antes das aberturas para o Guns N' Roses no Brasil em 2014 e 2016.",
+          "fonte": "https://pt.wikipedia.org/wiki/Plebe_Rude",
+          "imagem": "/img/bandas/plebe-rude/turne-lollapalooza-2012.webp",
+          "imagem_alt": "A Plebe Rude no palco do Lollapalooza Brasil 2012",
+          "imagem_credito": "A banda no Lollapalooza Brasil 2012. Foto: V 1500, CC0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:PlebeRude_LollaBR.jpg"
+        },
+        {
+          "nome": "O Concreto Já Rachou — 40 anos, Circo Voador",
+          "anos": "7/2/2025",
+          "nota": "A estreia da turnê dos 40 anos do disco de 1986, tocado na íntegra, de Até Quando Esperar a Brasília.",
+          "fonte": "https://www.setlist.fm/setlists/plebe-rude-6bd7366a.html",
+          "imagem": "/img/bandas/plebe-rude/turne-40-anos-circo-voador.webp",
+          "imagem_alt": "Entrada do Circo Voador, na Lapa",
+          "imagem_credito": "A entrada do Circo Voador, na Lapa (2019). Foto: Mike Peel, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:At_Rio_de_Janeiro_2019_140.jpg"
+        },
+        {
+          "nome": "40 anos no Cine Joia, São Paulo",
+          "anos": "28/3/2025",
+          "nota": "A turnê dos 40 anos de O Concreto Já Rachou em São Paulo.",
+          "fonte": "https://www.setlist.fm/setlists/plebe-rude-6bd7366a.html",
+          "imagem": "/img/bandas/plebe-rude/turne-40-anos-cine-joia.webp",
+          "imagem_alt": "Interior do Cine Joia, em São Paulo",
+          "imagem_credito": "O Cine Joia, em São Paulo. Foto: Canal Fuligem NOAR, Evandro Navarro, CC BY 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Cine_Joia_01.png"
+        },
+        {
+          "nome": "40 anos no Bar Opinião, Porto Alegre",
+          "anos": "30/5/2025",
+          "nota": "A perna gaúcha da turnê, que em 2026 virou \"45/40\", com 45 anos de banda.",
+          "fonte": "https://www.setlist.fm/setlists/plebe-rude-6bd7366a.html",
+          "imagem": "/img/bandas/plebe-rude/turne-40-anos-bar-opiniao.webp",
+          "imagem_alt": "Fachada do Bar Opinião, em Porto Alegre",
+          "imagem_credito": "O Bar Opinião, em Porto Alegre. Foto: Eugenio Hansen, OFS, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Bar_Opini%C3%A3o,_Porto_Alegre,_Brasil.jpg"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "Nasceu na Colina, a moradia da UnB em Brasília, na mesma turma do Aborto Elétrico; antes do nome, os quatro tocavam Clash como Clash City Rockers.",
+          "fonte": "https://pt.wikipedia.org/wiki/Plebe_Rude"
+        },
+        {
+          "fato": "Em Patos de Minas, em 5/9/1982, no primeiro show da Legião Urbana, abrindo para a Plebe, as duas bandas foram presas por causa das letras.",
+          "fonte": "https://pt.wikipedia.org/wiki/Plebe_Rude"
+        },
+        {
+          "fato": "Herbert Vianna indicou a banda à EMI e produziu os dois primeiros discos; Renato Russo escreveu o release de imprensa da estreia.",
+          "fonte": "https://pt.wikipedia.org/wiki/Plebe_Rude"
+        },
+        {
+          "fato": "O violoncelo de Jaques Morelenbaum em Até Quando Esperar foi ideia de Herbert, com a faixa já gravada; em 2026, a banda a regravou com os dois.",
+          "fonte": "https://pt.wikipedia.org/wiki/O_Concreto_J%C3%A1_Rachou"
+        }
+      ]
     },
     {
       "nome": "Queen",
@@ -8345,8 +9190,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/3d2xlrGC9JGD7ycsf0e8mF",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/ratos-de-porao/ratos-de-porao.webp",
+      "foto_credito": "O Ratos de Porão no Hellfest 2016, em Clisson, França: Jão, João Gordo, Boka e Juninho. Foto: Llann Wé², CC BY-SA 4.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "0a61f71a-92e8-4d3e-adc0-e44469aba069",
       "wikidata": "Q1534282",
@@ -8486,7 +9331,127 @@
       "logo_fundo": "",
       "escala": "nacional",
       "selo": "carreira internacional",
-      "pais_iso": "BR"
+      "pais_iso": "BR",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:W2603_Hellfest2016_RatosDePorao_8151.jpg",
+      "setlistfm": "https://www.setlist.fm/setlists/ratos-de-porao-1bd76900.html",
+      "turnes_marcantes": [
+        {
+          "nome": "O Começo do Fim do Mundo, SESC Pompeia",
+          "anos": "1982",
+          "nota": "O festival que marcou a fundação do punk brasileiro.",
+          "fonte": "https://pt.wikipedia.org/wiki/Ratos_de_Por%C3%A3o",
+          "imagem": "/img/bandas/ratos-de-porao/turne-sesc-pompeia.webp",
+          "imagem_alt": "O SESC Pompeia, em São Paulo",
+          "imagem_credito": "O SESC Pompeia hoje. Foto: Joalpe, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:SESC_Pompeia_-_S%C3%A3o_Paulo_-_20220726141828.jpg"
+        },
+        {
+          "nome": "CBGB, Nova York",
+          "anos": "2000",
+          "nota": "O show que virou o álbum ao vivo de 2003.",
+          "fonte": "https://pt.wikipedia.org/wiki/Ratos_de_Por%C3%A3o",
+          "imagem": "/img/bandas/ratos-de-porao/turne-cbgb.webp",
+          "imagem_alt": "Fachada do CBGB, no Bowery",
+          "imagem_credito": "A fachada do CBGB em 2005. Foto: Adam Di Carlo, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:CBGB_club_facade.jpg"
+        },
+        {
+          "nome": "30 anos, Cine Joia",
+          "anos": "9/3/2014",
+          "nota": "Crucificados pelo Sistema tocado na íntegra, em São Paulo.",
+          "fonte": "https://www.setlist.fm/setlists/ratos-de-porao-1bd76900.html",
+          "imagem": "/img/bandas/ratos-de-porao/turne-cine-joia-30-anos.webp",
+          "imagem_alt": "Interior do Cine Joia, em São Paulo",
+          "imagem_credito": "O Cine Joia, em São Paulo. Foto: Canal Fuligem NOAR, Evandro Navarro, CC BY 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Cine_Joia_02.png"
+        },
+        {
+          "nome": "Hellfest — Anarkophobia 25 anos",
+          "anos": "19/6/2016",
+          "nota": "Anarkophobia na íntegra, mais Crucificados pelo Sistema no bis, em Clisson, na França.",
+          "fonte": "https://www.setlist.fm/setlists/ratos-de-porao-1bd76900.html",
+          "imagem": "/img/bandas/ratos-de-porao/turne-hellfest-2016.webp",
+          "imagem_alt": "O Ratos de Porão no palco do Hellfest 2016",
+          "imagem_credito": "A banda no Hellfest 2016. Foto: Llann Wé², CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:W2604_Hellfest2016_RatosDePorao_8187.jpg"
+        },
+        {
+          "nome": "Rock in Rio",
+          "anos": "2/9/2022",
+          "nota": "No palco Supernova. Depois vieram a turnê europeia de 2024, Dublin e Belfast em 2025 e a agenda internacional de 2026.",
+          "fonte": "https://pt.wikipedia.org/wiki/Ratos_de_Por%C3%A3o",
+          "imagem": "/img/bandas/ratos-de-porao/turne-rock-in-rio-2022.webp",
+          "imagem_alt": "Palco do Rock in Rio 2022",
+          "imagem_credito": "O palco principal do Rock in Rio 2022. Foto: Rockriofebras, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Rock_in_Rio_Febras_palco_2022.jpg"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Jão",
+          "instrumento": "guitarra",
+          "equipamento": "Fernandes, a guitarra principal histórica dele",
+          "fonte": "https://equipboard.com/pros/joao-carlos-molina-esteves",
+          "imagem": "/img/bandas/ratos-de-porao/setup-fernandes.webp",
+          "imagem_alt": "Guitarra Fernandes Monterey Deluxe",
+          "imagem_credito": "Fernandes Monterey Deluxe, da marca (ilustrativa, não é a dele). Foto: Stephen Drake / Clusternote, CC BY 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Fernandes_Monterey_Deluxe_(Spalted_Maple),_2010_Summer_NAMM.jpg"
+        },
+        {
+          "integrante": "Jão",
+          "instrumento": "guitarra",
+          "equipamento": "Gibson Les Paul, presente de Herbert Vianna em 1996/97, quando as guitarras da banda estavam quebradas",
+          "fonte": "https://equipboard.com/pros/joao-carlos-molina-esteves",
+          "imagem": "/img/bandas/ratos-de-porao/setup-gibson-les-paul.webp",
+          "imagem_alt": "Gibson Les Paul Classic",
+          "imagem_credito": "Gibson Les Paul Classic (ilustrativa, não é a dele). Foto: Anil Öztas, CC BY 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Gibson_Les_Paul_Classic_--_2024_--_0429.jpg"
+        },
+        {
+          "integrante": "Jão",
+          "instrumento": "amplificador",
+          "equipamento": "Mesa/Boogie Triple Rectifier 150W Solo Head sobre caixa Marshall JCM 900",
+          "regulagem": "Registrado em vídeo do show no Sesc Interlagos, 13/7/2025",
+          "fonte": "https://equipboard.com/pros/joao-carlos-molina-esteves",
+          "imagem": "/img/bandas/ratos-de-porao/setup-mesa-boogie-triple-rectifier.webp",
+          "imagem_alt": "Cabeçote Mesa/Boogie Triple Rectifier",
+          "imagem_credito": "Mesa/Boogie Triple Rectifier Solo Head, o modelo (ilustrativa). Foto: Roadside Guitars, CC BY-SA 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Triple_Rectifier_Solo_Head.jpg"
+        },
+        {
+          "integrante": "Jão",
+          "instrumento": "pedal",
+          "equipamento": "Wah Dunlop DB01B Dime Cry Baby From Hell e afinador Boss TU-3",
+          "regulagem": "Vistos pelo guitar tech Maurício Nogueira",
+          "fonte": "https://equipboard.com/pros/joao-carlos-molina-esteves",
+          "imagem": "/img/bandas/ratos-de-porao/setup-dunlop-cry-baby.webp",
+          "imagem_alt": "Pedal wah Dunlop Cry Baby",
+          "imagem_credito": "Um Cry Baby clássico, da linha do wah dele (ilustrativa). Foto: Massimo Barbieri, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Cry_Baby_wah-wah.png"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "Foi chamado de traidor do movimento duas vezes, ao trocar o punk pelo hardcore e ao abraçar o crossover. João Gordo: \"sou traidor desde 1983\".",
+          "fonte": "https://en.wikipedia.org/wiki/Ratos_de_Por%C3%A3o"
+        },
+        {
+          "fato": "A ida para a Roadrunner, em 1989, aconteceu porque Igor Cavalera mostrou uma fita da banda ao selo.",
+          "fonte": "https://en.wikipedia.org/wiki/Ratos_de_Por%C3%A3o"
+        },
+        {
+          "fato": "Parasita saiu na coletânea americana World Class Punk (1984) sem a banda saber; nunca receberam por ela, mas foi a porta para o mundo.",
+          "fonte": "https://pt.wikipedia.org/wiki/Ratos_de_Por%C3%A3o"
+        },
+        {
+          "fato": "Necropolítica nasceu quando Jão derrubou o celular no vaso e, antes de o aparelho morrer, mandou as bases de guitarra aos colegas.",
+          "fonte": "https://pt.wikipedia.org/wiki/Ratos_de_Por%C3%A3o"
+        },
+        {
+          "fato": "Na volta aos palcos, em novembro de 2021, a banda tocou um álbum por noite em São Paulo, do Crucificados ao Anarkophobia.",
+          "fonte": "https://pt.wikipedia.org/wiki/Ratos_de_Por%C3%A3o"
+        }
+      ]
     },
     {
       "nome": "Raul Seixas",
@@ -8613,8 +9578,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/7dnT2FUXhjirperXaH22IJ",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/rita-lee/rita-lee.webp",
+      "foto_credito": "Rita Lee ao vivo no Vivo Rio, Rio de Janeiro, 2009. Foto: Mariana Moreira, CC BY-SA 2.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "3f962bf0-42a0-45a0-830f-07b66301d35f",
       "wikidata": "Q265179",
@@ -8717,7 +9682,140 @@
       "logo_fundo": "",
       "escala": "nacional",
       "selo": "carreira internacional",
-      "pais_iso": "BR"
+      "pais_iso": "BR",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Rita_Lee_%40_Vivo_Rio_(3245399000).jpg",
+      "turnes_marcantes": [
+        {
+          "nome": "Babilônia, com o Tutti Frutti",
+          "anos": "1978",
+          "nota": "A turnê de Babilônia, ao lado de Lee Marcucci e do Tutti Frutti, depois de Fruto Proibido e da prisão de 1976.",
+          "fonte": "https://pt.wikipedia.org/wiki/Rita_Lee",
+          "imagem": "/img/bandas/rita-lee/turne-babilonia-1978.webp",
+          "imagem_alt": "Rita Lee e Lee Marcucci no palco da turnê Babilônia",
+          "imagem_credito": "Rita Lee e Lee Marcucci na turnê Babilônia. Foto: Robin Hauster, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Rita_Lee_and_Lee_Marcucci,_Tour_Babilonia.jpg"
+        },
+        {
+          "nome": "Festival de Viña del Mar",
+          "anos": "1985",
+          "nota": "Tocou no anfiteatro da Quinta Vergara e levou a Tocha de Prata.",
+          "fonte": "https://pt.wikipedia.org/wiki/Rita_Lee",
+          "imagem": "/img/bandas/rita-lee/turne-vina-del-mar-1985.webp",
+          "imagem_alt": "Anfiteatro da Quinta Vergara, em Viña del Mar",
+          "imagem_credito": "O anfiteatro da Quinta Vergara hoje. Foto: Carlos Figueroa Rojas, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Anfiteatro_de_la_Quinta_Vergara,_Vi%C3%B1a_del_Mar_20201105_01.jpg"
+        },
+        {
+          "nome": "Bossa 'n' Roll na Europa",
+          "anos": "1991–1992",
+          "nota": "A perna europeia da turnê, com o Coliseu dos Recreios, em Lisboa, e o Montreux Jazz Festival em 6/7/1992.",
+          "fonte": "https://pt.wikipedia.org/wiki/Rita_Lee",
+          "imagem": "/img/bandas/rita-lee/turne-coliseu-recreios-1992.webp",
+          "imagem_alt": "O Coliseu dos Recreios, em Lisboa",
+          "imagem_credito": "O Coliseu dos Recreios, em Lisboa. Foto: Diogomedina, CC0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:COLISEURECREIOS.jpg"
+        },
+        {
+          "nome": "ETC… no Gran Rex, Buenos Aires",
+          "anos": "2010",
+          "nota": "A turnê ETC… na Avenida Corrientes.",
+          "fonte": "https://pt.wikipedia.org/wiki/Rita_Lee",
+          "imagem": "/img/bandas/rita-lee/turne-buenos-aires-gran-rex.webp",
+          "imagem_alt": "O Teatro Gran Rex, em Buenos Aires",
+          "imagem_credito": "O Teatro Gran Rex, na Avenida Corrientes. Foto: Roberto Fiadone, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Teatro_Gran_Rex_Avenida_Corrientes.jpg"
+        },
+        {
+          "nome": "O anúncio da aposentadoria, Circo Voador",
+          "anos": "21/1/2012",
+          "nota": "\"Foram 47 anos non stop na estrada\". O show oficial de despedida foi em Aracaju, uma semana depois.",
+          "fonte": "https://www.setlist.fm/setlist/rita-lee/2012/circo-voador-rio-de-janeiro-brazil-33d15025.html",
+          "imagem": "/img/bandas/rita-lee/turne-circo-voador-2012.webp",
+          "imagem_alt": "Entrada do Circo Voador, na Lapa",
+          "imagem_credito": "A entrada do Circo Voador, na Lapa (2019). Foto: Mike Peel, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:At_Rio_de_Janeiro_2019_140.jpg"
+        },
+        {
+          "nome": "Última apresentação, Vale do Anhangabaú",
+          "anos": "25/1/2013",
+          "nota": "A última vez dela num palco, em São Paulo.",
+          "fonte": "https://www.setlist.fm/setlist/rita-lee/2013/vale-do-anhangabau-sao-paulo-brazil-7bc206a8.html",
+          "imagem": "/img/bandas/rita-lee/turne-anhangabau-2013.webp",
+          "imagem_alt": "O Vale do Anhangabaú, em São Paulo",
+          "imagem_credito": "O Vale do Anhangabaú depois da reforma. Foto: Lucas Landin, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Novo_Vale_do_Anhangaba%C3%BA.jpg"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Rita Lee",
+          "instrumento": "violão",
+          "equipamento": "Violão Ovation, com flauta e percussão, no disco Rita Lee (1979)",
+          "fonte": "https://pt.wikipedia.org/wiki/Rita_Lee",
+          "imagem": "/img/bandas/rita-lee/setup-violao-ovation.webp",
+          "imagem_alt": "Violão Ovation",
+          "imagem_credito": "Um violão Ovation, o modelo (ilustrativa). Foto: Yasu, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Ovation_acoustic_guitar.jpg"
+        },
+        {
+          "integrante": "Rita Lee",
+          "instrumento": "teremim",
+          "equipamento": "Teremim, um dos instrumentos da multi-instrumentista catalogada pelo IMS",
+          "fonte": "https://pt.wikipedia.org/wiki/Rita_Lee",
+          "imagem": "/img/bandas/rita-lee/setup-teremim.webp",
+          "imagem_alt": "Teremim Moog Etherwave",
+          "imagem_credito": "Teremim Moog Etherwave (ilustrativa). Foto: Hutschi, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Etherwave_Theremin_Kit.jpg"
+        },
+        {
+          "integrante": "Rita Lee",
+          "instrumento": "teclados",
+          "equipamento": "Mellotron e Moog",
+          "fonte": "https://pt.wikipedia.org/wiki/Rita_Lee",
+          "imagem": "/img/bandas/rita-lee/setup-mellotron.webp",
+          "imagem_alt": "Mellotron",
+          "imagem_credito": "Um Mellotron (ilustrativa). Foto: Buzz Andersen, CC BY-SA 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Mellotron.jpg"
+        },
+        {
+          "integrante": "Rita Lee",
+          "instrumento": "auto-harpa",
+          "equipamento": "Auto-harpa",
+          "fonte": "https://pt.wikipedia.org/wiki/Rita_Lee",
+          "imagem": "/img/bandas/rita-lee/setup-autoharpa.webp",
+          "imagem_alt": "Auto-harpa de acervo museal",
+          "imagem_credito": "Auto-harpa do Swedish Museum of Performing Arts (ilustrativa). Foto: Olav Nyhus, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Autoharp_-_SMV_-_F459_02.tif"
+        },
+        {
+          "integrante": "Roberto de Carvalho",
+          "instrumento": "guitarra e teclados",
+          "equipamento": "Guitarra, violão, piano, clavinet e sintetizador, pelos créditos dos discos; modelos não documentados",
+          "fonte": "https://pt.wikipedia.org/wiki/Rita_Lee",
+          "imagem": "/img/bandas/rita-lee/setup-clavinet.webp",
+          "imagem_alt": "Hohner Clavinet D6",
+          "imagem_credito": "Hohner Clavinet D6 (ilustrativa). CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Clavinet_d6.jpg"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "Fruto Proibido (1975) foi o primeiro disco de rock brasileiro a passar de 50 mil cópias e é o 16º na lista dos 100 maiores discos brasileiros da Rolling Stone Brasil.",
+          "fonte": "https://pt.wikipedia.org/wiki/Rita_Lee"
+        },
+        {
+          "fato": "O solo de Ovelha Negra foi sonhado: Luiz Carlini acordou assobiando e gravou durante a mixagem.",
+          "fonte": "https://pt.wikipedia.org/wiki/Rita_Lee"
+        },
+        {
+          "fato": "Rita Lee: uma autobiografia (2016) passou de 350 mil exemplares e ganhou o APCA de melhor biografia.",
+          "fonte": "https://pt.wikipedia.org/wiki/Rita_Lee"
+        },
+        {
+          "fato": "Com mais de 55 milhões de discos, é a artista feminina brasileira que mais vendeu na história.",
+          "fonte": "https://pt.wikipedia.org/wiki/Rita_Lee"
+        }
+      ]
     },
     {
       "nome": "The Rolling Stones",
@@ -9853,8 +10951,8 @@
       "youtube_canal": "UCM8MNT2OAyMhnnZWJHkE69Q",
       "spotify": "https://open.spotify.com/artist/2dXf5lu5iilcaTQJZodce7",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/sister-rosetta-tharpe/sister-rosetta-tharpe.webp",
+      "foto_credito": "Sister Rosetta Tharpe em foto de divulgação de 1938, com a guitarra archtop da época. Foto: James J. Kriegsmann, domínio público, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "f5625c87-5a62-4b3b-a375-fe08a71acddc",
       "wikidata": "Q438106",
@@ -9917,7 +11015,62 @@
       "logo_fundo": "",
       "escala": "internacional",
       "selo": "",
-      "pais_iso": "US"
+      "pais_iso": "US",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Sister_Rosetta_Tharpe_(1938_publicity_photo_with_guitar).jpg",
+      "turnes_marcantes": [
+        {
+          "nome": "Café Zanzibar, Nova York",
+          "anos": "anos 1940",
+          "nota": "A fase das casas noturnas, com a orquestra de Lucky Millinder e Cab Calloway: o gospel dela saindo da igreja para o palco do jazz.",
+          "fonte": "https://en.wikipedia.org/wiki/Sister_Rosetta_Tharpe",
+          "imagem": "/img/bandas/sister-rosetta-tharpe/turne-cafe-zanzibar.webp",
+          "imagem_alt": "Sister Rosetta Tharpe cantando com o violão no Café Zanzibar",
+          "imagem_credito": "Ela no Café Zanzibar, em página de revista da época. Domínio público (acervo da New York Public Library), via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Sister_Rosetta_Tharpe_performing_at_Cafe_Zanzibar.jpg"
+        },
+        {
+          "nome": "Casamento-show no Griffith Stadium, Washington",
+          "anos": "3/7/1951",
+          "nota": "Casou-se num estádio de beisebol diante de mais de 20 mil pagantes e fechou a festa tocando guitarra.",
+          "fonte": "https://en.wikipedia.org/wiki/Sister_Rosetta_Tharpe",
+          "imagem": "/img/bandas/sister-rosetta-tharpe/turne-griffith-stadium-1951.webp",
+          "imagem_alt": "O Griffith Stadium lotado em 1925",
+          "imagem_credito": "O Griffith Stadium lotado na World Series de 1925; o estádio foi demolido em 1965. Domínio público (Library of Congress), via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Griffith_Stadium_during_1925_World_Series.jpg"
+        },
+        {
+          "nome": "Blues and Gospel Caravan — Wilbraham Road, Manchester",
+          "anos": "7/5/1964",
+          "nota": "Desceu do trem de capa e guitarra e tocou Didn't It Rain debaixo de chuva para a TV Granada, diante de uma geração de músicos ingleses.",
+          "fonte": "https://en.wikipedia.org/wiki/Sister_Rosetta_Tharpe",
+          "imagem": "/img/bandas/sister-rosetta-tharpe/turne-wilbraham-road-1964.webp",
+          "imagem_alt": "A parada de bonde de Chorlton, em Manchester",
+          "imagem_credito": "A parada de bonde de Chorlton hoje, no lugar da estação de Wilbraham Road. Foto: Dr Neil Clifton, CC BY-SA 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Chorlton,_Metrolink_station_-_geograph.org.uk_-_5484577.jpg"
+        },
+        {
+          "nome": "Helsinki Jazz Festival",
+          "anos": "1964",
+          "nota": "A fase europeia, quando o público de jazz e blues da Europa a recebeu como pioneira.",
+          "fonte": "https://en.wikipedia.org/wiki/Sister_Rosetta_Tharpe",
+          "imagem": "/img/bandas/sister-rosetta-tharpe/turne-helsinki-1964.webp",
+          "imagem_alt": "Sister Rosetta Tharpe cantando no palco em Helsinque, 1964",
+          "imagem_credito": "No palco do Helsinki Jazz Festival, 1964. Foto: Kalervo Manninen / Museovirasto, CC BY 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Sister_Rosetta_Tharpe_at_Helsinki_Jazz_Festival_1964_(JOKAOM14AiV_mkk03A-6).tif"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Sister Rosetta Tharpe",
+          "instrumento": "voz e guitarra",
+          "equipamento": "Gibson SG Custom branca de três captadores, do começo dos anos 1960, a guitarra do registro de Manchester (1964)",
+          "fonte": "https://en.wikipedia.org/wiki/Sister_Rosetta_Tharpe",
+          "imagem": "/img/bandas/sister-rosetta-tharpe/setup-gibson-sg-custom-1963.webp",
+          "imagem_alt": "Gibson SG Custom branca de 1963",
+          "imagem_credito": "Gibson SG Custom de 1963, o modelo da guitarra dela (ilustrativa, não é a dela). Foto: Sellenman, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:1963_Gibson_SG_Custom_with_Lyre_Vibrola.jpg"
+        }
+      ]
     },
     {
       "nome": "Slash",
