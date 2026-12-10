@@ -808,7 +808,11 @@
       "instagram": "https://www.instagram.com/cavernarockpub/",
       "subgenero": "Heavy Metal/Death/Black Metal/Autoral",
       "contato": "DM",
-      "ativa": true
+      "ativa": true,
+      "foto": "/img/casas/caverna-rock-pub.webp",
+      "credito": "Foto: Google Maps (autor não identificado)",
+      "foto_fonte": "https://soko.fyi/pt/venues/caverna-rock-pub-e7kndu",
+      "foto_alt": "Portão preto do Caverna Rock Pub, com a placa da casa e o número 1448"
     },
     {
       "nome": "Why American Pub",
@@ -822,7 +826,11 @@
       "instagram": "https://www.instagram.com/whyamericanpub/",
       "subgenero": "Classic Rock/Hard Rock/Tributos",
       "contato": "DM",
-      "ativa": true
+      "ativa": true,
+      "foto": "/img/casas/why-american-pub.webp",
+      "credito": "Foto: BH Detalhes",
+      "foto_fonte": "https://bhdetalhes.com/why-american-pub/",
+      "foto_alt": "Interior do Why American Pub, com mural do Freddie Mercury e uma guitarra amarela gigante"
     },
     {
       "nome": "Blood Rock Bar",
@@ -836,7 +844,11 @@
       "instagram": "https://www.instagram.com/bloodrockbar/",
       "subgenero": "Grunge/Hard Rock/Punk/Stoner/Rock 90-2000",
       "contato": "(41) 3029-7273 | bloodrockbar.com.br",
-      "ativa": true
+      "ativa": true,
+      "foto": "/img/casas/blood-rock-bar.webp",
+      "credito": "Divulgação / Blood Rock Bar",
+      "foto_fonte": "https://www.guiadasemana.com.br/curitiba/bares/estabelecimento/blood-rock-bar",
+      "foto_alt": "Fachada do Blood Rock Bar à noite, com o letreiro oval iluminado"
     },
     {
       "nome": "Tork n' Roll",
@@ -879,7 +891,11 @@
       "instagram": "https://www.instagram.com/baropiniao/",
       "subgenero": "Rock Nacional/Internacional/Indie/Metal",
       "contato": "opiniao.com.br",
-      "ativa": true
+      "ativa": true,
+      "foto": "/img/casas/bar-opiniao.webp",
+      "credito": "Foto: Eugenio Hansen, OFS, CC BY-SA 3.0, via Wikimedia Commons",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Bar_Opini%C3%A3o,_Porto_Alegre,_Brasil.jpg",
+      "foto_alt": "Fachada preta do Bar Opinião, com o logo da casa e as portas vermelhas"
     },
     {
       "nome": "Divina Comédia",
@@ -934,7 +950,11 @@
       "instagram": "https://www.instagram.com/burninghousesp/",
       "subgenero": "Punk/Hardcore/Metal Underground/Autoral",
       "contato": "Sympla / DM",
-      "ativa": true
+      "ativa": true,
+      "foto": "/img/casas/burning-house.webp",
+      "credito": "Divulgação / Burning House",
+      "foto_fonte": "https://www.instagram.com/p/DICTg-GxeFR/",
+      "foto_alt": "Letreiro do Burning House com o carro antigo da casa"
     },
     {
       "nome": "Caveira Negra Rock Bar",
@@ -948,7 +968,11 @@
       "instagram": "https://www.instagram.com/caveiranegrarockbar/",
       "subgenero": "Heavy Metal/Thrash/Hard Rock/Tributos",
       "contato": "DM",
-      "ativa": true
+      "ativa": true,
+      "foto": "/img/casas/caveira-negra-rock-bar.webp",
+      "credito": "Foto via Google Maps (cliente, autor não identificado)",
+      "foto_fonte": "https://www.google.com/maps/search/?api=1&query=Caveira+Negra+Rock+Bar+Rua+Marechal+Barbacena+62",
+      "foto_alt": "Palco do Caveira Negra Rock Bar com o letreiro pintado e o mural de caveira"
     },
     {
       "nome": "FFFront",
@@ -962,7 +986,11 @@
       "instagram": "https://www.instagram.com/seufffront/",
       "subgenero": "Indie/Alternativo/Metal/Independente",
       "contato": "DM",
-      "ativa": true
+      "ativa": true,
+      "foto": "/img/casas/fffront.webp",
+      "credito": "Foto via Google Maps (autor não identificado)",
+      "foto_fonte": "https://www.google.com/maps/search/?api=1&query=FFFront+Rua+Purpurina+199",
+      "foto_alt": "Letreiro em neon rosa do FFFront"
     },
     {
       "nome": "Fenda 315",
@@ -976,7 +1004,11 @@
       "instagram": "https://www.instagram.com/fenda315/",
       "subgenero": "Pub Rock/Classic Rock/Blues Rock/Hard Rock",
       "contato": "DM",
-      "ativa": true
+      "ativa": true,
+      "foto": "/img/casas/fenda-315.webp",
+      "credito": "Divulgação / Fenda 315",
+      "foto_fonte": "https://www.instagram.com/p/DTirlDiFD8q/",
+      "foto_alt": "Letreiro espelhado do Fenda 315"
     },
     {
       "nome": "Hangar 110",
@@ -990,7 +1022,11 @@
       "instagram": "https://www.instagram.com/hangar110/",
       "subgenero": "Punk Rock/Hardcore/Ska/Underground",
       "contato": "Pixelticket / DM",
-      "ativa": true
+      "ativa": true,
+      "foto": "/img/casas/hangar-110.webp",
+      "credito": "Divulgação / Hangar 110",
+      "foto_fonte": "https://www.instagram.com/reel/DP6Z4jLgJB_/",
+      "foto_alt": "Fachada preta do Hangar 110, com o letreiro da casa e portas de madeira"
     },
     {
       "nome": "Jai Club",
@@ -1004,7 +1040,11 @@
       "instagram": "https://www.instagram.com/jaiclub/",
       "subgenero": "Punk/Grunge/Emo/Indie Rock/Autoral",
       "contato": "DM",
-      "ativa": true
+      "ativa": true,
+      "foto": "/img/casas/jai-club.webp",
+      "credito": "Divulgação / Jai Club",
+      "foto_fonte": "https://www.google.com/maps/search/?api=1&query=Jai+Club+Rua+Vergueiro+2676",
+      "foto_alt": "Palco do Jai Club com o letreiro iluminado"
     },
     {
       "nome": "La Iglesia Borratxeria",
@@ -1015,10 +1055,14 @@
       "pais": "Brasil",
       "endereco": "Galpão 6 - Pinheiros, São Paulo - SP",
       "estilos": "Heavy Metal, Thrash, Punk, Alternativo, J-Rock",
-      "instagram": "https://www.instagram.com/laiglesia/",
+      "instagram": "https://www.instagram.com/laiglesia.sp/",
       "subgenero": "Heavy Metal/Thrash/Punk/Alternativo/J-Rock",
       "contato": "DM",
-      "ativa": true
+      "ativa": true,
+      "foto": "/img/casas/la-iglesia-borratxeria.webp",
+      "credito": "Divulgação / La Iglesia",
+      "foto_fonte": "https://www.instagram.com/p/DOKl8UYjMWk/",
+      "foto_alt": "Fachada do La Iglesia à noite, com a cruz invertida em neon vermelho"
     },
     {
       "nome": "Madame Underground Club",
@@ -1032,7 +1076,11 @@
       "instagram": "https://www.instagram.com/madameclub/",
       "subgenero": "Post-Punk/Gótico/Darkwave/Industrial/EBM",
       "contato": "DM",
-      "ativa": true
+      "ativa": true,
+      "foto": "/img/casas/madame-underground-club.webp",
+      "credito": "Foto: Alex da Silva Rosa e Thifany Fernandes, CC BY-SA 4.0, via Wikimedia Commons",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Entrada_Madame.jpg",
+      "foto_alt": "Fachada do casarão da Madame à noite, com neon vermelho"
     },
     {
       "nome": "Manifesto Bar",
@@ -1046,7 +1094,11 @@
       "instagram": "https://www.instagram.com/manifestobar/",
       "subgenero": "Hard Rock/Heavy Metal Clássico/Tributos",
       "contato": "(11) 96861-9598",
-      "ativa": true
+      "ativa": true,
+      "foto": "/img/casas/manifesto-bar.webp",
+      "credito": "Divulgação / Manifesto Bar",
+      "foto_fonte": "https://manifestobar.com.br/bar/wp-content/uploads/2026/08/ManifestoBar-15.jpeg",
+      "foto_alt": "Palco do Manifesto Bar com o painel da casa"
     }
   ]
 }
