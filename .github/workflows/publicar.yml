@@ -7,6 +7,13 @@ on:
   schedule:
     - cron: "41 * * * *"   # toda hora, no minuto 41
   workflow_dispatch:
+  # reserva (10/12, aprovada pelo Evandro): o agendamento de hora em hora do GitHub falhou por horas seguidas;
+  # cada envio ao main (Muse, operação) também roda o robô. Os commits do próprio robô não disparam nada.
+  push:
+    branches: [main]
+    paths-ignore:
+      - "src/_data/fila.json"
+      - "src/_data/fila_estado.json"
 
 permissions:
   contents: write
