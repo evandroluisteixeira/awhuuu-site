@@ -5,15 +5,16 @@ permalink: /bandas/
 descricao: Bandas e artistas do rock, das lendas à cena independente brasileira. Links oficiais, próximos shows, lançamentos e as matérias do Awhuuu! sobre cada uma.
 ---
 {%- set todas = bandas | bandasAtivas %}
-{%- set lista = [] %}{% for b in todas %}{% if b.escala != "cena local" %}{% set lista = (lista.push(b), lista) %}{% endif %}{% endfor %}
 {%- set nProd = produtos.lista | contaPorBanda %}
+{#- Banda de cena local mora na /cena/; se tiver disco à venda, aparece também aqui -#}
+{%- set lista = [] %}{% for b in todas %}{% if b.escala != "cena local" or nProd[b.slug] %}{% set lista = (lista.push(b), lista) %}{% endif %}{% endfor %}
 {%- set hoje = "" | hojeISO %}
 <section class="secao" style="border-top:0">
   <div class="faixa">
     <p class="rotulo">A matilha</p>
     <h1 class="titulo-pag">Bandas e artistas</h1>
     <p class="chamada-pag">{{ bandas.chamada }}</p>
-    <p class="botoes"><a class="botao contorno" href="/neste-dia/">Neste dia no rock →</a> <a class="botao contorno" href="/cena/">As bandas da cena local estão na Cena →</a></p>
+    <p class="botoes"><a class="botao contorno" href="/neste-dia/">Neste dia no rock →</a> <a class="botao contorno" href="/cena/">Cenas do rock: bandas locais, casas e lojas →</a></p>
 
     <div class="filtros-bandas">
       <label>Buscar<input type="search" id="busca-banda" placeholder="Nome, cidade, estilo..." autocomplete="off"></label>

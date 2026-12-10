@@ -1,0 +1,55 @@
+---js
+{
+  layout: "base.njk",
+  pagination: { data: "cenas.regioes", size: 1, alias: "reg" },
+  permalink: (data) => `/cena/${data.reg.slug}/`,
+  eleventyComputed: {
+    title: (data) => `Cena do rock: ${data.reg.nome}`,
+    descricao: (data) => `A cena de rock de ${data.reg.nome}: casas e bares, bandas da região, lojas de discos, cidade a cidade, com fonte.`
+  }
+}
+---
+<section class="secao" style="border-top:0">
+  <div class="faixa">
+    <p class="rotulo"><a href="/cena/">Cenas do rock</a></p>
+    <h1 class="titulo-pag">{{ reg.nome }}</h1>
+    <p class="linha-fina"><span class="bandeira" role="img" aria-label="{{ reg.pais }}">{{ reg.pais_iso | bandeira }}</span> {{ [reg.estado, reg.pais] | select | join(", ") }}</p>
+    {%- set mats = [] %}{% for m in collections.materias %}{% if m.data.cena == reg.slug %}{% set mats = (mats.push(m), mats) %}{% endif %}{% endfor %}
+    {% if mats.length %}<p class="botoes">{% for m in mats %}<a class="botao" href="{{ m.url }}">Reportagem: {{ m.data.title }}</a>{% endfor %}</p>{% endif %}
+    <nav class="loja-portas" aria-label="Cidades">
+      {% for c in reg.cidades %}<a class="botao{% if not loop.first %} contorno{% endif %}" href="#{{ c.slug }}">{{ c.nome }}</a>{% endfor %}
+      <a class="botao contorno" href="/agenda/?de=cena">Agenda de shows</a>
+    </nav>
+
+    {% for c in reg.cidades %}
+    <section class="cena-cidade" id="{{ c.slug }}" aria-labelledby="t-{{ c.slug }}">
+      <h2 id="t-{{ c.slug }}" class="sub-pag">{{ c.nome }}</h2>
+      {% for p in c.resumo %}<p class="cena-resumo">{{ p }}</p>{% endfor %}
+
+      {% macro midia(x) %}{% if x.foto %}<figure class="midia-hub"><img src="{{ x.foto }}" alt="{{ x.nome }}" loading="lazy" referrerpolicy="no-referrer">{% if x.foto_credito %}<figcaption>{% if x.foto_fonte %}<a href="{{ x.foto_fonte }}" target="_blank" rel="noopener">{{ x.foto_credito }}</a>{% else %}{{ x.foto_credito }}{% endif %}</figcaption>{% endif %}</figure>{% endif %}{% endmacro %}
+
+      {% if c.casas.length %}
+      <h3>Casas e bares de rock</h3>
+      <ul class="cartoes-hub">{% for k in c.casas %}<li>{{ midia(k) }}<div><strong>{% if k.pagina %}<a href="/casas/{{ k.pagina }}/">{{ k.nome }}</a>{% else %}{{ k.nome }}{% endif %}</strong>{% if k.status %} <span class="selo-escala">{{ k.status }}</span>{% endif %}<p class="miudo">{{ k.bairro }}</p><p>{{ k.programacao }}</p>{% if k.instagram %}<p><a class="miudo" href="{{ k.instagram }}" target="_blank" rel="noopener">Instagram</a></p>{% endif %}</div></li>{% endfor %}</ul>
+      {% endif %}
+
+      {% if c.bandas.length %}
+      <h3>Bandas da cidade</h3>
+      <ul class="cartoes-hub cena-bandas">{% for b in c.bandas %}<li>{{ midia(b) }}<div><strong>{% if b.pagina %}<a href="/bandas/{{ b.pagina }}/">{{ b.nome }}</a>{% else %}{{ b.nome }}{% endif %}</strong><span>{{ b.estilo }}{% if b.inicio %} · desde {{ b.inicio }}{% endif %}</span><p class="links-cena">{% if b.spotify %}<a href="{{ b.spotify }}" target="_blank" rel="noopener">Ouvir no Spotify</a>{% endif %}{% if b.instagram %}<a href="{{ b.instagram }}" target="_blank" rel="noopener">Instagram</a>{% endif %}{% if b.bandcamp %}<a href="{{ b.bandcamp }}" target="_blank" rel="noopener">Bandcamp</a>{% endif %}</p></div></li>{% endfor %}</ul>
+      {% endif %}
+
+      {% if c.lojas.length %}
+      <h3>Lojas de discos</h3>
+      <ul class="cartoes-hub">{% for l in c.lojas %}<li>{{ midia(l) }}<div><strong>{{ l.nome }}</strong><p class="miudo">{{ l.bairro }}</p><p>{{ l.foco }}</p><p class="links-cena">{% if l.link_compra %}<a href="{{ l.link_compra }}" target="_blank" rel="sponsored noopener">Comprar online</a>{% endif %}{% if l.instagram %}<a href="{{ l.instagram }}" target="_blank" rel="noopener">Instagram</a>{% endif %}</p></div></li>{% endfor %}</ul>
+      {% endif %}
+
+      {% if c.tatuagem.length %}
+      <h3>Estúdios de tatuagem</h3>
+      <ul class="cartoes-hub">{% for t in c.tatuagem %}<li>{{ midia(t) }}<div><strong>{{ t.nome }}</strong><p class="miudo">{{ t.bairro }}</p><p>{{ t.foco }}</p>{% if t.instagram %}<p><a class="miudo" href="{{ t.instagram }}" target="_blank" rel="noopener">Instagram</a></p>{% endif %}</div></li>{% endfor %}</ul>
+      {% endif %}
+    </section>
+    {% endfor %}
+
+    <p class="aviso miudo">Levantamento do Awhuuu! com fontes públicas (perfis oficiais, agendas, imprensa local). Casa fechada ou banda parada sai da lista quando a fonte confirma. Nos links de lojas parceiras, o Awhuuu! pode ganhar uma comissão.</p>
+  </div>
+</section>

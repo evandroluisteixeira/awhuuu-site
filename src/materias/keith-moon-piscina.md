@@ -84,12 +84,18 @@ lugares:
     lat: 43.0125
     lng: -83.6875
     aproximado: true
+    foto: /img/materias/keith-moon-piscina/holiday-inn-flint.webp
+    foto_credito: "O antigo Holiday Inn da Bristol Road, em Flint, já fechado (2011). Foto: Bobby P., CC BY 2.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Former_Holiday-Days-Rodeway,_Flint,_MI.jpg"
   - nome: Atwood Stadium
     endereco: Flint, Michigan (EUA)
     nota: "Onde o The Who tocou na noite do aniversário, abrindo para o Herman's Hermits. O pino é aproximado."
     lat: 43.0178
     lng: -83.6967
     aproximado: true
+    foto: /img/materias/keith-moon-piscina/atwood-stadium.webp
+    foto_credito: "O Atwood Stadium, em Flint (2018). Foto: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Chevy_Commons_December_2018_03_(Atwood_Stadium).jpg"
 achados:
   - nome: "Livro: Keith Moon, a vida e a morte de uma lenda do rock (Tony Fletcher)"
     url: "p:livro-keith-moon-tony-fletcher"

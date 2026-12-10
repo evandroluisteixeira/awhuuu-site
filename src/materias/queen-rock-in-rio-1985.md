@@ -59,6 +59,9 @@ lugares:
     lat: -22.97917
     lng: -43.41333
     aproximado: true
+    foto: /img/materias/queen-rock-in-rio-1985/cidade-do-rock-1985.webp
+    foto_credito: "A primeira Cidade do Rock, em Jacarepaguá, durante o festival de 1985. Foto: Sérgio Valle Duarte, CC BY 3.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:A_sepia_image_of_Rock_in_Rio_,_Blitz_on_stage.tif"
 achados:
   - nome: "Livro: Rock in Rio, a história (Luiz Felipe Carneiro)"
     url: "p:livro-rock-in-rio-a-historia"

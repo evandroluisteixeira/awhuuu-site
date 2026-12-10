@@ -775,3 +775,6 @@ a.patch:focus-visible{outline-color:var(--sangue)}
 .cena-cidade{margin:44px 0;border-top:1px solid rgba(255,255,255,.12);padding-top:20px}.cena-resumo{max-width:70ch}
 .cena-bandas{list-style:none;padding:0;margin:0 0 20px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px 24px}.cena-bandas li{border-bottom:1px solid rgba(255,255,255,.12);padding:6px 0}.cena-bandas span{display:block;font-size:.88em;opacity:.8}
 .tem-disco{font-size:.72rem;opacity:.85}.filtros-bandas .check{display:flex;align-items:center;gap:6px}
+.grade-cenas{list-style:none;padding:0;margin:24px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+.cartao-cena{display:flex;flex-direction:column;gap:6px;border:1px solid rgba(255,255,255,.2);padding:18px;text-decoration:none;color:inherit}.cartao-cena strong{font:400 1.8rem/1 var(--titulo)}.cartao-cena img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.links-cena{display:flex;flex-wrap:wrap;gap:12px;font-size:.85em}

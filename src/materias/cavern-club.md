@@ -100,24 +100,36 @@ lugares:
     nota: "O clube onde os Beatles tocaram 292 vezes entre 1961 e 1963. O porão original foi aterrado em 1973; o atual, de 1984, usa 15 mil tijolos do antigo."
     lat: 53.40626
     lng: -2.98764
+    foto: /img/materias/cavern-club/cavern-club.webp
+    foto_credito: "A entrada do Cavern Club na Mathew Street, em Liverpool. Foto: spaztacular, CC BY 2.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Cavern_Club,_Liverpool,_England.jpg"
   - nome: NEMS, a loja de discos de Brian Epstein
     endereco: Whitechapel, Liverpool (Reino Unido)
     nota: "A loja ficava a uns três minutos a pé do Cavern. Daqui Epstein saiu, em 9 de novembro de 1961, para ver os Beatles pela primeira vez. O pino marca a rua."
     lat: 53.40640
     lng: -2.98450
     aproximado: true
+    foto: /img/materias/cavern-club/whitechapel-nems.webp
+    foto_credito: "A Whitechapel hoje, a rua da antiga NEMS. Foto: Rodhullandemu, CC BY-SA 4.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Whitechapel_deserted_2.jpg"
   - nome: The Cavern Club São Paulo
     endereco: Rua Olimpíadas, 360, Shopping Vila Olímpia, São Paulo (SP)
     nota: "A primeira filial do Cavern fora da Inglaterra, aberta em 15 de novembro de 2025. O pino marca o shopping."
     lat: -23.5956
     lng: -46.6866
     aproximado: true
+    foto: /img/materias/cavern-club/shopping-vila-olimpia.webp
+    foto_credito: "O Shopping Vila Olímpia, onde fica o Cavern de São Paulo (2010). Foto: Silmara Feres Marsulo, CC BY-SA 4.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:SHOPPING-VO-ago2010@Zamprogno.jpg"
   - nome: Clube do Choro de Brasília
     endereco: Eixo Monumental, Brasília (DF)
     nota: "Onde Paul McCartney fez um show-surpresa para pouco mais de 400 pessoas em 28 de novembro de 2023. O pino marca o Eixo Monumental."
     lat: -15.7890
     lng: -47.8970
     aproximado: true
+    foto: /img/materias/cavern-club/clube-do-choro.webp
+    foto_credito: "O Espaço Cultural do Choro, em Brasília. Foto: Sintegrity, CC BY-SA 4.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Bras%C3%ADlia_-_Clube_do_Choro_(3).jpg"
 achados:
   - nome: "CD: Live at the BBC, dos Beatles, com Some Other Guy e o repertório do Cavern"
     url: "p:the-beatles-live-at-the-bbc"

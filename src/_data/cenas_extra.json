@@ -1,0 +1,12 @@
+{
+  "_leia": "Campos extras da /cena/, por tipo e pelo nome em slug: foto, foto_credito, foto_fonte, spotify (bandas), link_compra e loja_online (lojas), pagina (slug da banda ou casa no site). O Muse entrega, a operação preenche e roda scripts/cenas_importa.py.",
+  "bandas": {
+    "parafuso-silvestre": {
+      "spotify": "https://open.spotify.com/artist/7qWggXLAZeipkkY6F63liz",
+      "pagina": "parafuso-silvestre"
+    }
+  },
+  "casas": {},
+  "lojas": {},
+  "tatuagem": {}
+}

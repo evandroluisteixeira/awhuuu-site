@@ -11,6 +11,9 @@ eleventyExcludeFromCollections: true
   <url><loc>{{ site.url }}/casas/</loc></url>
   <url><loc>{{ site.url }}/bandas/</loc></url>
   <url><loc>{{ site.url }}/cena/</loc></url>
+  {%- for r in cenas.regioes %}
+  <url><loc>{{ site.url }}/cena/{{ r.slug }}/</loc></url>
+  {%- endfor %}
   <url><loc>{{ site.url }}/jogos/</loc></url>
   <url><loc>{{ site.url }}/jogos/banda-do-dia/</loc></url>
   <url><loc>{{ site.url }}/jogos/qual-monstro/</loc></url>
