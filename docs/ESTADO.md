@@ -113,6 +113,9 @@ Regra de foco: o que não está aqui não está sendo feito.
 - Foto do vídeo: capa do disco pelo Cover Art Archive (acervo aberto do MusicBrainz), guardada em img/posts/achados/fotos/; a CDN de imagens do Magalu recusa downloads vindos do GitHub (403) e o robô não tenta contornar. No site e no card do achado continua a foto do anúncio do Magalu. Disco sem capa no acervo é trocado por outro.
 - Peso: vídeo automático em CRF 30 (~1,2 MB). O .git já tem ~620 MB (os vídeos à mão têm ~4,5 MB): se passar de 1 GB, mudar o envio dos vídeos para upload direto no Buffer.
 
+## Ordem das cenas (10/12, decisão do Evandro)
+- Capital primeiro: na região, a cidade capital abre a lista; entre regiões, as que têm capital vêm antes. As demais seguem a ordem da entrega do Muse. Regra em scripts/cenas_importa.py (CAPITAIS).
+
 ## Stories e destaques do Instagram (10/12, pedido do Evandro)
 - O robô (scripts/fila_buffer.py) agenda stories no Instagram: matéria com carrossel = story 3 h depois do post, se existir img/posts/<pasta>/story.jpg; achado = o mesmo vídeo às 17h. Story que falha no Buffer fica como "erro" no fila_estado.json e não trava a fila.
 - story.jpg: rodar `python3 ferramentas/arte/stories.py materias` depois de gerar um carrossel novo (só cria o que falta). Capas dos destaques: `stories.py capas` -> img/destaques/.

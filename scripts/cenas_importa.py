@@ -39,6 +39,11 @@ def insta(u):
 FORA = {"Primavera nos Dentes": "biguacu", "Akanoá": "palhoca", "Phantom Lord": ""}
 # Regiões mapeadas. Para uma região nova: o Muse entrega cena-<cidade>.md (com "## Resumo da cena" e a tabela de "## Casas"),
 # bandas-<cidade>.csv e o CSV de lojas; a operação acrescenta a região aqui e roda o script.
+# Ordem (critério do Evandro, 10/12): a capital vem primeiro, na região e na lista de regiões;
+# as outras cidades seguem a ordem da entrega do Muse.
+CAPITAIS = {"florianopolis", "porto-alegre", "curitiba", "sao-paulo", "rio-de-janeiro", "belo-horizonte", "salvador", "recife",
+            "fortaleza", "brasilia", "goiania", "belem", "manaus", "vitoria", "natal", "joao-pessoa", "maceio", "aracaju",
+            "teresina", "sao-luis", "cuiaba", "campo-grande", "palmas", "porto-velho", "rio-branco", "macapa", "boa-vista"}
 REGIOES = [
     {"slug": "grande-florianopolis", "nome": "Grande Florianópolis", "pais": "Brasil", "pais_iso": "BR", "estado": "SC",
      "foto": "/img/cena/grande-florianopolis.webp", "foto_alt": "A ponte Hercílio Luz iluminada à noite, em Florianópolis",
@@ -83,7 +88,9 @@ def extra(tipo, nome, item, cidade=""):
     return item
 
 saida = {"_leia": "Gerado por scripts/cenas_importa.py a partir das entregas do Muse e de src/_data/cenas_extra.json; não editar à mão.", "regioes": []}
+REGIOES.sort(key=lambda r: not any(sl in CAPITAIS for sl, _ in r["cidades"]))
 for reg in REGIOES:
+    reg["cidades"] = sorted(reg["cidades"], key=lambda c: c[0] not in CAPITAIS)
     lojas = list(csv.DictReader(open(E / reg["lojas"], encoding="utf-8"), delimiter=";")) if reg.get("lojas") else []
     cidades = []
     for sl, nome in reg["cidades"]:
