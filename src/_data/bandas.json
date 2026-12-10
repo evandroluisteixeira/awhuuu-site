@@ -4043,8 +4043,8 @@
       "youtube_canal": "UCSEmH1YyFWltSBYkfLMtkcg",
       "spotify": "https://open.spotify.com/artist/43ZHCT0cAZBISjO8DG9PnE",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/elvis-presley/elvis-presley.webp",
+      "foto_credito": "Elvis em foto promocional de Jailhouse Rock, 1957. Foto: Metro-Goldwyn-Mayer / Library of Congress — domínio público, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "01809552-4f87-45b0-afff-2c6f0730a3be",
       "wikidata": "Q303",
@@ -4204,10 +4204,10 @@
           "ano": "1977"
         }
       ],
-      "logo": "",
-      "logo_fonte": "",
-      "logo_licenca": "",
-      "logo_fundo": "",
+      "logo": "/img/bandas/logos/elvis-presley.webp",
+      "logo_fonte": "https://commons.wikimedia.org/wiki/File:Elvispresley-logo.svg",
+      "logo_licenca": "domínio público",
+      "logo_fundo": "claro",
       "pais_iso": "US",
       "escala": "internacional",
       "selo": "carreira internacional",
@@ -4217,19 +4217,31 @@
           "nome": "Sun Records e Louisiana Hayride",
           "anos": "1954–1955",
           "nota": "\"That's All Right\" gravada em 5/7/1954; o Hayride de Shreveport foi o primeiro palco regular.",
-          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley"
+          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley",
+          "imagem": "/img/bandas/elvis-presley/lugar-louisiana-hayride.webp",
+          "imagem_alt": "O Shreveport Municipal Auditorium, casa do Louisiana Hayride",
+          "imagem_credito": "O Shreveport Municipal Auditorium, casa do Louisiana Hayride. Foto: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Shreveport_September_2015_102_(Shreveport_Municipal_Auditorium).jpg"
         },
         {
           "nome": "Ed Sullivan Show",
           "anos": "1956–1957",
           "nota": "Três aparições; a câmera que só o filmava da cintura para cima virou lenda.",
-          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley"
+          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley",
+          "imagem": "/img/bandas/elvis-presley/lugar-ed-sullivan-theater.webp",
+          "imagem_alt": "O Ed Sullivan Theater, em Nova York",
+          "imagem_credito": "O Ed Sullivan Theater, em Nova York (2007). Foto: Andreas Praefcke, CC BY 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Ed_Sullivan_Theater_NYC_2007.jpg"
         },
         {
           "nome": "Canadá: os únicos shows fora dos EUA",
           "anos": "abril e agosto de 1957",
           "nota": "Toronto e Ottawa em abril, Vancouver em 31/8. O show de Montreal foi cancelado. Foram os cinco únicos shows dele fora dos Estados Unidos.",
-          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley"
+          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley",
+          "imagem": "/img/bandas/elvis-presley/lugar-maple-leaf-gardens.webp",
+          "imagem_alt": "O Maple Leaf Gardens, em Toronto",
+          "imagem_credito": "O Maple Leaf Gardens, em Toronto, palco dos shows de 1957 (foto de 2016). Foto: Jeff Hitchcock, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Maple_Leaf_Gardens_2016.jpg"
         },
         {
           "nome": "'68 Comeback Special",
@@ -4241,25 +4253,41 @@
           "nome": "A volta a Las Vegas",
           "anos": "1969–1976",
           "nota": "A reestreia no International Hotel em 31/7/1969 abriu uma temporada de centenas de shows esgotados.",
-          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley"
+          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley",
+          "imagem": "/img/bandas/elvis-presley/lugar-las-vegas-hilton.webp",
+          "imagem_alt": "O letreiro do Las Vegas Hilton",
+          "imagem_credito": "O letreiro do Las Vegas Hilton, o antigo International Hotel. Foto: Carol M. Highsmith / Library of Congress — domínio público, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Hilton_Hotel_casino_sign_in_Las_Vegas,_Nevada_LCCN2011631856.tif"
         },
         {
           "nome": "Madison Square Garden",
           "anos": "9–11/6/1972",
           "nota": "Quatro shows esgotados; o ao vivo saiu no mesmo mês.",
-          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley"
+          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley",
+          "imagem": "/img/bandas/elvis-presley/lugar-madison-square-garden.webp",
+          "imagem_alt": "O Madison Square Garden, em Nova York",
+          "imagem_credito": "O Madison Square Garden, em Nova York (2013). Foto: Rich Mitchell, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Madison_Square_Garden,_February_2013.jpg"
         },
         {
           "nome": "Aloha from Hawaii",
           "anos": "14/1/1973",
           "nota": "O primeiro show transmitido ao vivo por satélite. O público de \"mais de 1 bilhão\" é a conta do Coronel Parker, contestada.",
-          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley"
+          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley",
+          "imagem": "/img/bandas/elvis-presley/lugar-blaisdell-arena-honolulu.webp",
+          "imagem_alt": "A Blaisdell Arena, em Honolulu",
+          "imagem_credito": "A Blaisdell Arena, o antigo Honolulu International Center (2010). Foto: Robert.Allen, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Blaisdell_Arena_-_Honolulu_10-Feb-2010.jpg"
         },
         {
           "nome": "Último show, Market Square Arena, Indianapolis",
           "anos": "26/6/1977",
           "nota": "Fechou com \"Can't Help Falling in Love\", a última música que cantou ao vivo.",
-          "fonte": "https://www.setlist.fm/setlists/elvis-presley-73d6a2b1.html"
+          "fonte": "https://www.setlist.fm/setlists/elvis-presley-73d6a2b1.html",
+          "imagem": "/img/bandas/elvis-presley/lugar-market-square-arena.webp",
+          "imagem_alt": "A Market Square Arena, em Indianapolis, em 1976",
+          "imagem_credito": "A Market Square Arena, em Indianapolis, em 1976. Foto: Indiana Landmarks, CC BY 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Market_Square_Arena,_East_Market_Street,_1976_(Indianapolis,_Ind.)_-_DPLA_-_582e1c301ac74c7b6bc85b66968a600c.jpg"
         }
       ],
       "setups": [
@@ -4279,13 +4307,21 @@
           "integrante": "Elvis Presley",
           "instrumento": "violão",
           "equipamento": "Gibson J-200 de 1956, estreada em 11/10/1956; outra J-200 de 1960, a do '68 Comeback Special; e a J-200 preta (Ebony) dos anos de Las Vegas",
-          "fonte": "https://en.wikipedia.org/wiki/Elvis_Presley%27s_guitars"
+          "fonte": "https://en.wikipedia.org/wiki/Elvis_Presley%27s_guitars",
+          "imagem": "/img/bandas/elvis-presley/setup-gibson-j200-graceland.webp",
+          "imagem_alt": "A Gibson J-200 de Elvis em exposição em Graceland",
+          "imagem_credito": "A própria J-200 de Elvis, em Graceland. Foto: Mr. Littlehand, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Elvis_Presley%27s_Gibson_J200,_Graceland.jpg"
         },
         {
           "integrante": "Scotty Moore",
           "instrumento": "guitarra",
           "equipamento": "Gibson Super 400, que Elvis pegou emprestada no segmento sentado do '68 Comeback Special",
-          "fonte": "https://en.wikipedia.org/wiki/Elvis_Presley%27s_guitars"
+          "fonte": "https://en.wikipedia.org/wiki/Elvis_Presley%27s_guitars",
+          "imagem": "/img/bandas/elvis-presley/setup-super-400-scotty-moore.webp",
+          "imagem_alt": "A Gibson Super 400 de Scotty Moore em exposição",
+          "imagem_credito": "A própria Super 400 de Scotty Moore. Foto: Michael Gaylard, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Scotty_Moore_-_Gibson_Super_400,_and_Rek-O-Kut_Direct_to_Disk_Recorder_that_Sun_Records_used_to_record_Elvis_Presley%27s_first_record_-_Musicians_Hall_of_Fame_and_Museum_(2018-09-06_16.54.17_by_Michael_Gaylard).jpg"
         }
       ],
       "curiosidades": [
@@ -4331,7 +4367,8 @@
           "conferido_em": "2026-12-10",
           "fonte": "perfil verificado, citado nas descrições oficiais da Sony"
         }
-      ]
+      ],
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_promoting_Jailhouse_Rock.jpg"
     },
     {
       "nome": "Europe",
@@ -4808,8 +4845,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/7oEkUINVIj1Nr3Wnj8tzqr",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/gilberto-gil/gilberto-gil.webp",
+      "foto_credito": "Gil ao vivo no Festival Sensacional, Belo Horizonte, 2023. Foto: Festival Sensacional, CC BY-SA 2.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "cf6b70f6-2616-481c-912c-0263cabfc974",
       "wikidata": "Q221479",
@@ -4993,7 +5030,11 @@
           "nome": "Domingo no Parque, festival da Record",
           "anos": "out/1967",
           "nota": "Com Os Mutantes, segundo lugar e prêmio de arranjo para Rogério Duprat; ao lado de \"Alegria, Alegria\", o marco da Tropicália.",
-          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil"
+          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil",
+          "imagem": "/img/bandas/gilberto-gil/foto-festival-1967.webp",
+          "imagem_alt": "Gilberto Gil e Nana Caymmi no festival da TV Record de 1967",
+          "imagem_credito": "Gil e Nana Caymmi no III Festival da Música Popular Brasileira, 1967. Foto: Arquivo Nacional — domínio público, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Gilberto_Gil_e_Nana_Caymmi_no_III_Festival_da_M%C3%BAsica_Popular.tif"
         },
         {
           "nome": "Exílio em Londres",
@@ -5005,7 +5046,11 @@
           "nome": "Doces Bárbaros",
           "anos": "1976",
           "nota": "Turnê e disco com Caetano, Gal e Bethânia.",
-          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil"
+          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil",
+          "imagem": "/img/bandas/gilberto-gil/foto-anos-1970.webp",
+          "imagem_alt": "Gilberto Gil nos anos 1970",
+          "imagem_credito": "Gil nos anos 1970. Foto: Domínio público (Wikimedia Commons), via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Gilberto_Gil_nos_anos_1970.tif"
         },
         {
           "nome": "Refestança, com Rita Lee & Tutti Frutti",
@@ -5017,7 +5062,11 @@
           "nome": "Montreux Jazz Festival",
           "anos": "1978 e 1982",
           "nota": "O show de 1978 virou o duplo ao vivo e abriu a carreira internacional; em 1982, a noite reggae com Jimmy Cliff.",
-          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil"
+          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil",
+          "imagem": "/img/bandas/gilberto-gil/lugar-montreux.webp",
+          "imagem_alt": "O centro de convenções de Montreux durante o festival",
+          "imagem_credito": "O 2M2C, casa do Montreux Jazz Festival (2023). Foto: Markus Schweizer, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Montreux_Jazz_2M2C_juillet_2023.jpg"
         },
         {
           "nome": "Dois Amigos, Um Século de Música",
@@ -5029,7 +5078,11 @@
           "nome": "Tempo Rei, a última grande turnê",
           "anos": "15/3/2025–28/3/2026",
           "nota": "Estádios de Salvador a Porto Alegre, Buenos Aires em 31/10/2025, e o encerramento para cerca de 50 mil pessoas no Allianz Parque. Não foi a aposentadoria dos palcos: vieram Rock in Rio e AFROPUNK em 2026.",
-          "fonte": "https://www.gilbertogil.com.br/"
+          "fonte": "https://www.gilbertogil.com.br/",
+          "imagem": "/img/bandas/gilberto-gil/lugar-allianz-parque.webp",
+          "imagem_alt": "O Allianz Parque, em São Paulo",
+          "imagem_credito": "O Allianz Parque, em São Paulo, palco do encerramento da Tempo Rei. Foto: Roberto Sabino, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Allianz_Parque_2020.jpg"
         }
       ],
       "setups": [
@@ -5037,14 +5090,22 @@
           "integrante": "Gilberto Gil",
           "instrumento": "violão",
           "equipamento": "Di Giorgio Autor nº 3, presente da mãe em 1961, a mesma marca do violão de João Gilberto",
-          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil"
+          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil",
+          "imagem": "/img/bandas/gilberto-gil/setup-violao-di-giorgio.webp",
+          "imagem_alt": "Violão Di Giorgio",
+          "imagem_credito": "Um violão Di Giorgio, a marca. (ilustrativa, o modelo) Foto: JucaIceland — domínio público, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Viol%C3%A3o_Di_Giorgio.jpg"
         },
         {
           "integrante": "Gilberto Gil",
           "instrumento": "guitarra",
           "equipamento": "Gibson ES-330, a primeira elétrica, comprada em Londres durante o exílio",
           "regulagem": "Uma fonte fala em Gibson 335; o Instituto Gilberto Gil diz ES-330",
-          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil"
+          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil",
+          "imagem": "/img/bandas/gilberto-gil/setup-gibson-es-330.webp",
+          "imagem_alt": "Guitarra Gibson ES-330TD",
+          "imagem_credito": "Uma Gibson ES-330TD. (ilustrativa, o modelo) Foto: Es330td, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Gibson_ES-330TD.jpg"
         },
         {
           "integrante": "Lanny Gordin",
@@ -5092,7 +5153,8 @@
           "conferido_em": "2026-12-10",
           "fonte": "Wikipedia PT, ligações externas"
         }
-      ]
+      ],
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:FESTIVAL_SENSACIONAL_CELEBRA_-_GILBERTO_GIL_E_MAYRA_ANDRADE_(53003068117).jpg"
     },
     {
       "nome": "Gojira",
@@ -10146,8 +10208,8 @@
       "youtube_canal": "UCsemfIhN2JJkYrGiva2lPMw",
       "spotify": "https://open.spotify.com/artist/2dmQ0vMD3THLMcz7DsvfaT",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/pitty/pitty.webp",
+      "foto_credito": "Pitty ao vivo na Virada Cultural de Jundiaí, 2010. Foto: Rafael Acorsi, CC BY-SA 2.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "ce1509b1-fc1a-4b0a-aeb3-36cbf9cc11fb",
       "wikidata": "Q462102",
@@ -10248,13 +10310,21 @@
           "nome": "Primeiro show documentado, SESC Pompéia",
           "anos": "6/3/2003",
           "nota": "O começo da carreira solo ao vivo, em São Paulo.",
-          "fonte": "https://www.setlist.fm/setlists/pitty-4bdcc3a2.html"
+          "fonte": "https://www.setlist.fm/setlists/pitty-4bdcc3a2.html",
+          "imagem": "/img/bandas/pitty/lugar-sesc-pompeia.webp",
+          "imagem_alt": "O SESC Pompeia, em São Paulo",
+          "imagem_credito": "O SESC Pompeia, em São Paulo (2022). Foto: Joalpe, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:SESC_Pompeia_-_S%C3%A3o_Paulo_-_20220726141521.jpg"
         },
         {
           "nome": "Rock in Rio Lisboa, a primeira vez fora do Brasil",
           "anos": "27/5/2006",
           "nota": "Para 40 mil pessoas, no mesmo dia de Guns N' Roses e The Darkness. No mesmo ano voltou a Portugal para o Algarve Rocks e shows em Lisboa e no Porto. Uma fonte data o show em 28/5.",
-          "fonte": "https://pt.wikipedia.org/wiki/Pitty"
+          "fonte": "https://pt.wikipedia.org/wiki/Pitty",
+          "imagem": "/img/bandas/pitty/lugar-parque-bela-vista.webp",
+          "imagem_alt": "O Parque da Bela Vista, em Lisboa",
+          "imagem_credito": "O Parque da Bela Vista, em Lisboa, palco do Rock in Rio Lisboa. Foto: Vitor Oliveira, CC BY-SA 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Parque_da_Bela_Vista_-_Lisboa_-_Portugal_(1233732880).jpg"
         },
         {
           "nome": "Turnê Chiaroscuro, aberta em Buenos Aires",
@@ -10296,7 +10366,11 @@
           "nome": "Turnê PITTY",
           "anos": "2026–2027",
           "nota": "Estreou em 17/10/2026 no Espaço Unimed, em São Paulo, tocando o disco novo na íntegra; segue pelo Brasil até setembro de 2027.",
-          "fonte": "https://pt.wikipedia.org/wiki/Pitty"
+          "fonte": "https://pt.wikipedia.org/wiki/Pitty",
+          "imagem": "/img/bandas/pitty/lugar-espaco-unimed.webp",
+          "imagem_alt": "O palco do Espaço Unimed, em São Paulo, num show de outra banda",
+          "imagem_credito": "O palco do Espaço Unimed, em São Paulo, onde a Turnê PITTY estreou (foto em show de outra banda). Foto: Teca Lamboglia, CC BY-SA 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:NAVE_-_Melim_Espa%C3%A7o_das_Am%C3%A9ricas_(32620982737).jpg"
         }
       ],
       "setups": [
@@ -10311,14 +10385,22 @@
           "instrumento": "guitarra",
           "equipamento": "Gibson SG Standard, Les Paul Standard, ES-335 e uma SG customizada",
           "regulagem": "Fonte única, sem data",
-          "fonte": "https://pt.wikipedia.org/wiki/Martin_Mendonça"
+          "fonte": "https://pt.wikipedia.org/wiki/Martin_Mendonça",
+          "imagem": "/img/bandas/pitty/setup-gibson-sg-standard.webp",
+          "imagem_alt": "Guitarra Gibson SG Standard",
+          "imagem_credito": "Uma Gibson SG Standard. (ilustrativa, o modelo) Foto: wetwebwork, CC BY-SA 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Gibson_SG_Standard_(1984).jpg"
         },
         {
           "integrante": "Martin Mendonça",
           "instrumento": "amplificação",
           "equipamento": "Dois Marshall 1959 Super Lead Plexi com caixas 1960, e cabeçotes Viralata e Gamba da brasileira Gato Preto Classics",
           "regulagem": "Fonte única, sem data",
-          "fonte": "https://pt.wikipedia.org/wiki/Martin_Mendonça"
+          "fonte": "https://pt.wikipedia.org/wiki/Martin_Mendonça",
+          "imagem": "/img/bandas/pitty/setup-marshall-1959-super-lead.webp",
+          "imagem_alt": "Cabeçote Marshall 1959 Super Lead",
+          "imagem_credito": "Um Marshall 1959 Super Lead. (ilustrativa, o modelo) Foto: germanium, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:1969_Marshall_JMP_1959_Super_Lead_Plexi_100W_-_Point_to_point_pr0n_(2006-06-22_19-27-23_by_germanium).jpg"
         },
         {
           "integrante": "Martin Mendonça",
@@ -10371,7 +10453,8 @@
           "conferido_em": "2026-12-10",
           "fonte": "descrição do canal oficial no YouTube"
         }
-      ]
+      ],
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Pitty_na_Virada_Cultural_de_Jundia%C3%AD_(23_Maio_2010)_-_01.jpg"
     },
     {
       "nome": "Pixies",
