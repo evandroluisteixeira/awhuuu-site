@@ -4,6 +4,8 @@ editoria: rota-666
 numero: 5
 assina: lobo
 date: 2027-01-02T20:00:00-03:00
+capa: /img/capas/the-doors-60-anos.webp
+capa_alt: "Ilustração: um lobisomem de jaqueta de couro diante da porta entreaberta de um clube da Sunset Strip à noite; pela fresta escapa uma luz âmbar que desenha um órgão e um microfone; palmeiras ao fundo."
 resumo: "Em 4 de janeiro de 1967, enquanto a Califórnia se preparava para o verão das flores, quatro rapazes de Los Angeles lançaram o disco de estreia mais sombrio do rock americano: onze faixas que abrem com um convite a atravessar para o outro lado e fecham com onze minutos de Édipo e apocalipse. Na semana em que o disco faz 60 anos, a Rota 666 volta à Sunset Strip para contar como ele nasceu — de uma demissão, de uma fita de quatro canais e de uma banda sem baixista."
 ficha:
   - campo: Quando
@@ -78,6 +80,8 @@ A formação se completou com o baterista John Densmore, vindo da órbita dos Ra
 
 Antes da Elektra, houve um contrato de seis meses com a Columbia que não deu em nada — a gravadora não arranjou produtor e a banda pediu para sair. O aprendizado foi no palco: primeiro o London Fog, depois, a partir de maio de 1966, a residência no Whisky a Go Go, abrindo para gente como o Them de Van Morrison e alongando as músicas noite após noite. Foi nesse laboratório que "The End" e "Light My Fire" viraram as peças longas que entrariam no disco.
 
+{% figura "/img/materias/the-doors-60-anos/lobo-whisky.webp", "Ilustração: o lobo no balcão de um clube da Strip, com o órgão no palco ao fundo.", "Awhuuu!, imagem gerada com IA" %}
+
 {% box "Da praia à demissão em treze meses" %}
 - **Julho de 1965:** Manzarek e Morrison se reencontram em Venice e decidem formar a banda.
 - **2 de setembro de 1965:** a demo de seis músicas gravada no World Pacific Studios, ainda com a baixista Patty Sullivan.
@@ -95,6 +99,8 @@ Antes da Elektra, houve um contrato de seis meses com a Columbia que não deu em
 A Elektra de Jac Holzman era uma gravadora de folk — o selo de Judy Collins e, naqueles meses, do Love e da Paul Butterfield Blues Band. Contratar uma banda de rock de bar da Sunset Strip foi um salto, e quem deu a segurança para o salto foi Paul A. Rothchild, o produtor da casa, que assumiu o disco com Bruce Botnick na engenharia. Rothchild tratava estúdio como teatro: gravava a banda tocando junto, quase ao vivo, e tinha um critério famoso para encerrar um take — não quando ele estava perfeito, mas quando "a musa estava nele", como ele contou depois.
 
 O registro técnico impressiona pela pobreza e pelo resultado: fita de quatro canais no Sunset Sound Recorders, com baixo e bateria num canal, guitarra e órgão em outro, a voz de Morrison num terceiro e o quarto reservado para overdubs. As bases do disco inteiro saíram em cerca de uma semana, no fim de agosto de 1966 — Densmore e Krieger lembram seis dias de gravação; a ficha técnica completa estica o período até 23 de setembro, contando a mixagem que Rothchild fez em Nova York no outono. Um disco de estreia gravado como um disco de jazz: rápido, junto e sem rede.
+
+{% figura "/img/materias/the-doors-60-anos/criatura-estudio.webp", "Ilustração: a criatura da casa com a fita na mão, entre gravadores de rolo.", "Awhuuu!, imagem gerada com IA" %}
 
 A Elektra apostou também fora do vinil: a gravadora ergueu na Sunset Strip, perto da La Cienega, um outdoor com a foto da capa — feita por Guy Webster, com direção de arte de William S. Harvey — e a frase "Break On Through with an Electrifying Album". A história é contada até hoje como o primeiro outdoor de um disco de rock na Strip: a rua onde a banda tinha sido demitida amanheceu vendendo o disco dela. Holzman tinha planejado lançar em novembro de 1966; adiou para 4 de janeiro de 1967, de olho no consumo depois das festas. A porta abriria com o ano.
 

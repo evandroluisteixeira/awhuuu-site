@@ -504,9 +504,12 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("editoriaPor", (lista, slug) =>
     (lista || []).find((e) => e.slug === slug) || {}
   );
-  eleventyConfig.addFilter("dataBR", (d) =>
-    new Date(d).toLocaleDateString("pt-BR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
-  );
+  // data só (meia-noite UTC) fica em UTC; data com hora (ex.: Hora do Lobo, 23h58 de Brasília) usa o fuso de Brasília
+  eleventyConfig.addFilter("dataBR", (d) => {
+    const x = new Date(d);
+    const soData = x.getUTCHours() === 0 && x.getUTCMinutes() === 0 && x.getUTCSeconds() === 0;
+    return x.toLocaleDateString("pt-BR", { day: "numeric", month: "long", year: "numeric", timeZone: soData ? "UTC" : "America/Sao_Paulo" });
+  });
   eleventyConfig.addFilter("dataISO", (d) => new Date(d).toISOString());
   eleventyConfig.addFilter("limite", (arr, n) => (arr || []).slice(0, n));
 
