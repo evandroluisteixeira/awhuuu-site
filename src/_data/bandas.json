@@ -8151,11 +8151,14 @@
       "inicio": "1991",
       "fim": "",
       "estilos": [
-        "mangue beat"
+        "manguebeat",
+        "funk rock",
+        "rock alternativo",
+        "heavy metal"
       ],
-      "texto": "",
+      "texto": "A Nação Zumbi nasceu no Recife no início dos anos 1990, da união da banda de pós-punk Loustal com o bloco de samba-reggae Lamento Negro, sob a liderança do vocalista e compositor Chico Science — e, ao lado do Mundo Livre S/A, inventou o manguebeat. O primeiro show foi em 1991, em Olinda, como \"Loustal & Lamento Negro\"; no mesmo ano, Chico Science e Fred Zero Quatro escreveram o \"Manifesto dos Caranguejos com Cérebro\", com a antena parabólica fincada na lama como símbolo: maracatu, rock, funk, hip-hop e tecnologia, tudo ao mesmo tempo, tudo do mangue.\n\nCom Chico Science, a banda gravou só dois discos — Da Lama ao Caos (1994) e Afrociberdelia (1996), ambos de ouro — e os dois estão na lista dos 100 maiores discos brasileiros da Rolling Stone Brasil (13.º e 18.º lugares). Chico morreu num acidente de carro em 2 de fevereiro de 1997, aos 30 anos. A banda seguiu: Jorge Du Peixe, que tocava alfaia, assumiu o vocal, e o grupo gravou mais seis discos de inéditas — CSNZ (1998), Rádio S.Amb.A. (2000), Nação Zumbi (2002), Futura (2005), Fome de Tudo (2007) e Nação Zumbi (2014) —, o disco de versões Radiola NZ Vol. 1 (2017) e, depois de uma pausa em 2022 e do retorno em 2023 sem o guitarrista Lúcio Maia, Outro Carnaval (2026), o primeiro de inéditas em 12 anos.\n\nÉ uma das bandas mais influentes da música brasileira: o manguebeat contaminou de Sepultura (o disco Roots) a Planet Hemp, O Rappa e Charlie Brown Jr., e as canções atravessaram gerações — \"Maracatu Atômico\", \"A Praieira\", \"Manguetown\", \"Quando a Maré Encher\" e \"Um Sonho\" seguem lotando shows no Brasil e no exterior. Para quem chega agora: comece por Da Lama ao Caos (1994) e Afrociberdelia (1996) — e depois deixe o lobo guiar: tem maracatu elétrico, samba de rua e a lama do Capibaribe virando futuro.",
       "site": "https://www.nacaozumbi.com.br/",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/nacaozumbioficial/",
       "youtube": "",
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/4Va55p3P2P96lIgzntievo",
@@ -8170,62 +8173,86 @@
       "integrantes": [
         {
           "nome": "Chico Science",
-          "funcao": "",
+          "funcao": "voz",
           "desde": "1991",
           "ate": "1997"
         },
         {
-          "nome": "Pupillo",
-          "funcao": "",
-          "desde": "1995",
-          "ate": ""
-        },
-        {
-          "nome": "Dengue",
-          "funcao": "",
-          "desde": "",
-          "ate": ""
-        },
-        {
-          "nome": "Gilmar Bolla Oito",
-          "funcao": "",
-          "desde": "",
-          "ate": ""
-        },
-        {
-          "nome": "Gira",
-          "funcao": "",
-          "desde": "",
-          "ate": ""
-        },
-        {
           "nome": "Jorge Du Peixe",
-          "funcao": "",
-          "desde": "",
+          "funcao": "voz e sampler (alfaia até 1997)",
+          "desde": "1992",
           "ate": ""
         },
         {
-          "nome": "Lúcio Maia",
-          "funcao": "",
-          "desde": "",
-          "ate": ""
-        },
-        {
-          "nome": "Marcos Matias",
-          "funcao": "",
-          "desde": "",
+          "nome": "Alexandre Dengue",
+          "funcao": "baixo",
+          "desde": "1991",
           "ate": ""
         },
         {
           "nome": "Toca Ogan",
-          "funcao": "",
-          "desde": "",
+          "funcao": "percussão e voz",
+          "desde": "1991",
+          "ate": ""
+        },
+        {
+          "nome": "Lúcio Maia",
+          "funcao": "guitarra",
+          "desde": "1992",
+          "ate": "2022"
+        },
+        {
+          "nome": "Gilmar Bola 8",
+          "funcao": "alfaia",
+          "desde": "1991",
+          "ate": "2015"
+        },
+        {
+          "nome": "Gira",
+          "funcao": "alfaia",
+          "desde": "1991",
+          "ate": "1997"
+        },
+        {
+          "nome": "Canhoto",
+          "funcao": "caixa",
+          "desde": "1993",
+          "ate": "1995"
+        },
+        {
+          "nome": "Pupillo",
+          "funcao": "bateria",
+          "desde": "1995",
+          "ate": "2018"
+        },
+        {
+          "nome": "Marcos Matias",
+          "funcao": "alfaia e percussão",
+          "desde": "1998",
+          "ate": ""
+        },
+        {
+          "nome": "Gustavo da Lua",
+          "funcao": "alfaia e percussão",
+          "desde": "1998",
+          "ate": ""
+        },
+        {
+          "nome": "Tom Rocha",
+          "funcao": "bateria (alfaia de 2013 a 2018)",
+          "desde": "2013",
+          "ate": ""
+        },
+        {
+          "nome": "Neilton Carvalho",
+          "funcao": "guitarra",
+          "desde": "2023",
           "ate": ""
         }
       ],
       "discografia": [
         {
-          "titulo": "Da lama ao caos",
+          "titulo": "Da Lama ao Caos",
           "ano": "1994"
         },
         {
@@ -8237,7 +8264,7 @@
           "ano": "1998"
         },
         {
-          "titulo": "Rádio S.Amb.A",
+          "titulo": "Rádio S.Amb.A.",
           "ano": "2000"
         },
         {
@@ -8249,20 +8276,20 @@
           "ano": "2005"
         },
         {
-          "titulo": "Fome de tudo",
+          "titulo": "Fome de Tudo",
           "ano": "2007"
-        },
-        {
-          "titulo": "Mundo Livre S.A. vs Nação Zumbi",
-          "ano": "2013"
         },
         {
           "titulo": "Nação Zumbi",
           "ano": "2014"
         },
         {
-          "titulo": "Radiola NZ, Vol. 1",
+          "titulo": "Radiola NZ Vol. 1",
           "ano": "2017"
+        },
+        {
+          "titulo": "Outro Carnaval",
+          "ano": "2026"
         }
       ],
       "logo": "",
@@ -8271,7 +8298,101 @@
       "logo_fundo": "",
       "pais_iso": "BR",
       "escala": "nacional",
-      "selo": ""
+      "selo": "",
+      "setlistfm": "https://www.setlist.fm/setlists/nacao-zumbi-43d643eb.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Turnês pela Europa e pelos Estados Unidos",
+          "anos": "1995–1996",
+          "nota": "No ciclo dos dois primeiros discos, ainda como Chico Science & Nação Zumbi; tocaram com Gilberto Gil nos Estados Unidos.",
+          "fonte": "https://pt.wikipedia.org/wiki/Na%C3%A7%C3%A3o_Zumbi"
+        },
+        {
+          "nome": "Later with Jools Holland, BBC, Londres",
+          "anos": "2006",
+          "nota": "No programa britânico que convida destaques da música do mundo.",
+          "fonte": "https://pt.wikipedia.org/wiki/Na%C3%A7%C3%A3o_Zumbi"
+        },
+        {
+          "nome": "New Morning, Paris",
+          "anos": "23/4/2024",
+          "nota": "Show pelos 30 anos do manguebeat.",
+          "fonte": "https://www.paris.fr/"
+        },
+        {
+          "nome": "Abertura do Carnaval de Olinda",
+          "anos": "12/2/2026",
+          "nota": "Na Praça do Carmo, em casa.",
+          "fonte": "https://www.setlist.fm/setlists/nacao-zumbi-43d643eb.html"
+        },
+        {
+          "nome": "Turnê Afrociberdelia 30 anos",
+          "anos": "2026",
+          "nota": "Passou pelo Circo Voador, pelo João Rock e pelo São João de Caruaru; o último show conhecido foi em João Pessoa, em 26/11.",
+          "fonte": "https://www.setlist.fm/setlists/nacao-zumbi-43d643eb.html"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Nação Zumbi",
+          "instrumento": "alfaias",
+          "equipamento": "Os tambores grandes do maracatu, o instrumento-símbolo da banda desde a formação original",
+          "fonte": "https://pt.wikipedia.org/wiki/Na%C3%A7%C3%A3o_Zumbi"
+        },
+        {
+          "integrante": "Jorge Du Peixe",
+          "instrumento": "sampler",
+          "equipamento": "Sampler, junto do vocal, desde 1998",
+          "fonte": "https://pt.wikipedia.org/wiki/Na%C3%A7%C3%A3o_Zumbi"
+        },
+        {
+          "integrante": "Nação Zumbi",
+          "instrumento": "guitarra, baixo e bateria",
+          "equipamento": "Lúcio Maia e, desde 2023, Neilton Carvalho na guitarra; Dengue no baixo; Pupillo e, desde 2018, Tom Rocha na bateria",
+          "regulagem": "Modelos e amplificação ainda sem fonte",
+          "fonte": "https://pt.wikipedia.org/wiki/Na%C3%A7%C3%A3o_Zumbi"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "Da Lama ao Caos e Afrociberdelia são discos de ouro e estão na lista dos 100 maiores discos brasileiros da Rolling Stone, em 13º e 18º.",
+          "fonte": "https://pt.wikipedia.org/wiki/Na%C3%A7%C3%A3o_Zumbi"
+        },
+        {
+          "fato": "O manifesto do manguebeat, de 1991, nasceu como release, escrito por Chico Science e Fred Zero Quatro, com uma antena parabólica fincada na lama como símbolo.",
+          "fonte": "https://pt.wikipedia.org/wiki/Na%C3%A7%C3%A3o_Zumbi"
+        },
+        {
+          "fato": "Maracatu Atômico é de Jorge Mautner e foi gravada antes por Gilberto Gil.",
+          "fonte": "https://pt.wikipedia.org/wiki/Na%C3%A7%C3%A3o_Zumbi"
+        },
+        {
+          "fato": "Quando a Maré Encher é do Eddie, banda vizinha do manguebeat, e é uma das mais tocadas da Nação ao vivo.",
+          "fonte": "https://www.setlist.fm/setlists/nacao-zumbi-43d643eb.html"
+        },
+        {
+          "fato": "A banda está entre as influências do Roots, do Sepultura.",
+          "fonte": "https://pt.wikipedia.org/wiki/Na%C3%A7%C3%A3o_Zumbi"
+        },
+        {
+          "fato": "Outro Carnaval, o primeiro disco de inéditas em 12 anos, saiu em 20/11/2026, Dia da Consciência Negra.",
+          "fonte": "https://rockonboard.com.br/"
+        },
+        {
+          "fato": "A Praieira entrou na trilha da novela Tropicaliente (1994).",
+          "fonte": "https://pt.wikipedia.org/wiki/Na%C3%A7%C3%A3o_Zumbi"
+        }
+      ],
+      "perfis": [
+        {
+          "rede": "instagram",
+          "arroba": "nacaozumbioficial",
+          "url": "https://www.instagram.com/nacaozumbioficial/",
+          "status": "confirmado",
+          "conferido_em": "2026-12-10",
+          "fonte": "conta verificada"
+        }
+      ]
     },
     {
       "nome": "Nervosa",
@@ -9263,19 +9384,22 @@
       "tipo": "banda",
       "cena": "clássica",
       "pais": "Brasil",
-      "cidade": "",
-      "inicio": "1977",
+      "cidade": "Rio de Janeiro",
+      "inicio": "1982",
       "fim": "",
       "estilos": [
         "rock",
+        "pop rock",
+        "reggae",
+        "ska",
         "new wave",
-        "ska"
+        "pós-punk"
       ],
-      "texto": "",
+      "texto": "Os Paralamas do Sucesso são o trio que transformou o rock brasileiro numa ponte para a América Latina inteira. Herbert Vianna (voz e guitarra), Bi Ribeiro (baixo) e João Barone (bateria) se juntaram no Rio de Janeiro em 1982 — Herbert e Bi eram amigos de infância de Brasília, e Barone assumiu a bateria ainda naquele ano, no lugar de Vital Dias, a quem a banda homenageou no primeiro sucesso, \"Vital e sua Moto\". O disco de estreia, Cinema Mudo (1983), chegou com humor e ska; O Passo do Lui (1984) estourou com \"Meu Erro\", \"Óculos\" e \"Ska\" e levou o trio ao primeiro Rock in Rio, em 1985, num dos shows mais lembrados do festival.\n\nSelvagem? (1986) politizou o som e abriu as portas de Montreux, na Suíça, em 1987 — o show virou o primeiro disco ao vivo, D. Enquanto o Brasil os esquecia, a América do Sul os adotava: os discos em espanhol Paralamas (1991) e Dos Margaritas (1994) fizeram da banda ídolo na Argentina, no Uruguai, no Chile e na Venezuela, e Severino (1994) foi gravado em Londres com produção de Phil Manzanera e participação de Brian May, do Queen. A volta por cima veio com Vamo Batê Lata (1995), o ao vivo mais vendido da carreira, e com Nove Luas (1996) e Hey Na Na (1998); o Acústico MTV (1999) ganhou o Grammy Latino.\n\nEm 2001, um acidente de ultraleve em Mangaratiba matou Lucy, mulher de Herbert, e deixou o guitarrista paraplégico — e a banda respondeu com Longo Caminho (2002), disco cru, direto e cheio de shows lotados. Vieram Hoje (2005), Brasil Afora (2009) e Sinais do Sim (2017), o 21.º disco da carreira. Em 2025, fizeram o primeiro show como atração principal num estádio, no Allianz Parque, em São Paulo; em 2026, a turnê \"Paralamas Clássicos\" passou por quatro noites na La Trastienda, em Buenos Aires, e por Santiago, no Chile — e já tem Movistar Arena, em Buenos Aires, marcado para março de 2027. Para quem chega agora: comece por Cinema Mudo (1983), Selvagem? (1986) e o Acústico MTV (1999) — e depois deixe o lobo guiar: tem ska, reggae, samba, rock e a América Latina inteira cantando junto.",
       "site": "https://www.osparalamas.com.br/",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/osparalamas/",
       "youtube": "",
-      "youtube_canal": "",
+      "youtube_canal": "UC_wrATnEKU3ShAbTzHOx7qg",
       "spotify": "https://open.spotify.com/artist/7EM9m7HOXxVgP9oEpDDv70",
       "bandcamp": "",
       "foto": "",
@@ -9287,31 +9411,79 @@
       "foto_url": "",
       "integrantes": [
         {
-          "nome": "João Barone",
-          "funcao": "bateria",
+          "nome": "Herbert Vianna",
+          "funcao": "voz, guitarra e violão",
           "desde": "1982",
           "ate": ""
         },
         {
           "nome": "Bi Ribeiro",
           "funcao": "baixo",
-          "desde": "",
+          "desde": "1982",
           "ate": ""
         },
         {
-          "nome": "Herbert Vianna",
-          "funcao": "guitarra, voz",
-          "desde": "",
+          "nome": "João Barone",
+          "funcao": "bateria",
+          "desde": "1982",
           "ate": ""
+        },
+        {
+          "nome": "Vital Dias",
+          "funcao": "bateria",
+          "desde": "1982",
+          "ate": "1982"
+        },
+        {
+          "nome": "João Fera",
+          "funcao": "teclado e percussão (apoio, o \"quarto paralama\")",
+          "desde": "1987",
+          "ate": ""
+        },
+        {
+          "nome": "Monteiro Jr.",
+          "funcao": "saxofone (apoio)",
+          "desde": "1989",
+          "ate": ""
+        },
+        {
+          "nome": "Bidu Cordeiro",
+          "funcao": "trombone (apoio)",
+          "desde": "1997",
+          "ate": ""
+        },
+        {
+          "nome": "George Israel",
+          "funcao": "saxofone (apoio)",
+          "desde": "1987",
+          "ate": "1989"
+        },
+        {
+          "nome": "Demétrio Bezerra",
+          "funcao": "trompete (apoio)",
+          "desde": "1988",
+          "ate": "2002"
+        },
+        {
+          "nome": "Senô Bezerra",
+          "funcao": "trombone (apoio)",
+          "desde": "1988",
+          "ate": "1997"
+        },
+        {
+          "nome": "Eduardo Lyra",
+          "funcao": "percussão (apoio)",
+          "desde": "1993",
+          "ate": "2007"
         }
       ],
       "discografia": [
         {
-          "titulo": "Cinema mudo",
+          "titulo": "Cinema Mudo",
           "ano": "1983"
         },
         {
-          "titulo": "O passo do Lui",
+          "titulo": "O Passo do Lui",
           "ano": "1984"
         },
         {
@@ -9319,7 +9491,7 @@
           "ano": "1986"
         },
         {
-          "titulo": "Bora-bora",
+          "titulo": "Bora-Bora",
           "ano": "1988"
         },
         {
@@ -9327,11 +9499,7 @@
           "ano": "1989"
         },
         {
-          "titulo": "Cinema Mudo",
-          "ano": "1990"
-        },
-        {
-          "titulo": "Os grãos",
+          "titulo": "Os Grãos",
           "ano": "1991"
         },
         {
@@ -9339,27 +9507,27 @@
           "ano": "1991"
         },
         {
-          "titulo": "Paralamas Em Espanhol",
-          "ano": "1993"
-        },
-        {
           "titulo": "Severino",
           "ano": "1994"
         },
         {
-          "titulo": "Dos margaritas",
+          "titulo": "Dos Margaritas",
           "ano": "1994"
         },
         {
-          "titulo": "9 luas",
+          "titulo": "Nove Luas",
           "ano": "1996"
         },
         {
-          "titulo": "Hey na na",
+          "titulo": "9 Lunas",
+          "ano": "1996"
+        },
+        {
+          "titulo": "Hey Na Na",
           "ano": "1998"
         },
         {
-          "titulo": "Longo caminho",
+          "titulo": "Longo Caminho",
           "ano": "2002"
         },
         {
@@ -9367,11 +9535,11 @@
           "ano": "2005"
         },
         {
-          "titulo": "Brasil afora",
+          "titulo": "Brasil Afora",
           "ano": "2009"
         },
         {
-          "titulo": "Sinais do sim",
+          "titulo": "Sinais do Sim",
           "ano": "2017"
         }
       ],
@@ -9381,7 +9549,118 @@
       "logo_fundo": "",
       "pais_iso": "BR",
       "escala": "nacional",
-      "selo": ""
+      "setlistfm": "https://www.setlist.fm/setlists/os-paralamas-do-sucesso-43d6c7ef.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Circo Voador, Rio de Janeiro",
+          "anos": "29/1/1983",
+          "nota": "O primeiro show documentado; em abril veio a noite Rock Voador, no mesmo Circo.",
+          "fonte": "https://www.setlist.fm/setlists/os-paralamas-do-sucesso-43d6c7ef.html"
+        },
+        {
+          "nome": "Rock in Rio",
+          "anos": "16/1/1985",
+          "nota": "Um dos shows mais lembrados do primeiro festival. Voltaram ao Rock in Rio em 2015, 2019 e 2024.",
+          "fonte": "https://pt.wikipedia.org/wiki/Os_Paralamas_do_Sucesso"
+        },
+        {
+          "nome": "Festival de Montreux, Suíça",
+          "anos": "1987",
+          "nota": "O show virou o ao vivo D, e foi ali que João Fera entrou na banda.",
+          "fonte": "https://pt.wikipedia.org/wiki/Os_Paralamas_do_Sucesso"
+        },
+        {
+          "nome": "Abertura para Tina Turner, Buenos Aires",
+          "anos": "3/1/1988",
+          "nota": "O começo da paixão argentina: depois vieram anos de turnês pela América do Sul e discos em espanhol.",
+          "fonte": "https://pt.wikipedia.org/wiki/Os_Paralamas_do_Sucesso"
+        },
+        {
+          "nome": "Allianz Parque, São Paulo",
+          "anos": "31/5/2025",
+          "nota": "O primeiro show como atração principal de um estádio, com mais de 30 músicas.",
+          "fonte": "https://www.setlist.fm/setlists/os-paralamas-do-sucesso-43d6c7ef.html"
+        },
+        {
+          "nome": "La Trastienda, Buenos Aires",
+          "anos": "28–31/5/2026",
+          "nota": "Quatro noites seguidas na turnê Paralamas Clássicos; Buenos Aires é a quarta cidade onde mais tocaram.",
+          "fonte": "https://www.setlist.fm/setlists/os-paralamas-do-sucesso-43d6c7ef.html"
+        },
+        {
+          "nome": "Turnê Paralamas Clássicos",
+          "anos": "2026–2027",
+          "nota": "Agenda até março de 2027, com o Movistar Arena, em Buenos Aires, em 23/3/2027.",
+          "fonte": "https://www.osparalamas.com.br/"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Herbert Vianna",
+          "instrumento": "guitarra",
+          "equipamento": "Gibson Les Paul, o instrumento-símbolo dele",
+          "fonte": "https://pt.wikipedia.org/wiki/Os_Paralamas_do_Sucesso"
+        },
+        {
+          "integrante": "Herbert Vianna",
+          "instrumento": "guitarra",
+          "equipamento": "Gibson L6S, a primeira guitarra de verdade, comprada pelo pai; e duas Fender Stratocaster da série especial The Strat",
+          "regulagem": "Fonte comunitária citando o site oficial",
+          "fonte": "https://equipboard.com/pros/herbert-vianna"
+        },
+        {
+          "integrante": "João Barone",
+          "instrumento": "bateria e pads",
+          "equipamento": "Roland Octapad nos anos 1980; hoje, o pad SPD-SX",
+          "fonte": "https://www.roland.com/br/"
+        },
+        {
+          "integrante": "Banda de apoio",
+          "instrumento": "teclado e metais",
+          "equipamento": "João Fera nos teclados desde 1987; Monteiro Jr. no saxofone e Bidu Cordeiro no trombone",
+          "fonte": "https://pt.wikipedia.org/wiki/Os_Paralamas_do_Sucesso"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "Vital e sua Moto, o primeiro sucesso, é uma homenagem a Vital Dias, o baterista original, que saiu ainda em 1982.",
+          "fonte": "https://pt.wikipedia.org/wiki/Os_Paralamas_do_Sucesso"
+        },
+        {
+          "fato": "Antes dos Paralamas, eram As Cadeirinhas da Vovó, banda cômica que ensaiava na casa da avó de Bi, em Copacabana.",
+          "fonte": "https://pt.wikipedia.org/wiki/Os_Paralamas_do_Sucesso"
+        },
+        {
+          "fato": "Brian May, do Queen, toca guitarra em El Vampiro Bajo el Sol, do disco Severino (1994), gravado em Londres com Phil Manzanera.",
+          "fonte": "https://pt.wikipedia.org/wiki/Os_Paralamas_do_Sucesso"
+        },
+        {
+          "fato": "Ganharam três Grammys Latinos de melhor álbum de rock brasileiro, por Acústico MTV, Longo Caminho e Hoje, além do prêmio honorário de 2007.",
+          "fonte": "https://pt.wikipedia.org/wiki/Os_Paralamas_do_Sucesso"
+        },
+        {
+          "fato": "Herbert e Bi levaram a fita demo da Legião Urbana aos executivos da EMI, e a Legião assinou em 1984.",
+          "fonte": "https://pt.wikipedia.org/wiki/Os_Paralamas_do_Sucesso"
+        },
+        {
+          "fato": "O disco mais vendido da carreira é ao vivo: Vamo Batê Lata (1995), com cerca de 1 milhão de cópias.",
+          "fonte": "https://pt.wikipedia.org/wiki/Os_Paralamas_do_Sucesso"
+        },
+        {
+          "fato": "O disco Paralamas (1991), em espanhol, foi platina dupla na Argentina.",
+          "fonte": "https://pt.wikipedia.org/wiki/Os_Paralamas_do_Sucesso"
+        }
+      ],
+      "perfis": [
+        {
+          "rede": "instagram",
+          "arroba": "osparalamas",
+          "url": "https://www.instagram.com/osparalamas/",
+          "status": "confirmado",
+          "conferido_em": "2026-12-10",
+          "fonte": "conta verificada, com link para o site oficial"
+        }
+      ]
     },
     {
       "nome": "Patti Smith",
@@ -10736,11 +11015,13 @@
         "punk rock",
         "hardcore punk",
         "alternative metal",
-        "alternative rock"
+        "alternative rock",
+        "forrocore",
+        "crossover thrash"
       ],
-      "texto": "",
-      "site": "https://raimundos.com/",
-      "instagram": "",
+      "texto": "Os Raimundos nasceram em Brasília, em 1987, quando dois vizinhos — Digão, na bateria, e Rodolfo Abrantes, na guitarra — resolveram tocar Ramones. O nome é um trocadilho com a banda que os formou, mas o som logo deixou de ser cópia: ao hardcore rápido e sujo eles somaram o forró do Nordeste — a batida, o humor e as histórias de duplo sentido — e inventaram o \"forrocore\", um dos sons mais inconfundíveis do rock brasileiro. O disco de estreia, Raimundos (1994), saiu pelo selo Banguela, dos Titãs, e abriu as portas do mainstream: vieram Lavô Tá Novo (1995), Lapadas do Povo (1997) e Só no Forevis (1999), o disco mais vendido da banda, com \"Mulher de Fases\", \"Eu Quero Ver o Oco\" e \"O Pão da Minha Prima\" grudados no rádio e na MTV.\n\nA banda atravessou a virada do século com uma troca que parecia o fim: Rodolfo saiu em 2001 e Digão — o baterista original, já na guitarra — assumiu o vocal. Em vez de parar, os Raimundos seguiram: Kavookavala (2002), o EP gratuito Pt qQ cOizAh (2005), o split com o Ultraje a Rigor (2012) e, em 2014, Cantigas de Roda, financiado pelos fãs em crowdfunding e produzido por Billy Graziadei, do Biohazard, em Los Angeles. Em 2023, perderam o baixista original Canisso, morto aos 57 anos — e o roadie Jean Moura, que Canisso vinha ensaiando como substituto, assumiu o baixo doze dias depois, num show em Minas Gerais.\n\nTrês décadas depois, os Raimundos seguem na estrada com a mesma formação de palco que gravou o disco novo: Digão (voz e guitarra), Marquim (guitarra), Caio (bateria) e Jean Moura (baixo). Em maio de 2025 lançaram XXX, o primeiro álbum de inéditas em onze anos — onze faixas novas, som pesado de volta, com direito a edição DeluXXXe com Mike Muir, do Suicidal Tendencies, e o forrozeiro Zenilton, a maior influência nordestina da banda. Para quem chega agora: comece por Raimundos (1994), Lavô Tá Novo (1995) e Só no Forevis (1999) — e depois deixe o lobo guiar: tem hardcore, forró, humor e um dos repertórios ao vivo mais cantados do rock nacional.",
+      "site": "https://raimundos.com.br/",
+      "instagram": "https://www.instagram.com/raimundosrock/",
       "youtube": "https://www.youtube.com/user/raimundosrock",
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/3CfJckVRuukdJSvK3r89yJ",
@@ -10754,34 +11035,52 @@
       "foto_url": "",
       "integrantes": [
         {
-          "nome": "Canisso",
-          "funcao": "backing vocal, baixo",
-          "desde": "1987",
-          "ate": "2023"
-        },
-        {
           "nome": "Digão",
-          "funcao": "bateria, backing vocal, guitarra, voz",
+          "funcao": "bateria (1987–1990), guitarra (desde 1992) e voz (desde 2001)",
           "desde": "1987",
           "ate": ""
         },
         {
           "nome": "Rodolfo Abrantes",
-          "funcao": "guitarra, voz",
+          "funcao": "voz e guitarra (1987–1990; 1992–2001)",
           "desde": "1987",
           "ate": "2001"
+        },
+        {
+          "nome": "Canisso",
+          "funcao": "baixo (1987–1990; 1992–2002; 2007–2023)",
+          "desde": "1987",
+          "ate": "2023"
         },
         {
           "nome": "Fred Castro",
           "funcao": "bateria",
           "desde": "1992",
-          "ate": "2020"
+          "ate": "2007"
         },
         {
           "nome": "Alf Sá",
           "funcao": "baixo",
-          "desde": "2003",
-          "ate": "2006"
+          "desde": "2002",
+          "ate": "2007"
+        },
+        {
+          "nome": "Marquim",
+          "funcao": "guitarra",
+          "desde": "2001",
+          "ate": ""
+        },
+        {
+          "nome": "Caio Cunha",
+          "funcao": "bateria",
+          "desde": "2007",
+          "ate": ""
+        },
+        {
+          "nome": "Jean Moura",
+          "funcao": "baixo",
+          "desde": "2023",
+          "ate": ""
         }
       ],
       "discografia": [
@@ -10790,35 +11089,23 @@
           "ano": "1994"
         },
         {
-          "titulo": "Lavô tá novo",
+          "titulo": "Lavô Tá Novo",
           "ano": "1995"
         },
         {
-          "titulo": "Lapadas do povo",
+          "titulo": "Lapadas do Povo",
           "ano": "1997"
         },
         {
-          "titulo": "Só No Forevis",
+          "titulo": "Só no Forevis",
           "ano": "1999"
-        },
-        {
-          "titulo": "Éramos 4",
-          "ano": "2001"
         },
         {
           "titulo": "Kavookavala",
           "ano": "2002"
         },
         {
-          "titulo": "O embate do século: Ultraje a rigor vs. Raimundos",
-          "ano": "2012"
-        },
-        {
-          "titulo": "Cantigas de roda",
-          "ano": "2014"
-        },
-        {
-          "titulo": "Cantigas de garagem",
+          "titulo": "Cantigas de Roda",
           "ano": "2014"
         },
         {
@@ -10832,7 +11119,95 @@
       "logo_fundo": "",
       "pais_iso": "BR",
       "escala": "nacional",
-      "selo": ""
+      "selo": "",
+      "setlistfm": "https://www.setlist.fm/setlists/raimundos-4bd6c702.html",
+      "turnes_marcantes": [
+        {
+          "nome": "O primeiro show, Brasília",
+          "anos": "31/12/1988",
+          "nota": "Num Réveillon, na casa de Gabriel Thomaz, que depois fundaria os Autoramas.",
+          "fonte": "https://pt.wikipedia.org/wiki/Raimundos"
+        },
+        {
+          "nome": "Monsters of Rock e Hollywood Rock",
+          "anos": "1994",
+          "nota": "No ano da estreia em disco, dividiram festivais com nomes como Motörhead e Iron Maiden.",
+          "fonte": "https://pt.wikipedia.org/wiki/Raimundos"
+        },
+        {
+          "nome": "M2000 Summer Concerts, Santos",
+          "anos": "2000",
+          "nota": "Para 80 mil pessoas, eleitos a banda revelação do festival.",
+          "fonte": "https://pt.wikipedia.org/wiki/Raimundos"
+        },
+        {
+          "nome": "Abrindo para o Guns N' Roses",
+          "anos": "abril de 2026",
+          "nota": "Sete shows da turnê brasileira do Guns.",
+          "fonte": "https://www.setlist.fm/setlists/raimundos-4bd6c702.html"
+        },
+        {
+          "nome": "Festival Jardins do Marquês, Oeiras, Portugal",
+          "anos": "30/6/2026",
+          "nota": "O único show fora do Brasil com data e lugar confirmados.",
+          "fonte": "https://www.setlist.fm/setlists/raimundos-4bd6c702.html"
+        },
+        {
+          "nome": "Turnê As Mais Pedidas",
+          "anos": "2027",
+          "nota": "Repertório escolhido pelo público, em votação aberta em novembro de 2026.",
+          "fonte": "https://raimundos.com.br/"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Raimundos",
+          "instrumento": "participações e produção",
+          "equipamento": "Marky Ramone na bateria em Éramos 4 (2001); Derrick Green, do Sepultura, em Kavookavala; produção de Mark Dearnley nos discos da Warner e de Billy Graziadei, do Biohazard, em Cantigas de Roda",
+          "regulagem": "Modelos de guitarra, baixo e bateria ainda sem fonte",
+          "fonte": "https://pt.wikipedia.org/wiki/Raimundos"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "O nome é um trocadilho com Ramones, e a banda começou tocando covers deles antes de inventar o forrocore.",
+          "fonte": "https://pt.wikipedia.org/wiki/Raimundos"
+        },
+        {
+          "fato": "A grande influência nordestina é o forrozeiro Zenilton, que voltou a gravar com eles na edição DeluXXXe de XXX.",
+          "fonte": "https://pt.wikipedia.org/wiki/Raimundos"
+        },
+        {
+          "fato": "O disco de estreia saiu pelo Banguela, o selo criado pelos Titãs, e é o 45º da lista dos 100 maiores discos brasileiros da Rolling Stone.",
+          "fonte": "https://pt.wikipedia.org/wiki/Raimundos"
+        },
+        {
+          "fato": "Só no Forevis (1999) vendeu 2 milhões de cópias, o maior sucesso da banda.",
+          "fonte": "https://pt.wikipedia.org/wiki/Raimundos"
+        },
+        {
+          "fato": "Cantigas de Roda (2014) foi pago pelos fãs: o financiamento coletivo arrecadou mais que o dobro da meta.",
+          "fonte": "https://pt.wikipedia.org/wiki/Raimundos"
+        },
+        {
+          "fato": "O baixista Jean Moura era o roadie da banda e estreou 12 dias depois da morte de Canisso, em 2023.",
+          "fonte": "https://pt.wikipedia.org/wiki/Raimundos"
+        },
+        {
+          "fato": "XXX (2025), o primeiro disco de inéditas em 11 anos, brinca com os 30 anos de banda.",
+          "fonte": "https://pt.wikipedia.org/wiki/Raimundos"
+        }
+      ],
+      "perfis": [
+        {
+          "rede": "instagram",
+          "arroba": "raimundosrock",
+          "url": "https://www.instagram.com/raimundosrock/",
+          "status": "confirmado",
+          "conferido_em": "2026-12-10",
+          "fonte": "conta verificada, com os quatro integrantes na bio; @raimundos é outra pessoa"
+        }
+      ]
     },
     {
       "nome": "Ramones",
@@ -12295,14 +12670,16 @@
       "pais": "Brasil",
       "cidade": "São Paulo",
       "inicio": "1971",
-      "fim": "",
+      "fim": "2012",
       "estilos": [
         "art pop",
         "folk pop",
         "glam rock",
-        "mpb"
+        "mpb",
+        "rock progressivo",
+        "folk rock"
       ],
-      "texto": "",
+      "texto": "Em 1973, três rapazes de rostos pintados, roupas extravagantes e vozes que ninguém sabia se eram de homem ou de mulher subiram num palco de São Paulo e viraram o maior fenômeno da música brasileira: os Secos & Molhados — João Ricardo (vocais, violão de doze cordas e harmônica), Gérson Conrad (vocais e violão) e Ney Matogrosso (vocais) — misturavam glam rock inglês, folk português, poesia brasileira e rock pesado num país em plena ditadura, e o Brasil comprou: o disco de estreia, homônimo, vendeu centenas de milhares de cópias em meses (as fontes divergem entre 700 mil e mais de 1 milhão) e emplacou \"Sangue Latino\", \"O Vira\", \"Fala\" e \"Rosa de Hiroshima\", o poema de Vinicius de Moraes musicado por Gérson Conrad.\n\nA formação clássica durou um verão: em 1974, depois do segundo disco e de um show histórico no Maracanãzinho — 30 mil pessoas dentro, 90 mil do lado de fora — e de uma turnê internacional que passou pelo México, o trio se desfez por brigas internas e financeiras. Ney Matogrosso seguiu para a carreira solo que o consagraria; João Ricardo, dono da marca após disputa judicial, manteve o nome vivo com novas formações: o terceiro disco, em 1978, trouxe o último sucesso nacional do grupo fora da formação original, \"Que Fim Levaram Todas as Flores?\", e vieram ainda o quarto disco (1980), A Volta do Gato Preto (1988), os discos-solo-sob-o-rótulo Teatro? (1999) e Memória Velha (2000), o autobiográfico Chato-Boy (2011, com Daniel Iasbeck) e o derradeiro Barulho de Rock & Gesta (2019).\n\nO legado ficou maior que a banda: em 2007, a Rolling Stone Brasil colocou o disco de estreia em 5.º lugar entre os 100 maiores discos da música brasileira, e a capa — quatro cabeças servidas em bandejas, fotografadas por Antônio Carlos Rodrigues — foi eleita pela Folha de S.Paulo a melhor capa de disco brasileiro de todos os tempos. Para quem chega agora: comece pelo disco de 1973, ouça \"O Vira\", \"Sangue Latino\", \"Assim Assado\" e \"Rosa de Hiroshima\" — e depois deixe o lobo guiar: tem glam, folk, poesia e um Brasil que dançava de rosto pintado enquanto a ditadura assistia, sem entender nada.",
       "site": "https://www.secosemolhados.com/",
       "instagram": "",
       "youtube": "",
@@ -12319,15 +12696,21 @@
       "integrantes": [
         {
           "nome": "João Ricardo",
-          "funcao": "",
-          "desde": "",
-          "ate": ""
+          "funcao": "voz, violão de 12 cordas e harmônica",
+          "desde": "1971",
+          "ate": "2012"
         },
         {
           "nome": "Ney Matogrosso",
-          "funcao": "",
-          "desde": "",
-          "ate": ""
+          "funcao": "voz",
+          "desde": "1973",
+          "ate": "1974"
+        },
+        {
+          "nome": "Gérson Conrad",
+          "funcao": "voz e violão",
+          "desde": "1973",
+          "ate": "1974"
         }
       ],
       "discografia": [
@@ -12336,19 +12719,15 @@
           "ano": "1973"
         },
         {
-          "titulo": "Secos & Molhados",
+          "titulo": "Secos & Molhados II",
           "ano": "1974"
         },
         {
-          "titulo": "A Volta dos Secos & Molhados",
+          "titulo": "Secos & Molhados III",
           "ano": "1978"
         },
         {
-          "titulo": "Que fim levaram todas as flores ?",
-          "ano": "1978"
-        },
-        {
-          "titulo": "Secos e Molhados",
+          "titulo": "Secos e Molhados IV",
           "ano": "1980"
         },
         {
@@ -12364,8 +12743,12 @@
           "ano": "2000"
         },
         {
-          "titulo": "Barulho de Rock e Gesta",
-          "ano": "2020"
+          "titulo": "Chato-Boy",
+          "ano": "2011"
+        },
+        {
+          "titulo": "Barulho de Rock & Gesta",
+          "ano": "2019"
         }
       ],
       "logo": "",
@@ -12374,7 +12757,84 @@
       "logo_fundo": "",
       "pais_iso": "BR",
       "escala": "nacional",
-      "selo": ""
+      "selo": "",
+      "setlistfm": "https://www.setlist.fm/setlists/secos-and-molhados-73d62eed.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Casa de Badalação e Tédio (Teatro Ruth Escobar), São Paulo",
+          "anos": "dezembro de 1972",
+          "nota": "A estreia nos palcos.",
+          "fonte": "https://www.neymatogrosso.com.br/"
+        },
+        {
+          "nome": "Teatro Tereza Rachel, Rio de Janeiro",
+          "anos": "novembro de 1973",
+          "nota": "Temporada com filas e assédio de fãs, meses depois do primeiro disco.",
+          "fonte": "https://www.neymatogrosso.com.br/"
+        },
+        {
+          "nome": "Ginásio do Maracanãzinho, Rio de Janeiro",
+          "anos": "fevereiro de 1974",
+          "nota": "O show histórico: 30 mil pessoas dentro e 90 mil do lado de fora, segundo a Wikipedia (outra fonte fala em 20 mil). Virou o disco Ao Vivo no Maracanãzinho.",
+          "fonte": "https://pt.wikipedia.org/wiki/Secos_%26_Molhados"
+        },
+        {
+          "nome": "Turnê no México",
+          "anos": "1974",
+          "nota": "A única passagem da banda pelo exterior, com aparição na TV mexicana; o trio se desfez meses depois.",
+          "fonte": "https://pt.wikipedia.org/wiki/Secos_%26_Molhados"
+        },
+        {
+          "nome": "Cine Joia, São Paulo",
+          "anos": "29/3/2012",
+          "nota": "O último show registrado, da dupla João Ricardo e Daniel Iasbeck.",
+          "fonte": "https://www.setlist.fm/setlists/secos-and-molhados-73d62eed.html"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "João Ricardo",
+          "instrumento": "violão e harmônica",
+          "equipamento": "Violão de 12 cordas e harmônica, em todas as formações",
+          "fonte": "https://pt.wikipedia.org/wiki/Secos_%26_Molhados"
+        },
+        {
+          "integrante": "Banda de apoio (1973–74)",
+          "instrumento": "banda",
+          "equipamento": "John Flavin na guitarra, Willy Verdaguer no baixo, Marcelo Frias na bateria, Sérgio Rosadas nas flautas, Tato Fischer e Zé Rodrix no piano",
+          "fonte": "https://pt.wikipedia.org/wiki/Secos_%26_Molhados"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "O nome veio de uma placa de armazém que João Ricardo viu em Ubatuba, antes de a banda existir.",
+          "fonte": "https://pt.wikipedia.org/wiki/Secos_%26_Molhados"
+        },
+        {
+          "fato": "Na capa do disco de estreia, as cabeças de Ney, João Ricardo, Gérson Conrad e do baterista Marcelo Frias aparecem servidas em bandejas, num banquete.",
+          "fonte": "https://pt.wikipedia.org/wiki/Secos_%26_Molhados"
+        },
+        {
+          "fato": "A primeira tiragem do disco de estreia esgotou depois do Fantástico, e a gravadora derreteu discos de outros artistas para fabricar mais.",
+          "fonte": "https://pt.wikipedia.org/wiki/Secos_%26_Molhados"
+        },
+        {
+          "fato": "O disco de estreia é o 5º da lista dos 100 maiores discos brasileiros da Rolling Stone.",
+          "fonte": "https://pt.wikipedia.org/wiki/Secos_%26_Molhados"
+        },
+        {
+          "fato": "Rosa de Hiroshima é um poema de Vinicius de Moraes musicado por Gérson Conrad.",
+          "fonte": "https://pt.wikipedia.org/wiki/Secos_%26_Molhados"
+        },
+        {
+          "fato": "Que Fim Levaram Todas as Flores?, sucesso de 1978, é a versão em português de uma canção de Pete Seeger.",
+          "fonte": "https://pt.wikipedia.org/wiki/Secos_%26_Molhados"
+        },
+        {
+          "fato": "João Ricardo nasceu em Portugal e é o dono da marca Secos & Molhados.",
+          "fonte": "https://pt.wikipedia.org/wiki/Secos_%26_Molhados"
+        }
+      ]
     },
     {
       "nome": "Sepultura",
@@ -13458,15 +13918,20 @@
       "tipo": "artista",
       "cena": "clássica",
       "pais": "Brasil",
-      "cidade": "",
+      "cidade": "Irará",
       "inicio": "1936-10-11",
       "fim": "",
-      "estilos": [],
-      "texto": "",
+      "estilos": [
+        "rock",
+        "MPB",
+        "tropicália",
+        "experimental"
+      ],
+      "texto": "Antônio José Santana Martins (1936– ), o Tom Zé, nasceu em Irará, no interior da Bahia, e é o tropicalista que nunca parou de estudar: aprovado em primeiro lugar no vestibular da Escola de Música da Universidade Federal da Bahia, foi aluno de Hans-Joachim Koellreutter, Ernst Widmer e Walter Smetak, tocou violoncelo e integrou o Grupo de Compositores da Bahia antes de se juntar, em Salvador, ao círculo de Caetano Veloso, Gilberto Gil, Gal Costa e Maria Bethânia — com eles fez o espetáculo \"Nós, Por Exemplo\" (1964). Em 1968, já em São Paulo, entrou no álbum-manifesto Tropicália ou Panis et Circencis com \"Parque Industrial\", venceu o IV Festival da Música Popular Brasileira da TV Record com \"São São Paulo, Meu Amor\" e lançou o primeiro LP, Grande Liquidação.\n\nNos anos 1970, gravou pela Continental uma sequência de discos que o Brasil demorou décadas para entender — Todos os Olhos (1973), Estudando o Samba (1976) e Correio da Estação do Brás (1978) —, misturando samba, baião, música concreta e ferramentas de oficina. O sucesso não veio, e no fim dos anos 1980 Tom Zé estava pronto para abandonar a música e voltar à Bahia para cuidar do posto de gasolina de um primo quando David Byrne o ouviu no Rio e o contratou para o selo Luaka Bop: vieram as turnês pelos Estados Unidos e pela Europa, o reconhecimento da crítica internacional e Com Defeito de Fabricação (1998) entre os dez melhores discos do ano do New York Times. No meio do caminho, inventou instrumentos — a serreteria, o buzinório — feitos de eletrodomésticos quebrados.\n\nNunca aposentou a curiosidade: fez a série de \"estudos\" (Estudando o Pagode, 2005; Estudando a Bossa, 2008), respondeu aos críticos com Tribunal do Feicebuqui (2013), ao lado de Emicida, Tim Bernardes e Tatá Aeroplano, e lançou Língua Brasileira em 2022. Aos 90 anos, segue na estrada com a turnê \"90 anos\" — e toca em Florianópolis, no Festival Saravá, em 12/12/2026. Para quem chega agora: comece por Todos os Olhos (1973), Estudando o Samba (1976) e Com Defeito de Fabricação (1998) — e depois deixe o lobo guiar: tem samba decomposto, canção desmontada e o Brasil inteiro remontado peça por peça.",
       "site": "https://www.tomze.com.br/",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/tomzeoficial/",
       "youtube": "",
-      "youtube_canal": "",
+      "youtube_canal": "UCQoJvHhd8ys5zlkygUa4JlA",
       "spotify": "https://open.spotify.com/artist/1gIa65d5ICT2xVWiUJ3u27",
       "bandcamp": "",
       "foto": "",
@@ -13479,7 +13944,7 @@
       "integrantes": [],
       "discografia": [
         {
-          "titulo": "Tom Zé",
+          "titulo": "Grande Liquidação",
           "ano": "1968"
         },
         {
@@ -13491,11 +13956,11 @@
           "ano": "1972"
         },
         {
-          "titulo": "Todos os olhos",
+          "titulo": "Todos os Olhos",
           "ano": "1973"
         },
         {
-          "titulo": "Estudando o samba",
+          "titulo": "Estudando o Samba",
           "ano": "1976"
         },
         {
@@ -13507,39 +13972,43 @@
           "ano": "1984"
         },
         {
-          "titulo": "Brazil Classics 5: The Hips of Tradition",
-          "ano": "1992"
+          "titulo": "Parabelo",
+          "ano": "1997"
         },
         {
-          "titulo": "Com defeito de fabricação",
+          "titulo": "No Jardim da Política",
           "ano": "1998"
         },
         {
-          "titulo": "Vaia de Bêbado Não Vale",
-          "ano": "1999"
+          "titulo": "Com Defeito de Fabricação",
+          "ano": "1998"
         },
         {
-          "titulo": "Jogos de armar - Faça você mesmo",
-          "ano": "2001"
+          "titulo": "Jogos de Armar – Faça Você Mesmo",
+          "ano": "2000"
         },
         {
-          "titulo": "Imprensa cantada",
+          "titulo": "Santagustin",
+          "ano": "2002"
+        },
+        {
+          "titulo": "Imprensa Cantada",
           "ano": "2003"
         },
         {
           "titulo": "Estudando o Pagode: Na Opereta Segregamulher e Amor",
+          "ano": "2005"
+        },
+        {
+          "titulo": "Danç-Êh-Sá – Dança dos Herdeiros do Sacrifício",
           "ano": "2006"
         },
         {
-          "titulo": "Danç-Êh-Sá: Dança dos Herdeiros do Sacrifício",
-          "ano": "2006"
+          "titulo": "Estudando a Bossa – Nordeste Plaza",
+          "ano": "2008"
         },
         {
-          "titulo": "Estudando a bossa",
-          "ano": "2010"
-        },
-        {
-          "titulo": "Tropicália lixo lógico",
+          "titulo": "Tropicália Lixo Lógico",
           "ano": "2012"
         },
         {
@@ -13551,11 +14020,11 @@
           "ano": "2014"
         },
         {
-          "titulo": "Canções eróticas de ninar",
+          "titulo": "Canções Eróticas de Ninar",
           "ano": "2016"
         },
         {
-          "titulo": "Sem você não A",
+          "titulo": "Sem Você Não A",
           "ano": "2017"
         },
         {
@@ -13569,7 +14038,117 @@
       "logo_fundo": "",
       "pais_iso": "BR",
       "escala": "nacional",
-      "selo": "carreira internacional"
+      "selo": "carreira internacional",
+      "setlistfm": "https://www.setlist.fm/setlists/tom-ze-7bd62e54.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Tropicália ou Panis et Circencis",
+          "anos": "1968",
+          "nota": "No disco-manifesto, ao lado de Caetano, Gil, Gal, Nara Leão e Os Mutantes, com Parque Industrial.",
+          "fonte": "https://pt.wikipedia.org/wiki/Tom_Z%C3%A9"
+        },
+        {
+          "nome": "Arquisamba, Salão de Atos da UFRGS, Porto Alegre",
+          "anos": "1969",
+          "nota": "O show mais antigo dele registrado no setlist.fm.",
+          "fonte": "https://www.setlist.fm/setlists/tom-ze-7bd62e54.html"
+        },
+        {
+          "nome": "Turnês pelos Estados Unidos e pela Europa",
+          "anos": "anos 1990",
+          "nota": "Depois que David Byrne o levou para a Luaka Bop, a carreira foi relançada de fora para dentro.",
+          "fonte": "https://pt.wikipedia.org/wiki/Tom_Z%C3%A9"
+        },
+        {
+          "nome": "Montreux Jazz Festival, Suíça",
+          "anos": "2005",
+          "nota": "No mesmo ano tocou nas Eurockéennes de Belfort, em Turim e no Barbican, em Londres.",
+          "fonte": "https://www.setlist.fm/setlists/tom-ze-7bd62e54.html"
+        },
+        {
+          "nome": "Rock in Rio",
+          "anos": "2001 e 2011",
+          "nota": "Em 2011, com repertório cheio de Mutantes.",
+          "fonte": "https://www.setlist.fm/setlists/tom-ze-7bd62e54.html"
+        },
+        {
+          "nome": "Premio Tenco, Teatro Ariston, Sanremo",
+          "anos": "2023",
+          "nota": "O palco estrangeiro mais recente documentado.",
+          "fonte": "https://www.setlist.fm/setlists/tom-ze-7bd62e54.html"
+        },
+        {
+          "nome": "Turnê 90 anos",
+          "anos": "2026",
+          "nota": "No Coala Festival, em São Paulo (13/9), estreou duas canções novas: Coala e Saracoteia. Em 12/12 toca no Festival Saravá, no Campeche, em Florianópolis.",
+          "fonte": "https://www.setlist.fm/setlists/tom-ze-7bd62e54.html"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Tom Zé",
+          "instrumento": "violão e voz",
+          "equipamento": "Violão e voz, ao longo de toda a carreira; o violoncelo foi o instrumento da formação na UFBA, nos anos 1960",
+          "fonte": "https://pt.wikipedia.org/wiki/Tom_Z%C3%A9"
+        },
+        {
+          "integrante": "Tom Zé",
+          "instrumento": "objetos sonoros",
+          "equipamento": "Ferramentas e máquinas de oficina como fontes de som, na \"música operária\" dos anos 1970; uma enceradeira industrial em gravações",
+          "regulagem": "A enceradeira tem fonte única",
+          "fonte": "https://www.scielo.br/j/rieb/"
+        },
+        {
+          "integrante": "Tom Zé",
+          "instrumento": "instrumentos inventados",
+          "equipamento": "Serreteria e buzinório, construídos a partir de eletrodomésticos, em Jogos de Armar (2000) e no palco",
+          "fonte": "https://pt.wikipedia.org/wiki/Tom_Z%C3%A9"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "Passou em 1º lugar no vestibular de música da UFBA, aos 26 anos, e estudou com Koellreutter, Widmer e Smetak.",
+          "fonte": "https://www.tomze.com.br/"
+        },
+        {
+          "fato": "O nome Tom Zé foi ideia do empresário Guilherme Araújo, quando ele se mudou para São Paulo, em 1968.",
+          "fonte": "https://www.tomze.com.br/"
+        },
+        {
+          "fato": "No fim dos anos 1980, sem gravadora, planejava voltar à Bahia para cuidar do posto de gasolina de um primo; David Byrne o descobriu antes.",
+          "fonte": "https://pt.wikipedia.org/wiki/Tom_Z%C3%A9"
+        },
+        {
+          "fato": "Com Defeito de Fabricação (1998) entrou na lista dos dez melhores discos do ano do New York Times.",
+          "fonte": "https://pt.wikipedia.org/wiki/Tom_Z%C3%A9"
+        },
+        {
+          "fato": "Corintiano, compôs Xodó da Fiel (1990) em homenagem ao jogador Neto.",
+          "fonte": "https://pt.wikipedia.org/wiki/Tom_Z%C3%A9"
+        },
+        {
+          "fato": "Ocupa uma cadeira na Academia Paulista de Letras desde 2022.",
+          "fonte": "https://pt.wikipedia.org/wiki/Tom_Z%C3%A9"
+        },
+        {
+          "fato": "Tribunal do Feicebuqui (2013) foi a resposta em disco a uma polêmica nas redes, gravada com Emicida, Tim Bernardes e Tatá Aeroplano.",
+          "fonte": "https://pt.wikipedia.org/wiki/Tom_Z%C3%A9"
+        },
+        {
+          "fato": "Aos 90 anos, estreou canções novas no palco do Coala Festival, em 2026.",
+          "fonte": "https://www.setlist.fm/setlists/tom-ze-7bd62e54.html"
+        }
+      ],
+      "perfis": [
+        {
+          "rede": "instagram",
+          "arroba": "tomzeoficial",
+          "url": "https://www.instagram.com/tomzeoficial/",
+          "status": "confirmado",
+          "conferido_em": "2026-12-10",
+          "fonte": "conta verificada; o site oficial tem a seção Instagram Tom Zé"
+        }
+      ]
     },
     {
       "nome": "The Warning",
