@@ -102,19 +102,17 @@
    "texto": "Choperia do Córrego Grande que se apresenta como bar de rock: abre de terça a sábado, com palco, e anuncia shows de bandas de rock do Sul do país.",
    "instagram": "https://www.instagram.com/choppdogus/",
    "site": "https://choppdogus.com.br/",
-   "foto": "",
-   "foto_url": "",
-   "pagina_foto": "",
-   "foto_inteira": false,
-   "foto_alt": "",
-   "credito": "",
+   "foto": "/img/casas/chopp-do-gus.webp",
+   "foto_alt": "Interior e balcão do Chopp do Gus",
+   "credito": "Divulgação / Chopp do Gus",
    "nomes_na_agenda": [
     "Chopp do Gus",
     "Chopp Gus",
     "Chopp do Gus Córrego Grande"
    ],
    "ativa": true,
-   "videos": []
+   "videos": [],
+   "foto_fonte": "https://www.choppdogus.com.br/"
   },
   {
    "nome": "Célula Showcase",
@@ -182,10 +180,14 @@
    "pais": "Brasil",
    "endereco": "Trindade, Florianópolis - SC",
    "estilos": "Southern Rock, Country Rock, Blues, Hard Rock",
-   "instagram": "https://www.instagram.com/generalleeredneckpub/",
+   "instagram": "https://www.instagram.com/generalleefloripa/",
    "subgenero": "Southern Rock/Country Rock/Blues/Hard Rock",
    "contato": "(48) 3028-3445",
-   "ativa": true
+   "ativa": true,
+   "foto": "/img/casas/general-lee-redneck-pub.webp",
+   "credito": "Divulgação / General Lee",
+   "foto_fonte": "https://www.instagram.com/p/DZEDBTQSl-g/",
+   "foto_alt": "Letreiro luminoso do General Lee à noite"
   },
   {
    "nome": "John Bull Floripa",
@@ -217,7 +219,7 @@
    "subgenero": "Classic Rock/Hard Rock/Tributos"
   },
   {
-   "nome": "Onda BR (ex-Haôma Baixo Centro)",
+   "nome": "Haôma Baixo Centro Bar",
    "slug": "haoma-baixo-centro",
    "tipo": "Bar com palco",
    "cidade": "Florianópolis",
@@ -242,10 +244,11 @@
     "Haôma",
     "Haoma"
    ],
-   "ativa": true,
+   "ativa": false,
    "videos": [],
    "contato": "encinterculturais@gmail.com",
-   "subgenero": "Autoral/Rock Alternativo (Itinerante)"
+   "subgenero": "Autoral/Rock Alternativo (Itinerante)",
+   "nota_fechada": "O espaço da Av. Hercílio Luz, 455 encerrou em maio de 2026; a Onda BR é a produtora que segue o trabalho da equipe (Muse, 10/12/2026)"
   },
   {
    "nome": "The Black Swan Pub",
@@ -259,7 +262,8 @@
    "instagram": "https://www.instagram.com/theblackswanpub/",
    "subgenero": "Classic Rock/Pub Rock/Acústico",
    "contato": "(48) 3234-5682",
-   "ativa": true
+   "ativa": false,
+   "nota_fechada": "Fechou em 2020 (Guia Floripa, via Muse 10/12/2026)"
   },
   {
    "nome": "The Frostbier Pub",
@@ -298,10 +302,14 @@
    "pais": "Brasil",
    "endereco": "Rua 904, 333 - Centro, Balneário Camboriú - SC",
    "estilos": "Música ao Vivo, Noturno",
-   "instagram": "",
+   "instagram": "https://www.instagram.com/jardimeletricobc/",
    "subgenero": "Música ao Vivo/Noturno",
    "contato": "",
-   "ativa": true
+   "ativa": true,
+   "foto": "/img/casas/jardim-eletrico.webp",
+   "credito": "Divulgação / Jardim Elétrico",
+   "foto_fonte": "https://www.instagram.com/p/DT8SkwgDmco/",
+   "foto_alt": "Letreiro do Jardim Elétrico sobre a cortina do palco"
   },
   {
    "nome": "Music Park BC",
@@ -354,10 +362,14 @@
    "pais": "Brasil",
    "endereco": "Av. Atlântica, 5650 - Centro, Balneário Camboriú - SC",
    "estilos": "Casa Noturna, Festas",
-   "instagram": "",
+   "instagram": "https://www.instagram.com/shedcluboficial/",
    "subgenero": "Casa Noturna/Festas",
    "contato": "(47) 99627-1314 | shedclub.com.br",
-   "ativa": true
+   "ativa": true,
+   "foto": "/img/casas/shed-club-balneario-camboriu.webp",
+   "credito": "Divulgação / Shed Club",
+   "foto_fonte": "https://www.instagram.com/p/DbHEp35ILNM/",
+   "foto_alt": "Pista e palco do Shed Club iluminados"
   },
   {
    "nome": "The Bunker 663",
@@ -490,7 +502,11 @@
    "instagram": "https://www.instagram.com/49.pub/",
    "subgenero": "Bar/Casa Noturna",
    "contato": "(49) 99110-7067",
-   "ativa": true
+   "ativa": true,
+   "foto": "/img/casas/49-pub.webp",
+   "credito": "Divulgação / 49 Pub",
+   "foto_fonte": "https://www.instagram.com/p/DQm_9elARsk/",
+   "foto_alt": "Letreiro de neon do 49 Pub"
   },
   {
    "nome": "Castigo Bar & Drinks - Chapecó",
@@ -501,10 +517,14 @@
    "pais": "Brasil",
    "endereco": "Av. Fernando Machado, 120d - Centro, Chapecó - SC",
    "estilos": "Bar, Noturno",
-   "instagram": "",
+   "instagram": "https://www.instagram.com/castigo.bar/",
    "subgenero": "Bar/Noturno",
    "contato": "(49) 98419-0503",
-   "ativa": true
+   "ativa": true,
+   "foto": "/img/casas/castigo-bar-drinks-chapeco.webp",
+   "credito": "Divulgação / Castigo Bar",
+   "foto_fonte": "https://www.instagram.com/p/DcjNl1ZHMvY/",
+   "foto_alt": "Corredor do Castigo Bar com cartazes de cinema"
   },
   {
    "nome": "SALT Bar & Pub",
@@ -529,10 +549,14 @@
    "pais": "Brasil",
    "endereco": "R. Barão do Rio Branco, 878 - D - Maria Goretti, Chapecó - SC",
    "estilos": "Rock, Autoral, Pub",
-   "instagram": "",
+   "instagram": "https://www.instagram.com/sebobar/",
    "subgenero": "Rock/Autoral/Pub",
    "contato": "(49) 99181-7326 | (49) 99981-7625 | sebobar@sebobar.com.br | sebobar.com.br",
-   "ativa": true
+   "ativa": true,
+   "foto": "/img/casas/sebo-bar-e-antiguidades.webp",
+   "credito": "Divulgação / Sebo Bar",
+   "foto_fonte": "https://www.instagram.com/p/Df2Xd9TlTH5/",
+   "foto_alt": "Quadro da noite de rock e placa do Sebo Bar"
   },
   {
    "nome": "The House Pub Bar",

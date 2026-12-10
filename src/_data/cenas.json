@@ -7,6 +7,10 @@
       "pais": "Brasil",
       "pais_iso": "BR",
       "estado": "SC",
+      "foto": "/img/cena/grande-florianopolis.webp",
+      "foto_alt": "A ponte Hercílio Luz iluminada à noite, em Florianópolis",
+      "foto_credito": "Foto: Ricardo Gomes Faraco, CC BY 3.0, via Wikimedia Commons",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Ponte_Herc%C3%ADlio_Luz_a_noite,_Floripa_-_SC._-_panoramio.jpg",
       "cidades": [
         {
           "slug": "florianopolis",
@@ -46,13 +50,6 @@
               "bairro": "Trindade (Servidão Cristiano Vanderlei Faria, 25)",
               "programacao": "Bar com música ao vivo de segunda a sábado: instrumental, rock, MPB, forró, choro",
               "status": "Ativa"
-            },
-            {
-              "nome": "Haôma Baixo Centro",
-              "bairro": "Centro",
-              "programacao": "Bar com shows de rock autoral",
-              "status": "Ativo",
-              "pagina": "haoma-baixo-centro"
             },
             {
               "nome": "Bro Cave Pub (Inferninho Bro Cave)",
@@ -98,7 +95,9 @@
               "bairro": "Córrego Grande",
               "programacao": "Bar com bandas cover de pop/rock",
               "status": "Ativo",
-              "pagina": "chopp-do-gus"
+              "pagina": "chopp-do-gus",
+              "foto": "/img/casas/chopp-do-gus.webp",
+              "foto_credito": "Divulgação / Chopp do Gus"
             },
             {
               "nome": "Stage Music Park",
@@ -120,7 +119,9 @@
               "bairro": "Trindade (R. Cônego Bernardo, 101)",
               "programacao": "Taberna que recebia especiais de metal e tributos",
               "status": "A confirmar",
-              "pagina": "general-lee-redneck-pub"
+              "pagina": "general-lee-redneck-pub",
+              "foto": "/img/casas/general-lee-redneck-pub.webp",
+              "foto_credito": "Divulgação / General Lee"
             }
           ],
           "bandas": [

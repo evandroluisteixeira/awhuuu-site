@@ -41,6 +41,8 @@ FORA = {"Primavera nos Dentes": "biguacu", "Akanoá": "palhoca", "Phantom Lord":
 # bandas-<cidade>.csv e o CSV de lojas; a operação acrescenta a região aqui e roda o script.
 REGIOES = [
     {"slug": "grande-florianopolis", "nome": "Grande Florianópolis", "pais": "Brasil", "pais_iso": "BR", "estado": "SC",
+     "foto": "/img/cena/grande-florianopolis.webp", "foto_alt": "A ponte Hercílio Luz iluminada à noite, em Florianópolis",
+     "foto_credito": "Foto: Ricardo Gomes Faraco, CC BY 3.0, via Wikimedia Commons", "foto_fonte": "https://commons.wikimedia.org/wiki/File:Ponte_Herc%C3%ADlio_Luz_a_noite,_Floripa_-_SC._-_panoramio.jpg",
      "lojas": "2026-12-09-lojas-de-discos-grande-florianopolis.csv",
      "cidades": [("florianopolis", "Florianópolis"), ("sao-jose", "São José"), ("palhoca", "Palhoça"), ("biguacu", "Biguaçu")]},
 ]
@@ -62,6 +64,10 @@ def casa_do_site(nome, cidade=""):
         if len(chave) > 6 and (chave in k or k in chave) and mesma(c):
             return c
     return None
+_FECHADAS = {slug(c["nome"]).replace("-", "") for c in _CASAS if c.get("ativa") is False and c.get("nota_fechada")}
+def fechada(nome):
+    k = slug(nome).replace("-", "")
+    return any(len(f) > 6 and (f in k or k in f) for f in _FECHADAS)
 def extra(tipo, nome, item, cidade=""):
     if tipo == "casas":
         c = casa_do_site(nome, cidade)
@@ -88,7 +94,7 @@ for reg in REGIOES:
         for c in primeira_tabela(secao(md, "Casas")):
             if len(c) < 4: continue
             prog, status = limpa(c[2]), limpa(c[3])
-            if re.search(r"fechad|não é casa", (prog + " " + status).lower()): continue
+            if re.search(r"fechad|não é casa", (prog + " " + status).lower()) or fechada(limpa(c[0])): continue
             casas.append(extra("casas", limpa(c[0]), {"nome": limpa(c[0]), "bairro": limpa(c[1]), "programacao": prog, "status": status.split(" — ")[0]}, sl))
         bandas = []
         for r in csv.reader(open(E / f"2026-12-09-bandas-{sl}.csv", encoding="utf-8"), delimiter=";"):

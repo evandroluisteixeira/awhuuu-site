@@ -23,7 +23,7 @@
 
     <figure class="banner-cena">
       <img src="{{ reg.foto or '/img/personagens/lobo-uivo-telhado.webp' }}" alt="{{ reg.foto_alt or 'Ilustração: o lobo uivando num telhado sobre a cidade à noite' }}">
-      <figcaption>{{ reg.foto_credito or 'Ilustração: Awhuuu! (imagem gerada com IA)' }}</figcaption>
+      <figcaption>{% if reg.foto_fonte %}<a href="{{ reg.foto_fonte }}" target="_blank" rel="noopener">{{ reg.foto_credito }}</a>{% else %}{{ reg.foto_credito or 'Ilustração: Awhuuu! (imagem gerada com IA)' }}{% endif %}</figcaption>
     </figure>
 
     {% macro topo(x, href, sub, n) %}{% if href %}<a class="cena-topo" href="{{ href }}">{% else %}<span class="cena-topo">{% endif %}{% if x.foto %}<img src="{{ x.foto }}" alt="{{ x.nome }}" loading="lazy" referrerpolicy="no-referrer">{% else %}<span class="letreiro neon-{{ n % 3 }}{{ ' longo' if x.nome | length > 24 else (' medio' if x.nome | length > 14 else '') }}"><span class="letreiro-nome">{{ x.nome }}</span>{% if sub %}<span class="letreiro-sub">{{ sub }}</span>{% endif %}</span>{% endif %}{% if href %}</a>{% else %}</span>{% endif %}{% endmacro %}

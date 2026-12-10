@@ -3866,16 +3866,19 @@
       "tipo": "artista",
       "cena": "clássica",
       "pais": "Estados Unidos",
-      "cidade": "",
+      "cidade": "Tupelo",
       "inicio": "1935-01-08",
       "fim": "1977-08-16",
       "estilos": [
         "rock and roll",
         "rockabilly",
         "rock",
-        "country"
+        "country",
+        "gospel",
+        "blues",
+        "pop"
       ],
-      "texto": "",
+      "texto": "Elvis Aaron Presley (1935–1977), o Rei do Rock, nasceu em Tupelo, no Mississippi, filho único de uma família pobre — seu irmão gêmeo, Jesse Garon, nasceu morto. Aos 11 anos ganhou a primeira guitarra, de US$ 7,75, na Tupelo Hardware; aos 19, numa sessão na Sun Records de Memphis, Sam Phillips o ouviu brincar com \"That's All Right\" no intervalo da gravação e entendeu que tinha nascido alguma coisa nova: a voz negra do blues e do gospel cantada por um rapaz branco do Sul, com a guitarra de Scotty Moore e o contrabaixo de Bill Black atrás. Em 1956, com \"Heartbreak Hotel\", \"Hound Dog\" e \"Don't Be Cruel\", Elvis virou o maior fenômeno da música americana — e o mais atacado: a televisão só o filmava da cintura para cima, tamanha a histeria que o quadril dele provocava.\n\nDepois de dois anos de exército na Alemanha (1958–1960) e uma década de filmes em Hollywood, Elvis voltou ao palco em 1968 com o especial da NBC — o '68 Comeback Special, de terno de couro preto — e em 1969 retomou Las Vegas, onde faria 636 shows esgotados. Em 1973, o Aloha from Hawaii foi o primeiro show transmitido ao vivo por satélite para o mundo inteiro. Foram 24 álbuns de estúdio, 17 trilhas de cinema, mais de 1.600 shows e centenas de milhões de discos vendidos — e um detalhe que parece mentira: o artista mais famoso do planeta fez apenas 5 shows fora dos Estados Unidos em toda a vida, todos no Canadá, em 1957. Ele nunca veio ao Brasil. Morreu em Graceland em 16/08/1977, aos 42 anos, e virou o que nenhum outro virou: não um ídolo de uma época, mas a medida de todas as épocas do rock.\n\nPara quem chega agora: comece por Elvis Presley (1956), From Elvis in Memphis (1969) e o ao vivo Aloha from Hawaii (1973) — e pela coletânea Elvis 30 #1 Hits, que é o mapa de uma carreira que não cabe num disco só.",
       "site": "https://www.elvis.com/",
       "instagram": "https://www.instagram.com/elvis/",
       "youtube": "https://www.youtube.com/channel/UCSEmH1YyFWltSBYkfLMtkcg",
@@ -3889,7 +3892,62 @@
       "wikidata": "Q303",
       "ativa": true,
       "foto_url": "",
-      "integrantes": [],
+      "integrantes": [
+        {
+          "nome": "Scotty Moore",
+          "funcao": "guitarra solo, Blue Moon Boys",
+          "desde": "1954",
+          "ate": "1968"
+        },
+        {
+          "nome": "Bill Black",
+          "funcao": "contrabaixo, Blue Moon Boys",
+          "desde": "1954",
+          "ate": "1958"
+        },
+        {
+          "nome": "D.J. Fontana",
+          "funcao": "bateria",
+          "desde": "1955",
+          "ate": "1968"
+        },
+        {
+          "nome": "The Jordanaires",
+          "funcao": "vocais de apoio",
+          "desde": "1956",
+          "ate": "1970"
+        },
+        {
+          "nome": "James Burton",
+          "funcao": "guitarra solo, TCB Band",
+          "desde": "1969",
+          "ate": "1977"
+        },
+        {
+          "nome": "Ronnie Tutt",
+          "funcao": "bateria, TCB Band",
+          "desde": "1969",
+          "ate": "1977"
+        },
+        {
+          "nome": "Jerry Scheff",
+          "funcao": "baixo, TCB Band",
+          "desde": "1969",
+          "ate": "1977"
+        },
+        {
+          "nome": "Glen D. Hardin",
+          "funcao": "piano, TCB Band",
+          "desde": "1970",
+          "ate": "1977"
+        },
+        {
+          "nome": "Charlie Hodge",
+          "funcao": "guitarra rítmica e vocal",
+          "desde": "1968",
+          "ate": "1977"
+        }
+      ],
       "discografia": [
         {
           "titulo": "Elvis Presley",
@@ -3900,7 +3958,7 @@
           "ano": "1956"
         },
         {
-          "titulo": "Elvis’ Christmas Album",
+          "titulo": "Elvis' Christmas Album",
           "ano": "1957"
         },
         {
@@ -3933,22 +3991,22 @@
         },
         {
           "titulo": "Back in Memphis",
-          "ano": "1969"
-        },
-        {
-          "titulo": "That’s the Way It Is",
           "ano": "1970"
         },
         {
-          "titulo": "Elvis Country: I’m 10,000 Years Old",
+          "titulo": "That's the Way It Is",
+          "ano": "1970"
+        },
+        {
+          "titulo": "Elvis Country (I'm 10,000 Years Old)",
           "ano": "1971"
         },
         {
-          "titulo": "Elvis Sings the Wonderful World of Christmas",
+          "titulo": "Love Letters from Elvis",
           "ano": "1971"
         },
         {
-          "titulo": "Love Letters From Elvis",
+          "titulo": "Elvis Sings The Wonderful World of Christmas",
           "ano": "1971"
         },
         {
@@ -3960,11 +4018,11 @@
           "ano": "1972"
         },
         {
-          "titulo": "Elvis",
+          "titulo": "Elvis (The \"Fool\" Album)",
           "ano": "1973"
         },
         {
-          "titulo": "Raised on Rock / For Ol’ Times Sake",
+          "titulo": "Raised on Rock / For Ol' Times Sake",
           "ano": "1973"
         },
         {
@@ -3984,16 +4042,8 @@
           "ano": "1976"
         },
         {
-          "titulo": "Elvis in Demand",
-          "ano": "1977"
-        },
-        {
           "titulo": "Moody Blue",
           "ano": "1977"
-        },
-        {
-          "titulo": "The Last Tours Volume 3",
-          "ano": "2025"
         }
       ],
       "logo": "",
@@ -4002,7 +4052,128 @@
       "logo_fundo": "",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": ""
+      "selo": "carreira internacional",
+      "setlistfm": "https://www.setlist.fm/setlists/elvis-presley-73d6a2b1.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Sun Records e Louisiana Hayride",
+          "anos": "1954–1955",
+          "nota": "\"That's All Right\" gravada em 5/7/1954; o Hayride de Shreveport foi o primeiro palco regular.",
+          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley"
+        },
+        {
+          "nome": "Ed Sullivan Show",
+          "anos": "1956–1957",
+          "nota": "Três aparições; a câmera que só o filmava da cintura para cima virou lenda.",
+          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley"
+        },
+        {
+          "nome": "Canadá: os únicos shows fora dos EUA",
+          "anos": "abril e agosto de 1957",
+          "nota": "Toronto e Ottawa em abril, Vancouver em 31/8. O show de Montreal foi cancelado. Foram os cinco únicos shows dele fora dos Estados Unidos.",
+          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley"
+        },
+        {
+          "nome": "'68 Comeback Special",
+          "anos": "3/12/1968",
+          "nota": "De terno de couro preto, com Scotty Moore e D.J. Fontana na roda; a volta depois de anos longe do palco.",
+          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley"
+        },
+        {
+          "nome": "A volta a Las Vegas",
+          "anos": "1969–1976",
+          "nota": "A reestreia no International Hotel em 31/7/1969 abriu uma temporada de centenas de shows esgotados.",
+          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley"
+        },
+        {
+          "nome": "Madison Square Garden",
+          "anos": "9–11/6/1972",
+          "nota": "Quatro shows esgotados; o ao vivo saiu no mesmo mês.",
+          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley"
+        },
+        {
+          "nome": "Aloha from Hawaii",
+          "anos": "14/1/1973",
+          "nota": "O primeiro show transmitido ao vivo por satélite. O público de \"mais de 1 bilhão\" é a conta do Coronel Parker, contestada.",
+          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley"
+        },
+        {
+          "nome": "Último show, Market Square Arena, Indianapolis",
+          "anos": "26/6/1977",
+          "nota": "Fechou com \"Can't Help Falling in Love\", a última música que cantou ao vivo.",
+          "fonte": "https://www.setlist.fm/setlists/elvis-presley-73d6a2b1.html"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Elvis Presley",
+          "instrumento": "violão",
+          "equipamento": "Kay da Tupelo Hardware, comprada no aniversário de 11 anos por US$ 7,75",
+          "fonte": "https://en.wikipedia.org/wiki/Elvis_Presley%27s_guitars"
+        },
+        {
+          "integrante": "Elvis Presley",
+          "instrumento": "violão",
+          "equipamento": "Martin 000-18 de 1936 (1954), Martin D-18 de 1942 (1954–1955) e Martin D-28 de 1955, a da capa do disco de estreia",
+          "fonte": "https://en.wikipedia.org/wiki/Elvis_Presley%27s_guitars"
+        },
+        {
+          "integrante": "Elvis Presley",
+          "instrumento": "violão",
+          "equipamento": "Gibson J-200 de 1956, estreada em 11/10/1956; outra J-200 de 1960, a do '68 Comeback Special; e a J-200 preta (Ebony) dos anos de Las Vegas",
+          "fonte": "https://en.wikipedia.org/wiki/Elvis_Presley%27s_guitars"
+        },
+        {
+          "integrante": "Scotty Moore",
+          "instrumento": "guitarra",
+          "equipamento": "Gibson Super 400, que Elvis pegou emprestada no segmento sentado do '68 Comeback Special",
+          "fonte": "https://en.wikipedia.org/wiki/Elvis_Presley%27s_guitars"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "O irmão gêmeo dele, Jesse Garon, nasceu morto; Elvis cresceu filho único.",
+          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley"
+        },
+        {
+          "fato": "Queria uma bicicleta de aniversário aos 11 anos; a mãe o convenceu a levar uma guitarra de US$ 7,75.",
+          "fonte": "https://en.wikipedia.org/wiki/Elvis_Presley%27s_guitars"
+        },
+        {
+          "fato": "\"That's All Right\" nasceu de uma brincadeira no intervalo da sessão da Sun, em 5/7/1954; Sam Phillips mandou gravar na hora.",
+          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley"
+        },
+        {
+          "fato": "O Coronel Tom Parker, empresário dele, era um imigrante holandês sem documentos; segundo os biógrafos, por isso Elvis nunca excursionou fora da América do Norte.",
+          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley"
+        },
+        {
+          "fato": "Os três Grammys dele foram todos de gospel.",
+          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley"
+        },
+        {
+          "fato": "Nunca veio ao Brasil.",
+          "fonte": "https://pt.wikipedia.org/wiki/Elvis_Presley"
+        }
+      ],
+      "perfis": [
+        {
+          "rede": "instagram",
+          "arroba": "elvis",
+          "url": "https://www.instagram.com/elvis/",
+          "status": "confirmado",
+          "conferido_em": "2026-12-10",
+          "fonte": "perfil verificado, citado nas descrições oficiais da Sony"
+        },
+        {
+          "rede": "x",
+          "arroba": "ElvisPresley",
+          "url": "https://x.com/ElvisPresley",
+          "status": "confirmado",
+          "conferido_em": "2026-12-10",
+          "fonte": "perfil verificado, citado nas descrições oficiais da Sony"
+        }
+      ]
     },
     {
       "nome": "Europe",
@@ -4457,16 +4628,22 @@
       "tipo": "artista",
       "cena": "clássica",
       "pais": "Brasil",
-      "cidade": "",
+      "cidade": "Salvador",
       "inicio": "1942-06-26",
       "fim": "",
       "estilos": [
         "mpb",
-        "bossa nova",
-        "pop rock",
-        "psychedelic pop"
+        "tropicália",
+        "samba-rock",
+        "reggae",
+        "samba",
+        "forró",
+        "ijexá",
+        "xote",
+        "folk",
+        "experimental"
       ],
-      "texto": "",
+      "texto": "Gilberto Passos Gil Moreira (1942– ), nascido em Salvador e criado entre a capital e Ituaçu, no sertão baiano, é um dos fundadores da Tropicália e um dos maiores nomes da música brasileira — cantor, compositor, violonista e, entre 2003 e 2008, ministro da Cultura. Menino que ouvia Luiz Gonzaga e os violeiros do sertão, trocou a sanfona pelo violão ao ouvir João Gilberto e, ao lado de Caetano Veloso, Gal Costa, Maria Bethânia e Tom Zé, virou a música brasileira do avesso: em 1967, com Os Mutantes, defendeu \"Domingo no Parque\" no festival da Record e, em 1968, assinou o manifesto Tropicália ou Panis et Circencis. Preso com Caetano depois do AI-5, partiu para o exílio em Londres (1969–1972), de onde voltou com um disco gravado em inglês e a certeza de que a música brasileira cabia no mundo inteiro.\n\nDe volta, Gil fez a trilogia do \"Re\" — Refazenda (1975), Refavela (1977) e Realce (1979) —, levou o reggae ao Brasil com \"Não Chore Mais\", versão de Bob Marley, tocou no festival de Montreux em 1978 e 1982, gravou com Jimmy Cliff e com os Wailers em Kingston e virou cidadão do mundo sem sair da Bahia: são dois Grammys, o título de Personalidade do Ano do Grammy Latino (2003), o posto de Artista pela Paz da UNESCO (1999) e, em 2021, uma cadeira na Academia Brasileira de Letras. Aos 83 anos, anunciou a despedida das grandes turnês com a Tempo Rei (2025–2026), que lotou estádios de Salvador a Porto Alegre e passou por Buenos Aires — e seguiu cantando em shows pontuais.\n\nPara quem chega agora: comece por Expresso 2222 (1972), Refavela (1977) e Quanta (1997): tem samba, reggae, forró, ijexá e rock no mesmo balaio, tudo com a assinatura de quem inventou um Brasil novo a cada disco.",
       "site": "https://www.gilbertogil.com.br/",
       "instagram": "https://www.instagram.com/gilbertogil/",
       "youtube": "https://www.youtube.com/@gilbertogilmusic",
@@ -4480,22 +4657,69 @@
       "wikidata": "Q221479",
       "ativa": true,
       "foto_url": "",
-      "integrantes": [],
+      "integrantes": [
+        {
+          "nome": "Caetano Veloso",
+          "funcao": "parceiro na Tropicália, nos Doces Bárbaros e em Tropicália 2",
+          "desde": "1964",
+          "ate": ""
+        },
+        {
+          "nome": "Os Mutantes",
+          "funcao": "banda de \"Domingo no Parque\" (1967)",
+          "desde": "1967",
+          "ate": "1968"
+        },
+        {
+          "nome": "Rogério Duprat",
+          "funcao": "arranjos na Tropicália",
+          "desde": "1967",
+          "ate": "1969"
+        },
+        {
+          "nome": "Lanny Gordin",
+          "funcao": "guitarra no disco de 1969",
+          "desde": "1969",
+          "ate": "1971"
+        },
+        {
+          "nome": "Jimmy Cliff",
+          "funcao": "turnê pelo Brasil (1980) e Montreux (1982)",
+          "desde": "1980",
+          "ate": "1982"
+        },
+        {
+          "nome": "The Wailers",
+          "funcao": "banda em Raça Humana, gravado em Kingston",
+          "desde": "1984",
+          "ate": "1984"
+        },
+        {
+          "nome": "Bem Gil e José Gil",
+          "funcao": "guitarra e bateria na BandaDois",
+          "desde": "2009",
+          "ate": ""
+        }
+      ],
       "discografia": [
         {
           "titulo": "Louvação",
           "ano": "1967"
         },
         {
-          "titulo": "Gilberto Gil",
+          "titulo": "Tropicália ou Panis et Circencis",
           "ano": "1968"
         },
         {
-          "titulo": "Gilberto Gil",
+          "titulo": "Gilberto Gil (Frevo Rasgado)",
+          "ano": "1968"
+        },
+        {
+          "titulo": "Gilberto Gil (Cérebro Eletrônico)",
           "ano": "1969"
         },
         {
-          "titulo": "Gilberto Gil",
+          "titulo": "Gilberto Gil (Nêga)",
           "ano": "1971"
         },
         {
@@ -4503,20 +4727,12 @@
           "ano": "1972"
         },
         {
-          "titulo": "Cidade do Salvador, Vol. 1",
-          "ano": "1973"
-        },
-        {
-          "titulo": "Gil e Jorge",
-          "ano": "1975"
-        },
-        {
           "titulo": "Refazenda",
           "ano": "1975"
         },
         {
-          "titulo": "Satisfação - Raras & Inéditas",
-          "ano": "1977"
+          "titulo": "Gil & Jorge: Ogum, Xangô",
+          "ano": "1975"
         },
         {
           "titulo": "Refavela",
@@ -4524,11 +4740,7 @@
         },
         {
           "titulo": "Nightingale",
-          "ano": "1978"
-        },
-        {
-          "titulo": "Antologia do samba-choro",
-          "ano": "1978"
+          "ano": "1979"
         },
         {
           "titulo": "Realce",
@@ -4539,7 +4751,7 @@
           "ano": "1981"
         },
         {
-          "titulo": "Luar",
+          "titulo": "Luar (A Gente Precisa Ver o Luar)",
           "ano": "1981"
         },
         {
@@ -4551,7 +4763,7 @@
           "ano": "1983"
         },
         {
-          "titulo": "Raça humana",
+          "titulo": "Raça Humana",
           "ano": "1984"
         },
         {
@@ -4559,15 +4771,11 @@
           "ano": "1985"
         },
         {
-          "titulo": "Soy loco por ti, América",
+          "titulo": "Soy Loco por Ti, América",
           "ano": "1987"
         },
         {
-          "titulo": "O eterno Deus Mu dança",
-          "ano": "1989"
-        },
-        {
-          "titulo": "The Eternal God of Change",
+          "titulo": "O Eterno Deus Mu Dança",
           "ano": "1989"
         },
         {
@@ -4579,64 +4787,32 @@
           "ano": "1993"
         },
         {
-          "titulo": "Este É O Gil Que Eu Gosto",
-          "ano": "1995"
-        },
-        {
-          "titulo": "Les incontournables du Jazz - Gilberto Gil",
-          "ano": "1996"
-        },
-        {
           "titulo": "Quanta",
           "ano": "1997"
+        },
+        {
+          "titulo": "O Sol de Oslo",
+          "ano": "1998"
         },
         {
           "titulo": "Gil & Milton",
           "ano": "2000"
         },
         {
-          "titulo": "Vira Mundo",
-          "ano": "2001"
-        },
-        {
-          "titulo": "Kaya N’gan Daya",
+          "titulo": "Kaya N'Gan Daya",
           "ano": "2002"
-        },
-        {
-          "titulo": "Gold",
-          "ano": "2002"
-        },
-        {
-          "titulo": "Aquarela Do Brasil - 16 Grandes Éxitos",
-          "ano": "2003"
-        },
-        {
-          "titulo": "Cidade do Salvador",
-          "ano": "2003"
         },
         {
           "titulo": "Gil Luminoso",
           "ano": "2006"
         },
         {
-          "titulo": "Banda larga cordel",
+          "titulo": "Banda Larga Cordel",
           "ano": "2008"
         },
         {
           "titulo": "Fé na Festa",
           "ano": "2010"
-        },
-        {
-          "titulo": "Retirante (Vol. 1)",
-          "ano": "2010"
-        },
-        {
-          "titulo": "The South African Meeting of Viramundo",
-          "ano": "2013"
-        },
-        {
-          "titulo": "The Other Side",
-          "ano": "2014"
         },
         {
           "titulo": "Gilbertos Samba",
@@ -4653,7 +4829,112 @@
       "logo_fundo": "",
       "pais_iso": "BR",
       "escala": "nacional",
-      "selo": "carreira internacional"
+      "selo": "carreira internacional",
+      "turnes_marcantes": [
+        {
+          "nome": "Domingo no Parque, festival da Record",
+          "anos": "out/1967",
+          "nota": "Com Os Mutantes, segundo lugar e prêmio de arranjo para Rogério Duprat; ao lado de \"Alegria, Alegria\", o marco da Tropicália.",
+          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil"
+        },
+        {
+          "nome": "Exílio em Londres",
+          "anos": "1969–1972",
+          "nota": "Shows em clubes londrinos, convívio com músicos de Pink Floyd, Yes e Incredible String Band, e um disco gravado em inglês.",
+          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil"
+        },
+        {
+          "nome": "Doces Bárbaros",
+          "anos": "1976",
+          "nota": "Turnê e disco com Caetano, Gal e Bethânia.",
+          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil"
+        },
+        {
+          "nome": "Refestança, com Rita Lee & Tutti Frutti",
+          "anos": "1977",
+          "nota": "Turnê e disco ao vivo dos dois.",
+          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil"
+        },
+        {
+          "nome": "Montreux Jazz Festival",
+          "anos": "1978 e 1982",
+          "nota": "O show de 1978 virou o duplo ao vivo e abriu a carreira internacional; em 1982, a noite reggae com Jimmy Cliff.",
+          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil"
+        },
+        {
+          "nome": "Dois Amigos, Um Século de Música",
+          "anos": "2015–2016",
+          "nota": "A turnê com Caetano Veloso, que virou ao vivo.",
+          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil"
+        },
+        {
+          "nome": "Tempo Rei, a última grande turnê",
+          "anos": "15/3/2025–28/3/2026",
+          "nota": "Estádios de Salvador a Porto Alegre, Buenos Aires em 31/10/2025, e o encerramento para cerca de 50 mil pessoas no Allianz Parque. Não foi a aposentadoria dos palcos: vieram Rock in Rio e AFROPUNK em 2026.",
+          "fonte": "https://www.gilbertogil.com.br/"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Gilberto Gil",
+          "instrumento": "violão",
+          "equipamento": "Di Giorgio Autor nº 3, presente da mãe em 1961, a mesma marca do violão de João Gilberto",
+          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil"
+        },
+        {
+          "integrante": "Gilberto Gil",
+          "instrumento": "guitarra",
+          "equipamento": "Gibson ES-330, a primeira elétrica, comprada em Londres durante o exílio",
+          "regulagem": "Uma fonte fala em Gibson 335; o Instituto Gilberto Gil diz ES-330",
+          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil"
+        },
+        {
+          "integrante": "Lanny Gordin",
+          "instrumento": "guitarra",
+          "equipamento": "Giannini Super Sonic, a guitarra do disco de 1969, que voltou nos anos 2000 com Bem Gil",
+          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "Aos 3 anos dizia que ia ser músico ou presidente do Brasil.",
+          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil"
+        },
+        {
+          "fato": "Gravou \"Aquele Abraço\" em 1969, antes de partir para o exílio em Londres.",
+          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil"
+        },
+        {
+          "fato": "Foi vereador de Salvador (1989–1993) e ministro da Cultura (2003–2008), quando criou os Pontos de Cultura.",
+          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil"
+        },
+        {
+          "fato": "Tem dois Grammys de Melhor Álbum de World Music, por Quanta Live e Eletracústico.",
+          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil"
+        },
+        {
+          "fato": "Ocupa a cadeira nº 20 da Academia Brasileira de Letras desde 2021.",
+          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil"
+        },
+        {
+          "fato": "Conheceu Fela Kuti no FESTAC, na Nigéria, em 1977; a viagem deu origem a Refavela.",
+          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil"
+        },
+        {
+          "fato": "\"Não Chore Mais\", a versão de \"No Woman, No Cry\", ajudou a levar o reggae ao grande público brasileiro.",
+          "fonte": "https://pt.wikipedia.org/wiki/Gilberto_Gil"
+        }
+      ],
+      "perfis": [
+        {
+          "rede": "facebook",
+          "arroba": "gilbertogil",
+          "url": "https://www.facebook.com/gilbertogil",
+          "status": "confirmado",
+          "conferido_em": "2026-12-10",
+          "fonte": "Wikipedia PT, ligações externas"
+        }
+      ]
     },
     {
       "nome": "Gojira",
@@ -8696,17 +8977,22 @@
       "tipo": "artista",
       "cena": "clássica",
       "pais": "Brasil",
-      "cidade": "",
+      "cidade": "Salvador",
       "inicio": "1977-10-07",
       "fim": "",
       "estilos": [
-        "rock"
+        "rock alternativo",
+        "hard rock",
+        "metal alternativo",
+        "dance-rock",
+        "hardcore melódico",
+        "folk"
       ],
-      "texto": "",
+      "texto": "Priscilla Novaes Leone (1977), a Pitty, nasceu em Salvador e é a maior voz feminina do rock brasileiro dos anos 2000 — a \"Princesa do Rock Brasileiro\". Antes da fama, foi baterista da banda feminina de punk Shes (1997–1998) e vocalista do Inkoma, do hardcore baiano, com quem gravou o EP Influir (2000). Em 2002, o produtor Rafael Ramos a convidou para gravar uma demo; no ano seguinte, com a banda formada por Peu Sousa, Joe Gomes e Duda Machado, ela estourou com o single \"Máscara\" — lançado contra a vontade da gravadora, que achava a música pouco comercial — e com o disco de estreia Admirável Chip Novo (2003), inspirado em Admirável Mundo Novo, de Aldous Huxley, e o disco de rock mais vendido do Brasil naquele ano. Vieram Anacrônico (2005), com \"Na Sua Estante\" e \"Memórias\", e Chiaroscuro (2009), com \"Me Adora\".\n\nPitty nunca coube num só formato: entre 2011 e 2013 mergulhou no folk do duo Agridoce, ao lado do guitarrista Martin Mendonça — projeto que a levou ao SXSW, em Austin, nos Estados Unidos —, voltou com Setevidas (2014), fez Matriz (2019) friccionando rock com tambor baiano, dividiu o palco com Nando Reis no show híbrido PittyNando (2022–2023) e celebrou os 20 anos da estreia com a turnê ACNXX (2023–2024), tocando Admirável Chip Novo na íntegra pelo Brasil. No caminho, tocou no Rock in Rio Lisboa (2006, sua primeira apresentação internacional), no Rock in Rio (2011), no Lollapalooza Brasil (2015 e 2023) e no The Town (2023 e 2025), e acumulou mais de 80 prêmios e quatro indicações ao Grammy Latino.\n\nDepois de uma pausa anunciada em janeiro de 2025, Pitty voltou em 2026 com o sexto álbum de estúdio, o homônimo Pitty (16/10/2026) — o primeiro disco em que assina letras, melodias, riffs, direção estética e coprodução —, falando de divórcio, maternidade e recomeço depois de 19 anos de casamento. A turnê do disco estreou em 17/10/2026 no Espaço Unimed, em São Paulo, toca o álbum novo na íntegra e segue pelo Brasil até setembro de 2027.",
       "site": "https://www.pitty.com.br/",
       "instagram": "https://www.instagram.com/pitty/",
       "youtube": "https://www.youtube.com/bandapitty",
-      "youtube_canal": "",
+      "youtube_canal": "UCsemfIhN2JJkYrGiva2lPMw",
       "spotify": "https://open.spotify.com/artist/2dmQ0vMD3THLMcz7DsvfaT",
       "bandcamp": "",
       "foto": "",
@@ -8716,7 +9002,62 @@
       "wikidata": "Q462102",
       "ativa": true,
       "foto_url": "",
-      "integrantes": [],
+      "integrantes": [
+        {
+          "nome": "Martin Mendonça",
+          "funcao": "guitarra e backing vocal",
+          "desde": "2004",
+          "ate": ""
+        },
+        {
+          "nome": "Paulo Kishimoto",
+          "funcao": "baixo (desde 2021); backing vocal, lap steel e teclados desde 2014",
+          "desde": "2014",
+          "ate": ""
+        },
+        {
+          "nome": "Nico (Nicolly Demeneghe)",
+          "funcao": "bateria e percussão",
+          "desde": "2024",
+          "ate": ""
+        },
+        {
+          "nome": "Peu Sousa",
+          "funcao": "guitarra",
+          "desde": "2003",
+          "ate": "2004"
+        },
+        {
+          "nome": "Joe Gomes",
+          "funcao": "baixo",
+          "desde": "2003",
+          "ate": "2012"
+        },
+        {
+          "nome": "Duda Machado",
+          "funcao": "bateria",
+          "desde": "2003",
+          "ate": "2018"
+        },
+        {
+          "nome": "Guilherme Almeida",
+          "funcao": "baixo",
+          "desde": "2014",
+          "ate": "2021"
+        },
+        {
+          "nome": "Daniel Weksler",
+          "funcao": "bateria",
+          "desde": "2018",
+          "ate": "2022"
+        },
+        {
+          "nome": "Jean Dolabella",
+          "funcao": "bateria",
+          "desde": "2022",
+          "ate": "2024"
+        }
+      ],
       "discografia": [
         {
           "titulo": "Admirável chip novo",
@@ -8749,7 +9090,137 @@
       "logo_fundo": "",
       "pais_iso": "BR",
       "escala": "nacional",
-      "selo": ""
+      "selo": "carreira internacional",
+      "setlistfm": "https://www.setlist.fm/setlists/pitty-4bdcc3a2.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Primeiro show documentado, SESC Pompéia",
+          "anos": "6/3/2003",
+          "nota": "O começo da carreira solo ao vivo, em São Paulo.",
+          "fonte": "https://www.setlist.fm/setlists/pitty-4bdcc3a2.html"
+        },
+        {
+          "nome": "Rock in Rio Lisboa, a primeira vez fora do Brasil",
+          "anos": "27/5/2006",
+          "nota": "Para 40 mil pessoas, no mesmo dia de Guns N' Roses e The Darkness. No mesmo ano voltou a Portugal para o Algarve Rocks e shows em Lisboa e no Porto. Uma fonte data o show em 28/5.",
+          "fonte": "https://pt.wikipedia.org/wiki/Pitty"
+        },
+        {
+          "nome": "Turnê Chiaroscuro, aberta em Buenos Aires",
+          "anos": "2009–2011",
+          "nota": "Começou no Club Ciudad, em 30/9/2009, e somou 78 apresentações.",
+          "fonte": "https://pt.wikipedia.org/wiki/Turnê_Chiaroscuro"
+        },
+        {
+          "nome": "Rock in Rio IV",
+          "anos": "2/10/2011",
+          "nota": "No Palco Mundo, na noite de Guns N' Roses, System of a Down e Evanescence; fechou com Máscara emendada em Smells Like Teen Spirit.",
+          "fonte": "https://www.setlist.fm/setlists/pitty-4bdcc3a2.html"
+        },
+        {
+          "nome": "Agridoce no SXSW, Austin",
+          "anos": "14/3/2012",
+          "nota": "O duo folk com Martin Mendonça num dos festivais mais importantes dos Estados Unidos.",
+          "fonte": "https://pt.wikipedia.org/wiki/Agridoce"
+        },
+        {
+          "nome": "Lollapalooza Brasil",
+          "anos": "2015 e 2023",
+          "nota": "Em 2015, o maior nome nacional do festival.",
+          "fonte": "https://pt.wikipedia.org/wiki/Pitty"
+        },
+        {
+          "nome": "PittyNando, com Nando Reis",
+          "anos": "2022–2023",
+          "nota": "Show híbrido, as duas bandas e os dois repertórios juntos; o ao vivo foi gravado em 3/12/2022 no Vibra São Paulo.",
+          "fonte": "https://pt.wikipedia.org/wiki/Pitty"
+        },
+        {
+          "nome": "ACNXX, 20 anos de Admirável Chip Novo",
+          "anos": "2023–2024",
+          "nota": "O disco de estreia na íntegra; o show de 17/9/2023 no Largo da Mariquita, em Salvador, virou ao vivo.",
+          "fonte": "https://pt.wikipedia.org/wiki/Pitty"
+        },
+        {
+          "nome": "Turnê PITTY",
+          "anos": "2026–2027",
+          "nota": "Estreou em 17/10/2026 no Espaço Unimed, em São Paulo, tocando o disco novo na íntegra; segue pelo Brasil até setembro de 2027.",
+          "fonte": "https://pt.wikipedia.org/wiki/Pitty"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Pitty",
+          "instrumento": "voz, guitarra e piano",
+          "equipamento": "Toca guitarra no palco (\"Equalize\" e faixas do disco novo) e piano; no disco de 2026, voz, guitarra e piano",
+          "fonte": "https://pt.wikipedia.org/wiki/Pitty_(álbum)"
+        },
+        {
+          "integrante": "Martin Mendonça",
+          "instrumento": "guitarra",
+          "equipamento": "Gibson SG Standard, Les Paul Standard, ES-335 e uma SG customizada",
+          "regulagem": "Fonte única, sem data",
+          "fonte": "https://pt.wikipedia.org/wiki/Martin_Mendonça"
+        },
+        {
+          "integrante": "Martin Mendonça",
+          "instrumento": "amplificação",
+          "equipamento": "Dois Marshall 1959 Super Lead Plexi com caixas 1960, e cabeçotes Viralata e Gamba da brasileira Gato Preto Classics",
+          "regulagem": "Fonte única, sem data",
+          "fonte": "https://pt.wikipedia.org/wiki/Martin_Mendonça"
+        },
+        {
+          "integrante": "Martin Mendonça",
+          "instrumento": "pedais",
+          "equipamento": "Line 6 DL-4, Ibanez TS9, Boss OC-2, Voodoo Lab Sparkle Drive, RAT, T-Rex Tremolo e MXR Phase 90",
+          "regulagem": "Fonte única, sem data",
+          "fonte": "https://pt.wikipedia.org/wiki/Martin_Mendonça"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "Antes de cantar, Pitty era baterista: tocou na banda feminina de punk Shes (1997–1998) e só depois virou vocalista, no Inkoma.",
+          "fonte": "https://pt.wikipedia.org/wiki/Pitty"
+        },
+        {
+          "fato": "\"Máscara\" saiu contra a vontade da gravadora, que achava a música pouco comercial; ela insistiu e a faixa virou o primeiro hit.",
+          "fonte": "https://pt.wikipedia.org/wiki/Pitty"
+        },
+        {
+          "fato": "O título Admirável Chip Novo vem de Admirável Mundo Novo, de Aldous Huxley.",
+          "fonte": "https://pt.wikipedia.org/wiki/Pitty"
+        },
+        {
+          "fato": "O ao vivo {Des}Concerto (2007) foi vendido dentro de um celular: 450 mil aparelhos com o disco renderam o prêmio \"Celular de Platina\".",
+          "fonte": "https://pt.wikipedia.org/wiki/Pitty"
+        },
+        {
+          "fato": "Tem mais de 80 prêmios e quatro indicações ao Grammy Latino.",
+          "fonte": "https://pt.wikipedia.org/wiki/Pitty"
+        },
+        {
+          "fato": "Fez a voz brasileira de Cassie Cage em Mortal Kombat X (2015) e apresentou o Saia Justa, no GNT, de 2017 a 2022.",
+          "fonte": "https://pt.wikipedia.org/wiki/Pitty"
+        }
+      ],
+      "perfis": [
+        {
+          "rede": "facebook",
+          "arroba": "PittyOficial",
+          "url": "https://www.facebook.com/PittyOficial",
+          "status": "confirmado",
+          "conferido_em": "2026-12-10",
+          "fonte": "descrição do canal oficial no YouTube"
+        },
+        {
+          "rede": "x",
+          "arroba": "Pitty",
+          "url": "https://x.com/Pitty",
+          "status": "confirmado",
+          "conferido_em": "2026-12-10",
+          "fonte": "descrição do canal oficial no YouTube"
+        }
+      ]
     },
     {
       "nome": "Pixies",
