@@ -2956,8 +2956,8 @@
       "youtube_canal": "UC8YgWcDKi1rLbQ1OtrOHeDw",
       "spotify": "https://open.spotify.com/artist/0oSGxfWSnnOXhD2fKuz2Gy",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/david-bowie/david-bowie.webp",
+      "foto_credito": "David Bowie ao vivo na era da A Reality Tour (2003). Foto: Roger Woolman, CC BY 3.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "5441c29d-3602-4898-b1a1-b77fa23b8e50",
       "wikidata": "Q5383",
@@ -3135,10 +3135,10 @@
           "ano": "2021"
         }
       ],
-      "logo": "",
-      "logo_fonte": "",
-      "logo_licenca": "",
-      "logo_fundo": "",
+      "logo": "/img/bandas/david-bowie/logo.webp",
+      "logo_fonte": "https://commons.wikimedia.org/wiki/File:David_Bowie_Logo.svg",
+      "logo_licenca": "domínio público (letreiro de 1967)",
+      "logo_fundo": "claro",
       "pais_iso": "GB",
       "escala": "internacional",
       "selo": "",
@@ -3148,7 +3148,11 @@
           "nome": "Ziggy Stardust Tour",
           "anos": "1972–1973",
           "nota": "Com os Spiders from Mars; terminou no Hammersmith Odeon em 3/7/1973 com o anúncio do \"último show\": era o fim de Ziggy, não da carreira.",
-          "fonte": "https://en.wikipedia.org/wiki/David_Bowie"
+          "fonte": "https://en.wikipedia.org/wiki/David_Bowie",
+          "imagem": "/img/bandas/david-bowie/turne-ziggy-hammersmith-odeon.webp",
+          "imagem_alt": "O Hammersmith Apollo, em Londres",
+          "imagem_credito": "O Hammersmith Odeon, hoje Eventim Apollo (2008). Foto: Alex.muller, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Hammersmith_Apollo_2008_06_19.jpg"
         },
         {
           "nome": "Diamond Dogs Tour",
@@ -3166,39 +3170,114 @@
           "nome": "Glass Spider Tour e o Concert for Berlin",
           "anos": "1987",
           "nota": "Cenário de aranha gigante; em 6/6/1987, diante do Reichstag, berlinenses orientais ouviram Heroes do outro lado do Muro.",
-          "fonte": "https://en.wikipedia.org/wiki/David_Bowie"
+          "fonte": "https://en.wikipedia.org/wiki/David_Bowie",
+          "imagem": "/img/bandas/david-bowie/turne-glass-spider-berlim-1987.webp",
+          "imagem_alt": "A Platz der Republik diante do Reichstag",
+          "imagem_credito": "A Platz der Republik, diante do Reichstag, em Berlim. Foto: Mike Peel, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Berlin_Platz_der_Republik_20090402.jpg"
         },
         {
-          "nome": "Sound+Vision no Brasil",
-          "anos": "set/1990",
-          "nota": "Quatro datas: Praça da Apoteose, no Rio (20/9), Palestra Itália, em São Paulo (22 e 23/9), e um show extra no Olympia (25/9).",
-          "fonte": "https://www.setlist.fm/setlists/david-bowie-6bd6ee66.html"
+          "nome": "Sound+Vision — Praça da Apoteose, Rio",
+          "anos": "20/9/1990",
+          "nota": "A abertura da passagem brasileira da turnê em que ele prometia tocar os sucessos pela última vez.",
+          "fonte": "https://www.setlist.fm/setlists/david-bowie-6bd6ee66.html",
+          "imagem": "/img/bandas/david-bowie/turne-soundvision-apoteose-1990.webp",
+          "imagem_alt": "O arco da Praça da Apoteose",
+          "imagem_credito": "O arco da Praça da Apoteose, no Sambódromo do Rio. Foto: Jarod Burns, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:19-02-12_Rio_de_Janeiro_-_Sambadrome_Marqu%C3%AAs_de_Sapuca%C3%AD_01.jpg"
         },
         {
-          "nome": "Earthling no Brasil",
-          "anos": "out–nov/1997",
-          "nota": "Pedreira Paulo Leminski, em Curitiba (31/10), Close Up Planet no Ibirapuera (1/11) e Metropolitan, no Rio (2/11); duas faixas do Rio entraram no ao vivo liveandwell.com.",
-          "fonte": "https://www.setlist.fm/setlists/david-bowie-6bd6ee66.html"
+          "nome": "Sound+Vision — Palestra Itália e Olympia, São Paulo",
+          "anos": "22–25/9/1990",
+          "nota": "Duas noites no estádio do Palmeiras e um show extra no Olympia, em 25/9.",
+          "fonte": "https://www.setlist.fm/setlists/david-bowie-6bd6ee66.html",
+          "imagem": "/img/bandas/david-bowie/turne-soundvision-palestra-italia-1990.webp",
+          "imagem_alt": "O estádio Palestra Itália em 2010",
+          "imagem_credito": "O Palestra Itália em 2010, antes da demolição; no lugar está o Allianz Parque. Foto: Roberto Sabino, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Palestra_It%C3%A1lia_29-04-2010_(5186877935).jpg"
+        },
+        {
+          "nome": "Os 50 anos no Madison Square Garden",
+          "anos": "9/1/1997",
+          "nota": "Convidados a noite toda: Frank Black, Foo Fighters, Robert Smith, Sonic Youth, Lou Reed e Billy Corgan; fechou com Space Oddity.",
+          "fonte": "https://www.setlist.fm/setlists/david-bowie-6bd6ee66.html",
+          "imagem": "/img/bandas/david-bowie/turne-msg-50-anos-1997.webp",
+          "imagem_alt": "O Madison Square Garden",
+          "imagem_credito": "O Madison Square Garden (2013). Foto: Rich Mitchell, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Madison_Square_Garden,_February_2013.jpg"
+        },
+        {
+          "nome": "Earthling — Pedreira Paulo Leminski, Curitiba",
+          "anos": "31/10/1997",
+          "nota": "A abertura da perna brasileira da turnê de Earthling.",
+          "fonte": "https://www.setlist.fm/setlists/david-bowie-6bd6ee66.html",
+          "imagem": "/img/bandas/david-bowie/turne-earthling-pedreira-1997.webp",
+          "imagem_alt": "A Pedreira Paulo Leminski, em Curitiba",
+          "imagem_credito": "A Pedreira Paulo Leminski, em Curitiba. Foto: Gustavo L. Simianer Procat, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Pedreira_Paulo_Leminski_-_Curitiba_PR_(5517408663).jpg"
+        },
+        {
+          "nome": "Earthling — Close Up Planet, Ibirapuera",
+          "anos": "1/11/1997",
+          "nota": "O festival no estádio de atletismo do Ibirapuera, em São Paulo.",
+          "fonte": "https://www.setlist.fm/setlists/david-bowie-6bd6ee66.html",
+          "imagem": "/img/bandas/david-bowie/turne-earthling-ibirapuera-1997.webp",
+          "imagem_alt": "O estádio de atletismo do Ibirapuera",
+          "imagem_credito": "O Estádio Ícaro de Castro Melo, no Ibirapuera. Foto: paulisson miura, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_%C3%8Dcaro_de_Castro_Melo_(Est%C3%A1dio_do_Ibirapuera),_S%C3%A3o_Paulo,_SP,_Brasil._(19779377202).jpg"
+        },
+        {
+          "nome": "Earthling — Metropolitan, Rio",
+          "anos": "2/11/1997",
+          "nota": "Duas faixas desta noite entraram no ao vivo liveandwell.com.",
+          "fonte": "https://www.setlist.fm/setlists/david-bowie-6bd6ee66.html",
+          "imagem": "/img/bandas/david-bowie/turne-earthling-metropolitan-rj-1997.webp",
+          "imagem_alt": "A casa de shows da Barra da Tijuca em noite de show",
+          "imagem_credito": "O antigo Metropolitan, já como Citibank Hall, em show do Oasis. Foto: Mariana Moreira, CC BY-SA 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Oasis_@_Citibank_Hall,_RJ_(3519954706).jpg"
         },
         {
           "nome": "A Reality Tour",
           "anos": "2003–2004",
-          "nota": "A última turnê: o problema cardíaco começou no palco em Praga (23/6/2004) e a turnê foi cancelada uma semana depois. A última apresentação foi em 2006, três músicas num evento beneficente em Nova York.",
-          "fonte": "https://en.wikipedia.org/wiki/A_Reality_Tour"
+          "nota": "A última turnê: o problema cardíaco começou no palco em Praga (23/6/2004); dois dias depois ele ainda fez o Hurricane Festival, em Scheeßel, o último show da turnê, cancelada em 30/6. A última apresentação foi em 2006, três músicas num evento beneficente em Nova York.",
+          "fonte": "https://en.wikipedia.org/wiki/A_Reality_Tour",
+          "imagem": "/img/bandas/david-bowie/turne-reality-hurricane-2004.webp",
+          "imagem_alt": "O Eichenring, em Scheeßel",
+          "imagem_credito": "O Eichenring, em Scheeßel, sede do Hurricane Festival. Foto: Oxfordian Kissuth, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Schee%C3%9Fel_-_Eichenring.jpg"
         }
       ],
       "setups": [
         {
           "integrante": "David Bowie",
           "instrumento": "saxofone",
-          "equipamento": "Grafton alto de acrílico, presente do pai em 1961; Conn tenor de 1962, o da contracapa de Pin Ups",
-          "fonte": "https://collections.vam.ac.uk"
+          "equipamento": "Grafton alto de acrílico, presente do pai em 1961; depois um Conn tenor de 1962, o da contracapa de Pin Ups, e um Conn alto de 1969",
+          "regulagem": "Os três estão no acervo do V&A",
+          "fonte": "https://collections.vam.ac.uk",
+          "imagem": "/img/bandas/david-bowie/setup-sax-grafton.webp",
+          "imagem_alt": "Saxofone alto Grafton de acrílico",
+          "imagem_credito": "Grafton alto de acrílico, o modelo do primeiro sax dele (ilustrativa). Foto: Museum of Making Music, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Grafton_Plastic_Alto_Saxophone_(c._1950s).jpg"
         },
         {
           "integrante": "David Bowie",
-          "instrumento": "stylophone e 12 cordas",
-          "equipamento": "Stylophone Dubreq em Space Oddity, a primeira canção pop com o instrumento; Harptone de 12 cordas, na qual mostrou a demo de Let's Dance a Nile Rodgers",
-          "fonte": "https://stylophone.com/history"
+          "instrumento": "stylophone",
+          "equipamento": "Stylophone Dubreq em Space Oddity (1969), a primeira canção pop com o instrumento",
+          "fonte": "https://stylophone.com/history",
+          "imagem": "/img/bandas/david-bowie/setup-stylophone.webp",
+          "imagem_alt": "Stylophone da Dubreq",
+          "imagem_credito": "Stylophone Standard da Dubreq. Foto: Fisle Nor, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Stylophone_Standard.jpg"
+        },
+        {
+          "integrante": "David Bowie",
+          "instrumento": "violão de 12 cordas",
+          "equipamento": "Harptone de 12 cordas de c. 1970, no qual mostrou a demo de Let's Dance a Nile Rodgers",
+          "fonte": "https://collections.vam.ac.uk",
+          "imagem": "/img/bandas/david-bowie/setup-violao-12-cordas.webp",
+          "imagem_alt": "Violão de 12 cordas Guild dos anos 1970",
+          "imagem_credito": "Um 12 cordas dos anos 1970, o tipo do dele (ilustrativa, não é um Harptone). Foto: PhotoAtelier, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Guild_F212XL_(c.1976)_12_string_guitar_in_case.jpg"
         },
         {
           "integrante": "David Bowie",
@@ -3211,25 +3290,61 @@
           "instrumento": "guitarra",
           "equipamento": "Gibson Les Paul Custom 1968 sem o acabamento preto, num Marshall Major de 200 W",
           "regulagem": "Tone Bender e um Cry Baby travado como EQ de médios; os botões do Marshall no 10, segundo Visconti",
-          "fonte": "https://equipboard.com"
+          "fonte": "https://equipboard.com",
+          "imagem": "/img/bandas/david-bowie/setup-les-paul-custom.webp",
+          "imagem_alt": "Gibson Les Paul Custom preta",
+          "imagem_credito": "Les Paul Custom preta, o modelo (ilustrativa; a de Ronson tinha o acabamento removido). Foto: YuWan Ker, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:1992_Gibson_Les_Paul_Custom_%2757_Black_Beauty_(42614033330).jpg"
         },
         {
           "integrante": "Carlos Alomar",
           "instrumento": "guitarra",
-          "equipamento": "Gibson ES-355 ligada em estéreo, um captador em cada amplificador; depois uma Alembic custom de 1975",
-          "fonte": "https://www.guitarplayer.com/players/the-guitarists-of-david-bowie-carlos-alamar-adrian-belew-reeves-gabrels-nile-rodgers-and-more-share-their-memories"
+          "equipamento": "Gibson ES-355 ligada em estéreo, um captador em cada amplificador, a guitarra da audição de Young Americans",
+          "fonte": "https://www.guitarplayer.com/players/the-guitarists-of-david-bowie-carlos-alamar-adrian-belew-reeves-gabrels-nile-rodgers-and-more-share-their-memories",
+          "imagem": "/img/bandas/david-bowie/setup-gibson-es-355.webp",
+          "imagem_alt": "Gibson ES-355 de 1959",
+          "imagem_credito": "Gibson ES-355, o modelo (ilustrativa). Foto: Auge=mit, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Gibson_ES_355_59_GCS_AvR.png"
+        },
+        {
+          "integrante": "Carlos Alomar",
+          "instrumento": "guitarra",
+          "equipamento": "Alembic custom de 1975, a \"Maverick\", tocada nas turnês e gravações de 1976 a 2000",
+          "fonte": "https://entertainment.ha.com",
+          "imagem": "/img/bandas/david-bowie/setup-alembic.webp",
+          "imagem_alt": "Guitarra Alembic Series I",
+          "imagem_credito": "Uma Alembic Series I (ilustrativa). Foto: Duncan Muller, CC BY-SA 2.5, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Alembic_Series_I,_Standard-Omega.jpg"
         },
         {
           "integrante": "Nile Rodgers",
           "instrumento": "guitarra",
           "equipamento": "Fender Stratocaster \"The Hitmaker\", corpo de 1960 e braço de 1959, a guitarra de Let's Dance",
-          "fonte": "https://en.wikipedia.org/wiki/The_Hitmaker"
+          "fonte": "https://en.wikipedia.org/wiki/The_Hitmaker",
+          "imagem": "/img/bandas/david-bowie/setup-strat-hitmaker.webp",
+          "imagem_alt": "Fender Stratocaster branca",
+          "imagem_credito": "Stratocaster Olympic White, a cor da Hitmaker (ilustrativa). Foto: Freebird, CC BY-SA 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Fender_Stratocaster_Classic_70s_OW_(4713897253).jpg"
         },
         {
           "integrante": "Robert Fripp",
           "instrumento": "guitarra",
           "equipamento": "Gibson Les Paul Custom 1959, a das partes sustentadas de Heroes",
-          "fonte": "https://www.guitarplayer.com/players/the-guitarists-of-david-bowie-carlos-alamar-adrian-belew-reeves-gabrels-nile-rodgers-and-more-share-their-memories"
+          "fonte": "https://www.guitarplayer.com/players/the-guitarists-of-david-bowie-carlos-alamar-adrian-belew-reeves-gabrels-nile-rodgers-and-more-share-their-memories",
+          "imagem": "/img/bandas/david-bowie/setup-les-paul-custom.webp",
+          "imagem_alt": "Gibson Les Paul Custom preta",
+          "imagem_credito": "Les Paul Custom preta, o modelo (ilustrativa). Foto: YuWan Ker, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:1992_Gibson_Les_Paul_Custom_%2757_Black_Beauty_(42614033330).jpg"
+        },
+        {
+          "integrante": "Reeves Gabrels",
+          "instrumento": "guitarra",
+          "equipamento": "Steinberger e Parker Fly; uma Parker Fly assinada por ele e Bowie, tocada nas turnês Outside e Earthling e nos 50 anos no Madison Square Garden, foi a leilão na Sotheby's",
+          "fonte": "https://en.wikipedia.org/wiki/Reeves_Gabrels",
+          "imagem": "/img/bandas/david-bowie/setup-steinberger.webp",
+          "imagem_alt": "Guitarra Steinberger sem cabeça",
+          "imagem_credito": "Steinberger Sceptre de 1991 (ilustrativa). Foto: Tim Walker, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:1991_Steinberger_Sceptre_electric_guitar_(532155971).jpg"
         }
       ],
       "curiosidades": [
@@ -3279,7 +3394,8 @@
           "conferido_em": "2026-12-09",
           "fonte": "só agregadores"
         }
-      ]
+      ],
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:David_Bowie_(135687113).jpeg"
     },
     {
       "nome": "Deep Purple",
@@ -6102,8 +6218,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/6tw6EpC9RgmSRZiZg0n22t",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/legiao-urbana/legiao-urbana.webp",
+      "foto_credito": "Renato Russo em 1987. Foto: Arquivo Nacional, domínio público, via Wikimedia Commons. Não há foto livre da formação clássica.",
       "nomes_na_agenda": [],
       "musicbrainz": "47685be0-926f-4be9-b1ae-e32da47a3b99",
       "wikidata": "Q738110",
@@ -6187,7 +6303,7 @@
           "ano": "1997"
         }
       ],
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Legi%C3%A3o_Urbana_logo.png",
+      "logo": "/img/bandas/legiao-urbana/logo.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Legi%C3%A3o_Urbana_logo.png",
       "logo_licenca": "domínio público",
       "logo_fundo": "claro",
@@ -6200,13 +6316,21 @@
           "nome": "O primeiro show, Patos de Minas",
           "anos": "5/9/1982",
           "nota": "No festival Rock no Parque, no lugar do Aborto Elétrico, que estava no cartaz; as bandas foram presas por causa das letras e soltas no mesmo dia.",
-          "fonte": "https://pt.wikipedia.org/wiki/Legi%C3%A3o_Urbana"
+          "fonte": "https://pt.wikipedia.org/wiki/Legi%C3%A3o_Urbana",
+          "imagem": "/img/bandas/legiao-urbana/turne-patos-de-minas-1982.webp",
+          "imagem_alt": "Vista de Patos de Minas",
+          "imagem_credito": "Patos de Minas hoje. Foto: CivArmy, CC BY 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Patos_de_Minas,_Minas_Gerais,_Brazil.jpg"
         },
         {
           "nome": "Circo Voador, Rio de Janeiro",
           "anos": "23/7/1983",
           "nota": "O show apontado pelas biografias como o que chamou a atenção da EMI; a lona virou palco recorrente até 1986. Parte das fontes data o show em 1985.",
-          "fonte": "https://www.concertarchives.org/bands/legiao-urbana"
+          "fonte": "https://www.concertarchives.org/bands/legiao-urbana",
+          "imagem": "/img/bandas/legiao-urbana/turne-circo-voador-1983.webp",
+          "imagem_alt": "Entrada do Circo Voador, na Lapa",
+          "imagem_credito": "A entrada do Circo Voador, na Lapa (2019). Foto: Mike Peel, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:At_Rio_de_Janeiro_2019_140.jpg"
         },
         {
           "nome": "Mané Garrincha, Brasília",
@@ -6231,6 +6355,16 @@
           "fonte": "https://pt.wikipedia.org/wiki/Legi%C3%A3o_Urbana"
         },
         {
+          "nome": "O Descobrimento do Brasil — Metropolitan, Rio",
+          "anos": "8/10/1994",
+          "nota": "A última turnê; o setlist de referência vai de Será a Faroeste Caboclo, Tempo Perdido e Há Tempos.",
+          "fonte": "https://www.setlist.fm/setlist/legiao-urbana/1994/metropolitan-rio-de-janeiro-brazil-5b87abf4.html",
+          "imagem": "/img/bandas/legiao-urbana/turne-metropolitan-1994.webp",
+          "imagem_alt": "A casa de shows da Barra da Tijuca em noite de show",
+          "imagem_credito": "O antigo Metropolitan, já como Citibank Hall, em show do Oasis. Foto: Mariana Moreira, CC BY-SA 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Oasis_@_Citibank_Hall,_RJ_(3519954706).jpg"
+        },
+        {
           "nome": "Último show, Reggae Night, Santos",
           "anos": "14/1/1995",
           "nota": "Fim da turnê de O Descobrimento do Brasil; os dois anos seguintes foram de estúdio.",
@@ -6241,9 +6375,54 @@
         {
           "integrante": "Dado Villa-Lobos",
           "instrumento": "guitarra",
-          "equipamento": "Fender Vintage Series '57 Stratocaster, a guitarra associada ao timbre limpo dele; também Telecasters e uma Ibanez Roadstar II em vídeo antigo",
+          "equipamento": "Fender Vintage Series '57 Stratocaster, a guitarra associada ao timbre limpo dele",
           "regulagem": "Equipamento documentado sobretudo na carreira solo; o da época da Legião é raro em fonte",
-          "fonte": "https://equipboard.com/pros/dado-villa-lobos"
+          "fonte": "https://equipboard.com/pros/dado-villa-lobos",
+          "imagem": "/img/bandas/legiao-urbana/setup-dado-stratocaster.webp",
+          "imagem_alt": "Fender Stratocaster de 1958",
+          "imagem_credito": "Stratocaster sunburst do fim dos anos 1950 (ilustrativa, não é a dele). Foto: Lightburst, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:1958_Fender_Stratocaster.jpg"
+        },
+        {
+          "integrante": "Dado Villa-Lobos",
+          "instrumento": "guitarra",
+          "equipamento": "Fender Telecaster American Vintage '52 Reissue modificada",
+          "fonte": "https://equipboard.com/pros/dado-villa-lobos",
+          "imagem": "/img/bandas/legiao-urbana/setup-dado-telecaster.webp",
+          "imagem_alt": "Fender Telecaster American Vintage 52",
+          "imagem_credito": "Telecaster American Vintage '52, o modelo (ilustrativa). Foto: Massimo Barbieri, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Fender_Telecaster_American_Vintage_52.JPG"
+        },
+        {
+          "integrante": "Dado Villa-Lobos",
+          "instrumento": "guitarra",
+          "equipamento": "Gibson ES-335, vista em vídeos",
+          "fonte": "https://equipboard.com/pros/dado-villa-lobos",
+          "imagem": "/img/bandas/legiao-urbana/setup-dado-es-335.webp",
+          "imagem_alt": "Gibson ES-335 sunburst",
+          "imagem_credito": "Gibson ES-335 sunburst (ilustrativa). Foto: Federico.Gallerani, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Gibson_ES-335_sunburst.jpg"
+        },
+        {
+          "integrante": "Dado Villa-Lobos",
+          "instrumento": "guitarra",
+          "equipamento": "Ibanez Roadstar II, em vídeo antigo",
+          "fonte": "https://equipboard.com/pros/dado-villa-lobos",
+          "imagem": "/img/bandas/legiao-urbana/setup-dado-ibanez-roadstar.webp",
+          "imagem_alt": "Ibanez Roadstar II",
+          "imagem_credito": "Ibanez Roadstar II (ilustrativa). Foto: waterborough, domínio público, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Ibanez440rs2.jpg"
+        },
+        {
+          "integrante": "Dado Villa-Lobos",
+          "instrumento": "pedais",
+          "equipamento": "Boss DD-3, Marshall ShredMaster, Boss TU-3, Strymon Flint e Brigadier, Fulltone Full-Drive 2 Mosfet e Xotic RC Booster",
+          "regulagem": "Pedalboard da carreira solo, em fotos dele",
+          "fonte": "https://equipboard.com/pros/dado-villa-lobos",
+          "imagem": "/img/bandas/legiao-urbana/setup-dado-boss-dd-3.webp",
+          "imagem_alt": "Pedal Boss DD-3",
+          "imagem_credito": "Boss DD-3, um dos pedais da lista (ilustrativa). Foto: Kuriosatempel, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Boss_DD-3_Digital_Delay.jpg"
         }
       ],
       "curiosidades": [
@@ -6267,7 +6446,8 @@
           "fato": "Um oportunista registrou a marca em 1985; Dado e Bonfá só recuperaram em definitivo o direito ao nome em 2015.",
           "fonte": "https://pt.wikipedia.org/wiki/Legi%C3%A3o_Urbana"
         }
-      ]
+      ],
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Renato_Russo,_1987_(cropped).jpg"
     },
     {
       "nome": "Little Richard",
