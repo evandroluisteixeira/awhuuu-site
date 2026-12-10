@@ -808,3 +808,20 @@ a.patch:focus-visible{outline-color:var(--sangue)}
 .cartoes-cena .credito-foto{font-size:10px;opacity:.7}
 .cartao-cena .capa-cena{position:relative;margin:-18px -18px 6px}
 .cartao-cena .capa-cena img{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+
+/* loja: portas por categoria e lojas parceiras */
+.portas-loja{list-style:none;padding:0;margin:14px 0 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.porta-loja{position:relative;display:flex;flex-direction:column;justify-content:flex-end;aspect-ratio:4/5;overflow:hidden;border:1px solid var(--linha);text-decoration:none;color:var(--osso);background:var(--noite)}
+.porta-loja img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.porta-loja::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(8,8,8,.92))}
+.porta-loja:hover img,.porta-loja:focus-visible img{transform:scale(1.04)}
+.porta-nome,.porta-texto{position:relative;z-index:1;padding:0 14px}
+.porta-nome{font:400 clamp(22px,2.4vw,30px)/1 var(--titulo);text-transform:uppercase}
+.porta-texto{font-size:12px;opacity:.85;padding-bottom:14px;padding-top:6px}
+.parceiras{margin:0 0 30px}
+.lista-parceiras{list-style:none;padding:0;margin:14px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.lista-parceiras li{display:flex;flex-direction:column;gap:8px;border:1px solid var(--linha);padding:18px;background:var(--noite)}
+.lista-parceiras strong{font:400 28px/1 var(--titulo);text-transform:uppercase;color:var(--osso)}
+.lista-parceiras span{font-size:13px;opacity:.85;flex:1}
+.loja-item[hidden]{display:none}
+@media (max-width:600px){.loja-grade{grid-template-columns:repeat(2,1fr)}.loja-item{padding:12px}.portas-loja{grid-template-columns:repeat(2,1fr);gap:10px}.porta-nome{font-size:20px}}

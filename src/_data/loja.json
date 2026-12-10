@@ -1,135 +1,213 @@
 {
-  "titulo": "Loja do lobo",
-  "chamada": "Os discos, livros, instrumentos e roupas que aparecem nos textos do Awhuuu!, num lugar só. Cada item leva para a página do produto, com as lojas lado a lado, e o texto de onde ele saiu explica por que vale a pena.",
-  "aviso": "Os links são de afiliado: se você comprar por eles, o Awhuuu! ganha uma pequena comissão, sem custo extra para você. O preço e a entrega são os da loja. Como Associado Amazon, o Awhuuu! ganha com compras qualificadas.",
-  "categorias": [
-    "Vinil",
-    "CD",
-    "Livro",
-    "Instrumento e equipamento",
-    "Roupa e acessório",
-    "Vídeo",
-    "Outros"
-  ],
-  "destaques": [
+ "titulo": "Loja do lobo",
+ "chamada": "Os discos, livros, instrumentos e roupas que aparecem nos textos do Awhuuu!, num lugar só. Cada item leva para a página do produto, com as lojas lado a lado, e o texto de onde ele saiu explica por que vale a pena.",
+ "aviso": "Os links são de afiliado: se você comprar por eles, o Awhuuu! ganha uma pequena comissão, sem custo extra para você. O preço e a entrega são os da loja. Como Associado Amazon, o Awhuuu! ganha com compras qualificadas.",
+ "categorias": [
+  "Vinil",
+  "CD",
+  "Livro",
+  "Instrumento e equipamento",
+  "Roupa e acessório",
+  "Vídeo",
+  "Outros"
+ ],
+ "destaques": [
+  {
+   "nome": "Krig-ha, Bandolo!, de Raul Seixas, em vinil",
+   "categoria": "Vinil",
+   "texto": "O disco de \"Mosca na Sopa\", o primeiro solo do Raul.",
+   "lojas": [
     {
-      "nome": "Krig-ha, Bandolo!, de Raul Seixas, em vinil",
-      "categoria": "Vinil",
-      "texto": "O disco de \"Mosca na Sopa\", o primeiro solo do Raul.",
-      "lojas": [
-        {
-          "loja": "Amazon",
-          "url": "p:raul-seixas-krig-ha-bandolo"
-        }
-      ],
-      "imagem": "https://m.media-amazon.com/images/I/71Y6wpGYUHL._SL500_.jpg",
-      "de_onde": "Raul, Exu e o rock de encruzilhada (Substack)",
-      "de_onde_link": "https://awhuuu.substack.com/p/raul-exu-e-o-rock-de-encruzilhada",
-      "ativo": true
-    },
-    {
-      "nome": "Pedagogia das Encruzilhadas, de Luiz Rufino",
-      "categoria": "Livro",
-      "texto": "Para entender Exu sem a tradução do diabo.",
-      "lojas": [
-        {
-          "loja": "Amazon",
-          "url": "p:livro-pedagogia-das-encruzilhadas"
-        }
-      ],
-      "imagem": "https://m.media-amazon.com/images/I/A1PBeWWnGrL._SL500_.jpg",
-      "de_onde": "Raul, Exu e o rock de encruzilhada (Substack)",
-      "de_onde_link": "https://awhuuu.substack.com/p/raul-exu-e-o-rock-de-encruzilhada",
-      "ativo": true
-    },
-    {
-      "nome": "Beyond the Crossroads, de Adam Gussow (em inglês)",
-      "categoria": "Livro",
-      "texto": "O outro lado da lenda do bluesman na encruzilhada.",
-      "lojas": [
-        {
-          "loja": "Amazon",
-          "url": "p:livro-beyond-the-crossroads"
-        }
-      ],
-      "imagem": "https://m.media-amazon.com/images/I/91RX9uM732L._SL500_.jpg",
-      "de_onde": "Raul, Exu e o rock de encruzilhada (Substack)",
-      "de_onde_link": "https://awhuuu.substack.com/p/raul-exu-e-o-rock-de-encruzilhada",
-      "ativo": true
-    },
-    {
-      "nome": "Vitrola Raveo Spazio",
-      "categoria": "Instrumento e equipamento",
-      "texto": "Toca disco, CD, fita K7 e rádio num móvel só. Duas lojas lado a lado: você escolhe.",
-      "lojas": [
-        {
-          "url": "p:vitrola-raveo-spazio"
-        }
-      ],
-      "imagem": "https://a-static.mlcdn.com.br/500x500/vitrola-hi-fi-raveo-spazio-bluetooth-gravador-toca-discos-25w-marrom-26409/kabum/358098/9df29564de1c4743d3a8ef041d497c34.jpg",
-      "ativo": true
+     "loja": "Amazon",
+     "url": "p:raul-seixas-krig-ha-bandolo"
     }
-  ],
-  "proprios": {
-    "ativo": true,
-    "titulo": "Coisas do Awhuuu!",
-    "texto": "Camisetas (modelo regular e babylook), canecas e ecobag com a marca do lobo, feitas sob demanda pela Uma Penca e enviadas para todo o Brasil. Cada compra ajuda a manter o site no ar.",
-    "itens": [
-      {
-        "nome": "Camiseta Lobo da Lua Cheia",
-        "preco": "R$ 79,90",
-        "texto": "Camiseta preta com o lobisomem tocando guitarra diante da lua cheia.",
-        "imagem": "/img/loja-lobo-da-lua-cheia.webp",
-        "imagem_alt": "Estampa do lobisomem com guitarra diante da lua cheia e o letreiro Awhuuu! em creme e vermelho, sobre fundo preto",
-        "link": "https://umapenca.com/awhuuu/camiseta/lobo-da-lua-cheia-479410.html",
-        "ativo": true
-      },
-      {
-        "nome": "Camiseta Sexta de Lua Cheia",
-        "preco": "R$ 79,90",
-        "texto": "Camiseta preta com o lobo uivando para a lua cheia no alto da cidade em chamas.",
-        "imagem": "/img/loja-sexta-de-lua-cheia.webp",
-        "imagem_alt": "Ilustração do lobisomem uivando para a lua cheia no telhado de um prédio, com a cidade em vermelho ao fundo e o letreiro Awhuuu! embaixo, sobre fundo preto",
-        "link": "https://umapenca.com/awhuuu/camiseta/sexta-de-lua-cheia-480064.html",
-        "ativo": true
-      },
-      {
-        "nome": "Camiseta Madrugada Elétrica",
-        "preco": "R$ 79,90",
-        "texto": "Camiseta preta com o lobo uivando no meio do show, sob as luzes vermelhas.",
-        "imagem": "/img/loja-madrugada-eletrica.webp",
-        "imagem_alt": "Ilustração do lobisomem fazendo chifrinho no meio do público de um show, com luzes vermelhas, a banda no palco e a lua cheia na janela, e o letreiro Awhuuu! embaixo, sobre fundo preto",
-        "link": "https://umapenca.com/awhuuu/camiseta/madrugada-eletrica-480066.html",
-        "ativo": true
-      },
-      {
-        "nome": "Caneca Awhuuu!",
-        "preco": "R$ 59,90",
-        "texto": "Caneca branca com o letreiro do lobo dos dois lados.",
-        "imagem": "/img/loja-caneca-awhuuu.webp",
-        "imagem_alt": "Letreiro Awhuuu! em creme com contorno vermelho e preto, sobre fundo branco",
-        "link": "https://umapenca.com/awhuuu/caneca/awhuuu-480206.html",
-        "ativo": true
-      },
-      {
-        "nome": "Caneca Awhuuu! Preta",
-        "preco": "R$ 59,90",
-        "texto": "Caneca toda preta com o letreiro do lobo dos dois lados.",
-        "imagem": "/img/loja-caneca-preta.webp",
-        "imagem_alt": "Dois letreiros Awhuuu! em creme e vermelho sobre fundo preto",
-        "link": "https://umapenca.com/awhuuu/caneca/awhuuu-preta-480040.html",
-        "ativo": true
-      },
-      {
-        "nome": "Ecobag Lobo da Lua Cheia",
-        "preco": "R$ 49,90",
-        "texto": "Ecobag de algodão cru com o lobisomem da guitarra diante da lua cheia.",
-        "imagem": "/img/loja-ecobag-lobo.webp",
-        "imagem_alt": "Estampa do lobisomem com guitarra recortado numa lua cheia escura e o letreiro Awhuuu! em preto e vermelho, sobre fundo cru",
-        "link": "https://umapenca.com/awhuuu/ecobag/lobo-da-lua-cheia-480046.html",
-        "ativo": true
-      }
-    ],
-    "na_home": true
+   ],
+   "imagem": "https://m.media-amazon.com/images/I/71Y6wpGYUHL._SL500_.jpg",
+   "de_onde": "Raul, Exu e o rock de encruzilhada (Substack)",
+   "de_onde_link": "https://awhuuu.substack.com/p/raul-exu-e-o-rock-de-encruzilhada",
+   "ativo": true
+  },
+  {
+   "nome": "Pedagogia das Encruzilhadas, de Luiz Rufino",
+   "categoria": "Livro",
+   "texto": "Para entender Exu sem a tradução do diabo.",
+   "lojas": [
+    {
+     "loja": "Amazon",
+     "url": "p:livro-pedagogia-das-encruzilhadas"
+    }
+   ],
+   "imagem": "https://m.media-amazon.com/images/I/A1PBeWWnGrL._SL500_.jpg",
+   "de_onde": "Raul, Exu e o rock de encruzilhada (Substack)",
+   "de_onde_link": "https://awhuuu.substack.com/p/raul-exu-e-o-rock-de-encruzilhada",
+   "ativo": true
+  },
+  {
+   "nome": "Beyond the Crossroads, de Adam Gussow (em inglês)",
+   "categoria": "Livro",
+   "texto": "O outro lado da lenda do bluesman na encruzilhada.",
+   "lojas": [
+    {
+     "loja": "Amazon",
+     "url": "p:livro-beyond-the-crossroads"
+    }
+   ],
+   "imagem": "https://m.media-amazon.com/images/I/91RX9uM732L._SL500_.jpg",
+   "de_onde": "Raul, Exu e o rock de encruzilhada (Substack)",
+   "de_onde_link": "https://awhuuu.substack.com/p/raul-exu-e-o-rock-de-encruzilhada",
+   "ativo": true
+  },
+  {
+   "nome": "Vitrola Raveo Spazio",
+   "categoria": "Instrumento e equipamento",
+   "texto": "Toca disco, CD, fita K7 e rádio num móvel só. Duas lojas lado a lado: você escolhe.",
+   "lojas": [
+    {
+     "url": "p:vitrola-raveo-spazio"
+    }
+   ],
+   "imagem": "https://a-static.mlcdn.com.br/500x500/vitrola-hi-fi-raveo-spazio-bluetooth-gravador-toca-discos-25w-marrom-26409/kabum/358098/9df29564de1c4743d3a8ef041d497c34.jpg",
+   "ativo": true
   }
+ ],
+ "proprios": {
+  "ativo": true,
+  "titulo": "Coisas do Awhuuu!",
+  "texto": "Camisetas (modelo regular e babylook), canecas e ecobag com a marca do lobo, feitas sob demanda pela Uma Penca e enviadas para todo o Brasil. Cada compra ajuda a manter o site no ar.",
+  "itens": [
+   {
+    "nome": "Camiseta Lobo da Lua Cheia",
+    "preco": "R$ 79,90",
+    "texto": "Camiseta preta com o lobisomem tocando guitarra diante da lua cheia.",
+    "imagem": "/img/loja-lobo-da-lua-cheia.webp",
+    "imagem_alt": "Estampa do lobisomem com guitarra diante da lua cheia e o letreiro Awhuuu! em creme e vermelho, sobre fundo preto",
+    "link": "https://umapenca.com/awhuuu/camiseta/lobo-da-lua-cheia-479410.html",
+    "ativo": true
+   },
+   {
+    "nome": "Camiseta Sexta de Lua Cheia",
+    "preco": "R$ 79,90",
+    "texto": "Camiseta preta com o lobo uivando para a lua cheia no alto da cidade em chamas.",
+    "imagem": "/img/loja-sexta-de-lua-cheia.webp",
+    "imagem_alt": "Ilustração do lobisomem uivando para a lua cheia no telhado de um prédio, com a cidade em vermelho ao fundo e o letreiro Awhuuu! embaixo, sobre fundo preto",
+    "link": "https://umapenca.com/awhuuu/camiseta/sexta-de-lua-cheia-480064.html",
+    "ativo": true
+   },
+   {
+    "nome": "Camiseta Madrugada Elétrica",
+    "preco": "R$ 79,90",
+    "texto": "Camiseta preta com o lobo uivando no meio do show, sob as luzes vermelhas.",
+    "imagem": "/img/loja-madrugada-eletrica.webp",
+    "imagem_alt": "Ilustração do lobisomem fazendo chifrinho no meio do público de um show, com luzes vermelhas, a banda no palco e a lua cheia na janela, e o letreiro Awhuuu! embaixo, sobre fundo preto",
+    "link": "https://umapenca.com/awhuuu/camiseta/madrugada-eletrica-480066.html",
+    "ativo": true
+   },
+   {
+    "nome": "Caneca Awhuuu!",
+    "preco": "R$ 59,90",
+    "texto": "Caneca branca com o letreiro do lobo dos dois lados.",
+    "imagem": "/img/loja-caneca-awhuuu.webp",
+    "imagem_alt": "Letreiro Awhuuu! em creme com contorno vermelho e preto, sobre fundo branco",
+    "link": "https://umapenca.com/awhuuu/caneca/awhuuu-480206.html",
+    "ativo": true
+   },
+   {
+    "nome": "Caneca Awhuuu! Preta",
+    "preco": "R$ 59,90",
+    "texto": "Caneca toda preta com o letreiro do lobo dos dois lados.",
+    "imagem": "/img/loja-caneca-preta.webp",
+    "imagem_alt": "Dois letreiros Awhuuu! em creme e vermelho sobre fundo preto",
+    "link": "https://umapenca.com/awhuuu/caneca/awhuuu-preta-480040.html",
+    "ativo": true
+   },
+   {
+    "nome": "Ecobag Lobo da Lua Cheia",
+    "preco": "R$ 49,90",
+    "texto": "Ecobag de algodão cru com o lobisomem da guitarra diante da lua cheia.",
+    "imagem": "/img/loja-ecobag-lobo.webp",
+    "imagem_alt": "Estampa do lobisomem com guitarra recortado numa lua cheia escura e o letreiro Awhuuu! em preto e vermelho, sobre fundo cru",
+    "link": "https://umapenca.com/awhuuu/ecobag/lobo-da-lua-cheia-480046.html",
+    "ativo": true
+   }
+  ],
+  "na_home": true
+ },
+ "portas": [
+  {
+   "nome": "Vinil",
+   "cat": "Vinil",
+   "imagem": "/img/personagens/lobo-vinil-lua.webp",
+   "texto": "LPs dos discos que aparecem nos textos"
+  },
+  {
+   "nome": "CD",
+   "cat": "CD",
+   "imagem": "/img/personagens/vampira-loja-de-discos-2.webp",
+   "texto": "Os clássicos e as estreias, em CD"
+  },
+  {
+   "nome": "Livros",
+   "cat": "Livro",
+   "imagem": "/img/personagens/matilha-sofa.webp",
+   "texto": "Biografias e histórias do rock"
+  },
+  {
+   "nome": "Instrumentos e equipamento",
+   "cat": "Instrumento e equipamento",
+   "imagem": "/img/personagens/lobo-guitarra-quarto.webp",
+   "texto": "Guitarra, pedal, toca-discos, fone"
+  },
+  {
+   "nome": "Roupas e acessórios",
+   "cat": "Roupa e acessório",
+   "ancora": "#shopee-titulo",
+   "imagem": "/img/personagens/criatura-costurando.webp",
+   "texto": "Couro, coturno, spikes, camiseta de banda"
+  },
+  {
+   "nome": "Presentes",
+   "url": "/presentes/",
+   "imagem": "/img/personagens/lobo-presente.webp",
+   "texto": "Por faixa de preço, de R$ 50 para cima"
+  },
+  {
+   "nome": "Coisas do Awhuuu!",
+   "ancora": "#proprios-titulo",
+   "imagem": "/img/loja-lobo-da-lua-cheia.webp",
+   "texto": "Camiseta, caneca e ecobag do lobo"
+  },
+  {
+   "nome": "Por banda",
+   "ancora": "#por-banda",
+   "imagem": "/img/personagens/lobo-uivo-telhado-2.webp",
+   "texto": "Tudo de cada banda, na página dela"
+  }
+ ],
+ "parceiras": [
+  {
+   "nome": "Shopee",
+   "texto": "A vitrine do lobo: couro, coturno, camiseta de banda e coisas pra tocar.",
+   "url": "https://collshp.com/awhuuu",
+   "botao": "Abrir a vitrine na Shopee"
+  },
+  {
+   "nome": "Magalu",
+   "texto": "A loja do Awhuuu! no Magazine Você: CDs, vinis e equipamento com entrega do Magalu.",
+   "url": "https://www.magazinevoce.com.br/magazineawhuuu/",
+   "botao": "Abrir a loja no Magalu"
+  },
+  {
+   "nome": "Amazon",
+   "texto": "Vinis de rock na Amazon, já com o link do Awhuuu!.",
+   "url": "https://www.amazon.com.br/s?k=vinil+rock&tag=awhuuu-20",
+   "botao": "Ver vinis de rock na Amazon"
+  },
+  {
+   "nome": "Mercado Livre",
+   "texto": "O perfil de afiliado do Awhuuu! no Mercado Livre.",
+   "url": "",
+   "botao": "Abrir o perfil no Mercado Livre",
+   "_leia": "preencher url com o link do perfil social de afiliado (Central de Afiliados e Criadores); vazio = o card não aparece"
+  }
+ ]
 }
