@@ -49,9 +49,9 @@ vai-se em Marcar pessoas > Convidar colaborador > escolhe-se a conta.
 > ficha do disco, vocês só aceitam o convite.
 
 ### @ironmaidencoverbrasil
-> ... achei que tinha tudo a ver com vocês — eu canto no Império, tributo ao
-> Iron Maiden, e a gente está preparando uma Pedrada do Dia do The Number of
-> the Beast (1982). Topam um collab nesse post?
+> ... achei que tinha tudo a ver com vocês — a gente está preparando uma
+> Pedrada do Dia do The Number of the Beast (1982), do Iron Maiden. Topam um
+> collab nesse post?
 
 ### @mrrockstore
 > ... achei que tinha tudo a ver com vocês, loja de rock. Topam um collab num
