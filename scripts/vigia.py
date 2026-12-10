@@ -63,6 +63,8 @@ def main():
             continue
         r = gh("workflow", "run", wf, "--repo", REPO, "--ref", "main")
         print(f"{wf}: não rodou desde {devida:%d/%m %H:%M} UTC; disparado ({'ok' if r.returncode == 0 else r.stderr.strip()[:120]})")
+        # um por vez: o grupo dados-do-site guarda só uma rodada na espera, e a mais nova cancela a anterior
+        return
 
 
 if __name__ == "__main__":
