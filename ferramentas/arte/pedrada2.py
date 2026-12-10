@@ -5,7 +5,7 @@ from arte import *
 
 OUT = os.path.join(RAIZ, 'img/posts/pedrada2')
 TMP = '/tmp/pedrada2'
-CAPA_DISCO = os.path.join(RAIZ, 'img/posts/pedrada2/capa-disco.jpg')
+CAPA_DISCO = os.path.join(RAIZ, 'img/posts/pedrada2/fonte/capa-disco.jpg')
 K = 'PEDRADA DO DIA #2'
 N = 8
 
@@ -81,11 +81,11 @@ rodape(im, f'8/{N}')
 salvar(im, TMP, '08.jpg')
 
 # organiza em ig/ e tiktok/
-os.makedirs(os.path.join(OUT, 'ig'), exist_ok=True)
+os.makedirs(OUT, exist_ok=True)
 os.makedirs(os.path.join(OUT, 'tiktok'), exist_ok=True)
 for n in sorted(os.listdir(TMP)):
     if n.endswith('.jpg'):
-        shutil.copy(os.path.join(TMP, n), os.path.join(OUT, 'ig', n))
+        shutil.copy(os.path.join(TMP, n), os.path.join(OUT, n))
         shutil.copy(os.path.join(TMP, 'tiktok', n), os.path.join(OUT, 'tiktok', n))
-folha(os.path.join(OUT, 'ig'), '/tmp/pedrada2-folha.jpg', 4)
+folha(OUT, '/tmp/pedrada2-folha.jpg', 4)
 print('ok')

@@ -2,7 +2,8 @@
 title: "The Number of the Beast: o disco que o diabo não escreveu"
 editoria: pedrada-do-dia
 numero: 2
-rascunho: true
+carrossel: pedrada2
+legenda: "The Number of the Beast, Iron Maiden, 1982: o primeiro disco com Bruce Dickinson, gravado em cinco semanas e queimado em praça pública nos EUA por gente que não entendeu a letra. Nota do lobo: lua cheia 🌕 Qual faixa desse disco você toca primeiro?"
 date: 2026-12-15T20:00:00-03:00
 resumo: "O primeiro disco do Iron Maiden com Bruce Dickinson foi feito em cinco semanas, virou o primeiro nº 1 da banda e foi queimado em praça pública nos Estados Unidos por gente que não entendeu a letra."
 capa: /img/capas/pedrada-do-dia.webp

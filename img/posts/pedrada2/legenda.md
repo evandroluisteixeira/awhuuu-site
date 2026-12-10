@@ -1,8 +1,8 @@
 # Pedrada do Dia #2 — The Number of the Beast (Iron Maiden)
 
-Matéria: src/materias/the-number-of-the-beast.md (rascunho: true; data proposta 15/12/2026, 20h).
+Matéria: src/materias/the-number-of-the-beast.md (aprovada pelo Evandro em 09/12: sai 15/12/2026, 20h, com carrossel: pedrada2).
 Página: awhuuu.com.br/pedrada-do-dia/the-number-of-the-beast/ · Disco: awhuuu.com.br/p/iron-maiden-the-number-of-the-beast/
-Cards: ig/01–08 (1080x1350) e tiktok/01–08 (1080x1920), gerados por ferramentas/arte/pedrada2.py.
+Cards: 01–08 (1080x1350) e tiktok/01–08 (1080x1920), gerados por ferramentas/arte/pedrada2.py.
 Capa do disco (card 2): Cover Art Archive, release group 4ebfe175-e7ed-34cd-8e91-67c7e4a53579.
 
 ## Instagram (carrossel)
