@@ -231,6 +231,11 @@ export default function (eleventyConfig) {
     for (const p of lista || []) if (p.banda && p.ofertas && p.ofertas.length) m.set(p.banda, { slug: p.banda, nome: p.bandaNome || p.banda, n: ((m.get(p.banda) || {}).n || 0) + 1 });
     return [...m.values()].sort((a, b) => a.nome.localeCompare(b.nome, "pt"));
   });
+  eleventyConfig.addFilter("contaPorBanda", (lista) => {
+    const m = {};
+    for (const p of lista || []) if (p.banda && p.ofertas && p.ofertas.length) m[p.banda] = (m[p.banda] || 0) + 1;
+    return m;
+  });
   eleventyConfig.addFilter("foraDe", (lista, ids) => (lista || []).filter((i) => !(ids || []).includes(i.id)));
   eleventyConfig.addFilter("comAttr", (lista, campo, valor) => (lista || []).filter((i) => i && i[campo] === valor));
   // Modelo v2 da página de banda (piloto: The Doors). Bandeira pelo código ISO do país.

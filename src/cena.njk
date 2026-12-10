@@ -1,0 +1,47 @@
+---
+layout: base.njk
+permalink: /cena/
+title: "Cena local: Grande Florianópolis"
+descricao: "A cena de rock da Grande Florianópolis: casas e bares de rock, bandas da região, lojas de discos, cidade a cidade, com fonte."
+---
+{%- set slugsBandas = [] %}{% for b in bandas.bandas %}{% set slugsBandas = (slugsBandas.push(b.slug), slugsBandas) %}{% endfor %}
+<section class="secao" style="border-top:0">
+  <div class="faixa">
+    <p class="rotulo">Cena local</p>
+    <h1 class="titulo-pag">{{ cenas.regiao }}</h1>
+    <p class="chamada-pag">O rock daqui, cidade a cidade: onde tem show, quem está tocando e onde comprar disco. Tudo conferido na fonte; o mapa cresce aos poucos.</p>
+    <nav class="loja-portas" aria-label="Cidades">
+      {% for c in cenas.cidades %}<a class="botao{% if not loop.first %} contorno{% endif %}" href="#{{ c.slug }}">{{ c.nome }}</a>{% endfor %}
+      <a class="botao contorno" href="/agenda/?de=cena">Agenda de shows</a>
+    </nav>
+
+    {% for c in cenas.cidades %}
+    <section class="cena-cidade" id="{{ c.slug }}" aria-labelledby="t-{{ c.slug }}">
+      <h2 id="t-{{ c.slug }}" class="sub-pag">{{ c.nome }}</h2>
+      {% for p in c.resumo %}<p class="cena-resumo">{{ p }}</p>{% endfor %}
+
+      {% if c.casas.length %}
+      <h3>Casas e bares de rock</h3>
+      <ul class="cartoes-hub">{% for k in c.casas %}{% set ks = k.nome | slugify %}<li><div><strong>{{ k.nome }}</strong>{% if k.status %} <span class="selo-escala">{{ k.status }}</span>{% endif %}<p class="miudo">{{ k.bairro }}</p><p>{{ k.programacao }}</p></div></li>{% endfor %}</ul>
+      {% endif %}
+
+      {% if c.bandas.length %}
+      <h3>Bandas da cidade</h3>
+      <ul class="cena-bandas">{% for b in c.bandas %}{% set bs = b.nome | slugify %}<li>{% if bs in slugsBandas %}<a href="/bandas/{{ bs }}/"><strong>{{ b.nome }}</strong></a>{% else %}<strong>{{ b.nome }}</strong>{% endif %}<span>{{ b.estilo }}{% if b.inicio %} · desde {{ b.inicio }}{% endif %}</span>{% if b.instagram %} <a class="miudo" href="{{ b.instagram }}" target="_blank" rel="noopener">Instagram</a>{% endif %}</li>{% endfor %}</ul>
+      {% endif %}
+
+      {% if c.lojas.length %}
+      <h3>Lojas de discos</h3>
+      <ul class="cartoes-hub">{% for l in c.lojas %}<li><div><strong>{{ l.nome }}</strong><p class="miudo">{{ l.bairro }}</p><p>{{ l.foco }}</p>{% if l.instagram %}<p><a class="miudo" href="{{ l.instagram }}" target="_blank" rel="noopener">Instagram</a></p>{% endif %}</div></li>{% endfor %}</ul>
+      {% endif %}
+
+      {% if c.tatuagem.length %}
+      <h3>Estúdios de tatuagem</h3>
+      <ul class="cartoes-hub">{% for t in c.tatuagem %}<li><div><strong>{{ t.nome }}</strong><p class="miudo">{{ t.bairro }}</p><p>{{ t.foco }}</p></div></li>{% endfor %}</ul>
+      {% endif %}
+    </section>
+    {% endfor %}
+
+    <p class="aviso miudo">Levantamento do Awhuuu! com fontes públicas (perfis oficiais, agendas, imprensa local). Casa fechada ou banda parada sai da lista quando a fonte confirma.</p>
+  </div>
+</section>

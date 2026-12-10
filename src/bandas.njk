@@ -4,19 +4,23 @@ title: Bandas e artistas
 permalink: /bandas/
 descricao: Bandas e artistas do rock, das lendas à cena independente brasileira. Links oficiais, próximos shows, lançamentos e as matérias do Awhuuu! sobre cada uma.
 ---
-{%- set lista = bandas | bandasAtivas %}
+{%- set todas = bandas | bandasAtivas %}
+{%- set lista = [] %}{% for b in todas %}{% if b.escala != "cena local" %}{% set lista = (lista.push(b), lista) %}{% endif %}{% endfor %}
+{%- set nProd = produtos.lista | contaPorBanda %}
 {%- set hoje = "" | hojeISO %}
 <section class="secao" style="border-top:0">
   <div class="faixa">
     <p class="rotulo">A matilha</p>
     <h1 class="titulo-pag">Bandas e artistas</h1>
     <p class="chamada-pag">{{ bandas.chamada }}</p>
-    <p class="botoes"><a class="botao contorno" href="/neste-dia/">Neste dia no rock →</a></p>
+    <p class="botoes"><a class="botao contorno" href="/neste-dia/">Neste dia no rock →</a> <a class="botao contorno" href="/cena/">As bandas da cena local estão na Cena →</a></p>
 
     <div class="filtros-bandas">
       <label>Buscar<input type="search" id="busca-banda" placeholder="Nome, cidade, estilo..." autocomplete="off"></label>
-      <label>Cena<select id="cena-banda"><option value="">Todas</option><option value="cena local">Cena local</option><option value="clássica">Clássicas</option></select></label>
+      <label>Estilo<select id="estilo-banda"><option value="">Todos</option><option value="metal">Metal</option><option value="punk">Punk e hardcore</option><option value="raiz">Rock and roll, blues e soul</option><option value="alt">Alternativo, grunge e pós-punk</option><option value="rock">Rock clássico e outros</option></select></label>
+      <label>Alcance<select id="cena-banda"><option value="">Todos</option><option value="internacional">Internacional</option><option value="nacional">Nacional</option><option value="carreira internacional">Brasileiras com carreira lá fora</option><option value="independente">Independentes</option></select></label>
       <label>País<select id="pais-banda"><option value="">Todos</option>{% set paises = [] %}{% for b in lista %}{% if b.pais and not (b.pais in paises) %}{% set paises = (paises.push(b.pais), paises) %}{% endif %}{% endfor %}{% for p in paises | sort %}<option>{{ p }}</option>{% endfor %}</select></label>
+      <label class="check"><input type="checkbox" id="so-venda" checked> Só com disco à venda</label>
     </div>
     <p class="contagem" id="contagem-bandas" aria-live="polite">{{ lista.length }} bandas e artistas</p>
 
@@ -24,13 +28,14 @@ descricao: Bandas e artistas do rock, das lendas à cena independente brasileira
       {% for b in lista %}
       {%- set nShows = (agenda.shows | futuros | showsDaBanda(b)).length %}
       {%- set img = b.foto or b.foto_url %}
-      <li data-busca="{{ [b.nome, b.cidade, b.pais, b.estilos | join(' '), b.cena] | join(' ') | lower }}" data-cena="{{ b.cena }}" data-pais="{{ b.pais }}">
+      <li data-busca="{{ [b.nome, b.cidade, b.pais, b.estilos | join(' '), b.cena] | join(' ') | lower }}" data-cena="{{ b.escala }} {{ b.selo }}" data-pais="{{ b.pais }}" data-estilo="{{ b.estilos | familiaEstilo }}" data-venda="{{ nProd[b.slug] or 0 }}"{% if not nProd[b.slug] %} hidden{% endif %}>
         <a class="patch patch-{{ b.estilos | familiaEstilo }}{% if b.cena == 'cena local' %} patch-local{% endif %}{% if img %} com-foto{% elif b.logo %} com-logo{% endif %}" href="/bandas/{{ b.slug }}/">
           {% if img %}<img class="patch-foto" src="{{ img }}" alt="" loading="lazy" referrerpolicy="no-referrer">{% endif %}
           {% if b.cena == 'cena local' %}<span class="patch-tag">cena local</span>{% endif %}
           {% if b.logo and not img %}<span class="patch-logo fundo-{{ b.logo_fundo or 'escuro' }}"><img src="{{ b.logo }}" alt="" loading="lazy"></span>{% endif %}
           <strong{% if b.logo and not img %} class="nome-pequeno"{% endif %}>{{ b.nome }}</strong>
           <span class="origem">{{ [b.cidade, b.pais, (b.inicio | string | truncate(4, true, ""))] | select | join(", ") }}</span>
+          {% if nProd[b.slug] %}<span class="tem-disco">{{ nProd[b.slug] }} {{ "disco" if nProd[b.slug] == 1 else "itens" }} nas lojas</span>{% endif %}
           {% if nShows %}<span class="tem-show">{{ nShows }} show{% if nShows > 1 %}s{% endif %} na agenda</span>{% endif %}
         </a>
       </li>
@@ -74,17 +79,18 @@ descricao: Bandas e artistas do rock, das lendas à cena independente brasileira
 
 <script>
 (function(){
-  var busca=document.getElementById('busca-banda'), cena=document.getElementById('cena-banda'), pais=document.getElementById('pais-banda');
+  var busca=document.getElementById('busca-banda'), cena=document.getElementById('cena-banda'), pais=document.getElementById('pais-banda'), estilo=document.getElementById('estilo-banda'), venda=document.getElementById('so-venda');
   var itens=[].slice.call(document.querySelectorAll('#grade-bandas > li')), cont=document.getElementById('contagem-bandas');
   var sem=function(t){return (t||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();};
   function filtra(){
     var q=sem(busca.value.trim()), n=0;
     itens.forEach(function(li){
-      var ok=(!q||sem(li.dataset.busca).indexOf(q)>-1)&&(!cena.value||li.dataset.cena===cena.value)&&(!pais.value||li.dataset.pais===pais.value);
+      var ok=(!q||sem(li.dataset.busca).indexOf(q)>-1)&&(!cena.value||li.dataset.cena.indexOf(cena.value)>-1)&&(!pais.value||li.dataset.pais===pais.value)&&(!estilo.value||li.dataset.estilo===estilo.value)&&(!venda.checked||li.dataset.venda!=='0');
       li.hidden=!ok; if(ok)n++;
     });
     cont.textContent=n+(n===1?' banda ou artista':' bandas e artistas');
   }
-  [busca,cena,pais].forEach(function(el){el.addEventListener('input',filtra);});
+  [busca,cena,pais,estilo,venda].forEach(function(el){el.addEventListener('input',filtra);el.addEventListener('change',filtra);});
+  filtra();
 })();
 </script>

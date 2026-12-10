@@ -1,0 +1,554 @@
+{
+  "_leia": "Gerado por scripts/cenas_importa.py a partir das entregas do Muse; não editar à mão.",
+  "regiao": "Grande Florianópolis",
+  "cidades": [
+    {
+      "slug": "florianopolis",
+      "nome": "Florianópolis",
+      "resumo": [
+        "Florianópolis tem uma cena de rock ativa e espalhada pela ilha, com três circuitos visíveis:",
+        "1. O circuito autoral independente gira em torno da Célula Showcase (João Paulo), que recebe as bandas novas da ilha (Muñoz, Carta Oro, Tapete Tapete, TRAN, Lupino) e as turnês do underground nacional, e de bares do Centro (Bugio Centro, Haôma) e da Trindade (Bugio Trindade). O portal Rifferama cataloga a produção autoral catarinense (mais de 1.700 lançamentos registrados) e é a melhor fonte contínua da cena. A Camerata Florianópolis mantém o projeto Nossa Música SC, que apresenta compositores e bandas autorais do estado.",
+        "2. O circuito de tributos e covers é forte e tem casa própria: a Célula recebe festivais só de tributos (Metal Fest Floripa, Impérium Rock Festival) com bandas locais de tributo a Metallica, Iron Maiden, Judas Priest e Ghost; o John Bull (Lagoa) e bares de bairro (Chopp do Gus, Didge) vivem de cover e tributo.",
+        "3. As bandas veteranas da cidade — Dazaranha (1992) e John Bala Jones (1999) — seguem ativas e tocando (John Bala Jones tem show em 16/12/2026 na UFSC; o Dazaranha fez 33 anos em 2025 comemorando com a torcida). A Aerocirco (2001), ponta de lança do rock alternativo da cidade nos anos 2000, não tem atividade recente encontrada (último disco em 2010).",
+        "A cena metal/underground é surpreendentemente densa para o tamanho da cidade: matinês de metal na Célula, festas góticas mensais, black metal autoral (One Cross) e stoner (Casa Laranja, Mudness) com lançamentos catalogados."
+      ],
+      "casas": [
+        {
+          "nome": "Célula Showcase",
+          "bairro": "João Paulo (Rod. João Paulo, 75)",
+          "programacao": "Casa de shows: rock autoral da ilha, metal, tributos, festas góticas",
+          "status": "Ativa"
+        },
+        {
+          "nome": "John Bull Pub Floripa",
+          "bairro": "Lagoa da Conceição (Av. das Rendeiras, 1046)",
+          "programacao": "Pub de rock: covers, tributos, autoral nacional, blues",
+          "status": "Ativo"
+        },
+        {
+          "nome": "Bugio Centro",
+          "bairro": "Centro (R. Victor Meirelles, 112)",
+          "programacao": "Bar com música ao vivo, autoral e variada",
+          "status": "Ativa"
+        },
+        {
+          "nome": "Bugio Trindade",
+          "bairro": "Trindade (Servidão Cristiano Vanderlei Faria, 25)",
+          "programacao": "Bar com música ao vivo de segunda a sábado: instrumental, rock, MPB, forró, choro",
+          "status": "Ativa"
+        },
+        {
+          "nome": "Haôma Baixo Centro",
+          "bairro": "Centro",
+          "programacao": "Bar com shows de rock autoral",
+          "status": "Ativo"
+        },
+        {
+          "nome": "Bro Cave Pub (Inferninho Bro Cave)",
+          "bairro": "bairro a confirmar",
+          "programacao": "Pub de rock/punk",
+          "status": "Ativo"
+        },
+        {
+          "nome": "Desgosto",
+          "bairro": "bairro a confirmar",
+          "programacao": "Casa de shows punk/hardcore",
+          "status": "Ativa"
+        },
+        {
+          "nome": "Berlin Floripa",
+          "bairro": "bairro a confirmar",
+          "programacao": "Recebe a noite autoral Desterro Autoral",
+          "status": "Ativo"
+        },
+        {
+          "nome": "DeRaiz",
+          "bairro": "Lagoa da Conceição (Av. Pref. Acácio Garibaldi São Thiago)",
+          "programacao": "Casa de música ao vivo com programação própria",
+          "status": "Ativa"
+        },
+        {
+          "nome": "Didge Floripa",
+          "bairro": "Centro",
+          "programacao": "Pub australiano com rock e pop rock ao vivo",
+          "status": "Ativo"
+        },
+        {
+          "nome": "Chopp do Gus",
+          "bairro": "Córrego Grande",
+          "programacao": "Bar com bandas cover de pop/rock",
+          "status": "Ativo"
+        },
+        {
+          "nome": "Stage Music Park",
+          "bairro": "Jurerê Internacional",
+          "programacao": "Casa de grandes shows e festivais",
+          "status": "Ativa"
+        },
+        {
+          "nome": "Teatro Ademir Rosa (CIC)",
+          "bairro": "Agronômica",
+          "programacao": "Teatro: concertos da Camerata (incl. repertório de rock), shows",
+          "status": "Ativo"
+        },
+        {
+          "nome": "General Lee",
+          "bairro": "Trindade (R. Cônego Bernardo, 101)",
+          "programacao": "Taberna que recebia especiais de metal e tributos",
+          "status": "A confirmar"
+        }
+      ],
+      "bandas": [
+        {
+          "nome": "Dazaranha",
+          "estilo": "reggae rock autoral",
+          "inicio": "1992",
+          "instagram": "https://www.instagram.com/dazaranha/",
+          "site": "dazaranha.com.br"
+        },
+        {
+          "nome": "John Bala Jones",
+          "estilo": "rock autoral (funk, soul e rap)",
+          "inicio": "1999",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "Aerocirco",
+          "estilo": "rock alternativo autoral",
+          "inicio": "2001",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "Parafuso Silvestre",
+          "estilo": "rock alternativo e psicodélico autoral",
+          "inicio": "2013",
+          "instagram": "https://www.instagram.com/parafusosilvestre/",
+          "site": ""
+        },
+        {
+          "nome": "Grillo e os Mosquitos",
+          "estilo": "rock instrumental autoral",
+          "inicio": "2016",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "Outros Bárbaros",
+          "estilo": "rock autoral",
+          "inicio": "",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "TRAN",
+          "estilo": "rock progressivo e metal alternativo autoral",
+          "inicio": "",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "Muñoz",
+          "estilo": "rock independente autoral",
+          "inicio": "",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "Carta Oro",
+          "estilo": "rock independente autoral",
+          "inicio": "",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "Tapete Tapete",
+          "estilo": "rock independente autoral",
+          "inicio": "",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "Lupino",
+          "estilo": "rock alternativo autoral",
+          "inicio": "",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "Casa Laranja",
+          "estilo": "stoner rock autoral",
+          "inicio": "",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "Mudness",
+          "estilo": "stoner rock autoral",
+          "inicio": "",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "One Cross",
+          "estilo": "black metal autoral",
+          "inicio": "",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "Stella Folks",
+          "estilo": "rock autoral",
+          "inicio": "",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "Steel Maiden",
+          "estilo": "tributo a Iron Maiden",
+          "inicio": "",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "Metal Gods",
+          "estilo": "tributo a Judas Priest",
+          "inicio": "",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "Ghost SC",
+          "estilo": "tributo a Ghost",
+          "inicio": "",
+          "instagram": "",
+          "site": ""
+        }
+      ],
+      "lojas": [
+        {
+          "nome": "Roots Records",
+          "bairro": "Centro",
+          "foco": "Vinil e CD novos e usados (rock, metal e geral), camisetas e acessórios",
+          "instagram": "https://www.instagram.com/rootsrecordsfloripa/",
+          "site": ""
+        },
+        {
+          "nome": "Tumba do Faraó Discos",
+          "bairro": "Centro",
+          "foco": "Vinil, CD e DVD — rock/metal, colecionáveis de terror e cultura pop",
+          "instagram": "https://www.instagram.com/tumba_do_farao/",
+          "site": ""
+        },
+        {
+          "nome": "Mosca Branca Records",
+          "bairro": "não confirmado",
+          "foco": "Vinil novo e usado — loja/selo que organiza feiras de vinil em SC",
+          "instagram": "https://www.instagram.com/moscabrancarecords/",
+          "site": ""
+        },
+        {
+          "nome": "Sebo Elemental",
+          "bairro": "Centro",
+          "foco": "Sebo com seção forte de discos de vinil e CDs usados",
+          "instagram": "https://www.instagram.com/seboelemental/",
+          "site": ""
+        },
+        {
+          "nome": "Sebos Ivete",
+          "bairro": "Centro",
+          "foco": "Sebo tradicional (mais de 30 anos) com seção de vinis usados",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "Sebo Desterrados",
+          "bairro": "Centro",
+          "foco": "Sebo com seção de vinis usados",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "Lha Vinil",
+          "bairro": "Barra da Lagoa",
+          "foco": "Compra e venda de discos de vinil (vendedor local, atendimento online/agendado)",
+          "instagram": "https://www.instagram.com/lhavinil/",
+          "site": ""
+        }
+      ],
+      "tatuagem": []
+    },
+    {
+      "slug": "sao-jose",
+      "nome": "São José",
+      "resumo": [
+        "São José é uma cena incipiente e assimétrica: é forte como palco e fraca como cena de bares e bandas próprias verificáveis.",
+        "1. O palco grande é dela. A cidade recebe o Mundial Rock, o maior festival de rock de Santa Catarina (criado em 2019, na Beira-Mar de São José desde 2022, com circuito ao longo do ano — em 2026 foram três edições, com ~17–20 mil pessoas cada), e a Arena Opus (ex-Arena Petry, ex-Hard Rock Live), a maior arena coberta do estado, com turnês de rock na agenda de 2027 (Slash em 10/04/2027, Paralamas em 24/01/2027).",
+        "2. A cena de bar encolheu. Os dois bares de rock mais citados do Kobrasol — Beco Bar e Chopp do Gus Kobrasol — fecharam (o Beco fez turnê de despedida no fim de 2025). Não listar nenhum dos dois como ativo.",
+        "3. As bandas próprias documentadas são do underground pesado: Eutha (hardcore, 1992), Khrophus (death metal, 1993), Skombrus (thrash, 2010) e Insalubre (hardcore, 2013), todas nascidas no Kobrasol e região, mais a autoral Seven Days On Earth, que tocou o Mundial Rock 2023. Quase nenhuma tem instagram confirmado em fonte oficial — por isso os campos vão vazios, sem chute. A atividade atual (2026) dessas bandas não foi confirmada nas fontes: o cadastro é de origem/cena, não de \"em atividade\"."
+      ],
+      "casas": [
+        {
+          "nome": "Arena Opus (ex-Arena Petry, ex-Hard Rock Live Florianópolis)",
+          "bairro": "Sertão do Maruim (Rod. SC-281, 4000)",
+          "programacao": "Maior arena coberta de SC: grandes turnês nacionais e internacionais, incl. rock (histórico de KISS, Scorpions, Guns N' Roses, Sepultura)",
+          "status": "Ativa"
+        },
+        {
+          "nome": "Beira-Mar de São José + Centro Multiuso (Arena Multiuso e Teatro Hermelinda Izabel Merize)",
+          "bairro": "Campinas (Av. Acioni Souza Filho, s/n)",
+          "programacao": "Espaço público de grandes eventos: sede do Mundial Rock e do Circuito Mundial Rock",
+          "status": "Ativa"
+        },
+        {
+          "nome": "Mundial Rock / Circuito Mundial Rock (festival, não é casa fixa)",
+          "bairro": "Beira-Mar de São José (2024: Centro Multiuso)",
+          "programacao": "Maior festival de rock de SC, criado em 2019 para o Dia Mundial do Rock; realização MGM Eventos, produção Rezoc Eventos e Pimenta Music, apoio PIC/Governo de SC e Sec. Municipal de Cultura e Turismo. Edição de 14–15/11/2026: tributos (Korn Flakes, Linkin Park Brasil, CWKNOT, On The System, Lady Die, Tributo 22, Especial Cazuza Brasil, Capital Inicial Cover Brasil, Digão com The Spoilers, Jah Eh)",
+          "status": "Ativo"
+        },
+        {
+          "nome": "Teatro Adolpho Mello (Theatro Municipal)",
+          "bairro": "Centro Histórico (R. Padre Macário, 10)",
+          "programacao": "Teatro municipal multi-gênero; para o rock, sediou o Original Rock Festival (bandas autorais catarinenses: Devamitra, Miragem de Júpiter, Rainfall, Martini Red — nenhuma com base em São José confirmada)",
+          "status": "Ativa"
+        }
+      ],
+      "bandas": [
+        {
+          "nome": "Eutha",
+          "estilo": "hardcore/punk/metal autoral",
+          "inicio": "1992",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "Khrophus",
+          "estilo": "death metal autoral",
+          "inicio": "1993",
+          "instagram": "",
+          "site": "www.khrophus.com"
+        },
+        {
+          "nome": "Seven Days On Earth",
+          "estilo": "rock autoral",
+          "inicio": "",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "Insalubre",
+          "estilo": "hardcore autoral",
+          "inicio": "2013",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "Skombrus",
+          "estilo": "thrash metal autoral",
+          "inicio": "2010",
+          "instagram": "",
+          "site": ""
+        }
+      ],
+      "lojas": [
+        {
+          "nome": "Verani Antiguidades & Gaúcho Som Vintage",
+          "bairro": "Centro Histórico",
+          "foco": "Antiguidades e áudio vintage",
+          "instagram": "",
+          "site": " vinis usados — venda e troca"
+        },
+        {
+          "nome": "Ilha das Letras",
+          "bairro": "sem loja física (virtual desde 2021)",
+          "foco": "Sebo virtual: livros usados e raros, revistas antigas e discos de vinil usados",
+          "instagram": "",
+          "site": "https://ilhadasletras.wixsite.com/website"
+        }
+      ],
+      "tatuagem": []
+    },
+    {
+      "slug": "palhoca",
+      "nome": "Palhoça",
+      "resumo": [
+        "A cena de Palhoça é incipiente, mas real e organizada — e organizada de um jeito diferente das vizinhas:",
+        "1. Não há uma casa de rock dedicada e permanente. O rock ao vivo se dispersa por um pub de motociclistas (Ronko's Bar, no Aririú), um brewpub (The Liffey, na Pedra Branca), clubes sociais, espaços de festival e palcos públicos.",
+        "2. O núcleo autoral é pequeno e articulado: os coletivos A Bolha e Pulsa Palhoça e o estúdio Octopus SoundBox (Centro) fazem circular juntas, desde 2024, bandas como Akanoá, Soul Cream, Yaju e os Hipertensos e Demorantes — com coletânea, sessões ao vivo e shows bancados por editais (PNAB, Lei Paulo Gustavo, FMEC) em praças e no CEU.",
+        "3. A maior parte das casas noturnas da cidade programa sertanejo, pagode e vanera, não rock — Vinil Club e A Mansão estão listadas abaixo com essa ressalva expressa, para não entrarem no cadastro como \"casas de rock\".",
+        "4. Marco histórico: o Palhostock (19–20/10/1974, no campo do Guarani, Centro) é tratado pela cidade como berço simbólico da cena — foi homenageado pelo Festival Aracuã em 2025."
+      ],
+      "casas": [
+        {
+          "nome": "Ronko's Bar (Bar do Sininho)",
+          "bairro": "Aririú (R. Elpídio dos Santos, 30)",
+          "programacao": "Bar de rock e motociclistas, com shows de rock ao vivo (Rock Solidário em 31/10/2026, Southland em out/2026)",
+          "status": "Ativa"
+        },
+        {
+          "nome": "La Madre (La Madre Guarda)",
+          "bairro": "Guarda do Embaú (R. da Praia / R. Hercílio Nicolau dos Santos, 10 — endereços divergem entre listagens)",
+          "programacao": "Restaurante/beach club à beira do Rio da Madre: música ao vivo variada (rock, reggae, surf music) e festas de eventos de surfe",
+          "status": "Ativa"
+        },
+        {
+          "nome": "Parque da Praia da Barra do Aririú (espaço público)",
+          "bairro": "Barra do Aririú",
+          "programacao": "Eventos municipais ao ar livre",
+          "status": "Ativo como palco em dez/2026"
+        },
+        {
+          "nome": "The Liffey Brew Pub — unidade Pedra Branca",
+          "bairro": "Pedra Branca (R. da Universidade, 90, Passeio Pedra Branca)",
+          "programacao": "Brewpub irlandês de cerveja artesanal própria; na origem (2013), som ao vivo de quinta a sábado com \"rock e blues\"",
+          "status": "Ativa em dez/2026 quanto à existência (unidade original de rede de 4 na Grande Florianópolis; site ativo). Ressalva: a programação atual de rock/blues ao vivo não foi reconfirmada em fonte de dez/2026"
+        }
+      ],
+      "bandas": [
+        {
+          "nome": "Akanoá",
+          "estilo": "rock autoral (mistura ska, rock, reggae, samba e bossa nova)",
+          "inicio": "2018",
+          "instagram": "https://www.instagram.com/akanoa.banda/",
+          "site": ""
+        },
+        {
+          "nome": "Soul Cream",
+          "estilo": "rock autoral (R'n'B, rock, funk, soul e blues)",
+          "inicio": "",
+          "instagram": "https://www.instagram.com/soulcreamoficial/",
+          "site": ""
+        },
+        {
+          "nome": "Yaju e os Hipertensos",
+          "estilo": "rock autoral",
+          "inicio": "",
+          "instagram": "https://www.instagram.com/yajueoshipertensos/",
+          "site": ""
+        },
+        {
+          "nome": "Demorantes",
+          "estilo": "rock autoral (power trio)",
+          "inicio": "2024",
+          "instagram": "https://www.instagram.com/demorantesoficial/",
+          "site": ""
+        },
+        {
+          "nome": "Cambirela",
+          "estilo": "rock alternativo autoral (rock alternativo agridoce / folk rock)",
+          "inicio": "2019",
+          "instagram": "https://www.instagram.com/cambirela_/",
+          "site": ""
+        },
+        {
+          "nome": "Oficiais do Rock",
+          "estilo": "cover de rock nacional clássico (Titãs, Raul Seixas, Barão Vermelho)",
+          "inicio": "2012",
+          "instagram": "https://www.instagram.com/oficiais_do_rock/",
+          "site": ""
+        },
+        {
+          "nome": "Bosque dos Faunos",
+          "estilo": "rock autoral",
+          "inicio": "",
+          "instagram": "https://www.instagram.com/bosquedosfaunos/",
+          "site": ""
+        },
+        {
+          "nome": "Café Preto Sem Açúcar",
+          "estilo": "hardcore / mincegore autoral",
+          "inicio": "",
+          "instagram": "https://www.instagram.com/cafepretosemacucar_/",
+          "site": ""
+        },
+        {
+          "nome": "Nocego",
+          "estilo": "hardcore / hardcore punk / hard rock autoral",
+          "inicio": "",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "VOKHIRA",
+          "estilo": "rock alternativo autoral (alternative rock, post-grunge, hard rock)",
+          "inicio": "",
+          "instagram": "",
+          "site": ""
+        },
+        {
+          "nome": "Pevê",
+          "estilo": "rock autoral",
+          "inicio": "",
+          "instagram": "",
+          "site": ""
+        }
+      ],
+      "lojas": [
+        {
+          "nome": "Old Orc Records",
+          "bairro": "Pagani",
+          "foco": "Vinil novo importado — loja só online (catálogo de importados com preço final em reais)",
+          "instagram": "https://www.instagram.com/lojaoldorc/",
+          "site": "https://oldorc.com.br/"
+        }
+      ],
+      "tatuagem": []
+    },
+    {
+      "slug": "biguacu",
+      "nome": "Biguaçu",
+      "resumo": [
+        "A cena de Biguaçu é incipiente — a menor da Grande Florianópolis. Não há casa de rock dedicada nem agenda regular de rock na cidade. O que existe:",
+        "1. Dois espaços de eventos de grande porte (Celeiros Beer e Centro de Eventos Fênix) que recebem rock episodicamente, quando trazem atração nacional (Raimundos, Nenhum de Nós) ou festival temático (SUBMUNDO – NUMETALFEST) — e, nesses eventos, nenhuma banda do line-up é de Biguaçu.",
+        "2. A festa do município como palco do rock local: na Big Fest (aniversário da cidade, no CTG Sela de Prata), a Prefeitura abre espaço para as bandas da terra — a Gato Xadrez abriu para o CPM 22 na edição de 2026.",
+        "3. Só 3 bandas com base em Biguaçu confirmada em fonte — e as três tocam sobretudo fora da cidade (Florianópolis, Balneário Camboriú, Palhoça). Na prática, quase tudo de rock da região acontece em Florianópolis e São José; Biguaçu exporta bandas e importa shows."
+      ],
+      "casas": [
+        {
+          "nome": "Celeiros Beer (também grafado Celeiro's Beer)",
+          "bairro": "Bom Viver (R. Hipólito Henrique Pfleger, 634 — algumas fontes grafam R. Paulo Zimmermann, 634, km 198 da BR-101; logradouro a confirmar)",
+          "programacao": "Casa de eventos/baile de grande porte, programação mista e predominantemente não-rock (bailão, sertanejo, pagode). Rock em eventos pontuais: Raimundos em 16/05/2026 (abertura Paralelo) e SUBMUNDO – NUMETALFEST em 25/04/2026 (tributos de nu metal de Florianópolis e Curitiba)",
+          "status": "Ativa"
+        },
+        {
+          "nome": "Centro de Eventos Fênix (antigo Petry / Arena Fênix)",
+          "bairro": "BR-101, km 194 (bairro não informado nas fontes)",
+          "programacao": "Centro de eventos multiuso: festas retrô, arrocha, comédia, gastronomia e, episodicamente, rock — Nostalgia Rock Fest com Nenhum de Nós e abertura da Banda Forum em 06/12/2025",
+          "status": "Ativa"
+        },
+        {
+          "nome": "Praça Nereu Ramos e Auditório da Prefeitura (espaços municipais)",
+          "bairro": "Centro",
+          "programacao": "Palcos dos eventos da Prefeitura/SECULT. Aniversário de 193 anos (17/05/2026): encerramento com Dazaranha (de Florianópolis) na praça. Rock municipal pontual, sem agenda regular",
+          "status": "Ativos como espaços públicos de evento"
+        }
+      ],
+      "bandas": [
+        {
+          "nome": "Primavera nos Dentes",
+          "estilo": "rock autoral (rock fusion — blues, baião, samba e regionalismo da Grande Florianópolis)",
+          "inicio": "1989",
+          "instagram": "https://www.instagram.com/bandaprimaveranosdentes/",
+          "site": ""
+        },
+        {
+          "nome": "Jeremias Sem Cão",
+          "estilo": "rock autoral / folk rock (rock e poesia)",
+          "inicio": "2001",
+          "instagram": "https://www.instagram.com/bandajeremiassemcao/",
+          "site": ""
+        },
+        {
+          "nome": "Gato Xadrez",
+          "estilo": "cover — clássicos do rock nacional e internacional (Beatles, Stones, Pink Floyd, Raul Seixas, Barão Vermelho, Legião Urbana)",
+          "inicio": "2006",
+          "instagram": "https://www.instagram.com/__gatoxadrez/",
+          "site": ""
+        }
+      ],
+      "lojas": [],
+      "tatuagem": []
+    }
+  ]
+}
