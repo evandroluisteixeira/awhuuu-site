@@ -18,8 +18,8 @@ Este arquivo é o ponto de partida de qualquer conversa nova de trabalho no Awhu
 | Post do LinkedIn de 1/12 | Fala em "caneca preta"; a caneca à venda é branca com o letreiro | Corrigir antes de 1/12 |
 | Prazo de entrega da Uma Penca antes do Natal | Não conferido; afeta o post de 12/12 | Evandro |
 | Playlist de Natal no Spotify pública | Até 21/12 (lembrete na agenda) | Evandro |
-| "Raul, Exu" volta a ser pago | 17/12 (lembrete na agenda) | Evandro |
-| Rascunhos de dezembro do Substack | Prontos; conferir os trechos em 1ª pessoa e publicar | Evandro |
+| "Raul, Exu" volta a ser pago | 17/12 | Muse (no navegador do Evandro) |
+| Rascunhos de dezembro do Substack | Prontos; o Evandro confere os trechos em 1ª pessoa, o Muse publica | Evandro aprova / Muse publica |
 | Lembrete antigo de 28/11 (agendar Keith Moon e Zeppelin no Buffer) | Sem função: os posts foram para o Metricool. Desligar | Evandro autoriza |
 | Link do site no canal do YouTube | Não feito | Operação |
 | Link na bio do TikTok | Só com 1.000 seguidores ou conta comercial | Esperar |
@@ -134,10 +134,18 @@ Abrir uma conversa nova e pedir: "Produção do mês de <mês>: leia docs/OPERAC
 6. **Um lançamento da loja**, quando houver produto novo.
 7. **Checagem final:** fatos contra as fontes e o site compilando com `MOSTRAR_FUTURO=1`.
 
+## Quem publica no Substack (10/12, correção do Evandro: "não tem nada que eu colo pessoalmente")
+
+O Evandro não cola nem publica nada no Substack. A operação (Claude) gera os textos no repositório; o Muse publica no Substack, no navegador do Evandro, que já está logado.
+- **Bilhete do Lobo (grátis, semanal):** o robô bilhete.yml monta `substack/bilhete-AAAA-MM-DD.md/.html` toda quarta; o Muse cola, agenda para sexta às 9h e registra no painel.
+- **Carta da Lua Cheia (paga, mensal):** o robô carta.yml gera o rascunho no dia 25; o Muse publica para pagantes.
+- **Textos longos (um aberto, um pago por mês):** rascunho da operação; o Evandro aprova só os trechos em 1ª pessoa (sem colar nada); o Muse publica.
+- **Ajustes de acesso** (ex.: "Raul, Exu" volta a pago em 17/12): o Muse faz nas configurações do post.
+
 ## O que só o Evandro faz
 
 - Aprovar a pauta do mês e os rascunhos (no Metricool, no Buffer e no Substack).
-- Publicar no Substack e trocar link de bio.
+- Trocar link de bio.
 - Responder comentários e mensagens.
 - Fotos de pessoas reais e do acervo, pelo editor do site.
 - Qualquer decisão sobre dinheiro: preços, anúncios, compras.
