@@ -57,7 +57,8 @@ def main():
         rodadas = json.loads(r.stdout).get("workflow_runs", [])
         # rodada cancelada (fila do grupo dados-do-site) ou que falhou não conta: tenta de novo
         desde = [x for x in rodadas if dt.datetime.fromisoformat(x["created_at"].replace("Z", "+00:00")) >= devida
-                 and x.get("conclusion") in (None, "success", "skipped")]
+                 and (x.get("conclusion") in (None, "success", "skipped")
+                      or (wf == "precos.yml" and x.get("conclusion") == "failure"))]  # X do precos = aviso de estoque
         if desde:
             continue
         r = gh("workflow", "run", wf, "--repo", REPO, "--ref", "main")
