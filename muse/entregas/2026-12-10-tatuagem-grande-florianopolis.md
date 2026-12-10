@@ -2,10 +2,10 @@
 
 **Entrega da Muse, 10/12/2026** — frente aprovada pelo Evandro em 10/12/2026, no formato do pedido `muse/pedidos/2026-12-09-cena-local.md` (item 4): mesmas colunas do cadastro de lojas, **só estúdio com perfil oficial conferido**.
 
-- CSV irmão: `2026-12-10-tatuagem-grande-florianopolis.csv` (24 estúdios).
+- CSV irmão: `2026-12-10-tatuagem-grande-florianopolis.csv` (23 estúdios).
 - Regras aplicadas: Instagram só entra com evidência de perfil oficial ativo (o próprio perfil publicando como estúdio, ou o perfil divulgado no cadastro comercial/site do próprio estúdio); endereço só o que o estúdio divulga; tatuador solo sem estúdio fica fora do CSV, listado à parte.
 - **Fotos dos estúdios não fazem parte desta entrega** — pelo item 5 do pedido, elas vão no pacote `imagens-cena-grande-florianopolis` com `fontes.md`, em rodada própria.
-- Contagem: Florianópolis 13 · São José 3 · Palhoça 6 · Biguaçu 2 = **24 estúdios**.
+- Contagem: Florianópolis 13 · São José 3 · Palhoça 6 · Biguaçu 2 = **23 estúdios**.
 
 ---
 
@@ -138,11 +138,6 @@
 - **Foco:** tatuagem, estúdio privado da tatuadora Josi.
 - **Fontes:** cadastro comercial ("Estúdio privado", na descrição dela).
 
-### Yabadô Studio — Barra do Aririú
-- **Endereço:** R. das Goiabeiras, 90 · **Instagram:** @yabadostudio (confirmado)
-- **Foco:** tatuagem e galeria de arte, com proposta de espiritualidade.
-- **Nota:** inaugurado em 30/08/2026, conforme o convite publicado pelo perfil.
-- **Fontes:** post-convite do perfil oficial (ago/2026).
 
 ### Alien Studio (Alien Creative Collective) — Centro
 - **Instagram:** @collectivealien_ (confirmado)
@@ -198,3 +193,7 @@ Tatuadores sem estúdio próprio confirmado — não entram no cadastro de estú
 10. **Naja Clau (Ingleses)** — tatuadora que anunciou "estúdio novo nos Ingleses" em out/2026, mas as fontes divergem na grafia do handle (@najaclaurarttattoo × @najaclauarttattoo); não entrou em nenhuma lista até confirmar.
 11. **Venink Studio** — posts o situam em "Governador Celso Ramos – Biguaçu"; Governador Celso Ramos está fora do escopo desta leva (não é um dos quatro municípios) e o WhatsApp divulgado tem DDD 95; não incluído.
 12. **Fotos dos estúdios** — pendentes por desenho do pedido: vão no pacote de imagens da cena, com crédito e fonte, em rodada separada.
+
+---
+
+**Remoção (10/12/2026, decisão do Evandro):** Yabadô Studio (Palhoça, @yabadostudio) — o estúdio fechou o espaço físico em SC e se mudou para São Paulo (anúncio do próprio estúdio em 31/10/2026); removido do cadastro e da curadoria de follows. A foto da fachada coletada fica arquivada no staging local, fora do pacote.
