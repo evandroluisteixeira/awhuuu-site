@@ -143,3 +143,6 @@ Regra de foco: o que não está aqui não está sendo feito.
 - Agenda de shows: GitHub Actions (agenda.yml) com o Gemini, toda segunda, sem crédito. Funcionando desde 2/12 (lê os sites das casas; o Gemini só organiza o texto). A rotina de segunda do Claude foi desligada. Ficaram sem dono: vídeos e fotos das matérias da semana e o relatório do Clube (fazer no chat quando houver tempo).
 - Tarefas agendadas do Claude: só as indispensáveis. Busca de agenda e checagens repetitivas vão para ferramentas gratuitas (GitHub Actions, Google, Gemini).
 - Imagens e vídeos: o Evandro gera nas ferramentas gratuitas (Gemini, Designer) a partir das descrições que eu escrevo.
+
+## Assinatura sonora (10/12, aguardando o Evandro)
+- Gerada por ferramentas/video/assinatura.py a partir do plano de som do Muse (muse/entregas/2026-12-10-plano-de-som.md): acorde E5 com distorção e o uivo do lobo por cima, sempre o mesmo desenho. Três versões em ferramentas/video/trilhas/: assinatura-anuncio.mp3 (4 s, fechamento de anúncios), assinatura-reel.mp3 (10 s, riff Clássica de 6 s + assinatura), assinatura-bumper.mp3 (6 s, gancho de palhetadas abafadas + assinatura). Tudo sintetizado, sem samples. Nenhuma entra em peça antes da aprovação do Evandro; depois de aprovada, não se troca sem decisão dele.
