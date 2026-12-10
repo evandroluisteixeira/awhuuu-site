@@ -55,12 +55,18 @@ lugares:
     nota: "A lona ao lado dos Arcos da Lapa desde outubro de 1982. Fechada pela prefeitura em 1996, reaberta em 2004."
     lat: -22.9128
     lng: -43.1803
+    foto: /img/materias/circo-voador/circo-voador.webp
+    foto_credito: "A entrada do Circo Voador na Lapa, com a lona ao fundo (2019). Foto: Mike Peel, CC BY-SA 4.0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:At_Rio_de_Janeiro_2019_140.jpg"
   - nome: Primeira lona do Circo Voador
     endereco: Praia do Arpoador, Ipanema, Rio de Janeiro
     nota: "Onde o Circo pousou pela primeira vez, no verão de 1982, e ficou algumas semanas. O pino marca a região da praia."
     lat: -22.9888
     lng: -43.1925
     aproximado: true
+    foto: /img/materias/circo-voador/praia-do-arpoador.webp
+    foto_credito: "A Praia do Arpoador hoje, onde a primeira lona pousou em 1982. Foto: Pribruder, CC0, via Wikimedia Commons"
+    foto_fonte: "https://commons.wikimedia.org/wiki/File:Praia_do_Arpoador_(2022).jpg"
 achados:
   - nome: "CD: Barão Vermelho (1982), o primeiro disco da banda"
     url: "p:barao-vermelho-barao-vermelho-1982"
