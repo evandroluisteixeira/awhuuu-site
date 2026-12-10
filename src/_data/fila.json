@@ -24,6 +24,16 @@
    "capa_ms": 2500
   },
   {
+   "id": "achado:nirvana-unplugged:story",
+   "quando": "2026-12-03T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/nirvana-unplugged.mp4"
+   ]
+  },
+  {
    "id": "achado:kiss-destroyer:facebook",
    "quando": "2026-12-04T12:00:00-03:00",
    "rede": "facebook",
@@ -46,6 +56,16 @@
    "capa_ms": 2500
   },
   {
+   "id": "achado:kiss-destroyer:story",
+   "quando": "2026-12-04T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/kiss-destroyer.mp4"
+   ]
+  },
+  {
    "id": "achado:jaqueta-couro:facebook",
    "quando": "2026-12-05T12:00:00-03:00",
    "rede": "facebook",
@@ -66,6 +86,16 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/jaqueta-couro.mp4"
    ],
    "capa_ms": 2500
+  },
+  {
+   "id": "achado:jaqueta-couro:story",
+   "quando": "2026-12-05T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/jaqueta-couro.mp4"
+   ]
   },
   {
    "quando": "2026-12-05T18:00:00-03:00",
@@ -225,6 +255,16 @@
    "texto": "Duas vezes por mês, uma carta do lobo no seu e-mail: um texto longo sobre rock, contado sem pressa, com as fontes no fim.\n\nUma delas é aberta e chega de graça. A outra é de quem assina, e quem assina mantém o lobo uivando. Na Primeira Fila, o sócio fundador ganha a camiseta do lobo.\n\nSem spam, só uivo: awhuuu.substack.com 🐺\n#rock #newsletter #rocknroll #musica #awhuuu"
   },
   {
+   "id": "achado:raul-krig-ha:story",
+   "quando": "2026-12-06T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/raul-krig-ha.mp4"
+   ]
+  },
+  {
    "quando": "2026-12-06T19:00:00-03:00",
    "midias": [
     "https://static.metricool.com/planner/202612/8390628-file-390768564092761239.mp4"
@@ -339,6 +379,16 @@
    "titulo": "Achado do lobo: Ozzy Osbourne — Blizzard of Ozz",
    "capa_ms": 2500,
    "comercial": "afiliado"
+  },
+  {
+   "id": "achado:ozzy-blizzard:story",
+   "quando": "2026-12-07T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/ozzy-blizzard.mp4"
+   ]
   },
   {
    "quando": "2026-12-07T18:00:00-03:00",
@@ -471,6 +521,16 @@
    "texto": "CD ou vinil? 💿 Vinil para o ritual, CD para o carro. Links no link da bio. Você ainda compra CD? #vinil #cd #awhuuu"
   },
   {
+   "id": "achado:queen-opera:story",
+   "quando": "2026-12-08T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/queen-opera.mp4"
+   ]
+  },
+  {
    "quando": "2026-12-08T20:00:00-03:00",
    "midias": [
     "https://static.metricool.com/planner/202612/8390628-file-4464235313493515387.jpeg",
@@ -560,6 +620,16 @@
    "comercial": "afiliado"
   },
   {
+   "id": "achado:led-zeppelin-iv:story",
+   "quando": "2026-12-09T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/led-zeppelin-iv.mp4"
+   ]
+  },
+  {
    "id": "avulso:20261209T1900:facebook",
    "quando": "2026-12-09T19:00:00-03:00",
    "rede": "facebook",
@@ -608,7 +678,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/semana2/zeppelin/06.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/semana2/zeppelin/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/semana2/zeppelin/08.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/semana2/zeppelin/09.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/semana2/zeppelin/09.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/semana2/zeppelin/story.jpg"
    ]
   },
   {
@@ -626,7 +697,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/semana2/zeppelin/06.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/semana2/zeppelin/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/semana2/zeppelin/08.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/semana2/zeppelin/09.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/semana2/zeppelin/09.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/semana2/zeppelin/story.jpg"
    ]
   },
   {
@@ -646,6 +718,16 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/semana2/zeppelin/tiktok/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/semana2/zeppelin/tiktok/08.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/semana2/zeppelin/tiktok/09.jpg"
+   ]
+  },
+  {
+   "id": "materia:led-zeppelin-o2:story",
+   "quando": "2026-12-10T02:58:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/semana2/zeppelin/story.jpg"
    ]
   },
   {
@@ -684,6 +766,16 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/produtos/amigo-secreto/04.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/produtos/amigo-secreto/05.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/produtos/amigo-secreto/06.jpg"
+   ]
+  },
+  {
+   "id": "achado:guitarra-konig:story",
+   "quando": "2026-12-10T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/guitarra-konig.mp4"
    ]
   },
   {
@@ -734,7 +826,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/rosetta/06.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/rosetta/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/rosetta/08.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/rosetta/09.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/rosetta/09.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/rosetta/story.jpg"
    ]
   },
   {
@@ -752,7 +845,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/rosetta/06.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/rosetta/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/rosetta/08.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/rosetta/09.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/rosetta/09.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/rosetta/story.jpg"
    ]
   },
   {
@@ -773,6 +867,27 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/rosetta/tiktok/08.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/rosetta/tiktok/09.jpg"
    ]
+  },
+  {
+   "id": "materia:sister-rosetta-tharpe:story",
+   "quando": "2026-12-10T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/rosetta/story.jpg"
+   ]
+  },
+  {
+   "id": "avulso:20261211T1100:story-comece-aqui",
+   "quando": "2026-12-11T11:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/destaques/story-comece-aqui.jpg"
+   ],
+   "titulo": "Story Comece aqui (destaque)"
   },
   {
    "id": "achado:elvis-30-hits:facebook",
@@ -850,6 +965,16 @@
    "comercial": "afiliado"
   },
   {
+   "id": "achado:elvis-30-hits:story",
+   "quando": "2026-12-11T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/elvis-30-hits.mp4"
+   ]
+  },
+  {
    "id": "avulso:20261212T1800:facebook",
    "quando": "2026-12-11T18:00:00-03:00",
    "rede": "facebook",
@@ -898,7 +1023,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/hounddog/06.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/hounddog/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/hounddog/08.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/hounddog/09.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/hounddog/09.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/hounddog/story.jpg"
    ]
   },
   {
@@ -916,7 +1042,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/hounddog/06.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/hounddog/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/hounddog/08.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/hounddog/09.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/hounddog/09.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/hounddog/story.jpg"
    ]
   },
   {
@@ -936,6 +1063,16 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/hounddog/tiktok/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/hounddog/tiktok/08.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/hounddog/tiktok/09.jpg"
+   ]
+  },
+  {
+   "id": "materia:hound-dog:story",
+   "quando": "2026-12-11T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/hounddog/story.jpg"
    ]
   },
   {
@@ -973,6 +1110,16 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/loja/03.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/loja/04.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/loja/05.jpg"
+   ]
+  },
+  {
+   "id": "achado:giannini-g100:story",
+   "quando": "2026-12-12T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/giannini-g100.mp4"
    ]
   },
   {
@@ -1027,6 +1174,16 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/kit-guitarra-bravo.mp4"
    ],
    "capa_ms": 2500
+  },
+  {
+   "id": "achado:kit-guitarra-bravo:story",
+   "quando": "2026-12-13T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/kit-guitarra-bravo.mp4"
+   ]
   },
   {
    "id": "avulso:20261213T1800:facebook",
@@ -1085,6 +1242,16 @@
    "comercial": "afiliado"
   },
   {
+   "id": "achado:baixo-hofner-mini:story",
+   "quando": "2026-12-14T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/baixo-hofner-mini.mp4"
+   ]
+  },
+  {
    "id": "materia:cavern-club:facebook",
    "quando": "2026-12-14T20:00:00-03:00",
    "rede": "facebook",
@@ -1099,7 +1266,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/cavern/06.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/cavern/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/cavern/08.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/cavern/09.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/cavern/09.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/cavern/story.jpg"
    ]
   },
   {
@@ -1117,7 +1285,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/cavern/06.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/cavern/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/cavern/08.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/cavern/09.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/cavern/09.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/cavern/story.jpg"
    ]
   },
   {
@@ -1137,6 +1306,16 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/cavern/tiktok/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/cavern/tiktok/08.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/cavern/tiktok/09.jpg"
+   ]
+  },
+  {
+   "id": "materia:cavern-club:story",
+   "quando": "2026-12-14T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/cavern/story.jpg"
    ]
   },
   {
@@ -1162,6 +1341,16 @@
    "capa_ms": 2500
   },
   {
+   "id": "achado:beatles-album-branco:story",
+   "quando": "2026-12-15T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/beatles-album-branco.mp4"
+   ]
+  },
+  {
    "id": "materia:the-number-of-the-beast:facebook",
    "quando": "2026-12-15T20:00:00-03:00",
    "rede": "facebook",
@@ -1175,7 +1364,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada2/05.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada2/06.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada2/07.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada2/08.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada2/08.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada2/story.jpg"
    ]
   },
   {
@@ -1192,7 +1382,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada2/05.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada2/06.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada2/07.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada2/08.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada2/08.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada2/story.jpg"
    ]
   },
   {
@@ -1211,6 +1402,16 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada2/tiktok/06.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada2/tiktok/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada2/tiktok/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:the-number-of-the-beast:story",
+   "quando": "2026-12-15T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada2/story.jpg"
    ]
   },
   {
@@ -1249,6 +1450,16 @@
    "comercial": "afiliado"
   },
   {
+   "id": "achado:cardiga-kurt:story",
+   "quando": "2026-12-16T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/cardiga-kurt.mp4"
+   ]
+  },
+  {
    "id": "materia:nirvana-unplugged:facebook",
    "quando": "2026-12-16T20:00:00-03:00",
    "rede": "facebook",
@@ -1263,7 +1474,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/unplugged/06.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/unplugged/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/unplugged/08.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/unplugged/09.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/unplugged/09.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/unplugged/story.jpg"
    ]
   },
   {
@@ -1281,7 +1493,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/unplugged/06.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/unplugged/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/unplugged/08.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/unplugged/09.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/unplugged/09.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/unplugged/story.jpg"
    ]
   },
   {
@@ -1301,6 +1514,16 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/unplugged/tiktok/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/unplugged/tiktok/08.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/unplugged/tiktok/09.jpg"
+   ]
+  },
+  {
+   "id": "materia:nirvana-unplugged:story",
+   "quando": "2026-12-16T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/unplugged/story.jpg"
    ]
   },
   {
@@ -1326,6 +1549,16 @@
    "capa_ms": 2500
   },
   {
+   "id": "achado:kiss-love-gun:story",
+   "quando": "2026-12-17T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/kiss-love-gun.mp4"
+   ]
+  },
+  {
    "id": "materia:kiss-gibi-sangue:facebook",
    "quando": "2026-12-17T20:00:00-03:00",
    "rede": "facebook",
@@ -1340,7 +1573,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/kiss/06.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/kiss/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/kiss/08.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/kiss/09.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/kiss/09.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/kiss/story.jpg"
    ]
   },
   {
@@ -1358,7 +1592,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/kiss/06.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/kiss/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/kiss/08.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/kiss/09.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/kiss/09.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/kiss/story.jpg"
    ]
   },
   {
@@ -1378,6 +1613,16 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/kiss/tiktok/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/kiss/tiktok/08.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/kiss/tiktok/09.jpg"
+   ]
+  },
+  {
+   "id": "materia:kiss-gibi-sangue:story",
+   "quando": "2026-12-17T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/kiss/story.jpg"
    ]
   },
   {
@@ -1416,6 +1661,16 @@
    "comercial": "afiliado"
   },
   {
+   "id": "achado:toca-discos-at-lp60x:story",
+   "quando": "2026-12-18T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/toca-discos-at-lp60x.mp4"
+   ]
+  },
+  {
    "id": "achado:paul-is-live:facebook",
    "quando": "2026-12-19T12:00:00-03:00",
    "rede": "facebook",
@@ -1436,6 +1691,16 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/paul-is-live.mp4"
    ],
    "capa_ms": 2500
+  },
+  {
+   "id": "achado:paul-is-live:story",
+   "quando": "2026-12-19T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/paul-is-live.mp4"
+   ]
   },
   {
    "id": "avulso:20261219T1900:facebook",
@@ -1494,6 +1759,16 @@
    "capa_ms": 2500
   },
   {
+   "id": "achado:natal-phil-spector:story",
+   "quando": "2026-12-20T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/natal-phil-spector.mp4"
+   ]
+  },
+  {
    "id": "achado:choker-spikes:facebook",
    "quando": "2026-12-21T12:00:00-03:00",
    "rede": "facebook",
@@ -1529,6 +1804,16 @@
    "comercial": "afiliado"
   },
   {
+   "id": "achado:choker-spikes:story",
+   "quando": "2026-12-21T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/choker-spikes.mp4"
+   ]
+  },
+  {
    "id": "achado:ramones-brain-drain:facebook",
    "quando": "2026-12-22T12:00:00-03:00",
    "rede": "facebook",
@@ -1549,6 +1834,16 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/ramones-brain-drain.mp4"
    ],
    "capa_ms": 2500
+  },
+  {
+   "id": "achado:ramones-brain-drain:story",
+   "quando": "2026-12-22T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/ramones-brain-drain.mp4"
+   ]
   },
   {
    "id": "achado:warren-zevon-excitable-boy:facebook",
@@ -1586,6 +1881,16 @@
    "comercial": "afiliado"
   },
   {
+   "id": "achado:warren-zevon-excitable-boy:story",
+   "quando": "2026-12-23T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/warren-zevon-excitable-boy.mp4"
+   ]
+  },
+  {
    "id": "achado:pogues-if-i-should-fall-from-grace-with-god:facebook",
    "quando": "2026-12-24T12:00:00-03:00",
    "rede": "facebook",
@@ -1606,6 +1911,16 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/pogues-if-i-should-fall-from-grace-with-god.mp4"
    ],
    "capa_ms": 2500
+  },
+  {
+   "id": "achado:pogues-if-i-should-fall-from-grace-with-god:story",
+   "quando": "2026-12-24T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/pogues-if-i-should-fall-from-grace-with-god.mp4"
+   ]
   },
   {
    "id": "achado:edifier-r1280t:facebook",
@@ -1643,6 +1958,16 @@
    "comercial": "afiliado"
   },
   {
+   "id": "achado:edifier-r1280t:story",
+   "quando": "2026-12-25T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/edifier-r1280t.mp4"
+   ]
+  },
+  {
    "id": "materia:noite-feliz-lua-cheia:facebook",
    "quando": "2026-12-25T20:00:00-03:00",
    "rede": "facebook",
@@ -1652,7 +1977,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/fita/01.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/fita/02.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/fita/03.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/fita/04.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/fita/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/fita/story.jpg"
    ]
   },
   {
@@ -1665,7 +1991,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/fita/01.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/fita/02.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/fita/03.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/fita/04.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/fita/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/fita/story.jpg"
    ]
   },
   {
@@ -1680,6 +2007,16 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/fita/tiktok/02.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/fita/tiktok/03.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/fita/tiktok/04.jpg"
+   ]
+  },
+  {
+   "id": "materia:noite-feliz-lua-cheia:story",
+   "quando": "2026-12-25T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/natal/fita/story.jpg"
    ]
   },
   {
@@ -1705,6 +2042,16 @@
    "capa_ms": 2500
   },
   {
+   "id": "achado:legiao-urbana-que-pais-e-este:story",
+   "quando": "2026-12-26T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/legiao-urbana-que-pais-e-este.mp4"
+   ]
+  },
+  {
    "id": "achado:david-bowie-ziggy-stardust:facebook",
    "quando": "2026-12-27T12:00:00-03:00",
    "rede": "facebook",
@@ -1725,6 +2072,16 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/david-bowie-ziggy-stardust.mp4"
    ],
    "capa_ms": 2500
+  },
+  {
+   "id": "achado:david-bowie-ziggy-stardust:story",
+   "quando": "2026-12-27T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/david-bowie-ziggy-stardust.mp4"
+   ]
   },
   {
    "id": "avulso:20261227T1900:facebook",
@@ -1796,6 +2153,16 @@
    "comercial": "afiliado"
   },
   {
+   "id": "achado:dvd-madame-sata-2002:story",
+   "quando": "2026-12-28T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/dvd-madame-sata-2002.mp4"
+   ]
+  },
+  {
    "id": "materia:madame-sata:facebook",
    "quando": "2026-12-28T20:00:00-03:00",
    "rede": "facebook",
@@ -1810,7 +2177,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/madame/06.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/madame/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/madame/08.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/madame/09.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/madame/09.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/madame/story.jpg"
    ]
   },
   {
@@ -1828,7 +2196,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/madame/06.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/madame/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/madame/08.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/madame/09.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/madame/09.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/madame/story.jpg"
    ]
   },
   {
@@ -1848,6 +2217,16 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/madame/tiktok/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/madame/tiktok/08.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/madame/tiktok/09.jpg"
+   ]
+  },
+  {
+   "id": "materia:madame-sata:story",
+   "quando": "2026-12-28T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/madame/story.jpg"
    ]
   },
   {
@@ -1873,6 +2252,16 @@
    "capa_ms": 2500
   },
   {
+   "id": "achado:abbey-road:story",
+   "quando": "2026-12-29T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/abbey-road.mp4"
+   ]
+  },
+  {
    "id": "materia:paul-is-dead:facebook",
    "quando": "2026-12-29T20:00:00-03:00",
    "rede": "facebook",
@@ -1887,7 +2276,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/paul/06.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/paul/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/paul/08.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/paul/09.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/paul/09.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/paul/story.jpg"
    ]
   },
   {
@@ -1905,7 +2295,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/paul/06.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/paul/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/paul/08.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/paul/09.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/paul/09.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/paul/story.jpg"
    ]
   },
   {
@@ -1925,6 +2316,16 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/paul/tiktok/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/paul/tiktok/08.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/paul/tiktok/09.jpg"
+   ]
+  },
+  {
+   "id": "materia:paul-is-dead:story",
+   "quando": "2026-12-29T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/paul/story.jpg"
    ]
   },
   {
@@ -1963,6 +2364,16 @@
    "comercial": "afiliado"
   },
   {
+   "id": "achado:livro-memorias-de-um-legionario:story",
+   "quando": "2026-12-30T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/livro-memorias-de-um-legionario.mp4"
+   ]
+  },
+  {
    "id": "materia:legiao-mane-garrincha:facebook",
    "quando": "2026-12-30T23:58:00-03:00",
    "rede": "facebook",
@@ -1977,7 +2388,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/legiao/06.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/legiao/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/legiao/08.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/legiao/09.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/legiao/09.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/legiao/story.jpg"
    ]
   },
   {
@@ -1995,7 +2407,8 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/legiao/06.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/legiao/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/legiao/08.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/legiao/09.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/legiao/09.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/legiao/story.jpg"
    ]
   },
   {
@@ -2015,6 +2428,16 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/legiao/tiktok/07.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/legiao/tiktok/08.jpg",
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/legiao/tiktok/09.jpg"
+   ]
+  },
+  {
+   "id": "materia:legiao-mane-garrincha:story",
+   "quando": "2026-12-31T02:58:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/dezembro/legiao/story.jpg"
    ]
   },
   {
@@ -2038,6 +2461,16 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/camiseta-lobo-da-lua-cheia.mp4"
    ],
    "capa_ms": 2500
+  },
+  {
+   "id": "achado:camiseta-lobo-da-lua-cheia:story",
+   "quando": "2026-12-31T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/camiseta-lobo-da-lua-cheia.mp4"
+   ]
   },
   {
    "id": "achado:raul-gita:facebook",
@@ -2075,6 +2508,16 @@
    "comercial": "afiliado"
   },
   {
+   "id": "achado:raul-gita:story",
+   "quando": "2027-01-01T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/raul-gita.mp4"
+   ]
+  },
+  {
    "id": "achado:queen-greatest-hits-cd:facebook",
    "quando": "2027-01-02T12:00:00-03:00",
    "rede": "facebook",
@@ -2097,6 +2540,16 @@
    "capa_ms": 2500
   },
   {
+   "id": "achado:queen-greatest-hits-cd:story",
+   "quando": "2027-01-02T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/queen-greatest-hits-cd.mp4"
+   ]
+  },
+  {
    "id": "achado:led-zeppelin-i:facebook",
    "quando": "2027-01-03T12:00:00-03:00",
    "rede": "facebook",
@@ -2117,6 +2570,52 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/led-zeppelin-i.mp4"
    ],
    "capa_ms": 2500
+  },
+  {
+   "id": "achado:led-zeppelin-i:story",
+   "quando": "2027-01-03T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/led-zeppelin-i.mp4"
+   ]
+  },
+  {
+   "id": "avulso:20270120T2000:facebook",
+   "quando": "2027-01-20T20:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "pasta": "janeiro/ozzy-45",
+   "texto": "Há 45 anos, em 20 de janeiro de 1982, em Des Moines, um garoto de 17 anos jogou no palco um morcego que tinha guardado duas semanas no freezer. Ozzy achou que era de borracha e mordeu. A história real, com nome, hospital e conta, é melhor que a lenda.\n\nMondo Bizarro. A história completa: https://awhuuu.com.br/mondo-bizarro/ozzy-e-o-morcego/?de=fb\n\n#ozzyosbourne #heavymetal #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/ozzy-45/01.jpg"
+   ]
+  },
+  {
+   "id": "avulso:20270120T2000:instagram",
+   "quando": "2027-01-20T20:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "pasta": "janeiro/ozzy-45",
+   "ia": true,
+   "texto": "Há 45 anos, em 20 de janeiro de 1982, em Des Moines, um garoto de 17 anos jogou no palco um morcego que tinha guardado duas semanas no freezer. Ozzy achou que era de borracha e mordeu. A história real, com nome, hospital e conta, é melhor que a lenda.\n\nMondo Bizarro. A história completa no link da bio.\n💬 Comenta LOBO e o link chega no seu direct.\n\n#ozzyosbourne #blacksabbath #heavymetal #mondobizarro #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/ozzy-45/01.jpg"
+   ]
+  },
+  {
+   "id": "avulso:20270120T2030:tiktok",
+   "quando": "2027-01-20T20:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "pasta": "janeiro/ozzy-45/tiktok",
+   "ia": true,
+   "titulo": "Há 45 anos: Ozzy e o morcego de Des Moines",
+   "texto": "Há 45 anos, Ozzy mordeu um morcego que achou que era de borracha 🐺 História completa no link da bio. #ozzyosbourne #heavymetal #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/ozzy-45/tiktok/01.jpg"
+   ]
   }
  ]
 }
