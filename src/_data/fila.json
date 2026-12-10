@@ -24,16 +24,6 @@
    "capa_ms": 2500
   },
   {
-   "id": "achado:nirvana-unplugged:story",
-   "quando": "2026-12-03T17:00:00-03:00",
-   "rede": "instagram",
-   "tipo": "story",
-   "texto": "",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/nirvana-unplugged.mp4"
-   ]
-  },
-  {
    "id": "achado:kiss-destroyer:facebook",
    "quando": "2026-12-04T12:00:00-03:00",
    "rede": "facebook",
@@ -56,16 +46,6 @@
    "capa_ms": 2500
   },
   {
-   "id": "achado:kiss-destroyer:story",
-   "quando": "2026-12-04T17:00:00-03:00",
-   "rede": "instagram",
-   "tipo": "story",
-   "texto": "",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/kiss-destroyer.mp4"
-   ]
-  },
-  {
    "id": "achado:jaqueta-couro:facebook",
    "quando": "2026-12-05T12:00:00-03:00",
    "rede": "facebook",
@@ -86,16 +66,6 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/jaqueta-couro.mp4"
    ],
    "capa_ms": 2500
-  },
-  {
-   "id": "achado:jaqueta-couro:story",
-   "quando": "2026-12-05T17:00:00-03:00",
-   "rede": "instagram",
-   "tipo": "story",
-   "texto": "",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/jaqueta-couro.mp4"
-   ]
   },
   {
    "quando": "2026-12-05T18:00:00-03:00",
@@ -255,16 +225,6 @@
    "texto": "Duas vezes por mês, uma carta do lobo no seu e-mail: um texto longo sobre rock, contado sem pressa, com as fontes no fim.\n\nUma delas é aberta e chega de graça. A outra é de quem assina, e quem assina mantém o lobo uivando. Na Primeira Fila, o sócio fundador ganha a camiseta do lobo.\n\nSem spam, só uivo: awhuuu.substack.com 🐺\n#rock #newsletter #rocknroll #musica #awhuuu"
   },
   {
-   "id": "achado:raul-krig-ha:story",
-   "quando": "2026-12-06T17:00:00-03:00",
-   "rede": "instagram",
-   "tipo": "story",
-   "texto": "",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/raul-krig-ha.mp4"
-   ]
-  },
-  {
    "quando": "2026-12-06T19:00:00-03:00",
    "midias": [
     "https://static.metricool.com/planner/202612/8390628-file-390768564092761239.mp4"
@@ -379,16 +339,6 @@
    "titulo": "Achado do lobo: Ozzy Osbourne — Blizzard of Ozz",
    "capa_ms": 2500,
    "comercial": "afiliado"
-  },
-  {
-   "id": "achado:ozzy-blizzard:story",
-   "quando": "2026-12-07T17:00:00-03:00",
-   "rede": "instagram",
-   "tipo": "story",
-   "texto": "",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/ozzy-blizzard.mp4"
-   ]
   },
   {
    "quando": "2026-12-07T18:00:00-03:00",
@@ -521,16 +471,6 @@
    "texto": "CD ou vinil? 💿 Vinil para o ritual, CD para o carro. Links no link da bio. Você ainda compra CD? #vinil #cd #awhuuu"
   },
   {
-   "id": "achado:queen-opera:story",
-   "quando": "2026-12-08T17:00:00-03:00",
-   "rede": "instagram",
-   "tipo": "story",
-   "texto": "",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/queen-opera.mp4"
-   ]
-  },
-  {
    "quando": "2026-12-08T20:00:00-03:00",
    "midias": [
     "https://static.metricool.com/planner/202612/8390628-file-4464235313493515387.jpeg",
@@ -618,16 +558,6 @@
    "titulo": "Achado do lobo: Led Zeppelin — Led Zeppelin IV",
    "capa_ms": 2500,
    "comercial": "afiliado"
-  },
-  {
-   "id": "achado:led-zeppelin-iv:story",
-   "quando": "2026-12-09T17:00:00-03:00",
-   "rede": "instagram",
-   "tipo": "story",
-   "texto": "",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/led-zeppelin-iv.mp4"
-   ]
   },
   {
    "id": "avulso:20261209T1900:facebook",
@@ -775,7 +705,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/guitarra-konig.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/guitarra-konig.mp4"
    ]
   },
   {
@@ -971,7 +901,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/elvis-30-hits.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/elvis-30-hits.mp4"
    ]
   },
   {
@@ -1119,7 +1049,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/giannini-g100.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/giannini-g100.mp4"
    ]
   },
   {
@@ -1182,7 +1112,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/kit-guitarra-bravo.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/kit-guitarra-bravo.mp4"
    ]
   },
   {
@@ -1248,7 +1178,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/baixo-hofner-mini.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/baixo-hofner-mini.mp4"
    ]
   },
   {
@@ -1347,7 +1277,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/beatles-album-branco.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/beatles-album-branco.mp4"
    ]
   },
   {
@@ -1456,7 +1386,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/cardiga-kurt.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/cardiga-kurt.mp4"
    ]
   },
   {
@@ -1555,7 +1485,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/kiss-love-gun.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/kiss-love-gun.mp4"
    ]
   },
   {
@@ -1667,7 +1597,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/toca-discos-at-lp60x.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/toca-discos-at-lp60x.mp4"
    ]
   },
   {
@@ -1699,7 +1629,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/paul-is-live.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/paul-is-live.mp4"
    ]
   },
   {
@@ -1765,7 +1695,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/natal-phil-spector.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/natal-phil-spector.mp4"
    ]
   },
   {
@@ -1810,7 +1740,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/choker-spikes.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/choker-spikes.mp4"
    ]
   },
   {
@@ -1842,7 +1772,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/ramones-brain-drain.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/ramones-brain-drain.mp4"
    ]
   },
   {
@@ -1887,7 +1817,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/warren-zevon-excitable-boy.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/warren-zevon-excitable-boy.mp4"
    ]
   },
   {
@@ -1919,7 +1849,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/pogues-if-i-should-fall-from-grace-with-god.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/pogues-if-i-should-fall-from-grace-with-god.mp4"
    ]
   },
   {
@@ -1964,7 +1894,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/edifier-r1280t.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/edifier-r1280t.mp4"
    ]
   },
   {
@@ -2048,7 +1978,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/legiao-urbana-que-pais-e-este.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/legiao-urbana-que-pais-e-este.mp4"
    ]
   },
   {
@@ -2080,7 +2010,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/david-bowie-ziggy-stardust.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/david-bowie-ziggy-stardust.mp4"
    ]
   },
   {
@@ -2159,7 +2089,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/dvd-madame-sata-2002.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/dvd-madame-sata-2002.mp4"
    ]
   },
   {
@@ -2258,7 +2188,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/abbey-road.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/abbey-road.mp4"
    ]
   },
   {
@@ -2370,7 +2300,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/livro-memorias-de-um-legionario.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/livro-memorias-de-um-legionario.mp4"
    ]
   },
   {
@@ -2469,7 +2399,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/camiseta-lobo-da-lua-cheia.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/camiseta-lobo-da-lua-cheia.mp4"
    ]
   },
   {
@@ -2514,7 +2444,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/raul-gita.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/raul-gita.mp4"
    ]
   },
   {
@@ -2546,7 +2476,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/queen-greatest-hits-cd.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/queen-greatest-hits-cd.mp4"
    ]
   },
   {
@@ -2578,7 +2508,7 @@
    "tipo": "story",
    "texto": "",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/led-zeppelin-i.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/led-zeppelin-i.mp4"
    ]
   },
   {
