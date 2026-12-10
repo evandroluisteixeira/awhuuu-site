@@ -146,3 +146,7 @@ Regra de foco: o que não está aqui não está sendo feito.
 
 ## Assinatura sonora (10/12, aguardando o Evandro)
 - Gerada por ferramentas/video/assinatura.py a partir do plano de som do Muse (muse/entregas/2026-12-10-plano-de-som.md): acorde E5 com distorção e o uivo do lobo por cima, sempre o mesmo desenho. Três versões em ferramentas/video/trilhas/: assinatura-anuncio.mp3 (4 s, fechamento de anúncios), assinatura-reel.mp3 (10 s, riff Clássica de 6 s + assinatura), assinatura-bumper.mp3 (6 s, gancho de palhetadas abafadas + assinatura). Tudo sintetizado, sem samples. Nenhuma entra em peça antes da aprovação do Evandro; depois de aprovada, não se troca sem decisão dele.
+
+## Identidade visual dos cartões (10/12, decisão do Evandro)
+- Acabou o cabeçalho igual de tijolo com neon (classe .letreiro, removida). Nos cartões da Cena e na lista de casas, cada item mostra a própria foto; sem foto, o logo (campos logo e logo_fundo, também aceitos em cenas_extra.json); sem os dois, um cartão provisório com o nome num tom próprio (filtro tom, estável por nome). Bandas da Cena com página no site herdam foto ou logo de bandas.json (cenas_importa.py).
+- O provisório não é identidade: o pedido muse/pedidos/2026-12-11-identidade-visual-casas-bandas.md lista tudo que falta (Cena, casas e bandas). Cada lote do Muse vira foto/logo em casas.json, bandas.json ou cenas_extra.json e o cartão provisório some.

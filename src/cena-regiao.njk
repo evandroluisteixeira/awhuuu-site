@@ -26,7 +26,7 @@
       <figcaption>{% if reg.foto_fonte %}<a href="{{ reg.foto_fonte }}" target="_blank" rel="noopener">{{ reg.foto_credito }}</a>{% else %}{{ reg.foto_credito or 'Ilustração: Awhuuu! (imagem gerada com IA)' }}{% endif %}</figcaption>
     </figure>
 
-    {% macro topo(x, href, sub, n) %}{% if href %}<a class="cena-topo" href="{{ href }}">{% else %}<span class="cena-topo">{% endif %}{% if x.foto %}<img src="{{ x.foto }}" alt="{{ x.nome }}" loading="lazy" referrerpolicy="no-referrer">{% else %}<span class="letreiro neon-{{ n % 3 }}{{ ' longo' if x.nome | length > 24 else (' medio' if x.nome | length > 14 else '') }}"><span class="letreiro-nome">{{ x.nome }}</span>{% if sub %}<span class="letreiro-sub">{{ sub }}</span>{% endif %}</span>{% endif %}{% if href %}</a>{% else %}</span>{% endif %}{% endmacro %}
+    {% macro topo(x, href, sub, n) %}{% if href %}<a class="cena-topo" href="{{ href }}">{% else %}<span class="cena-topo">{% endif %}{% if x.foto %}<img src="{{ x.foto }}" alt="{{ x.nome }}" loading="lazy" referrerpolicy="no-referrer">{% elif x.logo %}<span class="ident-logo fundo-{{ x.logo_fundo or 'escuro' }}"><img src="{{ x.logo }}" alt="Logo de {{ x.nome }}" loading="lazy" referrerpolicy="no-referrer"></span>{% else %}<span class="ident-pendente tom-{{ x.nome | tom }}"><span class="ident-nome">{{ x.nome }}</span>{% if sub %}<span class="ident-sub">{{ sub }}</span>{% endif %}</span>{% endif %}{% if href %}</a>{% else %}</span>{% endif %}{% endmacro %}
     {% macro credito(x) %}{% if x.foto and x.foto_credito %}<p class="credito-foto">{% if x.foto_fonte %}<a href="{{ x.foto_fonte }}" target="_blank" rel="noopener">{{ x.foto_credito }}</a>{% else %}{{ x.foto_credito }}{% endif %}</p>{% endif %}{% endmacro %}
 
     {% for c in reg.cidades %}

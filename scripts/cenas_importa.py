@@ -69,6 +69,9 @@ def casa_do_site(nome, cidade=""):
         if len(chave) > 6 and (chave in k or k in chave) and mesma(c):
             return c
     return None
+# bandas da cena que já têm página em /bandas/ (src/_data/bandas.json): ganham o link e a foto ou o logo
+_BANDA_POR_NOME = {slug(b["nome"]).replace("-", ""): b for b in json.loads((R / "src" / "_data" / "bandas.json").read_text(encoding="utf-8")).get("bandas", [])
+                   if b.get("slug") and b.get("ativa", True) is not False}
 _FECHADAS = {slug(c["nome"]).replace("-", "") for c in _CASAS if c.get("ativa") is False and c.get("nota_fechada")}
 def fechada(nome):
     k = slug(nome).replace("-", "")
@@ -84,6 +87,18 @@ def extra(tipo, nome, item, cidade=""):
                 item["foto_credito"] = c.get("credito") or ""
                 if c.get("foto_fonte"):
                     item["foto_fonte"] = c["foto_fonte"]
+    if tipo == "bandas":
+        b = _BANDA_POR_NOME.get(slug(nome).replace("-", ""))
+        if b:
+            item["pagina"] = b["slug"]
+            f = b.get("foto") or b.get("foto_url")
+            if f:
+                item["foto"] = f
+                item["foto_credito"] = b.get("foto_credito") or ""
+                if b.get("foto_fonte"):
+                    item["foto_fonte"] = b["foto_fonte"]
+            elif b.get("logo"):
+                item["logo"], item["logo_fundo"] = b["logo"], b.get("logo_fundo") or "escuro"
     item.update(EXTRA.get(tipo, {}).get(slug(nome), {}))
     return item
 

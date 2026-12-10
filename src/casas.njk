@@ -34,7 +34,7 @@ descricao: "Bares, porões e casas de show onde o rock acontece no Brasil: ender
           {%- set fotoCasa = c.foto or c.foto_url or previews[c.pagina_foto] %}
           {%- set creditoCasa = c.credito or ("Divulgação" if (fotoCasa and not c.foto and not c.foto_url) else "") %}
           {% if fotoCasa %}<img src="{{ fotoCasa }}" alt="" loading="lazy" referrerpolicy="no-referrer"{% if c.foto_inteira %} class="inteira"{% endif %}>{% if creditoCasa %}<span class="credito">{{ creditoCasa }}</span>{% endif %}
-          {% else %}<span class="letreiro neon-{{ loop.index0 % 3 }}{{ ' longo' if c.nome | length > 24 else (' medio' if c.nome | length > 14 else '') }}"><span class="letreiro-nome">{{ c.nome }}</span><span class="letreiro-sub">{{ c.cidade }}</span></span>{% endif %}
+          {% else %}<span class="ident-pendente tom-{{ c.nome | tom }}"><span class="ident-nome">{{ c.nome }}</span><span class="ident-sub">{{ c.cidade }}</span></span>{% endif %}
         </a>
         <div class="info-show">
           <p class="quando">{{ c.tipo }}{% if c.tipo and c.cidade %} · {% endif %}{{ c.cidade }}</p>

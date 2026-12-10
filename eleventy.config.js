@@ -387,6 +387,12 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addFilter("mapaMaterias", (materias) => Object.fromEntries((materias || []).map((m) => [m.fileSlug, { url: m.url, titulo: m.data.title }])));
   // família visual do patch da banda, pelo estilo (só muda a cor do patch; não aparece escrita)
+  // cartão sem foto nem logo: um tom próprio por nome (estável), em vez do mesmo cabeçalho para todos
+  eleventyConfig.addFilter("tom", (nome) => {
+    let h = 0;
+    for (const ch of String(nome || "")) h = (h * 31 + ch.codePointAt(0)) >>> 0;
+    return h % 6;
+  });
   eleventyConfig.addFilter("familiaEstilo", (estilos) => {
     const t = (estilos || []).join(" ").toLowerCase();
     if (/metal|thrash|grind|doom/.test(t)) return "metal";

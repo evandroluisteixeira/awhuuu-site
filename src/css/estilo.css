@@ -779,13 +779,16 @@ a.patch:focus-visible{outline-color:var(--sangue)}
 .cartao-cena{display:flex;flex-direction:column;gap:6px;border:1px solid rgba(255,255,255,.2);padding:18px;text-decoration:none;color:inherit}.cartao-cena strong{font:400 1.8rem/1 var(--titulo)}.cartao-cena img{width:100%;aspect-ratio:16/9;object-fit:cover}
 .links-cena{display:flex;flex-wrap:wrap;gap:12px;font-size:.85em}
 
-/* letreiro: cabeçalho de card sem foto (casas, lojas, cena) — nome em neon sobre parede de tijolo */
-.letreiro{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;height:100%;min-height:150px;padding:18px 16px;text-align:center;background:#0c0a09 url(/img/texturas/tijolos.webp) center/cover;overflow:hidden;--neon:255,48,40}
-.letreiro::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 46%,rgba(var(--neon),.2),transparent 62%);pointer-events:none}
-.letreiro-nome{position:relative;z-index:1;font-family:var(--titulo);font-size:clamp(24px,2.8vw,36px);line-height:1.02;text-transform:uppercase;color:#fff4e2;text-shadow:0 0 3px #fff,0 0 9px rgb(var(--neon)),0 0 20px rgb(var(--neon)),0 0 38px rgba(var(--neon),.75);max-width:95%;overflow-wrap:anywhere}
-.letreiro-sub{position:relative;z-index:1;font:700 11px/1 "Space Mono",monospace;letter-spacing:.22em;text-transform:uppercase;color:rgb(var(--neon));opacity:.9}
-.neon-1{--neon:255,166,48}.neon-2{--neon:244,212,154}
-.casa .foto-show .letreiro{min-height:0}
+/* identidade do cartão (cena, casas): foto ou logo da própria casa/banda; sem os dois, um provisório
+   com tom próprio por nome até a foto ou o logo chegar (decisão do Evandro, 10/12: nada de cabeçalho igual para todos) */
+.ident-logo{display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:120px;padding:18px;box-sizing:border-box}
+.ident-logo.fundo-escuro{background:#0c0a09}.ident-logo.fundo-claro{background:#efe6d6}
+.ident-logo img{max-width:82%;max-height:78%;object-fit:contain;display:block}
+.ident-pendente{display:flex;flex-direction:column;justify-content:flex-end;gap:6px;width:100%;height:100%;min-height:120px;padding:16px 18px;box-sizing:border-box;background:var(--t1);color:var(--t2)}
+.ident-nome{font:400 clamp(22px,2.4vw,30px)/1 var(--titulo);text-transform:uppercase;overflow-wrap:anywhere}
+.ident-sub{font:700 10px/1.2 "Space Mono",monospace;letter-spacing:.18em;text-transform:uppercase;opacity:.75}
+.tom-0{--t1:#3b1d14;--t2:#f2c49b}.tom-1{--t1:#14283b;--t2:#a9d1f2}.tom-2{--t1:#1d3317;--t2:#c4e8a2}
+.tom-3{--t1:#3a1430;--t2:#f0b3de}.tom-4{--t1:#e9dcc3;--t2:#2a1a0e}.tom-5{--t1:#2b2b2b;--t2:#f5d34a}
 .banner-cena{position:relative;margin:24px 0 8px;aspect-ratio:16/6;overflow:hidden;border:1px solid var(--linha)}
 .banner-cena img{width:100%;height:100%;object-fit:cover;object-position:center 35%;display:block}
 .banner-cena figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 18px 12px;background:linear-gradient(transparent,rgba(8,8,8,.9));font:700 11px/1.4 "Space Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--sepia)}
@@ -797,11 +800,8 @@ a.patch:focus-visible{outline-color:var(--sangue)}
 .cartoes-cena>li{display:flex;flex-direction:column;border:1px solid var(--linha);background:var(--noite)}
 .cartoes-cena .cena-topo{aspect-ratio:16/8;display:block;width:100%;text-decoration:none;overflow:hidden}
 .cartoes-cena .cena-topo img{width:100%;height:100%;object-fit:cover;display:block}
-.cartoes-cena .cena-topo .letreiro{min-height:0}
-.cartoes-cena .letreiro-nome{font-size:clamp(20px,2.2vw,28px)}
 .letreiro.medio .letreiro-nome{font-size:clamp(20px,2.2vw,28px)}
 .letreiro.longo .letreiro-nome{font-size:clamp(17px,1.8vw,22px)}
-.cartoes-cena .letreiro.longo .letreiro-nome{font-size:clamp(15px,1.5vw,19px)}
 .letreiro-sub{max-width:92%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cartoes-cena .corpo{padding:12px 14px 14px}
 .cartoes-cena .corpo p{margin:4px 0}
