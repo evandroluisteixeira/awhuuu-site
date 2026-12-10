@@ -20,14 +20,11 @@ descricao: "Bares, porões e casas de show onde o rock acontece no Brasil: ender
 
 <section class="secao" style="border-top:0">
   <div class="faixa">
-    <form class="filtro" id="filtro-casas" onsubmit="return false">
-      <label>Cidade
-        <select id="f-cidade"><option value="">Todas</option></select>
-      </label>
-      <label>Procurar
-        <input type="search" id="f-busca" placeholder="nome, bairro, estilo">
-      </label>
+    <form class="filtros-bandas" id="filtro-casas" onsubmit="return false">
+      <label>Buscar<input type="search" id="f-busca" placeholder="Nome, bairro, estilo..." autocomplete="off"></label>
+      <label>Cidade<select id="f-cidade"><option value="">Todas</option></select></label>
     </form>
+    <p class="miudo" id="conta-casas"></p>
 
     <ol class="agenda casas-lista" id="lista-casas">
       {% for c in lista %}
@@ -37,7 +34,7 @@ descricao: "Bares, porões e casas de show onde o rock acontece no Brasil: ender
           {%- set fotoCasa = c.foto or c.foto_url or previews[c.pagina_foto] %}
           {%- set creditoCasa = c.credito or ("Divulgação" if (fotoCasa and not c.foto and not c.foto_url) else "") %}
           {% if fotoCasa %}<img src="{{ fotoCasa }}" alt="" loading="lazy" referrerpolicy="no-referrer"{% if c.foto_inteira %} class="inteira"{% endif %}>{% if creditoCasa %}<span class="credito">{{ creditoCasa }}</span>{% endif %}
-          {% else %}<span class="sem-foto">{{ c.nome }}</span>{% endif %}
+          {% else %}<span class="letreiro neon-{{ loop.index0 % 3 }}{{ ' longo' if c.nome | length > 24 else (' medio' if c.nome | length > 14 else '') }}"><span class="letreiro-nome">{{ c.nome }}</span><span class="letreiro-sub">{{ c.cidade }}</span></span>{% endif %}
         </a>
         <div class="info-show">
           <p class="quando">{{ c.tipo }}{% if c.tipo and c.cidade %} · {% endif %}{{ c.cidade }}</p>
@@ -98,6 +95,7 @@ descricao: "Bares, porões e casas de show onde o rock acontece no Brasil: ender
       var p = pinos[+li.dataset.i];
       if (p) { if (ok) { p.addTo(mapa); vis.push(p); } else { mapa.removeLayer(p); } }
     });
+    var nvis = itens.filter(function (li) { return !li.hidden; }).length; document.getElementById('conta-casas').textContent = nvis + (nvis === 1 ? ' casa' : ' casas');
     document.getElementById('vazio-casas').hidden = vis.length > 0 || itens.some(function (li) { return !li.hidden; });
     if (vis.length > 1) mapa.fitBounds(L.featureGroup(vis).getBounds(), { padding: [40, 40], maxZoom: 13 });
     else if (vis.length === 1) mapa.setView(vis[0].getLatLng(), 14);
@@ -105,6 +103,6 @@ descricao: "Bares, porões e casas de show onde o rock acontece no Brasil: ender
   }
   selCidade.addEventListener('change', aplicar);
   busca.addEventListener('input', aplicar);
-  if (selCidade.value) aplicar();
+  aplicar();
 })();
 </script>

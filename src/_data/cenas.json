@@ -23,13 +23,17 @@
               "nome": "Célula Showcase",
               "bairro": "João Paulo (Rod. João Paulo, 75)",
               "programacao": "Casa de shows: rock autoral da ilha, metal, tributos, festas góticas",
-              "status": "Ativa"
+              "status": "Ativa",
+              "pagina": "celula-showcase",
+              "foto": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TNAbBeCdTnrnyZ4S6gVS46yhTyEc9wnQY-P7z0TVTJhfWzCwAvlnMo0cpehNAhx0sZHnVw4AX7GaM3rcPlkOdDfsv4zCskQRzpenPln0JIyBZoNkoZuepBN_khO6nu4qTdvLc=w1200-h900-k-no",
+              "foto_credito": "Foto: Andi Szczerbicki / Google Maps"
             },
             {
               "nome": "John Bull Pub Floripa",
               "bairro": "Lagoa da Conceição (Av. das Rendeiras, 1046)",
               "programacao": "Pub de rock: covers, tributos, autoral nacional, blues",
-              "status": "Ativo"
+              "status": "Ativo",
+              "pagina": "john-bull-floripa"
             },
             {
               "nome": "Bugio Centro",
@@ -47,19 +51,26 @@
               "nome": "Haôma Baixo Centro",
               "bairro": "Centro",
               "programacao": "Bar com shows de rock autoral",
-              "status": "Ativo"
+              "status": "Ativo",
+              "pagina": "haoma-baixo-centro"
             },
             {
               "nome": "Bro Cave Pub (Inferninho Bro Cave)",
               "bairro": "bairro a confirmar",
               "programacao": "Pub de rock/punk",
-              "status": "Ativo"
+              "status": "Ativo",
+              "pagina": "bro-cave-pub",
+              "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLefttOH6F8o4AtXd3tLS9wd4BaL4fFzFg0c16mnpS_i8Go83_-sfRsj6v6vLeZys9QSblWStcBhZCrSh9iCqWHlDGdZm3CboyKYVZ5WBtULR4f9Ex9yalU6lgdSlmzh7MbRKYr8Zg=w900-h1200-k-no",
+              "foto_credito": "Foto: Bro Cave Pub / Google Maps"
             },
             {
               "nome": "Desgosto",
               "bairro": "bairro a confirmar",
               "programacao": "Casa de shows punk/hardcore",
-              "status": "Ativa"
+              "status": "Ativa",
+              "pagina": "desgosto",
+              "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLeeoG9NrGwRFgwahmrFuVQir_fD67MmLo4uskVfjpLTrVdChbTbZ7mbuJdGGlBzl_ISiUaMxiieGd1M7D4zmKdg72OeUpkELEttxVMDByGIrgdPzZdwmYXsJe7Lk2YwUp7KIZpuVA=w900-h1200-k-no",
+              "foto_credito": "Foto: Desgosto / Google Maps"
             },
             {
               "nome": "Berlin Floripa",
@@ -71,7 +82,10 @@
               "nome": "DeRaiz",
               "bairro": "Lagoa da Conceição (Av. Pref. Acácio Garibaldi São Thiago)",
               "programacao": "Casa de música ao vivo com programação própria",
-              "status": "Ativa"
+              "status": "Ativa",
+              "pagina": "bar-deraiz",
+              "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLeYeaKLCS1x-4o4goO8GLTx4ceyCyTO7c1lR5sLro6VNrELNK8Sp1S3lUIZy8GwgKEKklDMxqSrWoHETRlV7K6tN9OOr7Gxg7qf_4yOeVP2jTVpdc0eDULz_aVDhNQjYE8SIY0aBA=w1000-k-no",
+              "foto_credito": "Foto: Bar DeRaiz / Google Maps"
             },
             {
               "nome": "Didge Floripa",
@@ -83,7 +97,8 @@
               "nome": "Chopp do Gus",
               "bairro": "Córrego Grande",
               "programacao": "Bar com bandas cover de pop/rock",
-              "status": "Ativo"
+              "status": "Ativo",
+              "pagina": "chopp-do-gus"
             },
             {
               "nome": "Stage Music Park",
@@ -95,13 +110,17 @@
               "nome": "Teatro Ademir Rosa (CIC)",
               "bairro": "Agronômica",
               "programacao": "Teatro: concertos da Camerata (incl. repertório de rock), shows",
-              "status": "Ativo"
+              "status": "Ativo",
+              "foto": "/img/bandas/parafuso-silvestre/turne-teatro-ademir-rosa.webp",
+              "foto_credito": "Foto: Ajmcbarreto, CC BY-SA 4.0, via Wikimedia Commons",
+              "foto_fonte": "https://commons.wikimedia.org/wiki/File:Teatro_do_CIC_Ademir_Rosa_-_1.jpg"
             },
             {
               "nome": "General Lee",
               "bairro": "Trindade (R. Cônego Bernardo, 101)",
               "programacao": "Taberna que recebia especiais de metal e tributos",
-              "status": "A confirmar"
+              "status": "A confirmar",
+              "pagina": "general-lee-redneck-pub"
             }
           ],
           "bandas": [

@@ -46,7 +46,31 @@ REGIOES = [
 ]
 # Fotos, Spotify, links de compra e outros campos que não vêm nas tabelas: src/_data/cenas_extra.json, por tipo e nome
 EXTRA = json.loads((R / "src" / "_data" / "cenas_extra.json").read_text(encoding="utf-8")) if (R / "src" / "_data" / "cenas_extra.json").exists() else {}
-def extra(tipo, nome, item):
+# casas da cena que já têm página em /casas/ (src/_data/casas.json): ganham o link e a foto da casa
+_CASAS = json.loads((R / "src" / "_data" / "casas.json").read_text(encoding="utf-8")).get("casas", [])
+_CASA_POR_NOME = {}
+for _c in _CASAS:
+    if _c.get("slug") and _c.get("ativa", True) is not False:
+        for _n in [_c["nome"]] + list(_c.get("nomes_na_agenda") or []):
+            _CASA_POR_NOME[slug(_n).replace("-", "")] = _c
+def casa_do_site(nome, cidade=""):
+    k = slug(nome).replace("-", "")
+    mesma = lambda c: not cidade or slug(c.get("cidade", "")) == cidade
+    if k in _CASA_POR_NOME and mesma(_CASA_POR_NOME[k]):
+        return _CASA_POR_NOME[k]
+    for chave, c in _CASA_POR_NOME.items():  # "John Bull Pub Floripa" x "John Bull Floripa", só na mesma cidade
+        if len(chave) > 6 and (chave in k or k in chave) and mesma(c):
+            return c
+    return None
+def extra(tipo, nome, item, cidade=""):
+    if tipo == "casas":
+        c = casa_do_site(nome, cidade)
+        if c:
+            item["pagina"] = c["slug"]
+            f = c.get("foto") or c.get("foto_url")
+            if f:
+                item["foto"] = f
+                item["foto_credito"] = c.get("credito") or ""
     item.update(EXTRA.get(tipo, {}).get(slug(nome), {}))
     return item
 
@@ -65,7 +89,7 @@ for reg in REGIOES:
             if len(c) < 4: continue
             prog, status = limpa(c[2]), limpa(c[3])
             if re.search(r"fechad|não é casa", (prog + " " + status).lower()): continue
-            casas.append(extra("casas", limpa(c[0]), {"nome": limpa(c[0]), "bairro": limpa(c[1]), "programacao": prog, "status": status.split(" — ")[0]}))
+            casas.append(extra("casas", limpa(c[0]), {"nome": limpa(c[0]), "bairro": limpa(c[1]), "programacao": prog, "status": status.split(" — ")[0]}, sl))
         bandas = []
         for r in csv.reader(open(E / f"2026-12-09-bandas-{sl}.csv", encoding="utf-8"), delimiter=";"):
             if len(r) < 3 or r[0].lower() == "nome": continue

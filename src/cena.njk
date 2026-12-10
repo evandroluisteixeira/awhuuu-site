@@ -13,7 +13,7 @@ descricao: "O mapa das cenas de rock, lugar por lugar: casas e bares, bandas loc
       {% for r in cenas.regioes %}
       {%- set nc = 0 %}{% set nb = 0 %}{% set nl = 0 %}{% for c in r.cidades %}{% set nc = nc + c.casas.length %}{% set nb = nb + c.bandas.length %}{% set nl = nl + c.lojas.length %}{% endfor %}
       <li><a class="cartao-cena" href="/cena/{{ r.slug }}/">
-        {% if r.foto %}<img src="{{ r.foto }}" alt="" loading="lazy">{% endif %}
+        <span class="capa-cena"><img src="{{ r.foto or '/img/personagens/lobo-uivo-telhado.webp' }}" alt="" loading="lazy"></span>
         <span class="miudo">{{ r.pais_iso | bandeira }} {{ [r.estado, r.pais] | select | join(", ") }}</span>
         <strong>{{ r.nome }}</strong>
         <span class="miudo">{{ r.cidades.length }} cidades · {{ nc }} casas e bares · {{ nb }} bandas · {{ nl }} lojas de discos</span>

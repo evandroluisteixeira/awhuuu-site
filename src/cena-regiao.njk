@@ -21,31 +21,37 @@
       <a class="botao contorno" href="/agenda/?de=cena">Agenda de shows</a>
     </nav>
 
+    <figure class="banner-cena">
+      <img src="{{ reg.foto or '/img/personagens/lobo-uivo-telhado.webp' }}" alt="{{ reg.foto_alt or 'Ilustração: o lobo uivando num telhado sobre a cidade à noite' }}">
+      <figcaption>{{ reg.foto_credito or 'Ilustração: Awhuuu! (imagem gerada com IA)' }}</figcaption>
+    </figure>
+
+    {% macro topo(x, href, sub, n) %}{% if href %}<a class="cena-topo" href="{{ href }}">{% else %}<span class="cena-topo">{% endif %}{% if x.foto %}<img src="{{ x.foto }}" alt="{{ x.nome }}" loading="lazy" referrerpolicy="no-referrer">{% else %}<span class="letreiro neon-{{ n % 3 }}{{ ' longo' if x.nome | length > 24 else (' medio' if x.nome | length > 14 else '') }}"><span class="letreiro-nome">{{ x.nome }}</span>{% if sub %}<span class="letreiro-sub">{{ sub }}</span>{% endif %}</span>{% endif %}{% if href %}</a>{% else %}</span>{% endif %}{% endmacro %}
+    {% macro credito(x) %}{% if x.foto and x.foto_credito %}<p class="credito-foto">{% if x.foto_fonte %}<a href="{{ x.foto_fonte }}" target="_blank" rel="noopener">{{ x.foto_credito }}</a>{% else %}{{ x.foto_credito }}{% endif %}</p>{% endif %}{% endmacro %}
+
     {% for c in reg.cidades %}
     <section class="cena-cidade" id="{{ c.slug }}" aria-labelledby="t-{{ c.slug }}">
       <h2 id="t-{{ c.slug }}" class="sub-pag">{{ c.nome }}</h2>
       {% for p in c.resumo %}<p class="cena-resumo">{{ p }}</p>{% endfor %}
 
-      {% macro midia(x) %}{% if x.foto %}<figure class="midia-hub"><img src="{{ x.foto }}" alt="{{ x.nome }}" loading="lazy" referrerpolicy="no-referrer">{% if x.foto_credito %}<figcaption>{% if x.foto_fonte %}<a href="{{ x.foto_fonte }}" target="_blank" rel="noopener">{{ x.foto_credito }}</a>{% else %}{{ x.foto_credito }}{% endif %}</figcaption>{% endif %}</figure>{% endif %}{% endmacro %}
-
       {% if c.casas.length %}
-      <h3>Casas e bares de rock</h3>
-      <ul class="cartoes-hub">{% for k in c.casas %}<li>{{ midia(k) }}<div><strong>{% if k.pagina %}<a href="/casas/{{ k.pagina }}/">{{ k.nome }}</a>{% else %}{{ k.nome }}{% endif %}</strong>{% if k.status %} <span class="selo-escala">{{ k.status }}</span>{% endif %}<p class="miudo">{{ k.bairro }}</p><p>{{ k.programacao }}</p>{% if k.instagram %}<p><a class="miudo" href="{{ k.instagram }}" target="_blank" rel="noopener">Instagram</a></p>{% endif %}</div></li>{% endfor %}</ul>
+      <div class="cab-secao-cena"><img src="/img/personagens/lobo-lapa-circo.webp" alt=""><div><h3>Casas e bares de rock</h3><p>{{ c.casas.length }} {{ "lugar" if c.casas.length == 1 else "lugares" }} onde o rock acontece em {{ c.nome }}</p></div></div>
+      <ul class="cartoes-cena">{% for k in c.casas %}<li>{{ topo(k, ('/casas/' + k.pagina + '/') if k.pagina else '', (k.bairro.split('(')[0] | trim) if k.bairro and k.bairro != 'bairro a confirmar' else c.nome, loop.index0) }}<div class="corpo"><strong>{% if k.pagina %}<a href="/casas/{{ k.pagina }}/">{{ k.nome }}</a>{% else %}{{ k.nome }}{% endif %}</strong>{% if k.status %} <span class="selo-escala">{{ k.status }}</span>{% endif %}<p class="miudo">{{ k.bairro }}</p><p>{{ k.programacao }}</p>{% if k.instagram %}<p><a class="miudo" href="{{ k.instagram }}" target="_blank" rel="noopener">Instagram</a></p>{% endif %}{{ credito(k) }}</div></li>{% endfor %}</ul>
       {% endif %}
 
       {% if c.bandas.length %}
-      <h3>Bandas da cidade</h3>
-      <ul class="cartoes-hub cena-bandas">{% for b in c.bandas %}<li>{{ midia(b) }}<div><strong>{% if b.pagina %}<a href="/bandas/{{ b.pagina }}/">{{ b.nome }}</a>{% else %}{{ b.nome }}{% endif %}</strong><span>{{ b.estilo }}{% if b.inicio %} · desde {{ b.inicio }}{% endif %}</span><p class="links-cena">{% if b.spotify %}<a href="{{ b.spotify }}" target="_blank" rel="noopener">Ouvir no Spotify</a>{% endif %}{% if b.instagram %}<a href="{{ b.instagram }}" target="_blank" rel="noopener">Instagram</a>{% endif %}{% if b.bandcamp %}<a href="{{ b.bandcamp }}" target="_blank" rel="noopener">Bandcamp</a>{% endif %}</p></div></li>{% endfor %}</ul>
+      <div class="cab-secao-cena"><img src="/img/personagens/lobo-guitarra-quarto.webp" alt=""><div><h3>Bandas da cidade</h3><p>{{ c.bandas.length }} {{ "banda" if c.bandas.length == 1 else "bandas" }} de {{ c.nome }}</p></div></div>
+      <ul class="cartoes-cena">{% for b in c.bandas %}<li>{{ topo(b, ('/bandas/' + b.pagina + '/') if b.pagina else '', b.estilo, loop.index0 + 1) }}<div class="corpo"><strong>{% if b.pagina %}<a href="/bandas/{{ b.pagina }}/">{{ b.nome }}</a>{% else %}{{ b.nome }}{% endif %}</strong><p class="miudo">{{ b.estilo }}{% if b.inicio %} · desde {{ b.inicio }}{% endif %}</p><p class="links-cena">{% if b.spotify %}<a href="{{ b.spotify }}" target="_blank" rel="noopener">Ouvir no Spotify</a>{% endif %}{% if b.instagram %}<a href="{{ b.instagram }}" target="_blank" rel="noopener">Instagram</a>{% endif %}{% if b.bandcamp %}<a href="{{ b.bandcamp }}" target="_blank" rel="noopener">Bandcamp</a>{% endif %}</p>{{ credito(b) }}</div></li>{% endfor %}</ul>
       {% endif %}
 
       {% if c.lojas.length %}
-      <h3>Lojas de discos</h3>
-      <ul class="cartoes-hub">{% for l in c.lojas %}<li>{{ midia(l) }}<div><strong>{{ l.nome }}</strong><p class="miudo">{{ l.bairro }}</p><p>{{ l.foco }}</p><p class="links-cena">{% if l.link_compra %}<a href="{{ l.link_compra }}" target="_blank" rel="sponsored noopener">Comprar online</a>{% endif %}{% if l.instagram %}<a href="{{ l.instagram }}" target="_blank" rel="noopener">Instagram</a>{% endif %}</p></div></li>{% endfor %}</ul>
+      <div class="cab-secao-cena"><img src="/img/personagens/vampira-loja-de-discos.webp" alt=""><div><h3>Lojas de discos</h3><p>Onde garimpar vinil e CD em {{ c.nome }}</p></div></div>
+      <ul class="cartoes-cena">{% for l in c.lojas %}<li>{{ topo(l, '', 'Discos · ' + ((l.bairro.split('(')[0] | trim) if l.bairro else c.nome), loop.index0 + 2) }}<div class="corpo"><strong>{{ l.nome }}</strong><p class="miudo">{{ l.bairro }}</p><p>{{ l.foco }}</p><p class="links-cena">{% if l.link_compra %}<a href="{{ l.link_compra }}" target="_blank" rel="sponsored noopener">Comprar online</a>{% endif %}{% if l.instagram %}<a href="{{ l.instagram }}" target="_blank" rel="noopener">Instagram</a>{% endif %}</p>{{ credito(l) }}</div></li>{% endfor %}</ul>
       {% endif %}
 
       {% if c.tatuagem.length %}
-      <h3>Estúdios de tatuagem</h3>
-      <ul class="cartoes-hub">{% for t in c.tatuagem %}<li>{{ midia(t) }}<div><strong>{{ t.nome }}</strong><p class="miudo">{{ t.bairro }}</p><p>{{ t.foco }}</p>{% if t.instagram %}<p><a class="miudo" href="{{ t.instagram }}" target="_blank" rel="noopener">Instagram</a></p>{% endif %}</div></li>{% endfor %}</ul>
+      <div class="cab-secao-cena"><img src="/img/personagens/criatura-costurando.webp" alt=""><div><h3>Estúdios de tatuagem</h3><p>A tinta da cena em {{ c.nome }}</p></div></div>
+      <ul class="cartoes-cena">{% for x in c.tatuagem %}<li>{{ topo(x, '', 'Tatuagem · ' + (x.bairro or c.nome), loop.index0) }}<div class="corpo"><strong>{{ x.nome }}</strong><p class="miudo">{{ x.bairro }}</p><p>{{ x.foco }}</p>{% if x.instagram %}<p><a class="miudo" href="{{ x.instagram }}" target="_blank" rel="noopener">Instagram</a></p>{% endif %}{{ credito(x) }}</div></li>{% endfor %}</ul>
       {% endif %}
     </section>
     {% endfor %}

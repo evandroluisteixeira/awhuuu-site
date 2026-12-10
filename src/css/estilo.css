@@ -778,3 +778,33 @@ a.patch:focus-visible{outline-color:var(--sangue)}
 .grade-cenas{list-style:none;padding:0;margin:24px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
 .cartao-cena{display:flex;flex-direction:column;gap:6px;border:1px solid rgba(255,255,255,.2);padding:18px;text-decoration:none;color:inherit}.cartao-cena strong{font:400 1.8rem/1 var(--titulo)}.cartao-cena img{width:100%;aspect-ratio:16/9;object-fit:cover}
 .links-cena{display:flex;flex-wrap:wrap;gap:12px;font-size:.85em}
+
+/* letreiro: cabeçalho de card sem foto (casas, lojas, cena) — nome em neon sobre parede de tijolo */
+.letreiro{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;height:100%;min-height:150px;padding:18px 16px;text-align:center;background:#0c0a09 url(/img/texturas/tijolos.webp) center/cover;overflow:hidden;--neon:255,48,40}
+.letreiro::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 46%,rgba(var(--neon),.2),transparent 62%);pointer-events:none}
+.letreiro-nome{position:relative;z-index:1;font-family:var(--titulo);font-size:clamp(24px,2.8vw,36px);line-height:1.02;text-transform:uppercase;color:#fff4e2;text-shadow:0 0 3px #fff,0 0 9px rgb(var(--neon)),0 0 20px rgb(var(--neon)),0 0 38px rgba(var(--neon),.75);max-width:95%;overflow-wrap:anywhere}
+.letreiro-sub{position:relative;z-index:1;font:700 11px/1 "Space Mono",monospace;letter-spacing:.22em;text-transform:uppercase;color:rgb(var(--neon));opacity:.9}
+.neon-1{--neon:255,166,48}.neon-2{--neon:244,212,154}
+.casa .foto-show .letreiro{min-height:0}
+.banner-cena{position:relative;margin:24px 0 8px;aspect-ratio:16/6;overflow:hidden;border:1px solid var(--linha)}
+.banner-cena img{width:100%;height:100%;object-fit:cover;object-position:center 35%;display:block}
+.banner-cena figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 18px 12px;background:linear-gradient(transparent,rgba(8,8,8,.9));font:700 11px/1.4 "Space Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--sepia)}
+.cab-secao-cena{display:flex;align-items:center;gap:16px;margin:34px 0 14px}
+.cab-secao-cena img{width:86px;height:86px;object-fit:cover;border-radius:50%;border:2px solid var(--sepia);flex:none}
+.cab-secao-cena h3{margin:0}
+.cab-secao-cena p{margin:2px 0 0;font-size:.85em;opacity:.8}
+.cartoes-cena{list-style:none;padding:0;margin:0 0 18px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.cartoes-cena>li{display:flex;flex-direction:column;border:1px solid var(--linha);background:var(--noite)}
+.cartoes-cena .cena-topo{aspect-ratio:16/8;display:block;width:100%;text-decoration:none;overflow:hidden}
+.cartoes-cena .cena-topo img{width:100%;height:100%;object-fit:cover;display:block}
+.cartoes-cena .cena-topo .letreiro{min-height:0}
+.cartoes-cena .letreiro-nome{font-size:clamp(20px,2.2vw,28px)}
+.letreiro.medio .letreiro-nome{font-size:clamp(20px,2.2vw,28px)}
+.letreiro.longo .letreiro-nome{font-size:clamp(17px,1.8vw,22px)}
+.cartoes-cena .letreiro.longo .letreiro-nome{font-size:clamp(15px,1.5vw,19px)}
+.letreiro-sub{max-width:92%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cartoes-cena .corpo{padding:12px 14px 14px}
+.cartoes-cena .corpo p{margin:4px 0}
+.cartoes-cena .credito-foto{font-size:10px;opacity:.7}
+.cartao-cena .capa-cena{position:relative;margin:-18px -18px 6px}
+.cartao-cena .capa-cena img{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
