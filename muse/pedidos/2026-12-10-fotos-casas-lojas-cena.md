@@ -84,8 +84,13 @@ Em 10/12 a página /casas/ e a /cena/ ganharam um letreiro em neon no topo de ca
 | Centro de Eventos Fênix (antigo Petry / Arena Fênix) | Biguaçu |
 | Praça Nereu Ramos e Auditório da Prefeitura (espaços municipais) | Biguaçu |
 
-## Regras de imagem (as mesmas dos pacotes de banda)
+## Regras de imagem
 
-- Licença livre (Wikimedia Commons e afins) ou foto do perfil oficial da própria casa/loja com o crédito "Divulgação" e o link do post; nada de foto de pessoa real como assunto principal.
+**Decisão do Evandro (10/12, 10h33): para casas, lojas e lugares da Cena, pode usar foto de divulgação sem pedir autorização.** Foto de divulgação é a que a própria casa ou loja publica para se divulgar: perfil oficial no Instagram ou Facebook, site oficial, press kit, perfil da casa no Google (fotos postadas pelo dono). Não é preciso contatar ninguém.
+
+- Crédito a exibir: "Divulgação" + o nome da casa (ex.: "Divulgação / Célula Showcase"), e no `fontes.md` o link exato do post ou da página de onde saiu.
+- Foto postada por cliente no Google Maps ou em perfil de terceiro **não** é divulgação: o autor é a pessoa, e o crédito é o nome dela ("Foto: Fulano / Google Maps"). Prefira a da casa.
+- Licença livre (Wikimedia Commons e afins) continua valendo, como nos pacotes de banda.
+- Nada de foto de pessoa real como assunto principal (rosto de público ou de músico em destaque); fachada, palco, interior, balcão, prateleira de discos.
 - Uma pasta por lote: `muse/entregas/imagens-casas-<lote>/`, com os arquivos e um `fontes.md` (arquivo, lugar, autor, licença, crédito a exibir, página de origem).
 - Pode mandar em lotes pequenos (cinco ou dez por vez). A operação converte para webp, guarda em `src/img/casas/` e preenche `foto`, `credito` e `foto_fonte` em `src/_data/casas.json` (casas) ou em `src/_data/cenas_extra.json` (lojas e lugares da Cena).
