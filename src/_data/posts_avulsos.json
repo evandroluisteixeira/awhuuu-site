@@ -464,31 +464,6 @@
    "titulo": "Último Bonde de 11 a 13/12"
   },
   {
-   "id": "avulso:20261212T1700:facebook",
-   "quando": "2026-12-12T17:00",
-   "rede": "facebook",
-   "tipo": "post",
-   "texto": "A loja do lobo 🐺 Camiseta Lobo da Lua Cheia, caneca preta e ecobag, mais os achados das lojas parceiras, tudo num lugar só.\n\nhttps://awhuuu.com.br/loja/\n\n#rock #camisetaderock #presentedenatal #awhuuu",
-   "pasta": "natal/loja"
-  },
-  {
-   "id": "avulso:20261212T1700:instagram",
-   "quando": "2026-12-12T17:00",
-   "rede": "instagram",
-   "tipo": "post",
-   "texto": "A loja do lobo 🐺 Camiseta Lobo da Lua Cheia, caneca preta e ecobag, mais os achados das lojas parceiras, tudo num lugar só. Arrasta →\n\n💬 Comenta LOBO e o link chega no seu direct. Ou pelo link na bio.\n\n#rock #camisetaderock #presentedenatal #awhuuu",
-   "pasta": "natal/loja"
-  },
-  {
-   "id": "avulso:20261212T1700:tiktok",
-   "quando": "2026-12-12T17:30",
-   "rede": "tiktok",
-   "tipo": "post",
-   "texto": "A loja do lobo 🐺 Camiseta, caneca, ecobag e os achados. Link na bio. #rock #camisetaderock #awhuuu",
-   "pasta": "natal/loja/tiktok",
-   "titulo": "A loja do lobo"
-  },
-  {
    "id": "avulso:20261212T1800:facebook",
    "quando": "2026-12-11T18:00",
    "rede": "facebook",
@@ -521,6 +496,31 @@
    ],
    "titulo": "Último Bonde",
    "ia": true
+  },
+  {
+   "id": "avulso:20261212T1700:facebook",
+   "quando": "2026-12-12T17:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "A loja do lobo 🐺 Camiseta Lobo da Lua Cheia, caneca preta e ecobag, mais os achados das lojas parceiras, tudo num lugar só.\n\nhttps://awhuuu.com.br/loja/\n\n#rock #camisetaderock #presentedenatal #awhuuu",
+   "pasta": "natal/loja"
+  },
+  {
+   "id": "avulso:20261212T1700:instagram",
+   "quando": "2026-12-12T17:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "A loja do lobo 🐺 Camiseta Lobo da Lua Cheia, caneca preta e ecobag, mais os achados das lojas parceiras, tudo num lugar só. Arrasta →\n\n💬 Comenta LOBO e o link chega no seu direct. Ou pelo link na bio.\n\n#rock #camisetaderock #presentedenatal #awhuuu",
+   "pasta": "natal/loja"
+  },
+  {
+   "id": "avulso:20261212T1700:tiktok",
+   "quando": "2026-12-12T17:30",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "A loja do lobo 🐺 Camiseta, caneca, ecobag e os achados. Link na bio. #rock #camisetaderock #awhuuu",
+   "pasta": "natal/loja/tiktok",
+   "titulo": "A loja do lobo"
   },
   {
    "id": "avulso:20261213T1800:facebook",
@@ -610,6 +610,33 @@
    ],
    "titulo": "Paul is dead: o boato",
    "ia": true
+  },
+  {
+   "id": "avulso:20270120T2000:instagram",
+   "quando": "2027-01-20T20:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "pasta": "janeiro/ozzy-45",
+   "ia": true,
+   "texto": "Há 45 anos, em 20 de janeiro de 1982, em Des Moines, um garoto de 17 anos jogou no palco um morcego que tinha guardado duas semanas no freezer. Ozzy achou que era de borracha e mordeu. A história real, com nome, hospital e conta, é melhor que a lenda.\n\nMondo Bizarro. A história completa no link da bio.\n💬 Comenta LOBO e o link chega no seu direct.\n\n#ozzyosbourne #blacksabbath #heavymetal #mondobizarro #awhuuu"
+  },
+  {
+   "id": "avulso:20270120T2000:facebook",
+   "quando": "2027-01-20T20:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "pasta": "janeiro/ozzy-45",
+   "texto": "Há 45 anos, em 20 de janeiro de 1982, em Des Moines, um garoto de 17 anos jogou no palco um morcego que tinha guardado duas semanas no freezer. Ozzy achou que era de borracha e mordeu. A história real, com nome, hospital e conta, é melhor que a lenda.\n\nMondo Bizarro. A história completa: https://awhuuu.com.br/mondo-bizarro/ozzy-e-o-morcego/?de=fb\n\n#ozzyosbourne #heavymetal #awhuuu"
+  },
+  {
+   "id": "avulso:20270120T2030:tiktok",
+   "quando": "2027-01-20T20:30",
+   "rede": "tiktok",
+   "tipo": "post",
+   "pasta": "janeiro/ozzy-45/tiktok",
+   "ia": true,
+   "titulo": "Há 45 anos: Ozzy e o morcego de Des Moines",
+   "texto": "Há 45 anos, Ozzy mordeu um morcego que achou que era de borracha 🐺 História completa no link da bio. #ozzyosbourne #heavymetal #awhuuu"
   }
  ]
 }
