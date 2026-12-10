@@ -17,6 +17,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # o vigia dispara os robôs semanais que o GitHub pulou (aprovado pelo Evandro, 10/12)
 
 concurrency:
   group: dados-do-site
@@ -35,6 +36,10 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
         run: python scripts/fila_buffer.py
+      - name: Vigia dos robôs semanais (dispara o que o GitHub pulou)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/vigia.py || true
       - name: Gravar o estado
         run: |
           git add src/_data/fila.json src/_data/fila_estado.json

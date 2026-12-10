@@ -209,4 +209,4 @@ Conferência do Muse na quinta 17/12 de manhã: o Bonde rodou (rodada verde em "
 
 Ensaio feito em 10/12 numa cópia: o Bonde de 18/12 sai com 6 shows (SC), 3 posts, marcações @tribusbarbc, @johnbullfloripa, @hangar7musicbar. Corrigido no ensaio: com 4 cidades ou mais, o título do cartão 2 cobria a lista; agora vira "Santa Catarina".
 
-Pendente de aprovação do Evandro: um vigia (scripts/vigia.py, pronto na área da operação, não enviado) que o robô de publicação chamaria a cada rodada para disparar sozinho os robôs semanais pulados. Mexe no gatilho de um robô, por isso espera o sim dele.
+VIGIA LIGADO (aprovado pelo Evandro, 10/12 17h51): a cada rodada do robô de publicação, scripts/vigia.py confere agenda, garimpo, preços, bilhete e Bonde; se a hora de um deles passou há mais de 50 min e há menos de 2 dias, e ele não rodou desde então, o vigia o dispara (o bilhete não é refeito se o da próxima sexta já existe). Aparece no passo "Vigia dos robôs semanais" da rodada de "Publicar nas redes". A tabela acima continua valendo como conferência.
