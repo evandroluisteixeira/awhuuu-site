@@ -75,8 +75,10 @@ if len(shows) > MAX_SHOWS:
     shows = sorted((sc + [s for s in shows if s.get('estado') != 'SC'])[:MAX_SHOWS], key=lambda s: (s['data'], s.get('hora', '')))
 if not titulo_lista:
     ufs = {s.get('estado') for s in shows}
-    if ufs == {'SC'} or len({s['cidade'] for s in shows}) <= 3:
+    if len({s['cidade'] for s in shows}) <= 3:
         titulo_lista = None
+    elif ufs == {'SC'}:  # 4 cidades ou mais quebravam em 3 linhas e cobriam a lista (teste de 18/12)
+        titulo_lista = 'Santa Catarina'
     elif 'SC' in ufs:
         titulo_lista = 'Santa Catarina e pelo Brasil'
     else:
@@ -125,7 +127,7 @@ for s in shows:
 lista = pagina(f"""<div class='cab'><div class='k'>ESTE FIM DE SEMANA</div><h2>{html.escape(titulo_lista or lista_cidades(cidades)).upper()}</h2></div><div class='ls'>{linhas}</div>""", 2,
 f""".cab{{position:absolute;top:210px;left:72px;right:72px}}
 .k{{font-family:Stencil;font-size:40px;color:{VERM}}}
-.cab h2{{font-family:Anton;font-size:76px;line-height:1.05;margin-top:10px}}
+.cab h2{{font-family:Anton;font-size:76px;line-height:1.05;margin-top:10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}
 .ls{{position:absolute;top:440px;left:72px;right:72px}}
 .l{{display:grid;grid-template-columns:190px 1fr;border-top:1px solid #3a3330;padding:18px 0 16px}}
 .d{{font-family:Stencil;font-size:34px;color:{VERM};padding-top:6px}}

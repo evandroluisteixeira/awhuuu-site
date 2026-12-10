@@ -192,3 +192,21 @@ Grupos muito grandes postam 90+ por dia: o post afunda rápido, então vale mais
 - **Conta de anúncios (28/11):** "Awhuuu Anúncios", ID 120252203576620573, dentro do portfólio awhuuu, paga com o Visa final 0602 do portfólio. A conta pessoal 100659109 fica sem uso.
 - **Pixel no site (28/11):** o pixel 1692576735597673 está no awhuuu.com.br, mas só liga depois que a pessoa aceita no aviso de cookies (LGPD). Eventos: PageView, ViewContent nas matérias e o evento próprio CliqueLoja quando alguém sai para Amazon, Mercado Livre, Magalu ou Uma Penca. O pixel está conectado à conta Awhuuu Anúncios. O domínio awhuuu.com.br está verificado no portfólio (metatag facebook-domain-verification no base.njk; não remover). A explicação está na página /privacidade/#pixel.
 - **Decisão de 28/11:** por enquanto, nada de anúncio pago para camisetas, canecas e ecobag. O primeiro teste é de R$ 150 em 10 dias, só para as matérias Kit do lobo (5/12) e Presente de lobo (6/12), que ganham comissão de afiliado. Os produtos próprios seguem só no orgânico, em 3 posts por semana.
+
+## Robôs até 17/12 sem a operação (deixado em 10/12, fim de cota do Claude)
+
+O agendamento do GitHub pula rodadas: em 10/12 o Bonde e o garimpo de quinta nem começaram (a operação disparou garimpo e preços à mão). Por isso, conferir em github.com/evandroluisteixeira/awhuuu-site/actions e, se a rodada do dia não aparecer até a hora-limite, abrir o robô e clicar em "Run workflow" (ramo main, campos vazios):
+
+| Robô (nome no Actions) | Quando deveria rodar | Hora-limite para disparar à mão | Se falhar (X vermelho) |
+|---|---|---|---|
+| Publicar nas redes | várias vezes por dia e a cada envio ao main | se a última rodada tiver mais de 12 h | rodar de novo; se repetir, conferir no Buffer se o segredo BUFFER_API_KEY expirou |
+| Agenda (agenda.yml) | segunda 7h23 | segunda 12h | rodar de novo uma vez; se repetir, o Bonde de quinta sai com a agenda da semana anterior (aceitável) |
+| Garimpo (garimpo.yml) e Preços (precos.yml) | segunda e quinta ~7h | mesmo dia, 14h | Preços com X vermelho no passo "Avisar se há reposição urgente" é aviso de estoque, não erro: ver o resumo da rodada |
+| Bilhete do Lobo (bilhete.yml) | quarta 10h23 | quarta 15h | rodar de novo; o .md/.html sai em substack/bilhete-<sexta>.md |
+| Último Bonde (bonde.yml) | quinta 10h17 | quinta 12h | rodar de novo; se "Sem shows", não há post (normal); depois conferir no Buffer os 3 posts da sexta 12h |
+
+Conferência do Muse na quinta 17/12 de manhã: o Bonde rodou (rodada verde em "Último Bonde" depois das 10h17 e commit "Último Bonde: carrossel do fim de semana na fila" com img/posts/bonde/2026-12-18/); se não rodou até 12h, Run workflow; depois abrir as 3 imagens e conferir que os posts bonde:2026-12-18 entraram no Buffer (sexta 12h IG/FB, 12h30 TikTok).
+
+Ensaio feito em 10/12 numa cópia: o Bonde de 18/12 sai com 6 shows (SC), 3 posts, marcações @tribusbarbc, @johnbullfloripa, @hangar7musicbar. Corrigido no ensaio: com 4 cidades ou mais, o título do cartão 2 cobria a lista; agora vira "Santa Catarina".
+
+Pendente de aprovação do Evandro: um vigia (scripts/vigia.py, pronto na área da operação, não enviado) que o robô de publicação chamaria a cada rodada para disparar sozinho os robôs semanais pulados. Mexe no gatilho de um robô, por isso espera o sim dele.
