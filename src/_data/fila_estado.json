@@ -376,6 +376,21 @@
    "situacao": "no_buffer",
    "buffer": "6b19d58cc48a8497395fbdab",
    "em": "2026-12-09T19:26-03:00"
+  },
+  "achado:kit-guitarra-bravo:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b1a3f55eaf8fcd7aca8f74f",
+   "em": "2026-12-10T02:57-03:00"
+  },
+  "achado:kit-guitarra-bravo:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b1a3f55563a660e279ed335",
+   "em": "2026-12-10T02:57-03:00"
+  },
+  "materia:the-number-of-the-beast:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b1a3f56263843d08b43341b",
+   "em": "2026-12-10T02:57-03:00"
   }
  }
 }
