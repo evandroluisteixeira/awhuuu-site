@@ -11,6 +11,18 @@ Pedido do Evandro em 10/12: mais destaques no @awhuuu.rock (hoje só existe o de
 - **Capas dos destaques** prontas em `img/destaques/`: `comece-aqui.jpg`, `materias.jpg`, `achados.jpg`, `cena.jpg`, `agenda.jpg` e `videos.jpg` (1080x1920, ilustração da casa dentro do círculo).
 - O Instagram só deixa pôr em destaque um story que já saiu do ar (24 h depois, ele vai para o arquivo). Por isso a parte manual é semanal.
 
+## Link e mensagem no story (10/12, 15h21, pedido do Evandro)
+
+O story publicado por programa não aceita adesivo de link, e story não tem comentário. A saída é a resposta ao story: o Beacons tem regra própria para isso ("Story & DM Smart Reply", palavra-gatilho na resposta do story ou na mensagem direta).
+- Os stories de achado (vídeo novo em `img/posts/achados/story/`, sem preço) dizem **RESPONDE LOBO — o link chega no seu direct**.
+- Os stories de matéria dizem **RESPONDE UIVO — o link da história chega no seu direct**.
+
+**Configurar no Beacons (Marketing > Smart Reply > Add new Story & DM Smart Reply), na conta @awhuuu já conectada:**
+1. Palavra **LOBO** → mensagem "O achado do lobo de hoje 🐺" com botão "Ver o achado" → `https://awhuuu.com.br/ir/hoje/` (leva direto à loja do achado do dia).
+2. Palavra **UIVO** → mensagem "A história mais nova do Awhuuu! 🐺" com botão "Ler a história" → `https://awhuuu.com.br/ir/ultima/` (leva à matéria mais recente).
+Depois, testar: responder um story com LOBO e outro com UIVO de uma conta pessoal e conferir o direct. Registrar no painel.
+As regras de comentário que já existem ficam como estão.
+
 ## O que pedimos ao Muse
 
 ### Uma vez (a partir de 12/12, quando o primeiro story já estiver no arquivo)

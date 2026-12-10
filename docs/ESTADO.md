@@ -116,7 +116,7 @@ Regra de foco: o que não está aqui não está sendo feito.
 ## Stories e destaques do Instagram (10/12, pedido do Evandro)
 - O robô (scripts/fila_buffer.py) agenda stories no Instagram: matéria com carrossel = story 3 h depois do post, se existir img/posts/<pasta>/story.jpg; achado = o mesmo vídeo às 17h. Story que falha no Buffer fica como "erro" no fila_estado.json e não trava a fila.
 - story.jpg: rodar `python3 ferramentas/arte/stories.py materias` depois de gerar um carrossel novo (só cria o que falta). Capas dos destaques: `stories.py capas` -> img/destaques/.
-- A API do Buffer não põe link sticker em story automático (o campo "link" do Instagram é do Shop Grid): o story diz "link na bio".
+- A API do Buffer não põe link sticker em story automático (o campo "link" do Instagram é do Shop Grid). Saída (10/12): resposta ao story pelo Beacons (regra Story & DM). Story de achado = vídeo de img/posts/achados/story/<id>.mp4 (ferramentas/video/story_achado.py; achados_auto.py já gera junto), chamada RESPONDE LOBO, sem preço -> Beacons manda /ir/hoje/. Story de matéria diz RESPONDE UIVO -> Beacons manda /ir/ultima/ (redireciona para a matéria mais nova). Achado sem story.mp4 não ganha story.
 - Destaque não se cria por API. Rotina do Muse (segunda): pôr os stories arquivados da semana nos destaques Matérias e Achados (pedido muse/pedidos/2026-12-10-destaques-instagram.md). Cena e Agenda esperam os stories próprios.
 
 ## Mercado Livre: como o link de afiliado funciona (9/12, conferido no Gerador)

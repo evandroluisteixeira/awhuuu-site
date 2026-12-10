@@ -57,16 +57,20 @@ def story_materia(c):
     ed = EDS.get(c.get("editoria", ""), "")
     kicker = ("NOVA NO AWHUUU!" + (f" · {ed.upper()}" if ed else ""))
     d.text((SW // 2, 170), kicker, font=A.fonte("monob", 34), fill=A.SANGUE, anchor="mm")
-    im = Image.open(card).convert("RGB").resize((920, 1150), Image.LANCZOS)
-    out.paste(im, (80, 240))
-    d.rectangle((80, 240, 999, 1389), outline=A.OSSO, width=3)
+    im = Image.open(card).convert("RGB").resize((840, 1050), Image.LANCZOS)
+    out.paste(im, (120, 230))
+    d.rectangle((120, 230, 959, 1279), outline=A.OSSO, width=3)
     tit = c.get("title", "")
-    f = A.fonte("anton", 70)
-    linhas = textwrap.wrap(tit, 26)[:3]
-    y = 1470
+    f = A.fonte("anton", 60)
+    linhas = textwrap.wrap(tit, 30)
+    if len(linhas) > 3:
+        linhas = textwrap.wrap(tit.split(":")[0], 30)[:3]
+    y = 1350
     for l in linhas:
-        d.text((SW // 2, y), l, font=f, fill=A.OSSO, anchor="mm"); y += 84
-    d.text((SW // 2, max(y + 40, 1760)), "A história completa: link na bio", font=A.fonte("mono", 36), fill=A.SEPIA, anchor="mm")
+        d.text((SW // 2, y), l, font=f, fill=A.OSSO, anchor="mm"); y += 72
+    y = max(y + 30, 1590)
+    d.text((SW // 2, y), "RESPONDE UIVO", font=A.fonte("anton", 64), fill=A.SANGUE, anchor="mm")
+    d.text((SW // 2, y + 66), "o link da história chega no seu direct", font=A.fonte("mono", 32), fill=A.SEPIA, anchor="mm")
     saida = os.path.join(pasta, "story.jpg")
     out.save(saida, quality=88)
     return saida
@@ -77,9 +81,9 @@ if __name__ == "__main__":
         for n, (i, fy) in CAPAS.items():
             capa_destaque(n, i, fy); print("capa", n)
     else:
-        for f in sorted(glob.glob(os.path.join(A.RAIZ, "src/materias/*.md"))):
+        for f in sorted(glob.glob(os.path.join(A.RAIZ, "src/materias/*.md"))):  # --refazer: refaz todos
             c = frente(open(f, encoding="utf-8").read())
-            if c.get("carrossel") and not os.path.exists(os.path.join(A.RAIZ, "img/posts", c["carrossel"], "story.jpg")):
+            if c.get("carrossel") and ("--refazer" in sys.argv or not os.path.exists(os.path.join(A.RAIZ, "img/posts", c["carrossel"], "story.jpg"))):
                 s = story_materia(c)
                 if s: print("story", s)
 

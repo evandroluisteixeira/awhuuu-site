@@ -119,9 +119,11 @@ def montar_fila():
         fila.append({"id": f"achado:{a['id']}:facebook", "quando": quando(a["data"]).isoformat(), "rede": "facebook", "tipo": "reel",
                      "texto": base + f"🛒 Link direto: {SITE}/p/{pid}/{aviso}\n\n{tag} #achadinhos #rock #awhuuu",
                      "midias": [video], "titulo": f"Achado do lobo: {a['nome']}"[:90]})
-        # Story do achado (10/12): o mesmo vídeo às 17h, para o destaque "Achados"
-        fila.append({"id": f"achado:{a['id']}:story", "quando": (quando(a["data"]) + dt.timedelta(hours=5)).isoformat(), "rede": "instagram",
-                     "tipo": "story", "texto": "", "midias": [video]})
+        # Story do achado (10/12): às 17h, para o destaque "Achados". Usa a versão story do vídeo
+        # (img/posts/achados/story/<id>.mp4: chamada RESPONDE LOBO, sem preço), feita por ferramentas/video/story_achado.py
+        if os.path.exists(os.path.join(RAIZ, "img", "posts", "achados", "story", a["id"] + ".mp4")):
+            fila.append({"id": f"achado:{a['id']}:story", "quando": (quando(a["data"]) + dt.timedelta(hours=5)).isoformat(), "rede": "instagram",
+                         "tipo": "story", "texto": "", "midias": [RAW + f"img/posts/achados/story/{a['id']}.mp4"]})
         # TESTE (4/12, com o Evandro): achado no TikTok só segunda, quarta e sexta, 13h30 (o Bonde de sexta sai no TikTok às 12h30).
         # O TikTok não deixa link clicável abaixo de 1.000 seguidores. Desde 9/12 o post vai marcado como
         # conteúdo comercial pela API (isBrandedContent; produto próprio = isBrandOrganic) e a legenda também avisa.

@@ -17,6 +17,7 @@ O arquivo é src/_data/achadosDoLobo.json (ou uma lista solta de fichas). Cada f
       "foto": "https://... ou caminho no repositório",
       "personagem": "src/img/personagens/vampira-loja-de-discos.webp",
       "chamada": "LINK NA BIO",         # opcional
+      "linha_cta": "o link chega no seu direct",  # opcional: linha embaixo da chamada (versão story)
       "trilha": "ferramentas/video/trilhas/riff1.mp3",  # opcional: áudio próprio ou livre de direitos
       "trilha_inicio": 0,               # opcional: segundo da trilha onde começar
       "selo": "CD",                     # opcional: vai no carimbo no lugar do preço (vídeo sem preço)
@@ -98,9 +99,9 @@ def cartao_final(ficha):
     txt = ficha.get('chamada', 'LINK NA BIO')
     d.text(((W - d.textlength(txt, font=fc)) / 2, y), txt, font=fc, fill=SANGUE)
     fu = fonte('mono', 36)
-    for u in ('awhuuu.com.br/links', '@awhuuu.rock'):
-        y += 120 if u.startswith('aw') else 52
-        d.text(((W - d.textlength(u, font=fu)) / 2, y), u, font=fu, fill=OSSO if u.startswith('aw') else CINZA)
+    for i, u in enumerate((ficha['linha_cta'], '@awhuuu.rock') if ficha.get('linha_cta') else ('awhuuu.com.br/links', '@awhuuu.rock')):
+        y += 120 if i == 0 else 52
+        d.text(((W - d.textlength(u, font=fu)) / 2, y), u, font=fu, fill=OSSO if i == 0 else CINZA)
     return im.convert('RGB')
 
 
@@ -228,7 +229,7 @@ class Video:
             y = getattr(self, 'y_cta', 1545) - int(76 * pul) // 2
             d.text(((W - tw) / 2, y), txt, font=fc, fill=OSSO + (int(255 * a),))
             fu = fonte('mono', 30)
-            u = '@awhuuu.rock · awhuuu.com.br/links'
+            u = f.get('linha_cta') or '@awhuuu.rock · awhuuu.com.br/links'
             uw = d.textlength(u, font=fu)
             if y < 1560:
                 d.text(((W - uw) / 2, y + 96), u, font=fu, fill=CINZA + (int(255 * a),))

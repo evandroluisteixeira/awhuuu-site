@@ -238,6 +238,14 @@ def render(achado, pasta, banda, disco):
     json.dump([achado], open(tmp, "w", encoding="utf-8"), ensure_ascii=False)
     try:
         subprocess.run([sys.executable, os.path.join(RAIZ, "ferramentas", "video", "produto.py"), tmp, pasta], check=True)
+        # versão story (RESPONDE LOBO, sem preço), para o story das 17h e o destaque "Achados"
+        sys.path.insert(0, os.path.join(RAIZ, "ferramentas", "video"))
+        from story_achado import ficha_story, SAIDA
+        json.dump([ficha_story(achado)], open(tmp, "w", encoding="utf-8"), ensure_ascii=False)
+        subprocess.run([sys.executable, os.path.join(RAIZ, "ferramentas", "video", "produto.py"), tmp, SAIDA], check=True)
+        capa_story = os.path.join(SAIDA, achado["id"] + "-capa.jpg")
+        if os.path.exists(capa_story):
+            os.remove(capa_story)
         return True
     except subprocess.CalledProcessError as e:
         print(f"  vídeo falhou para {achado['id']}: {e}")

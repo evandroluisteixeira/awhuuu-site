@@ -1,0 +1,21 @@
+---
+# Matéria mais recente: destino do botão do direct do "Responde UIVO" (story das matérias, Beacons).
+permalink: /ir/ultima/
+eleventyExcludeFromCollections: true
+---
+{%- set m = collections.materias[0] -%}
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>A história mais nova do Awhuuu!</title>
+<meta http-equiv="refresh" content="0; url={{ m.url }}?de=story">
+<script>location.replace("{{ m.url }}?de=story");</script>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b0b0b;color:#f4d49a;font:16px/1.4 system-ui,sans-serif;text-align:center}a{color:#f4d49a}</style>
+</head>
+<body>
+<p>Abrindo a história mais nova… 🐺<br><a href="{{ m.url }}?de=story">{{ m.data.title }}</a></p>
+</body>
+</html>
