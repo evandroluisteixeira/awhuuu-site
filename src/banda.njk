@@ -32,16 +32,14 @@
       {% if img and banda.logo %}<img class="logo-banda fundo-{{ banda.logo_fundo or 'escuro' }}" src="{{ banda.logo }}" alt="Logotipo de {{ banda.nome }}" referrerpolicy="no-referrer">{% endif %}
       <h1>{{ banda.nome }}</h1>
       <p class="linha-fina">{% if banda.pais_iso %}<span class="bandeira" role="img" aria-label="{{ banda.pais }}">{{ banda.pais_iso | bandeira }}</span> {% endif %}{{ [banda.cidade, banda.pais] | select | join(", ") }}</p>
-      {% if banda.modelo == "v2" or banda.escala %}<p class="banda-meta">{% if banda.inicio and not pessoa %}<span>{{ banda.inicio | string | truncate(4, true, "") }}–{{ (banda.fim | string | truncate(4, true, "")) if banda.fim else "hoje" }}</span>{% endif %}{% if banda.escala %}<span class="selo-escala">{{ banda.escala }}</span>{% endif %}{% if banda.selo %}<span class="selo-escala">{{ banda.selo }}</span>{% endif %}</p>{% endif %}
+      {% if banda.escala or banda.inicio %}<p class="banda-meta">{% if banda.inicio and not pessoa %}<span>{{ banda.inicio | string | truncate(4, true, "") }}–{{ (banda.fim | string | truncate(4, true, "")) if banda.fim else "hoje" }}</span>{% endif %}{% if banda.escala %}<span class="selo-escala">{{ banda.escala }}</span>{% endif %}{% if banda.selo %}<span class="selo-escala">{{ banda.selo }}</span>{% endif %}</p>{% endif %}
       {% if banda.estilos.length %}<ul class="estilos-lista">{% for e in banda.estilos %}<li>{{ e }}</li>{% endfor %}</ul>{% endif %}
       {% if banda.foto_credito %}<p class="miudo">Imagem: {% if banda.foto_fonte %}<a href="{{ banda.foto_fonte }}" target="_blank" rel="noopener">{{ banda.foto_credito }}</a>{% else %}{{ banda.foto_credito }}{% endif %}{% if banda.logo and banda.logo_fonte %} · Logotipo: <a href="{{ banda.logo_fonte }}" target="_blank" rel="noopener">Wikimedia Commons</a>, {{ banda.logo_licenca }}.{% endif %}</p>{% elif banda.logo and not img and banda.logo_fonte %}<p class="miudo">Logotipo: <a href="{{ banda.logo_fonte }}" target="_blank" rel="noopener">Wikimedia Commons</a>, {{ banda.logo_licenca }}.</p>{% endif %}
     </div>
   </header>
-  {% if banda.modelo == "v2" %}
   <nav class="faixa atalhos-banda" aria-label="Nesta página">
     <a href="#comprar">Comprar</a><a href="#descobrir">Descobrir</a><a href="#palco">Palco</a>{% if banda.setups and banda.setups.length %}<a href="#bancada">Bancada</a>{% endif %}<a href="#comunidade">Comunidade</a>
   </nav>
-  {% endif %}
 
   <div id="comprar"></div>
   {%- set achBanda = [] %}
@@ -112,7 +110,7 @@
   {% endif %}
 
   <div class="faixa casa-grade">
-    <div{% if banda.modelo == "v2" %} id="descobrir"{% endif %}>
+    <div id="descobrir">
       {% if banda.texto %}{% for par in banda.texto.split("\n\n") %}<p class="casa-texto">{{ par }}</p>{% endfor %}{% endif %}
 
       <dl class="ficha ficha-banda">
@@ -160,7 +158,7 @@
       <ul class="lt-lista">{% for i in banda.integrantes %}<li><strong>{{ i.nome }}</strong> {{ i.funcao }}</li>{% endfor %}</ul>
       {% endif %}
 
-      <h2{% if banda.modelo == "v2" %} id="palco"{% endif %}>Próximos shows</h2>
+      <h2 id="palco">Próximos shows</h2>
       {% if shows.length %}
       <ol class="casa-shows">
         {% for s in shows %}
@@ -217,7 +215,7 @@
       {% include "compartilhar.njk" %}
     </div>
 
-    <aside class="casa-lado"{% if banda.modelo == "v2" %} id="comunidade"{% endif %}>
+    <aside class="casa-lado" id="comunidade">
       <h2 class="sub-lado">Links oficiais</h2>
       <p class="botoes coluna">
         {% if banda.site %}<a class="botao" href="{{ banda.site }}" target="_blank" rel="noopener">Site oficial</a>{% endif %}

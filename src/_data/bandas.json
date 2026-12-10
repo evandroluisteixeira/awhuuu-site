@@ -218,7 +218,10 @@
       "logo": "/img/bandas/logos/ac-dc.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Logo_ACDC_pwrup.svg",
       "logo_licenca": "domínio público",
-      "logo_fundo": "escuro"
+      "logo_fundo": "escuro",
+      "pais_iso": "AU",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Against Me!",
@@ -338,7 +341,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": "independente"
     },
     {
       "nome": "Alice in Chains",
@@ -448,7 +454,10 @@
       "logo": "/img/bandas/logos/alice-in-chains.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Aiclogowhite.png",
       "logo_licenca": "domínio público",
-      "logo_fundo": "claro"
+      "logo_fundo": "claro",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Alien Weaponry",
@@ -515,7 +524,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "NZ",
+      "escala": "internacional",
+      "selo": "independente"
     },
     {
       "nome": "Angra",
@@ -665,7 +677,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "BR",
+      "escala": "nacional",
+      "selo": "carreira internacional"
     },
     {
       "nome": "Arandu Arakuaa",
@@ -711,7 +726,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "BR",
+      "escala": "nacional",
+      "selo": ""
     },
     {
       "nome": "Arch Enemy",
@@ -884,7 +902,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "SE",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Bad Brains",
@@ -1014,7 +1035,10 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Bad_Brains.png",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Bad_Brains.png",
       "logo_licenca": "domínio público",
-      "logo_fundo": "escuro"
+      "logo_fundo": "escuro",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Barão Vermelho",
@@ -1330,7 +1354,10 @@
       "logo": "/img/bandas/logos/the-beatles.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Beatles_logo.svg",
       "logo_licenca": "domínio público",
-      "logo_fundo": "claro"
+      "logo_fundo": "claro",
+      "pais_iso": "GB",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Big Mama Thornton",
@@ -1462,7 +1489,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Black Sabbath",
@@ -1732,7 +1762,10 @@
       "logo": "/img/bandas/logos/black-sabbath.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Black_Sabbath_logo.svg",
       "logo_licenca": "domínio público",
-      "logo_fundo": "claro"
+      "logo_fundo": "claro",
+      "pais_iso": "GB",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Bo Diddley",
@@ -2184,7 +2217,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "GB",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Crypta",
@@ -2264,7 +2300,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "BR",
+      "escala": "nacional",
+      "selo": "carreira internacional"
     },
     {
       "nome": "The Cure",
@@ -2442,7 +2481,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "GB",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Cólera",
@@ -2676,7 +2718,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "GB",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Deep Purple",
@@ -2900,14 +2945,16 @@
       "logo": "/img/bandas/logos/deep-purple.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Deep-Purple-logo.svg",
       "logo_licenca": "domínio público",
-      "logo_fundo": "claro"
+      "logo_fundo": "claro",
+      "pais_iso": "GB",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "The Doors",
       "slug": "the-doors",
       "tipo": "banda",
       "cena": "clássica",
-      "modelo": "v2",
       "pais": "Estados Unidos",
       "pais_iso": "US",
       "cidade": "Los Angeles (formada em Venice)",
@@ -3278,7 +3325,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Europe",
@@ -3406,7 +3456,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "SE",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Fishbone",
@@ -3572,7 +3625,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": "independente"
     },
     {
       "nome": "Foo Fighters",
@@ -3716,7 +3772,10 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Foo_Fighters_%28Logo%29.png",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Foo_Fighters_(Logo).png",
       "logo_licenca": "domínio público",
-      "logo_fundo": "claro"
+      "logo_fundo": "claro",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Gilberto Gil",
@@ -3917,7 +3976,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "BR",
+      "escala": "nacional",
+      "selo": "carreira internacional"
     },
     {
       "nome": "Gojira",
@@ -4007,7 +4069,10 @@
       "logo": "/img/bandas/logos/gojira.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Gojira_logo.svg",
       "logo_licenca": "domínio público",
-      "logo_fundo": "claro"
+      "logo_fundo": "claro",
+      "pais_iso": "FR",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Inocentes",
@@ -4537,7 +4602,10 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/7/72/Logo_iron_maiden.png",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Logo_iron_maiden.png",
       "logo_licenca": "CC BY 3.0, Valencia222",
-      "logo_fundo": "escuro"
+      "logo_fundo": "escuro",
+      "pais_iso": "GB",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Jimi Hendrix",
@@ -4614,7 +4682,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Joan Jett",
@@ -4658,7 +4729,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Joy Division",
@@ -4728,7 +4802,10 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e8/JoyDivision_logo.png",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:JoyDivision_logo.png",
       "logo_licenca": "domínio público",
-      "logo_fundo": "claro"
+      "logo_fundo": "claro",
+      "pais_iso": "GB",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Judas Priest",
@@ -4956,7 +5033,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "GB",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Kiss",
@@ -5138,7 +5218,10 @@
       "logo": "/img/bandas/logos/kiss.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Kiss_Logo.svg",
       "logo_licenca": "domínio público",
-      "logo_fundo": "escuro"
+      "logo_fundo": "escuro",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Led Zeppelin",
@@ -5260,7 +5343,10 @@
       "logo": "/img/bandas/logos/led-zeppelin.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Led_Zeppelin_logo.svg",
       "logo_licenca": "domínio público",
-      "logo_fundo": "claro"
+      "logo_fundo": "claro",
+      "pais_iso": "GB",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Legião Urbana",
@@ -5353,7 +5439,10 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Legi%C3%A3o_Urbana_logo.png",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Legi%C3%A3o_Urbana_logo.png",
       "logo_licenca": "domínio público",
-      "logo_fundo": "claro"
+      "logo_fundo": "claro",
+      "pais_iso": "BR",
+      "escala": "nacional",
+      "selo": ""
     },
     {
       "nome": "Little Richard",
@@ -5567,7 +5656,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Mamonas Assassinas",
@@ -5882,7 +5974,10 @@
       "logo": "/img/bandas/logos/metallica.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Metallica_wordmark.svg",
       "logo_licenca": "domínio público",
-      "logo_fundo": "claro"
+      "logo_fundo": "claro",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Motörhead",
@@ -6072,7 +6167,10 @@
       "logo": "/img/bandas/logos/motorhead.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Mot%C3%B6rhead_Logo.svg",
       "logo_licenca": "domínio público",
-      "logo_fundo": "claro"
+      "logo_fundo": "claro",
+      "pais_iso": "GB",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Os Mutantes",
@@ -6262,7 +6360,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "BR",
+      "escala": "nacional",
+      "selo": "carreira internacional"
     },
     {
       "nome": "Nação Zumbi",
@@ -6391,7 +6492,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "BR",
+      "escala": "nacional",
+      "selo": ""
     },
     {
       "nome": "Nervosa",
@@ -6540,7 +6644,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "BR",
+      "escala": "nacional",
+      "selo": "carreira internacional"
     },
     {
       "nome": "Nirvana",
@@ -6648,7 +6755,10 @@
       "logo": "/img/bandas/logos/nirvana.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Nirvana_logo_yellow.svg",
       "logo_licenca": "domínio público",
-      "logo_fundo": "escuro"
+      "logo_fundo": "escuro",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Ozzy Osbourne",
@@ -6757,7 +6867,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "GB",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Parafuso Silvestre",
@@ -6970,7 +7083,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "BR",
+      "escala": "nacional",
+      "selo": ""
     },
     {
       "nome": "Patti Smith",
@@ -7194,7 +7310,10 @@
       "logo": "/img/bandas/logos/pearl-jam.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:PJTITRE.svg",
       "logo_licenca": "CC BY-SA 2.5, Redmosquito e Crisneda2000",
-      "logo_fundo": "claro"
+      "logo_fundo": "claro",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Pink Floyd",
@@ -7314,7 +7433,10 @@
       "logo": "/img/bandas/logos/pink-floyd.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Pink_Floyd_logo_since_1994.svg",
       "logo_licenca": "domínio público",
-      "logo_fundo": "claro"
+      "logo_fundo": "claro",
+      "pais_iso": "GB",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Pitty",
@@ -7372,7 +7494,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "BR",
+      "escala": "nacional",
+      "selo": ""
     },
     {
       "nome": "Pixies",
@@ -7496,7 +7621,10 @@
       "logo": "/img/bandas/logos/pixies.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:PixiesLogo3.svg",
       "logo_licenca": "domínio público",
-      "logo_fundo": "claro"
+      "logo_fundo": "claro",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Plebe Rude",
@@ -7741,7 +7869,10 @@
       "logo": "/img/bandas/logos/queen.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Queen_Logo.png",
       "logo_licenca": "domínio público",
-      "logo_fundo": "escuro"
+      "logo_fundo": "escuro",
+      "pais_iso": "GB",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Radiohead",
@@ -7849,7 +7980,10 @@
       "logo": "/img/bandas/logos/radiohead.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Radiohead_wordmark.svg",
       "logo_licenca": "domínio público",
-      "logo_fundo": "claro"
+      "logo_fundo": "claro",
+      "pais_iso": "GB",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Rage Against the Machine",
@@ -7927,7 +8061,10 @@
       "logo": "/img/bandas/logos/rage-against-the-machine.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Rage_Against_the_Machine_%28Logo%29.png",
       "logo_licenca": "domínio público",
-      "logo_fundo": "claro"
+      "logo_fundo": "claro",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Raimundos",
@@ -8035,7 +8172,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "BR",
+      "escala": "nacional",
+      "selo": ""
     },
     {
       "nome": "Ramones",
@@ -8177,7 +8317,10 @@
       "logo": "/img/bandas/logos/ramones.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Ramones_Black_Logo.svg",
       "logo_licenca": "domínio público",
-      "logo_fundo": "claro"
+      "logo_fundo": "claro",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Ratos de Porão",
@@ -8441,7 +8584,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "BR",
+      "escala": "nacional",
+      "selo": ""
     },
     {
       "nome": "Rita Lee",
@@ -8805,7 +8951,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "GB",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "The Runaways",
@@ -8899,7 +9048,10 @@
       "logo": "/img/bandas/logos/the-runaways.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:The_Runaways_logo.jpg",
       "logo_licenca": "domínio público",
-      "logo_fundo": "escuro"
+      "logo_fundo": "escuro",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Rush",
@@ -9051,7 +9203,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "CA",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Secos & Molhados",
@@ -9137,7 +9292,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "BR",
+      "escala": "nacional",
+      "selo": ""
     },
     {
       "nome": "Sepultura",
@@ -9299,7 +9457,10 @@
       "logo": "/img/bandas/logos/sepultura.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Sepultura_logo.png",
       "logo_licenca": "domínio público",
-      "logo_fundo": "claro"
+      "logo_fundo": "claro",
+      "pais_iso": "BR",
+      "escala": "nacional",
+      "selo": "carreira internacional"
     },
     {
       "nome": "Sex Pistols",
@@ -9391,7 +9552,10 @@
       "logo": "/img/bandas/logos/sex-pistols.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Thesexpistols-logo.svg",
       "logo_licenca": "domínio público",
-      "logo_fundo": "escuro"
+      "logo_fundo": "escuro",
+      "pais_iso": "GB",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Simple Plan",
@@ -9481,7 +9645,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "CA",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Siouxsie and the Banshees",
@@ -9659,7 +9826,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "GB",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Sister Rosetta Tharpe",
@@ -9798,7 +9968,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Soundgarden",
@@ -9900,7 +10073,10 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/1/10/Soundlogo.png",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Soundlogo.png",
       "logo_licenca": "domínio público",
-      "logo_fundo": "escuro"
+      "logo_fundo": "escuro",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "System of a Down",
@@ -9994,7 +10170,10 @@
       "logo": "/img/bandas/logos/system-of-a-down.webp",
       "logo_fonte": "https://commons.wikimedia.org/wiki/File:Soad_logo.png",
       "logo_licenca": "domínio público",
-      "logo_fundo": "claro"
+      "logo_fundo": "claro",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Titãs",
@@ -10134,7 +10313,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "BR",
+      "escala": "nacional",
+      "selo": ""
     },
     {
       "nome": "Tom Zé",
@@ -10250,7 +10432,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "BR",
+      "escala": "nacional",
+      "selo": "carreira internacional"
     },
     {
       "nome": "The Warning",
@@ -10325,7 +10510,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "MX",
+      "escala": "internacional",
+      "selo": "independente"
     },
     {
       "nome": "The Who",
@@ -10489,7 +10677,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "GB",
+      "escala": "internacional",
+      "selo": ""
     },
     {
       "nome": "Type O Negative",
@@ -10583,7 +10774,10 @@
       "logo": "",
       "logo_fonte": "",
       "logo_licenca": "",
-      "logo_fundo": ""
+      "logo_fundo": "",
+      "pais_iso": "US",
+      "escala": "internacional",
+      "selo": ""
     }
   ]
 }
