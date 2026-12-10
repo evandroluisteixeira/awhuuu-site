@@ -55,7 +55,9 @@ def main():
             print(f"{wf}: não consegui ler as rodadas ({r.stderr.strip()[:120]})")
             continue
         rodadas = json.loads(r.stdout).get("workflow_runs", [])
-        desde = [x for x in rodadas if dt.datetime.fromisoformat(x["created_at"].replace("Z", "+00:00")) >= devida]
+        # rodada cancelada (fila do grupo dados-do-site) ou que falhou não conta: tenta de novo
+        desde = [x for x in rodadas if dt.datetime.fromisoformat(x["created_at"].replace("Z", "+00:00")) >= devida
+                 and x.get("conclusion") in (None, "success", "skipped")]
         if desde:
             continue
         r = gh("workflow", "run", wf, "--repo", REPO, "--ref", "main")
