@@ -171,3 +171,7 @@ A curadoria existente confirmou **Instagram** de todos os perfis abaixo. **Nenhu
 1. Nome **Cena da Semana** e periodicidade **semanal, quinta 20h** — aprovar ou ajustar.
 2. Assinatura provisória do **Lobo** para a linha Porão até a linha provar resposta — confirmar.
 3. Ordem das 4 peças (Célula → Eutha → lojas do Centro → Primavera nos Dentes) — a ordem final é do Evandro.
+
+---
+
+**APROVADO PELO EVANDRO EM 10/12/2026** — nome (Cena da Semana), periodicidade (quintas 20h), assinatura provisória do Porão pelo Lobo e a ordem das 4 primeiras pautas, tudo como proposto. Bola com a operação para implantar a série.
