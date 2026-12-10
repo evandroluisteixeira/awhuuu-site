@@ -4,13 +4,95 @@
     "parafuso-silvestre": {
       "spotify": "https://open.spotify.com/artist/7qWggXLAZeipkkY6F63liz",
       "pagina": "parafuso-silvestre"
+    },
+    "john-bala-jones": {
+      "instagram": "https://www.instagram.com/johnbalajonesoficial/"
+    },
+    "grillo-e-os-mosquitos": {
+      "instagram": "https://www.instagram.com/grilloeosmosquitos/"
+    },
+    "outros-barbaros": {
+      "instagram": "https://www.instagram.com/outrosbarbaros/"
+    },
+    "tran": {
+      "instagram": "https://www.instagram.com/banda.tran/"
+    },
+    "munoz": {
+      "instagram": "https://www.instagram.com/munozduo/"
+    },
+    "carta-oro": {
+      "instagram": "https://www.instagram.com/carta.oro/"
+    },
+    "tapete-tapete": {
+      "instagram": "https://www.instagram.com/tapeteduasvezes/"
+    },
+    "lupino": {
+      "instagram": "https://www.instagram.com/somoslupino/"
+    },
+    "casa-laranja": {
+      "instagram": "https://www.instagram.com/casalaranjaband/"
+    },
+    "mudness": {
+      "instagram": "https://www.instagram.com/mudnessofficial/"
+    },
+    "stella-folks": {
+      "instagram": "https://www.instagram.com/stellafolks/"
+    },
+    "steel-maiden": {
+      "instagram": "https://www.instagram.com/steelmaidenoficial/"
+    },
+    "metal-gods": {
+      "instagram": "https://www.instagram.com/metalgodsjudaspriest/"
+    },
+    "eutha": {
+      "instagram": "https://www.instagram.com/euthahardcore/"
+    },
+    "vokhira": {
+      "instagram": "https://www.instagram.com/vokhiraband/"
+    },
+    "peve": {
+      "instagram": "https://www.instagram.com/peveguitarra/"
     }
   },
   "casas": {
     "teatro-ademir-rosa-cic": {
       "foto": "/img/bandas/parafuso-silvestre/turne-teatro-ademir-rosa.webp",
       "foto_credito": "Foto: Ajmcbarreto, CC BY-SA 4.0, via Wikimedia Commons",
-      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Teatro_do_CIC_Ademir_Rosa_-_1.jpg"
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Teatro_do_CIC_Ademir_Rosa_-_1.jpg",
+      "instagram": "https://www.instagram.com/tarfloripa/"
+    },
+    "celula-showcase": {
+      "instagram": "https://www.instagram.com/celulashowcase/"
+    },
+    "john-bull-pub-floripa": {
+      "instagram": "https://www.instagram.com/johnbullfloripa/"
+    },
+    "bugio-centro": {
+      "instagram": "https://www.instagram.com/bugiocentro/"
+    },
+    "bugio-trindade": {
+      "instagram": "https://www.instagram.com/bugiotrindade/"
+    },
+    "desgosto": {
+      "instagram": "https://www.instagram.com/desgostobar/"
+    },
+    "berlin-floripa": {
+      "instagram": "https://www.instagram.com/berlin.floripa/"
+    },
+    "deraiz": {
+      "instagram": "https://www.instagram.com/barderaiz/"
+    },
+    "didge-floripa": {
+      "instagram": "https://www.instagram.com/didge.floripa/"
+    },
+    "chopp-do-gus": {
+      "instagram": "https://www.instagram.com/choppdogus/"
+    },
+    "stage-music-park": {
+      "instagram": "https://www.instagram.com/stagemusicparkoficial/"
+    },
+    "general-lee": {
+      "instagram": "https://www.instagram.com/generalleefloripa/"
     }
   },
   "lojas": {
@@ -30,7 +112,8 @@
       "foto": "/img/cena/lojas/sebo-desterrados.webp",
       "foto_credito": "Divulgação / Sebo Desterrados",
       "foto_fonte": "https://www.instagram.com/p/DHzwxdkMm9A/",
-      "foto_alt": "Fachada do Sebo Desterrados, na Rua Tiradentes"
+      "foto_alt": "Fachada do Sebo Desterrados, na Rua Tiradentes",
+      "instagram": "https://www.instagram.com/desterradosartes/"
     },
     "sebo-elemental": {
       "foto": "/img/cena/lojas/sebo-elemental.webp",
@@ -43,6 +126,15 @@
       "foto_credito": "Divulgação / Mosca Branca Records",
       "foto_fonte": "https://www.instagram.com/p/DggWP0MhHie/",
       "foto_alt": "Quatro LPs do catálogo da Mosca Branca Records"
+    },
+    "sebos-ivete": {
+      "instagram": "https://www.instagram.com/sebosivete/"
+    },
+    "verani-antiguidades-gaucho-som-vintage": {
+      "instagram": "https://www.instagram.com/diana.verani/"
+    },
+    "lha-vinil": {
+      "instagram": "https://www.instagram.com/ilhavinil/"
     }
   },
   "tatuagem": {}

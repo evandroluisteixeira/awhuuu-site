@@ -2442,8 +2442,8 @@
       "youtube_canal": "UCd3r4AlUO5QQrvF3iDHsjPw",
       "spotify": "https://open.spotify.com/artist/3RGLhK1IP9jnYFH4BRFJBS",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/the-clash/the-clash.webp",
+      "foto_credito": "O Clash nos bastidores em San Diego, 1982: Terry Chimes, Joe Strummer, Mick Jones e Paul Simonon. Foto: UCLA Library Special Collections (Los Angeles Times), CC BY 2.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "8f92558c-2baa-4758-8c38-615519e9deda",
       "wikidata": "Q125603",
@@ -2556,7 +2556,11 @@
           "nome": "Rock Against Racism, Victoria Park, Londres",
           "anos": "30/4/1978",
           "nota": "O show contra o racismo e a extrema direita, para dezenas de milhares de pessoas, com X-Ray Spex e Steel Pulse.",
-          "fonte": "https://en.wikipedia.org/wiki/The_Clash"
+          "fonte": "https://en.wikipedia.org/wiki/The_Clash",
+          "imagem": "/img/bandas/the-clash/turne-victoria-park-1978.webp",
+          "imagem_alt": "Vista aérea do Victoria Park, em Londres",
+          "imagem_credito": "O Victoria Park visto do alto (2011). Foto: Matt Brown, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Victoria_Park_aerial.jpg"
         },
         {
           "nome": "Pearl Harbor '79, a primeira turnê americana",
@@ -2580,19 +2584,31 @@
           "nome": "Shea Stadium, abrindo para o The Who",
           "anos": "12–13/10/1982",
           "nota": "A segunda noite virou o ao vivo Live at Shea Stadium (2008).",
-          "fonte": "https://en.wikipedia.org/wiki/The_Clash"
+          "fonte": "https://en.wikipedia.org/wiki/The_Clash",
+          "imagem": "/img/bandas/the-clash/turne-shea-stadium-1982.webp",
+          "imagem_alt": "Vista aérea do Shea Stadium com Manhattan ao fundo",
+          "imagem_credito": "O Shea Stadium em 1981. Foto: George Garrigues, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Aerial_view_Shea_Stadium_with_Manhattan_in_background_1981.jpg"
         },
         {
           "nome": "US Festival, San Bernardino",
           "anos": "28/5/1983",
           "nota": "Para 140 mil pessoas; foi o último show de Mick Jones com a banda.",
-          "fonte": "https://www.setlist.fm/setlists/the-clash-bd6a53e.html"
+          "fonte": "https://www.setlist.fm/setlists/the-clash-bd6a53e.html",
+          "imagem": "/img/bandas/the-clash/turne-us-festival-glen-helen.webp",
+          "imagem_alt": "O bosque do Glen Helen Regional Park, em San Bernardino",
+          "imagem_credito": "O Glen Helen Regional Park, onde foi o US Festival (foto atual). Foto: Rand Freeman, CC BY 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Grove_at_Glen_Helen_Regional_Park.jpg"
         },
         {
           "nome": "O último show, Atenas",
           "anos": "27/7/1985",
           "nota": "No festival Rock in Athens. O Clash nunca tocou no Brasil.",
-          "fonte": "https://www.setlist.fm/setlists/the-clash-bd6a53e.html"
+          "fonte": "https://www.setlist.fm/setlists/the-clash-bd6a53e.html",
+          "imagem": "/img/bandas/the-clash/turne-atenas-1985.webp",
+          "imagem_alt": "O Estádio Panatenaico, em Atenas",
+          "imagem_credito": "O Estádio Panatenaico, em Atenas (2024). Foto: Jakub Hałun, CC BY 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Panathenaic_Stadium,_Athens,_20240601_1007_0050.jpg"
         }
       ],
       "setups": [
@@ -2600,7 +2616,11 @@
           "integrante": "Joe Strummer",
           "instrumento": "guitarra",
           "equipamento": "Fender Telecaster 1966, comprada em 1975 e repintada de preto",
-          "fonte": "https://guitar.com/features/artist-rigs/gear-used-by-joe-strummer-mick-jones-the-clash-london-calling/"
+          "fonte": "https://guitar.com/features/artist-rigs/gear-used-by-joe-strummer-mick-jones-the-clash-london-calling/",
+          "imagem": "/img/bandas/the-clash/setup-telecaster-strummer-1966.webp",
+          "imagem_alt": "A Fender Telecaster de 1966 de Joe Strummer em exposição",
+          "imagem_credito": "A própria Telecaster de Strummer, na mostra Play It Loud do MET (2019). Foto: Eden, Janine and Jim, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Joe_Strummer_(Clash)%27s_Fender_Telecaster_(1966)_-_Play_It_Loud._MET_(2019-05-13_19.34.11_by_Eden,_Janine_and_Jim).jpg"
         },
         {
           "integrante": "Joe Strummer",
@@ -2619,7 +2639,11 @@
           "integrante": "Paul Simonon",
           "instrumento": "baixo",
           "equipamento": "Fender Precision branco pré-CBS com a palavra \"Pressure\" no corpo, num Ampeg SVT; o baixo que ele quebrou no Palladium",
-          "fonte": "https://en.wikipedia.org/wiki/Paul_Simonon"
+          "fonte": "https://en.wikipedia.org/wiki/Paul_Simonon",
+          "imagem": "/img/bandas/the-clash/setup-precision-simonon-destruido.webp",
+          "imagem_alt": "Os destroços do baixo Fender Precision de Paul Simonon em exposição",
+          "imagem_credito": "O próprio baixo quebrado no Palladium, no Museum of London (2022). Foto: Geni, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Paul_Simonon_london_calling_Fender_Precision_Bass.JPG"
         }
       ],
       "curiosidades": [
@@ -2677,7 +2701,8 @@
           "conferido_em": "2026-12-10",
           "fonte": "descrições dos vídeos oficiais"
         }
-      ]
+      ],
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:The_Clash_in_San_Diego,_1982_(cropped).jpg"
     },
     {
       "nome": "Crypta",
@@ -5891,8 +5916,8 @@
       "youtube_canal": "UCEqrtYLjy1o4hvaUI0J530w",
       "spotify": "https://open.spotify.com/artist/776Uo845nYHJpNaStv1Ds4",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/jimi-hendrix/jimi-hendrix.webp",
+      "foto_credito": "Jimi Hendrix ao vivo em Estocolmo, 24 de maio de 1967. Foto: domínio público (e24.se/Scanpix), via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "06fb1c8b-566e-4cb2-985b-b467c90781d4",
       "wikidata": "Q5928",
@@ -6031,25 +6056,41 @@
           "nome": "Woodstock, Bethel, Nova York",
           "anos": "18/8/1969",
           "nota": "Headliner do festival, tocou na segunda-feira de manhã, para quem ainda estava lá, com o sexteto Gypsy Sun and Rainbows; é o show do Star-Spangled Banner.",
-          "fonte": "https://www.jimihendrix.com/encyclopedia/?cat=08-18-1969"
+          "fonte": "https://www.jimihendrix.com/encyclopedia/?cat=08-18-1969",
+          "imagem": "/img/bandas/jimi-hendrix/turne-woodstock-1969.webp",
+          "imagem_alt": "A multidão de Woodstock diante do palco, em 1969",
+          "imagem_credito": "O público de Woodstock, agosto de 1969. Foto: Derek Redmond e Paul Campbell, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Woodstock_redmond_stage.JPG"
         },
         {
           "nome": "Band of Gypsys, Fillmore East, Nova York",
           "anos": "31/12/1969 e 1/1/1970",
           "nota": "Quatro shows com Billy Cox e Buddy Miles na virada do ano; os de 1º de janeiro viraram o disco, com Machine Gun.",
-          "fonte": "https://en.wikipedia.org/wiki/Band_of_Gypsys"
+          "fonte": "https://en.wikipedia.org/wiki/Band_of_Gypsys",
+          "imagem": "/img/bandas/jimi-hendrix/turne-fillmore-east.webp",
+          "imagem_alt": "O prédio do antigo Fillmore East, em Nova York",
+          "imagem_credito": "O prédio do antigo Fillmore East (2010). Foto: Beyond My Ken, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Fillmore_East_building.jpg"
         },
         {
           "nome": "Isle of Wight Festival, Inglaterra",
           "anos": "31/8/1970",
           "nota": "Com Cox e Mitchell, já de madrugada.",
-          "fonte": "https://www.setlist.fm/setlists/jimi-hendrix-bd6ad56.html"
+          "fonte": "https://www.setlist.fm/setlists/jimi-hendrix-bd6ad56.html",
+          "imagem": "/img/bandas/jimi-hendrix/turne-isle-of-wight-1970.webp",
+          "imagem_alt": "A multidão do Isle of Wight Festival em 1970",
+          "imagem_credito": "O público do Isle of Wight Festival, 1970. Foto: Roland Godefroy, CC BY 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:1970-Isle_of_Wight_Festival-_5.JPG"
         },
         {
           "nome": "O último show, Fehmarn, Alemanha",
           "anos": "6/9/1970",
           "nota": "No Open Air Love & Peace Festival, 12 dias antes da morte. Ele nunca tocou no Brasil.",
-          "fonte": "https://www.setlist.fm/setlists/jimi-hendrix-bd6ad56.html"
+          "fonte": "https://www.setlist.fm/setlists/jimi-hendrix-bd6ad56.html",
+          "imagem": "/img/bandas/jimi-hendrix/turne-fehmarn-1970.webp",
+          "imagem_alt": "A pedra memorial a Jimi Hendrix em Fehmarn",
+          "imagem_credito": "A pedra em memória do último show, perto do antigo palco em Fehmarn. Foto: 4spring, CC0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Jimi_Hendrix_Gedenkstein_auf_Fehmarn_3.jpg"
         }
       ],
       "setups": [
@@ -6064,25 +6105,51 @@
           "integrante": "Jimi Hendrix",
           "instrumento": "guitarra",
           "equipamento": "A Stratocaster de Woodstock: Fender 1968 Olympic White, braço de maple, hoje no MoPOP, em Seattle",
-          "fonte": "https://equipboard.com/posts/jimi-hendrix-white-strat"
+          "fonte": "https://equipboard.com/posts/jimi-hendrix-white-strat",
+          "imagem": "/img/bandas/jimi-hendrix/setup-strat-woodstock-1968.webp",
+          "imagem_alt": "A Stratocaster branca de 1968 de Jimi Hendrix em exposição",
+          "imagem_credito": "A própria Stratocaster de Woodstock, na mostra Play It Loud do MET (2019), cortesia do MoPOP. Foto: Eden, Janine and Jim, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Jimi_Hendrix's_Fender_Stratocaster_(1968)_in_Olympic_White,_purchased_in_New_York_in_1968,_played_on_legendary_1969_Woodstock_performance,_and_used_until_about_1970_-_Play_It_Loud._MET_(2019-05-13_19.43.28_by_Eden,_Janine_and_Jim).jpg"
         },
         {
           "integrante": "Jimi Hendrix",
           "instrumento": "amplificação",
           "equipamento": "Marshall Super Lead 100 W em pilhas, com os controles no máximo e o feedback usado como recurso",
-          "fonte": "https://equipboard.com/pros/jimi-hendrix"
+          "fonte": "https://equipboard.com/pros/jimi-hendrix",
+          "imagem": "/img/bandas/jimi-hendrix/setup-marshall-plexi-1968.webp",
+          "imagem_alt": "Pilha de amplificadores Marshall Super Lead de 1968",
+          "imagem_credito": "Um Marshall Super Lead de 1968, o modelo (ilustrativa). Foto: Karl Jonsson, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Marshall_Plexi_1968_@_FUZZ_Guitar_Show_2008.jpg"
         },
         {
           "integrante": "Jimi Hendrix",
           "instrumento": "pedais",
           "equipamento": "Dallas Arbiter Fuzz Face, de germânio e depois de silício, modificado por Roger Mayer; e a Octavia que Mayer construiu para ele, ouvida no solo de Purple Haze",
-          "fonte": "https://equipboard.com/pros/jimi-hendrix"
+          "fonte": "https://equipboard.com/pros/jimi-hendrix",
+          "imagem": "/img/bandas/jimi-hendrix/setup-fuzz-face.webp",
+          "imagem_alt": "Pedal Arbiter Fuzz Face",
+          "imagem_credito": "Um Arbiter Fuzz Face, o modelo (ilustrativa). Foto: Starman1984, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Fuzzfacewiki1.jpg"
         },
         {
           "integrante": "Jimi Hendrix",
           "instrumento": "pedais",
           "equipamento": "Wah Vox, que abre Voodoo Child (Slight Return), e Uni-Vibe a partir de 1969, o som de Machine Gun",
-          "fonte": "https://equipboard.com/pros/jimi-hendrix"
+          "fonte": "https://equipboard.com/pros/jimi-hendrix",
+          "imagem": "/img/bandas/jimi-hendrix/setup-uni-vibe-1968.webp",
+          "imagem_alt": "O Uni-Vibe de 1968 da coleção de Jimi Hendrix",
+          "imagem_credito": "O Uni-Vibe de 1968 da coleção de Hendrix no MoPOP. Foto: ~Jen~, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Shin-ei_Uni-Vibe_(1968),_Jimi_Hendrix,_EMP_Museum.jpg"
+        },
+        {
+          "integrante": "Jimi Hendrix",
+          "instrumento": "guitarra",
+          "equipamento": "Gibson Flying V 1967 \"Love Drops\", pintada à mão por ele, usada de 1967 a 1969",
+          "fonte": "https://www.metmuseum.org/exhibitions/listings/2019/play-it-loud",
+          "imagem": "/img/bandas/jimi-hendrix/setup-flying-v-love-drops.webp",
+          "imagem_alt": "A Gibson Flying V \"Love Drops\" de Jimi Hendrix em exposição",
+          "imagem_credito": "A própria Flying V \"Love Drops\", na mostra Play It Loud do MET (2019). Foto: Eden, Janine and Jim, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Jimi_Hendrix's_%22Love_Drops%22_1967_Gibson_Flying_V_-_Play_It_Loud._MET_(2019-05-13_18.44.38_by_Eden,_Janine_and_Jim).jpg"
         }
       ],
       "curiosidades": [
@@ -6110,7 +6177,8 @@
           "fato": "O Jimi Hendrix Experience entrou no Rock & Roll Hall of Fame em 1992.",
           "fonte": "https://en.wikipedia.org/wiki/Jimi_Hendrix"
         }
-      ]
+      ],
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Jimi_Hendrix_1967_uncropped.jpg"
     },
     {
       "nome": "Joan Jett",
@@ -11222,8 +11290,8 @@
       "youtube_canal": "UCF_ZemMVw8G6Kko3IeNtDCw",
       "spotify": "https://open.spotify.com/artist/7jrRQZg4FZq6dwpi3baKcu",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/raul-seixas/raul-seixas.webp",
+      "foto_credito": "Raul Seixas no palco em 1972. Foto: Fundo Correio da Manhã, Arquivo Nacional, domínio público, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "c4efd92a-5692-41d5-91bb-b23d4b75e735",
       "wikidata": "Q1392583",
@@ -11350,13 +11418,21 @@
           "nome": "VII Festival Internacional da Canção, Maracanãzinho",
           "anos": "1972",
           "nota": "Duas músicas finalistas, uma delas Let Me Sing, Let Me Sing, cantada por ele; o desempenho rendeu o contrato com a Philips.",
-          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas"
+          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas",
+          "imagem": "/img/bandas/raul-seixas/turne-maracanazinho-rio.webp",
+          "imagem_alt": "O Maracanãzinho visto do alto, ao lado do Maracanã",
+          "imagem_credito": "O Maracanãzinho em 2013. Foto: Governo Federal, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:The_Maracan%C3%A3zinho_arena_in_2013.jpg"
         },
         {
           "nome": "Phono 73, Anhembi, São Paulo",
           "anos": "12/5/1973",
           "nota": "No festival da Phonogram, virou a sensação do elenco da gravadora; o show saiu no LP do evento.",
-          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas"
+          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas",
+          "imagem": "/img/bandas/raul-seixas/turne-anhembi-sao-paulo.webp",
+          "imagem_alt": "O complexo do Anhembi, em São Paulo",
+          "imagem_credito": "O Anhembi, em São Paulo. Foto: Boris Karpuk, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo,_Pal%C3%A1cio_do_Anhembi,_Centro_de_Exposi%C3%A7%C3%B5es_Internacional_-_panoramio.jpg"
         },
         {
           "nome": "Festival Ritmo Alucinante, Rio",
@@ -11368,13 +11444,21 @@
           "nome": "Praia do Gonzaga, Santos",
           "anos": "1982",
           "nota": "Show na praia para mais de 150 mil pessoas.",
-          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas"
+          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas",
+          "imagem": "/img/bandas/raul-seixas/turne-praia-do-gonzaga-santos.webp",
+          "imagem_alt": "A Praia do Gonzaga, em Santos",
+          "imagem_credito": "A Praia do Gonzaga, em Santos. Foto: Rafael Rodrigues, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Santos,_SP_-_Praia_do_Gonzaga.jpg"
         },
         {
           "nome": "Turnês Anestesia e A Panela do Diabo, com Marcelo Nova",
           "anos": "1988–1989",
           "nota": "A volta aos palcos depois de três anos. O último show da carreira foi no Ginásio Nilson Nelson, em Brasília, em 13/8/1989.",
-          "fonte": "https://pt.wikipedia.org/wiki/A_Panela_do_Diabo"
+          "fonte": "https://pt.wikipedia.org/wiki/A_Panela_do_Diabo",
+          "imagem": "/img/bandas/raul-seixas/turne-nilson-nelson-brasilia.webp",
+          "imagem_alt": "A fachada do Ginásio Nilson Nelson, em Brasília",
+          "imagem_credito": "O Ginásio Nilson Nelson, em Brasília, palco do último show (2009). Foto: Cayambe, CC BY-SA 3.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Bras%C3%ADlia_Gin%C3%A1sio_Nilson_Nelson_2009.jpg"
         }
       ],
       "setups": [
@@ -11383,14 +11467,22 @@
           "instrumento": "guitarra",
           "equipamento": "Gibson ES-335, de 1973 a 1977",
           "regulagem": "Informação de fonte única",
-          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas"
+          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas",
+          "imagem": "/img/bandas/raul-seixas/setup-gibson-es-335.webp",
+          "imagem_alt": "Guitarra Gibson ES-335",
+          "imagem_credito": "Uma Gibson ES-335, o modelo (ilustrativa). Foto: Lightburst, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:1960_Gibson_ES-335TD.jpg"
         },
         {
           "integrante": "Raul Seixas",
           "instrumento": "violão",
           "equipamento": "Violão Guild de 1954, de 1977 a 1989",
           "regulagem": "Informação de fonte única",
-          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas"
+          "fonte": "https://pt.wikipedia.org/wiki/Raul_Seixas",
+          "imagem": "/img/bandas/raul-seixas/setup-violao-guild.webp",
+          "imagem_alt": "Violão Guild jumbo",
+          "imagem_credito": "Um violão Guild, a marca (ilustrativa). Foto: Dave Parker, CC BY 2.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Guild_jumbo_acoustic_guitar_-_Round_Body_(2014-01-24_18.11.00_by_Dave_Parker).jpg"
         }
       ],
       "curiosidades": [
@@ -11440,7 +11532,8 @@
           "conferido_em": "2026-12-10",
           "fonte": "Last.fm"
         }
-      ]
+      ],
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Raul_Seixas_2_(1972).tif"
     },
     {
       "nome": "Rita Lee",

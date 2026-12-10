@@ -30,26 +30,30 @@
               "status": "Ativa",
               "pagina": "celula-showcase",
               "foto": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TNAbBeCdTnrnyZ4S6gVS46yhTyEc9wnQY-P7z0TVTJhfWzCwAvlnMo0cpehNAhx0sZHnVw4AX7GaM3rcPlkOdDfsv4zCskQRzpenPln0JIyBZoNkoZuepBN_khO6nu4qTdvLc=w1200-h900-k-no",
-              "foto_credito": "Foto: Andi Szczerbicki / Google Maps"
+              "foto_credito": "Foto: Andi Szczerbicki / Google Maps",
+              "instagram": "https://www.instagram.com/celulashowcase/"
             },
             {
               "nome": "John Bull Pub Floripa",
               "bairro": "Lagoa da Conceição (Av. das Rendeiras, 1046)",
               "programacao": "Pub de rock: covers, tributos, autoral nacional, blues",
               "status": "Ativo",
-              "pagina": "john-bull-floripa"
+              "pagina": "john-bull-floripa",
+              "instagram": "https://www.instagram.com/johnbullfloripa/"
             },
             {
               "nome": "Bugio Centro",
               "bairro": "Centro (R. Victor Meirelles, 112)",
               "programacao": "Bar com música ao vivo, autoral e variada",
-              "status": "Ativa"
+              "status": "Ativa",
+              "instagram": "https://www.instagram.com/bugiocentro/"
             },
             {
               "nome": "Bugio Trindade",
               "bairro": "Trindade (Servidão Cristiano Vanderlei Faria, 25)",
               "programacao": "Bar com música ao vivo de segunda a sábado: instrumental, rock, MPB, forró, choro",
-              "status": "Ativa"
+              "status": "Ativa",
+              "instagram": "https://www.instagram.com/bugiotrindade/"
             },
             {
               "nome": "Bro Cave Pub (Inferninho Bro Cave)",
@@ -67,13 +71,15 @@
               "status": "Ativa",
               "pagina": "desgosto",
               "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLeeoG9NrGwRFgwahmrFuVQir_fD67MmLo4uskVfjpLTrVdChbTbZ7mbuJdGGlBzl_ISiUaMxiieGd1M7D4zmKdg72OeUpkELEttxVMDByGIrgdPzZdwmYXsJe7Lk2YwUp7KIZpuVA=w900-h1200-k-no",
-              "foto_credito": "Foto: Desgosto / Google Maps"
+              "foto_credito": "Foto: Desgosto / Google Maps",
+              "instagram": "https://www.instagram.com/desgostobar/"
             },
             {
               "nome": "Berlin Floripa",
               "bairro": "bairro a confirmar",
               "programacao": "Recebe a noite autoral Desterro Autoral",
-              "status": "Ativo"
+              "status": "Ativo",
+              "instagram": "https://www.instagram.com/berlin.floripa/"
             },
             {
               "nome": "DeRaiz",
@@ -82,13 +88,15 @@
               "status": "Ativa",
               "pagina": "bar-deraiz",
               "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLeYeaKLCS1x-4o4goO8GLTx4ceyCyTO7c1lR5sLro6VNrELNK8Sp1S3lUIZy8GwgKEKklDMxqSrWoHETRlV7K6tN9OOr7Gxg7qf_4yOeVP2jTVpdc0eDULz_aVDhNQjYE8SIY0aBA=w1000-k-no",
-              "foto_credito": "Foto: Bar DeRaiz / Google Maps"
+              "foto_credito": "Foto: Bar DeRaiz / Google Maps",
+              "instagram": "https://www.instagram.com/barderaiz/"
             },
             {
               "nome": "Didge Floripa",
               "bairro": "Centro",
               "programacao": "Pub australiano com rock e pop rock ao vivo",
-              "status": "Ativo"
+              "status": "Ativo",
+              "instagram": "https://www.instagram.com/didge.floripa/"
             },
             {
               "nome": "Chopp do Gus",
@@ -98,13 +106,15 @@
               "pagina": "chopp-do-gus",
               "foto": "/img/casas/chopp-do-gus.webp",
               "foto_credito": "Divulgação / Chopp do Gus",
-              "foto_fonte": "https://www.choppdogus.com.br/"
+              "foto_fonte": "https://www.choppdogus.com.br/",
+              "instagram": "https://www.instagram.com/choppdogus/"
             },
             {
               "nome": "Stage Music Park",
               "bairro": "Jurerê Internacional",
               "programacao": "Casa de grandes shows e festivais",
-              "status": "Ativa"
+              "status": "Ativa",
+              "instagram": "https://www.instagram.com/stagemusicparkoficial/"
             },
             {
               "nome": "Teatro Ademir Rosa (CIC)",
@@ -113,7 +123,8 @@
               "status": "Ativo",
               "foto": "/img/bandas/parafuso-silvestre/turne-teatro-ademir-rosa.webp",
               "foto_credito": "Foto: Ajmcbarreto, CC BY-SA 4.0, via Wikimedia Commons",
-              "foto_fonte": "https://commons.wikimedia.org/wiki/File:Teatro_do_CIC_Ademir_Rosa_-_1.jpg"
+              "foto_fonte": "https://commons.wikimedia.org/wiki/File:Teatro_do_CIC_Ademir_Rosa_-_1.jpg",
+              "instagram": "https://www.instagram.com/tarfloripa/"
             },
             {
               "nome": "General Lee",
@@ -123,7 +134,8 @@
               "pagina": "general-lee-redneck-pub",
               "foto": "/img/casas/general-lee-redneck-pub.webp",
               "foto_credito": "Divulgação / General Lee",
-              "foto_fonte": "https://www.instagram.com/p/DZEDBTQSl-g/"
+              "foto_fonte": "https://www.instagram.com/p/DZEDBTQSl-g/",
+              "instagram": "https://www.instagram.com/generalleefloripa/"
             }
           ],
           "bandas": [
@@ -138,7 +150,7 @@
               "nome": "John Bala Jones",
               "estilo": "rock autoral (funk, soul e rap)",
               "inicio": "1999",
-              "instagram": "",
+              "instagram": "https://www.instagram.com/johnbalajonesoficial/",
               "site": ""
             },
             {
@@ -161,63 +173,63 @@
               "nome": "Grillo e os Mosquitos",
               "estilo": "rock instrumental autoral",
               "inicio": "2016",
-              "instagram": "",
+              "instagram": "https://www.instagram.com/grilloeosmosquitos/",
               "site": ""
             },
             {
               "nome": "Outros Bárbaros",
               "estilo": "rock autoral",
               "inicio": "",
-              "instagram": "",
+              "instagram": "https://www.instagram.com/outrosbarbaros/",
               "site": ""
             },
             {
               "nome": "TRAN",
               "estilo": "rock progressivo e metal alternativo autoral",
               "inicio": "",
-              "instagram": "",
+              "instagram": "https://www.instagram.com/banda.tran/",
               "site": ""
             },
             {
               "nome": "Muñoz",
               "estilo": "rock independente autoral",
               "inicio": "",
-              "instagram": "",
+              "instagram": "https://www.instagram.com/munozduo/",
               "site": ""
             },
             {
               "nome": "Carta Oro",
               "estilo": "rock independente autoral",
               "inicio": "",
-              "instagram": "",
+              "instagram": "https://www.instagram.com/carta.oro/",
               "site": ""
             },
             {
               "nome": "Tapete Tapete",
               "estilo": "rock independente autoral",
               "inicio": "",
-              "instagram": "",
+              "instagram": "https://www.instagram.com/tapeteduasvezes/",
               "site": ""
             },
             {
               "nome": "Lupino",
               "estilo": "rock alternativo autoral",
               "inicio": "",
-              "instagram": "",
+              "instagram": "https://www.instagram.com/somoslupino/",
               "site": ""
             },
             {
               "nome": "Casa Laranja",
               "estilo": "stoner rock autoral",
               "inicio": "",
-              "instagram": "",
+              "instagram": "https://www.instagram.com/casalaranjaband/",
               "site": ""
             },
             {
               "nome": "Mudness",
               "estilo": "stoner rock autoral",
               "inicio": "",
-              "instagram": "",
+              "instagram": "https://www.instagram.com/mudnessofficial/",
               "site": ""
             },
             {
@@ -231,21 +243,21 @@
               "nome": "Stella Folks",
               "estilo": "rock autoral",
               "inicio": "",
-              "instagram": "",
+              "instagram": "https://www.instagram.com/stellafolks/",
               "site": ""
             },
             {
               "nome": "Steel Maiden",
               "estilo": "tributo a Iron Maiden",
               "inicio": "",
-              "instagram": "",
+              "instagram": "https://www.instagram.com/steelmaidenoficial/",
               "site": ""
             },
             {
               "nome": "Metal Gods",
               "estilo": "tributo a Judas Priest",
               "inicio": "",
-              "instagram": "",
+              "instagram": "https://www.instagram.com/metalgodsjudaspriest/",
               "site": ""
             },
             {
@@ -305,14 +317,14 @@
               "nome": "Sebos Ivete",
               "bairro": "Centro",
               "foco": "Sebo tradicional (mais de 30 anos) com seção de vinis usados",
-              "instagram": "",
+              "instagram": "https://www.instagram.com/sebosivete/",
               "site": ""
             },
             {
               "nome": "Sebo Desterrados",
               "bairro": "Centro",
               "foco": "Sebo com seção de vinis usados",
-              "instagram": "",
+              "instagram": "https://www.instagram.com/desterradosartes/",
               "site": "",
               "foto": "/img/cena/lojas/sebo-desterrados.webp",
               "foto_credito": "Divulgação / Sebo Desterrados",
@@ -323,7 +335,7 @@
               "nome": "Lha Vinil",
               "bairro": "Barra da Lagoa",
               "foco": "Compra e venda de discos de vinil (vendedor local, atendimento online/agendado)",
-              "instagram": "https://www.instagram.com/lhavinil/",
+              "instagram": "https://www.instagram.com/ilhavinil/",
               "site": ""
             }
           ],
@@ -369,7 +381,7 @@
               "nome": "Eutha",
               "estilo": "hardcore/punk/metal autoral",
               "inicio": "1992",
-              "instagram": "",
+              "instagram": "https://www.instagram.com/euthahardcore/",
               "site": ""
             },
             {
@@ -406,7 +418,7 @@
               "nome": "Verani Antiguidades & Gaúcho Som Vintage",
               "bairro": "Centro Histórico",
               "foco": "Antiguidades e áudio vintage",
-              "instagram": "",
+              "instagram": "https://www.instagram.com/diana.verani/",
               "site": " vinis usados — venda e troca"
             },
             {
@@ -523,14 +535,14 @@
               "nome": "VOKHIRA",
               "estilo": "rock alternativo autoral (alternative rock, post-grunge, hard rock)",
               "inicio": "",
-              "instagram": "",
+              "instagram": "https://www.instagram.com/vokhiraband/",
               "site": ""
             },
             {
               "nome": "Pevê",
               "estilo": "rock autoral",
               "inicio": "",
-              "instagram": "",
+              "instagram": "https://www.instagram.com/peveguitarra/",
               "site": ""
             }
           ],
