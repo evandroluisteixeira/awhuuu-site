@@ -204,10 +204,9 @@
   },
   {
    "nome": "Mercado Livre",
-   "texto": "O perfil de afiliado do Awhuuu! no Mercado Livre.",
-   "url": "",
-   "botao": "Abrir o perfil no Mercado Livre",
-   "_leia": "preencher url com o link do perfil social de afiliado (Central de Afiliados e Criadores); vazio = o card não aparece"
+   "texto": "O perfil de afiliado do Awhuuu! no Mercado Livre, com as recomendações do lobo.",
+   "url": "https://www.mercadolivre.com.br/social/evandroteixeira81",
+   "botao": "Abrir o perfil no Mercado Livre"
   }
  ]
 }
