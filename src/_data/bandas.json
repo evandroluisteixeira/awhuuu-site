@@ -2940,16 +2940,16 @@
       "tipo": "artista",
       "cena": "clássica",
       "pais": "Inglaterra",
-      "cidade": "",
+      "cidade": "Londres",
       "inicio": "1947-01-08",
       "fim": "2016-01-10",
       "estilos": [
         "art rock",
         "glam rock",
-        "alternative rock",
-        "pop"
+        "pop",
+        "electronic"
       ],
-      "texto": "",
+      "texto": "David Bowie nasceu David Robert Jones em Brixton, no sul de Londres, e aos 15 anos já tocava saxofone em bandas de rhythm and blues. Levou quase uma década para estourar, e quando estourou, com o alienígena Ziggy Stardust em 1972, reinventou o rock como teatro: cada disco novo era um personagem novo, do glam de Ziggy e Aladdin Sane ao soul de plástico de Young Americans, do Duque Branco de Station to Station à eletrônica fria da Trilogia de Berlim, feita com Brian Eno e Tony Visconti.\n\nNos anos 80 virou estrela pop mundial com Let's Dance, produzido por Nile Rodgers; nos 90, mergulhou no industrial e na jungle; e depois de um infarto em pleno palco em 2004, sumiu de cena para voltar de surpresa em 2013 com The Next Day. O último ato foi Blackstar (★), gravado com um quarteto de jazz de Nova York e lançado no aniversário de 69 anos, 8 de janeiro de 2016. Dois dias depois, Bowie morreu de um câncer que o mundo não sabia que ele tinha, e o disco virou a sua carta de despedida.",
       "site": "https://www.davidbowie.com/",
       "instagram": "https://www.instagram.com/davidbowie/",
       "youtube": "https://www.youtube.com/channel/UC8YgWcDKi1rLbQ1OtrOHeDw",
@@ -2963,7 +2963,68 @@
       "wikidata": "Q5383",
       "ativa": true,
       "foto_url": "",
-      "integrantes": [],
+      "integrantes": [
+        {
+          "nome": "Mick Ronson",
+          "funcao": "guitarra, Spiders from Mars",
+          "desde": "1970",
+          "ate": "1973"
+        },
+        {
+          "nome": "Trevor Bolder",
+          "funcao": "baixo, Spiders from Mars",
+          "desde": "1971",
+          "ate": "1973"
+        },
+        {
+          "nome": "Mick Woodmansey",
+          "funcao": "bateria, Spiders from Mars",
+          "desde": "1970",
+          "ate": "1973"
+        },
+        {
+          "nome": "Mike Garson",
+          "funcao": "piano",
+          "desde": "1972",
+          "ate": "2006"
+        },
+        {
+          "nome": "Carlos Alomar",
+          "funcao": "guitarra base e direção musical",
+          "desde": "1974",
+          "ate": "2004"
+        },
+        {
+          "nome": "Brian Eno",
+          "funcao": "sintetizadores e coprodução (Berlim e Outside)",
+          "desde": "1977",
+          "ate": "1995"
+        },
+        {
+          "nome": "Tony Visconti",
+          "funcao": "produção",
+          "desde": "1969",
+          "ate": "2016"
+        },
+        {
+          "nome": "Reeves Gabrels",
+          "funcao": "guitarra e coautoria",
+          "desde": "1988",
+          "ate": "1999"
+        },
+        {
+          "nome": "Gail Ann Dorsey",
+          "funcao": "baixo e vocais",
+          "desde": "1995",
+          "ate": "2004"
+        },
+        {
+          "nome": "Donny McCaslin",
+          "funcao": "sax, banda do Blackstar",
+          "desde": "2014",
+          "ate": "2016"
+        }
+      ],
       "discografia": [
         {
           "titulo": "David Bowie",
@@ -3014,10 +3075,6 @@
           "ano": "1977"
         },
         {
-          "titulo": "David Bowie Narrates Prokofiev’s Peter and the Wolf",
-          "ano": "1978"
-        },
-        {
           "titulo": "Lodger",
           "ano": "1979"
         },
@@ -3042,6 +3099,10 @@
           "ano": "1993"
         },
         {
+          "titulo": "The Buddha of Suburbia",
+          "ano": "1993"
+        },
+        {
           "titulo": "1.Outside: The Nathan Adler Diaries: A Hyper Cycle",
           "ano": "1995"
         },
@@ -3062,10 +3123,6 @@
           "ano": "2003"
         },
         {
-          "titulo": "Toy",
-          "ano": "2011"
-        },
-        {
           "titulo": "The Next Day",
           "ano": "2013"
         },
@@ -3074,8 +3131,8 @@
           "ano": "2016"
         },
         {
-          "titulo": "ChangesNowBowie",
-          "ano": "2020"
+          "titulo": "Toy",
+          "ano": "2021"
         }
       ],
       "logo": "",
@@ -3084,7 +3141,145 @@
       "logo_fundo": "",
       "pais_iso": "GB",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "setlistfm": "https://www.setlist.fm/setlists/david-bowie-6bd6ee66.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Ziggy Stardust Tour",
+          "anos": "1972–1973",
+          "nota": "Com os Spiders from Mars; terminou no Hammersmith Odeon em 3/7/1973 com o anúncio do \"último show\": era o fim de Ziggy, não da carreira.",
+          "fonte": "https://en.wikipedia.org/wiki/David_Bowie"
+        },
+        {
+          "nome": "Diamond Dogs Tour",
+          "anos": "1974",
+          "nota": "Cenografia monumental inspirada em Metropolis; na segunda perna virou a transição para o soul, já com Carlos Alomar.",
+          "fonte": "https://en.wikipedia.org/wiki/David_Bowie"
+        },
+        {
+          "nome": "Serious Moonlight Tour",
+          "anos": "1983",
+          "nota": "A turnê mundial de Let's Dance, a maior dele até então.",
+          "fonte": "https://www.setlist.fm/setlists/david-bowie-6bd6ee66.html"
+        },
+        {
+          "nome": "Glass Spider Tour e o Concert for Berlin",
+          "anos": "1987",
+          "nota": "Cenário de aranha gigante; em 6/6/1987, diante do Reichstag, berlinenses orientais ouviram Heroes do outro lado do Muro.",
+          "fonte": "https://en.wikipedia.org/wiki/David_Bowie"
+        },
+        {
+          "nome": "Sound+Vision no Brasil",
+          "anos": "set/1990",
+          "nota": "Quatro datas: Praça da Apoteose, no Rio (20/9), Palestra Itália, em São Paulo (22 e 23/9), e um show extra no Olympia (25/9).",
+          "fonte": "https://www.setlist.fm/setlists/david-bowie-6bd6ee66.html"
+        },
+        {
+          "nome": "Earthling no Brasil",
+          "anos": "out–nov/1997",
+          "nota": "Pedreira Paulo Leminski, em Curitiba (31/10), Close Up Planet no Ibirapuera (1/11) e Metropolitan, no Rio (2/11); duas faixas do Rio entraram no ao vivo liveandwell.com.",
+          "fonte": "https://www.setlist.fm/setlists/david-bowie-6bd6ee66.html"
+        },
+        {
+          "nome": "A Reality Tour",
+          "anos": "2003–2004",
+          "nota": "A última turnê: o problema cardíaco começou no palco em Praga (23/6/2004) e a turnê foi cancelada uma semana depois. A última apresentação foi em 2006, três músicas num evento beneficente em Nova York.",
+          "fonte": "https://en.wikipedia.org/wiki/A_Reality_Tour"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "David Bowie",
+          "instrumento": "saxofone",
+          "equipamento": "Grafton alto de acrílico, presente do pai em 1961; Conn tenor de 1962, o da contracapa de Pin Ups",
+          "fonte": "https://collections.vam.ac.uk"
+        },
+        {
+          "integrante": "David Bowie",
+          "instrumento": "stylophone e 12 cordas",
+          "equipamento": "Stylophone Dubreq em Space Oddity, a primeira canção pop com o instrumento; Harptone de 12 cordas, na qual mostrou a demo de Let's Dance a Nile Rodgers",
+          "fonte": "https://stylophone.com/history"
+        },
+        {
+          "integrante": "David Bowie",
+          "instrumento": "guitarra",
+          "equipamento": "Supro Dual Tone do começo dos anos 60, comprada no eBay em 2003 e modificada com Bigsby: a principal na A Reality Tour",
+          "fonte": "https://www.davidbowie.com"
+        },
+        {
+          "integrante": "Mick Ronson",
+          "instrumento": "guitarra",
+          "equipamento": "Gibson Les Paul Custom 1968 sem o acabamento preto, num Marshall Major de 200 W",
+          "regulagem": "Tone Bender e um Cry Baby travado como EQ de médios; os botões do Marshall no 10, segundo Visconti",
+          "fonte": "https://equipboard.com"
+        },
+        {
+          "integrante": "Carlos Alomar",
+          "instrumento": "guitarra",
+          "equipamento": "Gibson ES-355 ligada em estéreo, um captador em cada amplificador; depois uma Alembic custom de 1975",
+          "fonte": "https://www.guitarplayer.com/players/the-guitarists-of-david-bowie-carlos-alamar-adrian-belew-reeves-gabrels-nile-rodgers-and-more-share-their-memories"
+        },
+        {
+          "integrante": "Nile Rodgers",
+          "instrumento": "guitarra",
+          "equipamento": "Fender Stratocaster \"The Hitmaker\", corpo de 1960 e braço de 1959, a guitarra de Let's Dance",
+          "fonte": "https://en.wikipedia.org/wiki/The_Hitmaker"
+        },
+        {
+          "integrante": "Robert Fripp",
+          "instrumento": "guitarra",
+          "equipamento": "Gibson Les Paul Custom 1959, a das partes sustentadas de Heroes",
+          "fonte": "https://www.guitarplayer.com/players/the-guitarists-of-david-bowie-carlos-alamar-adrian-belew-reeves-gabrels-nile-rodgers-and-more-share-their-memories"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "Blackstar saiu em 8/1/2016, no aniversário de 69 anos; ele morreu dois dias depois.",
+          "fonte": "https://en.wikipedia.org/wiki/Blackstar_(David_Bowie_album)"
+        },
+        {
+          "fato": "A pupila esquerda dilatada veio de um soco do amigo George Underwood em 1962, numa briga por uma garota; Underwood depois fez capas dos primeiros discos.",
+          "fonte": "https://en.wikipedia.org/wiki/David_Bowie"
+        },
+        {
+          "fato": "Recusou o CBE em 2000 e o título de cavaleiro em 2003: \"Sinceramente, não sei para que serve.\"",
+          "fonte": "https://en.wikipedia.org/wiki/David_Bowie"
+        },
+        {
+          "fato": "Space Oddity saiu em 11/7/1969, cinco dias antes do lançamento da Apollo 11.",
+          "fonte": "https://en.wikipedia.org/wiki/David_Bowie"
+        },
+        {
+          "fato": "O musical Lazarus, com músicas dele, continua a história do alienígena de O Homem que Caiu na Terra; estreou em Nova York em dezembro de 2015.",
+          "fonte": "https://www.davidbowie.com"
+        }
+      ],
+      "perfis": [
+        {
+          "rede": "facebook",
+          "arroba": "davidbowie",
+          "url": "https://www.facebook.com/davidbowie/",
+          "status": "confirmado",
+          "conferido_em": "2026-12-09",
+          "fonte": "post do site oficial, 30/05/2021"
+        },
+        {
+          "rede": "x",
+          "arroba": "DavidBowieReal",
+          "url": "https://twitter.com/DavidBowieReal",
+          "status": "confirmado",
+          "conferido_em": "2026-12-09",
+          "fonte": "post do site oficial, 30/05/2021"
+        },
+        {
+          "rede": "tiktok",
+          "arroba": "davidbowie",
+          "url": "",
+          "status": "nao-confirmado",
+          "conferido_em": "2026-12-09",
+          "fonte": "só agregadores"
+        }
+      ]
     },
     {
       "nome": "Deep Purple",
@@ -5894,14 +6089,16 @@
       "inicio": "1982",
       "fim": "1996",
       "estilos": [
-        "pop rock",
-        "rock",
-        "alternative rock"
+        "pós-punk",
+        "punk rock",
+        "folk rock",
+        "jangle pop",
+        "rock alternativo"
       ],
-      "texto": "",
+      "texto": "Formada em Brasília em agosto de 1982, por Renato Russo e Marcelo Bonfá, saídos do Aborto Elétrico, a Legião Urbana é a maior banda do rock brasileiro em catálogo, e a mais improvável: quase sem clipes, sem tocar em festivais patrocinados e sem nunca sair do país, construiu uma obra que atravessa gerações. Com Dado Villa-Lobos na guitarra (desde 1983) e Renato Rocha no baixo (1984–1989), lançou a estreia urgente de 1985 (\"Será\", \"Geração Coca-Cola\", \"Ainda É Cedo\"), o lírico Dois (1986, de \"Tempo Perdido\" e \"Eduardo e Mônica\") e Que País É Este (1987, com \"Faroeste Caboclo\").\n\nAs Quatro Estações (1989), o disco mais vendido da banda, fez do trio Renato, Dado e Bonfá uma instituição. Vieram o melancólico V (1991), O Descobrimento do Brasil (1993) e A Tempestade (1996), lançado três semanas antes da morte de Renato Russo, em 11 de outubro de 1996. O fim foi anunciado onze dias depois. Em 1997 saiu o póstumo Uma Outra Estação. A banda acabou; as canções, não.",
       "site": "https://www.legiaourbana.com.br/",
       "instagram": "",
-      "youtube": "",
+      "youtube": "https://www.youtube.com/@legiaourbana5229",
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/6tw6EpC9RgmSRZiZg0n22t",
       "bandcamp": "",
@@ -5914,20 +6111,20 @@
       "foto_url": "",
       "integrantes": [
         {
-          "nome": "Marcelo Bonfá",
-          "funcao": "bateria",
+          "nome": "Renato Russo",
+          "funcao": "voz, violão, teclados e baixo",
           "desde": "1982",
           "ate": "1996"
         },
         {
-          "nome": "Renato Russo",
-          "funcao": "voz",
+          "nome": "Marcelo Bonfá",
+          "funcao": "bateria e percussão",
           "desde": "1982",
           "ate": "1996"
         },
         {
           "nome": "Dado Villa‐Lobos",
-          "funcao": "guitarra",
+          "funcao": "guitarra e violão",
           "desde": "1983",
           "ate": "1996"
         },
@@ -5936,6 +6133,24 @@
           "funcao": "baixo",
           "desde": "1984",
           "ate": "1989"
+        },
+        {
+          "nome": "Ico Ouro Preto",
+          "funcao": "guitarra",
+          "desde": "1982",
+          "ate": "1983"
+        },
+        {
+          "nome": "Paulo Paulista",
+          "funcao": "teclados (só a estreia em Patos de Minas)",
+          "desde": "1982",
+          "ate": "1982"
+        },
+        {
+          "nome": "Eduardo Paraná",
+          "funcao": "guitarra (só a estreia em Patos de Minas)",
+          "desde": "1982",
+          "ate": "1982"
         }
       ],
       "discografia": [
@@ -5978,7 +6193,81 @@
       "logo_fundo": "claro",
       "pais_iso": "BR",
       "escala": "nacional",
-      "selo": ""
+      "selo": "",
+      "setlistfm": "https://www.setlist.fm/setlists/legiao-urbana-6bd6d236.html",
+      "turnes_marcantes": [
+        {
+          "nome": "O primeiro show, Patos de Minas",
+          "anos": "5/9/1982",
+          "nota": "No festival Rock no Parque, no lugar do Aborto Elétrico, que estava no cartaz; as bandas foram presas por causa das letras e soltas no mesmo dia.",
+          "fonte": "https://pt.wikipedia.org/wiki/Legi%C3%A3o_Urbana"
+        },
+        {
+          "nome": "Circo Voador, Rio de Janeiro",
+          "anos": "23/7/1983",
+          "nota": "O show apontado pelas biografias como o que chamou a atenção da EMI; a lona virou palco recorrente até 1986. Parte das fontes data o show em 1985.",
+          "fonte": "https://www.concertarchives.org/bands/legiao-urbana"
+        },
+        {
+          "nome": "Mané Garrincha, Brasília",
+          "anos": "18/6/1988",
+          "nota": "A volta à cidade natal para mais de 50 mil pessoas acabou em caos, com o show suspenso, 63 presos e mais de 230 feridos. A Legião nunca mais tocou em Brasília.",
+          "fonte": "https://pt.wikipedia.org/wiki/Legi%C3%A3o_Urbana",
+          "imagem": "/img/materias/legiao-mane-garrincha/estadio-mane-garrincha-hoje.webp",
+          "imagem_alt": "O Estádio Mané Garrincha, em Brasília",
+          "imagem_credito": "O Estádio Mané Garrincha atual, reconstruído no mesmo lugar para a Copa de 2014. Foto: Túllio F, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Nacional_de_Bras%C3%ADlia_Man%C3%A9_Garrincha_-_Bras%C3%ADlia_01.jpg"
+        },
+        {
+          "nome": "As Quatro Estações nos estádios",
+          "anos": "1990",
+          "nota": "A fase dos estádios: Belo Horizonte, Taubaté, Santo André, Volta Redonda.",
+          "fonte": "https://www.setlist.fm/setlists/legiao-urbana-6bd6d236.html"
+        },
+        {
+          "nome": "Acústico MTV",
+          "anos": "28/1/1992",
+          "nota": "Gravado em 1992, lançado só em 1999.",
+          "fonte": "https://pt.wikipedia.org/wiki/Legi%C3%A3o_Urbana"
+        },
+        {
+          "nome": "Último show, Reggae Night, Santos",
+          "anos": "14/1/1995",
+          "nota": "Fim da turnê de O Descobrimento do Brasil; os dois anos seguintes foram de estúdio.",
+          "fonte": "https://pt.wikipedia.org/wiki/Legi%C3%A3o_Urbana"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Dado Villa-Lobos",
+          "instrumento": "guitarra",
+          "equipamento": "Fender Vintage Series '57 Stratocaster, a guitarra associada ao timbre limpo dele; também Telecasters e uma Ibanez Roadstar II em vídeo antigo",
+          "regulagem": "Equipamento documentado sobretudo na carreira solo; o da época da Legião é raro em fonte",
+          "fonte": "https://equipboard.com/pros/dado-villa-lobos"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "O nome vem do latim \"Urbana Legio Omnia Vincit\", a Legião Urbana a tudo vence, e da ideia de ter uma legião de músicos se revezando.",
+          "fonte": "https://pt.wikipedia.org/wiki/Legi%C3%A3o_Urbana"
+        },
+        {
+          "fato": "Faroeste Caboclo tem 168 versos e nenhum refrão; Renato a considerava a sua \"Hurricane\".",
+          "fonte": "https://pt.wikipedia.org/wiki/Legi%C3%A3o_Urbana"
+        },
+        {
+          "fato": "A banda recusou o Hollywood Rock, festival patrocinado por marca de cigarros, para não virar produto comercial.",
+          "fonte": "https://whiplash.net/materias/news_700/357355-legiaourbana.html"
+        },
+        {
+          "fato": "Em A Tempestade (1996), a foto do encarte é da sessão do solo Equilíbrio Distante: debilitado, Renato se recusou a ser fotografado.",
+          "fonte": "https://pt.wikipedia.org/wiki/Legi%C3%A3o_Urbana"
+        },
+        {
+          "fato": "Um oportunista registrou a marca em 1985; Dado e Bonfá só recuperaram em definitivo o direito ao nome em 2015.",
+          "fonte": "https://pt.wikipedia.org/wiki/Legi%C3%A3o_Urbana"
+        }
+      ]
     },
     {
       "nome": "Little Richard",
