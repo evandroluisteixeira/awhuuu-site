@@ -44,5 +44,6 @@ jobs:
           git config user.email "shopee@awhuuu.com.br"
           git add src/_data/shopee.json
           git commit -m "Vitrine Shopee: atualização semanal pela API de afiliados"
+          git pull --rebase origin main   # outro robô pode ter gravado no meio (11/12: push recusado)
           git push
           gh workflow run deploy.yml --ref main
