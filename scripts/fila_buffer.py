@@ -87,7 +87,8 @@ def montar_fila():
         nome_ed = EDITORIAS.get(ed, "")
         tags = f"#rock {TAGS_ED.get(ed, '#historiadorock')} #awhuuu"
         linhas_c = c.get("linha") or []
-        linhas_c = [linhas_c] if isinstance(linhas_c, str) else linhas_c
+        if isinstance(linhas_c, str):
+            linhas_c = [x.strip(" '\"") for x in linhas_c.strip("[]").split(",")]
         if "porao" in linhas_c:
             tags += " #underground"
         if c.get("cena") == "grande-florianopolis":
