@@ -150,3 +150,8 @@ Regra de foco: o que não está aqui não está sendo feito.
 ## Identidade visual dos cartões (10/12, decisão do Evandro)
 - Acabou o cabeçalho igual de tijolo com neon (classe .letreiro, removida). Nos cartões da Cena e na lista de casas, cada item mostra a própria foto; sem foto, o logo (campos logo e logo_fundo, também aceitos em cenas_extra.json); sem os dois, um cartão provisório com o nome num tom próprio (filtro tom, estável por nome). Bandas da Cena com página no site herdam foto ou logo de bandas.json (cenas_importa.py).
 - O provisório não é identidade: o pedido muse/pedidos/2026-12-11-identidade-visual-casas-bandas.md lista tudo que falta (Cena, casas e bandas). Cada lote do Muse vira foto/logo em casas.json, bandas.json ou cenas_extra.json e o cartão provisório some.
+
+## Shopee pela API de afiliados (liberada em 11/12)
+- Segredos SHOPEE_APP_ID e SHOPEE_SECRET no GitHub (Evandro, 11/12). O robô "Vitrine Shopee" (shopee.yml, segunda 7h41) monta src/_data/shopee.json para /loja/: 5 seções, 8 itens cada (nota mínima 4,6, 30 vendas), ordenados pela comissão, com links s.shopee.com.br gerados pela API.
+- Ajustes de 11/12 depois das três primeiras rodadas: a API devolve "erro 10000" em parte das buscas (tenta de novo até 4 vezes); se a seção fica vazia, mantém a da semana anterior; cada seção exige uma palavra do tema no nome (deve_ter em shopeeBuscas.json) e há mais exclusões (bota de segurança, botina, country, festa, graxa); as duas jaquetas escolhidas à mão ficam fixas no topo (fixos). Camiseta de banda continua fora por decisão anterior (estampa não oficial).
+- Para mudar a vitrine: editar src/_data/shopeeBuscas.json (buscas, deve_ter, excluir, fixos) e rodar o robô em Actions > Vitrine Shopee > Run workflow.
