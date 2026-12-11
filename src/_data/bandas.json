@@ -1291,15 +1291,16 @@
       "cena": "clássica",
       "pais": "Inglaterra",
       "cidade": "Liverpool",
-      "inicio": "1960-03-27",
+      "inicio": "1960",
       "fim": "1970-04-10",
       "estilos": [
         "rock",
         "pop",
         "pop rock",
-        "merseybeat"
+        "merseybeat",
+        "psicodelia"
       ],
-      "texto": "",
+      "texto": "Os Beatles se formaram em Liverpool a partir dos Quarrymen, o grupo de skiffle de John Lennon: Paul McCartney entrou em 1957, George Harrison em 1958, e em 1960 — já com o nome definitivo, Stuart Sutcliffe no baixo e Pete Best na bateria — o quinteto foi lapidado nas noites intermináveis dos clubes de Hamburgo e virou a banda da casa no Cavern Club, onde tocou 292 vezes. Com Brian Epstein de empresário, George Martin de produtor e Ringo Starr no lugar de Best (agosto de 1962), lançaram \"Love Me Do\" em outubro de 1962 e detonaram a Beatlemania: em fevereiro de 1964, 73 milhões de americanos os viram no Ed Sullivan Show. Foram 13 álbuns de estúdio em sete anos — de Please Please Me (1963), gravado quase inteiro num dia só, ao Abbey Road (1969) — passando pela virada de estúdio de Revolver e Sgt. Pepper's, depois que as turnês ficaram impossíveis: o último show comercial foi em 29/08/1966, no Candlestick Park, e a última aparição ao vivo, o show surpresa no telhado da Apple, em 30/01/1969. McCartney anunciou a saída em 10/04/1970, e Let It Be saiu um mês depois, como epitáfio. São o ato musical mais vendido da história, com estimativas acima de 600 milhões de discos, 20 singles nº 1 na Billboard Hot 100 (recorde até hoje) — e nunca tocaram no Brasil: a América do Sul inteira ficou fora do mapa das turnês. Meio século depois do fim, o catálogo segue vivo: em 2023, \"Now and Then\", montada a partir de uma fita demo de Lennon, virou \"a última canção dos Beatles\" e chegou ao nº 1 no Reino Unido.",
       "site": "https://www.thebeatles.com/",
       "instagram": "https://www.instagram.com/thebeatles/",
       "youtube": "",
@@ -1315,40 +1316,28 @@
       "foto_url": "",
       "integrantes": [
         {
-          "nome": "Chas Newby",
-          "funcao": "baixo",
-          "desde": "1960",
-          "ate": "1961"
-        },
-        {
-          "nome": "George Harrison",
-          "funcao": "guitarra, voz",
-          "desde": "1960",
-          "ate": "1970"
-        },
-        {
           "nome": "John Lennon",
-          "funcao": "guitarra, voz",
+          "funcao": "guitarra e voz",
           "desde": "1960",
           "ate": "1969"
         },
         {
-          "nome": "Norman Chapman",
-          "funcao": "bateria",
-          "desde": "1960",
-          "ate": "1960"
-        },
-        {
           "nome": "Paul McCartney",
-          "funcao": "baixo, voz",
+          "funcao": "baixo e voz (guitarra até 1961)",
           "desde": "1960",
           "ate": "1970"
         },
         {
-          "nome": "Pete Best",
-          "funcao": "bateria",
+          "nome": "George Harrison",
+          "funcao": "guitarra solo e voz",
           "desde": "1960",
-          "ate": "1962"
+          "ate": "1970"
+        },
+        {
+          "nome": "Ringo Starr",
+          "funcao": "bateria e voz",
+          "desde": "1962",
+          "ate": "1970"
         },
         {
           "nome": "Stuart Sutcliffe",
@@ -1357,53 +1346,23 @@
           "ate": "1961"
         },
         {
-          "nome": "Tommy Moore",
+          "nome": "Pete Best",
           "funcao": "bateria",
           "desde": "1960",
-          "ate": "1960"
-        },
-        {
-          "nome": "Ringo Starr",
-          "funcao": "bateria",
-          "desde": "1962",
-          "ate": "1970"
+          "ate": "1962"
         }
       ],
       "discografia": [
-        {
-          "titulo": "With The Beatles",
-          "ano": "1963"
-        },
         {
           "titulo": "Please Please Me",
           "ano": "1963"
         },
         {
-          "titulo": "Beatles ’65",
-          "ano": "1964"
+          "titulo": "With the Beatles",
+          "ano": "1963"
         },
         {
-          "titulo": "Twist and Shout",
-          "ano": "1964"
-        },
-        {
-          "titulo": "The Beatles’ Second Album",
-          "ano": "1964"
-        },
-        {
-          "titulo": "Something New",
-          "ano": "1964"
-        },
-        {
-          "titulo": "Introducing… The Beatles",
-          "ano": "1964"
-        },
-        {
-          "titulo": "Meet The Beatles!",
-          "ano": "1964"
-        },
-        {
-          "titulo": "The Beatles’ Long Tall Sally",
+          "titulo": "A Hard Day's Night",
           "ano": "1964"
         },
         {
@@ -1411,7 +1370,7 @@
           "ano": "1964"
         },
         {
-          "titulo": "Beatles VI",
+          "titulo": "Help!",
           "ano": "1965"
         },
         {
@@ -1419,20 +1378,24 @@
           "ano": "1965"
         },
         {
-          "titulo": "Yesterday and Today",
-          "ano": "1966"
-        },
-        {
           "titulo": "Revolver",
           "ano": "1966"
         },
         {
-          "titulo": "Sgt. Pepper’s Lonely Hearts Club Band",
+          "titulo": "Sgt. Pepper's Lonely Hearts Club Band",
           "ano": "1967"
         },
         {
-          "titulo": "The Beatles",
+          "titulo": "Magical Mystery Tour",
+          "ano": "1967"
+        },
+        {
+          "titulo": "The Beatles (Álbum Branco)",
           "ano": "1968"
+        },
+        {
+          "titulo": "Yellow Submarine",
+          "ano": "1969"
         },
         {
           "titulo": "Abbey Road",
@@ -1449,7 +1412,114 @@
       "logo_fundo": "claro",
       "pais_iso": "GB",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "setlistfm": "https://www.setlist.fm/setlists/the-beatles-23d6a88b.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Hamburgo, Alemanha",
+          "anos": "1960–1962",
+          "nota": "Cinco temporadas no Indra, no Kaiserkeller, no Top Ten e no Star-Club, mais de 250 noites com sets de horas.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Beatles"
+        },
+        {
+          "nome": "Cavern Club, Liverpool",
+          "anos": "1961–1963",
+          "nota": "292 apresentações pela conta do clube, a última em 3/8/1963. Foi ali que Brian Epstein os viu pela primeira vez, em 9/11/1961.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Beatles"
+        },
+        {
+          "nome": "Ed Sullivan Show, Nova York",
+          "anos": "9/2/1964",
+          "nota": "Audiência estimada em 73 milhões de pessoas, o marco zero da Invasão Britânica.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Beatles"
+        },
+        {
+          "nome": "Shea Stadium, Nova York",
+          "anos": "15/8/1965",
+          "nota": "55.600 pessoas, o maior público da banda e o recorde da época.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Beatles"
+        },
+        {
+          "nome": "Candlestick Park, São Francisco",
+          "anos": "29/8/1966",
+          "nota": "O último show de turnê: 11 músicas em cerca de 30 minutos.",
+          "fonte": "https://www.setlist.fm/setlists/the-beatles-23d6a88b.html"
+        },
+        {
+          "nome": "Telhado da Apple, Londres",
+          "anos": "30/1/1969",
+          "nota": "A última aparição ao vivo, sem anúncio, com Billy Preston nos teclados, até a polícia mandar parar.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Beatles"
+        },
+        {
+          "nome": "Nunca no Brasil",
+          "anos": "—",
+          "nota": "Os Beatles tocaram em 16 países, nenhum da América do Sul.",
+          "fonte": "https://en.wikipedia.org/wiki/List_of_the_Beatles%27_live_performances"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "John Lennon",
+          "instrumento": "guitarra",
+          "equipamento": "Rickenbacker 325 de 1958, comprada em Hamburgo e repintada de preto em 1963; Gibson J-160E; Epiphone Casino na fase final",
+          "fonte": "https://en.wikipedia.org/wiki/List_of_the_Beatles%27_instruments"
+        },
+        {
+          "integrante": "Paul McCartney",
+          "instrumento": "baixo",
+          "equipamento": "Höfner 500/1, o baixo \"violino\" canhoto, a partir de 1961; Rickenbacker 4001S a partir de Rubber Soul",
+          "fonte": "https://en.wikipedia.org/wiki/List_of_the_Beatles%27_instruments"
+        },
+        {
+          "integrante": "George Harrison",
+          "instrumento": "guitarra",
+          "equipamento": "Gretsch Duo Jet de 1957, depois Gretsch Country Gentleman; Rickenbacker 360/12 de 12 cordas em A Hard Day's Night; Gibson Les Paul \"Lucy\", presente de Eric Clapton",
+          "fonte": "https://en.wikipedia.org/wiki/List_of_the_Beatles%27_instruments"
+        },
+        {
+          "integrante": "Ringo Starr",
+          "instrumento": "bateria",
+          "equipamento": "Ludwig Oyster Black Pearl a partir de 1963, com o logo \"drop-T\" no bumbo",
+          "fonte": "https://en.wikipedia.org/wiki/List_of_the_Beatles%27_instruments"
+        },
+        {
+          "integrante": "Banda",
+          "instrumento": "amplificação",
+          "equipamento": "Vox: AC30 nos clubes, AC50 e AC100 nos estádios",
+          "fonte": "https://en.wikipedia.org/wiki/List_of_the_Beatles%27_instruments"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "Os Beatles têm 20 singles nº 1 na Billboard Hot 100, o recorde da parada.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Beatles"
+        },
+        {
+          "fato": "Love Me Do tem três gravações com bateristas diferentes: Ringo no single, o músico de estúdio Andy White no álbum e Pete Best numa versão de 1962.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Beatles"
+        },
+        {
+          "fato": "Let It Be foi gravado antes de Abbey Road: Abbey Road é o último disco gravado; Let It Be, o último lançado.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Beatles"
+        },
+        {
+          "fato": "Now and Then (2023) saiu de uma demo caseira de Lennon, com a voz isolada pela tecnologia desenvolvida para o documentário Get Back.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Beatles"
+        },
+        {
+          "fato": "O baixo Höfner de 1961, roubado em 1972, foi achado e devolvido a McCartney em 2023.",
+          "fonte": "https://en.wikipedia.org/wiki/List_of_the_Beatles%27_instruments"
+        },
+        {
+          "fato": "Em 1964 a banda se recusou a tocar para plateia segregada em Jacksonville; o show foi integrado.",
+          "fonte": "https://en.wikipedia.org/wiki/The_Beatles"
+        },
+        {
+          "fato": "Twist and Shout é a música mais tocada nos setlists registrados: 384 vezes.",
+          "fonte": "https://www.setlist.fm/setlists/the-beatles-23d6a88b.html"
+        }
+      ]
     },
     {
       "nome": "Big Mama Thornton",
@@ -6599,16 +6669,15 @@
       "tipo": "banda",
       "cena": "clássica",
       "pais": "Estados Unidos",
-      "cidade": "Queens",
+      "cidade": "Nova York",
       "inicio": "1973-01",
       "fim": "2023-12-02",
       "estilos": [
         "hard rock",
         "glam rock",
-        "glam metal",
-        "rock"
+        "glam metal"
       ],
-      "texto": "",
+      "texto": "O Kiss se formou em Nova York em janeiro de 1973, do encontro de Paul Stanley (The Starchild) e Gene Simmons (The Demon) — saídos do Wicked Lester — com o guitarrista Ace Frehley (The Spaceman) e o baterista Peter Criss (The Catman), achados por anúncio de jornal. A estreia, em 30/01/1973, foi para meia dúzia de pessoas no Popcorn Club, no Queens; dois anos depois, o ao vivo Alive! (1975) transformou a banda de maquiagem, fogo, sangue cenográfico e plataformas na maior máquina de espetáculo do rock — Destroyer, Rock and Roll Over e Love Gun vieram na sequência, e em 1978 os quatro lançaram álbuns solo simultâneos, com a mesma capa-padrão e o selo da banda. O Brasil entrou cedo nessa história: em junho de 1983, a turnê de Creatures of the Night fechou com três estádios lotados — Maracanã, Mineirão e Morumbi —, no que foi também a despedida da maquiagem, retirada meses depois, na MTV, com o lançamento de Lick It Up (1983). A década sem maquiagem trocou de guitarrista quatro vezes, perdeu o baterista Eric Carr para um câncer em 1991 e se sustentou em Simmons e Stanley, os dois únicos presentes em todos os discos. Em 1996, a formação original voltou — maquiagem, figurino e os maiores públicos da carreira —, e o século XXI foi de despedidas longas: a Farewell Tour de 2000, o entra-e-sai de Criss e Frehley, a formação final com Tommy Thayer e Eric Singer herdando as maquiagens de Spaceman e Catman, e os dois últimos discos, Sonic Boom (2009) e Monster (2012). A End of the Road World Tour, anunciada como a última, rodou de 2019 a 2023 e se encerrou com duas noites no Madison Square Garden; o show de 02/12/2023 foi o último do Kiss de maquiagem. A banda, porém, não sumiu: em novembro de 2025 e de 2026, Stanley, Simmons, Thayer e Singer tocaram sem maquiagem no KISS Kruise: Land Locked in Vegas, evento próprio para os fãs. Ace Frehley, o Spaceman original, morreu em 16/10/2025, aos 74 anos.",
       "site": "https://www.kissonline.com/",
       "instagram": "https://www.instagram.com/kissonline/",
       "youtube": "https://www.youtube.com/channel/UCL0dlEc0rXV1CIawUKeme4g",
@@ -6624,73 +6693,73 @@
       "foto_url": "",
       "integrantes": [
         {
+          "nome": "Paul Stanley",
+          "funcao": "voz e guitarra (Starchild)",
+          "desde": "1973",
+          "ate": "2023"
+        },
+        {
+          "nome": "Gene Simmons",
+          "funcao": "voz e baixo (Demon)",
+          "desde": "1973",
+          "ate": "2023"
+        },
+        {
           "nome": "Ace Frehley",
-          "funcao": "backing vocal, guitarra",
+          "funcao": "guitarra solo e voz (Spaceman), 1973–1982 e 1996–2002",
           "desde": "1973",
           "ate": "2002"
         },
         {
-          "nome": "Gene Simmons",
-          "funcao": "baixo, voz",
-          "desde": "1973",
-          "ate": "2023"
-        },
-        {
-          "nome": "Paul Stanley",
-          "funcao": "guitarra, voz",
-          "desde": "1973",
-          "ate": "2023"
-        },
-        {
           "nome": "Peter Criss",
-          "funcao": "backing vocal, bateria, percussão",
+          "funcao": "bateria e voz (Catman), 1973–1980, 1996–2001 e 2002–2004",
           "desde": "1973",
           "ate": "2004"
         },
         {
           "nome": "Eric Carr",
-          "funcao": "backing vocal, bateria, percussão",
+          "funcao": "bateria (Fox); morreu em 24/11/1991",
           "desde": "1980",
           "ate": "1991"
         },
         {
           "nome": "Vinnie Vincent",
-          "funcao": "backing vocal, guitarra",
+          "funcao": "guitarra solo",
           "desde": "1982",
           "ate": "1984"
         },
         {
-          "nome": "Bruce Kulick",
-          "funcao": "backing vocal, guitarra",
-          "desde": "1984",
-          "ate": "1996"
-        },
-        {
           "nome": "Mark St. John",
-          "funcao": "guitarra",
+          "funcao": "guitarra solo",
           "desde": "1984",
           "ate": "1984"
         },
         {
+          "nome": "Bruce Kulick",
+          "funcao": "guitarra solo",
+          "desde": "1984",
+          "ate": "1996"
+        },
+        {
           "nome": "Eric Singer",
-          "funcao": "backing vocal, bateria, percussão",
+          "funcao": "bateria e voz (Catman), 1991–1996 e 2004–2023",
           "desde": "1991",
           "ate": "2023"
         },
         {
           "nome": "Tommy Thayer",
-          "funcao": "backing vocal, guitarra",
+          "funcao": "guitarra solo e voz (Spaceman)",
           "desde": "2002",
           "ate": "2023"
         }
       ],
       "discografia": [
         {
-          "titulo": "Hotter Than Hell",
+          "titulo": "Kiss",
           "ano": "1974"
         },
         {
-          "titulo": "KISS",
+          "titulo": "Hotter Than Hell",
           "ano": "1974"
         },
         {
@@ -6718,7 +6787,7 @@
           "ano": "1980"
         },
         {
-          "titulo": "Music From “The Elder”",
+          "titulo": "Music from \"The Elder\"",
           "ano": "1981"
         },
         {
@@ -6750,10 +6819,6 @@
           "ano": "1992"
         },
         {
-          "titulo": "Uncut & Completely Unplugged",
-          "ano": "1996"
-        },
-        {
           "titulo": "Carnival of Souls: The Final Sessions",
           "ano": "1997"
         },
@@ -6776,7 +6841,108 @@
       "logo_fundo": "escuro",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "setlistfm": "https://www.setlist.fm/setlists/kiss-6bd69ec6.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Maracanã, Rio de Janeiro (Creatures of the Night Tour)",
+          "anos": "18/6/1983",
+          "nota": "A primeira vinda ao Brasil, tida como o maior público da carreira num show só da banda: estimativas entre 200 e 250 mil, sem número oficial.",
+          "fonte": "https://en.wikipedia.org/wiki/Kiss_(band)"
+        },
+        {
+          "nome": "Monsters of Rock, Pacaembu, São Paulo",
+          "anos": "agosto de 1994",
+          "nota": "A única passagem pelo Brasil na fase sem maquiagem.",
+          "fonte": "https://www.setlist.fm/setlists/kiss-6bd69ec6.html"
+        },
+        {
+          "nome": "Psycho Circus Tour, Porto Alegre e Interlagos",
+          "anos": "abril de 1999",
+          "nota": "A volta da maquiagem e da formação original, com telões em 3D.",
+          "fonte": "https://www.setlist.fm/setlists/kiss-6bd69ec6.html"
+        },
+        {
+          "nome": "40th Anniversary, Florianópolis e mais cinco cidades",
+          "anos": "abril de 2015",
+          "nota": "A vinda mais rodada: Florianópolis (Devassa On Stage, 20/4), Curitiba, Belo Horizonte, Brasília e São Paulo, no Monsters of Rock.",
+          "fonte": "https://www.setlist.fm/setlists/kiss-6bd69ec6.html"
+        },
+        {
+          "nome": "End of the Road World Tour",
+          "anos": "2019–2023",
+          "nota": "A despedida, com nove shows no Brasil em duas etapas.",
+          "fonte": "https://www.setlist.fm/setlists/kiss-6bd69ec6.html"
+        },
+        {
+          "nome": "Madison Square Garden, Nova York",
+          "anos": "2/12/2023",
+          "nota": "O último show de turnê, na cidade onde a banda nasceu.",
+          "fonte": "https://www.setlist.fm/setlists/kiss-6bd69ec6.html"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Ace Frehley",
+          "instrumento": "guitarra",
+          "equipamento": "Gibson Les Paul Custom 1976 \"Budokan\", com três captadores (o do meio só decorativo); a Les Paul que solta fumaça no solo de Shock Me",
+          "fonte": "https://equipboard.com/"
+        },
+        {
+          "integrante": "Ace Frehley",
+          "instrumento": "amplificação",
+          "equipamento": "Stacks Marshall de 100 W no volume 10",
+          "fonte": "https://equipboard.com/"
+        },
+        {
+          "integrante": "Paul Stanley",
+          "instrumento": "guitarra",
+          "equipamento": "Ibanez PS10, a Iceman que ele redesenhou em 1978; a versão coberta de espelhos, de 1979",
+          "fonte": "https://equipboard.com/"
+        },
+        {
+          "integrante": "Gene Simmons",
+          "instrumento": "baixo",
+          "equipamento": "O baixo em forma de machado, desenhado por ele em 1979, e o Punisher, de 1992; amplificação Ampeg SVT",
+          "fonte": "https://equipboard.com/"
+        },
+        {
+          "integrante": "Eric Singer",
+          "instrumento": "bateria",
+          "equipamento": "Kit inteiro Pearl, com pratos Zildjian",
+          "fonte": "https://www.moderndrummer.com/"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "Em 1977 a Marvel imprimiu um gibi do Kiss com sangue dos quatro misturado à tinta vermelha.",
+          "fonte": "https://en.wikipedia.org/wiki/Kiss_(band)"
+        },
+        {
+          "fato": "Beth, o maior single da banda nos EUA, saiu como lado B de Detroit Rock City e virou hit quando as rádios viraram o disco.",
+          "fonte": "https://en.wikipedia.org/wiki/Kiss_(band)"
+        },
+        {
+          "fato": "A turnê de despedida de 2000 não foi a última: as turnês só acabaram em 2023, com a End of the Road.",
+          "fonte": "https://en.wikipedia.org/wiki/Kiss_(band)"
+        },
+        {
+          "fato": "Na entrada para o Rock & Roll Hall of Fame, em 2014, só os quatro originais foram aceitos, e a banda não tocou na cerimônia.",
+          "fonte": "https://en.wikipedia.org/wiki/Kiss_(band)"
+        },
+        {
+          "fato": "Nos EUA, são 30 discos de ouro certificados.",
+          "fonte": "https://en.wikipedia.org/wiki/Kiss_(band)"
+        },
+        {
+          "fato": "O KISS Army nasceu como fã-clube criado por dois fãs em Indiana, em 1975, e a banda adotou o nome.",
+          "fonte": "https://en.wikipedia.org/wiki/Kiss_(band)"
+        },
+        {
+          "fato": "Rock and Roll All Nite é a música mais tocada nos setlists registrados: 2.258 vezes.",
+          "fonte": "https://www.setlist.fm/setlists/kiss-6bd69ec6.html"
+        }
+      ]
     },
     {
       "nome": "Led Zeppelin",
@@ -6789,11 +6955,11 @@
       "fim": "1980-09-25",
       "estilos": [
         "hard rock",
-        "rock",
         "blues rock",
-        "classic rock"
+        "folk rock",
+        "heavy metal"
       ],
-      "texto": "",
+      "texto": "O Led Zeppelin nasceu em Londres em 1968, das cinzas dos Yardbirds: o guitarrista Jimmy Page herdou os compromissos de turnê da banda antiga e montou um quarteto novo — Robert Plant na voz, John Paul Jones no baixo e nos teclados, John Bonham na bateria — que estreou em setembro daquele ano ainda como The New Yardbirds e, em outubro, já com o nome que Keith Moon teria sugerido como piada: um zepelim de chumbo, que não voaria. Voou. Foram 9 álbuns de estúdio entre 1969 e 1982, sem nenhuma troca de formação: do blues eletrificado da estreia ao folk acústico de Led Zeppelin III, do disco sem nome na capa — o IV, com \"Stairway to Heaven\" — ao álbum duplo Physical Graffiti, com \"Kashmir\". Em doze anos, a banda vendeu algo entre 200 e 300 milhões de discos e virou o padrão do hard rock de estádio, com turnês que quebravam recordes de público nos Estados Unidos. O Brasil nunca viu isso ao vivo: o Led Zeppelin jamais tocou na América do Sul — o mais perto que chegou foram Jimmy Page e Robert Plant juntos, sem John Paul Jones, no Hollywood Rock de janeiro de 1996. O fim veio em 25 de setembro de 1980, com a morte de Bonham, aos 32 anos; em dezembro a banda anunciou que não continuaria sem ele. Os três sobreviventes só voltaram a tocar juntos três vezes — e a última, na O2 Arena em 10 de dezembro de 2007, com Jason Bonham, filho de Bonzo, na bateria, virou o filme Celebration Day e a matéria da casa. O catálogo não esfriou: o IV é um dos álbuns mais vendidos da história, e \"Stairway to Heaven\" segue sendo a canção que todo guitarrista tenta tocar — e que nenhuma rádio conseguiu gastar.",
       "site": "https://www.ledzeppelin.com/",
       "instagram": "https://www.instagram.com/ledzeppelin/",
       "youtube": "",
@@ -6809,26 +6975,26 @@
       "foto_url": "",
       "integrantes": [
         {
+          "nome": "Robert Plant",
+          "funcao": "voz e gaita",
+          "desde": "1968",
+          "ate": "1980"
+        },
+        {
           "nome": "Jimmy Page",
-          "funcao": "guitarra",
+          "funcao": "guitarra e produção",
+          "desde": "1968",
+          "ate": "1980"
+        },
+        {
+          "nome": "John Paul Jones",
+          "funcao": "baixo, teclados e arranjos",
           "desde": "1968",
           "ate": "1980"
         },
         {
           "nome": "John Bonham",
           "funcao": "bateria",
-          "desde": "1968",
-          "ate": "1980"
-        },
-        {
-          "nome": "John Paul Jones",
-          "funcao": "baixo, teclados",
-          "desde": "1968",
-          "ate": "1980"
-        },
-        {
-          "nome": "Robert Plant",
-          "funcao": "voz",
           "desde": "1968",
           "ate": "1980"
         }
@@ -6847,7 +7013,7 @@
           "ano": "1970"
         },
         {
-          "titulo": "[Led Zeppelin IV]",
+          "titulo": "Led Zeppelin IV",
           "ano": "1971"
         },
         {
@@ -6869,30 +7035,6 @@
         {
           "titulo": "Coda",
           "ano": "1982"
-        },
-        {
-          "titulo": "The Lost Sessions, Vol. 4",
-          "ano": "2004"
-        },
-        {
-          "titulo": "The Lost Sessions, Vol. 5",
-          "ano": "2005"
-        },
-        {
-          "titulo": "The Lost Sessions, Vol. 8",
-          "ano": "2005"
-        },
-        {
-          "titulo": "The Lost Sessions, Vol. 10: All Roads Lead to Headley Grange II",
-          "ano": "2007"
-        },
-        {
-          "titulo": "The Lost Sessions, Vol. 12: All Roads Lead to Headley Grange III",
-          "ano": "2008"
-        },
-        {
-          "titulo": "Led Zeppelin II Multi Track Mixdowns",
-          "ano": "2012"
         }
       ],
       "logo": "/img/bandas/logos/led-zeppelin.webp",
@@ -6901,7 +7043,108 @@
       "logo_fundo": "claro",
       "pais_iso": "GB",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "setlistfm": "https://www.setlist.fm/setlists/led-zeppelin-13d6b509.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Gladsaxe Teen Club, Dinamarca",
+          "anos": "7/9/1968",
+          "nota": "O primeiro show do quarteto, ainda com o nome The New Yardbirds.",
+          "fonte": "https://en.wikipedia.org/wiki/Led_Zeppelin"
+        },
+        {
+          "nome": "Tampa Stadium, Flórida",
+          "anos": "1973",
+          "nota": "56.800 pessoas, então o maior público de um show de uma única banda.",
+          "fonte": "https://en.wikipedia.org/wiki/List_of_Led_Zeppelin_concert_tours"
+        },
+        {
+          "nome": "Earls Court, Londres",
+          "anos": "maio de 1975",
+          "nota": "Cinco noites seguidas.",
+          "fonte": "https://en.wikipedia.org/wiki/List_of_Led_Zeppelin_concert_tours"
+        },
+        {
+          "nome": "Pontiac Silverdome, Michigan",
+          "anos": "1977",
+          "nota": "76.229 pessoas.",
+          "fonte": "https://en.wikipedia.org/wiki/List_of_Led_Zeppelin_concert_tours"
+        },
+        {
+          "nome": "Eissporthalle, Berlim Ocidental",
+          "anos": "7/7/1980",
+          "nota": "O último show da formação original, com Whole Lotta Love de cerca de 17 minutos no fim.",
+          "fonte": "https://www.ledzeppelin.com/"
+        },
+        {
+          "nome": "O2 Arena, Londres",
+          "anos": "10/12/2007",
+          "nota": "A reunião, com Jason Bonham na bateria, lançada como Celebration Day. A história está na matéria do Awhuuu!.",
+          "fonte": "https://awhuuu.com.br/hora-do-lobo/led-zeppelin-o2/"
+        },
+        {
+          "nome": "Nunca no Brasil",
+          "anos": "—",
+          "nota": "O Led Zeppelin nunca tocou na América do Sul. O mais perto foi Page & Plant no Hollywood Rock, em janeiro de 1996, no Pacaembu e na Praça da Apoteose.",
+          "fonte": "https://en.wikipedia.org/wiki/List_of_Led_Zeppelin_concert_tours"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Jimmy Page",
+          "instrumento": "guitarra",
+          "equipamento": "Gibson Les Paul Standard 1959 \"Number One\", comprada de Joe Walsh em 1969; Fender Telecaster 1959 \"Dragon\", presente de Jeff Beck, na estreia; Gibson EDS-1275 de dois braços para Stairway to Heaven ao vivo",
+          "fonte": "https://en.wikipedia.org/wiki/Led_Zeppelin"
+        },
+        {
+          "integrante": "Jimmy Page",
+          "instrumento": "amplificação e efeitos",
+          "equipamento": "Marshall Super Lead no máximo, com Tone Bender e Echoplex; no primeiro disco, um Supro pequeno; arco de violino em Dazed and Confused",
+          "fonte": "https://en.wikipedia.org/wiki/Led_Zeppelin"
+        },
+        {
+          "integrante": "John Bonham",
+          "instrumento": "bateria",
+          "equipamento": "Ludwig, bumbo de 26 polegadas e pratos Zildjian pesados, quase sem abafamento",
+          "fonte": "https://en.wikipedia.org/wiki/Led_Zeppelin"
+        },
+        {
+          "integrante": "John Paul Jones",
+          "instrumento": "baixo e teclados",
+          "equipamento": "Fender Jazz Bass 1961 até 1975; Mellotron, Fender Rhodes e Moog nos arranjos",
+          "fonte": "https://en.wikipedia.org/wiki/Led_Zeppelin"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "O quarto disco não tem título nem o nome da banda na capa, só quatro símbolos, um desenhado por cada integrante.",
+          "fonte": "https://en.wikipedia.org/wiki/Led_Zeppelin"
+        },
+        {
+          "fato": "Stairway to Heaven nunca saiu como single, em nenhum país.",
+          "fonte": "https://en.wikipedia.org/wiki/Led_Zeppelin"
+        },
+        {
+          "fato": "O primeiro disco foi gravado em cerca de 36 horas, pago pelo próprio Jimmy Page.",
+          "fonte": "https://en.wikipedia.org/wiki/Led_Zeppelin"
+        },
+        {
+          "fato": "Kashmir nasceu de uma viagem de carro de Page e Plant pelo Marrocos, em 1973.",
+          "fonte": "https://en.wikipedia.org/wiki/Led_Zeppelin"
+        },
+        {
+          "fato": "A bateria de When the Levee Breaks, gravada no vão da escada de um casarão, é uma das mais sampleadas da história.",
+          "fonte": "https://en.wikipedia.org/wiki/Led_Zeppelin"
+        },
+        {
+          "fato": "O show da O2 foi adiado de novembro para 10/12/2007 porque Page quebrou um dedo.",
+          "fonte": "https://en.wikipedia.org/wiki/Led_Zeppelin"
+        },
+        {
+          "fato": "Dazed and Confused é a música mais tocada nos setlists registrados: 384 vezes.",
+          "fonte": "https://www.setlist.fm/setlists/led-zeppelin-13d6b509.html"
+        }
+      ]
     },
     {
       "nome": "Legião Urbana",
@@ -10826,9 +11069,10 @@
         "rock",
         "glam rock",
         "hard rock",
-        "art rock"
+        "art rock",
+        "pop rock"
       ],
-      "texto": "",
+      "texto": "O Queen nasceu em Londres em 1970, das cinzas do Smile: Brian May e Roger Taylor perderam o vocalista Tim Staffell e ganharam o colega de apartamento dele, um cantor nascido em Zanzibar chamado Freddie Mercury — que rebatizou o grupo, desenhou o brasão e montou, com o baixista John Deacon (a partir de março de 1971), a formação que não mudaria por vinte anos. Foram 15 álbuns de estúdio entre 1973 e 1995: do hard rock teatral de Queen II à ópera de quatro minutos de \"Bohemian Rhapsody\" em A Night at the Opera (1975), dos hinos de estádio de News of the World ao funk de \"Another One Bites the Dust\", o maior sucesso americano da banda. Ninguém no rock ocupou o palco como Mercury — e o Brasil viu isso de perto três vezes com ele: os dois Morumbis de março de 1981, com 131 mil e 120 mil pessoas (o maior público pagante para uma única banda na época), e as duas madrugadas do primeiro Rock in Rio, em janeiro de 1985, quando a plateia que vaiava passou a reger \"Love of My Life\" em coro. O último show da formação clássica foi em Knebworth, em 09/08/1986, para 120 mil pessoas; Freddie anunciou que tinha AIDS em 23/11/1991 e morreu no dia seguinte. Deacon se aposentou em 1997, mas May e Taylor mantiveram o nome na estrada: com Paul Rodgers (2005–2009) e, desde 2012, com Adam Lambert — formação que voltou ao Brasil em 2015, inclusive ao Rock in Rio, trinta anos depois. O catálogo não esfriou: Greatest Hits (1981) é o álbum mais vendido da história do Reino Unido, e \"Bohemian Rhapsody\" virou filme em 2018 e a canção do século XX mais ouvida em streaming.",
       "site": "https://www.queenonline.com/",
       "instagram": "https://www.instagram.com/officialqueenmusic/",
       "youtube": "https://www.youtube.com/channel/UCiMhD4jzUqG-IgPzUmmytRQ",
@@ -10844,22 +11088,28 @@
       "foto_url": "",
       "integrantes": [
         {
-          "nome": "Barry Mitchell",
-          "funcao": "baixo",
+          "nome": "Freddie Mercury",
+          "funcao": "voz e piano",
           "desde": "1970",
-          "ate": "1971"
+          "ate": "1991"
         },
         {
           "nome": "Brian May",
-          "funcao": "backing vocal, guitarra",
+          "funcao": "guitarra e voz",
           "desde": "1970",
           "ate": ""
         },
         {
-          "nome": "Freddie Mercury",
-          "funcao": "voz",
+          "nome": "Roger Taylor",
+          "funcao": "bateria e voz",
           "desde": "1970",
-          "ate": "1991"
+          "ate": ""
+        },
+        {
+          "nome": "John Deacon",
+          "funcao": "baixo",
+          "desde": "1971",
+          "ate": "1997"
         },
         {
           "nome": "Mike Grose",
@@ -10868,22 +11118,16 @@
           "ate": "1970"
         },
         {
-          "nome": "Roger Taylor",
-          "funcao": "backing vocal, bateria",
+          "nome": "Barry Mitchell",
+          "funcao": "baixo",
           "desde": "1970",
-          "ate": ""
+          "ate": "1971"
         },
         {
           "nome": "Doug Bogie",
           "funcao": "baixo",
           "desde": "1971",
           "ate": "1971"
-        },
-        {
-          "nome": "John Deacon",
-          "funcao": "baixo",
-          "desde": "1971",
-          "ate": "1997"
         }
       ],
       "discografia": [
@@ -10892,11 +11136,11 @@
           "ano": "1973"
         },
         {
-          "titulo": "Sheer Heart Attack",
+          "titulo": "Queen II",
           "ano": "1974"
         },
         {
-          "titulo": "Queen II",
+          "titulo": "Sheer Heart Attack",
           "ano": "1974"
         },
         {
@@ -10917,6 +11161,10 @@
         },
         {
           "titulo": "The Game",
+          "ano": "1980"
+        },
+        {
+          "titulo": "Flash Gordon",
           "ano": "1980"
         },
         {
@@ -10950,7 +11198,110 @@
       "logo_fundo": "escuro",
       "pais_iso": "GB",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "setlistfm": "https://www.setlist.fm/setlists/queen-43d6e37f.html",
+      "turnes_marcantes": [
+        {
+          "nome": "Estádio do Morumbi, São Paulo (The Game Tour)",
+          "anos": "20 e 21/3/1981",
+          "nota": "A estreia no Brasil: 131 mil pessoas na primeira noite e 120 mil na segunda, então o maior público pagante para uma única banda.",
+          "fonte": "https://Queenlive.ca/"
+        },
+        {
+          "nome": "Rock in Rio, Rio de Janeiro",
+          "anos": "janeiro de 1985",
+          "nota": "Fecharam a primeira noite do festival, entrando às 2h da manhã, e voltaram uma semana depois. A história está na matéria do Awhuuu! sobre o show.",
+          "fonte": "https://awhuuu.com.br/hora-do-lobo/queen-rock-in-rio-1985/"
+        },
+        {
+          "nome": "Live Aid, Wembley, Londres",
+          "anos": "13/7/1985",
+          "nota": "Os 21 minutos mais citados da história dos shows beneficentes.",
+          "fonte": "https://en.wikipedia.org/wiki/Queen_(band)"
+        },
+        {
+          "nome": "Magic Tour",
+          "anos": "1986",
+          "nota": "A última turnê com Freddie: 26 shows na Europa, com duas noites em Wembley que viraram o disco Queen at Wembley.",
+          "fonte": "https://en.wikipedia.org/wiki/Magic_Tour_(Queen)"
+        },
+        {
+          "nome": "Knebworth Park, Stevenage",
+          "anos": "9/8/1986",
+          "nota": "O último show da formação clássica, para 120 mil pessoas, sem que ninguém soubesse que era a despedida.",
+          "fonte": "https://en.wikipedia.org/wiki/Knebworth_Festival"
+        },
+        {
+          "nome": "Queen + Adam Lambert no Brasil",
+          "anos": "setembro de 2015",
+          "nota": "Ginásio do Ibirapuera (16/9, esgotado), Rock in Rio, 30 anos depois da estreia (18/9), e Gigantinho, em Porto Alegre (21/9).",
+          "fonte": "https://en.wikipedia.org/wiki/Queen_%2B_Adam_Lambert_Tour_2014%E2%80%932015"
+        }
+      ],
+      "setups": [
+        {
+          "integrante": "Brian May",
+          "instrumento": "guitarra",
+          "equipamento": "Red Special, construída por ele e pelo pai, Harold, em 1963–64: braço de mogno de uma lareira antiga, captadores Burns Tri-Sonic com chave de liga e de fase para cada um",
+          "regulagem": "Tremolo feito em casa, com molas de válvula de motocicleta",
+          "fonte": "https://www.edgepedia.org/"
+        },
+        {
+          "integrante": "Brian May",
+          "instrumento": "amplificação",
+          "equipamento": "Treble booster ligado num Vox AC30 no máximo (no palco, uma parede de AC30); no estúdio, o Deacy Amp, montado por John Deacon por volta de 1972",
+          "regulagem": "Palheta: uma moeda antiga de seis pence",
+          "fonte": "https://www.edgepedia.org/"
+        },
+        {
+          "integrante": "Freddie Mercury",
+          "instrumento": "piano e microfone",
+          "equipamento": "Piano de cauda Steinway, no estúdio e no palco; o microfone preso só à metade de cima do pedestal, usado como extensão do gesto",
+          "fonte": "https://en.wikipedia.org/wiki/Queen_(band)"
+        },
+        {
+          "integrante": "Roger Taylor",
+          "instrumento": "bateria",
+          "equipamento": "Ludwig na era clássica, com dois bumbos e pratos Zildjian na fase dos estádios",
+          "fonte": "https://en.wikipedia.org/wiki/Queen_(band)"
+        },
+        {
+          "integrante": "John Deacon",
+          "instrumento": "baixo",
+          "equipamento": "Fender Precision Bass sunburst, quase sempre tocado com os dedos",
+          "fonte": "https://en.wikipedia.org/wiki/Queen_(band)"
+        }
+      ],
+      "curiosidades": [
+        {
+          "fato": "Greatest Hits (1981) é o disco mais vendido da história do Reino Unido: em 2022 foi o primeiro a passar de 7 milhões de cópias por lá.",
+          "fonte": "https://en.wikipedia.org/wiki/Queen_(band)"
+        },
+        {
+          "fato": "Brian May é doutor em astrofísica: retomou a tese sobre poeira zodiacal e a defendeu no Imperial College em 2007.",
+          "fonte": "https://en.wikipedia.org/wiki/Queen_(band)"
+        },
+        {
+          "fato": "Freddie Mercury, formado em design gráfico, desenhou o brasão da banda com os signos dos quatro integrantes.",
+          "fonte": "https://en.wikipedia.org/wiki/Queen_(band)"
+        },
+        {
+          "fato": "A gravadora achava Bohemian Rhapsody longa demais para ser single. Foi nº 1 no Reino Unido por nove semanas em 1975 e voltou ao topo em 1991.",
+          "fonte": "https://en.wikipedia.org/wiki/Queen_(band)"
+        },
+        {
+          "fato": "Um estudo de 2016 mediu o vibrato de Freddie em cerca de 7 Hz, mais rápido que o de cantores líricos, e achou sub-harmônicos na voz dele.",
+          "fonte": "https://en.wikipedia.org/wiki/Freddie_Mercury"
+        },
+        {
+          "fato": "John Deacon, formado em eletrônica, se aposentou em 1997; a última gravação dele com a banda é No-One but You.",
+          "fonte": "https://en.wikipedia.org/wiki/Queen_(band)"
+        },
+        {
+          "fato": "Os primeiros shows ainda tinham covers de rock'n'roll: Jailhouse Rock aparece 482 vezes nos setlists registrados.",
+          "fonte": "https://www.setlist.fm/setlists/queen-43d6e37f.html"
+        }
+      ]
     },
     {
       "nome": "Radiohead",
