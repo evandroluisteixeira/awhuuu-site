@@ -473,6 +473,11 @@
    "situacao": "no_buffer",
    "buffer": "6b1b70ada46e408d209df578",
    "em": "2026-12-11T00:40-03:00"
+  },
+  "achado:giannini-g100:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b1c0c9facf568b9ba37f513",
+   "em": "2026-12-11T11:45-03:00"
   }
  }
 }
