@@ -245,3 +245,5 @@ A vitrine dos Paralamas **já existe e tem 2 produtos** — o slot `"os-paralama
 - **Bancada:** modelo do baixo do Bi Ribeiro, amplificadores e pedais de Herbert — sem fonte nesta sessão; não cadastrar sem fonte. Os itens do Equipboard (lista comunitária) valem como pista, não como fonte final.
 - **Turnê 2027:** um repost de blog cita "Nova Turnê 2027" a partir de 17/04 (Qualistage, Rio) e 01/05 (Espaço Unimed, São Paulo) — não confirmado no site oficial nesta sessão (a agenda oficial vai até 23/03/2027, Buenos Aires). Confirmar quando a operação montar a página.
 - **`playlist_spotify`:** não localizada nesta pesquisa — pendente.
+
+**DECISÃO — 11/12/2026: selo "carreira internacional" CONCEDIDO.** O Evandro delegou a decisão ao Muse ("pode usar as informações que você tem para decidir"). Aplicado o critério dos demais casos, sobre a análise desta ficha: carreira internacional estrutural e corrente (3 discos de estúdio em espanhol, 2× platina na Argentina, shows em 16 países, 3 Grammys Latinos + prêmio honorário, agenda internacional corrente). **Paralamas = nacional, COM selo** — 12º nacional com o selo.
