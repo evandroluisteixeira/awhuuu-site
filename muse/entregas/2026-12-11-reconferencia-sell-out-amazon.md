@@ -17,3 +17,5 @@
 2. A API da Amazon, quando o programa liberar (10 vendas em 30 dias).
 
 Nada foi alterado no site: a página do produto segue no ar com os dois links da Amazon.
+
+**Atualização 11/12 (09:03):** o Evandro abriu os dois links no navegador dele e confirmou o estoque: **vinil com 1 unidade e CD com 2 unidades** — as duas ofertas estão no ar. Reconferência do Sell Out **concluída**; nada a trocar no site.
