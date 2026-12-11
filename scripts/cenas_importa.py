@@ -2,7 +2,12 @@
 Rodar de novo quando chegar entrega nova:  python scripts/cenas_importa.py"""
 import csv, json, re, glob, unicodedata, pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
-E = R / "muse" / "entregas"
+import os
+# As entregas do Muse ficam no repositório privado awhuuu-cerebro (variante B, 11/12/2026).
+# Ordem: variável AWHUUU_ENTREGAS; muse/entregas deste repositório (até a virada); ../awhuuu-cerebro/muse/entregas.
+E = pathlib.Path(os.environ["AWHUUU_ENTREGAS"]) if os.environ.get("AWHUUU_ENTREGAS") else next(
+    (c for c in (R / "muse" / "entregas", R.parent / "awhuuu-cerebro" / "muse" / "entregas") if c.is_dir()),
+    R / "muse" / "entregas")
 
 def slug(s):
     s = unicodedata.normalize("NFD", s.lower()).encode("ascii", "ignore").decode()
