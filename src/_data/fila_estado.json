@@ -493,6 +493,11 @@
    "situacao": "no_buffer",
    "buffer": "6b1c11ed4ecfa2391e1f10ff",
    "em": "2026-12-11T12:08-03:00"
+  },
+  "avulso:20261213T1800:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b1c13da13cdc940ebc1ea08",
+   "em": "2026-12-11T12:16-03:00"
   }
  }
 }
