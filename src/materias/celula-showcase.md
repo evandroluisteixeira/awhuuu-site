@@ -37,6 +37,8 @@ fontes:
     url: "https://www.guiadasemana.com.br/florianopolis/shows/evento/indie-power-2-celula-showcase-07-08-2010"
   - nome: "Célula Cultural inaugura nova proposta de centro cultural para Florianópolis — ND+"
     url: "https://ndmais.com.br/cultura/celula-cultural-inaugura-nesta-quinta-14-nova-proposta-de-centro-cultural-para-florianopolis/"
+  - nome: "Palco Célula #14: Eutha — Rifferama"
+    url: "https://rifferama.com/palco-celula-14-eutha/"
   - nome: "IV Semana do Rock Catarinense (2016) — Acontecendo Aqui"
     url: "https://acontecendoaqui.com.br/?p=48888"
   - nome: "Boa notícia: Célula Showcase reabre as portas em Florianópolis (2019) — ND+"
@@ -112,7 +114,7 @@ O episódio com o Dazaranha, banda de Florianópolis que mistura rock e ritmos r
 
 {% video "18hOO1FBYSc", "Dazaranha no Palco Célula, gravado ao vivo na casa em 2016.", "canal oficial do Palco Célula" %}
 
-O episódio 14, de dezembro de 2017, é da Eutha, banda de hardcore nascida no carnaval de 1992 no Kobrasol, em São José. Na formação do episódio estão Marcelo Mancha, Jean Martins, Heráclito Maia e Johnny Duluti. A gravação vale como registro: a velha guarda do hardcore catarinense tocando no palco que ainda abriga a geração seguinte. A Eutha volta nesta série, na próxima peça.
+O episódio 14, de dezembro de 2017, é da Eutha, a antiga Euthanásia, banda de hardcore nascida no carnaval de 1992 no Kobrasol, em São José. A banda gravou o episódio como quarteto, e as imagens do programa têm, entre outros, a assinatura de Johnny Duluti, ex-baterista da banda, que morreu em 2021. A gravação vale como registro: a velha guarda do hardcore catarinense tocando no palco que ainda abriga a geração seguinte. A Eutha volta nesta série, na próxima peça.
 
 {% video "ehgNH4g3-m4", "Eutha no Palco Célula #14, dezembro de 2017: o hardcore do Kobrasol desde o carnaval de 1992.", "canal oficial do Palco Célula" %}
 

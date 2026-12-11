@@ -86,7 +86,9 @@ def montar_fila():
         url = f"{SITE}/{ed}/{slug}/" if ed else SITE
         nome_ed = EDITORIAS.get(ed, "")
         tags = f"#rock {TAGS_ED.get(ed, '#historiadorock')} #awhuuu"
-        if c.get("linha") == "porao":
+        linhas_c = c.get("linha") or []
+        linhas_c = [linhas_c] if isinstance(linhas_c, str) else linhas_c
+        if "porao" in linhas_c:
             tags += " #underground"
         if c.get("cena") == "grande-florianopolis":
             tags += " #floripa #rocksc"
