@@ -171,7 +171,8 @@ def main():
     antigo = json.load(open(SAIDA, encoding="utf-8")) if os.path.exists(SAIDA) else {"ofertas": {}}
     ofertas = antigo.get("ofertas", {})
     onde = links_do_site()
-    urls = sorted(u for u in onde if not (so_ml and "magazinevoce" in u))
+    # a página inicial da loja do Magalu não é produto: não tem preço e caía como "fora do ar" (falso alarme de 11/12)
+    urls = sorted(u for u in onde if not (so_ml and "magazinevoce" in u) and not ("magazinevoce" in u and "/p/" not in u))
     if limite:
         urls = urls[:limite]
     manual = precos_manuais()
