@@ -28,3 +28,7 @@ Site do Awhuuu! (awhuuu.com.br), feito com [Eleventy](https://www.11ty.dev/) e p
 npm install
 MOSTRAR_FUTURO=1 npm run dev   # mostra também as matérias agendadas
 ```
+
+## Onde fica o cérebro
+
+Desde 11/12/2026 o PAINEL, o ESTADO, a estratégia e a pasta conjunta do Muse ficam no repositório privado `evandroluisteixeira/awhuuu-cerebro`. Aqui ficam só o site, os robôs, `ferramentas/`, `img/`, `supabase/` e `substack/`.

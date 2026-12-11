@@ -1,8 +1,3 @@
-# Pasta conjunta Muse + Claude operação
+# Mudou de lugar
 
-- `muse/entregas/` — o que o Muse entrega para a operação usar (texto, pauta, prompt, pesquisa, listas).
-- `muse/pedidos/` — o que a operação pede ao Muse, um arquivo por pedido, com prazo.
-
-Nome dos arquivos: `AAAA-MM-DD-assunto.md` (ou `.csv` / `.json` para listas).
-Quem entrega ou pede atualiza a linha do item em `docs/PAINEL-PRODUCAO.md` no mesmo commit, com o caminho do arquivo na coluna Evidência.
-Ninguém edita os arquivos dos robôs à mão (`src/_data/garimpo.json`, `achadosDoLobo.json`, `fila_estado.json`, `fila.json`): mudanças passam por entrega + operação.
+O cérebro do AWHUUU (PAINEL, ESTADO, estratégia, histórico e a pasta conjunta do Muse) mudou em 11/12/2026 para o repositório privado **evandroluisteixeira/awhuuu-cerebro**, com os mesmos caminhos lá dentro. Leia e escreva lá. O mapa está no LEIA.md da raiz daquele repositório. Não recrie estes arquivos aqui.
