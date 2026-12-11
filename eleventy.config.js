@@ -147,7 +147,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("totalKit", (itens, em) => {
     let soma = 0;
     for (const i of (itens || []).map(comProduto)) {
-      const v = vivo(i.url, i.preco != null ? "R$ " + i.preco : "", em);
+      const v = vivo(i.url, i.preco != null ? "R$ " + i.preco : "", i.precos_em || em); // item pode ter data própria (11/12)
       const n = numero(v.preco);
       if (i.esgotado || n == null) return "";
       soma += n;

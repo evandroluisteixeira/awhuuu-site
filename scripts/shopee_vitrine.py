@@ -28,6 +28,27 @@ def _norm(t):
     return re.sub(r"[^a-z0-9]+", " ", t).strip()
 
 
+# Nome do anúncio cabendo no cartão (11/12, pedido do Evandro: títulos cortados no meio da palavra).
+# Corta na última palavra inteira antes do limite e tira o que fica pendurado no fim
+# (vírgula, barra, "com", "de", "para"...).
+_PENDURADOS = {"com", "de", "da", "do", "das", "dos", "e", "para", "pra", "em", "na", "no", "a", "o", "ou", "|", "-", "/", "+"}
+
+
+def nome_curto(nome, limite=90):
+    t = re.sub(r"\s+", " ", str(nome or "")).strip()
+    if len(t) <= limite:
+        return t
+    palavras = t[: limite + 1].split(" ")[:-1]  # a última pode estar cortada
+    while palavras and (palavras[-1].lower().strip(",;:|/-+") in _PENDURADOS or not palavras[-1].strip(",;:|/-+")):
+        palavras.pop()
+    if palavras and "/" in palavras[-1]:  # "Caseira/De" -> "Caseira"
+        partes = palavras[-1].split("/")
+        while len(partes) > 1 and partes[-1].lower() in _PENDURADOS:
+            partes.pop()
+        palavras[-1] = "/".join(partes)
+    return " ".join(palavras).rstrip(",;:|/-+ ，") or t[:limite]
+
+
 # Vendedores vetados (mesmo arquivo do garimpo do Magalu; ex.: Total Cd's, CD Músicas, 9/12).
 try:
     _VETOS = [v for v in json.load(open(VETOS, encoding="utf-8")).get("vetos", []) if v]
@@ -150,7 +171,7 @@ def main():
             vistos.add(n["itemId"]); vistos.add(chave)
             itens.append({
                 "id": str(n["itemId"]),
-                "nome": n["productName"].strip()[:90],
+                "nome": nome_curto(n["productName"]),
                 "preco": preco_br(n.get("priceMin") or n.get("price")),
                 "imagem": n.get("imageUrl"),
                 "url": url,

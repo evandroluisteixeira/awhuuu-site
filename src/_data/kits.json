@@ -87,14 +87,16 @@
         {
           "nome": "Coturno tratorado com metal",
           "loja": "Shopee",
-          "preco": 80,
+          "preco": "79,90",
+          "precos_em": "11/12/2026",
           "url": "p:coturno-tratorado-metal-shopee",
           "imagem": "https://down-br.img.susercontent.com/file/br-11134207-820lk-mm7kfraap4avac"
         },
         {
           "nome": "Choker de spikes",
           "loja": "Shopee",
-          "preco": 18,
+          "preco": "17,99",
+          "precos_em": "11/12/2026",
           "url": "p:choker-de-spikes-shopee",
           "imagem": "https://down-br.img.susercontent.com/file/4a509e063177d7ae0e5a247c24535588"
         },

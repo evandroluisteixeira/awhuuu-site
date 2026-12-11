@@ -649,7 +649,7 @@
    "ofertas": [
     {
      "rotulo": "Coturno",
-     "url": "https://s.shopee.com.br/8VAs0lpB4Q"
+     "preco": "R$ 79,90", "precos_em": "11/12/2026", "url": "https://s.shopee.com.br/8VAs0lpB4Q"
     }
    ]
   },
@@ -660,7 +660,7 @@
    "ofertas": [
     {
      "rotulo": "Choker",
-     "url": "https://s.shopee.com.br/9078bgnH3T"
+     "preco": "R$ 17,99", "precos_em": "11/12/2026", "url": "https://s.shopee.com.br/9078bgnH3T"
     }
    ]
   },
