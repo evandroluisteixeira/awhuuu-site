@@ -34,9 +34,10 @@
       "itens": [
         {
           "nome": "CD MTV Unplugged in New York, do Nirvana",
-          "loja": "Mercado Livre",
+          "loja": "Magalu",
           "rotulo": "CD",
-          "preco": 39,
+          "preco": "59,90",
+          "precos_em": "11/12/2026",
           "url": "p:nirvana-mtv-unplugged-in-new-york",
           "imagem": "/img/capas/unplugged.jpg"
         },
