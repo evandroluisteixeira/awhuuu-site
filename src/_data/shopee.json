@@ -33,17 +33,6 @@
      "comissao": 18.0
     },
     {
-     "id": "58255543914",
-     "nome": "Jaqueta De Couro Masculina Slim Forrada Casaco Casual",
-     "preco": "R$ 149,90",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-81zun-mkybv1yolj4253",
-     "url": "https://s.shopee.com.br/3qPMW63mF2",
-     "loja": "AB EXPRESS",
-     "nota": 4.9,
-     "vendas": 47,
-     "comissao": 18.0
-    },
-    {
      "id": "23997383878",
      "nome": "Jaqueta de Couro Feminina Tendencia Moda Feminina Rock Chic 2026",
      "preco": "R$ 33,90",
@@ -66,26 +55,115 @@
      "comissao": 16.0
     },
     {
-     "id": "58258477307",
-     "nome": "Jaqueta De Couro Masculino Slim Resistente Frio Inverno",
-     "preco": "R$ 149,70",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mmtonb80wxz5f5",
-     "url": "https://s.shopee.com.br/BW49Mdb1h",
-     "loja": "WEBDD",
-     "nota": 4.9,
-     "vendas": 214,
-     "comissao": 15.0
+     "id": "23394845064",
+     "nome": "Jaqueta De Couro Feminina Com Ziper Inverno Elegante",
+     "preco": "R$ 74",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztj-mkyn8bg7hszl92",
+     "url": "https://s.shopee.com.br/4B2CuiXElv",
+     "loja": "MODAS  ZURITA",
+     "nota": 4.8,
+     "vendas": 1030,
+     "comissao": 14.0
     },
     {
-     "id": "58218255315",
-     "nome": "Jaqueta Masculina Courino Couro PU Motoqueiro Impermeável Frio Leve",
-     "preco": "R$ 78,99",
-     "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ak-mt74c35qblkx39",
-     "url": "https://s.shopee.com.br/3g5wJnUjz9",
-     "loja": "MAGIC MALL",
+     "id": "58265569986",
+     "nome": "Jaqueta Feminina Couro Sintético Biker Motoqueira com Zíper Inverno",
+     "preco": "R$ 44,94",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mrsrm77dpvd291",
+     "url": "https://s.shopee.com.br/6q2y7J2jpi",
+     "loja": "B&DStore",
+     "nota": 4.8,
+     "vendas": 216,
+     "comissao": 13.0
+    },
+    {
+     "id": "22693049962",
+     "nome": "Jaqueta de Couro com Zíper Moda Inverno",
+     "preco": "R$ 35,98",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lx188txjxvna68",
+     "url": "https://s.shopee.com.br/60Tr7mAJHu",
+     "loja": "TOP_CHIC",
+     "nota": 4.8,
+     "vendas": 113,
+     "comissao": 13.0
+    }
+   ]
+  },
+  {
+   "nome": "Camisetas de banda",
+   "itens": [
+    {
+     "id": "slipknot-camiseta-shopee",
+     "nome": "Camiseta do Slipknot, pentagrama vermelho",
+     "preco": "R$ 23,99",
+     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-820ld-motz98hekgsl41.webp",
+     "url": "https://s.shopee.com.br/50b6KYmXtW",
+     "vendas_txt": "mais de 3 mil vendidos · nota 4,9"
+    },
+    {
+     "id": "misfits-camiseta-shopee",
+     "nome": "Camiseta do Misfits, 100% algodão",
+     "preco": "R$ 24,90",
+     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-820mg-mlnm5bc9ni126e.webp",
+     "url": "https://s.shopee.com.br/6VPu7G46de",
+     "vendas_txt": "mais de 2 mil vendidos · nota 4,94"
+    },
+    {
+     "id": "kiss-camiseta-destroyer-shopee",
+     "nome": "Camiseta do Kiss, estampa do Destroyer (adulto e infantil)",
+     "preco": "R$ 25,65",
+     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-m23vd4l1lp0188.webp",
+     "url": "https://s.shopee.com.br/1W1EA2tECB",
+     "vendas_txt": "194 vendidos · nota 4,89"
+    },
+    {
+     "id": "nirvana-camiseta-plus-size-shopee",
+     "nome": "Camiseta do Nirvana, do P ao plus size",
+     "preco": "R$ 45,77",
+     "imagem": "https://down-zl-br.img.susercontent.com/3a409f95d10b54f09a6e9638fb51ad3c.webp",
+     "url": "https://s.shopee.com.br/2qWbkY8s0U",
+     "vendas_txt": "136 vendidos · nota 4,96"
+    },
+    {
+     "id": "cannibal-corpse-camiseta-shopee",
+     "nome": "Camiseta do Cannibal Corpse",
+     "preco": "R$ 45,90",
+     "imagem": "https://down-zl-br.img.susercontent.com/sg-11134201-7rdxx-md0z6i2jh43kbe.webp",
+     "url": "https://s.shopee.com.br/7pvHhnAccc",
+     "vendas_txt": "5 vendidos · nota 5"
+    },
+    {
+     "id": "50006255022",
+     "nome": "Camiseta Metallica Várias Estampas T-shirt Algodão Banda",
+     "preco": "R$ 29,35",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262o-mktpybrpyvb672",
+     "url": "https://s.shopee.com.br/7VIeudk6Xo",
+     "loja": "Alpha Style Wear",
+     "nota": 4.6,
+     "vendas": 66,
+     "comissao": 19.0
+    },
+    {
+     "id": "58217597739",
+     "nome": "Camiseta Estampada Banda Rock AC/DC OG 100% Algodão",
+     "preco": "R$ 35,07",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ad-msqvnqvh1ibofc",
+     "url": "https://s.shopee.com.br/gSKm5EWDO",
+     "loja": "Ramo Oficial",
+     "nota": 4.8,
+     "vendas": 295,
+     "comissao": 18.8
+    },
+    {
+     "id": "22694819950",
+     "nome": "2026 Novo Camiseta Black Sabbath Lord Of This World Rock N Roll Classico 90s Unissex Basic",
+     "preco": "R$ 66,65",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-825zu-mjhuxyovaw3k9d",
+     "url": "https://s.shopee.com.br/2LaYl9GYnG",
+     "loja": "44hao2500",
      "nota": 4.8,
      "vendas": 100,
-     "comissao": 15.0
+     "comissao": 16.0
     }
    ]
   },
@@ -101,6 +179,17 @@
      "loja": "SHOESCOM Boots",
      "nota": 4.8,
      "vendas": 315,
+     "comissao": 18.0
+    },
+    {
+     "id": "19654842099",
+     "nome": "Bota Coturno Masculina Linha Premium 100%Couro REF: 1713 Oferta Relâmpago Promoção",
+     "preco": "R$ 79,12",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-22100-6j9sun5p3niv0e",
+     "url": "https://s.shopee.com.br/5Auk6ESIVf",
+     "loja": "Mercury Outlet",
+     "nota": 4.8,
+     "vendas": 186,
      "comissao": 18.0
     },
     {
@@ -137,48 +226,37 @@
      "comissao": 14.0
     },
     {
-     "id": "14838525205",
-     "nome": "Bota Coturno Feminina Tratorada Motoqueira Lançamento Inverno",
-     "preco": "R$ 45,57",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mldzuk6208as3b",
-     "url": "https://s.shopee.com.br/4qHtivNeox",
-     "loja": "Loja Tenis Onlinee",
+     "id": "58217984517",
+     "nome": "Bota Coturno Masculino Militar Trilha Couro Preto Cadarço Impermeável Sola Borracha Origin",
+     "preco": "R$ 188,01",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259n-mt0cr4a77c3p89",
+     "url": "https://s.shopee.com.br/8Krls3pmcw",
+     "loja": "Mv Shoes01",
      "nota": 4.9,
-     "vendas": 764,
-     "comissao": 8.0
+     "vendas": 189,
+     "comissao": 13.0
     },
     {
-     "id": "20526625893",
-     "nome": "Bota Feminina Coturno Salto Alto Bota Macia Tratorada Feminina Cano Médio",
-     "preco": "R$ 59,90",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lgnximb4g986bb",
-     "url": "https://s.shopee.com.br/4Vf3KJXJSE",
-     "loja": " MISTERBOOT",
+     "id": "21498283192",
+     "nome": "Bota Coturno Militar Masculina Camurça Cano Curto Palmilha Confortável",
+     "preco": "R$ 97,90",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-muatnlecvima90",
+     "url": "https://s.shopee.com.br/7AfoUiw5uv",
+     "loja": "Connor's",
      "nota": 4.8,
-     "vendas": 385,
-     "comissao": 8.0
+     "vendas": 211,
+     "comissao": 12.0
     },
     {
-     "id": "20557599679",
-     "nome": "Coturno Feminino Falcucci  Bota Plataforma Tratorado Cano Curto",
-     "preco": "R$ 55,67",
-     "imagem": "https://cf.shopee.com.br/file/sg-11134201-22100-or8syzdny4ivcf",
-     "url": "https://s.shopee.com.br/5VXaW9YO3d",
-     "loja": " MISTERBOOT",
-     "nota": 4.8,
-     "vendas": 217,
-     "comissao": 8.0
-    },
-    {
-     "id": "58251628513",
-     "nome": "Bota Feminina Coturno Tratorada Confortável Leve Cano Baixo Tendência",
-     "preco": "R$ 44,90",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi0ak8ntkfeu2a",
-     "url": "https://s.shopee.com.br/6q2y6bXdvQ",
-     "loja": "Fashion Fits",
+     "id": "18798300152",
+     "nome": "Coturno Masculino Adventure Militar Couro Areia Cano Curto Palmilha Confortável Notorian",
+     "preco": "R$ 96,90",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mu9zg6a5e6806b",
+     "url": "https://s.shopee.com.br/1qeI8vKjGX",
+     "loja": "Stella Paris",
      "nota": 4.7,
-     "vendas": 499,
-     "comissao": 3.0
+     "vendas": 598,
+     "comissao": 10.0
     }
    ]
   },
@@ -216,6 +294,17 @@
      "loja": "houye.br",
      "nota": 4.9,
      "vendas": 35,
+     "comissao": 11.0
+    },
+    {
+     "id": "8287976585",
+     "nome": "Choker Gargantilha SPIKES em Couro Sintetico Punk Rock Cosplay",
+     "preco": "R$ 17,99",
+     "imagem": "https://cf.shopee.com.br/file/4a509e063177d7ae0e5a247c24535588",
+     "url": "https://s.shopee.com.br/907Sg9N250",
+     "loja": "E&MVip",
+     "nota": 4.9,
+     "vendas": 30,
      "comissao": 11.0
     },
     {
@@ -261,17 +350,6 @@
      "nota": 4.9,
      "vendas": 53,
      "comissao": 9.0
-    },
-    {
-     "id": "28438384199",
-     "nome": "Pulseira Bracelete Spike Prata 3 Fileiras Pirâmides Couro Sintetico Punk Rock Emo Gotico",
-     "preco": "R$ 18,99",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mu9memppg0lfe6",
-     "url": "https://s.shopee.com.br/3LT5usqsqb",
-     "loja": "RD Lótus Bijuterias Oficial",
-     "nota": 4.9,
-     "vendas": 120,
-     "comissao": 7.0
     }
    ]
   },
