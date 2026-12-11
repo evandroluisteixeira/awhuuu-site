@@ -8225,8 +8225,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/4Va55p3P2P96lIgzntievo",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/nacao-zumbi/nacao-zumbi.webp",
+      "foto_credito": "Nação Zumbi ao vivo no Festival Sensacional, Belo Horizonte, 2020. Foto: Bruno Figueiredo / Festival Sensacional, CC BY-SA 2.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "e3954b21-0d05-45ea-a057-e8cc4c9b1ab5",
       "wikidata": "Q6983583",
@@ -8367,7 +8367,11 @@
           "nome": "Turnês pela Europa e pelos Estados Unidos",
           "anos": "1995–1996",
           "nota": "No ciclo dos dois primeiros discos, ainda como Chico Science & Nação Zumbi; tocaram com Gilberto Gil nos Estados Unidos.",
-          "fonte": "https://pt.wikipedia.org/wiki/Na%C3%A7%C3%A3o_Zumbi"
+          "fonte": "https://pt.wikipedia.org/wiki/Na%C3%A7%C3%A3o_Zumbi",
+          "imagem": "/img/bandas/nacao-zumbi/foto-turne-eua-1995.webp",
+          "imagem_alt": "Chico Science & Nação Zumbi na primeira turnê internacional",
+          "imagem_credito": "Chico Science & Nação Zumbi na turnê \"From Mud to Chaos\", 1995. Foto: Maria F. Moreno / Acervo Paulo André, CC BY 3.0 BR.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Chico_Science_%26_Na%C3%A7%C3%A3o_Zumbi_turn%C3%AA_nos_Estados_Unidos.jpg"
         },
         {
           "nome": "Later with Jools Holland, BBC, Londres",
@@ -8379,19 +8383,31 @@
           "nome": "New Morning, Paris",
           "anos": "23/4/2024",
           "nota": "Show pelos 30 anos do manguebeat.",
-          "fonte": "https://www.paris.fr/"
+          "fonte": "https://www.paris.fr/",
+          "imagem": "/img/bandas/nacao-zumbi/lugar-new-morning.webp",
+          "imagem_alt": "A entrada do New Morning, em Paris",
+          "imagem_credito": "O New Morning, em Paris. Foto: Coyau, CC BY-SA 3.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Rue_des_Petites-%C3%89curies_(Paris),_New_Morning.jpg"
         },
         {
           "nome": "Abertura do Carnaval de Olinda",
           "anos": "12/2/2026",
           "nota": "Na Praça do Carmo, em casa.",
-          "fonte": "https://www.setlist.fm/setlists/nacao-zumbi-43d643eb.html"
+          "fonte": "https://www.setlist.fm/setlists/nacao-zumbi-43d643eb.html",
+          "imagem": "/img/bandas/nacao-zumbi/lugar-praca-do-carmo.webp",
+          "imagem_alt": "A Praça do Carmo, em Olinda",
+          "imagem_credito": "A Praça do Carmo, em Olinda. Foto: Karlavidal, CC BY-SA 4.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Igreja_do_Carmo_vista_a_partir_da_Pra%C3%A7a_do_Carmo_em_Olinda.jpg"
         },
         {
           "nome": "Turnê Afrociberdelia 30 anos",
           "anos": "2026",
           "nota": "Passou pelo Circo Voador, pelo João Rock e pelo São João de Caruaru; o último show conhecido foi em João Pessoa, em 26/11.",
-          "fonte": "https://www.setlist.fm/setlists/nacao-zumbi-43d643eb.html"
+          "fonte": "https://www.setlist.fm/setlists/nacao-zumbi-43d643eb.html",
+          "imagem": "/img/bandas/nacao-zumbi/foto-maquinaria-2009.webp",
+          "imagem_alt": "Nação Zumbi no palco do Festival Maquinária",
+          "imagem_credito": "Nação Zumbi no Festival Maquinária, São Paulo, 2009. Foto: Silvio Tanaka, CC BY 2.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Na%C3%A7%C3%A3o_Zumbi_%40_Maquin%C3%A1ria_Festival_02.jpg"
         }
       ],
       "setups": [
@@ -8399,7 +8415,11 @@
           "integrante": "Nação Zumbi",
           "instrumento": "alfaias",
           "equipamento": "Os tambores grandes do maracatu, o instrumento-símbolo da banda desde a formação original",
-          "fonte": "https://pt.wikipedia.org/wiki/Na%C3%A7%C3%A3o_Zumbi"
+          "fonte": "https://pt.wikipedia.org/wiki/Na%C3%A7%C3%A3o_Zumbi",
+          "imagem": "/img/bandas/nacao-zumbi/setup-alfaia-modelo.webp",
+          "imagem_alt": "Alfaia, o tambor do maracatu",
+          "imagem_credito": "Uma alfaia. (ilustrativa, o modelo) Foto: Lionel Baur, CC BY-SA 3.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Music_instrument_alfaia.jpg"
         },
         {
           "integrante": "Jorge Du Peixe",
@@ -8412,7 +8432,11 @@
           "instrumento": "guitarra, baixo e bateria",
           "equipamento": "Lúcio Maia e, desde 2023, Neilton Carvalho na guitarra; Dengue no baixo; Pupillo e, desde 2018, Tom Rocha na bateria",
           "regulagem": "Modelos e amplificação ainda sem fonte",
-          "fonte": "https://pt.wikipedia.org/wiki/Na%C3%A7%C3%A3o_Zumbi"
+          "fonte": "https://pt.wikipedia.org/wiki/Na%C3%A7%C3%A3o_Zumbi",
+          "imagem": "/img/bandas/nacao-zumbi/foto-circo-voador-2008.webp",
+          "imagem_alt": "Nação Zumbi ao vivo no Circo Voador",
+          "imagem_credito": "Nação Zumbi no Circo Voador, 2008. Foto: Alex Carvalho, CC BY-SA 2.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Na%C3%A7%C3%A3o_Zumbi_(2564188967).jpg"
         }
       ],
       "curiosidades": [
@@ -8454,7 +8478,8 @@
           "conferido_em": "2026-12-10",
           "fonte": "conta verificada"
         }
-      ]
+      ],
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Show_Na%C3%A7%C3%A3o_Zumbi_(49507278408).jpg"
     },
     {
       "nome": "Nervosa",
@@ -9464,8 +9489,8 @@
       "youtube_canal": "UC_wrATnEKU3ShAbTzHOx7qg",
       "spotify": "https://open.spotify.com/artist/7EM9m7HOXxVgP9oEpDDv70",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/os-paralamas-do-sucesso/os-paralamas-do-sucesso.webp",
+      "foto_credito": "Os Paralamas ao vivo em Brasília, 2008. Foto: Olimor, CC BY-SA 3.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "f197a8df-ac2b-4e78-9913-4abf13741f12",
       "wikidata": "Q2701611",
@@ -9617,19 +9642,31 @@
           "nome": "Circo Voador, Rio de Janeiro",
           "anos": "29/1/1983",
           "nota": "O primeiro show documentado; em abril veio a noite Rock Voador, no mesmo Circo.",
-          "fonte": "https://www.setlist.fm/setlists/os-paralamas-do-sucesso-43d6c7ef.html"
+          "fonte": "https://www.setlist.fm/setlists/os-paralamas-do-sucesso-43d6c7ef.html",
+          "imagem": "/img/bandas/os-paralamas-do-sucesso/lugar-circo-voador.webp",
+          "imagem_alt": "A entrada e a lona do Circo Voador, na Lapa",
+          "imagem_credito": "O Circo Voador, no Rio de Janeiro. Foto: Mike Peel (www.mikepeel.net), CC BY-SA 4.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:At_Rio_de_Janeiro_2019_140.jpg"
         },
         {
           "nome": "Rock in Rio",
           "anos": "16/1/1985",
           "nota": "Um dos shows mais lembrados do primeiro festival. Voltaram ao Rock in Rio em 2015, 2019 e 2024.",
-          "fonte": "https://pt.wikipedia.org/wiki/Os_Paralamas_do_Sucesso"
+          "fonte": "https://pt.wikipedia.org/wiki/Os_Paralamas_do_Sucesso",
+          "imagem": "/img/bandas/os-paralamas-do-sucesso/lugar-cidade-do-rock.webp",
+          "imagem_alt": "A Cidade do Rock, no Rio de Janeiro",
+          "imagem_credito": "A Cidade do Rock, casa do Rock in Rio. Foto: Leone Melo, CC BY-SA 4.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Vista_-_Roda_gigante_do_Rock_in_Rio.jpg"
         },
         {
           "nome": "Festival de Montreux, Suíça",
           "anos": "1987",
           "nota": "O show virou o ao vivo D, e foi ali que João Fera entrou na banda.",
-          "fonte": "https://pt.wikipedia.org/wiki/Os_Paralamas_do_Sucesso"
+          "fonte": "https://pt.wikipedia.org/wiki/Os_Paralamas_do_Sucesso",
+          "imagem": "/img/bandas/os-paralamas-do-sucesso/lugar-montreux-2m2c.webp",
+          "imagem_alt": "O 2M2C, sede do Montreux Jazz Festival",
+          "imagem_credito": "O 2M2C, casa do festival de Montreux. Foto: Markus Schweizer, CC BY-SA 4.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Montreux_Jazz_2M2C_juillet_2023.jpg"
         },
         {
           "nome": "Abertura para Tina Turner, Buenos Aires",
@@ -9641,7 +9678,11 @@
           "nome": "Allianz Parque, São Paulo",
           "anos": "31/5/2025",
           "nota": "O primeiro show como atração principal de um estádio, com mais de 30 músicas.",
-          "fonte": "https://www.setlist.fm/setlists/os-paralamas-do-sucesso-43d6c7ef.html"
+          "fonte": "https://www.setlist.fm/setlists/os-paralamas-do-sucesso-43d6c7ef.html",
+          "imagem": "/img/bandas/os-paralamas-do-sucesso/lugar-allianz-parque.webp",
+          "imagem_alt": "O Allianz Parque, em São Paulo",
+          "imagem_credito": "O Allianz Parque, em São Paulo. Foto: Roberto Sabino, CC BY 2.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Allianz_Parque_Gol_Norte.jpg"
         },
         {
           "nome": "La Trastienda, Buenos Aires",
@@ -9653,7 +9694,11 @@
           "nome": "Turnê Paralamas Clássicos",
           "anos": "2026–2027",
           "nota": "Agenda até março de 2027, com o Movistar Arena, em Buenos Aires, em 23/3/2027.",
-          "fonte": "https://www.osparalamas.com.br/"
+          "fonte": "https://www.osparalamas.com.br/",
+          "imagem": "/img/bandas/os-paralamas-do-sucesso/foto-pepsi-on-stage-2014.webp",
+          "imagem_alt": "Bi Ribeiro e Herbert Vianna no palco",
+          "imagem_credito": "Bi e Herbert no Pepsi On Stage, Porto Alegre, 2014. Foto: Belisa Giorgis, CC BY 2.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Paralamas_do_Sucesso_(14508547785).jpg"
         }
       ],
       "setups": [
@@ -9661,20 +9706,32 @@
           "integrante": "Herbert Vianna",
           "instrumento": "guitarra",
           "equipamento": "Gibson Les Paul, o instrumento-símbolo dele",
-          "fonte": "https://pt.wikipedia.org/wiki/Os_Paralamas_do_Sucesso"
+          "fonte": "https://pt.wikipedia.org/wiki/Os_Paralamas_do_Sucesso",
+          "imagem": "/img/bandas/os-paralamas-do-sucesso/setup-gibson-les-paul-standard.webp",
+          "imagem_alt": "Guitarra Gibson Les Paul Standard",
+          "imagem_credito": "Uma Gibson Les Paul Standard. (ilustrativa, o modelo) Foto: wetwebwork, CC BY-SA 2.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:2006_Gibson_Les_Paul_Standard_(SN_000660573)_by_wetwebwork.jpg"
         },
         {
           "integrante": "Herbert Vianna",
           "instrumento": "guitarra",
           "equipamento": "Gibson L6S, a primeira guitarra de verdade, comprada pelo pai; e duas Fender Stratocaster da série especial The Strat",
           "regulagem": "Fonte comunitária citando o site oficial",
-          "fonte": "https://equipboard.com/pros/herbert-vianna"
+          "fonte": "https://equipboard.com/pros/herbert-vianna",
+          "imagem": "/img/bandas/os-paralamas-do-sucesso/setup-gibson-l6s-custom.webp",
+          "imagem_alt": "Guitarra Gibson L6-S Custom",
+          "imagem_credito": "Uma Gibson L6-S Custom. (ilustrativa, o modelo) Foto: Glamafez, domínio público.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Gibson_L6-S_Custom_Front.jpg"
         },
         {
           "integrante": "João Barone",
           "instrumento": "bateria e pads",
           "equipamento": "Roland Octapad nos anos 1980; hoje, o pad SPD-SX",
-          "fonte": "https://www.roland.com/br/"
+          "fonte": "https://www.roland.com/br/",
+          "imagem": "/img/bandas/os-paralamas-do-sucesso/foto-joao-barone.webp",
+          "imagem_alt": "João Barone na bateria",
+          "imagem_credito": "João Barone no Festival de Inverno de Garanhuns, 2010. Foto: Ricardo Stuckert/PR.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Joao_barone.jpg"
         },
         {
           "integrante": "Banda de apoio",
@@ -9722,7 +9779,9 @@
           "conferido_em": "2026-12-10",
           "fonte": "conta verificada, com link para o site oficial"
         }
-      ]
+      ],
+      "selo": "carreira internacional",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Paralamas.jpg"
     },
     {
       "nome": "Patti Smith",
@@ -11109,8 +11168,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/3CfJckVRuukdJSvK3r89yJ",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/raimundos/raimundos.webp",
+      "foto_credito": "Os Raimundos ao vivo em Boa Vista (RR), 2006. Foto: SallesNeto_BR — domínio público, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "1c80f885-e832-4b84-864b-5deeda6a1248",
       "wikidata": "Q474218",
@@ -11196,10 +11255,10 @@
           "ano": "2025"
         }
       ],
-      "logo": "",
-      "logo_fonte": "",
-      "logo_licenca": "",
-      "logo_fundo": "",
+      "logo": "/img/bandas/logos/raimundos.webp",
+      "logo_fonte": "https://commons.wikimedia.org/wiki/File:Raimundoslogo.png",
+      "logo_licenca": "domínio público (marca registrada)",
+      "logo_fundo": "escuro",
       "pais_iso": "BR",
       "escala": "nacional",
       "selo": "",
@@ -11227,7 +11286,11 @@
           "nome": "Abrindo para o Guns N' Roses",
           "anos": "abril de 2026",
           "nota": "Sete shows da turnê brasileira do Guns.",
-          "fonte": "https://www.setlist.fm/setlists/raimundos-4bd6c702.html"
+          "fonte": "https://www.setlist.fm/setlists/raimundos-4bd6c702.html",
+          "imagem": "/img/bandas/raimundos/lugar-mangueirao.webp",
+          "imagem_alt": "O Estádio Mangueirão, em Belém",
+          "imagem_credito": "O Mangueirão, em Belém, um dos estádios da turnê com o Guns N' Roses, 2026. Foto: ViniF1tean, CC BY-SA 4.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Ol%C3%ADmpico_do_Par%C3%A1_-_2017.jpg"
         },
         {
           "nome": "Festival Jardins do Marquês, Oeiras, Portugal",
@@ -11248,7 +11311,11 @@
           "instrumento": "participações e produção",
           "equipamento": "Marky Ramone na bateria em Éramos 4 (2001); Derrick Green, do Sepultura, em Kavookavala; produção de Mark Dearnley nos discos da Warner e de Billy Graziadei, do Biohazard, em Cantigas de Roda",
           "regulagem": "Modelos de guitarra, baixo e bateria ainda sem fonte",
-          "fonte": "https://pt.wikipedia.org/wiki/Raimundos"
+          "fonte": "https://pt.wikipedia.org/wiki/Raimundos",
+          "imagem": "/img/bandas/raimundos/foto-digao-e-fa.webp",
+          "imagem_alt": "Digão, dos Raimundos, com um fã",
+          "imagem_credito": "Digão em 2006. Foto: SallesNeto_BR — domínio público.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Dig%C3%A3o_e_f%C3%A3.jpg"
         }
       ],
       "curiosidades": [
@@ -11290,7 +11357,8 @@
           "conferido_em": "2026-12-10",
           "fonte": "conta verificada, com os quatro integrantes na bio; @raimundos é outra pessoa"
         }
-      ]
+      ],
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Show_Raimundos_Boa_Vista.jpg"
     },
     {
       "nome": "Ramones",
@@ -12769,8 +12837,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/4EKJxXaAZapG14Q5FTZoxm",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/secos-molhados/secos-molhados.webp",
+      "foto_credito": "Ilustração (não é foto) do trio Secos & Molhados, por André Koehne, CC BY-SA 3.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "6840dcbe-3aca-4057-8d16-4799c3730e3a",
       "wikidata": "Q7443916",
@@ -12847,19 +12915,31 @@
           "nome": "Casa de Badalação e Tédio (Teatro Ruth Escobar), São Paulo",
           "anos": "dezembro de 1972",
           "nota": "A estreia nos palcos.",
-          "fonte": "https://www.neymatogrosso.com.br/"
+          "fonte": "https://www.neymatogrosso.com.br/",
+          "imagem": "/img/bandas/secos-molhados/lugar-teatro-ruth-escobar.webp",
+          "imagem_alt": "O Teatro Ruth Escobar, no Bixiga, em São Paulo",
+          "imagem_credito": "O Teatro Ruth Escobar, em São Paulo. Foto: Dornicke, domínio público.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Teatro_Ruth_Escobar.JPG"
         },
         {
           "nome": "Teatro Tereza Rachel, Rio de Janeiro",
           "anos": "novembro de 1973",
           "nota": "Temporada com filas e assédio de fãs, meses depois do primeiro disco.",
-          "fonte": "https://www.neymatogrosso.com.br/"
+          "fonte": "https://www.neymatogrosso.com.br/",
+          "imagem": "/img/bandas/secos-molhados/foto-principal.webp",
+          "imagem_alt": "Ney Matogrosso nos anos 1970, em preto e branco",
+          "imagem_credito": "Ney Matogrosso em São Paulo, anos 1970. Foto: Carlos Ebert, CC BY 2.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Ney_Matogrosso_-_Singer_Composer_(3858541561).jpg"
         },
         {
           "nome": "Ginásio do Maracanãzinho, Rio de Janeiro",
           "anos": "fevereiro de 1974",
           "nota": "O show histórico: 30 mil pessoas dentro e 90 mil do lado de fora, segundo a Wikipedia (outra fonte fala em 20 mil). Virou o disco Ao Vivo no Maracanãzinho.",
-          "fonte": "https://pt.wikipedia.org/wiki/Secos_%26_Molhados"
+          "fonte": "https://pt.wikipedia.org/wiki/Secos_%26_Molhados",
+          "imagem": "/img/bandas/secos-molhados/lugar-maracanazinho.webp",
+          "imagem_alt": "O Ginásio do Maracanãzinho visto da rua",
+          "imagem_credito": "O Maracanãzinho, no Rio de Janeiro. Foto: GilbertoSilvaFan, CC BY-SA 4.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Maracan%C3%A3zinho.jpg"
         },
         {
           "nome": "Turnê no México",
@@ -12879,13 +12959,21 @@
           "integrante": "João Ricardo",
           "instrumento": "violão e harmônica",
           "equipamento": "Violão de 12 cordas e harmônica, em todas as formações",
-          "fonte": "https://pt.wikipedia.org/wiki/Secos_%26_Molhados"
+          "fonte": "https://pt.wikipedia.org/wiki/Secos_%26_Molhados",
+          "imagem": "/img/bandas/secos-molhados/setup-violao-12-cordas-modelo.webp",
+          "imagem_alt": "Violão de 12 cordas",
+          "imagem_credito": "Um violão de 12 cordas. (ilustrativa, o modelo) Foto: Roadside Guitars, CC BY-SA 2.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Yamaha_FG720S-12.jpg"
         },
         {
           "integrante": "Banda de apoio (1973–74)",
           "instrumento": "banda",
           "equipamento": "John Flavin na guitarra, Willy Verdaguer no baixo, Marcelo Frias na bateria, Sérgio Rosadas nas flautas, Tato Fischer e Zé Rodrix no piano",
-          "fonte": "https://pt.wikipedia.org/wiki/Secos_%26_Molhados"
+          "fonte": "https://pt.wikipedia.org/wiki/Secos_%26_Molhados",
+          "imagem": "/img/bandas/secos-molhados/setup-harmonica-modelo.webp",
+          "imagem_alt": "Harmônica cromática",
+          "imagem_credito": "Uma harmônica cromática. (ilustrativa, o modelo) Foto: Peter Ellis, CC BY-SA 3.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Hohner_Super_Chromonica_(harmonica)_and_case.JPG"
         }
       ],
       "curiosidades": [
@@ -12917,7 +13005,8 @@
           "fato": "João Ricardo nasceu em Portugal e é o dono da marca Secos & Molhados.",
           "fonte": "https://pt.wikipedia.org/wiki/Secos_%26_Molhados"
         }
-      ]
+      ],
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Secos%26Molhados.jpg"
     },
     {
       "nome": "Sepultura",
@@ -14017,8 +14106,8 @@
       "youtube_canal": "UCQoJvHhd8ys5zlkygUa4JlA",
       "spotify": "https://open.spotify.com/artist/1gIa65d5ICT2xVWiUJ3u27",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/tom-ze/tom-ze.webp",
+      "foto_credito": "Tom Zé ao vivo no Moers Festival, Alemanha, 2019. Foto: Harald Krichel, CC BY-SA 3.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "9f284484-c949-4199-8741-aba416a497a8",
       "wikidata": "Q1375576",
@@ -14140,7 +14229,11 @@
           "nome": "Turnês pelos Estados Unidos e pela Europa",
           "anos": "anos 1990",
           "nota": "Depois que David Byrne o levou para a Luaka Bop, a carreira foi relançada de fora para dentro.",
-          "fonte": "https://pt.wikipedia.org/wiki/Tom_Z%C3%A9"
+          "fonte": "https://pt.wikipedia.org/wiki/Tom_Z%C3%A9",
+          "imagem": "/img/bandas/tom-ze/foto-barbican-2006.webp",
+          "imagem_alt": "Tom Zé ao vivo no Barbican, em Londres",
+          "imagem_credito": "Tom Zé no Barbican, Londres, 2006. Foto: Richard Nurcombe, CC BY-SA 4.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:TomZeBarbican.jpg"
         },
         {
           "nome": "Montreux Jazz Festival, Suíça",
@@ -14152,7 +14245,11 @@
           "nome": "Rock in Rio",
           "anos": "2001 e 2011",
           "nota": "Em 2011, com repertório cheio de Mutantes.",
-          "fonte": "https://www.setlist.fm/setlists/tom-ze-7bd62e54.html"
+          "fonte": "https://www.setlist.fm/setlists/tom-ze-7bd62e54.html",
+          "imagem": "/img/bandas/tom-ze/lugar-cidade-do-rock.webp",
+          "imagem_alt": "A Cidade do Rock, no Rio de Janeiro",
+          "imagem_credito": "A Cidade do Rock, casa do Rock in Rio. Foto: Leone Melo, CC BY-SA 4.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Vista_-_Roda_gigante_do_Rock_in_Rio.jpg"
         },
         {
           "nome": "Premio Tenco, Teatro Ariston, Sanremo",
@@ -14164,7 +14261,11 @@
           "nome": "Turnê 90 anos",
           "anos": "2026",
           "nota": "No Coala Festival, em São Paulo (13/9), estreou duas canções novas: Coala e Saracoteia. Em 12/12 toca no Festival Saravá, no Campeche, em Florianópolis.",
-          "fonte": "https://www.setlist.fm/setlists/tom-ze-7bd62e54.html"
+          "fonte": "https://www.setlist.fm/setlists/tom-ze-7bd62e54.html",
+          "imagem": "/img/bandas/tom-ze/foto-palco-instrumento.webp",
+          "imagem_alt": "Tom Zé no palco, segurando um instrumento no alto",
+          "imagem_credito": "Tom Zé no palco do Moers Festival, 2019. Foto: Harald Krichel, CC BY-SA 3.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Tom_Z%C3%A9-2435.jpg"
         }
       ],
       "setups": [
@@ -14172,7 +14273,11 @@
           "integrante": "Tom Zé",
           "instrumento": "violão e voz",
           "equipamento": "Violão e voz, ao longo de toda a carreira; o violoncelo foi o instrumento da formação na UFBA, nos anos 1960",
-          "fonte": "https://pt.wikipedia.org/wiki/Tom_Z%C3%A9"
+          "fonte": "https://pt.wikipedia.org/wiki/Tom_Z%C3%A9",
+          "imagem": "/img/bandas/tom-ze/setup-violoncelo-modelo.webp",
+          "imagem_alt": "Violoncelo antigo em acervo de museu",
+          "imagem_credito": "Um violoncelo, o instrumento da formação dele. (ilustrativa, o modelo) Foto: Metropolitan Museum of Art, CC0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Violoncello_MET_DT7705.jpg"
         },
         {
           "integrante": "Tom Zé",
@@ -14185,7 +14290,11 @@
           "integrante": "Tom Zé",
           "instrumento": "instrumentos inventados",
           "equipamento": "Serreteria e buzinório, construídos a partir de eletrodomésticos, em Jogos de Armar (2000) e no palco",
-          "fonte": "https://pt.wikipedia.org/wiki/Tom_Z%C3%A9"
+          "fonte": "https://pt.wikipedia.org/wiki/Tom_Z%C3%A9",
+          "imagem": "/img/bandas/tom-ze/foto-com-violao.webp",
+          "imagem_alt": "Tom Zé de perfil, com violão",
+          "imagem_credito": "Tom Zé com violão, Moers Festival, 2019. Foto: Harald Krichel, CC BY-SA 3.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Tom_Z%C3%A9-2353.jpg"
         }
       ],
       "curiosidades": [
@@ -14231,7 +14340,8 @@
           "conferido_em": "2026-12-10",
           "fonte": "conta verificada; o site oficial tem a seção Instagram Tom Zé"
         }
-      ]
+      ],
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Tom_Z%C3%A9-2370.jpg"
     },
     {
       "nome": "The Warning",
