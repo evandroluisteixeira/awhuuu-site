@@ -19,8 +19,12 @@ permissions:
   contents: write
   actions: write   # o vigia dispara os robôs semanais que o GitHub pulou (aprovado pelo Evandro, 10/12)
 
+# Fila própria (11/12, aprovada pelo Evandro): na fila comum "dados-do-site" o GitHub deixa só uma rodada
+# esperando e cancela a anterior quando chega outra; este robô entra toda hora e a cada envio, e derrubava
+# o Preços, o Garimpo e os outros. Ele já pega a versão mais nova (pull --rebase) antes de gravar, e só
+# grava a fila (fila.json, fila_estado.json), que nenhum outro robô grava.
 concurrency:
-  group: dados-do-site
+  group: publicar-redes
   cancel-in-progress: false
 
 jobs:
