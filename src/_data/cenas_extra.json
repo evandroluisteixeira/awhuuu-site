@@ -3,22 +3,40 @@
   "bandas": {
     "parafuso-silvestre": {
       "spotify": "https://open.spotify.com/artist/7qWggXLAZeipkkY6F63liz",
-      "pagina": "parafuso-silvestre"
+      "pagina": "parafuso-silvestre",
+      "foto": "/img/cena/bandas/parafuso-silvestre.webp",
+      "foto_credito": "Divulgação / Parafuso Silvestre",
+      "foto_fonte": "https://rifferama.com/guarda-volumes-e-o-bau-de-vontades-da-parafuso-silvestre/"
     },
     "john-bala-jones": {
-      "instagram": "https://www.instagram.com/johnbalajonesoficial/"
+      "instagram": "https://www.instagram.com/johnbalajonesoficial/",
+      "foto": "/img/cena/bandas/john-bala-jones.webp",
+      "foto_credito": "Divulgação / John Bala Jones",
+      "foto_fonte": "https://noticias.ufsc.br/tags/john-bala-jones/"
     },
     "grillo-e-os-mosquitos": {
-      "instagram": "https://www.instagram.com/grilloeosmosquitos/"
+      "instagram": "https://www.instagram.com/grilloeosmosquitos/",
+      "foto": "/img/cena/bandas/grillo-e-os-mosquitos.webp",
+      "foto_credito": "Divulgação / Grillo e os Mosquitos",
+      "foto_fonte": "https://zh-tw.guiafloripa.com.br/bloguia/grillo-e-os-mosquitos-lanca-o-single-marimbondo-com-direito-a-clipe-em-plano-sequencia/"
     },
     "outros-barbaros": {
-      "instagram": "https://www.instagram.com/outrosbarbaros/"
+      "instagram": "https://www.instagram.com/outrosbarbaros/",
+      "foto": "/img/cena/bandas/outros-barbaros.webp",
+      "foto_credito": "Divulgação / Outros Bárbaros",
+      "foto_fonte": "https://www.palcomp3.com.br/outrosbarbaros/musicas.htm"
     },
     "tran": {
-      "instagram": "https://www.instagram.com/banda.tran/"
+      "instagram": "https://www.instagram.com/banda.tran/",
+      "foto": "/img/cena/bandas/tran.webp",
+      "foto_credito": "Divulgação / TRAN",
+      "foto_fonte": "https://www.headbangersnews.com.br/noticias/banda-tran-lanca-primeiro-ep-com-escuta-coletiva-em-florianopolis/"
     },
     "munoz": {
-      "instagram": "https://www.instagram.com/munozduo/"
+      "instagram": "https://www.instagram.com/munozduo/",
+      "foto": "/img/cena/bandas/munoz.webp",
+      "foto_credito": "Divulgação / Muñoz",
+      "foto_fonte": "https://underfloripa.com.br/wp-content/uploads/2025/08/musica-banda-munoz-scaled.jpeg"
     },
     "carta-oro": {
       "instagram": "https://www.instagram.com/carta.oro/"
@@ -52,6 +70,16 @@
     },
     "peve": {
       "instagram": "https://www.instagram.com/peveguitarra/"
+    },
+    "dazaranha": {
+      "foto": "/img/cena/bandas/dazaranha.webp",
+      "foto_credito": "Divulgação / Dazaranha",
+      "foto_fonte": "https://massa.com.br/fofocas-famosos/dazaranha-faz-turne-e-se-apresenta-em-curitiba/"
+    },
+    "aerocirco": {
+      "foto": "/img/cena/bandas/aerocirco.webp",
+      "foto_credito": "Divulgação / Aerocirco",
+      "foto_fonte": "https://rifferama.com/wp-content/uploads/2013/11/aerocirco-rifferama.jpg"
     }
   },
   "casas": {
@@ -65,31 +93,45 @@
       "instagram": "https://www.instagram.com/celulashowcase/"
     },
     "john-bull-pub-floripa": {
-      "instagram": "https://www.instagram.com/johnbullfloripa/"
+      "instagram": "https://www.instagram.com/johnbullfloripa/",
+      "foto": "/img/cena/casas/john-bull-pub-floripa.webp",
+      "foto_credito": "Divulgação / John Bull Pub Floripa",
+      "foto_fonte": "https://www.instagram.com/p/DfLXgLaSF-W/"
     },
     "bugio-centro": {
-      "instagram": "https://www.instagram.com/bugiocentro/"
+      "instagram": "https://www.instagram.com/bugiocentro/",
+      "logo": "/img/cena/casas/bugio-centro-logo.webp",
+      "logo_fundo": "escuro"
     },
     "bugio-trindade": {
-      "instagram": "https://www.instagram.com/bugiotrindade/"
+      "instagram": "https://www.instagram.com/bugiotrindade/",
+      "logo": "/img/cena/casas/bugio-trindade-logo.webp",
+      "logo_fundo": "escuro"
     },
     "desgosto": {
       "instagram": "https://www.instagram.com/desgostobar/"
     },
     "berlin-floripa": {
-      "instagram": "https://www.instagram.com/berlin.floripa/"
+      "instagram": "https://www.instagram.com/berlin.floripa/",
+      "foto": "/img/cena/casas/berlin-floripa.webp",
+      "foto_credito": "Divulgação / Berlin Floripa",
+      "foto_fonte": "https://berlinfloripa.com.br/"
     },
     "deraiz": {
       "instagram": "https://www.instagram.com/barderaiz/"
     },
     "didge-floripa": {
-      "instagram": "https://www.instagram.com/didge.floripa/"
+      "instagram": "https://www.instagram.com/didge.floripa/",
+      "logo": "/img/cena/casas/didge-floripa-logo.webp",
+      "logo_fundo": "claro"
     },
     "chopp-do-gus": {
       "instagram": "https://www.instagram.com/choppdogus/"
     },
     "stage-music-park": {
-      "instagram": "https://www.instagram.com/stagemusicparkoficial/"
+      "instagram": "https://www.instagram.com/stagemusicparkoficial/",
+      "logo": "/img/cena/casas/stage-music-park-logo.webp",
+      "logo_fundo": "escuro"
     },
     "general-lee": {
       "instagram": "https://www.instagram.com/generalleefloripa/"

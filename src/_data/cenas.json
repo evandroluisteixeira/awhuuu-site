@@ -39,21 +39,28 @@
               "programacao": "Pub de rock: covers, tributos, autoral nacional, blues",
               "status": "Ativo",
               "pagina": "john-bull-floripa",
-              "instagram": "https://www.instagram.com/johnbullfloripa/"
+              "instagram": "https://www.instagram.com/johnbullfloripa/",
+              "foto": "/img/cena/casas/john-bull-pub-floripa.webp",
+              "foto_credito": "Divulgação / John Bull Pub Floripa",
+              "foto_fonte": "https://www.instagram.com/p/DfLXgLaSF-W/"
             },
             {
               "nome": "Bugio Centro",
               "bairro": "Centro (R. Victor Meirelles, 112)",
               "programacao": "Bar com música ao vivo, autoral e variada",
               "status": "Ativa",
-              "instagram": "https://www.instagram.com/bugiocentro/"
+              "instagram": "https://www.instagram.com/bugiocentro/",
+              "logo": "/img/cena/casas/bugio-centro-logo.webp",
+              "logo_fundo": "escuro"
             },
             {
               "nome": "Bugio Trindade",
               "bairro": "Trindade (Servidão Cristiano Vanderlei Faria, 25)",
               "programacao": "Bar com música ao vivo de segunda a sábado: instrumental, rock, MPB, forró, choro",
               "status": "Ativa",
-              "instagram": "https://www.instagram.com/bugiotrindade/"
+              "instagram": "https://www.instagram.com/bugiotrindade/",
+              "logo": "/img/cena/casas/bugio-trindade-logo.webp",
+              "logo_fundo": "escuro"
             },
             {
               "nome": "Bro Cave Pub (Inferninho Bro Cave)",
@@ -79,7 +86,10 @@
               "bairro": "bairro a confirmar",
               "programacao": "Recebe a noite autoral Desterro Autoral",
               "status": "Ativo",
-              "instagram": "https://www.instagram.com/berlin.floripa/"
+              "instagram": "https://www.instagram.com/berlin.floripa/",
+              "foto": "/img/cena/casas/berlin-floripa.webp",
+              "foto_credito": "Divulgação / Berlin Floripa",
+              "foto_fonte": "https://berlinfloripa.com.br/"
             },
             {
               "nome": "DeRaiz",
@@ -96,7 +106,9 @@
               "bairro": "Centro",
               "programacao": "Pub australiano com rock e pop rock ao vivo",
               "status": "Ativo",
-              "instagram": "https://www.instagram.com/didge.floripa/"
+              "instagram": "https://www.instagram.com/didge.floripa/",
+              "logo": "/img/cena/casas/didge-floripa-logo.webp",
+              "logo_fundo": "claro"
             },
             {
               "nome": "Chopp do Gus",
@@ -114,7 +126,9 @@
               "bairro": "Jurerê Internacional",
               "programacao": "Casa de grandes shows e festivais",
               "status": "Ativa",
-              "instagram": "https://www.instagram.com/stagemusicparkoficial/"
+              "instagram": "https://www.instagram.com/stagemusicparkoficial/",
+              "logo": "/img/cena/casas/stage-music-park-logo.webp",
+              "logo_fundo": "escuro"
             },
             {
               "nome": "Teatro Ademir Rosa (CIC)",
@@ -144,21 +158,30 @@
               "estilo": "reggae rock autoral",
               "inicio": "1992",
               "instagram": "https://www.instagram.com/dazaranha/",
-              "site": "dazaranha.com.br"
+              "site": "dazaranha.com.br",
+              "foto": "/img/cena/bandas/dazaranha.webp",
+              "foto_credito": "Divulgação / Dazaranha",
+              "foto_fonte": "https://massa.com.br/fofocas-famosos/dazaranha-faz-turne-e-se-apresenta-em-curitiba/"
             },
             {
               "nome": "John Bala Jones",
               "estilo": "rock autoral (funk, soul e rap)",
               "inicio": "1999",
               "instagram": "https://www.instagram.com/johnbalajonesoficial/",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/john-bala-jones.webp",
+              "foto_credito": "Divulgação / John Bala Jones",
+              "foto_fonte": "https://noticias.ufsc.br/tags/john-bala-jones/"
             },
             {
               "nome": "Aerocirco",
               "estilo": "rock alternativo autoral",
               "inicio": "2001",
               "instagram": "",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/aerocirco.webp",
+              "foto_credito": "Divulgação / Aerocirco",
+              "foto_fonte": "https://rifferama.com/wp-content/uploads/2013/11/aerocirco-rifferama.jpg"
             },
             {
               "nome": "Parafuso Silvestre",
@@ -167,6 +190,9 @@
               "instagram": "https://www.instagram.com/parafusosilvestre/",
               "site": "",
               "pagina": "parafuso-silvestre",
+              "foto": "/img/cena/bandas/parafuso-silvestre.webp",
+              "foto_credito": "Divulgação / Parafuso Silvestre",
+              "foto_fonte": "https://rifferama.com/guarda-volumes-e-o-bau-de-vontades-da-parafuso-silvestre/",
               "spotify": "https://open.spotify.com/artist/7qWggXLAZeipkkY6F63liz"
             },
             {
@@ -174,28 +200,40 @@
               "estilo": "rock instrumental autoral",
               "inicio": "2016",
               "instagram": "https://www.instagram.com/grilloeosmosquitos/",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/grillo-e-os-mosquitos.webp",
+              "foto_credito": "Divulgação / Grillo e os Mosquitos",
+              "foto_fonte": "https://zh-tw.guiafloripa.com.br/bloguia/grillo-e-os-mosquitos-lanca-o-single-marimbondo-com-direito-a-clipe-em-plano-sequencia/"
             },
             {
               "nome": "Outros Bárbaros",
               "estilo": "rock autoral",
               "inicio": "",
               "instagram": "https://www.instagram.com/outrosbarbaros/",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/outros-barbaros.webp",
+              "foto_credito": "Divulgação / Outros Bárbaros",
+              "foto_fonte": "https://www.palcomp3.com.br/outrosbarbaros/musicas.htm"
             },
             {
               "nome": "TRAN",
               "estilo": "rock progressivo e metal alternativo autoral",
               "inicio": "",
               "instagram": "https://www.instagram.com/banda.tran/",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/tran.webp",
+              "foto_credito": "Divulgação / TRAN",
+              "foto_fonte": "https://www.headbangersnews.com.br/noticias/banda-tran-lanca-primeiro-ep-com-escuta-coletiva-em-florianopolis/"
             },
             {
               "nome": "Muñoz",
               "estilo": "rock independente autoral",
               "inicio": "",
               "instagram": "https://www.instagram.com/munozduo/",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/munoz.webp",
+              "foto_credito": "Divulgação / Muñoz",
+              "foto_fonte": "https://underfloripa.com.br/wp-content/uploads/2025/08/musica-banda-munoz-scaled.jpeg"
             },
             {
               "nome": "Carta Oro",

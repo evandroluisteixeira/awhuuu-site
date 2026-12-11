@@ -9627,8 +9627,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/7qWggXLAZeipkkY6F63liz",
       "bandcamp": "https://parafusosilvestre.bandcamp.com",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/cena/bandas/parafuso-silvestre.webp",
+      "foto_credito": "Divulgação / Parafuso Silvestre",
       "nomes_na_agenda": [],
       "musicbrainz": "",
       "wikidata": "",
@@ -9706,7 +9706,8 @@
           "imagem_credito": "O Teatro Ademir Rosa, no CIC, em Florianópolis. Foto: Ajmcbarreto, CC BY-SA 4.0, via Wikimedia Commons",
           "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Teatro_do_CIC_Ademir_Rosa_-_1.jpg"
         }
-      ]
+      ],
+      "foto_fonte": "https://rifferama.com/guarda-volumes-e-o-bau-de-vontades-da-parafuso-silvestre/"
     },
     {
       "nome": "Os Paralamas do Sucesso",
