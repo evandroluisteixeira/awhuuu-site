@@ -31,7 +31,7 @@ UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, 
       "Accept-Language": "pt-BR,pt;q=0.9"}
 
 REGRAS = {
-    "nota_vendedor_min": 4.5,      # nota do vendedor no Magalu (0 a 5)
+    "nota_vendedor_min": 4.1,      # nota do vendedor no Magalu (0 a 5); acima de 4, pedido do Evandro em 11/12 (era 4.5)
     "vendas_vendedor_min": 500,    # vendas totais do vendedor
     "dias_de_casa_min": 180,       # vendedor no Magalu há pelo menos ~6 meses
     "faixa_cd": (20, 150),         # preço aceitável (R$, no cartão)
