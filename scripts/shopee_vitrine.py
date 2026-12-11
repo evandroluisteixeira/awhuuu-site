@@ -43,7 +43,19 @@ APP_ID = os.environ.get("SHOPEE_APP_ID", "").strip()
 SECRET = os.environ.get("SHOPEE_SECRET", "").strip()
 
 
-def chamar(query):
+def chamar(query, tentativas=4):
+    """Erro 10000 ("System Error") da Shopee é passageiro (11/12: metade das buscas caiu nele em sequência):
+    espera e tenta de novo, com pausa crescente."""
+    for i in range(tentativas):
+        try:
+            return _chamar(query)
+        except RuntimeError as e:
+            if "10000" not in str(e) or i == tentativas - 1:
+                raise
+            time.sleep(5 * (i + 1))
+
+
+def _chamar(query):
     corpo = json.dumps({"query": query}, separators=(",", ":"))
     ts = str(int(time.time()))
     assinatura = hashlib.sha256((APP_ID + ts + corpo + SECRET).encode("utf-8")).hexdigest()
@@ -94,6 +106,10 @@ def main():
     excluir = re.compile("|".join(re.escape(x) for x in cfg["excluir"]), re.I)
     nmin, vmin, por = cfg["minimo_nota"], cfg["minimo_vendas"], cfg["itens_por_secao"]
     vistos, secoes = set(), []
+    try:
+        anteriores = {x["nome"]: x["itens"] for x in json.load(open(SAIDA, encoding="utf-8")).get("secoes", [])}
+    except Exception:
+        anteriores = {}
     for sec in cfg["secoes"]:
         cand = []
         for termo in sec["buscas"]:
@@ -118,7 +134,8 @@ def main():
         for n in cand:
             if len(itens) >= por:
                 break
-            if n["itemId"] in vistos:
+            chave = _norm(n.get("productName"))[:40]  # mesmo anúncio repetido (cor ou loja diferente): fica um só
+            if n["itemId"] in vistos or chave in vistos:
                 continue
             try:
                 url = link_curto(n.get("productLink") or n["offerLink"])
@@ -127,7 +144,7 @@ def main():
                 url = n.get("offerLink")
             if not url:
                 continue
-            vistos.add(n["itemId"])
+            vistos.add(n["itemId"]); vistos.add(chave)
             itens.append({
                 "id": str(n["itemId"]),
                 "nome": n["productName"].strip()[:90],
@@ -140,6 +157,9 @@ def main():
                 "comissao": round(num(n.get("commissionRate")) * 100, 1) if num(n.get("commissionRate")) < 1 else num(n.get("commissionRate")),
             })
         print(f"{sec['nome']}: {len(itens)} itens (de {len(cand)} candidatos)")
+        if not itens and sec["nome"] in anteriores:  # busca falhou ou não achou: mantém a seção da semana passada
+            itens = anteriores[sec["nome"]]
+            print(f"  {sec['nome']}: mantidos os {len(itens)} itens da vitrine anterior")
         if itens:
             secoes.append({"nome": sec["nome"], "itens": itens})
     if not secoes:

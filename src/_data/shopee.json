@@ -3,6 +3,27 @@
  "atualizado": "11/12/2026",
  "secoes": [
   {
+   "nome": "Couro e jaquetas",
+   "itens": [
+    {
+     "id": "jaqueta-couro-legitimo",
+     "nome": "Jaqueta de couro legítimo (couro bovino)",
+     "preco": "R$ 649",
+     "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-7r98o-lsc1aiwqj12zf6.webp",
+     "url": "https://s.shopee.com.br/8KrXews6Q5",
+     "vendas_txt": "554 vendidas"
+    },
+    {
+     "id": "22293946362",
+     "nome": "Jaqueta masculina de couro, corta-vento, pra outono e inverno",
+     "preco": "R$ 167",
+     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-m9z7p2xl1u0pf2.webp",
+     "url": "https://s.shopee.com.br/8VAy9ZYYSb",
+     "vendas_txt": "824 vendidas"
+    }
+   ]
+  },
+  {
    "nome": "Coturnos e botas",
    "itens": [
     {
