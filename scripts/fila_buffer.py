@@ -70,7 +70,7 @@ def frente(texto):
 
 def imagens(pasta):
     base = os.path.join(RAIZ, "img", "posts", pasta)
-    return [RAW + f"img/posts/{pasta}/{n}" for n in sorted(os.listdir(base)) if n.lower().endswith((".jpg", ".jpeg", ".png"))] if os.path.isdir(base) else []
+    return [RAW + f"img/posts/{pasta}/{n}" for n in sorted(os.listdir(base)) if n.lower().endswith((".jpg", ".jpeg", ".png")) and not n.lower().startswith("story")] if os.path.isdir(base) else []
 
 
 def montar_fila():
@@ -86,16 +86,24 @@ def montar_fila():
         url = f"{SITE}/{ed}/{slug}/" if ed else SITE
         nome_ed = EDITORIAS.get(ed, "")
         tags = f"#rock {TAGS_ED.get(ed, '#historiadorock')} #awhuuu"
+        if c.get("linha") == "porao":
+            tags += " #underground"
+        if c.get("cena") == "grande-florianopolis":
+            tags += " #floripa #rocksc"
         resumo = c.get("legenda") or c.get("resumo") or c.get("title", "")
         q = quando(c["date"])
         fotos, fotos_tt = imagens(c["carrossel"]), imagens(c["carrossel"] + "/tiktok")
         cab = f"{nome_ed}. " if nome_ed else ""
+        if c.get("serie"):
+            cab = f"{c['serie']}. "
+        # @ das casas, bandas e lojas citadas (campo marcar, só @ confirmados pelo Muse): IG e FB; TikTok só quando houver @ de TikTok
+        marcar = f"\nNa cena: {c['marcar']}" if c.get("marcar") else ""
         if fotos:
             fila.append({"id": f"materia:{slug}:instagram", "quando": q.isoformat(), "rede": "instagram", "tipo": "post",
-                         "texto": f"{resumo}\n\n{cab}A história completa no link da bio. Arrasta →\n💬 Comenta LOBO e o link chega no seu direct.\n\n{tags}",
+                         "texto": f"{resumo}\n\n{cab}A história completa no link da bio. Arrasta →\n💬 Comenta LOBO e o link chega no seu direct.{marcar}\n\n{tags}",
                          "midias": fotos[:10]})
             fila.append({"id": f"materia:{slug}:facebook", "quando": q.isoformat(), "rede": "facebook", "tipo": "post",
-                         "texto": f"{resumo}\n\n{cab}A história completa: {url}\n\n{tags}", "midias": fotos[:10]})
+                         "texto": f"{resumo}\n\n{cab}A história completa: {url}{marcar}\n\n{tags}", "midias": fotos[:10]})
         story = os.path.join(RAIZ, "img", "posts", c["carrossel"], "story.jpg")
         if fotos and os.path.exists(story):  # story para os destaques (10/12): 3 h depois do post
             fila.append({"id": f"materia:{slug}:story", "quando": (q + dt.timedelta(hours=3)).isoformat(), "rede": "instagram",
