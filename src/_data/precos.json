@@ -1,2350 +1,2350 @@
 {
  "_leia": "Gravado sozinho pelo GitHub Actions (scripts/precos_estoque.py, .github/workflows/precos.yml), segunda e quinta de manhã, sem créditos do Claude. Não editar à mão. Chave = link da loja. disponivel=false: anúncio fora do ar ou esgotado (a oferta some do site). preco: o preço lido na loja. visto: dia da leitura. Amazon não entra (o contrato só permite preço vindo da API oficial). Regras em lib/precos.js.",
- "atualizado": "2026-12-10",
+ "atualizado": "2026-12-11",
  "ofertas": {
   "https://meli.la/11e6hSS": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 926",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Guitarra Tagima Stratocaster TW Series TG-530 Verde Surf Brilhante Bordo"
   },
   "https://meli.la/126FRAN": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 35",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD The Beatles Please Please Me – Álbum de Rock em Caixa Acrílica"
   },
   "https://meli.la/12GihyR": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 120",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Queen - Innuendo - Versão em CD Standard do Álbum"
   },
   "https://meli.la/12dFGzC": {
    "loja": "Mercado Livre",
    "disponivel": false,
    "preco": "",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": ""
   },
   "https://meli.la/12r8Jsi": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 299,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Vinil Ozzy Osbourne Bark At The Moon Cobalt Blue"
   },
   "https://meli.la/12rcLFb": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 75,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Queen - The Game"
   },
   "https://meli.la/135xY9z": {
    "loja": "Mercado Livre",
    "disponivel": false,
    "preco": "",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": ""
   },
   "https://meli.la/13TmvXP": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 270",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Lp Led Zeppelin - Coda 1982 / 2021 C/ Livreto Argentino Estandar"
   },
   "https://meli.la/13jVyYx": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 199,99",
-   "visto": "10/12",
+   "preco": "R$ 169,99",
+   "visto": "11/12",
    "nome": "Cd Queen - Rock Montreal (2cd) - Importado Queen Versão Do Álbum Standard"
   },
   "https://meli.la/14Vgotm": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 199,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Kiss - Unmasked (cd Novo, Remaster) Importado Eu"
   },
   "https://meli.la/14qUqtm": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 44,90",
-   "visto": "10/12",
+   "preco": "R$ 43,60",
+   "visto": "11/12",
    "nome": "Cd Raul Seixas: Gita - Lacrado! Versão do álbum Estandar"
   },
   "https://meli.la/15DeBte": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 69,23",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Calça Skinny Preta Rasgada Masculina Jeans C/ Elastano Lycra Preto 42"
   },
   "https://meli.la/15SEz4A": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 68",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Queen News of the World Rock Físico EMI 1993 Brasil"
   },
   "https://meli.la/16bLBsW": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 54,77",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Raul Seixas - Por Quem Os Sinos Dobram"
   },
   "https://meli.la/17S5qPJ": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 2.229",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Guitarra elétrica Squier by Fender Affinity Series Stratocaster de choupo lake placid blue"
   },
   "https://meli.la/18NttN3": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 45",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Raul Seixas Raul Rock Seixas 1977 Rock Brasileiro 10 Faixas"
   },
   "https://meli.la/18Tne5k": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 114",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Raul Seixas Uah Bap Lu Pedra Do Gênesis Rock Físico 1999"
   },
   "https://meli.la/18d6x5D": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 65,79",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD - Kiss - Revenge - Importado"
   },
   "https://meli.la/19B83iP": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 323,06",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Queen A Day At The Races Vinil Lp 2022"
   },
   "https://meli.la/1AEYUH6": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 295",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Raul Seixas - Documento Lp 180 G Inédito Disco De Vinil Raro"
   },
   "https://meli.la/1ASQwtc": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 54,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Camiseta Nirvana Camisa Banda Punk Rock Grunge Anos 90"
   },
   "https://meli.la/1CLtUc2": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd The Beatles - 1 - Digifile - Lacrado De Fábrica"
   },
   "https://meli.la/1CR3aLt": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 296,75",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Kiss Unmasked Vinil Lp 2014"
   },
   "https://meli.la/1CV48H8": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 210,20",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Queen - Queen (180g) (remastered) Vinyl Lp"
   },
   "https://meli.la/1CuDMNb": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 59,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Duplo Queen - Live Killers - Novo Lacrado***"
   },
   "https://meli.la/1DKqABW": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 44,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Ozzy Osbourne - Blizzard Of Ozz Remasterizado"
   },
   "https://meli.la/1Deee1a": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 50",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Ira! - Vivendo E Não Aprendendo Novo Remasterizado"
   },
   "https://meli.la/1DkiMf6": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 100",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Nirvana - Live At Reading (lacrado/digipack) Estandar"
   },
   "https://meli.la/1E944ob": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 42,50",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Kiss - Creatures Of The Night (CD)"
   },
   "https://meli.la/1ECvNGr": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 3.599",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Toca-discos Jbl Spinner Bluetooth Acionamento Por Correia Cor Preto"
   },
   "https://meli.la/1EQxDxd": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 34,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Led Zeppelin - Led Zeppelin - Lacrado"
   },
   "https://meli.la/1FD5in4": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 232,13",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Led Zeppelin - Presence Vinyl Lp"
   },
   "https://meli.la/1Fue3DH": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 34,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "The Beatles - A hard day's night- cd 1964 produzido por EMI"
   },
   "https://meli.la/1GT3Div": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 380",
-   "visto": "10/12",
+   "preco": "R$ 339",
+   "visto": "11/12",
    "nome": "Relançamento Raul Seixas - Novo Aeon Lp Dourado Translúcido Esfuma Standard"
   },
   "https://meli.la/1HDPFwB": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 224,22",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Beatles - Live At The Hollywood Bowl Vinyl Lp"
   },
   "https://meli.la/1HHVZVi": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 296,81",
-   "visto": "10/12",
+   "preco": "R$ 296,87",
+   "visto": "11/12",
    "nome": "Ozzy Osbourne Scream 2 Discos Vinil Lp 2025"
   },
   "https://meli.la/1JGJmRK": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 1.499",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Monitor De Áudio R1280db Wood 42w Rms Edifier"
   },
   "https://meli.la/1KC4szy": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 250",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Vinil Raul Seixas - A Pedra Do Gênesis 1988 / Lp Fumê Trans Standard"
   },
   "https://meli.la/1KDubuD": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 304,48",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Kiss - Mtv Unplugged Vinyl Lp"
   },
   "https://meli.la/1KT1MnH": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 68",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Queen - Hot Space"
   },
   "https://meli.la/1KX4mE8": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 42",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Raul Seixas - Há 10 Mil Anos Atrás Raul Seixas"
   },
   "https://meli.la/1MdXcSc": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 42,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Queen Greatest Hits Ii"
   },
   "https://meli.la/1MneyoV": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 47,60",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Big Mama Thornton - Very Best Of Cd"
   },
   "https://meli.la/1P2M7Xb": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 47,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Gargantilha Choker De Couro Spikes Argolas Fivela Punk Rock Preto"
   },
   "https://meli.la/1PNUQMA": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 26,35",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Camiseta Banda Rock Estampada Kiss Banda Musica Classica Preto Gg"
   },
   "https://meli.la/1RYMJaw": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 31,97",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Corrente Lixada Dupla Masculino Punk Rock Prateado Moto Off Prateado"
   },
   "https://meli.la/1RkBQzg": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 55,91",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Kiss - Love Gun Cd"
   },
   "https://meli.la/1RroVBB": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 74,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cinto Unissex Couro Sintético Punk Rock Com Pirâmide Preto Preto Geométrico Cromado G 122 "
   },
   "https://meli.la/1Rztybo": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 47,48",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Ozzy Osbourne  Diary Of A Madman Cd Faixa Bônus Frete Grátis Estandar"
   },
   "https://meli.la/1SKnwsL": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 1.290",
-   "visto": "10/12",
+   "preco": "R$ 1.358",
+   "visto": "11/12",
    "nome": "Guitarra Fender Squier Debut Stratocaster Sunburst"
   },
   "https://meli.la/1T9U36X": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 34,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Kiss Monster - Original Lacrado"
   },
   "https://meli.la/1WJPgxY": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 294,67",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Led Zeppelin Ii"
   },
   "https://meli.la/1WVo7xf": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 3.899",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Toca Discos Audio-Technica Acionamento Direto Analógico e Digital AT-LP120XUSB-BK preto"
   },
   "https://meli.la/1WgSKh1": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 566",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Pedal de efeito Boss Distortion DS-1"
   },
   "https://meli.la/1XCT1nr": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 299",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Kiss - Vinil Kiss 1st Lp - 180 Gramas - Lacrado - Europeu"
   },
   "https://meli.la/1XLZXQR": {
    "loja": "Mercado Livre",
    "disponivel": false,
    "preco": "",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": ""
   },
   "https://meli.la/1Y1SepZ": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 398,27",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Guitarra Miniatura Brian May Red Special Queen Axe Heaven"
   },
   "https://meli.la/1Ys6b1d": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 197,39",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Queen - Game Vinyl Lp 0286"
   },
   "https://meli.la/1YtUDJn": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 662,28",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "30º Aniversário Do In Utero"
   },
   "https://meli.la/1aowc1a": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 224,22",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Kiss - Psycho Circus Vinyl Lp"
   },
   "https://meli.la/1bViLfF": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 363,57",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "The Beatles 1962-1966 (edição De 2023)"
   },
   "https://meli.la/1brX3k5": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 297,27",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "The Beatles With The Beatles Vinil Lp Rock 2012 Disco"
   },
   "https://meli.la/1dBQVDr": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 99,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Dvd - Madame Satã - 2002 Original Lacrado"
   },
   "https://meli.la/1ewfSfs": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 68",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Queen - Kind Of Magic - Lacrado Estandar"
   },
   "https://meli.la/1fATSzk": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 84,21",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Correia Kiss Collection Destroyer 25lk03 Planet Waves"
   },
   "https://meli.la/1ft7Sjd": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 42,51",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Blizzard Of Ozz Ozzy Osbourne Cd"
   },
   "https://meli.la/1hMawxj": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 208",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Vinil / Lp Raul Seixas - Ao Vivo Único E Exclusivo"
   },
   "https://meli.la/1hP4ARf": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 34,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd The Beatles - Rubber Soul - (digifile)"
   },
   "https://meli.la/1hSkuWd": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 469,91",
-   "visto": "10/12",
+   "preco": "R$ 499,90",
+   "visto": "11/12",
    "nome": "Guitarra Elétrica Konig St Stratocaster Brilhante 6c"
   },
   "https://meli.la/1i5NkZN": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 793,24",
-   "visto": "10/12",
+   "preco": "R$ 834,99",
+   "visto": "11/12",
    "nome": "Kit Guitarra Stratocaster Iniciante Estudante Bravo Music Beg100 Elétrica Com Acessórios O"
   },
   "https://meli.la/1ireHvy": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 39,95",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Ozzy Osbourne - Ordinary Man - Lacrado De Fábrica"
   },
   "https://meli.la/1iyXpq3": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 149,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Kiss Alive Iii Original Lacrado"
   },
   "https://meli.la/1jBnxKf": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 172,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Led Zeppelin - The Song Remains The Same - cd 2018 produzido por Warner"
   },
   "https://meli.la/1jLh4ab": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 39,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Kiss - Hotter Than Hell (novo E Lacrado) Remasterizado"
   },
   "https://meli.la/1kG6yPG": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 39,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Ozzy Osbourne - No More Tears (lacrado"
   },
   "https://meli.la/1mPBL1c": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 130",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Ozzy Osbourne - Live at Budokan- cd"
   },
   "https://meli.la/1mYWBCV": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 55",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Nirvana - Incesticide (import) (cd Lacrado)"
   },
   "https://meli.la/1mgiXNy": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 234,09",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd: Alive Ii [2 Cds Remasterizados]"
   },
   "https://meli.la/1nqAqGk": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 304,48",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Nirvana - Live At Reading Vinyl Lp"
   },
   "https://meli.la/1oPq1TK": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 320",
-   "visto": "10/12",
+   "preco": "R$ 329,90",
+   "visto": "11/12",
    "nome": "Vinil Ozzy Osbourne Diary Of A Madman Heavy Metal Sony Music"
   },
   "https://meli.la/1pqn1p3": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 149,95",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Raul Seixas- O Dia Que A Terra Parou Estandar"
   },
   "https://meli.la/1qS4ZEa": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 258,55",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Led Zeppelin Iii Vinil Lp 2014"
   },
   "https://meli.la/1qYc44s": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 34,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Led Zeppelin - Coda - Lacrado"
   },
   "https://meli.la/1rs62mm": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 46,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Raul Seixas Cd Krig-ha, Bandol"
   },
   "https://meli.la/1rycgXh": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 114",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Led Zeppelin - Presence (lacrado) Estandar"
   },
   "https://meli.la/1sEq1EF": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 158",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Kiss - Double Platinum (the Remasters Importado Alemanha) Cd"
   },
   "https://meli.la/1sGGhac": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 50",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Queen - The Works (lacrado/nacional"
   },
   "https://meli.la/1tM2exM": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 45",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Raul Seixas Abre-te Sésamo 1980 MPB Sony Music Brasil"
   },
   "https://meli.la/1tob8pD": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 34,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Queen Greatest Hits (original E Lacrado)"
   },
   "https://meli.la/1uenrw3": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 120",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Led Zeppelin - In Through The Out Door (lacrado) Estandar"
   },
   "https://meli.la/1vSiBFp": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 120",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Kiss Dynasty 1997 Rock Pop Físico 9 Canções Importado EUA"
   },
   "https://meli.la/1wMQDcj": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 1.989",
-   "visto": "10/12",
+   "preco": "R$ 2.186",
+   "visto": "11/12",
    "nome": "Toca-discos Audio-technica At-lp70x Cor At-Lp70x Black Gray"
   },
   "https://meli.la/1xyTSgY": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 164,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Kiss Rock And Roll Over 1976 Remasters Edição Europeia"
   },
   "https://meli.la/1yFNmP6": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 78,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Duplp Queen On Air Novo Original Lacrado"
   },
   "https://meli.la/1yiiuU9": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 612,24",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Guitarra Elétrica Giannini Standard G-100 Choupo Tremolo 3 Captadores"
   },
   "https://meli.la/1yjHPYq": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 160",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Ozzy Osbourne Ozzmosis 1995 Novo Estandar"
   },
   "https://meli.la/1zC8a5n": {
    "loja": "Mercado Livre",
    "disponivel": false,
    "preco": "",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": ""
   },
   "https://meli.la/1zmFfuL": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 61,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Nirvana Nirvana - In Utero"
   },
   "https://meli.la/22CfW6X": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 265,54",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Kiss - Music From The Elder (half-speed Master/clear"
   },
   "https://meli.la/22WBWLc": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 299,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Lp - Vinil - Raul Seixas - Raul Vivo - Lacrado, 180 Gramas."
   },
   "https://meli.la/22arwaY": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 300",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Lp/ Vinil Raul Seixas - Há 10 Mil Anos Atrás (laranja)"
   },
   "https://meli.la/24cQrHm": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 1.668",
-   "visto": "10/12",
+   "preco": "R$ 1.629",
+   "visto": "11/12",
    "nome": "Amplificador Para Guitarra Katana Mini Boss Cor Preto"
   },
   "https://meli.la/25XQa2r": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 1.280",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Audio-Technica AT-LP60x-BK Cor preta"
   },
   "https://meli.la/25wbafL": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 34,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd The Beatles Sgt Peppers Lonely Heats Club Band Digisleeve Estandar"
   },
   "https://meli.la/26gtZGY": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 49,95",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Rock Queen Made In Heaven 2011 Remaster"
   },
   "https://meli.la/274cYC9": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 179,27",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Big Mama Thornton - Best Of Big Mama Thornton 1951-58"
   },
   "https://meli.la/27Lcx86": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 34,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD The Beatles: Abbey Road em Digisleeve"
   },
   "https://meli.la/28G86v9": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 239,69",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Kiss - Dressed To Kill Vinyl Lp"
   },
   "https://meli.la/2AWTCa7": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 180",
-   "visto": "10/12",
+   "preco": "R$ 199",
+   "visto": "11/12",
    "nome": "Led Zeppelin Celebration Day - 2 Cds 1 Dvd (digipack)"
   },
   "https://meli.la/2AYUWhN": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 112,57",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Various Artists - Christmas Gift For You From Phil Spector"
   },
   "https://meli.la/2BKiQJU": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 5.481",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Guitar Jackson Js32t Rhoads Amaranth Fin Satin Black 2910147 Destro Black Amaranto"
   },
   "https://meli.la/2BR4KmV": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 304,48",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Nirvana - Live At The Paramount (2 Lp/180g) Vinyl Lp"
   },
   "https://meli.la/2BsNJ1f": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 84,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Raul Seixas - Metrô Linha 743 (lacrado)"
   },
   "https://meli.la/2BwsW7T": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 253,07",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Nirvana Nevermind Vinyl Lp Album Album Sellado Lp0035"
   },
   "https://meli.la/2Cmaa7D": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 199",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Jaqueta Couro Krayani Borata Masculina Motoqueiro"
   },
   "https://meli.la/2CqdqnZ": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 175",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Box Cd Led Zeppelin - How The West Was Won"
   },
   "https://meli.la/2EcanGN": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 49,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Legião Urbana Cd Legião Urbana - Que País É Este 1978/1987"
   },
   "https://meli.la/2GsYysW": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 44,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Raul Seixas: Novo Aeon - Lacrado! Versão do álbum Estandar"
   },
   "https://meli.la/2H8vhnE": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 513,36",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Beatles - Anthology 4 (180g/3lp) Vinyl Lp"
   },
   "https://meli.la/2HdXcxF": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 290,06",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Queen Ii Vinil Lp 2022"
   },
   "https://meli.la/2Hsjk8F": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 188",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd (duplo) Led Zepplin Mothership Importado Lacrado Remasterizado"
   },
   "https://meli.la/2KVEhWE": {
    "loja": "Mercado Livre",
    "disponivel": false,
    "preco": "",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": ""
   },
   "https://meli.la/2KWuAgh": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 135",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Titãs - Sonífera Ilha Primeiro Álbum ( Lacrado )"
   },
   "https://meli.la/2KvKVvk": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 3.693",
-   "visto": "10/12",
+   "preco": "R$ 3.599",
+   "visto": "11/12",
    "nome": "Guitarra elétrica Ibanez PS Series PS60 iceman de choupo 2018 black com diapasão de amaran"
   },
   "https://meli.la/2N57ii4": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 132",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Elvis Presley - 30 #1 Hits"
   },
   "https://meli.la/2NT1Quw": {
    "loja": "Mercado Livre",
    "disponivel": false,
    "preco": "",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": ""
   },
   "https://meli.la/2PMjBWc": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 285,21",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Ozzy Osbourne - No More Tears (2lp) Vinyl Lp"
   },
   "https://meli.la/2PRLXHg": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 34,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD The Beatles With The Beatles Ed. Limitada Digipack Remasterizado"
   },
   "https://meli.la/2Q1ou3C": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 572,50",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "The Beatles 1967-1970 3 Discos Vinil Lp 2023"
   },
   "https://meli.la/2QfT1wa": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 282,85",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "The Beatles Let It Be Vinil 180g Remasterizado"
   },
   "https://meli.la/2SVP7nm": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 125",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Nirvana - Sliver ( The Best Of The Box ) Lacrado Estandar"
   },
   "https://meli.la/2TJkXXx": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 37,95",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Ozzy Osbourne - Patient Number 9 (CD)"
   },
   "https://meli.la/2Va1mCk": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 357,86",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Ozzy Osbourne Memoirs Of A Madman 2 Discos Vinil Lp 2014"
   },
   "https://meli.la/2W2i2pC": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 43,96",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd - Flash Gordon - Trilha Do Filme C/ Queen - Lacrado"
   },
   "https://meli.la/2X9q37E": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 249,38",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Ozzy Osbourne - Patient Number 9 Vinyl Lp"
   },
   "https://meli.la/2XfKzHo": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 109",
-   "visto": "10/12",
+   "preco": "R$ 119",
+   "visto": "11/12",
    "nome": "Cd Queen - A Night At The Odeon (lacrado)"
   },
   "https://meli.la/2XypXot": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 44,95",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Led Zeppelin - Led Zeppelin Iv"
   },
   "https://meli.la/2ZmrYWh": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 1.044",
-   "visto": "10/12",
+   "preco": "R$ 1.099",
+   "visto": "11/12",
    "nome": "Pedal Chorus Electro-Harmonix Small Clone Análogo para Guitarra 9V"
   },
   "https://meli.la/2a6Y3ZT": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 239,69",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Nirvana - Unplugged In N.y. Vinyl Lp"
   },
   "https://meli.la/2bAEQFc": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 158,77",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Keith Moon - Fletcher, Tony - Editora Belas Letras - Capa Mole"
   },
   "https://meli.la/2bHUdFU": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 34,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd The Beatles For Sale - Digisleeve Original Lacrado"
   },
   "https://meli.la/2bqMMiF": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 39,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Paul McCartney CD Rock Paul Is Live Album"
   },
   "https://meli.la/2cmbrqJ": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 199,76",
-   "visto": "10/12",
-   "nome": "Beatles - Past Masters Vol.1 & 2 Cd"
+   "preco": "R$ 312,79",
+   "visto": "11/12",
+   "nome": "Cd: Past Masters"
   },
   "https://meli.la/2cnUxBt": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 258,78",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Led Zeppelin - In Through The Out Door (180g) Vinyl Lp"
   },
   "https://meli.la/2f6bc1h": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 75",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Led Zeppelin IV - Led Zeppelin - Davis, Erik - Editora Cobogó - Capa Mole"
   },
   "https://meli.la/2fdQ6oQ": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 51,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Bracelete Pulseira Couro Spike Tachas Punk Rock Metal Preto 24.3 Cm"
   },
   "https://meli.la/2gJrLqA": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 224,22",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Kiss - Rock & Roll Over Vinyl Lp"
   },
   "https://meli.la/2gtC4da": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 210,20",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Led Zeppelin - Led Zeppelin Iv (180g) Vinyl Lp"
   },
   "https://meli.la/2iQkrwo": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 99,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Queen - A Day At The Races Cd Lacrado Estandar"
   },
   "https://meli.la/2jcJwQS": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 118,46",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cardigan Masculino De Tricô Canelado Com Botões Verde L"
   },
   "https://meli.la/2kA6A16": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 129,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Kiss - Mtv Unplugged - Ed. Millennium Ao Vivo - Lacrado Edição Limitada"
   },
   "https://meli.la/2mvippg": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 2.202",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Guitarra elétrica Sunburst de 2 cores Fender Squier Sonic Mustang 0373652503"
   },
   "https://meli.la/2n68M2A": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 34,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd The Beatles - Let It Be Original Lacrado"
   },
   "https://meli.la/2n826hC": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 49,95",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd The Beatles - Live At The Hollywood Bowl - Digipack "
   },
   "https://meli.la/2npw9Zk": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 22,79",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Tinta Facial Cremosa Maquiagem Artística Colormake 5 Cores"
   },
   "https://meli.la/2nzhHVX": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 224,22",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Kiss - Lick It Up Vinyl Lp"
   },
   "https://meli.la/2o1eaF3": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 34,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Kiss - Destroyer (CD) - Polygram"
   },
   "https://meli.la/2oHhPqa": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 399",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Vinil Queen Sheer Heart Attack Rock, para Colecionadores"
   },
   "https://meli.la/2rTh4Ds": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 72",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Queen - Miracle - Lacrado Estandar"
   },
   "https://meli.la/2t3wZpD": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 75,05",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Queen - Jazz"
   },
   "https://meli.la/2uFvTVg": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 224,22",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Kiss - Animalize Vinyl Lp"
   },
   "https://meli.la/2uWBg4i": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 324,91",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Please Please Me [lp]"
   },
   "https://meli.la/2uiqrwa": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 74,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Duplo Led Zeppelin - Physical Graffiti - Original Lacrado"
   },
   "https://meli.la/2xhsaT3": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 78,77",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Ramones - Brain Drain (cd) Estandar"
   },
   "https://meli.la/2xo3CUf": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 243,55",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Ozzy Osbourne - Black Rain (2lp) Vinyl Lp"
   },
   "https://meli.la/2xxcUXS": {
    "loja": "Mercado Livre",
    "disponivel": false,
    "preco": "",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": ""
   },
   "https://meli.la/2yT2uZp": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 358,41",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Bota Coturno Punk Rock Cano Alto Em Couro 5 Fivelas Fulgore"
   },
   "https://meli.la/2ydrBuB": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 73,80",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Sister Rosetta Tharpe - Absolutely Essential 3 Cd"
   },
   "https://meli.la/2zMVvjm": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 39,90",
-   "visto": "10/12",
+   "preco": "R$ 39,95",
+   "visto": "11/12",
    "nome": "Cd Led Zeppelin 3,original,novo,lacrado,frete Grátis+brinde"
   },
   "https://meli.la/31xhr5b": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 50,01",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Led Zeppelin 2,original,novo,lacrado,frete Gratis+brinde"
   },
   "https://meli.la/324a42t": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 319,02",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Beatles - Past Masters 1 & 2 Vinyl Lp"
   },
   "https://meli.la/334pVz1": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 51",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Saia Xadrez Rodada Plissada Preto Com Vermelho Emo Core"
   },
   "https://meli.la/336GTMx": {
    "loja": "Mercado Livre",
    "disponivel": true,
    "preco": "R$ 43,12",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Raul Seixas Mata Virgem 1978 MPB Clássico Brasileiro"
   },
   "https://meli.la/344P1qq": {
    "loja": "Mercado Livre",
    "disponivel": false,
    "preco": "",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": ""
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/": {
    "loja": "Magalu",
    "disponivel": false,
    "preco": "",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": ""
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/album-de-vinil-emi-gigaton-2-lp-pearl-jam/p/bd002744ah/ms/rnri/": {
    "loja": "Magalu",
    "disponivel": false,
    "preco": "",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": ""
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/album-de-vinil-led-zeppelin-iii-edicao-deluxe-remasterizacao-de-2014-rhino/p/fkdgc00775/sa/suom/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 620,60",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Álbum de vinil Led Zeppelin III (Edição Deluxe) Remasterização de 2014"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/album-de-vinil-led-zeppelin-physical-graffiti-remasterizacao-de-2015/p/ac0ed99df4/ms/sorb/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 440,80",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Álbum de vinil Led Zeppelin Physical Graffiti (remasterização de 2015)"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/album-de-vinil-the-doors-autointitulado-classic-rock-marca-propria/p/hke5jc6b61/ms/rnri/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 591,60",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Álbum de Vinil The Doors Autointitulado Classic Rock"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/amplificador-de-guitarra-fender-frontman-20g-20w-6-garantia-de-2-anos/p/cf7g603927/im/ampg/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 1.454,64",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Amplificador de Guitarra Fender Frontman 20G 20W - 6\" - Garantia de 2 Anos"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/caixa-de-som-42w-rms-bivolt-para-home-audio-r1280t-edifier-madeira/p/hf8864b3e3/ea/cxsm/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 1.149",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Caixa de som 42W RMS, Bivolt, para Home Audio R1280T EDIFIER Madeira"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/caixa-de-som-monitor-de-audio-r1280db-bluetooth-bivolt-42w-rms-edifier-madeira/p/bba8f282jd/in/mnpc/": {
    "loja": "Magalu",
    "disponivel": false,
    "preco": "",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": ""
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-back-in-black-lc-acrilico/p/kacd6acd2k/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Ac Dc Back In Black LC acrilico"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-black-ice-953093/p/bh5jkk56bk/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 43,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Ac Dc - Black Ice - 953093"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-fly-on-the-wall-953093/p/kfg88f7eeg/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 43,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Ac Dc - Fly On The Wall - 953093"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-for-those-about-to-rock-953093/p/he0k3b1chd/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 43,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Ac Dc - For Those About To Rock - 953093"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-high-voltage-atco/p/gj1k0kedgh/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Ac/Dc High Voltage - Atco"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-highway-to-hell-importado-atco-records/p/ca6f6jgha7/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 50,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd AC/DC Highway To Hell (importado) - ATCO Records"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-rock-or-bust-953093/p/gde8ek91k5/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 43,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Ac Dc - Rock Or Bust - 953093"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-alice-in-chains-dirt-sony-music/p/ejg03ae302/ms/gore/": {
    "loja": "Magalu",
    "disponivel": false,
    "preco": "",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": ""
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-arch-enemy-khaos-legions-shinigami-records/p/bdcg0gbajj/md/otmd/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "cd arch enemy*/ khaos legions"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-1970-1-voice-music/p/ge421k7f63/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 43,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Black Sabbath - 1970 - 1"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-cross-purposes-acrilico-i-r-s-records/p/gd67h115de/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 55,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Black Sabbath  Cross Purposes (ACRILICO) - I.R.S. Records"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-dehumanizer-acrilico-universal-music/p/gf8bfc0f97/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 55,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Black Sabbath  Dehumanizer (ACRILICO) - Universal Music"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-featuring-tony-iommi-seventh-star-abril-music/p/kebhc54k0f/li/hqlv/": {
    "loja": "Magalu",
    "disponivel": false,
    "preco": "",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": ""
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-headless-cross-irs-metal/p/edjde42370/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd black sabbath headless cross - IRS METAL"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-heaven-and-hell-voice-music/p/da2hg8g7jb/ms/comu/": {
    "loja": "Magalu",
    "disponivel": false,
    "preco": "",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": ""
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-master-of-reality-1/p/kkk949de00/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 55,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Black Sabbath - Master Of Reality - 1"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-mob-rules-voice-music/p/fhdfecf59a/ms/heme/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "cd black sabbath*/ mob rules"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-never-say-die-abril-music/p/ge5442e96k/li/leso/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 50,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd black sabbath never say die - ABRIL MUSIC"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-sabbath-bloody-sabbath-952762/p/gbd0h920kf/li/ldar/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Black Sabbath - Sabbath Bloody Sabbath - 952762"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-sabotage-952762/p/hgc34j14f6/li/ldar/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 40,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Black Sabbath - Sabotage - 952762"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-technical-ecstasy-bmg/p/dk81d1dhd2/li/hqlv/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd black sabbath technical ecstasy - BMG"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-tyr-irs-metal/p/gh017kk8e2/ms/blue/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd black sabbath tyr - IRS METAL"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-vol-4-remasterizado-abril-music/p/fef1c0hb69/ms/heme/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd black sabbath vol 4 remasterizado - Abril Music"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-david-bowie-aladdin-sane-1973-953171-warner-music/p/bhgc41j38j/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 52,79",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD David Bowie - Aladdin Sane - 1973 - 953171"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-david-bowie-blackstar-sony-music/p/fjhaje0gf5/ms/comu/?seller_id=maiadiscdistribuidoracdsdvs": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 78,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD David Bowie   (Blackstar)"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-david-bowie-diamond-dogs-digifile-importado-lacrado-warner-music/p/fhj967j981/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 131,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd david bowie - diamond dogs - digifile - importado - lacrado"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-david-bowie-hours-warner-music/p/cd8ad91290/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 52,79",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd david bowie - hours"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-deep-purple-fireball-edicao-aniversario-caixa-acrilica-slipcase-emi/p/ceb75j6e39/li/kdli/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 78,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Deep Purple Fireball*/ Edição Aniversário Caixa Acrílica Slipcase"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-duplo-led-zeppelin-physical-graffiti-importado-atlantic-recording/p/begd2g0e7g/et/eace/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 115,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Duplo Led Zeppelin/physical Graffiti importado"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-duplo-nirvana-nevermind-30th-anniversary-edition-2cd/p/be49k1e30f/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 87,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Duplo Nirvana - Nevermind 30th Anniversary Edition - 2CD"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-duplo-pink-floyd-the-wall-digipack-sony-music/p/cbefkhh38f/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 100,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "cd duplo pink floyd*/ the wall digipack"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-foo-fighters-medicine-at-midnight-sony-music/p/cakajggfef/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 43,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Foo Fighters Medicine At Midnight - Sony Music"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-inocentes-panico-em-sp-edicao-35-anos-1986-2021-warner-music/p/ebhc4fb82b/ms/mspp/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 43,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd inocentes - pânico em sp - edição - 35 anos (1986-2021) - WARNER MUSIC"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-1980-remastered-digipack-warner/p/hfjd1c74j1/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 69,51",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Iron Maiden 1980 REMASTERED Digipack - WARNER"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-brave-new-world-remastered-digipack-warner-warner-music/p/cgbkabbfc2/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 74,79",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Iron Maiden Brave New World REMASTERED DIGIPACK - WARNER"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-dance-of-death-remastered-digipack-warner/p/kbkj61f0d5/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 69,51",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Iron Maiden Dance of Death REMASTERED DIGIPACK - WARNER"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-fear-of-the-dark-warner-music/p/fe89f2dc78/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 55,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "cd iron maiden*/ fear of the dark"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-no-prayer-for-the-dying-warner/p/ek065he27g/ms/heme/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 55,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Iron Maiden No Prayer For The Dying - Warner"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-piece-of-mind-enhanced-cd-emi-music/p/kk312bk45a/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 69,51",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd iron maiden - piece of mind- enhanced cd"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-powerslave-1984-acrilico-emi/p/jad6055dg1/ms/heme/": {
    "loja": "Magalu",
    "disponivel": false,
    "preco": "",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": ""
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-senjutsu-cd-duplo-warner-music/p/hjek95h09f/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 61,59",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Iron Maiden - Senjutsu - cd Duplo - Warner Music"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-seventh-son-of-a-seventh-son-remastered-2015-digipack-lacrado-warner-music/p/bdf8fbh88d/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 74,79",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Iron Maiden / Seventh Son Of A Seventh Son Remastered 2015 / DIGIPACK / LACRADO"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-somewhere-in-time-remastered-digipack-warner-warner-music/p/fa5fe926b3/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 69,51",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Iron Maiden Somewhere In Time Remastered Digipack - WARNER"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-the-book-of-souls-duplo-remastered-digipack-warner/p/cgd8f4g344/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 69,51",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Iron Maiden The Book Of Souls Duplo Remastered Digipack - WARNER"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-the-final-frontier-2010-remastered-warner-music/p/jd3hfgb8bc/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 69,51",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd iron maiden - the final frontier 2010 remastered* - WARNER MUSIC"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-the-number-of-the-beast-1-emi-records/p/hkk84c1f9h/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 55,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Iron Maiden - The Number Of The Beast - 1"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-virtual-xi-remastered-digipack-warner/p/be630k9dbd/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 69,51",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Iron Maiden Virtual XI REMASTERED Digipack - WARNER"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-judas-priest-british-steel-sony-music/p/ha1beb135g/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 55,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD judas priest*/ british steel"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-judas-priest-invincible-shield-digipack-lacrado-epic-records/p/adgac95g81/ms/heme/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 65,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Judas Priest/ Invincible Shield Digipack Lacrado"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-judas-priest-rocka-rolla-gull-records-fx-bonus/p/dah75f5faj/ms/heme/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 50,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Judas Priest*/ Rocka Rolla (gull Records Fx Bonus)"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-kiss-creatures-of-the-night-40th-anniv-2022-remaster-estojo-acrilico-imp-lacrado-universal-music/p/bb8f14373c/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 131,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Kiss / Creatures Of The Night 40th Anniv. 2022 Remaster / ESTOJO ACRÍLICO / Imp. / LACR"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-kiss-destroyer-the-remasters-mercury/p/ce4201h3c4/ms/blue/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Kiss - Destroyer - The Remasters - Mercury"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-kiss-love-gun-cd-remastered-version-estojo-acrilico-importado-lacrado-universal-music/p/ha77kk24de/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 131,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Kiss / Love Gun CD Remastered Version / ESTOJO ACRÍLICO / IMPORTADO / LACRADO"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-led-zeppelin-coda-warner-music/p/jc00gk7jkk/ms/otms/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 40,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Led Zeppelin Coda - Warner Music"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-led-zeppelin-iv-warner-music/p/fg3675e12g/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 43,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd led zeppelin - iv"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-legiao-urbana-legiao-urbana-digipack-universal-music/p/afd4cgd67e/ms/comu/?seller_id=maiadiscdistribuidoracdsdvs": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 78,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD - Legião Urbana  Legião Urbana  Digipack"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-metallica-1991-estojo-acrilico-tiragem-cf-universal-music/p/je97b99e8j/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 69,51",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Metallica - 1991 - ESTOJO ACRÍLICO - TIRAGEM CF"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-metallica-and-justice-for-all-rimo/p/fbc9758hj7/li/ldar/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Metallica - And Justice For All - RIMO"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-metallica-kill-em-all-unversal-music/p/hkg4achj44/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "cd metallica*/ kill 'em all"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-metallica-master-of-puppets-universal/p/fdkd7b52gh/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Metallica Master Of Puppets - Universal"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-metallica-ride-the-lightning-universal/p/kg6bb976gc/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Metallica - Ride The Lightning - Universal"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-metallica-st-anger-2003-1/p/ga7hadj2b3/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 43,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Metallica - St Anger - 2003 - 1"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-motorhead-ace-of-spades-2015-abril-music/p/bj6bfg94c1/li/ldar/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Motörhead*/ Ace Of Spades 2015 Abril Music"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-motorhead-hammered-bmg-rights/p/bagd5c34de/ms/mtal/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 75,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd motorhead - hammered - BMG RIGHTS"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-motorhead-on-parole-estojo-acrilico-com-slipcase-lacrado-bmg-music/p/gb0h43da86/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 74,79",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd motorhead / on parole / estojo acrílico com slipcase / lacrado"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-motorhead-orgasmatron-castle-classics-1986/p/ebg150cj1h/ga/fuko/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Motörhead*/ Orgasmatron (castle Classics, 1986)"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-motorhead-overnight-sensation-bmg-rights/p/bgeb714j9g/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 74,79",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd motorhead - overnight sensation - BMG RIGHTS"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-motorhead-sacrifice-bmg-rights/p/ff7jhf9006/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 74,79",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd motorhead - sacrifice - BMG RIGHTS"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-motorhead-snake-bite-love-bmg-rights/p/faj03e3678/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 79,19",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd motorhead - snake bite love - BMG RIGHTS"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-nervosa-perpetual-chaos-voice-music/p/db4gf2dec9/li/ldar/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 58,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Nervosa - Perpetual Chaos - Voice Music"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-os-paralamas-do-sucesso-hey-na-na-universal-music/p/keebfdbe18/ms/rnri/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 43,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd os paralamas do sucesso - hey na na"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-os-paralamas-do-sucesso-hoje-emi/p/eb8ag3c4b5/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 35,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Os Paralamas Do Sucesso - Hoje - EMI"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-ozzy-osbourne-no-more-tears-sony-music/p/db8g511jeb/li/lira/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Ozzy Osbourne No More Tears - Sony Music"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-ozzy-osbourne-ordinary-man-epic-records/p/aj5eba08g6/re/ktre/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 55,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "cd ozzy osbourne*/ ordinary man"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-ozzy-osbourne-patient-number-9-sony-music/p/fe906hcga7/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "cd ozzy osbourne*/ patient number 9"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-pearl-jam-dark-matter-importado/p/cddb32ff2k/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 131,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Pearl Jam - Dark Matter - Importado"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-pearl-jam-ten-1991-953093/p/kh42a2a74d/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 69,51",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Pearl Jam - Ten - 1991 - 953093"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-pink-floyd-a-saucerful-of-secrets-emi-records/p/kdjg2d36f6/li/lira/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 50,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Pink Floyd A Saucerful Of Secrets - Emi Records"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-pink-floyd-animals-digisleeve-original-lacrado-sonic-music/p/aa9g0dkjg2/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 49,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Pink Floyd Animals - Digisleeve Original Lacrado"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-pink-floyd-the-division-bell-sony-music/p/jf2jejkj7k/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 40,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd pink floyd the division bell - Sony Music"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-pink-floyd-wish-you-were-here-acrilica-columbia/p/ff75hjegha/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 78,90",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD - Pink Floyd  Wish You Were Here (Acrilica)"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-pink-floyd-wish-you-were-here-digipack-sony-music/p/jhb4h46h74/ms/comu/?seller_id=maiadiscdistribuidoracdsdvs": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 72,36",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Pink Floyd  Wish You Were Here (Digipack)"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-raimundos-lavo-ta-novo-edicao-especial-2026-estojo-acrilico-com-slipcase-lacrado-warner-music/p/hd08gg9d8b/li/ldar/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 61,59",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd raimundos / lavô tá novo / edição especial 2026 / estojo acrílico com slipcase / lacrad"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-raimundos-so-no-forevis-estojo-acrilico-lacrado-warner-music/p/hkb6fbad98/ms/rnri/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 43,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd raimundos - só no forevis - estojo acrílico - lacrado"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-adios-amigos-radioactive/p/dc719cfgf0/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 43,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd ramones - adios amigos !"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-brain-drain-warner-music/p/cae361jhfk/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 61,59",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Ramones - Brain Drain - Warner Music"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-end-of-the-century-expanded-2002-remaster-warner-music/p/gdgd02g8jb/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 79,19",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Ramones - End Of The Century (Expanded 2002 Remaster) - Warner Music"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-halfway-to-sanity-emi-records/p/eag2jg0k31/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Ramones Halfway To Sanity - Emi Records"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-mondo-bizarro-emi-records/p/je00c0e192/in/cdvi/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "cd ramones*/ mondo bizarro"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-road-to-ruin-warner-music/p/cjek240hhk/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Ramones - Road to Ruin - Warner Music"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-rocket-to-russia-expanded-remaster-warner-music/p/khh6bkd7fj/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 70,39",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd ramones - rocket to russia (expanded remaster)"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-subterranean-jungle-remaster-2002-estojo-acrilico-warner-music/p/ea2jgg00g8/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 43,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd ramones - subterranean jungle - remaster 2002 - estojo acrílico"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-ratos-de-porao-brasil-edicao-2012-golfetti-e-cia-ltda/p/ggk3jjd99j/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 52,79",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Ratos De Porão - Brasil - Edição 2012 - Golfetti E Cia Ltda"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-raul-seixas-marcelo-nova-a-panela-do-diabo-warner-music/p/ja62aj696c/ms/rnri/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 43,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd raul seixas & marcelo nova - a panela do diabo"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-raul-seixas-mata-virgem-warner/p/bbe7cejahb/ms/rnri/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 43,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Raul Seixas Mata Virgem - WARNER"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-raul-seixas-por-quem-os-sinos-dobram-warner/p/db74bbk91e/ms/rnri/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 43,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Raul Seixas - Por Quem Os Sinos Dobram - WARNER"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-raul-seixas-raul-rock-seixas-lacrado-universal-music/p/ebkda087da/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd Raul Seixas*/ Raul Rock Seixas (lacrado)"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-rita-lee-build-up-1970/p/fdecd6k817/ms/mspp/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 87,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Rita Lee - Build Up (1970)"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-rita-lee-rita-lee-1981-saude/p/jea7egfjj7/ms/mspp/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 87,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Rita Lee - Rita Lee (1981 - Saúde)"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-rita-lee-rita-lee-e-roberto-de-carvalho-1982/p/cf6je7bf30/ms/mspp/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 114,39",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Rita Lee - Rita Lee e Roberto de Carvalho (1982)"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-sex-pistols-never-mind-the-bollocks-heres-the-sex-pistols-1/p/adj3468a02/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 52,79",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Sex Pistols Never Mind The Bollocks: HereS The Sex Pistols - 1"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-system-of-a-down-steal-this-album-2002-sony-music/p/hf898a7eb0/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 65,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd System Of A Down/steal This Album 2002"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-system-of-a-down-toxicity-2001-953093/p/eda87k43gh/ms/comu/": {
    "loja": "Magalu",
-   "disponivel": false,
-   "preco": "",
-   "visto": "10/12",
-   "nome": ""
+   "disponivel": true,
+   "preco": "R$ 55,99",
+   "visto": "11/12",
+   "nome": "CD System Of A Down - Toxicity - 2001 - 953093"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-beatles-abbey-road-emi-acrilico/p/kdh3bh50ej/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd The Beatles Abbey Road EMI acrilico"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-beatles-for-sale-2009-digipack-universal-music/p/kgd7c90kcb/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd The Beatles/ For Sale 2009 digipack"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-beatles-please-please-me-emi/p/fa65151235/li/lltj/": {
    "loja": "Magalu",
    "disponivel": false,
    "preco": "",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": ""
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-beatles-rubber-soul-acrilico-14-faixas-emi-records/p/bkge4fa1h3/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 50,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd The Beatles*/rubber Soul Acrilico (14 Faixas)"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-doors-morrison-hotel-40th-anniversary-estojo-acrilico-importado-lacrado-warner-music/p/fc11dkhh5c/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 131,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Cd the doors - morrison hotel (40th anniversary) - estojo acrílico - importado - lacrado"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-doors-strange-days-2-cds-comemorativa-50-anos-warner-music/p/gee65ae77a/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 61,59",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD THE DOORS - STRANGE DAYS (2 CDs) COMEMORATIVA 50 ANOS - WARNER MUSIC"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-doors-the-soft-parade-warner-music/p/gda3c7e393/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 52,79",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD The Doors - The Soft Parade - Warner Music"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/cd-titas-as-dez-mais-warner/p/jdf4hd592e/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 30,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "CD Titãs - As Dez Mais - WARNER"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/david-bowie-the-next-day-cd-nacional-sony/p/cj4fhf1c9h/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 43,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "David Bowie - The Next Day - Cd Nacional - Sony"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/disco-de-vinil-hollywood-queen-ii/p/aa20c69f0f/ms/folk/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 388,60",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Disco de Vinil HOLLYWOOD Queen II"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/disco-de-vinil-lp-island-fly-by-night-do-rush/p/bjh6349e4d/ms/rnri/": {
    "loja": "Magalu",
    "disponivel": true,
-   "preco": "R$ 324,80",
-   "visto": "10/12",
+   "preco": "R$ 307,40",
+   "visto": "11/12",
    "nome": "Disco de Vinil LP Island Fly By Night do Rush"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/gravacoes-de-lp-de-vinil-xl-radiohead-in-rainbows-xl-recordings/p/gf7d6gfe86/ms/otms/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 388,60",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Gravações de LP de vinil XL Radiohead In Rainbows"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/guitarra-fender-squier-debut-stratocaster-sunburst/p/cfde0136a6/im/iigu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 1.424,05",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Guitarra Fender Squier Debut Stratocaster Sunburst"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/guitarra-stratocaster-affinity-series-3-color-sunburst-0378000500-squier-by-fender/p/ae7g0b4dk8/im/iigu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 2.204,10",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Guitarra Stratocaster Affinity Series 3-Color Sunburst 0378000500 - Squier By Fender"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/guitarra-tagima-strato-3s-escala-clara-escudo-awh-tg-530-owh/p/hd39kb0f72/im/iigu/": {
    "loja": "Magalu",
    "disponivel": false,
    "preco": "",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": ""
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/guitarra-yamaha-pacifica-012-preta/p/802202900/im/iigu/?seller_id=aserenata": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 1.835,40",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Guitarra Yamaha Pacifica 012 Preta"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/iron-maiden-killers-cd-warner-music/p/de32je9kfb/ms/heme/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 55,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Iron maiden killers cd - Warner Music"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/led-zeppelin-iii-cd-warner-music/p/kh9eeeahdk/li/ldar/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Led zeppelin iii cd - WARNER MUSIC"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/legiao-urbana-que-pais-e-este-cd-digipack-emi-music/p/ca34536fke/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 43,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Legião Urbana Que País é Este Cd Digipack - EMI MUSIC"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/lp-de-vinil-black-sabbath-master-of-reality/p/fkfd64jah2/ms/heme/": {
    "loja": "Magalu",
    "disponivel": true,
-   "preco": "R$ 313,20",
-   "visto": "10/12",
+   "preco": "R$ 336,69",
+   "visto": "11/12",
    "nome": "LP de vinil Black Sabbath Master of Reality"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/lp-de-vinil-hemispheres-de-rush-island-records/p/fb8hh1gb66/li/ldar/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 539,40",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "LP de vinil Hemispheres de Rush"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/lp-de-vinil-kiss-creatures-of-the-night-edicao-do-40o-aniversario-universal-music-group/p/jfb8ga6eej/ms/haro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 400,20",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "LP de vinil KISS Creatures Of The Night, edição do 40º aniversário"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/lp-de-vinil-legacy-ten-pearl-jam-novo/p/fcj53a77f9/ms/otms/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 311,75",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "LP de vinil Legacy Ten Pearl Jam, novo"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/lp-de-vinil-the-beatles-meet-the-beatles/p/je1g4eeaga/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 342,20",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "LP de Vinil The Beatles - Meet The Beatles!"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/lp-the-beatles-beatles-65-mono-master-vinil/p/bjakg9k400/ms/rnri/": {
    "loja": "Magalu",
    "disponivel": false,
    "preco": "",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": ""
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/lp-the-beatles-beatles-for-sale-novo/p/dea04fcej5/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 359,60",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "LP The Beatles Beatles For Sale Novo"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/lp-the-beatles-please-please-me-novo/p/ek4e05h2ah/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 400,20",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "LP The Beatles Please Please Me Novo"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/lp-the-beatles-sgt-pepper-s-lonely-hearts-club-band-2017/p/cfc39fb8b5/md/cfma/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 452,40",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "LP The Beatles Sgt. Pepper's Lonely Hearts Club Band 2017"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/lp-the-who-universal-music-group-a-quick-one/p/hg71e78562/ms/elda/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 429,20",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "LP The Who  UNIVERSAL MUSIC GROUP  A Quick One"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/pink-floyd-a-momentary-lapse-of-reason-cd-sony-music/p/ac9ckf9dka/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Pink floyd a momentary lapse of reason cd - SONY MUSIC"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/pink-floyd-atom-heart-mother-cd-digipack-sony-music/p/hggf76gb6j/ms/comu/": {
    "loja": "Magalu",
    "disponivel": false,
    "preco": "",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": ""
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/pink-floyd-the-final-cut-cd-sony-music/p/jkbddbf82b/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Pink floyd the final cut cd - SONY MUSIC"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/ramones-animal-boy-cd-slipcase-wiki-metal/p/kj352ja417/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 74,79",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Ramones - Animal Boy CD (Slipcase) - Wiki Metal"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/the-beatles-let-it-be-cd-parlophone/p/acdf82cgjb/ms/comu/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 45,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "The beatles let it be cd - PARLOPHONE"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/the-beatles-something-new-lp-de-vinil-remasterizado-mono-1964/p/aj4db05g84/ms/rnri/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 342,20",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "The Beatles - Something New (LP de Vinil Remasterizado - Mono 1964)"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/the-beatles-with-the-beatles-cd-parlophone/p/ck315c686g/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 43,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "The beatles with the beatles cd - PARLOPHONE"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/toca-discos-audio-technica-atlp70xbgc-acionamento-por-correia-automatico-preto-e-cinza-audio/p/egkg0ekhg8/ea/auvt/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 2.268",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Toca Discos Audio Technica ATLP70XBGC Acionamento Por Correia Automatico Preto e Cinza"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/toca-discos-audiotechnica-atlp120xusb-direct-drive-usb-profissional-preto-audio-technica/p/bchc7809hd/ea/auvt/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 3.999",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Toca Discos AudioTechnica ATLP120XUSB Direct Drive USB Profissional Preto"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/toca-discos-jbl-spinner-bluetooth-acionamento-por-correia-cor-preto-110v-220v/p/db82dkkd53/ea/auvt/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 3.399,99",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Toca-discos Jbl Spinner Bluetooth Acionamento Por Correia Cor Preto 110v/220v"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/toca-discos-vinil-audio-technica-automatico-at-lp60x-bk/p/hdad87hck0/ea/auvt/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 1.348,05",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Toca-Discos Vinil Audio-Technica Automático AT-LP60X-BK"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/vinil-2lp-album-ok-computer-da-xl-recordings-radiohead/p/gef676d88c/ms/otms/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 417,60",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Vinil 2LP Álbum OK Computer da XL Recordings - Radiohead"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/vinil-earmark-black-sabbath-vol-4/p/de7bff367c/ms/heme/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 568,40",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Vinil Earmark Black Sabbath Vol. 4"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/vinil-legacy-recordings-horses-patti-smith/p/bk96ba6dcd/ms/msja/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 284,20",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Vinil LEGACY RECORDINGS Horses Patti Smith"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/vinil-lp-laugit-the-beatles-abbey-road/p/je8c85jcfb/de/qdec/": {
    "loja": "Magalu",
    "disponivel": false,
    "preco": "",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": ""
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/vinil-lp-republic-records-the-warning-error-colorido-2xlp/p/hkj991e603/ms/roal/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 458,20",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Vinil LP Republic Records The Warning Error Colorido 2xLP"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/vinil-lp-warner-music-metallica-and-justice-for-all-warner-music-international/p/afa4k06cjj/ud/canc/": {
    "loja": "Magalu",
    "disponivel": true,
-   "preco": "R$ 377",
-   "visto": "10/12",
+   "preco": "R$ 403,85",
+   "visto": "11/12",
    "nome": "Vinil LP Warner Music Metallica ...And Justice For All"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/vinil-pink-floyd-wish-you-were-here-album-de-rock/p/jd48cg2hb6/de/qdec/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 365,40",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Vinil Pink Floyd Wish You Were Here Álbum de Rock"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/vinil-the-beatles-rubber-soul-180g-novo/p/ha40ecafg2/ms/clro/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 574,20",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Vinil The Beatles Rubber Soul 180g Novo"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/vinil-xl-recordings-the-bends-de-radiohead/p/ekg6c77j8a/ms/otms/": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 400,20",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Vinil XL Recordings The Bends de Radiohead"
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/vitrola-hi-fi-raveo-spazio-bluetooth-gravador-toca-discos-25w-marrom-26409/p/eh8740kh36/ea/auvt/?seller_id=kabum": {
    "loja": "Magalu",
    "disponivel": true,
    "preco": "R$ 1.455,59",
-   "visto": "10/12",
+   "visto": "11/12",
    "nome": "Vitrola HI FI Raveo Spazio, Bluetooth, Gravador, Toca Discos, 25W, Marrom - 26409"
   }
  }
