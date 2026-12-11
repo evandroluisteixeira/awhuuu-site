@@ -12,7 +12,7 @@ VENDER. Divulgar produtos de afiliado e do Seller nas redes (vídeos curtos de p
 Matérias correm junto, no mesmo padrão de qualidade (Evandro, 2/12).
 
 ## Onde está cada coisa (abrir só quando precisar)
-- docs/ESTADO.md: o que está em andamento, o radar e as datas a lembrar. Atualizar ao fim de cada tarefa.
+- docs/ESTADO.md: o que vale hoje (datas, regras, como os robôs funcionam). Atualizar ao fim de cada tarefa. O histórico vai para docs/historico/.
 - docs/PADROES.md: regras de publicação, horários e o formato de cada tipo de post.
 - docs/GUIA-DE-REDACAO.md: voz, preços, regras de imagem e de links.
 - src/_data/vitrines.json: produtos das páginas de banda. src/_data/kits.json: kits de presente. src/_data/links.json: página de links da bio.
