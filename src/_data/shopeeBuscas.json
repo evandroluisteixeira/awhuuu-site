@@ -1,5 +1,5 @@
 {
- "_leia": "Buscas da vitrine Shopee (scripts/shopee_vitrine.py, toda segunda pelo GitHub Actions). Cada seção junta as buscas e fica com os melhores itens: nota mínima, vendas mínimas e, entre esses, comissão mais alta. Camiseta de banda fica de fora (na Shopee é estampa não oficial; camiseta é a da Uma Penca). Para mudar a vitrine, edite as buscas aqui. 11/12: fora bota de segurança/trabalho e botina (não é coturno de rock) e anúncio repetido.",
+ "_leia": "Buscas da vitrine Shopee (scripts/shopee_vitrine.py, toda segunda pelo GitHub Actions). Cada seção junta as buscas e fica com os melhores itens: nota mínima, vendas mínimas e, entre esses, comissão mais alta. Camiseta de banda fica de fora (na Shopee é estampa não oficial; camiseta é a da Uma Penca). Para mudar a vitrine, edite as buscas aqui. 11/12: fora bota de segurança/trabalho e botina (não é coturno de rock) e anúncio repetido. Cada seção tem deve_ter (palavra obrigatória no nome) e pode ter fixos (itens escolhidos à mão que abrem a seção).",
  "minimo_nota": 4.6,
  "minimo_vendas": 30,
  "itens_por_secao": 8,
@@ -19,7 +19,19 @@
   "com ca",
   "botina",
   "fazendeiro",
-  "kit 100"
+  "kit 100",
+  "country",
+  "festa",
+  "casamento",
+  "formatura",
+  "clutch",
+  "galocha",
+  "polidor",
+  "graxa",
+  "cowboy",
+  "strass",
+  "blogueira",
+  "infantil"
  ],
  "secoes": [
   {
@@ -28,6 +40,25 @@
     "jaqueta de couro masculina",
     "jaqueta de couro feminina",
     "colete de couro motoqueiro"
+   ],
+   "deve_ter": "jaqueta|colete|perfecto",
+   "fixos": [
+    {
+     "id": "jaqueta-couro-legitimo",
+     "nome": "Jaqueta de couro legítimo (couro bovino)",
+     "preco": "R$ 649",
+     "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-7r98o-lsc1aiwqj12zf6.webp",
+     "url": "https://s.shopee.com.br/8KrXews6Q5",
+     "vendas_txt": "554 vendidas"
+    },
+    {
+     "id": "22293946362",
+     "nome": "Jaqueta masculina de couro, corta-vento, pra outono e inverno",
+     "preco": "R$ 167",
+     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-m9z7p2xl1u0pf2.webp",
+     "url": "https://s.shopee.com.br/8VAy9ZYYSb",
+     "vendas_txt": "824 vendidas"
+    }
    ]
   },
   {
@@ -36,7 +67,8 @@
     "coturno masculino couro",
     "coturno feminino tratorado",
     "bota chelsea couro"
-   ]
+   ],
+   "deve_ter": "coturno|bota (de )?cano|creeper|bota motociclista|bota militar"
   },
   {
    "nome": "Spikes e acessórios",
@@ -45,7 +77,8 @@
     "pulseira spike couro",
     "choker spike",
     "corrente de carteira"
-   ]
+   ],
+   "deve_ter": "spike|tacha|rebite|punk|g[oó]tic|corrente de carteira|caveira"
   },
   {
    "nome": "Pra tocar",
@@ -55,7 +88,8 @@
     "encordoamento guitarra 010",
     "pedal de distorção guitarra",
     "afinador clip guitarra"
-   ]
+   ],
+   "deve_ter": "palheta|corda|encordoamento|correia|afinador|capotraste|pedal|cabo p10|strap"
   },
   {
    "nome": "Pra ouvir",
@@ -64,7 +98,8 @@
     "agulha toca discos",
     "cd rock lacrado",
     "disco de vinil rock lacrado"
-   ]
+   ],
+   "deve_ter": "toca.?disco|vitrola|agulha|vinil|limpeza de disco|escova"
   }
  ]
 }

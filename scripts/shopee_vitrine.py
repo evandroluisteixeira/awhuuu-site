@@ -112,6 +112,8 @@ def main():
         anteriores = {}
     for sec in cfg["secoes"]:
         cand = []
+        # o nome do anúncio tem de ter uma destas palavras (11/12: sem isso vinham graxa de sapato, clutch de festa, cinto country)
+        deve = re.compile(sec["deve_ter"], re.I) if sec.get("deve_ter") else None
         for termo in sec["buscas"]:
             try:
                 nodes = buscar(termo)
@@ -120,7 +122,7 @@ def main():
                 continue
             for n in nodes:
                 nome = (n.get("productName") or "").strip()
-                if not nome or excluir.search(nome) or n.get("itemId") in vistos:
+                if not nome or excluir.search(nome) or n.get("itemId") in vistos or (deve and not deve.search(nome)):
                     continue
                 if num(n.get("ratingStar")) < nmin or num(n.get("sales")) < vmin:
                     continue
@@ -130,7 +132,8 @@ def main():
                 cand.append(n)
         # comissão mais alta primeiro; empate decide pelas vendas
         cand.sort(key=lambda n: (num(n.get("commissionRate")), num(n.get("sales"))), reverse=True)
-        itens = []
+        itens = [dict(x) for x in sec.get("fixos", [])]  # escolhidos à mão (ex.: jaqueta de couro legítimo a 13%)
+        vistos.update(x.get("url") for x in itens)
         for n in cand:
             if len(itens) >= por:
                 break
