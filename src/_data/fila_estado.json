@@ -503,6 +503,11 @@
    "situacao": "no_buffer",
    "buffer": "6b1c18904ecfa2391e2135a4",
    "em": "2026-12-11T12:36-03:00"
+  },
+  "achado:toca-discos-at-lp60x:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b1c2f222db604a50890fae2",
+   "em": "2026-12-11T14:13-03:00"
   }
  }
 }
