@@ -1,47 +1,97 @@
 {
- "_leia": "Montada à mão em 2/12 (a API da Shopee ainda não foi liberada). Quando o acesso sair, scripts/shopee_vitrine.py passa a gerar este arquivo sozinho toda segunda. Preços conferidos na data de 'atualizado'. Em 3/12 entraram os produtos da vitrine de afiliado do Evandro (collshp.com/awhuuu): seções Camisetas de banda e Pra tocar. A coleção é lida no navegador do app: a página carrega os itens pela API dela.",
- "atualizado": "03/12/2026",
- "manual": true,
+ "_leia": "Gerado por scripts/shopee_vitrine.py. Não editar à mão: mude src/_data/shopeeBuscas.json.",
+ "atualizado": "11/12/2026",
  "secoes": [
-  {
-   "nome": "Couro e jaquetas",
-   "itens": [
-    {
-     "id": "jaqueta-couro-legitimo",
-     "nome": "Jaqueta de couro legítimo (couro bovino)",
-     "preco": "R$ 649",
-     "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-7r98o-lsc1aiwqj12zf6.webp",
-     "url": "https://s.shopee.com.br/8KrXews6Q5",
-     "vendas_txt": "554 vendidas"
-    },
-    {
-     "id": "22293946362",
-     "nome": "Jaqueta masculina de couro, corta-vento, pra outono e inverno",
-     "preco": "R$ 167",
-     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-m9z7p2xl1u0pf2.webp",
-     "url": "https://s.shopee.com.br/8VAy9ZYYSb",
-     "vendas_txt": "824 vendidas"
-    }
-   ]
-  },
   {
    "nome": "Coturnos e botas",
    "itens": [
     {
-     "id": "22713533530",
-     "nome": "Coturno masculino em couro legítimo, solado de borracha",
-     "preco": "R$ 139,90",
-     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-81z1k-mg2mqk6kuolc32.webp",
-     "url": "https://s.shopee.com.br/BVqEI8He2",
-     "vendas_txt": "mais de mil vendidos"
+     "id": "43273384115",
+     "nome": "Tênis de Segurança Trabalho Masculina Couro Sola Tratorada Coturno Para Obras  Macio",
+     "preco": "R$ 121,90",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfmnelgoupdx28",
+     "url": "https://s.shopee.com.br/3VmW7AUedb",
+     "loja": "-DENUBIA.SHOES-",
+     "nota": 4.8,
+     "vendas": 283,
+     "comissao": 20.0
     },
     {
-     "id": "20099196620",
-     "nome": "Coturno feminino tratorado com corrente",
-     "preco": "R$ 149,80",
-     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-lrizytpy1u04d4.webp",
-     "url": "https://s.shopee.com.br/1gKe15jh4C",
-     "vendas_txt": "mais de 3 mil vendidos"
+     "id": "19654842099",
+     "nome": "Bota Coturno Masculina Linha Premium 100%Couro REF: 1713 Oferta Relâmpago Promoção",
+     "preco": "R$ 79,12",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-22100-6j9sun5p3niv0e",
+     "url": "https://s.shopee.com.br/5Auk6ESIVf",
+     "loja": "Mercury Outlet",
+     "nota": 4.8,
+     "vendas": 186,
+     "comissao": 18.0
+    },
+    {
+     "id": "22106219130",
+     "nome": "Chelsea Boot Classic Vintage Brand Confortável Macia Elegante Anatômico Casual Couro Estil",
+     "preco": "R$ 173,90",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mmhheo6qyv4499",
+     "url": "https://s.shopee.com.br/9AQsraHsjc",
+     "loja": "polonorth",
+     "nota": 4.9,
+     "vendas": 100,
+     "comissao": 18.0
+    },
+    {
+     "id": "22698689638",
+     "nome": "Bota Segurança coturno Botina Unissex Masculina Feminina Confortável Com CA 43517 Couro Le",
+     "preco": "R$ 189,90",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mvfztf8jt5hc4e",
+     "url": "https://s.shopee.com.br/1Cdwjze8E",
+     "loja": "Refrigelar Refrigeração",
+     "nota": 4.9,
+     "vendas": 160,
+     "comissao": 15.0
+    },
+    {
+     "id": "22994381418",
+     "nome": "Bota Botina Chelsea Masculina Fazendeiro Em Couro Confortável",
+     "preco": "R$ 64,90",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hc-mec42h63m3up0a",
+     "url": "https://s.shopee.com.br/8Krls3XqAe",
+     "loja": "OutletFull",
+     "nota": 4.6,
+     "vendas": 65,
+     "comissao": 15.0
+    },
+    {
+     "id": "19439099210",
+     "nome": "Botina Chelsea Areia Casual Masculina Bege Couro Legítimo Costurada Alta Qualidade",
+     "preco": "R$ 59,99",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztv-ml2gipnplrlueb",
+     "url": "https://s.shopee.com.br/AKcqFjV2V7",
+     "loja": "Morgan Shoes",
+     "nota": 4.7,
+     "vendas": 43,
+     "comissao": 15.0
+    },
+    {
+     "id": "23097913471",
+     "nome": "Bota Coturno Segurança, em Couro e Lona com CA, Conforto, Durabilidade, Estilo Militar",
+     "preco": "R$ 75,60",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1c3myr216oy6e",
+     "url": "https://s.shopee.com.br/7pvVH8nQN4",
+     "loja": "MMS CALÇADOS  DE SEGURANÇA",
+     "nota": 4.8,
+     "vendas": 297,
+     "comissao": 14.0
+    },
+    {
+     "id": "58217984517",
+     "nome": "Bota Coturno Masculino Militar Trilha Couro Preto Cadarço Impermeável Sola Borracha Origin",
+     "preco": "R$ 188,01",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259n-mt0cr4a77c3p89",
+     "url": "https://s.shopee.com.br/8Krls3pmcw",
+     "loja": "Mv Shoes01",
+     "nota": 4.9,
+     "vendas": 189,
+     "comissao": 13.0
     }
    ]
   },
@@ -49,65 +99,92 @@
    "nome": "Spikes e acessórios",
    "itens": [
     {
-     "id": "20199188506",
-     "nome": "Pulseira de couro legítimo com spikes",
-     "preco": "R$ 29,90",
-     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-lr05i7uikfnf7b.webp",
-     "url": "https://s.shopee.com.br/7AfaZEoPma",
-     "vendas_txt": "mais de mil vendidas"
+     "id": "22289191910",
+     "nome": "10Pcs Rock Garment Metal Cone Spikes/Rebites Punk Sliver/Material De Costura Caseira/De Ro",
+     "preco": "R$ 4,99",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbk4-lnjxrgyne22t4d",
+     "url": "https://s.shopee.com.br/1qeI87eaDw",
+     "loja": "houye.br",
+     "nota": 4.9,
+     "vendas": 35,
+     "comissao": 11.0
     },
     {
-     "id": "23794692600",
-     "nome": "Cinto preto com tachas e rebites",
-     "preco": "R$ 22,99",
-     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-820lt-muipxssu1og255.webp",
-     "url": "https://s.shopee.com.br/BVqELXXV9",
-     "vendas_txt": "168 vendidos"
-    }
-   ]
-  },
-  {
-   "nome": "Camisetas de banda",
-   "itens": [
-    {
-     "id": "slipknot-camiseta-shopee",
-     "nome": "Camiseta do Slipknot, pentagrama vermelho",
-     "preco": "R$ 23,99",
-     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-820ld-motz98hekgsl41.webp",
-     "url": "https://s.shopee.com.br/50b6KYmXtW",
-     "vendas_txt": "mais de 3 mil vendidos · nota 4,9"
+     "id": "44358233393",
+     "nome": "Pulseira Masculina Punk Rock Couro PU Multicamadas com Spikes Rebites Corrente Gótica Ajus",
+     "preco": "R$ 31,99",
+     "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mu8xhx1xboxxf2",
+     "url": "https://s.shopee.com.br/70MOHcPep8",
+     "loja": "Home Delights",
+     "nota": 4.9,
+     "vendas": 48,
+     "comissao": 10.0
     },
     {
-     "id": "misfits-camiseta-shopee",
-     "nome": "Camiseta do Misfits, 100% algodão",
-     "preco": "R$ 24,90",
-     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-820mg-mlnm5bc9ni126e.webp",
-     "url": "https://s.shopee.com.br/6VPu7G46de",
-     "vendas_txt": "mais de 2 mil vendidos · nota 4,94"
+     "id": "56617780459",
+     "nome": "Pulseira de Couro Sintético Preto Estilo Punk com Spikes, Pulseira Ajustável com Fecho de ",
+     "preco": "R$ 15,22",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aj-mt7tfr9gav4769",
+     "url": "https://s.shopee.com.br/2VtyvLpekk",
+     "loja": "Choice Oficial",
+     "nota": 5.0,
+     "vendas": 81,
+     "comissao": 9.0
     },
     {
-     "id": "kiss-camiseta-destroyer-shopee",
-     "nome": "Camiseta do Kiss, estampa do Destroyer (adulto e infantil)",
-     "preco": "R$ 25,65",
-     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-m23vd4l1lp0188.webp",
-     "url": "https://s.shopee.com.br/1W1EA2tECB",
-     "vendas_txt": "194 vendidos · nota 4,89"
+     "id": "28438384199",
+     "nome": "Pulseira Bracelete Spike Prata 3 Fileiras Pirâmides Couro Sintetico Punk Rock Emo Gotico",
+     "preco": "R$ 18,99",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mu9memppg0lfe6",
+     "url": "https://s.shopee.com.br/3LT5usqsqb",
+     "loja": "RD Lótus Bijuterias Oficial",
+     "nota": 4.9,
+     "vendas": 120,
+     "comissao": 7.0
     },
     {
-     "id": "nirvana-camiseta-plus-size-shopee",
-     "nome": "Camiseta do Nirvana, do P ao plus size",
-     "preco": "R$ 45,77",
-     "imagem": "https://down-zl-br.img.susercontent.com/3a409f95d10b54f09a6e9638fb51ad3c.webp",
-     "url": "https://s.shopee.com.br/2qWbkY8s0U",
-     "vendas_txt": "136 vendidos · nota 4,96"
+     "id": "43981853136",
+     "nome": "Kit 3 Pulseira Bracelete Punk Rock Couro Sintético Com Spike Gótico Sad Emo",
+     "preco": "R$ 43",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mumml3ptzkld08",
+     "url": "https://s.shopee.com.br/70MOHcgueT",
+     "loja": "RD Lótus Bijuterias Oficial",
+     "nota": 4.9,
+     "vendas": 32,
+     "comissao": 7.0
     },
     {
-     "id": "cannibal-corpse-camiseta-shopee",
-     "nome": "Camiseta do Cannibal Corpse",
-     "preco": "R$ 45,90",
-     "imagem": "https://down-zl-br.img.susercontent.com/sg-11134201-7rdxx-md0z6i2jh43kbe.webp",
-     "url": "https://s.shopee.com.br/7pvHhnAccc",
-     "vendas_txt": "5 vendidos · nota 5"
+     "id": "58218733682",
+     "nome": "Pulseira Spike De Couro Preto Rock Punk Gótico Bracelete Com Espinho Masculino Feminino Un",
+     "preco": "R$ 17,99",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mtfk2yti6adff1",
+     "url": "https://s.shopee.com.br/9V3jGDgXQm",
+     "loja": "Artesanato Alto-astral",
+     "nota": 4.8,
+     "vendas": 190,
+     "comissao": 3.0
+    },
+    {
+     "id": "53405458732",
+     "nome": "Punk Gótico Crânio Pulseira Correntes Metal Spikes Rebite PU Couro Cuff Bangle Wide Mulher",
+     "preco": "R$ 15,99",
+     "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mknlxixbyjuqdf",
+     "url": "https://s.shopee.com.br/5LEAIZ0SLo",
+     "loja": "Brilho Tech",
+     "nota": 4.9,
+     "vendas": 169,
+     "comissao": 3.0
+    },
+    {
+     "id": "23497124365",
+     "nome": "Pulseira Bracelete Feminino Masculino Couro Punk Rock Gótica Larga Spike Espinhos Rebite",
+     "preco": "R$ 22,90",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbn3-lnxy8tn5k49yb3",
+     "url": "https://s.shopee.com.br/BW494OWcm",
+     "loja": "Vila Kawaii",
+     "nota": 4.9,
+     "vendas": 163,
+     "comissao": 3.0
     }
    ]
   },
@@ -115,111 +192,165 @@
    "nome": "Pra tocar",
    "itens": [
     {
-     "id": "22293631243",
-     "nome": "Correia de couro duplo para guitarra, baixo e violão",
-     "preco": "R$ 42,24",
-     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-m4kgahxkoxfld7.webp",
-     "url": "https://s.shopee.com.br/6VPtm1dLhj",
-     "vendas_txt": "mais de mil vendidas"
+     "id": "4381267612",
+     "nome": "Kit 3 Encordoamento SG Guitarra 010 Níquel Triple Pack - Light",
+     "preco": "R$ 52,90",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-liumf99qhnp19a",
+     "url": "https://s.shopee.com.br/60Tr5oBC8N",
+     "loja": "HGZ Music Store",
+     "nota": 4.9,
+     "vendas": 237,
+     "comissao": 16.0
     },
     {
-     "id": "29927830632",
-     "nome": "Pedal de distorção Rowin, pra metal pesado",
-     "preco": "R$ 157,27",
-     "imagem": "https://down-zl-br.img.susercontent.com/cn-11134207-7ras8-m6rplrnh0wi3b2.webp",
-     "url": "https://s.shopee.com.br/8fUOM1HUwY",
-     "vendas_txt": "173 vendidos"
+     "id": "58219600288",
+     "nome": "Afinador Digital Cromático com Clip Dc Music para Violão Guitarra Viola Cavaco Compacto co",
+     "preco": "R$ 27,93",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mttncf9fdvk2e7",
+     "url": "https://s.shopee.com.br/40imi8N4SF",
+     "loja": "Don Caprini Music",
+     "nota": 4.9,
+     "vendas": 283,
+     "comissao": 12.0
     },
     {
-     "id": "violao-iniciante-aco-shopee",
-     "nome": "Violão acústico para iniciantes, cordas de aço",
-     "preco": "R$ 191,91",
-     "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-820le-mtfatooilvcxf8.webp",
-     "url": "https://s.shopee.com.br/7fbrNALm7U",
-     "vendas_txt": "mais de 21 mil vendidos · nota 4,81"
+     "id": "58250726782",
+     "nome": "Cordas Guitarra Encordoamento Ernie Ball Guitarra Regular Slink 010 Original",
+     "preco": "R$ 47,90",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257y-mrqdhfdxxc050f",
+     "url": "https://s.shopee.com.br/6fjXt2LmrT",
+     "loja": "Boutique da Inovação",
+     "nota": 4.9,
+     "vendas": 209,
+     "comissao": 12.0
     },
     {
-     "id": "guitarra-konig",
-     "nome": "Guitarra Stratocaster Konig, 6 cordas, completa com cabo P10",
-     "preco": "R$ 471,04",
-     "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-820m0-mvvv16qbglj530.webp",
-     "url": "https://s.shopee.com.br/114xR1ZSVq",
-     "vendas_txt": "mais de 8 mil vendidos · nota 4,91"
+     "id": "43077452415",
+     "nome": "Afinador Digital Cromático Clip Violão Guitarra Ukulele Cavaco Baixo Bateria Incluso",
+     "preco": "R$ 26,97",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-ms0eyuer7zt369",
+     "url": "https://s.shopee.com.br/5fr0hCU3x2",
+     "loja": "TEMPIX",
+     "nota": 4.9,
+     "vendas": 111,
+     "comissao": 12.0
     },
     {
-     "id": "cordas-ernie-ball-super-slinky-shopee",
-     "nome": "Cordas Ernie Ball Super Slinky 009 para guitarra",
-     "preco": "R$ 15,39",
-     "imagem": "https://down-zl-br.img.susercontent.com/sg-11134201-22110-tj0ws9v4syjv31.webp",
-     "url": "https://s.shopee.com.br/1gKePbPJMM",
-     "vendas_txt": "mais de 4 mil vendidos · nota 4,86"
+     "id": "22894315213",
+     "nome": "Cordas Elixir Nanoweb Violão Aço e Guitarra 010 011 012 Oferta Especial",
+     "preco": "R$ 88,10",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mu58z5ndtjb692",
+     "url": "https://s.shopee.com.br/2qWpJzj70H",
+     "loja": "OsvaldtMusic",
+     "nota": 4.8,
+     "vendas": 64,
+     "comissao": 12.0
     },
     {
-     "id": "guitarra-queens-stratocaster-shopee",
-     "nome": "Guitarra Stratocaster Queen's, 6 cordas, com cabo P10",
-     "preco": "R$ 505,91",
-     "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-820la-mo9pmb1mwsubd0.webp",
-     "url": "https://s.shopee.com.br/7Afam93xxX",
-     "vendas_txt": "mais de 2 mil vendidos · nota 4,9"
+     "id": "58262184247",
+     "nome": "Encordoamento Guitarra São Gonçalo 010/046 Tensão Leve Níquel + Palheta + Corda Extra",
+     "preco": "R$ 26,90",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mqddjsskxpmqa0",
+     "url": "https://s.shopee.com.br/4Vf3J3lZ7k",
+     "loja": "DA MULTISHOP COMERCIO LTDA",
+     "nota": 4.9,
+     "vendas": 59,
+     "comissao": 12.0
     },
     {
-     "id": "gaita-swan-blues-shopee",
-     "nome": "Gaita harmônica de blues Swan, em dó, 10 furos",
-     "preco": "R$ 30,99",
-     "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-820la-mrfq3ijo2mthbc.webp",
-     "url": "https://s.shopee.com.br/8VAyN3ZdJf",
-     "vendas_txt": "684 vendidos · nota 4,8"
+     "id": "58213934292",
+     "nome": "Afinador Digital Clip Cromático Violão Viola Guitarra Cavaco",
+     "preco": "R$ 25,90",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mszszfx21b0na2",
+     "url": "https://s.shopee.com.br/1qeI8A0FrV",
+     "loja": "EzilShop",
+     "nota": 4.9,
+     "vendas": 268,
+     "comissao": 11.0
     },
     {
-     "id": "kit-violao-38-joyflash-shopee",
-     "nome": "Kit violão eletroacústico 38 para iniciantes, com afinador e cordas",
-     "preco": "R$ 366,70",
-     "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-820m1-mqzu4irh5hc44d.webp",
-     "url": "https://s.shopee.com.br/1LhnpbqfIR",
-     "vendas_txt": "420 vendidos · nota 4,95"
+     "id": "52217546961",
+     "nome": "Encordoamento Ernie Ball Regular Slinky 010 046 Guitarra Elétrica 2221 Nickel Wound",
+     "preco": "R$ 43",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-msuoy5drcgzpac",
+     "url": "https://s.shopee.com.br/LpULPAISg",
+     "loja": "LV Tech!",
+     "nota": 4.9,
+     "vendas": 67,
+     "comissao": 11.0
+    }
+   ]
+  },
+  {
+   "nome": "Pra ouvir",
+   "itens": [
+    {
+     "id": "58265282490",
+     "nome": "Toca-discos de vinil com alto-falantes, modelo retrô, acionamento por correia, prato girat",
+     "preco": "R$ 429",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ba-mra1apy0pi4hd7",
+     "url": "https://s.shopee.com.br/4fyTVNkWks",
+     "loja": "M-VAVE",
+     "nota": 5.0,
+     "vendas": 132,
+     "comissao": 12.0
     },
     {
-     "id": "violao-eletroacustico-38-kit-shopee",
-     "nome": "Violão eletroacústico 38 para iniciantes, com equalizador, capa, correia e afinador",
-     "preco": "R$ 361",
-     "imagem": "https://down-aka-br.img.susercontent.com/sg-11134201-8259z-msz0mg2rfsaped.webp",
-     "url": "https://s.shopee.com.br/5LDwb4GWui",
-     "vendas_txt": "355 vendidos · nota 4,73"
+     "id": "58215198349",
+     "nome": "Toca-discos de vinil com alto-falantes, modelo retrô, acionamento por correia, prato girat",
+     "preco": "R$ 439",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-82598-mr8mvib9n2879d",
+     "url": "https://s.shopee.com.br/6AnHI8jM2A",
+     "loja": "M-VAVE",
+     "nota": 5.0,
+     "vendas": 32,
+     "comissao": 12.0
     },
     {
-     "id": "tagima-vegas-gran-reserva-shopee",
-     "nome": "Violão de nylon Tagima Vegas Gran Reserva, todo em sapele, com cutaway",
-     "preco": "R$ 828",
-     "imagem": "https://down-zl-br.img.susercontent.com/sg-11134201-7raux-mb2v9slwn4ae50.webp",
-     "url": "https://s.shopee.com.br/1gKePZDKh3",
-     "vendas_txt": "200 vendidos · nota 4,86"
+     "id": "40150873582",
+     "nome": "Agulha Magnética Do Toca-Discos Vinil LP Da Substituição Caneta AT3600L Para O Jogador Pla",
+     "preco": "R$ 40,27",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfhh-m9r5z2ln33ocf2",
+     "url": "https://s.shopee.com.br/6fjXt3lqqw",
+     "loja": "rodney_ruskin.br",
+     "nota": 4.8,
+     "vendas": 42,
+     "comissao": 10.0
     },
     {
-     "id": "cuvave-cube-baby-shopee",
-     "nome": "Cuvave Cube Bebé, pedal multiefeitos portátil com interface de gravação",
-     "preco": "R$ 190",
-     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-820lt-mqy7ufi6wow5d6.webp",
-     "url": "https://s.shopee.com.br/9Kk5Ug6504",
-     "vendas_txt": "70 vendidos · nota 4,79"
+     "id": "22398106571",
+     "nome": "Agulha Diamante Toca Disco Vitrola Raveo  Sonetto",
+     "preco": "R$ 29,99",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfhl-m4278zpa7ss4e7",
+     "url": "https://s.shopee.com.br/3VmW7F6hlT",
+     "loja": "Needle World",
+     "nota": 4.9,
+     "vendas": 50,
+     "comissao": 9.0
     },
     {
-     "id": "tagima-tg-510-shopee",
-     "nome": "Guitarra Tagima Woodstock TG-510, HSS, escala escura, preta",
-     "preco": "R$ 962,13",
-     "imagem": "https://down-aka-br.img.susercontent.com/sg-11134201-8259y-mqpbjyxe79xnc0.webp",
-     "url": "https://s.shopee.com.br/8fUOZIb5xL",
-     "vendas_txt": "64 vendidos · nota 5"
+     "id": "22494431363",
+     "nome": "Escova Limpeza Disco Vinil LP Toca Disco Agulha Acessórios Anti Estática",
+     "preco": "R$ 57,89",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mewzlidn9m9taf",
+     "url": "https://s.shopee.com.br/3g5wJYAKhp",
+     "loja": "Mikeli_Maia",
+     "nota": 4.9,
+     "vendas": 120,
+     "comissao": 3.0
     },
     {
-     "id": "bateria-eletronica-iniciante-shopee",
-     "nome": "Bateria eletrônica para iniciantes, 4 pads silenciosos, 200 sons, pedais e banco",
-     "preco": "R$ 1.158,28",
-     "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-820la-mtqcujjwqqdddd.webp",
-     "url": "https://s.shopee.com.br/2LaL1gP3y0",
-     "vendas_txt": "52 vendidos · nota 4,97"
+     "id": "22299363974",
+     "nome": "Kit 100 Correias Toca Fita K7 Tape Deck Gravador Universal MUNDO DO VINIL",
+     "preco": "R$ 34,41",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261o-mj7isrj9erk6df",
+     "url": "https://s.shopee.com.br/2VtyvPJAqe",
+     "loja": "world stylus",
+     "nota": 4.9,
+     "vendas": 34,
+     "comissao": 3.0
     }
    ]
   }
- ],
- "vitrine": "https://collshp.com/awhuuu"
+ ]
 }
