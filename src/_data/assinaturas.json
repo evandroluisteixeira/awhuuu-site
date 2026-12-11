@@ -33,6 +33,14 @@
       "papel": "Apresenta o Remendo",
       "bio": "Feita de pedaços, entende de música feita de pedaços: covers, versões e canções que nasceram de outras.",
       "link": ""
+    },
+    {
+      "id": "draugr",
+      "nome": "O Draugr",
+      "tipo": "personagem",
+      "papel": "Guarda os discos da Cena",
+      "bio": "Morto-vivo dos túmulos nórdicos que chegou a Florianópolis num caixote de discos e acordou no fundo de um sebo do Centro. Apresenta as lojas de discos e os sebos da cena. Cada disco raro da cidade é parte do tesouro dele.",
+      "link": ""
     }
   ]
 }
