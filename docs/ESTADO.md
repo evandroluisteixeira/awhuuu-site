@@ -113,6 +113,12 @@ Regra de foco: o que não está aqui não está sendo feito.
 - Foto do vídeo: capa do disco pelo Cover Art Archive (acervo aberto do MusicBrainz), guardada em img/posts/achados/fotos/; a CDN de imagens do Magalu recusa downloads vindos do GitHub (403) e o robô não tenta contornar. No site e no card do achado continua a foto do anúncio do Magalu. Disco sem capa no acervo é trocado por outro.
 - Peso: vídeo automático em CRF 30 (~1,2 MB). O .git já tem ~620 MB (os vídeos à mão têm ~4,5 MB): se passar de 1 GB, mudar o envio dos vídeos para upload direto no Buffer.
 
+## Robôs: diagnóstico e fila (11/12, aprovado pelo Evandro)
+- Diagnóstico de 11/12 (só leitura, registros do Actions e histórico): Garimpo falhou em 10/12 por pacote 404 no apt (consertado com apt-get update, verde desde 10/12 17h55); Shopee falhou em 11/12 9h37 por push recusado (consertado com pull --rebase, gravou 9h45 e 9h57); o vermelho do Preços é o passo "Avisar se há reposição urgente", não defeito (links do Love e do DVD Rock Brasília trocados em 11/12; recalculado com os dados de 11/12: nenhum urgente). Os outros robôs verdes; Carta (dia 25) não conferida.
+- Fila: o GitHub deixa só uma rodada esperando por grupo de concurrency e cancela a que esperava quando chega outra. O Publicar nas redes (toda hora e a cada envio) ficava no grupo dados-do-site e derrubava os outros (Preços cancelado 2x em 10/12). Desde 11/12 ele tem o grupo próprio publicar-redes; horários e o que publica não mudaram, e ele continua com pull --rebase antes de gravar. Os outros seis seguem em dados-do-site.
+- O GitHub atrasa os agendamentos deste repositório em horas (garimpo de quinta 6h37 começou 23h52; Esperar a próxima matéria rodou 22 vezes de 6 a 11/12). O vigia compensa os semanais.
+- Pendentes, em ordem: conferir na segunda 14/12 Preços, Garimpo e Shopee; parar de guardar vídeos novos no repositório (cada rodada baixa 1,6 GB; encolher o histórico só com o sim do Evandro); trocar checkout@v4 e setup-node@v4 (aviso de Node 20).
+
 ## Ordem das cenas (10/12, decisão do Evandro)
 - Capital primeiro: na região, a cidade capital abre a lista; entre regiões, as que têm capital vêm antes. As demais seguem a ordem da entrega do Muse. Regra em scripts/cenas_importa.py (CAPITAIS).
 
