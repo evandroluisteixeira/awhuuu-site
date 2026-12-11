@@ -1,13 +1,9 @@
 {
- "_leia": "Buscas da vitrine Shopee (scripts/shopee_vitrine.py, toda segunda pelo GitHub Actions). Cada seção junta as buscas e fica com os melhores itens: nota mínima, vendas mínimas e, entre esses, comissão mais alta. Camiseta de banda fica de fora (na Shopee é estampa não oficial; camiseta é a da Uma Penca). Para mudar a vitrine, edite as buscas aqui. 11/12: fora bota de segurança/trabalho e botina (não é coturno de rock) e anúncio repetido. Cada seção tem deve_ter (palavra obrigatória no nome) e pode ter fixos (itens escolhidos à mão que abrem a seção).",
+ "_leia": "Buscas da vitrine Shopee (scripts/shopee_vitrine.py, toda segunda pelo GitHub Actions). Cada seção junta as buscas e fica com os melhores itens: nota mínima, vendas mínimas e, entre esses, comissão mais alta. Para mudar a vitrine, edite as buscas aqui. 11/12: fora bota de segurança/trabalho e botina (não é coturno de rock) e anúncio repetido. Cada seção tem deve_ter (palavra obrigatória no nome) e pode ter fixos (itens escolhidos à mão que abrem a seção). 11/12: camisetas de banda da Shopee liberadas pelo Evandro (a exclusão anterior tinha sido posta pela operação sem decisão dele).",
  "minimo_nota": 4.6,
  "minimo_vendas": 30,
  "itens_por_secao": 8,
  "excluir": [
-  "camiseta",
-  "camisa",
-  "blusa de banda",
-  "moletom de banda",
   "réplica",
   "replica",
   "bootleg",
@@ -58,6 +54,62 @@
      "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-m9z7p2xl1u0pf2.webp",
      "url": "https://s.shopee.com.br/8VAy9ZYYSb",
      "vendas_txt": "824 vendidas"
+    }
+   ]
+  },
+  {
+   "nome": "Camisetas de banda",
+   "buscas": [
+    "camiseta banda rock",
+    "camiseta iron maiden",
+    "camiseta metallica",
+    "camiseta ac dc",
+    "camiseta nirvana",
+    "camiseta ramones",
+    "camiseta black sabbath",
+    "camiseta legião urbana"
+   ],
+   "deve_ter": "camiseta|camisa|t-?shirt|regata",
+   "fixos": [
+    {
+     "id": "slipknot-camiseta-shopee",
+     "nome": "Camiseta do Slipknot, pentagrama vermelho",
+     "preco": "R$ 23,99",
+     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-820ld-motz98hekgsl41.webp",
+     "url": "https://s.shopee.com.br/50b6KYmXtW",
+     "vendas_txt": "mais de 3 mil vendidos · nota 4,9"
+    },
+    {
+     "id": "misfits-camiseta-shopee",
+     "nome": "Camiseta do Misfits, 100% algodão",
+     "preco": "R$ 24,90",
+     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-820mg-mlnm5bc9ni126e.webp",
+     "url": "https://s.shopee.com.br/6VPu7G46de",
+     "vendas_txt": "mais de 2 mil vendidos · nota 4,94"
+    },
+    {
+     "id": "kiss-camiseta-destroyer-shopee",
+     "nome": "Camiseta do Kiss, estampa do Destroyer (adulto e infantil)",
+     "preco": "R$ 25,65",
+     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-m23vd4l1lp0188.webp",
+     "url": "https://s.shopee.com.br/1W1EA2tECB",
+     "vendas_txt": "194 vendidos · nota 4,89"
+    },
+    {
+     "id": "nirvana-camiseta-plus-size-shopee",
+     "nome": "Camiseta do Nirvana, do P ao plus size",
+     "preco": "R$ 45,77",
+     "imagem": "https://down-zl-br.img.susercontent.com/3a409f95d10b54f09a6e9638fb51ad3c.webp",
+     "url": "https://s.shopee.com.br/2qWbkY8s0U",
+     "vendas_txt": "136 vendidos · nota 4,96"
+    },
+    {
+     "id": "cannibal-corpse-camiseta-shopee",
+     "nome": "Camiseta do Cannibal Corpse",
+     "preco": "R$ 45,90",
+     "imagem": "https://down-zl-br.img.susercontent.com/sg-11134201-7rdxx-md0z6i2jh43kbe.webp",
+     "url": "https://s.shopee.com.br/7pvHhnAccc",
+     "vendas_txt": "5 vendidos · nota 5"
     }
    ]
   },
