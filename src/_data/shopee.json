@@ -6,15 +6,20 @@
    "nome": "Couro e jaquetas",
    "itens": [
     {
-     "id": "23993643171",
-     "nome": "Polidor De Sapato Nugget Líquido Branco, Preto, Incolor, Marrom Frasco 60ml - Couro, Sapat",
-     "preco": "R$ 25,90",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mpck3rhnr01x7f",
-     "url": "https://s.shopee.com.br/9KkJ4CZyDF",
-     "loja": "LIDER SHOP.",
-     "nota": 4.9,
-     "vendas": 120,
-     "comissao": 23.0
+     "id": "jaqueta-couro-legitimo",
+     "nome": "Jaqueta de couro legítimo (couro bovino)",
+     "preco": "R$ 649",
+     "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-7r98o-lsc1aiwqj12zf6.webp",
+     "url": "https://s.shopee.com.br/8KrXews6Q5",
+     "vendas_txt": "554 vendidas"
+    },
+    {
+     "id": "22293946362",
+     "nome": "Jaqueta masculina de couro, corta-vento, pra outono e inverno",
+     "preco": "R$ 167",
+     "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-m9z7p2xl1u0pf2.webp",
+     "url": "https://s.shopee.com.br/8VAy9ZYYSb",
+     "vendas_txt": "824 vendidas"
     },
     {
      "id": "19799846212",
@@ -81,17 +86,6 @@
      "nota": 4.8,
      "vendas": 100,
      "comissao": 15.0
-    },
-    {
-     "id": "23394845064",
-     "nome": "Jaqueta De Couro Feminina Com Ziper Inverno Elegante",
-     "preco": "R$ 74",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztj-mkyn8bg7hszl92",
-     "url": "https://s.shopee.com.br/4B2CuiXElv",
-     "loja": "MODAS  ZURITA",
-     "nota": 4.8,
-     "vendas": 1030,
-     "comissao": 14.0
     }
    ]
   },
@@ -110,28 +104,6 @@
      "comissao": 18.0
     },
     {
-     "id": "4158008477",
-     "nome": "Bota Feminina Lumiss Coturno Tratorado Cano Curto Plataforma Retro Blogueira Confort",
-     "preco": "R$ 89,11",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lt730lv8158400",
-     "url": "https://s.shopee.com.br/7pvVHU5CcX",
-     "loja": "Lumiss",
-     "nota": 4.9,
-     "vendas": 200,
-     "comissao": 18.0
-    },
-    {
-     "id": "19654842099",
-     "nome": "Bota Coturno Masculina Linha Premium 100%Couro REF: 1713 Oferta Relâmpago Promoção",
-     "preco": "R$ 79,12",
-     "imagem": "https://cf.shopee.com.br/file/sg-11134201-22100-6j9sun5p3niv0e",
-     "url": "https://s.shopee.com.br/5Auk6ESIVf",
-     "loja": "Mercury Outlet",
-     "nota": 4.8,
-     "vendas": 186,
-     "comissao": 18.0
-    },
-    {
      "id": "17890644895",
      "nome": "Bota Coturno Feminina Cano Curto Salto Baixo Tratorado Aplicação Metal Coturno Feminino Co",
      "preco": "R$ 79,90",
@@ -140,17 +112,6 @@
      "loja": "Luranto",
      "nota": 4.7,
      "vendas": 147,
-     "comissao": 18.0
-    },
-    {
-     "id": "22106219130",
-     "nome": "Chelsea Boot Classic Vintage Brand Confortável Macia Elegante Anatômico Casual Couro Estil",
-     "preco": "R$ 173,90",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mmhheo6qyv4499",
-     "url": "https://s.shopee.com.br/9AQsraHsjc",
-     "loja": "polonorth",
-     "nota": 4.9,
-     "vendas": 100,
      "comissao": 18.0
     },
     {
@@ -165,87 +126,65 @@
      "comissao": 16.0
     },
     {
-     "id": "8333126075",
-     "nome": "Bota Feminina Coturno Tratorado Blogueira Confortavel PROMOÇÃO PREÇO DE FABRICA",
-     "preco": "R$ 78,90",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lk6sqzmzpkzufe",
-     "url": "https://s.shopee.com.br/9AQsrwQfAc",
-     "loja": "Oadsey",
+     "id": "19199570113",
+     "nome": "Coturno Feminino Bota Feminina Solado Tratorado Estilo Militar Com Bag Bolsinha Removivel",
+     "preco": "R$ 52,14",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfgq-m3s8tb8v7pd384",
+     "url": "https://s.shopee.com.br/9pgZfcYfuW",
+     "loja": "SHOESCOM Boots",
      "nota": 4.9,
-     "vendas": 257,
-     "comissao": 16.0
+     "vendas": 184,
+     "comissao": 14.0
     },
     {
-     "id": "20726320834",
-     "nome": "Bota Galocha Feminina Tratorada Ana Amaral Chelsea Cano Curto Impermeável Moda Blogueira",
-     "preco": "R$ 72,29",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-msapav5r6687d9",
-     "url": "https://s.shopee.com.br/1W1Rjr2ViN",
-     "loja": "Ana Amaral Oficial",
+     "id": "14838525205",
+     "nome": "Bota Coturno Feminina Tratorada Motoqueira Lançamento Inverno",
+     "preco": "R$ 45,57",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mldzuk6208as3b",
+     "url": "https://s.shopee.com.br/4qHtivNeox",
+     "loja": "Loja Tenis Onlinee",
      "nota": 4.9,
-     "vendas": 202,
-     "comissao": 14.0
+     "vendas": 764,
+     "comissao": 8.0
+    },
+    {
+     "id": "20526625893",
+     "nome": "Bota Feminina Coturno Salto Alto Bota Macia Tratorada Feminina Cano Médio",
+     "preco": "R$ 59,90",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lgnximb4g986bb",
+     "url": "https://s.shopee.com.br/4Vf3KJXJSE",
+     "loja": " MISTERBOOT",
+     "nota": 4.8,
+     "vendas": 385,
+     "comissao": 8.0
+    },
+    {
+     "id": "20557599679",
+     "nome": "Coturno Feminino Falcucci  Bota Plataforma Tratorado Cano Curto",
+     "preco": "R$ 55,67",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-22100-or8syzdny4ivcf",
+     "url": "https://s.shopee.com.br/5VXaW9YO3d",
+     "loja": " MISTERBOOT",
+     "nota": 4.8,
+     "vendas": 217,
+     "comissao": 8.0
+    },
+    {
+     "id": "58251628513",
+     "nome": "Bota Feminina Coturno Tratorada Confortável Leve Cano Baixo Tendência",
+     "preco": "R$ 44,90",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi0ak8ntkfeu2a",
+     "url": "https://s.shopee.com.br/6q2y6bXdvQ",
+     "loja": "Fashion Fits",
+     "nota": 4.7,
+     "vendas": 499,
+     "comissao": 3.0
     }
    ]
   },
   {
    "nome": "Spikes e acessórios",
    "itens": [
-    {
-     "id": "58257621670",
-     "nome": "Choker Courinho Feminino Country Ajustável Pingente Ferradura Cavalo Spike Preto Marrom Co",
-     "preco": "R$ 19,90",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mm97i1hcs45iaa",
-     "url": "https://s.shopee.com.br/3g5wJrfuaI",
-     "loja": "lauret joias",
-     "nota": 4.9,
-     "vendas": 133,
-     "comissao": 16.0
-    },
-    {
-     "id": "45759792889",
-     "nome": "Bolsa Carteira Clutch Acetinada Casamento Festa Formatura Luxo Corrente Prata Elegante Peq",
-     "preco": "R$ 29,90",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mnp1jzzkfk7455",
-     "url": "https://s.shopee.com.br/BW49R2W5A",
-     "loja": "MB DOMINGOS",
-     "nota": 4.9,
-     "vendas": 196,
-     "comissao": 15.0
-    },
-    {
-     "id": "22895005626",
-     "nome": "Choker Gargantilha SPIKES em Couro Sintetico Punk Rock Cosplay Coleira BDSM Alternativa Pr",
-     "preco": "R$ 17,99",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mpgz07wjxw5i84",
-     "url": "https://s.shopee.com.br/4LLd75r3Pr",
-     "loja": "DuMontt Store",
-     "nota": 5.0,
-     "vendas": 30,
-     "comissao": 15.0
-    },
-    {
-     "id": "23498902037",
-     "nome": "Cinto Feminino Country em Strass Brilhos Ocidental Cowboy Tachas Blogueira Moda Balada Fes",
-     "preco": "R$ 42,20",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mer4j68u19fk21",
-     "url": "https://s.shopee.com.br/3qPMWB1kyR",
-     "loja": "YUN STORE",
-     "nota": 4.9,
-     "vendas": 74,
-     "comissao": 14.0
-    },
-    {
-     "id": "22398808071",
-     "nome": "Cinto PLUS SIZE Feminino Country em Strass Brilhos Ocidental Cowboy Tachas Blogueira Moda ",
-     "preco": "R$ 40,70",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdbriwi90gfm3a",
-     "url": "https://s.shopee.com.br/AAJQ3ohyeX",
-     "loja": "YUN STORE",
-     "nota": 4.9,
-     "vendas": 47,
-     "comissao": 14.0
-    },
     {
      "id": "58219653804",
      "nome": "Cinto feminino de PU com tachas metálicas e fivela retrô, acessório de moda, nas cores pre",
@@ -258,17 +197,6 @@
      "comissao": 13.0
     },
     {
-     "id": "49054755205",
-     "nome": "Bolsas Bolsa clutch festa listrada enrugada ondulada glitter carteiro caixinha transversal",
-     "preco": "R$ 35,99",
-     "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262e-mjia81k08lqfcf",
-     "url": "https://s.shopee.com.br/AAJQ3ov6jR",
-     "loja": "G&F LINDA",
-     "nota": 4.9,
-     "vendas": 57,
-     "comissao": 12.0
-    },
-    {
      "id": "58209421391",
      "nome": "Cinto com Tachas Pretas Estilo Punk Rock gotico com Rebites com Pirâmide de Metalalicas pa",
      "preco": "R$ 26,90",
@@ -278,6 +206,72 @@
      "nota": 4.9,
      "vendas": 648,
      "comissao": 11.0
+    },
+    {
+     "id": "22289191910",
+     "nome": "10Pcs Rock Garment Metal Cone Spikes/Rebites Punk Sliver/Material De Costura Caseira/De Ro",
+     "preco": "R$ 4,99",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbk4-lnjxrgyne22t4d",
+     "url": "https://s.shopee.com.br/1qeI87eaDw",
+     "loja": "houye.br",
+     "nota": 4.9,
+     "vendas": 35,
+     "comissao": 11.0
+    },
+    {
+     "id": "55961334740",
+     "nome": "Cinto Punk Y2K – Corrente Gótica Ajustável Com Tachas De Metal Para Rock E Roupas Casuais",
+     "preco": "R$ 28,70",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-motggwdvsd1c8a",
+     "url": "https://s.shopee.com.br/3B9fjQnhzE",
+     "loja": "Canto do Piercing",
+     "nota": 4.9,
+     "vendas": 77,
+     "comissao": 10.0
+    },
+    {
+     "id": "44358233393",
+     "nome": "Pulseira Masculina Punk Rock Couro PU Multicamadas com Spikes Rebites Corrente Gótica Ajus",
+     "preco": "R$ 31,99",
+     "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mu8xhx1xboxxf2",
+     "url": "https://s.shopee.com.br/70MOHcPep8",
+     "loja": "Home Delights",
+     "nota": 4.9,
+     "vendas": 48,
+     "comissao": 10.0
+    },
+    {
+     "id": "56617780459",
+     "nome": "Pulseira de Couro Sintético Preto Estilo Punk com Spikes, Pulseira Ajustável com Fecho de ",
+     "preco": "R$ 15,22",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aj-mt7tfr9gav4769",
+     "url": "https://s.shopee.com.br/2VtyvLpekk",
+     "loja": "Choice Oficial",
+     "nota": 5.0,
+     "vendas": 81,
+     "comissao": 9.0
+    },
+    {
+     "id": "28929973359",
+     "nome": "Rock Punk Metal Cintura Corrente Cinto Carteira Chave Gancho Hip Hop Jóias Unisex",
+     "preco": "R$ 14,93",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-823qs-mp4m4orgii2pe4",
+     "url": "https://s.shopee.com.br/qlkx9E7Zy",
+     "loja": "Choice Oficial",
+     "nota": 4.9,
+     "vendas": 53,
+     "comissao": 9.0
+    },
+    {
+     "id": "28438384199",
+     "nome": "Pulseira Bracelete Spike Prata 3 Fileiras Pirâmides Couro Sintetico Punk Rock Emo Gotico",
+     "preco": "R$ 18,99",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mu9memppg0lfe6",
+     "url": "https://s.shopee.com.br/3LT5usqsqb",
+     "loja": "RD Lótus Bijuterias Oficial",
+     "nota": 4.9,
+     "vendas": 120,
+     "comissao": 7.0
     }
    ]
   },
@@ -294,6 +288,17 @@
      "nota": 4.9,
      "vendas": 221,
      "comissao": 17.0
+    },
+    {
+     "id": "4381267612",
+     "nome": "Kit 3 Encordoamento SG Guitarra 010 Níquel Triple Pack - Light",
+     "preco": "R$ 52,90",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-liumf99qhnp19a",
+     "url": "https://s.shopee.com.br/60Tr5oBC8N",
+     "loja": "HGZ Music Store",
+     "nota": 4.9,
+     "vendas": 237,
+     "comissao": 16.0
     },
     {
      "id": "22293631243",
@@ -360,17 +365,6 @@
      "nota": 4.8,
      "vendas": 63,
      "comissao": 13.0
-    },
-    {
-     "id": "58216245581",
-     "nome": "Kit Capotraste Violão Guitarra Haste Longa + 3 Palhetas Spring + Porta Palheta Acessórios ",
-     "preco": "R$ 25,90",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mwik9hq1emtd1f",
-     "url": "https://s.shopee.com.br/3qPMWGPzvA",
-     "loja": "DA MULTISHOP COMERCIO LTDA",
-     "nota": 4.9,
-     "vendas": 469,
-     "comissao": 12.0
     }
    ]
   },
