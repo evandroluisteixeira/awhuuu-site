@@ -13,11 +13,10 @@
       "fim": "",
       "estilos": [
         "hard rock",
-        "rock",
         "blues rock",
-        "classic rock"
+        "rock and roll"
       ],
-      "texto": "",
+      "texto": "O AC/DC se formou em Sydney, na Austrália, em novembro de 1973, em volta de dois irmãos escoceses emigrados: Malcolm Young, o guitarrista base que comandava a banda, e Angus Young, o guitarrista solo de uniforme de escola que virou a imagem do grupo. Depois de um ano de trocas de baixista e baterista, a formação se acertou com o vocalista Bon Scott — escocês como os Young, ex-integrante das bandas The Valentines e Fraternity, que antes de cantar era motorista do próprio AC/DC. A estreia foi só na Austrália: High Voltage e T.N.T., os dois de 1975, e o mundo só conheceu a banda em 1976, num High Voltage internacional remontado com faixas dos dois discos australianos. A sequência Let There Be Rock (1977), Powerage (1978) e Highway to Hell (1979), já com Cliff Williams no baixo e Phil Rudd firme na bateria, fez do AC/DC uma das maiores bandas de palco do planeta — e aí, no auge, Bon Scott morreu em Londres, em 19/02/1980, de intoxicação alcoólica, sete meses depois de Highway to Hell. A banda quase acabou; os pais de Scott disseram que ele teria querido que continuasse. O substituto, anunciado em 01/04/1980, foi o inglês Brian Johnson, ex-Geordie — e o primeiro disco com ele, Back in Black (1980), dedicado à memória de Scott, virou o segundo álbum mais vendido da história, atrás só de Thriller. Os anos 80 e 90 foram de discos irregulares e uma porta giratória na bateria (sai Rudd, entram Simon Wright e Chris Slade, volta Rudd), mas o ritual nunca mudou: dois Youngs, riffs curtos, nenhum efeito, Marshall no talo. Em 2014, Malcolm Young deixou a banda por demência e foi substituído pelo sobrinho Stevie Young; morreu em 18/11/2017. A turnê de Rock or Bust ainda perdeu Brian Johnson no meio (risco de surdez total em 2016; Axl Rose, do Guns N' Roses, completou as datas) e viu Cliff Williams anunciar a aposentadoria. Parecia o fim — até que em 2020 a formação de Rock or Bust se reuniu para Power Up, um tributo a Malcolm montado sobre riffs que os irmãos haviam gravado juntos. O Brasil viu a banda de perto poucas vezes, mas em noites históricas: duas no primeiro Rock in Rio (janeiro de 1985), Curitiba e São Paulo em 1996, um Morumbi único em 2009 — e, depois de 17 anos, três noites esgotadas no MorumBIS em fevereiro e março de 2026, com Angus e Brian à frente e a banda soando como sempre: alta voltagem, sem tirar nem pôr.",
       "site": "https://www.acdc.com/",
       "instagram": "https://www.instagram.com/acdc/",
       "youtube": "https://www.youtube.com/channel/UCB0JSO6d5ysH2Mmqz5I9rIw",
@@ -51,7 +50,7 @@
           "ate": "1974"
         },
         {
-          "nome": "Larry van Kriedt",
+          "nome": "Larry Van Kriedt",
           "funcao": "baixo",
           "desde": "1973",
           "ate": "1975"
@@ -108,18 +107,42 @@
           "nome": "Phil Rudd",
           "funcao": "bateria",
           "desde": "1975",
+          "ate": "1983"
+        },
+        {
+          "nome": "Phil Rudd",
+          "funcao": "bateria",
+          "desde": "1994",
+          "ate": "2015"
+        },
+        {
+          "nome": "Phil Rudd",
+          "funcao": "bateria",
+          "desde": "2020",
           "ate": ""
         },
         {
           "nome": "Cliff Williams",
           "funcao": "backing vocal, baixo",
           "desde": "1977",
+          "ate": "2016"
+        },
+        {
+          "nome": "Cliff Williams",
+          "funcao": "backing vocal, baixo",
+          "desde": "2020",
           "ate": ""
         },
         {
           "nome": "Brian Johnson",
           "funcao": "voz",
           "desde": "1980",
+          "ate": "2016"
+        },
+        {
+          "nome": "Brian Johnson",
+          "funcao": "voz",
+          "desde": "2020",
           "ate": ""
         },
         {
@@ -132,12 +155,36 @@
           "nome": "Chris Slade",
           "funcao": "bateria",
           "desde": "1989",
-          "ate": "2016"
+          "ate": "1994"
+        },
+        {
+          "nome": "Chris Slade",
+          "funcao": "bateria",
+          "desde": "2015",
+          "ate": "2020"
         },
         {
           "nome": "Stevie Young",
           "funcao": "guitarra, backing vocal",
           "desde": "2014",
+          "ate": ""
+        },
+        {
+          "nome": "Axl Rose",
+          "funcao": "voz convidada",
+          "desde": "2016",
+          "ate": "2016"
+        },
+        {
+          "nome": "Matt Laug",
+          "funcao": "bateria (turnê)",
+          "desde": "2023",
+          "ate": ""
+        },
+        {
+          "nome": "Chris Chaney",
+          "funcao": "baixo (turnê)",
+          "desde": "2024",
           "ate": ""
         }
       ],
@@ -189,10 +236,6 @@
         {
           "titulo": "The Razors Edge",
           "ano": "1990"
-        },
-        {
-          "titulo": "Fire Your Guns",
-          "ano": "1991"
         },
         {
           "titulo": "Ballbreaker",
@@ -1730,16 +1773,15 @@
       "tipo": "banda",
       "cena": "clássica",
       "pais": "Inglaterra",
-      "cidade": "Birmingham",
+      "cidade": "Aston, Birmingham",
       "inicio": "1968-09",
       "fim": "2025-07-05",
       "estilos": [
         "heavy metal",
         "hard rock",
-        "traditional doom metal",
-        "metal"
+        "doom metal"
       ],
-      "texto": "",
+      "texto": "O Black Sabbath nasceu em Aston, Birmingham, em setembro de 1968, com o nome de Earth: quatro rapazes de bairro operário — Ozzy Osbourne (voz), Tony Iommi (guitarra), Geezer Butler (baixo) e Bill Ward (bateria) — tentando fazer um blues pesado que soasse como os filmes de terror que lotavam o cinema em frente ao salão de ensaio. Em agosto de 1969, viraram Black Sabbath, nome de um filme de Boris Karloff e de uma canção sobre uma figura de pé ao lado da cama de Butler. O disco de estreia saiu numa sexta-feira 13, em fevereiro de 1970, e meses depois *Paranoid* (1970) pôs \"War Pigs\", \"Iron Man\" e a faixa-título no mundo: sem querer, os quatro inventaram o heavy metal — Iommi, que perdera as pontas de dois dedos num acidente de fábrica aos 17 anos, tocava com dedais caseiros e a guitarra afinada abaixo do padrão, e é desse som escuro e arrastado que nasce o gênero inteiro, doom incluído. A formação clássica fez oito discos até 1978 e desmanchou em brigas, álcool e drogas: Ozzy foi demitido em 27/04/1979. Quem o substituiu foi Ronnie James Dio, vindo do Rainbow, e a banda renasceu épica com *Heaven and Hell* (1980) e *Mob Rules* (1981). Daí em diante, o Sabbath virou a banda de um homem só: Iommi, o único presente em todos os discos, atravessou os anos 80 e 90 trocando de vocalista — Ian Gillan, do Deep Purple, gravou *Born Again* (1983); Glenn Hughes cantou *Seventh Star* (1986), disco que a gravadora lançou como \"Black Sabbath featuring Tony Iommi\"; e Tony Martin sustentou cinco álbuns entre 1987 e 1995, a era mais longa fora a clássica, revalorizada em 2024 com a caixa *Anno Domini 1989–1995*. Dio voltou para *Dehumanizer* (1992) e, em 2006, a formação da era Dio se reuniu com outro nome, Heaven & Hell. A formação original voltou em 1997 para turnês e, em 2011, para um disco novo: *13* (2013), produzido por Rick Rubin, foi o primeiro nº 1 da banda nos Estados Unidos — já sem Ward, que saiu em 2012 e viu Tommy Clufetos assumir as baquetas das turnês. A despedida de turnê, The End, terminou onde tudo começou, em Birmingham, em 04/02/2017. Faltava um ponto final: em 05/07/2025, os quatro originais tocaram juntos pela primeira vez em 20 anos no Villa Park, a poucas ruas de onde cresceram, no concerto beneficente Back to the Beginning — Ozzy, com Parkinson avançado, cantou sentado num trono e fechou a noite com \"Paranoid\". Dezessete dias depois, em 22/07/2025, Ozzy Osbourne morreu, aos 76 anos. Foram mais de 70 milhões de discos vendidos e um gênero inteiro fundado por quatro operários de Birmingham.",
       "site": "https://www.blacksabbath.com/",
       "instagram": "https://www.instagram.com/blacksabbath/",
       "youtube": "https://www.youtube.com/channel/UCrx-X329UKv0Y06VhfpFVvw",
@@ -1751,19 +1793,73 @@
       "nomes_na_agenda": [],
       "musicbrainz": "5182c1d9-c7d2-4dad-afa0-ccfeada921a8",
       "wikidata": "Q47670",
-      "ativa": true,
+      "ativa": false,
       "foto_url": "",
       "integrantes": [
         {
           "nome": "Bill Ward",
           "funcao": "backing vocal, bateria, percussão",
           "desde": "1968",
+          "ate": "1980"
+        },
+        {
+          "nome": "Bill Ward",
+          "funcao": "backing vocal, bateria, percussão",
+          "desde": "1982",
+          "ate": "1984"
+        },
+        {
+          "nome": "Bill Ward",
+          "funcao": "backing vocal, bateria, percussão",
+          "desde": "1994",
+          "ate": "1994"
+        },
+        {
+          "nome": "Bill Ward",
+          "funcao": "backing vocal, bateria, percussão",
+          "desde": "1997",
+          "ate": "2006"
+        },
+        {
+          "nome": "Bill Ward",
+          "funcao": "backing vocal, bateria, percussão",
+          "desde": "2011",
           "ate": "2012"
+        },
+        {
+          "nome": "Bill Ward",
+          "funcao": "backing vocal, bateria, percussão",
+          "desde": "2025",
+          "ate": "2025"
         },
         {
           "nome": "Geezer Butler",
           "funcao": "baixo, sintetizador",
           "desde": "1968",
+          "ate": "1984"
+        },
+        {
+          "nome": "Geezer Butler",
+          "funcao": "baixo, sintetizador",
+          "desde": "1987",
+          "ate": "1987"
+        },
+        {
+          "nome": "Geezer Butler",
+          "funcao": "baixo, sintetizador",
+          "desde": "1990",
+          "ate": "1994"
+        },
+        {
+          "nome": "Geezer Butler",
+          "funcao": "baixo, sintetizador",
+          "desde": "1997",
+          "ate": "2017"
+        },
+        {
+          "nome": "Geezer Butler",
+          "funcao": "baixo, sintetizador",
+          "desde": "2025",
           "ate": "2025"
         },
         {
@@ -1773,10 +1869,46 @@
           "ate": "1977"
         },
         {
+          "nome": "Ozzy Osbourne",
+          "funcao": "voz, gaita",
+          "desde": "1978",
+          "ate": "1979"
+        },
+        {
+          "nome": "Ozzy Osbourne",
+          "funcao": "voz, gaita",
+          "desde": "1985",
+          "ate": "1985"
+        },
+        {
+          "nome": "Ozzy Osbourne",
+          "funcao": "voz, gaita",
+          "desde": "1997",
+          "ate": "2006"
+        },
+        {
+          "nome": "Ozzy Osbourne",
+          "funcao": "voz, gaita",
+          "desde": "2011",
+          "ate": "2017"
+        },
+        {
+          "nome": "Ozzy Osbourne",
+          "funcao": "voz, gaita",
+          "desde": "2025",
+          "ate": "2025"
+        },
+        {
           "nome": "Tony Iommi",
           "funcao": "guitarra",
           "desde": "1968",
           "ate": "2017"
+        },
+        {
+          "nome": "Tony Iommi",
+          "funcao": "guitarra",
+          "desde": "2025",
+          "ate": "2025"
         },
         {
           "nome": "Dave Walker",
@@ -1794,24 +1926,48 @@
           "nome": "Ronnie James Dio",
           "funcao": "voz",
           "desde": "1979",
+          "ate": "1982"
+        },
+        {
+          "nome": "Ronnie James Dio",
+          "funcao": "voz",
+          "desde": "1991",
           "ate": "1992"
         },
         {
           "nome": "Vinny Appice",
           "funcao": "bateria",
           "desde": "1980",
-          "ate": "2007"
+          "ate": "1982"
+        },
+        {
+          "nome": "Vinny Appice",
+          "funcao": "bateria",
+          "desde": "1991",
+          "ate": "1992"
+        },
+        {
+          "nome": "Vinny Appice",
+          "funcao": "bateria",
+          "desde": "1998",
+          "ate": "1998"
         },
         {
           "nome": "Ian Gillan",
           "funcao": "voz",
-          "desde": "1982",
+          "desde": "1983",
           "ate": "1984"
         },
         {
           "nome": "Bev Bevan",
           "funcao": "bateria, percussão",
           "desde": "1983",
+          "ate": "1984"
+        },
+        {
+          "nome": "Bev Bevan",
+          "funcao": "bateria, percussão",
+          "desde": "1987",
           "ate": "1987"
         },
         {
@@ -1872,31 +2028,67 @@
           "nome": "Tony Martin",
           "funcao": "voz",
           "desde": "1987",
+          "ate": "1991"
+        },
+        {
+          "nome": "Tony Martin",
+          "funcao": "voz",
+          "desde": "1993",
           "ate": "1996"
         },
         {
           "nome": "Cozy Powell",
           "funcao": "bateria",
           "desde": "1988",
+          "ate": "1991"
+        },
+        {
+          "nome": "Cozy Powell",
+          "funcao": "bateria",
+          "desde": "1994",
           "ate": "1995"
         },
         {
           "nome": "Neil Murray",
           "funcao": "baixo",
           "desde": "1989",
+          "ate": "1992"
+        },
+        {
+          "nome": "Neil Murray",
+          "funcao": "baixo",
+          "desde": "1994",
           "ate": "1995"
         },
         {
-          "nome": "Bob Rondinelli",
+          "nome": "Bobby Rondinelli",
           "funcao": "bateria",
           "desde": "1993",
-          "ate": "1996"
+          "ate": "1994"
         },
         {
           "nome": "Mike Bordin",
           "funcao": "bateria",
           "desde": "1997",
           "ate": "1997"
+        },
+        {
+          "nome": "Tommy Clufetos",
+          "funcao": "bateria (turnê)",
+          "desde": "2012",
+          "ate": "2017"
+        },
+        {
+          "nome": "Adam Wakeman",
+          "funcao": "teclados (turnê)",
+          "desde": "2012",
+          "ate": "2017"
+        },
+        {
+          "nome": "Brad Wilk",
+          "funcao": "bateria (estúdio)",
+          "desde": "2013",
+          "ate": "2013"
         }
       ],
       "discografia": [
@@ -1913,7 +2105,7 @@
           "ano": "1971"
         },
         {
-          "titulo": "Vol 4",
+          "titulo": "Vol. 4",
           "ano": "1972"
         },
         {
@@ -1957,11 +2149,7 @@
           "ano": "1989"
         },
         {
-          "titulo": "TYR",
-          "ano": "1990"
-        },
-        {
-          "titulo": "Come To The Sabbath",
+          "titulo": "Tyr",
           "ano": "1990"
         },
         {
@@ -1979,14 +2167,6 @@
         {
           "titulo": "13",
           "ano": "2013"
-        },
-        {
-          "titulo": "Studio Outtakes 1969",
-          "ano": "2024"
-        },
-        {
-          "titulo": "The Lost 1970 Avro Sessions",
-          "ano": "2026"
         }
       ],
       "logo": "/img/bandas/logos/black-sabbath.webp",
@@ -1996,7 +2176,8 @@
       "pais_iso": "GB",
       "escala": "internacional",
       "selo": "",
-      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Black_Sabbath_(2013).jpg"
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Black_Sabbath_(2013).jpg",
+      "setlistfm": "https://www.setlist.fm/setlists/black-sabbath-33d6806d.html"
     },
     {
       "nome": "Bo Diddley",
@@ -5838,13 +6019,12 @@
       "fim": "",
       "estilos": [
         "heavy metal",
-        "nwobhm",
-        "metal"
+        "nwobhm"
       ],
-      "texto": "",
+      "texto": "O Iron Maiden nasceu em Leyton, no leste de Londres, no dia de Natal de 1975, da teimosia de um baixista: Steve Harris, saído do Smiler, montou a banda que tocasse o som que ele tinha na cabeça — e nunca mais saiu dela. Depois de anos fluidos de pubs e trocas de integrantes, a formação se firmou com o vocalista Paul Di'Anno, os guitarristas Dave Murray e Dennis Stratton e o baterista Clive Burr, e o Maiden virou a ponta de lança da New Wave of British Heavy Metal: o disco de estreia (1980) e *Killers* (1981) eram urgentes e crus, com o mascote Eddie — criado pelo ilustrador Derek Riggs — já estampando as capas. A virada veio com duas trocas: Adrian Smith entrou no lugar de Stratton e, em 1981, Bruce Dickinson — voz de sirene antiaérea, vinda do Samson — substituiu Di'Anno. *The Number of the Beast* (1982) foi o primeiro nº 1 britânico da banda e o disco que a colocou no mapa do mundo, polêmica religiosa incluída. Com Nicko McBrain na bateria a partir de *Piece of Mind* (1983), o quinteto clássico encadeou *Powerslave* (1984), *Somewhere in Time* (1986) e *Seventh Son of a Seventh Son* (1988) — e foi nessa fase, na World Slavery Tour, que o Brasil entrou na história: em 11/01/1985, o Maiden tocou no primeiro Rock in Rio para a maior plateia da sua carreira. Os anos 1990 foram a travessia do deserto: Smith saiu (entrou Janick Gers), Dickinson saiu em 1993 para a carreira solo, e Blaze Bayley segurou o microfone em *The X Factor* (1995) e *Virtual XI* (1998), discos mais sombrios que dividem os fãs até hoje. Em 1999, o improvável aconteceu: Dickinson e Smith voltaram, Gers ficou — e o Maiden virou uma banda de três guitarras, maior do que jamais fora. *Brave New World* (2000) abriu a fase atual, de discos longos e épicos (*Dance of Death*, *A Matter of Life and Death*, *The Book of Souls*, *Senjutsu*) e turnês temáticas colossais, com o próprio Dickinson pilotando o avião da banda, o Ed Force One. Em 07/12/2024, no Allianz Parque, em São Paulo, Nicko McBrain — 42 anos de banda — fez seu último show, aposentado das turnês depois do AVC de 2023; Simon Dawson, baterista do British Lion de Harris, assumiu as baquetas ao vivo. Aos 50 anos, o Maiden segue na estrada com a *Run For Your Lives World Tour*, dedicada aos nove primeiros discos — e o Brasil, como sempre, no roteiro: São Paulo e Curitiba, outubro de 2026. Up the Irons!",
       "site": "https://www.ironmaiden.com/",
       "instagram": "https://www.instagram.com/ironmaiden/",
-      "youtube": "",
+      "youtube": "https://www.youtube.com/@ironmaiden",
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/6mdiAmATAx73kdxrNrnlao",
       "bandcamp": "",
@@ -5968,13 +6148,13 @@
           "nome": "Adrian Smith",
           "funcao": "backing vocal, guitarra, teclados, baixo",
           "desde": "1980",
-          "ate": ""
+          "ate": "1990"
         },
         {
           "nome": "Bruce Dickinson",
           "funcao": "voz",
           "desde": "1981",
-          "ate": ""
+          "ate": "1993"
         },
         {
           "nome": "Nicko McBrain",
@@ -5995,9 +6175,21 @@
           "ate": "1999"
         },
         {
+          "nome": "Bruce Dickinson",
+          "funcao": "voz",
+          "desde": "1999",
+          "ate": ""
+        },
+        {
+          "nome": "Adrian Smith",
+          "funcao": "backing vocal, guitarra, teclados, baixo",
+          "desde": "1999",
+          "ate": ""
+        },
+        {
           "nome": "Simon Dawson",
-          "funcao": "bateria",
-          "desde": "2024",
+          "funcao": "bateria (ao vivo)",
+          "desde": "2025",
           "ate": ""
         }
       ],
@@ -6067,16 +6259,8 @@
           "ano": "2015"
         },
         {
-          "titulo": "A Quiet Night In",
-          "ano": "2020"
-        },
-        {
           "titulo": "Senjutsu",
           "ano": "2021"
-        },
-        {
-          "titulo": "The Beat Sessions",
-          "ano": "2023"
         }
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/7/72/Logo_iron_maiden.png",
@@ -8063,10 +8247,9 @@
       "estilos": [
         "thrash metal",
         "heavy metal",
-        "metal",
         "hard rock"
       ],
-      "texto": "",
+      "texto": "O Metallica nasceu em Los Angeles em outubro de 1981, quando James Hetfield respondeu ao anúncio que o baterista dinamarquês Lars Ulrich publicou no jornal The Recycler. Com Dave Mustaine na guitarra solo e Ron McGovney no baixo, a banda gravou a demo *No Life 'til Leather* (1982) e virou nome no circuito de troca de fitas do metal underground. Em 1983, duas trocas definiram o destino: Cliff Burton assumiu o baixo — com a condição de a banda se mudar para a Baía de São Francisco — e Kirk Hammett, vindo do Exodus, substituiu Mustaine, demitido às vésperas da gravação do primeiro disco. *Kill 'Em All* (1983), *Ride the Lightning* (1984) e *Master of Puppets* (1986) fizeram do quarteto o nome central do thrash metal, um dos \"Big Four\" ao lado de Slayer, Megadeth e Anthrax. No auge dessa fase, em 27/09/1986, o ônibus da banda capotou numa estrada da Suécia e matou Cliff Burton, aos 24 anos. Jason Newsted, ex-Flotsam and Jetsam, assumiu o baixo em semanas; com ele vieram *...And Justice for All* (1988) e o salto para o mainstream com *Metallica* (1991), o \"Black Album\" — o disco de metal mais vendido da história, com \"Enter Sandman\" e \"Nothing Else Matters\". Os anos 90 foram de reinvenção e atrito com a base thrash (*Load*, 1996; *Reload*, 1997; o disco de covers *Garage Inc.*, 1998; o encontro com a Orquestra Sinfônica de São Francisco em *S&M*, 1999), e o ano 2000 abriu com a banda processando o Napster, episódio que a colocou no centro do debate sobre música na internet. Newsted saiu em janeiro de 2001; *St. Anger* (2003) foi gravado com o produtor Bob Rock no baixo e no meio de uma crise que quase encerrou a banda, documentada no filme *Some Kind of Monster* (2004). Robert Trujillo, ex-Suicidal Tendencies e Ozzy Osbourne, entrou em 2003 e devolveu estabilidade à cozinha: é a formação mais longeva da banda, responsável pelo retorno às raízes de *Death Magnetic* (2008), por *Hardwired... to Self-Destruct* (2016) e por *72 Seasons* (2023). Induzido ao Rock & Roll Hall of Fame em 2009, o Metallica segue em atividade plena: a turnê M72, com o formato de duas noites sem repetir música na mesma cidade, rodou o mundo de 2023 a 2026, e em outubro de 2026 a banda estreou uma residência no Sphere, em Las Vegas.",
       "site": "https://www.metallica.com/",
       "instagram": "https://www.instagram.com/metallica/",
       "youtube": "https://www.youtube.com/channel/UCbulh9WdLtEXiooRcYK7SWw",
@@ -8081,6 +8264,12 @@
       "ativa": true,
       "foto_url": "",
       "integrantes": [
+        {
+          "nome": "Ron McGovney",
+          "funcao": "baixo",
+          "desde": "1982",
+          "ate": "1982"
+        },
         {
           "nome": "Dave Mustaine",
           "funcao": "backing vocal, guitarra",
@@ -8106,12 +8295,6 @@
           "ate": "1986"
         },
         {
-          "nome": "Ron McGovney",
-          "funcao": "baixo",
-          "desde": "1982",
-          "ate": "1982"
-        },
-        {
           "nome": "Kirk Hammett",
           "funcao": "backing vocal, guitarra",
           "desde": "1983",
@@ -8122,6 +8305,12 @@
           "funcao": "backing vocal, baixo",
           "desde": "1986",
           "ate": "2001"
+        },
+        {
+          "nome": "Bob Rock",
+          "funcao": "baixo (sessão)",
+          "desde": "2001",
+          "ate": "2003"
         },
         {
           "nome": "Robert Trujillo",
@@ -8168,10 +8357,6 @@
           "ano": "2008"
         },
         {
-          "titulo": "Lulu",
-          "ano": "2011"
-        },
-        {
           "titulo": "Hardwired… to Self‐Destruct",
           "ano": "2016"
         },
@@ -8201,10 +8386,9 @@
       "estilos": [
         "heavy metal",
         "hard rock",
-        "rock",
-        "metal"
+        "speed metal"
       ],
-      "texto": "",
+      "texto": "O Motörhead nasceu em Londres em junho de 1975 da demissão de Ian \"Lemmy\" Kilmister do Hawkwind — preso na fronteira do Canadá por porte de drogas, ele ouviu da banda que fazia \"as drogas erradas\" e resolveu montar a sua, com o nome da última música que escreveu para o Hawkwind (\"motorhead\" é gíria para viciado em anfetamina; o trema sobre o \"o\" foi um gesto estético, para o nome parecer mais alemão e mais malvado). A primeira formação, com Larry Wallis e Lucas Fox, gravou um disco para a United Artists que a gravadora engavetou — ele só sairia em 1979, como *On Parole*. Com a entrada de \"Fast\" Eddie Clarke e Phil \"Philthy Animal\" Taylor, fechou o trio clássico: baixo tocado com palheta e acordes como se fosse guitarra base, bateria de bumbo duplo e tudo no volume máximo — \"tão alto que, se a gente se mudasse para a casa ao lado, o seu gramado morria\", nas palavras do Lemmy. *Overkill* e *Bomber* (1979) e *Ace of Spades* (1980) fizeram o nome; o ao vivo *No Sleep 'til Hammersmith* (1981) foi o único nº 1 britânico da banda. Clarke saiu em 1982; depois de uma passagem relâmpago de Brian Robertson (ex-Thin Lizzy), a banda virou quarteto com Phil Campbell e Würzel e seguiu trocando de baterista até Taylor voltar, sair de novo e dar lugar a Mikkey Dee em 1992. A formação Lemmy–Campbell–Dee, de volta ao trio em 1995, foi a mais longeva: 23 anos, 11 discos de estúdio e a estrada como endereço fixo. O Brasil entrou cedo no mapa: a primeira turnê, em março de 1989, rendeu quatro shows e uma música — \"Going to Brazil\", de *1916* (1991), hoje a quinta mais tocada da história da banda. A última passagem, em abril de 2015, teve o show do Monsters of Rock de São Paulo cancelado por uma crise estomacal do Lemmy — e, três e cinco dias depois, o trio de pé em Curitiba e Porto Alegre, com ele declarando no palco que amava o Brasil. *Bad Magic* (2015) foi o último disco: Lemmy morreu em 28/12/2015, quatro dias depois de completar 70 anos e dois dias depois de um diagnóstico de câncer, e a banda acabou com ele, como Dee e Campbell confirmaram no dia seguinte. Em 2025, nos 50 anos da banda, o estate lançou *The Manticore Tapes*, as primeiras gravações do trio clássico, feitas em agosto de 1976 e perdidas por quase cinco décadas. O Lemmy dizia que o Motörhead era uma banda de rock and roll, não de heavy metal — e abria cada show avisando: \"We are Motörhead and we play rock 'n' roll\".",
       "site": "https://imotorhead.com/",
       "instagram": "https://www.instagram.com/officialmotorhead/",
       "youtube": "https://www.youtube.com/channel/UCbPCDmtTU-W4SdA8abZtWpA",
@@ -8216,7 +8400,7 @@
       "nomes_na_agenda": [],
       "musicbrainz": "57961a97-3796-4bf7-9f02-a985a8979ae9",
       "wikidata": "Q19697",
-      "ativa": true,
+      "ativa": false,
       "foto_url": "",
       "integrantes": [
         {
@@ -8241,10 +8425,10 @@
           "nome": "Phil “Philthy Animal” Taylor",
           "funcao": "bateria",
           "desde": "1975",
-          "ate": "1992"
+          "ate": "1984"
         },
         {
-          "nome": "Eddie Clarke",
+          "nome": "“Fast” Eddie Clarke",
           "funcao": "guitarra",
           "desde": "1976",
           "ate": "1982"
@@ -8260,6 +8444,12 @@
           "funcao": "bateria",
           "desde": "1984",
           "ate": "1987"
+        },
+        {
+          "nome": "Phil “Philthy Animal” Taylor",
+          "funcao": "bateria",
+          "desde": "1987",
+          "ate": "1992"
         },
         {
           "nome": "Phil Campbell",
@@ -8286,11 +8476,11 @@
           "ano": "1977"
         },
         {
-          "titulo": "Bomber",
+          "titulo": "Overkill",
           "ano": "1979"
         },
         {
-          "titulo": "Overkill",
+          "titulo": "Bomber",
           "ano": "1979"
         },
         {
@@ -10509,10 +10699,9 @@
       "estilos": [
         "progressive rock",
         "psychedelic rock",
-        "rock",
         "art rock"
       ],
-      "texto": "",
+      "texto": "O Pink Floyd nasceu em Londres em 1965, de estudantes de arquitetura e arte — Syd Barrett (guitarra e voz), Roger Waters (baixo), Nick Mason (bateria) e Richard Wright (teclados) —, e virou a banda central do underground psicodélico londrino com os singles \"Arnold Layne\" e \"See Emily Play\" e a estreia The Piper at the Gates of Dawn (1967), quase toda escrita por Barrett. O colapso mental de Barrett tirou o fundador da banda em abril de 1968 e empurrou o amigo David Gilmour, chamado meses antes, para a guitarra e a voz. Seguiu-se uma década de reinvenção: trilhas de cinema (More, Obscured by Clouds), experimentos (Ummagumma, Atom Heart Mother) e a virada de Meddle (1971), até a sequência que definiu o rock de álbum — The Dark Side of the Moon (1973), um dos discos mais vendidos de todos os tempos; Wish You Were Here (1975), elegia ao próprio Barrett; Animals (1977); e The Wall (1979), a ópera rock de Waters sobre isolamento e fama. O preço foi a banda por dentro: Wright foi demitido por Waters durante as sessões de The Wall, The Final Cut (1983) saiu praticamente como um disco de Waters com Gilmour e Mason, e em 1985 Waters anunciou o fim do grupo — ao que Gilmour e Mason responderam mantendo o nome, vencendo a disputa judicial e lançando A Momentary Lapse of Reason (1987) e The Division Bell (1994), com Wright de volta como integrante pleno. Em 02/07/2005, os quatro clássicos tocaram juntos uma última vez, no Live 8, em Londres. Barrett morreu em 2006 e Wright em 2008; em 2014, Gilmour e Mason montaram The Endless River a partir de sobras das sessões de 1993–94, como tributo a Wright — e Gilmour declarou a banda encerrada no ano seguinte. Restou um gesto avulso: em 2022, Gilmour e Mason lançaram como Pink Floyd o single \"Hey, Hey, Rise Up!\", em apoio à Ucrânia. O Pink Floyd nunca se apresentou no Brasil como banda — quem o público brasileiro viu ao vivo foram Waters e Gilmour em carreiras solo.",
       "site": "https://www.pinkfloyd.com/",
       "instagram": "https://www.instagram.com/pinkfloyd/",
       "youtube": "https://www.youtube.com/channel/UCY2qt3dw2TQJxvBrDiYGHdQ",
@@ -10524,7 +10713,7 @@
       "nomes_na_agenda": [],
       "musicbrainz": "83d91898-7763-47d7-b03b-b92132375c47",
       "wikidata": "Q2306",
-      "ativa": true,
+      "ativa": false,
       "foto_url": "",
       "integrantes": [
         {
@@ -10537,6 +10726,12 @@
           "nome": "Richard Wright",
           "funcao": "teclados, voz",
           "desde": "1965",
+          "ate": "1979"
+        },
+        {
+          "nome": "Richard Wright",
+          "funcao": "teclados, voz",
+          "desde": "1987",
           "ate": "2008"
         },
         {
@@ -10554,7 +10749,7 @@
         {
           "nome": "David Gilmour",
           "funcao": "guitarra, voz, guitarra slide",
-          "desde": "1968",
+          "desde": "1967",
           "ate": "2014"
         }
       ],
@@ -10568,6 +10763,10 @@
           "ano": "1968"
         },
         {
+          "titulo": "Soundtrack from the Film More",
+          "ano": "1969"
+        },
+        {
           "titulo": "Ummagumma",
           "ano": "1969"
         },
@@ -10578,6 +10777,10 @@
         {
           "titulo": "Meddle",
           "ano": "1971"
+        },
+        {
+          "titulo": "Obscured by Clouds",
+          "ano": "1972"
         },
         {
           "titulo": "The Dark Side of the Moon",
@@ -11898,10 +12101,9 @@
       "estilos": [
         "punk rock",
         "pop punk",
-        "punk",
         "power pop"
       ],
-      "texto": "",
+      "texto": "Os Ramones se formaram no começo de 1974 em Forest Hills, no Queens, Nova York, entre amigos de escola que adotaram todos o mesmo sobrenome falso — Joey (Jeffrey Hyman), Johnny (John Cummings), Dee Dee (Douglas Colvin) e Tommy (Tamás Erdélyi) — copiado do pseudônimo que Paul McCartney usava nos tempos de Silver Beetles: Paul Ramon. A estreia foi em 30/03/1974, nos Performance Studios; em 16/08/1974, tocaram pela primeira vez no CBGB, o bar do Bowery que viraria o berço do punk, e até o fim daquele ano já tinham tocado lá 74 vezes, em shows de cerca de 17 minutos: jaqueta de couro, jeans rasgado, músicas de dois minutos contadas pelo grito de Dee Dee — “1-2-3-4!”. Assinados por Seymour Stein para a Sire, estrearam em disco em 23/04/1976 com Ramones, gravado em uma semana por cerca de US$ 6.400: “Blitzkrieg Bop”, “Beat on the Brat” e “Judy Is a Punk” inventaram uma gramática — três acordes, nenhum solo, nenhuma balada — que Leave Home e Rocket to Russia (ambos de 1977) refinaram com melodias de girl group e surf music por baixo da serra elétrica da guitarra de Johnny, tocada só com palhetadas para baixo. O sucesso comercial, porém, nunca veio na mesma medida: o maior single americano da banda, “Rockaway Beach”, parou no nº 66, e o disco mais vendido da carreira, End of the Century (1980), foi justamente o da colaboração improvável com o produtor Phil Spector. Por dentro, a banda trocou de baterista como quem troca de baqueta — Tommy saiu em 1978 e virou produtor da casa; Marky Ramone o substituiu, foi demitido em 1983, deu lugar a Richie Ramone e a uma passagem-relâmpago de Elvis Ramone (Clem Burke, do Blondie, por dois shows), e voltou em 1987 para ficar. Dee Dee, o principal compositor, saiu em 1989 e foi substituído por C.J. Ramone, um fã de 19 anos vindo dos fuzileiros. A compensação da América do Norte fria veio do sul: na Argentina e no Brasil, os Ramones eram gigantes — fizeram 5 vindas ao país entre 1987 e 1996, com três noites esgotadas no Dama Xoc em 1991, uma perna de seis cidades em 1994 que incluiu Balneário Camboriú, e um disco de ouro brasileiro por Mondo Bizarro em 2001. Foram 2.263 shows em 22 anos de estrada quase sem pausa, até a despedida em 06/08/1996, no The Palace, em Los Angeles, depois da turnê do Lollapalooza. Os quatro originais morreram jovens: Joey em 2001, Dee Dee em 2002, Johnny em 2004 e Tommy — o último — em 2014. Em 2002, entraram para o Rock and Roll Hall of Fame no primeiro ano de elegibilidade; o punk que eles codificaram num porão do Queens segue sendo a língua franca de qualquer banda de garagem do mundo.",
       "site": "https://www.ramones.com/",
       "instagram": "https://www.instagram.com/ramones/",
       "youtube": "https://www.youtube.com/ramones",
@@ -11913,7 +12115,7 @@
       "nomes_na_agenda": [],
       "musicbrainz": "d6ed7887-a401-47a8-893c-34b967444d26",
       "wikidata": "Q483407",
-      "ativa": true,
+      "ativa": false,
       "foto_url": "",
       "integrantes": [
         {
@@ -11944,7 +12146,7 @@
           "nome": "Marky Ramone",
           "funcao": "bateria",
           "desde": "1978",
-          "ate": "1996"
+          "ate": "1983"
         },
         {
           "nome": "Richie Ramone",
@@ -11957,6 +12159,12 @@
           "funcao": "bateria",
           "desde": "1987",
           "ate": "1987"
+        },
+        {
+          "nome": "Marky Ramone",
+          "funcao": "bateria",
+          "desde": "1987",
+          "ate": "1996"
         },
         {
           "nome": "C.J. Ramone",
