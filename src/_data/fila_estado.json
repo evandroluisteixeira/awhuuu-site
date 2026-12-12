@@ -558,6 +558,21 @@
    "situacao": "no_buffer",
    "buffer": "6b1d7c59669944ad5fe5fa38",
    "em": "2026-12-12T13:54-03:00"
+  },
+  "materia:cavern-club:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b1da98df30f22d706e7265b",
+   "em": "2026-12-12T17:07-03:00"
+  },
+  "achado:beatles-album-branco:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b1da98e6424bceeb2372a7b",
+   "em": "2026-12-12T17:07-03:00"
+  },
+  "achado:kiss-love-gun:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b1da98fe4127730e17ee32b",
+   "em": "2026-12-12T17:07-03:00"
   }
  }
 }
