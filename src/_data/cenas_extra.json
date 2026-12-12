@@ -39,28 +39,52 @@
       "foto_fonte": "https://underfloripa.com.br/wp-content/uploads/2025/08/musica-banda-munoz-scaled.jpeg"
     },
     "carta-oro": {
-      "instagram": "https://www.instagram.com/carta.oro/"
+      "instagram": "https://www.instagram.com/carta.oro/",
+      "foto": "/img/cena/bandas/carta-oro.webp",
+      "foto_credito": "Divulgação / Carta Oro",
+      "foto_fonte": "https://auroracultural.com/wp-content/uploads/2024/12/Carta-Oro-participa-do-Vibes-de-Verao-no-MULTI.-credito-Divulgacao-1024x683-1.jpg"
     },
     "tapete-tapete": {
-      "instagram": "https://www.instagram.com/tapeteduasvezes/"
+      "instagram": "https://www.instagram.com/tapeteduasvezes/",
+      "foto": "/img/cena/bandas/tapete-tapete.webp",
+      "foto_credito": "Foto: Júlio César Ricci",
+      "foto_fonte": "https://www.behance.net/gallery/225503223/TAPETE-TAPETE-X-CENTRO-LESTE-no-HAOMA-BAR"
     },
     "lupino": {
-      "instagram": "https://www.instagram.com/somoslupino/"
+      "instagram": "https://www.instagram.com/somoslupino/",
+      "foto": "/img/cena/bandas/lupino.webp",
+      "foto_credito": "Divulgação / Lupino",
+      "foto_fonte": "https://underfloripa.com.br/musica/lupino-fraterna-trip-hoze-inferninho-brocave-florianopolis/"
     },
     "casa-laranja": {
-      "instagram": "https://www.instagram.com/casalaranjaband/"
+      "instagram": "https://www.instagram.com/casalaranjaband/",
+      "foto": "/img/cena/bandas/casa-laranja.webp",
+      "foto_credito": "Divulgação / Casa Laranja",
+      "foto_fonte": "https://www.ummonte.com/casalaranja/"
     },
     "mudness": {
-      "instagram": "https://www.instagram.com/mudnessofficial/"
+      "instagram": "https://www.instagram.com/mudnessofficial/",
+      "foto": "/img/cena/bandas/mudness.webp",
+      "foto_credito": "Divulgação / Mudness",
+      "foto_fonte": "https://chaoszine.net/wp-content/uploads/2023/11/mudness-2022.jpg"
     },
     "stella-folks": {
-      "instagram": "https://www.instagram.com/stellafolks/"
+      "instagram": "https://www.instagram.com/stellafolks/",
+      "foto": "/img/cena/bandas/stella-folks.webp",
+      "foto_credito": "Divulgação / Stella Folks",
+      "foto_fonte": "https://rifferama.com/wp-content/uploads/2023/10/stellafolks-rifferama.jpg"
     },
     "steel-maiden": {
-      "instagram": "https://www.instagram.com/steelmaidenoficial/"
+      "instagram": "https://www.instagram.com/steelmaidenoficial/",
+      "foto": "/img/cena/bandas/steel-maiden.webp",
+      "foto_credito": "Divulgação / Steel Maiden",
+      "foto_fonte": "https://steelmaiden.com.br/fotos/"
     },
     "metal-gods": {
-      "instagram": "https://www.instagram.com/metalgodsjudaspriest/"
+      "instagram": "https://www.instagram.com/metalgodsjudaspriest/",
+      "foto": "/img/cena/bandas/metal-gods.webp",
+      "foto_credito": "Foto: Nathaly Julian",
+      "foto_fonte": "https://osubsolo.com/wp-content/uploads/2025/08/IMG_3895-26.jpg"
     },
     "eutha": {
       "instagram": "https://www.instagram.com/euthahardcore/"
@@ -80,6 +104,11 @@
       "foto": "/img/cena/bandas/aerocirco.webp",
       "foto_credito": "Divulgação / Aerocirco",
       "foto_fonte": "https://rifferama.com/wp-content/uploads/2013/11/aerocirco-rifferama.jpg"
+    },
+    "one-cross": {
+      "foto": "/img/cena/bandas/one-cross.webp",
+      "foto_credito": "Divulgação / One Cross",
+      "foto_fonte": "https://ojardimsonoro.com/2026/04/03/resenha-one-cross-rapid-decay-of-sanity/"
     }
   },
   "casas": {
@@ -135,6 +164,20 @@
     },
     "general-lee": {
       "instagram": "https://www.instagram.com/generalleefloripa/"
+    },
+    "arena-opus-ex-arena-petry-ex-hard-rock-live-florianopolis": {
+      "foto": "/img/cena/casas/arena-opus-ex-arena-petry-ex-hard-rock-live-florianopolis.webp",
+      "foto_credito": "Divulgação / Arena Opus",
+      "foto_fonte": "https://housemag.com.br/api/v1/media/object/migration/originals/99/99e83eb85c171edfb028d7c5eb4a73f823d3ed85d4d11fcb7ba0109e071967a9.jpg"
+    },
+    "mundial-rock-circuito-mundial-rock-festival-nao-e-casa-fixa": {
+      "logo": "/img/cena/casas/mundial-rock-circuito-mundial-rock-festival-nao-e-casa-fixa-logo.webp",
+      "logo_fundo": "escuro"
+    },
+    "teatro-adolpho-mello-theatro-municipal": {
+      "foto": "/img/cena/casas/teatro-adolpho-mello-theatro-municipal.webp",
+      "foto_credito": "Foto: UDESC",
+      "foto_fonte": "http://www.ipatrimonio.org/wp-content/uploads/2021/01/ipatrimonio-Sao-Jose-Teatro-Adolpho-Mello-Imagem-UDESC.jpg"
     }
   },
   "lojas": {
@@ -170,7 +213,10 @@
       "foto_alt": "Quatro LPs do catálogo da Mosca Branca Records"
     },
     "sebos-ivete": {
-      "instagram": "https://www.instagram.com/sebosivete/"
+      "instagram": "https://www.instagram.com/sebosivete/",
+      "foto": "/img/cena/lojas/sebos-ivete.webp",
+      "foto_credito": "Foto: Júlia Graboski",
+      "foto_fonte": "http://jornalofatual.ufsc.br/wp-content/uploads/2026/06/DSC_8379-scaled.jpg"
     },
     "verani-antiguidades-gaucho-som-vintage": {
       "instagram": "https://www.instagram.com/diana.verani/"

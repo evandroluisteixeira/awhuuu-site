@@ -240,63 +240,90 @@
               "estilo": "rock independente autoral",
               "inicio": "",
               "instagram": "https://www.instagram.com/carta.oro/",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/carta-oro.webp",
+              "foto_credito": "Divulgação / Carta Oro",
+              "foto_fonte": "https://auroracultural.com/wp-content/uploads/2024/12/Carta-Oro-participa-do-Vibes-de-Verao-no-MULTI.-credito-Divulgacao-1024x683-1.jpg"
             },
             {
               "nome": "Tapete Tapete",
               "estilo": "rock independente autoral",
               "inicio": "",
               "instagram": "https://www.instagram.com/tapeteduasvezes/",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/tapete-tapete.webp",
+              "foto_credito": "Foto: Júlio César Ricci",
+              "foto_fonte": "https://www.behance.net/gallery/225503223/TAPETE-TAPETE-X-CENTRO-LESTE-no-HAOMA-BAR"
             },
             {
               "nome": "Lupino",
               "estilo": "rock alternativo autoral",
               "inicio": "",
               "instagram": "https://www.instagram.com/somoslupino/",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/lupino.webp",
+              "foto_credito": "Divulgação / Lupino",
+              "foto_fonte": "https://underfloripa.com.br/musica/lupino-fraterna-trip-hoze-inferninho-brocave-florianopolis/"
             },
             {
               "nome": "Casa Laranja",
               "estilo": "stoner rock autoral",
               "inicio": "",
               "instagram": "https://www.instagram.com/casalaranjaband/",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/casa-laranja.webp",
+              "foto_credito": "Divulgação / Casa Laranja",
+              "foto_fonte": "https://www.ummonte.com/casalaranja/"
             },
             {
               "nome": "Mudness",
               "estilo": "stoner rock autoral",
               "inicio": "",
               "instagram": "https://www.instagram.com/mudnessofficial/",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/mudness.webp",
+              "foto_credito": "Divulgação / Mudness",
+              "foto_fonte": "https://chaoszine.net/wp-content/uploads/2023/11/mudness-2022.jpg"
             },
             {
               "nome": "One Cross",
               "estilo": "black metal autoral",
               "inicio": "",
               "instagram": "",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/one-cross.webp",
+              "foto_credito": "Divulgação / One Cross",
+              "foto_fonte": "https://ojardimsonoro.com/2026/04/03/resenha-one-cross-rapid-decay-of-sanity/"
             },
             {
               "nome": "Stella Folks",
               "estilo": "rock autoral",
               "inicio": "",
               "instagram": "https://www.instagram.com/stellafolks/",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/stella-folks.webp",
+              "foto_credito": "Divulgação / Stella Folks",
+              "foto_fonte": "https://rifferama.com/wp-content/uploads/2023/10/stellafolks-rifferama.jpg"
             },
             {
               "nome": "Steel Maiden",
               "estilo": "tributo a Iron Maiden",
               "inicio": "",
               "instagram": "https://www.instagram.com/steelmaidenoficial/",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/steel-maiden.webp",
+              "foto_credito": "Divulgação / Steel Maiden",
+              "foto_fonte": "https://steelmaiden.com.br/fotos/"
             },
             {
               "nome": "Metal Gods",
               "estilo": "tributo a Judas Priest",
               "inicio": "",
               "instagram": "https://www.instagram.com/metalgodsjudaspriest/",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/metal-gods.webp",
+              "foto_credito": "Foto: Nathaly Julian",
+              "foto_fonte": "https://osubsolo.com/wp-content/uploads/2025/08/IMG_3895-26.jpg"
             },
             {
               "nome": "Ghost SC",
@@ -356,7 +383,10 @@
               "bairro": "Centro",
               "foco": "Sebo tradicional (mais de 30 anos) com seção de vinis usados",
               "instagram": "https://www.instagram.com/sebosivete/",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/lojas/sebos-ivete.webp",
+              "foto_credito": "Foto: Júlia Graboski",
+              "foto_fonte": "http://jornalofatual.ufsc.br/wp-content/uploads/2026/06/DSC_8379-scaled.jpg"
             },
             {
               "nome": "Sebo Desterrados",
@@ -393,7 +423,10 @@
               "nome": "Arena Opus (ex-Arena Petry, ex-Hard Rock Live Florianópolis)",
               "bairro": "Sertão do Maruim (Rod. SC-281, 4000)",
               "programacao": "Maior arena coberta de SC: grandes turnês nacionais e internacionais, incl. rock (histórico de KISS, Scorpions, Guns N' Roses, Sepultura)",
-              "status": "Ativa"
+              "status": "Ativa",
+              "foto": "/img/cena/casas/arena-opus-ex-arena-petry-ex-hard-rock-live-florianopolis.webp",
+              "foto_credito": "Divulgação / Arena Opus",
+              "foto_fonte": "https://housemag.com.br/api/v1/media/object/migration/originals/99/99e83eb85c171edfb028d7c5eb4a73f823d3ed85d4d11fcb7ba0109e071967a9.jpg"
             },
             {
               "nome": "Beira-Mar de São José + Centro Multiuso (Arena Multiuso e Teatro Hermelinda Izabel Merize)",
@@ -405,13 +438,18 @@
               "nome": "Mundial Rock / Circuito Mundial Rock (festival, não é casa fixa)",
               "bairro": "Beira-Mar de São José (2024: Centro Multiuso)",
               "programacao": "Maior festival de rock de SC, criado em 2019 para o Dia Mundial do Rock; realização MGM Eventos, produção Rezoc Eventos e Pimenta Music, apoio PIC/Governo de SC e Sec. Municipal de Cultura e Turismo. Edição de 14–15/11/2026: tributos (Korn Flakes, Linkin Park Brasil, CWKNOT, On The System, Lady Die, Tributo 22, Especial Cazuza Brasil, Capital Inicial Cover Brasil, Digão com The Spoilers, Jah Eh)",
-              "status": "Ativo"
+              "status": "Ativo",
+              "logo": "/img/cena/casas/mundial-rock-circuito-mundial-rock-festival-nao-e-casa-fixa-logo.webp",
+              "logo_fundo": "escuro"
             },
             {
               "nome": "Teatro Adolpho Mello (Theatro Municipal)",
               "bairro": "Centro Histórico (R. Padre Macário, 10)",
               "programacao": "Teatro municipal multi-gênero; para o rock, sediou o Original Rock Festival (bandas autorais catarinenses: Devamitra, Miragem de Júpiter, Rainfall, Martini Red — nenhuma com base em São José confirmada)",
-              "status": "Ativa"
+              "status": "Ativa",
+              "foto": "/img/cena/casas/teatro-adolpho-mello-theatro-municipal.webp",
+              "foto_credito": "Foto: UDESC",
+              "foto_fonte": "http://www.ipatrimonio.org/wp-content/uploads/2021/01/ipatrimonio-Sao-Jose-Teatro-Adolpho-Mello-Imagem-UDESC.jpg"
             }
           ],
           "bandas": [

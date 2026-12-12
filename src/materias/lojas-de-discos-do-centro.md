@@ -90,6 +90,8 @@ O roteiro pode começar pela Rua Felipe Schmidt e terminar no Calçadão João P
 
 **Sebos Ivete** e **Sebo Elemental** ficam no Calçadão João Pinto, a antiga Rua Augusta, onde já se concentrava o comércio da cidade. O Ivete é um sebo tradicional do calçadão, com seção de vinis usados. O Elemental, no número 17, tem uma seção forte de discos de vinil e de CDs usados.
 
+{% figura "/img/cena/lojas/sebos-ivete.webp", "As prateleiras do Sebos Ivete, no Calçadão João Pinto.", "Foto: Júlia Graboski", "http://jornalofatual.ufsc.br/wp-content/uploads/2026/06/DSC_8379-scaled.jpg" %}
+
 {% figura "/img/cena/lojas/sebo-elemental.webp", "LPs do acervo do Sebo Elemental, no Calçadão João Pinto.", "Divulgação / Sebo Elemental", "https://www.instagram.com/p/DKxQ2f8sUj2/" %}
 
 Sebo é um assunto sério em Florianópolis. Um estudo publicado na revista Informação & Sociedade, da UFPB, por Marcelo Cavaglieri e Gisela Eggert Steindel, foi a campo nos sebos da cidade para entender o papel deles no acesso à leitura e à cultura. Para quem garimpa disco, a ideia é familiar: o sebo é onde a coleção de alguém vira a coleção de outra pessoa.
