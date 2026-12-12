@@ -24,8 +24,8 @@
       "youtube_canal": "UCB0JSO6d5ysH2Mmqz5I9rIw",
       "spotify": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/ac-dc/ac-dc.webp",
+      "foto_credito": "\"AC/DC ao vivo em Barcelona (Estádio Olímpico Lluís Companys, 29/05/2015, turnê Rock or Bust): Brian Johnson e Angus Young à frente, com Stevie Young ao fundo e Cliff Williams à direita.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "66c662b6-6e2f-4930-8610-912e24c63ed1",
       "wikidata": "Q27593",
@@ -221,7 +221,8 @@
       "logo_fundo": "escuro",
       "pais_iso": "AU",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:ACDC,_Concierto_en_el_Estadio_Olimpico_Llu%C3%ADs_Companys_-_(Barcelona_2015).JPG"
     },
     {
       "nome": "Against Me!",
@@ -245,8 +246,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/29lz7gs8edwnnfuXW4FhMl",
       "bandcamp": "https://againstme.bandcamp.com/",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/against-me/against-me.webp",
+      "foto_credito": "\"Against Me! ao vivo na Vans Warped Tour, em Chula Vista, Califórnia (09/08/2011) — da esquerda: Andrew Seward (baixo), Jay Weinberg (bateria), Laura Jane Grace (voz e guitarra) e James Bowman (guitarra). Foto: IllaZilla, CC BY-SA 3.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "a66ebddc-ff04-46b8-820a-15c63e80dba1",
       "wikidata": "Q181684",
@@ -344,7 +345,8 @@
       "logo_fundo": "",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": "independente"
+      "selo": "independente",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Against_Me!_at_Warped_tour_2011-08-09_01.jpg"
     },
     {
       "nome": "Alice in Chains",
@@ -368,8 +370,8 @@
       "youtube_canal": "UChf0Knt-e9Pw8VywfuTZCjA",
       "spotify": "https://open.spotify.com/artist/64tNsm6TnZe2zpcMVMOoHL",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/alice-in-chains/alice-in-chains.webp",
+      "foto_credito": "\"Alice in Chains ao vivo em Leeds (16/08/2018): Mike Inez, William DuVall e Jerry Cantrell, com Sean Kinney à bateria — a formação da era DuVall, que mantém a banda na estrada desde 2006. Foto: aliina s., CC BY 2.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "4bd95eea-b9f6-4d70-a36c-cfea77431553",
       "wikidata": "Q484255",
@@ -457,7 +459,8 @@
       "logo_fundo": "claro",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Alice_in_Chains_Leeds_2019.jpg"
     },
     {
       "nome": "Alien Weaponry",
@@ -480,8 +483,8 @@
       "youtube_canal": "UC0NV5iRVirkMhR9XJbZoePQ",
       "spotify": "https://open.spotify.com/artist/2vov4zolAP7zbIhB5CsIPm",
       "bandcamp": "https://alienweaponry.bandcamp.com/",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/alien-weaponry/alien-weaponry.webp",
+      "foto_credito": "\"Alien Weaponry ao vivo na final do Battle of the Bands, no The Kings Arms, em Auckland (02/08/2015): Lewis de Jong (guitarra e voz), Henry de Jong (bateria) e Ethan Trembath (baixo). Foto: Wendy Collings, CC BY-SA 2.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "d3112057-2475-4eb7-8853-503204761d15",
       "wikidata": "Q24914793",
@@ -527,7 +530,8 @@
       "logo_fundo": "",
       "pais_iso": "NZ",
       "escala": "internacional",
-      "selo": "independente"
+      "selo": "independente",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Alien_Weaponry_306_(51461636504).jpg"
     },
     {
       "nome": "Angra",
@@ -551,8 +555,8 @@
       "youtube_canal": "UCs2d4-YjBHDwQn4tgwvDNRw",
       "spotify": "https://open.spotify.com/artist/7IAXZaLTb6nkJr8RmVPn5y",
       "bandcamp": "https://angra.bandcamp.com/",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/angra/angra.webp",
+      "foto_credito": "Angra ao vivo em Colônia, Alemanha, em 11 de outubro de 2016 — Marcelo Barbosa e Rafael Bittencourt em primeiro plano, com Felipe Andreoli e Fabio Lione nas laterais e a bateria de Bruno Valverde ao fundo, na formação da era Fabio Lione.",
       "nomes_na_agenda": [],
       "musicbrainz": "b0fe8ef0-d59b-4d41-afee-2d21b59112ab",
       "wikidata": "Q542745",
@@ -680,7 +684,8 @@
       "logo_fundo": "",
       "pais_iso": "BR",
       "escala": "nacional",
-      "selo": "carreira internacional"
+      "selo": "carreira internacional",
+      "foto_fonte": "© Markus Felix \\"
     },
     {
       "nome": "Arandu Arakuaa",
@@ -752,8 +757,8 @@
       "youtube_canal": "UCIPN3XIDtyAVP6GWYsE7pQQ",
       "spotify": "https://open.spotify.com/artist/0DCw6lHkzh9t7f8Hb4Z0Sx",
       "bandcamp": "https://archenemyofficial.bandcamp.com/",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/arch-enemy/arch-enemy.webp",
+      "foto_credito": "\"Arch Enemy ao vivo no Wacken Open Air 2026, já com Lauren Hart nos vocais — a formação desde 2026: Lauren Hart (voz), Michael Amott e Joey Concepcion (guitarras), Sharlee D'Angelo (baixo) e Daniel Erlandsson (bateria). Foto: Dario De Marco (domínio público).\"",
       "nomes_na_agenda": [],
       "musicbrainz": "e631bb92-3e2b-43e3-a2cb-b605e2fb53bd",
       "wikidata": "Q163989",
@@ -905,7 +910,8 @@
       "logo_fundo": "",
       "pais_iso": "SE",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Arch_Enemy_-_Wacken_2026_-_Day_4-11.jpg"
     },
     {
       "nome": "Bad Brains",
@@ -929,8 +935,8 @@
       "youtube_canal": "UCbi76RXqjPzi80HMMa2V8Tw",
       "spotify": "https://open.spotify.com/artist/1oVj9JmPUPg4SQ2uerV2xc",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/bad-brains/bad-brains.webp",
+      "foto_credito": "\"Bad Brains ao vivo no 9:30 Club, Washington, DC, em 1983: Dr. Know (guitarra) e H.R. (voz) em primeiro plano, com Darryl Jenifer (baixo) ao fundo. Foto: Malco23, CC BY-SA 3.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "e919b253-da5b-4aae-a444-6a368376a2d6",
       "wikidata": "Q798671",
@@ -1038,7 +1044,8 @@
       "logo_fundo": "escuro",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Bad_brains_1983.jpg"
     },
     {
       "nome": "Barão Vermelho",
@@ -1661,8 +1668,8 @@
       "youtube_canal": "UCAQNGukCiNGtrTXGRv4M97A",
       "spotify": "https://open.spotify.com/artist/0gvHPdYxlU94W7V5MSIlFe",
       "bandcamp": "https://bikinikill.bandcamp.com/",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/bikini-kill/bikini-kill.webp",
+      "foto_credito": "\"Bikini Kill ao vivo no Hollywood Palladium, Los Angeles, em 2019 — Kathleen Hanna (voz) à frente, com Tobi Vail (bateria) e Kathi Wilcox (baixo).\"",
       "nomes_na_agenda": [],
       "musicbrainz": "1397d045-1603-41fc-80b9-712c18360145",
       "wikidata": "Q860153",
@@ -1714,7 +1721,8 @@
       "logo_fundo": "",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Bikini_Kill_-Palladium.jpg"
     },
     {
       "nome": "Black Sabbath",
@@ -1738,8 +1746,8 @@
       "youtube_canal": "UCrx-X329UKv0Y06VhfpFVvw",
       "spotify": "https://open.spotify.com/artist/5M52tdBnJaKSvOpJGz8mfZ",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/black-sabbath/black-sabbath.webp",
+      "foto_credito": "\"Black Sabbath no Brasil, na turnê do álbum *13* (São Paulo, 11/10/2013): Tommy Clufetos, Geezer Butler, Ozzy Osbourne e Tony Iommi. Foto: Robson Batista, CC BY 2.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "5182c1d9-c7d2-4dad-afa0-ccfeada921a8",
       "wikidata": "Q47670",
@@ -1987,7 +1995,8 @@
       "logo_fundo": "claro",
       "pais_iso": "GB",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Black_Sabbath_(2013).jpg"
     },
     {
       "nome": "Bo Diddley",
@@ -2835,8 +2844,8 @@
       "youtube_canal": "UCff12SEjON9Gsn7wbjApq_Q",
       "spotify": "https://open.spotify.com/artist/0w1xNkvjKVskWP7GvbiwRB",
       "bandcamp": "https://cryptabrazil.bandcamp.com/",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/crypta/crypta.webp",
+      "foto_credito": "\"Crypta ao vivo no Wacken Open Air 2022 — Fernanda Lira (baixo e voz) ao centro, com Tainá Bergamaschi e Jéssica di Falchi nas guitarras e Luana Dametto na bateria. Foto: Frank Schwichtenberg, CC BY-SA 4.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "3b5bc4eb-d60e-406c-a5e4-f08197d4c9de",
       "wikidata": "Q106617728",
@@ -2896,7 +2905,8 @@
       "logo_fundo": "",
       "pais_iso": "BR",
       "escala": "nacional",
-      "selo": "carreira internacional"
+      "selo": "carreira internacional",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Crypta_-_Wacken_Open_Air_2022_30.jpg"
     },
     {
       "nome": "The Cure",
@@ -2920,8 +2930,8 @@
       "youtube_canal": "UC9YTouco1dW1KIZL-P3znoA",
       "spotify": "https://open.spotify.com/artist/7bu3H8JO7d0UbMoVzbo70s",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/the-cure/the-cure.webp",
+      "foto_credito": "\"The Cure ao vivo em Singapura (01/08/2007): Porl Thompson, Robert Smith e Simon Gallup, com Jason Cooper à bateria ao fundo — o quarteto sem teclados da fase 2005–2009. Foto: momento mori, CC BY 2.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "69ee3720-a7cb-4402-b48d-a02c366f2bcf",
       "wikidata": "Q484427",
@@ -3077,7 +3087,8 @@
       "logo_fundo": "",
       "pais_iso": "GB",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:The_Cure_Live_in_Singapore_2-_1st_August_2007.jpg"
     },
     {
       "nome": "Cólera",
@@ -3688,8 +3699,8 @@
       "youtube_canal": "UC3SF_Sa_dVWQ09m88nvsXrg",
       "spotify": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/deep-purple/deep-purple.webp",
+      "foto_credito": "\"Deep Purple ao vivo em Kristiansand (Noruega), em 2026: Roger Glover, Ian Paice, Ian Gillan, Don Airey e Simon McBride. Foto: Birgit Fostervold, CC BY-SA 4.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "79491354-3d83-40e3-9d8e-7592d58d790a",
       "wikidata": "Q101505",
@@ -3891,7 +3902,8 @@
       "logo_fundo": "claro",
       "pais_iso": "GB",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Deep_Purple_KRS_2026_005.jpg"
     },
     {
       "nome": "The Doors",
@@ -4507,8 +4519,8 @@
       "youtube_canal": "UCcVWnNUkJcqn2-7QUIk_wIQ",
       "spotify": "https://open.spotify.com/artist/7Js6Lde8thlIHXggv2SCBz",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/europe/europe.webp",
+      "foto_credito": "\"Europe ao vivo em Tønsberg, Noruega (26/07/2025): da esquerda, John Levén, Mic Michaeli, Joey Tempest, Ian Haugland e John Norum — a formação clássica, reunida desde 2003. Foto: Stein-Vidar Andersen, CC BY-SA 4.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "ccfe7a3c-1a45-4984-a8d0-644549cefe61",
       "wikidata": "Q185144",
@@ -4614,7 +4626,8 @@
       "logo_fundo": "",
       "pais_iso": "SE",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Europe_live_in_T%C3%B8nsberg_2025.jpg"
     },
     {
       "nome": "Fishbone",
@@ -4638,8 +4651,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/2X3pNc13eRGofTO9Yt3sMi",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/fishbone/fishbone.webp",
+      "foto_credito": "\"Fishbone ao vivo em Bilbao, Espanha, em 2 de maio de 2008 — Angelo Moore (de saxofone barítono) com a banda em palco.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "9f3764c0-c9f4-4e20-b7a8-9993124fb1b2",
       "wikidata": "Q902881",
@@ -4783,7 +4796,8 @@
       "logo_fundo": "",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": "independente"
+      "selo": "independente",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Fishbone-28.jpg"
     },
     {
       "nome": "Foo Fighters",
@@ -4807,8 +4821,8 @@
       "youtube_canal": "UCGRjJrpD2bmk9Ilq6nq80qg",
       "spotify": "https://open.spotify.com/artist/7jy3rLJdDQY21OgRLCZ9sD",
       "bandcamp": "https://foofighters.bandcamp.com/",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/foo-fighters/foo-fighters.webp",
+      "foto_credito": "\"Foo Fighters ao vivo na The O2, em Londres (19/09/2017): Taylor Hawkins na bateria, Dave Grohl na voz e na guitarra e Nate Mendel no baixo.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "67f66c07-6e61-4026-ade5-7e782fad3a5d",
       "wikidata": "Q483718",
@@ -4930,7 +4944,8 @@
       "logo_fundo": "claro",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Foo_Fighters_-_The_O2_-_Tuesday_19th_September_2017_FooO2190917-2_(37380458492).jpg"
     },
     {
       "nome": "Gilberto Gil",
@@ -5293,8 +5308,8 @@
       "youtube_canal": "UC34wpCgr3l9cG0RtFdTTS-Q",
       "spotify": "https://open.spotify.com/artist/0GDGKpJFhVpcjIGF8N6Ewt",
       "bandcamp": "https://gojira.bandcamp.com/",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/gojira/gojira.webp",
+      "foto_credito": "\"Gojira ao vivo em Toronto, Canadá (20/10/2016), na turnê do álbum *Magma* — da esquerda: Christian Andreu, Mario Duplantier (bateria), Joe Duplantier e Jean-Michel Labadie. Foto: Chris Murphy, CC BY-SA 2.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "1c5efd53-d6b6-4d63-9d22-a15025cf5f07",
       "wikidata": "Q1011412",
@@ -5362,7 +5377,8 @@
       "logo_fundo": "claro",
       "pais_iso": "FR",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Gojira_live_Toronto_2016_119.jpg"
     },
     {
       "nome": "Inocentes",
@@ -5831,8 +5847,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/6mdiAmATAx73kdxrNrnlao",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/iron-maiden/iron-maiden.webp",
+      "foto_credito": "Iron Maiden ao vivo em Paris (Bercy), 01/07/2008 — Murray, Harris, Smith e Gers em primeiro plano, Bruce Dickinson ao fundo diante do Eddie de *The Trooper*. Foto: Metalheart / Swicher, CC BY-SA 3.0.",
       "nomes_na_agenda": [],
       "musicbrainz": "ca891d65-d9b0-4258-89f7-e6ba29d83767",
       "wikidata": "Q42482",
@@ -6068,7 +6084,8 @@
       "logo_fundo": "escuro",
       "pais_iso": "GB",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Iron_Maiden_in_the_Palais_Omnisports_of_Paris-Bercy_(France).jpg"
     },
     {
       "nome": "Jimi Hendrix",
@@ -6378,8 +6395,8 @@
       "youtube_canal": "UCURhGCLPWhW4Ssy2bA0kbJg",
       "spotify": "https://open.spotify.com/artist/0A2Dl50E08EcI0bcDF8i2o",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/joan-jett/joan-jett.webp",
+      "foto_credito": "\"Joan Jett ao vivo com os Blackhearts no Ottawa Bluesfest (Canadá), em 2010.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "f376828a-b438-4fda-bb2e-dcd5fbe81f83",
       "wikidata": "Q231106",
@@ -6402,7 +6419,8 @@
       "logo_fundo": "",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Joan_Jett_%40_Bluesfest.jpg"
     },
     {
       "nome": "Joy Division",
@@ -6499,8 +6517,8 @@
       "youtube_canal": "UC48vpdaG8NDvEGLj11XPPZQ",
       "spotify": "https://open.spotify.com/artist/2tRsMl4eGxwoNabM08Dm4I",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/judas-priest/judas-priest.webp",
+      "foto_credito": "\"Judas Priest ao vivo no Reload Festival (Sulingen, Alemanha, 14/08/2026): Richie Faulkner e Rob Halford. Foto: Josef Flottmeyer, CC BY-SA 4.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "6b335658-22c8-485d-93de-0bc29a1d0349",
       "wikidata": "Q83468",
@@ -6706,7 +6724,8 @@
       "logo_fundo": "",
       "pais_iso": "GB",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Judas_Priest_-_Reload_Festival_2026_JF_-21.jpg"
     },
     {
       "nome": "Kiss",
@@ -7681,8 +7700,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/6Uhp7WA6sjm5ZL6Xz561de",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/living-colour/living-colour.webp",
+      "foto_credito": "\"Living Colour ao vivo no Sonic Temple, Columbus (18/05/2024): da esquerda, Vernon Reid (guitarra), Doug Wimbish (baixo) e Corey Glover (voz). Foto: Ian D'Andrea, CC BY-SA 4.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "dc6f8c1f-626b-42b0-9115-7e66ae4cecd6",
       "wikidata": "Q1478077",
@@ -7758,7 +7777,8 @@
       "logo_fundo": "",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Living_Colour_Sonic_Temple.jpg"
     },
     {
       "nome": "Mamonas Assassinas",
@@ -8052,8 +8072,8 @@
       "youtube_canal": "UCbulh9WdLtEXiooRcYK7SWw",
       "spotify": "https://open.spotify.com/artist/2ye2Wgw4gimLv2eAKyk1NB",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/metallica/metallica.webp",
+      "foto_credito": "\"Metallica ao vivo na The O2, Londres, em 22 de outubro de 2017 (turnê WorldWired): Lars Ulrich, James Hetfield, Kirk Hammett e Robert Trujillo. Foto: Kreepin Deth, CC BY-SA 4.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
       "wikidata": "Q15920",
@@ -8165,7 +8185,8 @@
       "logo_fundo": "claro",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Metallica_Live_at_The_O2,_London,_England,_22_October_2017.jpg"
     },
     {
       "nome": "Motörhead",
@@ -8189,8 +8210,8 @@
       "youtube_canal": "UCbPCDmtTU-W4SdA8abZtWpA",
       "spotify": "https://open.spotify.com/artist/1DFr97A9HnbV3SKTJFu62M",
       "bandcamp": "https://cleopatrarecordsmotrhead.bandcamp.com/",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/motorhead/motorhead.webp",
+      "foto_credito": "\"Motörhead ao vivo no Norway Rock Festival (Noruega, jul/2010): Phil Campbell e Lemmy Kilmister em primeiro plano, com a bateria de Mikkey Dee ao fundo — o trio que sustentou a banda de 1995 a 2015.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "57961a97-3796-4bf7-9f02-a985a8979ae9",
       "wikidata": "Q19697",
@@ -8358,7 +8379,8 @@
       "logo_fundo": "claro",
       "pais_iso": "GB",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Motorhead-Live-Norway_Rock_2010.jpg"
     },
     {
       "nome": "Os Mutantes",
@@ -8382,8 +8404,8 @@
       "youtube_canal": "UCYWiftf497p7kNAmlbJexew",
       "spotify": "https://open.spotify.com/artist/5C0gCCG8N5Dh5dZytIgzLX",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/os-mutantes/os-mutantes.webp",
+      "foto_credito": "\"Os Mutantes ao vivo na era do retorno, em novembro de 2010 — Sérgio Dias (de veludo roxo, ao centro) lidera a banda ao lado da vocalista Bia Mendes.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "a3212186-5da5-4e84-a935-6952b3e14921",
       "wikidata": "Q1325248",
@@ -8551,7 +8573,8 @@
       "logo_fundo": "",
       "pais_iso": "BR",
       "escala": "nacional",
-      "selo": "carreira internacional"
+      "selo": "carreira internacional",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Os_mutantes.jpg"
     },
     {
       "nome": "Nação Zumbi",
@@ -8850,8 +8873,8 @@
       "youtube_canal": "UCiw4u85PXdgzmJ27awOo5Tg",
       "spotify": "https://open.spotify.com/artist/5D9d9xyLNQu32QVD9t4YqH",
       "bandcamp": "https://nervosa-brazil.bandcamp.com/",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/nervosa/nervosa.webp",
+      "foto_credito": "\"A Nervosa ao vivo no Rock & Metal Day'z 2024, em Oschersleben (Alemanha) — a formação internacional atual, com Prika Amaral (guitarra, à esquerda), Helena Kotina (guitarra), Hel Pyre (baixo e voz) e Gabriela Abud (bateria). Foto: Stefan Bollmann.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "ea01b409-1ffc-4cd2-94a6-50c9a8a08a26",
       "wikidata": "Q10336372",
@@ -8981,7 +9004,8 @@
       "logo_fundo": "",
       "pais_iso": "BR",
       "escala": "nacional",
-      "selo": "carreira internacional"
+      "selo": "carreira internacional",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Nervosa_Rock_%26_Metal_Day%27z_2024_07.jpg"
     },
     {
       "nome": "Nirvana",
@@ -10350,8 +10374,8 @@
       "youtube_canal": "UClQT6Vnsm6BUm0I5kR26EkQ",
       "spotify": "https://open.spotify.com/artist/1w5Kfo2jwwIPruYS2UWh56",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/pearl-jam/pearl-jam.webp",
+      "foto_credito": "\"Pearl Jam ao vivo no Hyde Park, Londres, em julho de 2022 — da esquerda: Mike McCready, Jeff Ament, Matt Cameron (bateria), Eddie Vedder, Stone Gossard e Boom Gaspar (teclados). Foto: Lugnuts, CC BY-SA 4.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "83b9cbe7-9857-49e2-ab8e-b57b01038103",
       "wikidata": "Q142701",
@@ -10469,7 +10493,8 @@
       "logo_fundo": "claro",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Pearl_Jam_2022.jpg"
     },
     {
       "nome": "Pink Floyd",
@@ -10493,8 +10518,8 @@
       "youtube_canal": "UCY2qt3dw2TQJxvBrDiYGHdQ",
       "spotify": "https://open.spotify.com/artist/0k17h0D3J5VfsdmQ1iZtE9",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/pink-floyd/pink-floyd.webp",
+      "foto_credito": "\"Pink Floyd reunido no Live 8, Hyde Park, Londres, 02/07/2005 — da esquerda: David Gilmour, Nick Mason (bateria), Roger Waters e Richard Wright; a última apresentação dos quatro juntos. Foto: Dave Bushe, CC BY 2.0\"",
       "nomes_na_agenda": [],
       "musicbrainz": "83d91898-7763-47d7-b03b-b92132375c47",
       "wikidata": "Q2306",
@@ -10592,7 +10617,8 @@
       "logo_fundo": "claro",
       "pais_iso": "GB",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:London,_Live_8,_Pink_Floyd.jpg"
     },
     {
       "nome": "Pitty",
@@ -10888,8 +10914,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/6zvul52xwTWzilBZl6BUbT",
       "bandcamp": "https://pixies.bandcamp.com/",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/pixies/pixies.webp",
+      "foto_credito": "Pixies ao vivo no Lokerse Feesten (Bélgica), em 2024 — da esquerda: Joey Santiago, Black Francis, David Lovering e Emma Richardson, a baixista da formação atual. Foto: Haggis MacHaggis, CC0.",
       "nomes_na_agenda": [],
       "musicbrainz": "b6b2bb8d-54a9-491f-9607-7b546023b433",
       "wikidata": "Q188464",
@@ -10991,7 +11017,8 @@
       "logo_fundo": "claro",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Pixies_at_2024_Lokerse_Feesten-1.jpg"
     },
     {
       "nome": "Plebe Rude",
@@ -11470,8 +11497,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb",
       "bandcamp": "https://radiohead.bandcamp.com/",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/radiohead/radiohead.webp",
+      "foto_credito": "\"Radiohead ao vivo na Itália (26/09/2012), na turnê de *The King of Limbs*: Ed O'Brien, Philip Selway, Jonny Greenwood, Thom Yorke e Colin Greenwood diante da parede de LED. Foto: Daniele Dalledonne, CC BY-SA 2.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "a74b1b7f-71a5-4011-9441-d0b5e4122711",
       "wikidata": "Q44190",
@@ -11557,7 +11584,8 @@
       "logo_fundo": "claro",
       "pais_iso": "GB",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Radiohead_live_2012.jpg"
     },
     {
       "nome": "Rage Against the Machine",
@@ -11581,8 +11609,8 @@
       "youtube_canal": "UCFcytuxeGAHyM67L_nHDTIA",
       "spotify": "https://open.spotify.com/artist/2d0hyoQ5ynDBnkvAbJKORj",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/rage-against-the-machine/rage-against-the-machine.webp",
+      "foto_credito": "\"Rage Against the Machine no fim do show do festival Vegoose, em Las Vegas, em 28 de outubro de 2007 — da esquerda, Tim Commerford, Zack de la Rocha, Brad Wilk e Tom Morello, na turnê que marcou a primeira reunião da banda.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "3798b104-01cb-484c-a3b0-56adc6399b80",
       "wikidata": "Q72092",
@@ -11638,7 +11666,8 @@
       "logo_fundo": "claro",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Rage_Against_The_Machine.jpg"
     },
     {
       "nome": "Raimundos",
@@ -11878,8 +11907,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/1co4F2pPNH8JjTutZkmgSm",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/ramones/ramones.webp",
+      "foto_credito": "\"Ramones ao vivo no New Yorker Theater, Toronto, em setembro de 1976: Johnny Ramone, Joey Ramone e Dee Dee Ramone na frente, com Tommy Ramone na bateria, atrás de Joey. Foto: Plismo (P. B. Toman), CC BY-SA 3.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "d6ed7887-a401-47a8-893c-34b967444d26",
       "wikidata": "Q483407",
@@ -11999,7 +12028,8 @@
       "logo_fundo": "claro",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Ramones_Toronto_1976.jpg"
     },
     {
       "nome": "Ratos de Porão",
@@ -12842,8 +12872,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/22bE4uQ6baNwSHPVcDxLCe",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/the-rolling-stones/the-rolling-stones.webp",
+      "foto_credito": "\"Os Rolling Stones no fim do show em Londres, 22 de maio de 2018: Mick Jagger, Ronnie Wood, Keith Richards e Charlie Watts. Foto: Raph_PH, CC BY 2.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "b071f9fa-14b0-4217-8e97-eb41da73f598",
       "wikidata": "Q11036",
@@ -13055,7 +13085,8 @@
       "logo_fundo": "",
       "pais_iso": "GB",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Rolling_Stones_bow_post-show,_London,_22_May_2018_(41437870545).jpg"
     },
     {
       "nome": "The Runaways",
@@ -13079,8 +13110,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/5eTq3PxbOh5vgeRXKNqPyV",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/the-runaways/the-runaways.webp",
+      "foto_credito": "\"The Runaways ao vivo no Brumrock '76, em Birmingham (1976): Joan Jett, Jackie Fox e Lita Ford. Foto: David Johnson, CC BY-SA 2.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "ded0d67a-eb71-4fe9-83c0-1d18b8ed497e",
       "wikidata": "Q908458",
@@ -13152,7 +13183,8 @@
       "logo_fundo": "escuro",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:The_Runaways_at_Brumrock_%2776_(4_of_7).jpg"
     },
     {
       "nome": "Rush",
@@ -13176,8 +13208,8 @@
       "youtube_canal": "UC5C-Asy_myoWCkLEtZR72SA",
       "spotify": "https://open.spotify.com/artist/2Hkut4rAAyrQxRdof7FVJq",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/rush/rush.webp",
+      "foto_credito": "\"Rush ao vivo no The Gorge Amphitheatre (02/07/2011): Alex Lifeson, Neil Peart e Geddy Lee — o trio clássico em palco inteiro. Foto: ArtBrom, CC BY-SA 2.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "534ee493-bfac-4575-a44a-0ae41e2c3fe4",
       "wikidata": "Q203871",
@@ -13307,7 +13339,8 @@
       "logo_fundo": "",
       "pais_iso": "CA",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:RUSH_at_The_Gorge_2011_(5902596844).jpg"
     },
     {
       "nome": "Secos & Molhados",
@@ -13526,8 +13559,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/6JW8wliOEwaDZ231ZY7cf4",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/sepultura/sepultura.webp",
+      "foto_credito": "Sepultura ao vivo no Rockstadt Extreme Fest (Romênia), em 2025, na turnê de despedida — formação da era Derrick Green, com Greyson Nekrutman na bateria. Foto: Nenea hartia, CC BY-SA 4.0.",
       "nomes_na_agenda": [],
       "musicbrainz": "1d93c839-22e7-4f76-ad84-d27039efc048",
       "wikidata": "Q239074",
@@ -13667,7 +13700,8 @@
       "logo_fundo": "claro",
       "pais_iso": "BR",
       "escala": "nacional",
-      "selo": "carreira internacional"
+      "selo": "carreira internacional",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Sepultura_-_Rockstadt_Extreme_Fest_2025_(03.08.2025).01.jpg"
     },
     {
       "nome": "Sex Pistols",
@@ -13689,8 +13723,8 @@
       "youtube_canal": "UCcjWoLUPOkEVhevjI8DB5vQ",
       "spotify": "https://open.spotify.com/artist/1u7kkVrr14iBvrpYnZILJR",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/sex-pistols/sex-pistols.webp",
+      "foto_credito": "\"Sex Pistols ao vivo no Paradiso, Amsterdã (06/01/1977): Paul Cook, Glen Matlock, Johnny Rotten e Steve Jones — a formação original, ainda com Matlock no baixo, antes da entrada de Sid Vicious. Foto: Koen Suyk / Anefo / Nationaal Archief, CC0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "e5db18cb-4b1f-496d-a308-548b611090d3",
       "wikidata": "Q82545",
@@ -13762,7 +13796,8 @@
       "logo_fundo": "escuro",
       "pais_iso": "GB",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Sex_Pistols_in_Paradiso.jpg"
     },
     {
       "nome": "Simple Plan",
@@ -13784,8 +13819,8 @@
       "youtube_canal": "UCKI33Zd-b17rDIcPSv9E_-w",
       "spotify": "https://open.spotify.com/artist/2p4FqHnazRucYQHyDCdBrJ",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/simple-plan/simple-plan.webp",
+      "foto_credito": "\"Simple Plan ao vivo no Rock'n'Heim, Hockenheim (Alemanha), em 23/08/2015 — da esquerda: Sébastien Lefebvre (baixo), Chuck Comeau (bateria, ao fundo), Pierre Bouvier (voz) e Jeff Stinco (guitarra). Foto: Sven Mandel, CC BY-SA 3.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "b345af35-205e-4eca-8006-029e5c20127e",
       "wikidata": "Q485825",
@@ -13855,7 +13890,8 @@
       "logo_fundo": "",
       "pais_iso": "CA",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Simple_Plan_-_Rock'n'Heim_2015_-_2015235144151_2015-08-23_Rock'n'Heim_-_Sven_-_5DS_R_-_0096_-_5DSR1862_mod.jpg"
     },
     {
       "nome": "Siouxsie and the Banshees",
@@ -13879,8 +13915,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/1n65zfwYIj5kKEtNgxUlWb",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/siouxsie-and-the-banshees/siouxsie-and-the-banshees.webp",
+      "foto_credito": "\"Siouxsie Sioux ao vivo em Madri, no Saturday Night Fiber (19/07/2008), em sua fase solo — a voz e o rosto dos Banshees.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "78ea5ea1-3c4d-4b7e-ac5d-68900319ebe2",
       "wikidata": "Q323834",
@@ -14036,7 +14072,8 @@
       "logo_fundo": "",
       "pais_iso": "GB",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Siouxsie-Madrid.jpg"
     },
     {
       "nome": "Sister Rosetta Tharpe",
@@ -14203,8 +14240,8 @@
       "youtube_canal": "UC6WCQjfkWnDWvFfw_YDrq5g",
       "spotify": "https://open.spotify.com/artist/4Cqia9vrAbm7ANXbJGXsTE",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/slash/slash.webp",
+      "foto_credito": "\"Slash ao vivo com o Guns N' Roses no Tottenham Hotspur Stadium, Londres (01/07/2022): cartola, óculos escuros e a Les Paul goldtop. Foto: Kreepin Deth, CC BY-SA 4.0.\"",
       "nomes_na_agenda": [
         "Slash ft. Myles Kennedy"
       ],
@@ -14233,7 +14270,8 @@
       "logo_fundo": "",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Slash_live_in_London_2022.jpg"
     },
     {
       "nome": "Soundgarden",
@@ -14257,8 +14295,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/5xUf6j4upBrXZPg6AI4MRK",
       "bandcamp": "https://soundgarden.bandcamp.com/",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/soundgarden/soundgarden.webp",
+      "foto_credito": "\"Soundgarden ao vivo em 2012, na turnê que marcou a reunião da banda — da esquerda: Kim Thayil, Matt Cameron (ao fundo), Chris Cornell e Ben Shepherd.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "153c9281-268f-4cf3-8938-f5a4593e5df4",
       "wikidata": "Q174817",
@@ -14338,7 +14376,8 @@
       "logo_fundo": "escuro",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Soundgarden_2012.jpg"
     },
     {
       "nome": "System of a Down",
@@ -14362,8 +14401,8 @@
       "youtube_canal": "UC7-YMmnc0ppcWmio8t1WdcA",
       "spotify": "https://open.spotify.com/artist/5eAWCfyUhZtHHtBdNk56l1",
       "bandcamp": "https://systemofadown.bandcamp.com/",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/system-of-a-down/system-of-a-down.webp",
+      "foto_credito": "\"System of a Down ao vivo em Berlim (20/08/2013): Daron Malakian, Serj Tankian, John Dolmayan e Shavo Odadjian — a formação clássica do quarteto armênio-americano, em preto e branco sob os feixes do palco. Foto: madSec, CC BY 2.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "cc0b7089-c08d-4c10-b6b0-873582c17fd6",
       "wikidata": "Q45165",
@@ -14435,7 +14474,8 @@
       "logo_fundo": "claro",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:SoaD-2013-2.jpg"
     },
     {
       "nome": "Titãs",
@@ -14457,8 +14497,8 @@
       "youtube_canal": "UCmeh3Gt12ye2nLIUmYIPZAg",
       "spotify": "https://open.spotify.com/artist/2euX7vCVnJy3TVEGfc0RCl",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/titas/titas.webp",
+      "foto_credito": "\"Titãs ao vivo em 2012: Paulo Miklos, Sérgio Britto, Mário Fabre (bateria, músico de apoio), Branco Mello e Tony Bellotto. Foto: Will Kemet, CC BY 2.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "c1a669b9-30f4-4171-a2a9-a15d9461ca04",
       "wikidata": "Q1808409",
@@ -14578,7 +14618,8 @@
       "logo_fundo": "",
       "pais_iso": "BR",
       "escala": "nacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Tit%C3%A3s2012.jpg"
     },
     {
       "nome": "Tom Zé",
@@ -14860,8 +14901,8 @@
       "youtube_canal": "UCeZHVOA5rP9rHoa7zKCx7kQ",
       "spotify": "https://open.spotify.com/artist/2SmW1lFlBJn4IfBzBZDlSh",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/the-warning/the-warning.webp",
+      "foto_credito": "\"The Warning ao vivo no Sound of Music Festival, em Burlington (Canadá), 2022 — Alejandra Villarreal (baixo), Paulina Villarreal (bateria) e Daniela Villarreal (guitarra e voz). Foto: Tabercil, CC BY-SA 3.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "7f625f35-7e53-4f08-9201-16643979484b",
       "wikidata": "Q20687358",
@@ -14915,7 +14956,8 @@
       "logo_fundo": "",
       "pais_iso": "MX",
       "escala": "internacional",
-      "selo": "independente"
+      "selo": "independente",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:The_Warning_at_Sound_of_Music_2022-3.jpg"
     },
     {
       "nome": "The Who",
@@ -14939,8 +14981,8 @@
       "youtube_canal": "UCq8x90UTaVXcNHuWa6OQgjA",
       "spotify": "https://open.spotify.com/artist/67ea9eGLXYMsO2eYQRui3w",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/the-who/the-who.webp",
+      "foto_credito": "\"Roger Daltrey e Pete Townshend ao vivo no Desert Trip, Indio (Califórnia), 09/10/2016 — os dois membros fundadores remanescentes do The Who em palco. Foto: Raph_PH, CC BY 2.0.\"",
       "nomes_na_agenda": [],
       "musicbrainz": "9fdaa16b-a6c4-4831-b87c-bc9ca8ce7eaa",
       "wikidata": "Q93346",
@@ -15082,7 +15124,8 @@
       "logo_fundo": "",
       "pais_iso": "GB",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:DesertTrip2016-179_(30018567570).jpg"
     },
     {
       "nome": "Type O Negative",
@@ -15104,8 +15147,8 @@
       "youtube_canal": "",
       "spotify": "",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/type-o-negative/type-o-negative.webp",
+      "foto_credito": "\"Type O Negative ao vivo em Berlim, 2007 — Peter Steele ao centro, com Josh Silver, Johnny Kelly e Kenny Hickey. Foto: melle, CC BY-SA 2.0\"",
       "nomes_na_agenda": [],
       "musicbrainz": "a63df8c3-28e4-41db-bac2-c6c6e8ff8f28",
       "wikidata": "",
@@ -15179,7 +15222,8 @@
       "logo_fundo": "",
       "pais_iso": "US",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Type_O_Negative_in_performance_(Columbiahalle,_Berlin_-_15_June_2007).jpg"
     }
   ]
 }
