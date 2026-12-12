@@ -458,35 +458,49 @@
               "estilo": "hardcore/punk/metal autoral",
               "inicio": "1992",
               "instagram": "https://www.instagram.com/euthahardcore/",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/eutha.webp",
+              "foto_credito": "Foto: Johnny Duluti",
+              "foto_fonte": "https://rifferama.com/wp-content/uploads/2016/10/eutha1-730x482.jpg"
             },
             {
               "nome": "Khrophus",
               "estilo": "death metal autoral",
               "inicio": "1993",
               "instagram": "",
-              "site": "www.khrophus.com"
+              "site": "www.khrophus.com",
+              "foto": "/img/cena/bandas/khrophus.webp",
+              "foto_credito": "Divulgação / Khrophus",
+              "foto_fonte": "https://heavymetalonline.com.br/wp-content/uploads/2018/07/Krophus-1024x652.jpg"
             },
             {
               "nome": "Seven Days On Earth",
               "estilo": "rock autoral",
               "inicio": "",
               "instagram": "",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/seven-days-on-earth.webp",
+              "foto_credito": "Divulgação / Seven Days On Earth",
+              "foto_fonte": "https://daletra.site/assets/s/e/v/seven-days-on-earth/_profile-md.webp"
             },
             {
               "nome": "Insalubre",
               "estilo": "hardcore autoral",
               "inicio": "2013",
               "instagram": "",
-              "site": ""
+              "site": "",
+              "logo": "/img/cena/bandas/insalubre-logo.webp",
+              "logo_fundo": "claro"
             },
             {
               "nome": "Skombrus",
               "estilo": "thrash metal autoral",
               "inicio": "2010",
               "instagram": "",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/skombrus.webp",
+              "foto_credito": "Divulgação / Skombrus",
+              "foto_fonte": "https://lacarnemagazine.com/wp-content/uploads/2018/02/skombrus.jpg"
             }
           ],
           "lojas": [
@@ -495,7 +509,9 @@
               "bairro": "Centro Histórico",
               "foco": "Antiguidades e áudio vintage",
               "instagram": "https://www.instagram.com/diana.verani/",
-              "site": " vinis usados — venda e troca"
+              "site": " vinis usados — venda e troca",
+              "logo": "/img/cena/lojas/verani-logo.webp",
+              "logo_fundo": "claro"
             },
             {
               "nome": "Ilha das Letras",
@@ -522,7 +538,9 @@
               "nome": "Ronko's Bar (Bar do Sininho)",
               "bairro": "Aririú (R. Elpídio dos Santos, 30)",
               "programacao": "Bar de rock e motociclistas, com shows de rock ao vivo (Rock Solidário em 31/10/2026, Southland em out/2026)",
-              "status": "Ativa"
+              "status": "Ativa",
+              "logo": "/img/cena/casas/ronkos-bar-logo.webp",
+              "logo_fundo": "claro"
             },
             {
               "nome": "La Madre (La Madre Guarda)",
@@ -534,13 +552,19 @@
               "nome": "Parque da Praia da Barra do Aririú (espaço público)",
               "bairro": "Barra do Aririú",
               "programacao": "Eventos municipais ao ar livre",
-              "status": "Ativo como palco em dez/2026"
+              "status": "Ativo como palco em dez/2026",
+              "foto": "/img/cena/casas/parque-praia-barra-do-aririu.webp",
+              "foto_credito": "Divulgação / QLuz",
+              "foto_fonte": "https://semanario-sc.com.br/hf-conteudo/uploads/posts/2022/08/3987_qluz-monumento-pescadores-parque-barra-do-aririu-jpg.jpg"
             },
             {
               "nome": "The Liffey Brew Pub — unidade Pedra Branca",
               "bairro": "Pedra Branca (R. da Universidade, 90, Passeio Pedra Branca)",
               "programacao": "Brewpub irlandês de cerveja artesanal própria; na origem (2013), som ao vivo de quinta a sábado com \"rock e blues\"",
-              "status": "Ativa em dez/2026 quanto à existência (unidade original de rede de 4 na Grande Florianópolis; site ativo). Ressalva: a programação atual de rock/blues ao vivo não foi reconfirmada em fonte de dez/2026"
+              "status": "Ativa em dez/2026 quanto à existência (unidade original de rede de 4 na Grande Florianópolis; site ativo). Ressalva: a programação atual de rock/blues ao vivo não foi reconfirmada em fonte de dez/2026",
+              "foto": "/img/cena/casas/liffey-brew-pub-pedra-branca.webp",
+              "foto_credito": "Divulgação / The Liffey Brew Pub",
+              "foto_fonte": "https://liffey.com.br/site-novo-hero.jpg"
             }
           ],
           "bandas": [
@@ -549,35 +573,50 @@
               "estilo": "rock autoral (mistura ska, rock, reggae, samba e bossa nova)",
               "inicio": "2018",
               "instagram": "https://www.instagram.com/akanoa.banda/",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/akanoa.webp",
+              "foto_credito": "Divulgação / Akanoá",
+              "foto_fonte": "https://guiafloripa.com.br/wp-content/uploads/2025/10/Foto-AKANOA-scaled.png"
             },
             {
               "nome": "Soul Cream",
               "estilo": "rock autoral (R'n'B, rock, funk, soul e blues)",
               "inicio": "",
               "instagram": "https://www.instagram.com/soulcreamoficial/",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/soul-cream.webp",
+              "foto_credito": "Divulgação / Soul Cream",
+              "foto_fonte": "https://guiafloripa.com.br/wp-content/uploads/2025/10/Foto-Soul-Cream.jpg"
             },
             {
               "nome": "Yaju e os Hipertensos",
               "estilo": "rock autoral",
               "inicio": "",
               "instagram": "https://www.instagram.com/yajueoshipertensos/",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/yaju-e-os-hipertensos.webp",
+              "foto_credito": "Divulgação / Yaju e os Hipertensos",
+              "foto_fonte": "https://guiafloripa.com.br/wp-content/uploads/2025/10/Foto-Yaju-os-Hipertensos-scaled.jpg"
             },
             {
               "nome": "Demorantes",
               "estilo": "rock autoral (power trio)",
               "inicio": "2024",
               "instagram": "https://www.instagram.com/demorantesoficial/",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/demorantes.webp",
+              "foto_credito": "Divulgação / Demorantes",
+              "foto_fonte": "https://guiafloripa.com.br/wp-content/uploads/2025/10/Foto-Demorantes-scaled.jpg"
             },
             {
               "nome": "Cambirela",
               "estilo": "rock alternativo autoral (rock alternativo agridoce / folk rock)",
               "inicio": "2019",
               "instagram": "https://www.instagram.com/cambirela_/",
-              "site": ""
+              "site": "",
+              "foto": "/img/cena/bandas/cambirela.webp",
+              "foto_credito": "Foto: Imperioteca",
+              "foto_fonte": "https://i0.wp.com/groundcast.com.br/wp-content/uploads/2025/09/Cambirela-low.jpg?fit=1200%2C800&ssl=1"
             },
             {
               "nome": "Oficiais do Rock",
