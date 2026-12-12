@@ -3870,15 +3870,14 @@
       "fim": "",
       "estilos": [
         "hard rock",
-        "rock",
         "heavy metal",
         "progressive rock"
       ],
-      "texto": "",
+      "texto": "O Deep Purple nasceu em Hertford, na Inglaterra, em 1968 — Ritchie Blackmore (guitarra), Jon Lord (teclados), Ian Paice (bateria), Rod Evans (voz) e Nick Simper (baixo) — como banda de rock psicodélico e progressivo, e estourou logo na estreia com a versão de \"Hush\", de Joe South. A troca de Evans e Simper por Ian Gillan e Roger Glover, em 1969, formou a Mark II, a formação clássica: Deep Purple in Rock (1970), Fireball (1971) e Machine Head (1972) — o disco de \"Highway Star\", \"Lazy\" e \"Smoke on the Water\", nascida do incêndio do cassino de Montreux —, além do ao vivo Made in Japan (1972), ajudaram a fundar o hard rock e o heavy metal e colocaram a banda, ao lado de Led Zeppelin e Black Sabbath, na \"trindade profana\" do rock pesado britânico. Com David Coverdale e Glenn Hughes (Mark III) vieram Burn e Stormbringer, ambos de 1974; com Tommy Bolin (Mark IV), Come Taste the Band (1975) — e o fim, em 1976, meses antes da morte de Bolin. A Mark II voltou em 1984 com Perfect Strangers, perdeu Gillan para Joe Lynn Turner em 1989 (Slaves and Masters) e o recuperou em 1992; Blackmore saiu de vez em 1993, no meio da turnê, Joe Satriani cobriu as datas como guitarrista de turnê e Steve Morse assumiu em 1994, ficando 28 anos — o guitarrista que mais durou na banda. Jon Lord se aposentou em 2002 (morreu em 2012), substituído por Don Airey, e a era com o produtor Bob Ezrin rendeu Now What?! (2013), inFinite (2017), Whoosh! (2020) e o disco de covers Turning to Crime (2021). Com a saída de Morse em 2022, Simon McBride assumiu a guitarra na Mark IX: =1 (2024) e SPLAT! (2026), o 24º álbum de estúdio. Induzida ao Rock and Roll Hall of Fame em 2016, com mais de 100 milhões de discos vendidos, a banda segue em turnê mundial — e o Brasil é parada histórica: 77 shows no país desde 1991, incluindo o Rock in Rio de 2024.",
       "site": "https://deeppurple.com/",
       "instagram": "https://www.instagram.com/deeppurple_official/",
-      "youtube": "https://www.youtube.com/channel/UC3SF_Sa_dVWQ09m88nvsXrg",
-      "youtube_canal": "UC3SF_Sa_dVWQ09m88nvsXrg",
+      "youtube": "https://www.youtube.com/channel/UChFONkdHg3zrt3zaHmx1bKA",
+      "youtube_canal": "UChFONkdHg3zrt3zaHmx1bKA",
       "spotify": "https://open.spotify.com/artist/568ZhdwyaiCyOGJRtNYhWf",
       "bandcamp": "",
       "foto": "/img/bandas/deep-purple/deep-purple.webp",
@@ -3911,6 +3910,12 @@
           "nome": "Ritchie Blackmore",
           "funcao": "guitarra",
           "desde": "1968",
+          "ate": "1975"
+        },
+        {
+          "nome": "Ritchie Blackmore",
+          "funcao": "guitarra",
+          "desde": "1984",
           "ate": "1993"
         },
         {
@@ -3923,12 +3928,30 @@
           "nome": "Ian Gillan",
           "funcao": "gaita, voz, percussão",
           "desde": "1969",
+          "ate": "1973"
+        },
+        {
+          "nome": "Ian Gillan",
+          "funcao": "gaita, voz, percussão",
+          "desde": "1984",
+          "ate": "1989"
+        },
+        {
+          "nome": "Ian Gillan",
+          "funcao": "gaita, voz, percussão",
+          "desde": "1992",
           "ate": ""
         },
         {
           "nome": "Roger Glover",
           "funcao": "baixo",
           "desde": "1969",
+          "ate": "1973"
+        },
+        {
+          "nome": "Roger Glover",
+          "funcao": "baixo",
+          "desde": "1984",
           "ate": ""
         },
         {
@@ -3957,7 +3980,7 @@
         },
         {
           "nome": "Joe Satriani",
-          "funcao": "guitarra",
+          "funcao": "guitarra (turnê)",
           "desde": "1993",
           "ate": "1994"
         },
@@ -3982,11 +4005,11 @@
       ],
       "discografia": [
         {
-          "titulo": "The Book of Taliesyn",
+          "titulo": "Shades of Deep Purple",
           "ano": "1968"
         },
         {
-          "titulo": "Shades of Deep Purple",
+          "titulo": "The Book of Taliesyn",
           "ano": "1968"
         },
         {
@@ -4010,11 +4033,11 @@
           "ano": "1973"
         },
         {
-          "titulo": "Stormbringer",
+          "titulo": "Burn",
           "ano": "1974"
         },
         {
-          "titulo": "Burn",
+          "titulo": "Stormbringer",
           "ano": "1974"
         },
         {
@@ -6694,10 +6717,9 @@
       "estilos": [
         "heavy metal",
         "nwobhm",
-        "metal",
         "hard rock"
       ],
-      "texto": "",
+      "texto": "O Judas Priest nasceu em Birmingham, em 1969, primeiro como a banda de curta duração do vocalista Al Atkins e, a partir de 1970, em torno do núcleo do guitarrista K. K. Downing e do baixista Ian Hill, que adotou o nome. A chegada de Rob Halford (1973) e do segundo guitarrista Glenn Tipton (1974) fechou a identidade: o ataque de guitarras gêmeas de Downing e Tipton, a voz operística de Halford — o “Metal God” — e o visual de couro e tachas que virou o uniforme do heavy metal. Depois da estreia modesta com *Rocka Rolla* (1974) e do cultuado *Sad Wings of Destiny* (1976), a banda afiou o som em *Stained Class* e *Killing Machine* (1978) e estourou no mundo com *British Steel* (1980), de “Breaking the Law” e “Living After Midnight”. Vieram o sucesso nos EUA de *Screaming for Vengeance* (1982) e *Defenders of the Faith* (1984), a fase sintetizada e polêmica de *Turbo* (1986) e a consagração definitiva com *Painkiller* (1990), obra-prima de velocidade e técnica já com o baterista Scott Travis. Halford saiu em 1992; a era Tim “Ripper” Owens (*Jugulator*, 1997; *Demolition*, 2001) manteve a banda viva até a reunião de 2003, registrada em *Angel of Retribution* (2005) e no conceitual *Nostradamus* (2008). Downing se aposentou em 2011 e foi substituído por Richie Faulkner, que rejuvenesceu a banda em *Redeemer of Souls* (2014), *Firepower* (2018) e *Invincible Shield* (2024). Desde 2018, Tipton — membro oficial — limita as turnês por causa do Parkinson, com o produtor Andy Sneap na guitarra ao vivo. Induzido ao Rock & Roll Hall of Fame em 2022, o Priest sofreu em outubro de 2026 a baixa de Ian Hill, único músico presente em todos os 19 discos de estúdio, aposentado por problemas de artrite e substituído por Davey Rimmer (Uriah Heep); um novo álbum, já com as linhas de baixo de Hill gravadas, é esperado para 2027.",
       "site": "https://www.judaspriest.com/",
       "instagram": "https://www.instagram.com/judaspriest/",
       "youtube": "https://www.youtube.com/channel/UC48vpdaG8NDvEGLj11XPPZQ",
@@ -6716,7 +6738,7 @@
           "nome": "Al Atkins",
           "funcao": "voz",
           "desde": "1969",
-          "ate": "1972"
+          "ate": "1973"
         },
         {
           "nome": "Bruno Stapenhill",
@@ -6743,28 +6765,34 @@
           "ate": "2026"
         },
         {
-          "nome": "Kenneth Downing",
+          "nome": "K. K. Downing",
           "funcao": "guitarra",
           "desde": "1970",
           "ate": "2011"
         },
         {
-          "nome": "Alan Moore",
+          "nome": "John Ellis",
           "funcao": "bateria, percussão",
-          "desde": "1971",
-          "ate": "1977"
+          "desde": "1970",
+          "ate": "1971"
         },
         {
-          "nome": "Chris Campbell",
+          "nome": "Alan Moore",
           "funcao": "bateria, percussão",
           "desde": "1971",
           "ate": "1972"
         },
         {
-          "nome": "John Ellis",
+          "nome": "Chris Campbell",
           "funcao": "bateria, percussão",
-          "desde": "1971",
-          "ate": "1971"
+          "desde": "1972",
+          "ate": "1973"
+        },
+        {
+          "nome": "Rob Halford",
+          "funcao": "voz",
+          "desde": "1973",
+          "ate": "1992"
         },
         {
           "nome": "John Hinch",
@@ -6773,28 +6801,28 @@
           "ate": "1975"
         },
         {
-          "nome": "Rob Halford",
-          "funcao": "voz",
-          "desde": "1973",
-          "ate": ""
-        },
-        {
           "nome": "Glenn Tipton",
           "funcao": "guitarra, teclados, sintetizador",
           "desde": "1974",
           "ate": ""
         },
         {
+          "nome": "Alan Moore",
+          "funcao": "bateria, percussão",
+          "desde": "1975",
+          "ate": "1977"
+        },
+        {
+          "nome": "Simon Phillips",
+          "funcao": "bateria, percussão (sessão)",
+          "desde": "1977",
+          "ate": "1977"
+        },
+        {
           "nome": "Les Binks",
           "funcao": "bateria, percussão",
           "desde": "1977",
           "ate": "1979"
-        },
-        {
-          "nome": "Simon Phillips",
-          "funcao": "bateria, percussão",
-          "desde": "1977",
-          "ate": "1977"
         },
         {
           "nome": "Dave Holland",
@@ -6815,9 +6843,21 @@
           "ate": "2003"
         },
         {
+          "nome": "Rob Halford",
+          "funcao": "voz",
+          "desde": "2003",
+          "ate": ""
+        },
+        {
           "nome": "Richie Faulkner",
           "funcao": "guitarra",
           "desde": "2011",
+          "ate": ""
+        },
+        {
+          "nome": "Andy Sneap",
+          "funcao": "guitarra (ao vivo)",
+          "desde": "2018",
           "ate": ""
         },
         {
@@ -6841,11 +6881,11 @@
           "ano": "1977"
         },
         {
-          "titulo": "Killing Machine",
+          "titulo": "Stained Class",
           "ano": "1978"
         },
         {
-          "titulo": "Stained Class",
+          "titulo": "Killing Machine",
           "ano": "1978"
         },
         {
@@ -13071,15 +13111,14 @@
       "inicio": "1962",
       "fim": "",
       "estilos": [
-        "rock",
         "blues rock",
         "classic rock",
         "psychedelic rock"
       ],
-      "texto": "",
+      "texto": "Formados em Londres em 1962, os Rolling Stones são a banda em atividade mais longeva do rock: nasceram tocando blues e R&B de Chicago nos clubes londrinos, viraram o contraponto sujo e perigoso dos Beatles e emplacaram a sequência Beggars Banquet, Let It Bleed, Sticky Fingers e Exile on Main St., quatro dos discos mais influentes do gênero. Mick Jagger e Keith Richards seguem à frente da banda mais de seis décadas depois, com Ronnie Wood na guitarra desde 1975; nem a morte de Charlie Watts, em 2021, encerrou a história — com Steve Jordan na bateria dos shows, eles lançaram Hackney Diamonds (2023), o primeiro álbum de inéditas em 18 anos, e Foreign Tongues (2026), o 15º disco deles no topo da parada britânica.",
       "site": "https://www.rollingstones.com/",
       "instagram": "https://www.instagram.com/therollingstones/",
-      "youtube": "",
+      "youtube": "https://www.youtube.com/@therollingstones",
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/22bE4uQ6baNwSHPVcDxLCe",
       "bandcamp": "",
@@ -13092,28 +13131,16 @@
       "foto_url": "",
       "integrantes": [
         {
-          "nome": "Bill Wyman",
-          "funcao": "backing vocal, baixo, teclados, marimba, percussão",
-          "desde": "1962",
-          "ate": "1993"
-        },
-        {
           "nome": "Brian Jones",
           "funcao": "acordeão, violão, autoharp, backing vocal, baixo, violoncelo, guitarra, saltério, gaita, teclados, bandolim, marimba, percussão, flauta doce, saxofone, sitar, guitarra slide",
           "desde": "1962",
           "ate": "1969"
         },
         {
-          "nome": "Dick Taylor",
-          "funcao": "baixo",
+          "nome": "Mick Jagger",
+          "funcao": "violão, backing vocal, baixo, guitarra, gaita, teclados, voz, percussão",
           "desde": "1962",
-          "ate": "1962"
-        },
-        {
-          "nome": "Ian Stewart",
-          "funcao": "teclados, percussão",
-          "desde": "1962",
-          "ate": "1985"
+          "ate": ""
         },
         {
           "nome": "Keith Richards",
@@ -13122,16 +13149,28 @@
           "ate": ""
         },
         {
-          "nome": "Mick Avory",
-          "funcao": "bateria",
+          "nome": "Ian Stewart",
+          "funcao": "teclados, percussão",
+          "desde": "1962",
+          "ate": "1985"
+        },
+        {
+          "nome": "Dick Taylor",
+          "funcao": "baixo",
           "desde": "1962",
           "ate": "1962"
         },
         {
-          "nome": "Mick Jagger",
-          "funcao": "violão, backing vocal, baixo, guitarra, gaita, teclados, voz, percussão",
+          "nome": "Bill Wyman",
+          "funcao": "backing vocal, baixo, teclados, marimba, percussão",
           "desde": "1962",
-          "ate": ""
+          "ate": "1993"
+        },
+        {
+          "nome": "Mick Avory",
+          "funcao": "bateria",
+          "desde": "1962",
+          "ate": "1962"
         },
         {
           "nome": "Tony Chapman",
@@ -13159,31 +13198,35 @@
         },
         {
           "nome": "Darryl Jones",
-          "funcao": "baixo",
+          "funcao": "baixo (turnê)",
           "desde": "1994",
           "ate": ""
         },
         {
           "nome": "Steve Jordan",
-          "funcao": "bateria",
+          "funcao": "bateria (turnê)",
           "desde": "2021",
           "ate": ""
         },
         {
           "nome": "Chanel Haynes",
-          "funcao": "",
-          "desde": "",
+          "funcao": "backing vocal (turnê)",
+          "desde": "2022",
           "ate": ""
         }
       ],
       "discografia": [
         {
+          "titulo": "England’s Newest Hit Makers",
+          "ano": "1964"
+        },
+        {
           "titulo": "12 × 5",
           "ano": "1964"
         },
         {
-          "titulo": "England’s Newest Hit Makers",
-          "ano": "1964"
+          "titulo": "The Rolling Stones No. 2",
+          "ano": "1965"
         },
         {
           "titulo": "The Rolling Stones, Now!",
@@ -13191,10 +13234,6 @@
         },
         {
           "titulo": "Out of Our Heads",
-          "ano": "1965"
-        },
-        {
-          "titulo": "The Rolling Stones No. 2",
           "ano": "1965"
         },
         {
@@ -13206,11 +13245,11 @@
           "ano": "1966"
         },
         {
-          "titulo": "Their Satanic Majesties Request",
+          "titulo": "Between the Buttons",
           "ano": "1967"
         },
         {
-          "titulo": "Between the Buttons",
+          "titulo": "Their Satanic Majesties Request",
           "ano": "1967"
         },
         {
@@ -13763,10 +13802,10 @@
         "death metal",
         "heavy metal"
       ],
-      "texto": "",
+      "texto": "O Sepultura nasceu em Belo Horizonte em 1984, fundado pelos irmãos Max e Igor Cavalera, e se tornou a maior banda de metal da América do Sul. Depois do split EP Bestial Devastation (1985, com o Overdose) e dos primeiros discos pela Cogumelo — Morbid Visions (1986) e Schizophrenia (1987), já com Andreas Kisser na guitarra —, a banda assinou com a Roadrunner e rompeu a fronteira do metal brasileiro: Beneath the Remains (1989), Arise (1991) e Chaos A.D. (1993) fizeram do quarteto nome mundial do thrash e do groove metal, e Roots (1996), gravado com a tribo Xavante e percussionistas brasileiros, virou um marco do metal dos anos 90. Max Cavalera saiu em 1996; o americano Derrick Green assumiu o vocal em 1997 e, com Kisser e o baixista Paulo Jr. — o único presente do primeiro ao último dia —, sustentou a banda dali até Quadra (2020), o 15º e último álbum de estúdio, passando pela bateria de Igor (até 2006), Jean Dolabella, Eloy Casagrande e, na reta final, Greyson Nekrutman. Em 2024, aos 40 anos de estrada, o Sepultura abriu a turnê de despedida Celebrating Life Through Death e encerrou a carreira em 07/11/2026, num último show em São Paulo — deixando um álbum ao vivo da turnê anunciado para 2027 e um legado que colocou o Brasil no mapa do metal para sempre.",
       "site": "https://www.sepultura.com.br/",
       "instagram": "https://www.instagram.com/sepultura/",
-      "youtube": "https://www.youtube.com/sepultura",
+      "youtube": "https://www.youtube.com/@sepultura",
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/6JW8wliOEwaDZ231ZY7cf4",
       "bandcamp": "",
@@ -13775,26 +13814,20 @@
       "nomes_na_agenda": [],
       "musicbrainz": "1d93c839-22e7-4f76-ad84-d27039efc048",
       "wikidata": "Q239074",
-      "ativa": true,
+      "ativa": false,
       "foto_url": "",
       "integrantes": [
+        {
+          "nome": "Max Cavalera",
+          "funcao": "voz, guitarra",
+          "desde": "1984",
+          "ate": "1996"
+        },
         {
           "nome": "Igor Cavalera",
           "funcao": "bateria",
           "desde": "1984",
           "ate": "2006"
-        },
-        {
-          "nome": "Jairo Guedz",
-          "funcao": "guitarra",
-          "desde": "1984",
-          "ate": "1986"
-        },
-        {
-          "nome": "Max Cavalera",
-          "funcao": "voz, guitarra",
-          "desde": "1984",
-          "ate": "1997"
         },
         {
           "nome": "Paulo Jr.",
@@ -13809,9 +13842,15 @@
           "ate": "1985"
         },
         {
+          "nome": "Jairo Guedz",
+          "funcao": "guitarra",
+          "desde": "1985",
+          "ate": "1987"
+        },
+        {
           "nome": "Andreas Kisser",
           "funcao": "guitarra",
-          "desde": "1986",
+          "desde": "1987",
           "ate": "2026"
         },
         {
@@ -13840,10 +13879,6 @@
         }
       ],
       "discografia": [
-        {
-          "titulo": "Século X.X. / Bestial Devastation",
-          "ano": "1985"
-        },
         {
           "titulo": "Morbid Visions",
           "ano": "1986"
@@ -14699,9 +14734,10 @@
       "fim": "",
       "estilos": [
         "pop rock",
-        "punk rock"
+        "pós-punk",
+        "rock alternativo"
       ],
-      "texto": "",
+      "texto": "Os Titãs se formaram em 1981 em São Paulo, no encontro de colegas do Colégio Equipe que começaram como Titãs do Iê-Iê e estrearam em disco em 1984 já com nove integrantes e vários deles dividindo os vocais. A consagração veio com Cabeça Dinossauro (1986), o disco de “Polícia”, “Homem Primata” e “Bichos Escrotos” que virou a bíblia do rock brasileiro dos anos 80, seguido de Jesus Não Tem Dentes no País dos Banguelas (1987) e de Õ Blésq Blom (1989), o de “Flores”. Daí em diante, a história da banda é também a das suas perdas e reinvenções: Arnaldo Antunes saiu em 1992, o guitarrista Marcelo Fromer morreu atropelado em 2001, Nando Reis deixou o grupo em 2002, Charles Gavin em 2010 e Paulo Miklos em 2016 — e a cada baixa os Titãs responderam com um disco, do peso de Titanomaquia (1993) e Nheengatu (2014) ao sucesso popular de A Melhor Banda de Todos os Tempos da Última Semana (2001), o de “Epitáfio”. Desde 2016 seguem como o trio Branco Mello, Sérgio Britto e Tony Bellotto, que lançou Doze Flores Amarelas (2018) e Olho Furta-Cor (2022); em 2023–2024, a turnê Titãs Encontro reuniu os sete integrantes clássicos vivos nos maiores palcos do país, como episódio de celebração, sem desfazer o trio. São 17 álbuns de estúdio em quatro décadas — poucas bandas brasileiras atravessaram tantas formações sem parar.",
       "site": "https://www.titas.net/",
       "instagram": "https://www.instagram.com/titasoficial/",
       "youtube": "https://www.youtube.com/channel/UCmeh3Gt12ye2nLIUmYIPZAg",
@@ -14718,27 +14754,57 @@
       "integrantes": [
         {
           "nome": "Arnaldo Antunes",
-          "funcao": "",
+          "funcao": "voz",
           "desde": "1981",
           "ate": "1992"
         },
         {
+          "nome": "Branco Mello",
+          "funcao": "voz, baixo",
+          "desde": "1981",
+          "ate": ""
+        },
+        {
+          "nome": "Ciro Pessoa",
+          "funcao": "voz",
+          "desde": "1981",
+          "ate": "1984"
+        },
+        {
           "nome": "Marcelo Fromer",
-          "funcao": "",
+          "funcao": "guitarra",
           "desde": "1981",
           "ate": "2001"
         },
         {
+          "nome": "Tony Bellotto",
+          "funcao": "guitarra",
+          "desde": "1981",
+          "ate": ""
+        },
+        {
           "nome": "Nando Reis",
-          "funcao": "",
+          "funcao": "baixo, voz",
           "desde": "1981",
           "ate": "2002"
         },
         {
           "nome": "Paulo Miklos",
-          "funcao": "",
+          "funcao": "voz, saxofone",
+          "desde": "1981",
+          "ate": "2016"
+        },
+        {
+          "nome": "Sérgio Britto",
+          "funcao": "teclados, voz",
           "desde": "1981",
           "ate": ""
+        },
+        {
+          "nome": "André Jung",
+          "funcao": "bateria",
+          "desde": "1981",
+          "ate": "1985"
         },
         {
           "nome": "Charles Gavin",
@@ -14747,9 +14813,9 @@
           "ate": "2010"
         },
         {
-          "nome": "Branco Mello",
-          "funcao": "",
-          "desde": "",
+          "nome": "Mário Fabre",
+          "funcao": "bateria (apoio)",
+          "desde": "2010",
           "ate": ""
         }
       ],
@@ -14763,15 +14829,11 @@
           "ano": "1985"
         },
         {
-          "titulo": "Cabeça dinossauro",
-          "ano": "1986"
-        },
-        {
           "titulo": "Cabeça Dinossauro",
           "ano": "1986"
         },
         {
-          "titulo": "Jesus não tem dentes no país dos banguelas",
+          "titulo": "Jesus Não Tem Dentes no País dos Banguelas",
           "ano": "1987"
         },
         {
@@ -14779,7 +14841,7 @@
           "ano": "1989"
         },
         {
-          "titulo": "Tudo ao mesmo tempo agora",
+          "titulo": "Tudo ao Mesmo Tempo Agora",
           "ano": "1991"
         },
         {
@@ -14791,19 +14853,23 @@
           "ano": "1995"
         },
         {
-          "titulo": "As dez mais",
+          "titulo": "Volume Dois",
+          "ano": "1998"
+        },
+        {
+          "titulo": "As Dez Mais",
           "ano": "1999"
         },
         {
-          "titulo": "A melhor banda de todos os tempos da última semana",
+          "titulo": "A Melhor Banda de Todos os Tempos da Última Semana",
           "ano": "2001"
         },
         {
-          "titulo": "Como estão vocês?",
+          "titulo": "Como Estão Vocês?",
           "ano": "2003"
         },
         {
-          "titulo": "Sacos plásticos",
+          "titulo": "Sacos Plásticos",
           "ano": "2009"
         },
         {
@@ -14811,7 +14877,7 @@
           "ano": "2014"
         },
         {
-          "titulo": "Doze flores amarelas",
+          "titulo": "Doze Flores Amarelas",
           "ano": "2018"
         },
         {
@@ -14819,7 +14885,7 @@
           "ano": "2021"
         },
         {
-          "titulo": "Olho furta-cor",
+          "titulo": "Olho Furta-Cor",
           "ano": "2022"
         }
       ],
@@ -15180,12 +15246,12 @@
       "inicio": "1964-02",
       "fim": "",
       "estilos": [
-        "rock",
         "hard rock",
-        "classic rock",
+        "art rock",
+        "power pop",
         "mod"
       ],
-      "texto": "",
+      "texto": "Formado em Londres em 1964, o The Who é uma das bandas mais influentes da história do rock: a formação clássica — Roger Daltrey (voz), Pete Townshend (guitarra e principal compositor), John Entwistle (baixo) e Keith Moon (bateria) — juntou a energia da cena mod, shows famosos pela destruição de instrumentos e uma ambição conceitual rara, nas óperas rock Tommy (1969) e Quadrophenia (1973) e no clássico Who's Next (1971). Keith Moon morreu em 1978 e foi substituído por Kenney Jones; John Entwistle morreu em 2002, e desde então Daltrey e Townshend mantêm a banda com músicos de turnê, lançando Endless Wire (2006) e WHO (2019) e se despedindo dos palcos norte-americanos com a turnê The Song Is Over, em 2025.",
       "site": "https://www.thewho.com/",
       "instagram": "https://www.instagram.com/officialthewho/",
       "youtube": "https://www.youtube.com/channel/UCq8x90UTaVXcNHuWa6OQgjA",
@@ -15234,7 +15300,7 @@
           "nome": "Kenney Jones",
           "funcao": "bateria",
           "desde": "1978",
-          "ate": "1985"
+          "ate": "1988"
         },
         {
           "nome": "John “Rabbit” Bundrick",
@@ -15258,24 +15324,36 @@
           "nome": "Pino Palladino",
           "funcao": "baixo",
           "desde": "2002",
-          "ate": ""
+          "ate": "2016"
         },
         {
           "nome": "Chris Stainton",
           "funcao": "teclados",
           "desde": "2012",
-          "ate": ""
+          "ate": "2012"
         },
         {
           "nome": "Frank Simes",
           "funcao": "teclados",
           "desde": "2012",
-          "ate": ""
+          "ate": "2017"
         },
         {
           "nome": "Loren Gold",
           "funcao": "teclados",
           "desde": "2012",
+          "ate": ""
+        },
+        {
+          "nome": "Jon Button",
+          "funcao": "baixo",
+          "desde": "2017",
+          "ate": ""
+        },
+        {
+          "nome": "Scott Devours",
+          "funcao": "bateria",
+          "desde": "2025",
           "ate": ""
         }
       ],
@@ -15351,19 +15429,19 @@
         "gothic metal",
         "doom metal"
       ],
-      "texto": "",
-      "site": "",
-      "instagram": "",
-      "youtube": "",
-      "youtube_canal": "",
-      "spotify": "",
-      "bandcamp": "",
+      "texto": "O Type O Negative nasceu no Brooklyn, Nova York, em 1989, quando Peter Steele — baixista, vocalista e compositor de voz cavernosa e humor negro — montou a banda com os amigos Kenny Hickey (guitarra), Josh Silver (teclados) e Sal Abruscato (bateria), logo depois do fim do Carnivore. Contratados pela Roadrunner, estrearam com o doom arrastado e raivoso de *Slow, Deep and Hard* (1991) e aprontaram a farsa mais famosa do metal com *The Origin of the Feces* (1992), um \"álbum ao vivo\" gravado num porão, com plateia inventada. A virada veio com *Bloody Kisses* (1993), de \"Black No. 1\" e \"Christian Woman\" — o primeiro disco da Roadrunner a alcançar platina nos Estados Unidos. Abruscato saiu para o Life of Agony e o técnico de bateria Johnny Kelly assumiu as baquetas, estreando em disco no atmosférico *October Rust* (1996), disco de ouro com \"Love You to Death\". *World Coming Down* (1999), escrito depois de uma sequência de mortes na família de Steele, é o álbum mais sombrio da banda; *Life Is Killing Me* (2003) trouxe \"I Don't Wanna Be Me\", e *Dead Again* (2007), já pela SPV/Steamhammer, foi o último — e o de melhor estreia nas paradas americanas. Em 14 de abril de 2010, Peter Steele morreu aos 48 anos; meses depois, os integrantes restantes confirmaram que o Type O Negative não continuaria sem ele.",
+      "site": "https://typeonegative.net/",
+      "instagram": "https://www.instagram.com/typeonegativeofficial/",
+      "youtube": "https://www.youtube.com/channel/UC4nQA4NX8FXklISTmga-yqw",
+      "youtube_canal": "UC4nQA4NX8FXklISTmga-yqw",
+      "spotify": "https://open.spotify.com/artist/0blJzvevdXrp21YeI2vbco",
+      "bandcamp": "https://typeonegativeofficial.bandcamp.com/",
       "foto": "/img/bandas/type-o-negative/type-o-negative.webp",
       "foto_credito": "\"Type O Negative ao vivo em Berlim, 2007 — Peter Steele ao centro, com Josh Silver, Johnny Kelly e Kenny Hickey. Foto: melle, CC BY-SA 2.0\"",
       "nomes_na_agenda": [],
       "musicbrainz": "a63df8c3-28e4-41db-bac2-c6c6e8ff8f28",
-      "wikidata": "",
-      "ativa": true,
+      "wikidata": "Q633405",
+      "ativa": false,
       "foto_url": "",
       "integrantes": [
         {
@@ -15401,10 +15479,6 @@
         {
           "titulo": "Slow, Deep and Hard",
           "ano": "1991"
-        },
-        {
-          "titulo": "The Origin of the Feces",
-          "ano": "1992"
         },
         {
           "titulo": "Bloody Kisses",
