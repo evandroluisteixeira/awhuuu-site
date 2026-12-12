@@ -749,8 +749,8 @@
       "youtube_canal": "UCBvvDkUutlYUwXRGYKSfDNQ",
       "spotify": "",
       "bandcamp": "https://aranduarakuaa.bandcamp.com/",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/arandu-arakuaa/arandu-arakuaa.webp",
+      "foto_credito": "Arandu Arakuaa em sua formação atual: Guilherme Cezario, Zândhio Huku, João Mancha e Andressa Barbosa. Foto: Divulgação / Arandu Arakuaa",
       "nomes_na_agenda": [],
       "musicbrainz": "5147f448-03d2-408b-b02b-20a27ec98030",
       "wikidata": "",
@@ -777,7 +777,8 @@
       "logo_fundo": "",
       "pais_iso": "BR",
       "escala": "nacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://agenciadenoticias.uniceub.br/cultura/banda-de-heavy-metal-do-recanto-das-emas-denuncia-violencias-contra-povos-indigenas-em-3-linguas/"
     },
     {
       "nome": "Arch Enemy",
@@ -6629,8 +6630,8 @@
       "youtube_canal": "UCMnHk6_QgQT1KQkbUlxhTYw",
       "spotify": "https://open.spotify.com/artist/432R46LaYsJZV2Gmc4jUV5",
       "bandcamp": "https://joydivisionvinyl.bandcamp.com/",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/joy-division/joy-division.webp",
+      "foto_credito": "Joy Division ao vivo no Bowdon Vale Youth Club, Altrincham, 1979 — Peter Hook, Stephen Morris, Ian Curtis e Bernard Sumner. Foto: Martin O'Neill / Divulgação (Warner Music/Rhino)",
       "nomes_na_agenda": [],
       "musicbrainz": "9a58fda3-f4ed-4080-a3a5-f457aac9fcdd",
       "wikidata": "Q172763",
@@ -6678,7 +6679,8 @@
       "logo_fundo": "claro",
       "pais_iso": "GB",
       "escala": "internacional",
-      "selo": ""
+      "selo": "",
+      "foto_fonte": "https://shorefire.com/releases/entry/joy-division-announce-eternal-live-their-first-official-collection-of-live-concert-recordings"
     },
     {
       "nome": "Judas Priest",
