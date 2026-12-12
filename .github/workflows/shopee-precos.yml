@@ -1,0 +1,52 @@
+# Preços da Shopee das ofertas do site (kits de presente, catálogo, achados), segunda e quinta, sem créditos do Claude.
+# Lê pela API de afiliados (mesmos segredos da Vitrine Shopee) e grava src/_data/precos_shopee.json; lib/precos.js
+# usa esse preço por 10 dias. Criado em 12/12/2026 porque os kits ficavam sem "Tudo junto" com preço da Shopee vencido.
+# Ofertas que não deu para ler aparecem como aviso (amarelo) no resumo da execução.
+name: Preços da Shopee
+
+on:
+  schedule:
+    - cron: "17 10 * * 1,4"   # segunda e quinta, por volta das 7h17 de Brasília (depois de Preços e estoque)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: shopee
+  cancel-in-progress: false
+
+jobs:
+  precos-shopee:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Ler preços da Shopee
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+        run: python scripts/shopee_precos.py
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - name: Conferir se o site compila
+        run: npm ci && npx @11ty/eleventy --quiet
+      - name: Gravar e publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -N src/_data/precos_shopee.json
+          if git diff --quiet src/_data/precos_shopee.json; then echo "Nada mudou."; exit 0; fi
+          git config user.name "shopee-awhuuu[bot]"
+          git config user.email "shopee@awhuuu.com.br"
+          git add src/_data/precos_shopee.json
+          git commit -m "Preços da Shopee: leitura de $(date +%d/%m)"
+          git pull --rebase -q origin main
+          git push
+          gh workflow run deploy.yml --ref main
