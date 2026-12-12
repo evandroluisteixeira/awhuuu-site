@@ -4371,7 +4371,11 @@
           "integrante": "Elvis Presley",
           "instrumento": "violão",
           "equipamento": "Martin 000-18 de 1936 (1954), Martin D-18 de 1942 (1954–1955) e Martin D-28 de 1955, a da capa do disco de estreia",
-          "fonte": "https://en.wikipedia.org/wiki/Elvis_Presley%27s_guitars"
+          "fonte": "https://en.wikipedia.org/wiki/Elvis_Presley%27s_guitars",
+          "imagem": "/img/bandas/elvis-presley/setup-martin-d28.webp",
+          "imagem_alt": "Violão Martin D-28",
+          "imagem_credito": "Um Martin D-28, o modelo (ilustrativa; o D-28 de 1955 de Elvis não é este exemplar). Foto: IchiroNakagawa, CC BY-SA 4.0, via Wikimedia Commons",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Martin_D-28.jpg"
         },
         {
           "integrante": "Elvis Presley",
