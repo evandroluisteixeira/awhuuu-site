@@ -1307,8 +1307,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/3WrFJ7ztbogyGnTHbHJFl2",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/the-beatles/the-beatles.webp",
+      "foto_credito": "Os Beatles no palco do Ed Sullivan Show, Nova York, fevereiro de 1964. Foto: Bernard Gotfryd / Library of Congress — domínio público, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d",
       "wikidata": "Q1299",
@@ -1419,37 +1419,61 @@
           "nome": "Hamburgo, Alemanha",
           "anos": "1960–1962",
           "nota": "Cinco temporadas no Indra, no Kaiserkeller, no Top Ten e no Star-Club, mais de 250 noites com sets de horas.",
-          "fonte": "https://en.wikipedia.org/wiki/The_Beatles"
+          "fonte": "https://en.wikipedia.org/wiki/The_Beatles",
+          "imagem": "/img/bandas/the-beatles/lugar-indra-club-hamburg.webp",
+          "imagem_alt": "A fachada do Indra Club, em Hamburgo",
+          "imagem_credito": "O Indra Club, em Hamburgo, a primeira casa da banda na Alemanha, em 2024. Foto: JeanPaulGRingault, CC0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:The_Indra_Club,_Hamburg,_in_2024.jpg"
         },
         {
           "nome": "Cavern Club, Liverpool",
           "anos": "1961–1963",
           "nota": "292 apresentações pela conta do clube, a última em 3/8/1963. Foi ali que Brian Epstein os viu pela primeira vez, em 9/11/1961.",
-          "fonte": "https://en.wikipedia.org/wiki/The_Beatles"
+          "fonte": "https://en.wikipedia.org/wiki/The_Beatles",
+          "imagem": "/img/bandas/the-beatles/lugar-cavern-club.webp",
+          "imagem_alt": "A entrada do Cavern Club, na Mathew Street",
+          "imagem_credito": "O Cavern Club hoje: a casa foi reconstruída em 1984, em parte com os tijolos do porão original. Foto: Alankang, CC BY-SA 4.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:The_Cavern_Club,_Liverpool,_2013-07-01.jpg"
         },
         {
           "nome": "Ed Sullivan Show, Nova York",
           "anos": "9/2/1964",
           "nota": "Audiência estimada em 73 milhões de pessoas, o marco zero da Invasão Britânica.",
-          "fonte": "https://en.wikipedia.org/wiki/The_Beatles"
+          "fonte": "https://en.wikipedia.org/wiki/The_Beatles",
+          "imagem": "/img/bandas/the-beatles/foto-chegada-jfk-1964.webp",
+          "imagem_alt": "Os quatro descendo a escada do avião no aeroporto JFK",
+          "imagem_credito": "A chegada a Nova York, em 7 de fevereiro de 1964, dois dias antes do Ed Sullivan Show. Foto: United Press International — domínio público.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:The_Beatles_arrive_at_JFK_Airport.jpg"
         },
         {
           "nome": "Shea Stadium, Nova York",
           "anos": "15/8/1965",
           "nota": "55.600 pessoas, o maior público da banda e o recorde da época.",
-          "fonte": "https://en.wikipedia.org/wiki/The_Beatles"
+          "fonte": "https://en.wikipedia.org/wiki/The_Beatles",
+          "imagem": "/img/bandas/the-beatles/lugar-shea-stadium.webp",
+          "imagem_alt": "O Shea Stadium, em Nova York",
+          "imagem_credito": "O Shea Stadium em 1969; foi demolido em 2009. Foto: Peter Manzari, CC BY-SA 2.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Shea_Stadium_1969.jpeg"
         },
         {
           "nome": "Candlestick Park, São Francisco",
           "anos": "29/8/1966",
           "nota": "O último show de turnê: 11 músicas em cerca de 30 minutos.",
-          "fonte": "https://www.setlist.fm/setlists/the-beatles-23d6a88b.html"
+          "fonte": "https://www.setlist.fm/setlists/the-beatles-23d6a88b.html",
+          "imagem": "/img/bandas/the-beatles/lugar-candlestick-park.webp",
+          "imagem_alt": "O Candlestick Park, em São Francisco, já em demolição",
+          "imagem_credito": "O Candlestick Park em 2015, já em demolição. Foto: Pete Forsyth, CC BY 3.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Candlestick_Park_in_May_2015.jpg"
         },
         {
           "nome": "Telhado da Apple, Londres",
           "anos": "30/1/1969",
           "nota": "A última aparição ao vivo, sem anúncio, com Billy Preston nos teclados, até a polícia mandar parar.",
-          "fonte": "https://en.wikipedia.org/wiki/The_Beatles"
+          "fonte": "https://en.wikipedia.org/wiki/The_Beatles",
+          "imagem": "/img/bandas/the-beatles/lugar-savile-row-apple.webp",
+          "imagem_alt": "O prédio da Apple em Savile Row, Londres",
+          "imagem_credito": "O número 3 de Savile Row, em cujo telhado a banda tocou pela última vez. Foto: Misterweiss — domínio público.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:3_Savile_Row.jpg"
         },
         {
           "nome": "Nunca no Brasil",
@@ -1463,25 +1487,41 @@
           "integrante": "John Lennon",
           "instrumento": "guitarra",
           "equipamento": "Rickenbacker 325 de 1958, comprada em Hamburgo e repintada de preto em 1963; Gibson J-160E; Epiphone Casino na fase final",
-          "fonte": "https://en.wikipedia.org/wiki/List_of_the_Beatles%27_instruments"
+          "fonte": "https://en.wikipedia.org/wiki/List_of_the_Beatles%27_instruments",
+          "imagem": "/img/bandas/the-beatles/setup-rickenbacker-325-paris.webp",
+          "imagem_alt": "A Rickenbacker 325 preta de John Lennon em exposição",
+          "imagem_credito": "A primeira Rickenbacker 325 de John Lennon, no Musée de la musique, Paris. Foto: Benoit Darcy, CC BY 2.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Rickenbacker_325_(c.1958,_modified_before_1964,_repaint_black,_gold_pickguard)_-_Exposition_John_Lennon_unfinished_music_-_Mus%C3%A9e_de_la_musique_(2006-04-30_15.36.09_Benoit_Darcy).jpg"
         },
         {
           "integrante": "Paul McCartney",
           "instrumento": "baixo",
           "equipamento": "Höfner 500/1, o baixo \"violino\" canhoto, a partir de 1961; Rickenbacker 4001S a partir de Rubber Soul",
-          "fonte": "https://en.wikipedia.org/wiki/List_of_the_Beatles%27_instruments"
+          "fonte": "https://en.wikipedia.org/wiki/List_of_the_Beatles%27_instruments",
+          "imagem": "/img/bandas/the-beatles/setup-hofner-paul.webp",
+          "imagem_alt": "Baixos Höfner em forma de violino em exposição",
+          "imagem_credito": "O Höfner 500/1 de Paul McCartney é o da esquerda, cortado na foto; o do centro é uma reedição de 2012. Foto: Eden, Janine and Jim, CC BY 2.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Paul_McCartney%27s_ca.1962_H%C3%B6fner_500%EF%BC%8F1_%22Violin_Bass%22,_2012_H%C3%B6fner_125th_Anniversary_1887-2012_%22Union_Jack%22_500%EF%BC%8F1_Violin_Bass_(serial_no._UJ001)_played_at_Queen%27s_Jubilee_-_Play_It_Loud._MET_(2019-05-13_18.57.32_by_Eden,_Janine_and_Jim).jpg"
         },
         {
           "integrante": "George Harrison",
           "instrumento": "guitarra",
           "equipamento": "Gretsch Duo Jet de 1957, depois Gretsch Country Gentleman; Rickenbacker 360/12 de 12 cordas em A Hard Day's Night; Gibson Les Paul \"Lucy\", presente de Eric Clapton",
-          "fonte": "https://en.wikipedia.org/wiki/List_of_the_Beatles%27_instruments"
+          "fonte": "https://en.wikipedia.org/wiki/List_of_the_Beatles%27_instruments",
+          "imagem": "/img/bandas/the-beatles/setup-hofner-club40-harrison.webp",
+          "imagem_alt": "A guitarra Höfner Club 40 de George Harrison em exposição",
+          "imagem_credito": "A Höfner Club 40, a primeira guitarra elétrica de George Harrison, na exposição Play It Loud. Foto: Eden, Janine and Jim, CC BY 2.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:George_Harrison%27s_ca.1958_H%C3%B6fner_Club_40_(serial_no._244)_-_Play_It_Loud._MET_(2019-05-13_18.37.53_by_Eden,_Janine_and_Jim).jpg"
         },
         {
           "integrante": "Ringo Starr",
           "instrumento": "bateria",
           "equipamento": "Ludwig Oyster Black Pearl a partir de 1963, com o logo \"drop-T\" no bumbo",
-          "fonte": "https://en.wikipedia.org/wiki/List_of_the_Beatles%27_instruments"
+          "fonte": "https://en.wikipedia.org/wiki/List_of_the_Beatles%27_instruments",
+          "imagem": "/img/bandas/the-beatles/setup-ludwig-ringo.webp",
+          "imagem_alt": "A bateria Ludwig preta perolada de Ringo Starr",
+          "imagem_credito": "A Ludwig Oyster Black Pearl de Ringo Starr, no Rock and Roll Hall of Fame. Foto: Mark Roeder, CC BY 2.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Ringo_Starr%27s_Ludwig_drum-kit_-_1964_Ludwig_Oyster_Black_Pearl_Super_Classic_Model_-_delivered_on_1964-05-31_and_played_between_June_1964_and_the_late-1968_-_Rock_and_Roll_Hall_of_Fame_(2015-06-15_10.40.39_by_Mark_Roeder).jpg"
         },
         {
           "integrante": "Banda",
@@ -1519,7 +1559,8 @@
           "fato": "Twist and Shout é a música mais tocada nos setlists registrados: 384 vezes.",
           "fonte": "https://www.setlist.fm/setlists/the-beatles-23d6a88b.html"
         }
-      ]
+      ],
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:The_Beatles_performing_at_The_Ed_Sullivan_Show.jpg"
     },
     {
       "nome": "Big Mama Thornton",
@@ -6970,8 +7011,8 @@
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/36QJpDe2go2KgaRleHCDTp",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/led-zeppelin/led-zeppelin.webp",
+      "foto_credito": "O Led Zeppelin em foto de divulgação da Atlantic Records, 1971. Foto: Atlantic Records (divulgação, domínio público), via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "678d88b2-87b0-403b-b63d-5da7465aecc3",
       "wikidata": "Q2331",
@@ -7066,13 +7107,21 @@
           "nome": "Earls Court, Londres",
           "anos": "maio de 1975",
           "nota": "Cinco noites seguidas.",
-          "fonte": "https://en.wikipedia.org/wiki/List_of_Led_Zeppelin_concert_tours"
+          "fonte": "https://en.wikipedia.org/wiki/List_of_Led_Zeppelin_concert_tours",
+          "imagem": "/img/bandas/led-zeppelin/lugar-earls-court.webp",
+          "imagem_alt": "O Earls Court Exhibition Centre, em Londres",
+          "imagem_credito": "O Earls Court, em Londres, antes da demolição. Foto: Fernandopascullo / CC BY-SA 3.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Earls_Court_Exhibition_Centre.jpg"
         },
         {
           "nome": "Pontiac Silverdome, Michigan",
           "anos": "1977",
           "nota": "76.229 pessoas.",
-          "fonte": "https://en.wikipedia.org/wiki/List_of_Led_Zeppelin_concert_tours"
+          "fonte": "https://en.wikipedia.org/wiki/List_of_Led_Zeppelin_concert_tours",
+          "imagem": "/img/bandas/led-zeppelin/foto-chicago-1977.webp",
+          "imagem_alt": "Robert Plant e Jimmy Page no palco",
+          "imagem_credito": "Robert Plant e Jimmy Page em Chicago, na mesma turnê de 1977. Foto: Jim Summaria / CC BY-SA 3.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Jimmy_Page_with_Robert_Plant_2_-_Led_Zeppelin_-_1977.jpg"
         },
         {
           "nome": "Eissporthalle, Berlim Ocidental",
@@ -7084,7 +7133,11 @@
           "nome": "O2 Arena, Londres",
           "anos": "10/12/2007",
           "nota": "A reunião, com Jason Bonham na bateria, lançada como Celebration Day. A história está na matéria do Awhuuu!.",
-          "fonte": "https://awhuuu.com.br/hora-do-lobo/led-zeppelin-o2/"
+          "fonte": "https://awhuuu.com.br/hora-do-lobo/led-zeppelin-o2/",
+          "imagem": "/img/bandas/led-zeppelin/lugar-o2-arena.webp",
+          "imagem_alt": "A O2 Arena, em Londres",
+          "imagem_credito": "A O2 Arena, em Greenwich, Londres. Foto: Lewis Hulbert / CC BY-SA 3.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:The_O2,_Greenwich,_London.jpg"
         },
         {
           "nome": "Nunca no Brasil",
@@ -7098,7 +7151,11 @@
           "integrante": "Jimmy Page",
           "instrumento": "guitarra",
           "equipamento": "Gibson Les Paul Standard 1959 \"Number One\", comprada de Joe Walsh em 1969; Fender Telecaster 1959 \"Dragon\", presente de Jeff Beck, na estreia; Gibson EDS-1275 de dois braços para Stairway to Heaven ao vivo",
-          "fonte": "https://en.wikipedia.org/wiki/Led_Zeppelin"
+          "fonte": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+          "imagem": "/img/bandas/led-zeppelin/setup-page-les-paul-number-one.webp",
+          "imagem_alt": "A Les Paul Number One de Jimmy Page em exposição",
+          "imagem_credito": "A Number One de Jimmy Page, na exposição Play It Loud. Foto: Eden, Janine and Jim / CC BY 2.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Jimmy_Page's_%22Number_One%22_ca.1959-1960_Gibson_Les_Paul_Standard_-_Play_It_Loud._MET_(2019-05-13_18.43.02_by_Eden,_Janine_and_Jim).jpg"
         },
         {
           "integrante": "Jimmy Page",
@@ -7110,13 +7167,21 @@
           "integrante": "John Bonham",
           "instrumento": "bateria",
           "equipamento": "Ludwig, bumbo de 26 polegadas e pratos Zildjian pesados, quase sem abafamento",
-          "fonte": "https://en.wikipedia.org/wiki/Led_Zeppelin"
+          "fonte": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+          "imagem": "/img/bandas/led-zeppelin/setup-bonham-ludwig.webp",
+          "imagem_alt": "A bateria Ludwig de John Bonham em exposição",
+          "imagem_credito": "A Ludwig de John Bonham, no Hard Rock Cafe de Londres. Foto: Ian Stannard / CC BY-SA 2.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:John_Bonham_Ludwig_drum_kit,_Hard_Rock_Cafe_London.jpeg"
         },
         {
           "integrante": "John Paul Jones",
           "instrumento": "baixo e teclados",
           "equipamento": "Fender Jazz Bass 1961 até 1975; Mellotron, Fender Rhodes e Moog nos arranjos",
-          "fonte": "https://en.wikipedia.org/wiki/Led_Zeppelin"
+          "fonte": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+          "imagem": "/img/bandas/led-zeppelin/setup-jpj-alembic-oito-cordas.webp",
+          "imagem_alt": "O baixo Alembic de oito cordas de John Paul Jones em exposição",
+          "imagem_credito": "O baixo que veio depois de 1975: o Alembic de oito cordas de John Paul Jones, no Rock and Roll Hall of Fame. Foto: Zurich_99 / CC BY-SA 2.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Led_Zeppelin,_John_Paul_Jones's_1975_Alembic_Series_II_Eight_String_bass,_c.1973_Jacket_and_Pants_-_Rock_and_Roll_Hall_of_Fame_(2014-07-12_15.58.02_by_Zurich_99).jpg"
         }
       ],
       "curiosidades": [
@@ -7148,7 +7213,8 @@
           "fato": "Dazed and Confused é a música mais tocada nos setlists registrados: 384 vezes.",
           "fonte": "https://www.setlist.fm/setlists/led-zeppelin-13d6b509.html"
         }
-      ]
+      ],
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Led_Zeppelin_-_promotional_image_(1971).jpg"
     },
     {
       "nome": "Legião Urbana",
@@ -7301,7 +7367,11 @@
           "nome": "As Quatro Estações nos estádios",
           "anos": "1990",
           "nota": "A fase dos estádios: Belo Horizonte, Taubaté, Santo André, Volta Redonda.",
-          "fonte": "https://www.setlist.fm/setlists/legiao-urbana-6bd6d236.html"
+          "fonte": "https://www.setlist.fm/setlists/legiao-urbana-6bd6d236.html",
+          "imagem": "/img/bandas/legiao-urbana/turne-quatro-estacoes-palestra-italia-noite.webp",
+          "imagem_alt": "O Estádio Palestra Itália lotado à noite",
+          "imagem_credito": "O Palestra Itália lotado, em 2010; nele a Legião fez as duas noites de agosto de 1990 que viraram disco. Foto: Roberto Sabino / CC BY 2.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Palestra_It%C3%A1lia_29-04-2010_(5186877935).jpg"
         },
         {
           "nome": "Acústico MTV",
@@ -7323,7 +7393,11 @@
           "nome": "Último show, Reggae Night, Santos",
           "anos": "14/1/1995",
           "nota": "Fim da turnê de O Descobrimento do Brasil; os dois anos seguintes foram de estúdio.",
-          "fonte": "https://pt.wikipedia.org/wiki/Legi%C3%A3o_Urbana"
+          "fonte": "https://pt.wikipedia.org/wiki/Legi%C3%A3o_Urbana",
+          "imagem": "/img/bandas/legiao-urbana/ultimo-show-santos-ilha-porchat.webp",
+          "imagem_alt": "O morro da Ilha Porchat visto da praia",
+          "imagem_credito": "O morro da Ilha Porchat, na divisa de Santos com São Vicente; ali perto ficava a Reggae Night, do último show. Foto: Diego Torres Silvestre / CC BY 2.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Ilha_Porchat.jpg"
         }
       ],
       "setups": [
@@ -11084,8 +11158,8 @@
       "youtube_canal": "UCiMhD4jzUqG-IgPzUmmytRQ",
       "spotify": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/queen/queen.webp",
+      "foto_credito": "Freddie Mercury ao vivo em New Haven, Estados Unidos, em novembro de 1977. Foto: Carl Lender, CC BY-SA 3.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
       "wikidata": "Q15862",
@@ -11210,37 +11284,61 @@
           "nome": "Estádio do Morumbi, São Paulo (The Game Tour)",
           "anos": "20 e 21/3/1981",
           "nota": "A estreia no Brasil: 131 mil pessoas na primeira noite e 120 mil na segunda, então o maior público pagante para uma única banda.",
-          "fonte": "https://Queenlive.ca/"
+          "fonte": "https://Queenlive.ca/",
+          "imagem": "/img/bandas/queen/lugar-morumbi.webp",
+          "imagem_alt": "O Estádio do Morumbi, em São Paulo",
+          "imagem_credito": "O Estádio do Morumbi, palco dos dois shows de 1981. Foto: Arne Müseler, CC BY-SA 3.0 de.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Morumbi.jpg"
         },
         {
           "nome": "Rock in Rio, Rio de Janeiro",
           "anos": "janeiro de 1985",
           "nota": "Fecharam a primeira noite do festival, entrando às 2h da manhã, e voltaram uma semana depois. A história está na matéria do Awhuuu! sobre o show.",
-          "fonte": "https://awhuuu.com.br/hora-do-lobo/queen-rock-in-rio-1985/"
+          "fonte": "https://awhuuu.com.br/hora-do-lobo/queen-rock-in-rio-1985/",
+          "imagem": "/img/bandas/queen/lugar-cidade-do-rock.webp",
+          "imagem_alt": "A Cidade do Rock atual, vista do alto",
+          "imagem_credito": "A Cidade do Rock de hoje, no Parque Olímpico. O Queen tocou na primeira, em Jacarepaguá, demolida depois. Foto: Leone Melo, CC BY-SA 4.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Vista_-_Roda_gigante_do_Rock_in_Rio.jpg"
         },
         {
           "nome": "Live Aid, Wembley, Londres",
           "anos": "13/7/1985",
           "nota": "Os 21 minutos mais citados da história dos shows beneficentes.",
-          "fonte": "https://en.wikipedia.org/wiki/Queen_(band)"
+          "fonte": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "imagem": "/img/bandas/queen/foto-live-aid-1985.webp",
+          "imagem_alt": "Freddie Mercury cantando no Live Aid",
+          "imagem_credito": "Freddie Mercury no Live Aid, Wembley, 13 de julho de 1985. Foto: autor não identificado, domínio público, via Wikimedia Commons.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Freddie_Mercury_at_Live_Aid_(1985).jpg"
         },
         {
           "nome": "Magic Tour",
           "anos": "1986",
           "nota": "A última turnê com Freddie: 26 shows na Europa, com duas noites em Wembley que viraram o disco Queen at Wembley.",
-          "fonte": "https://en.wikipedia.org/wiki/Magic_Tour_(Queen)"
+          "fonte": "https://en.wikipedia.org/wiki/Magic_Tour_(Queen)",
+          "imagem": "/img/bandas/queen/lugar-wembley-torres.webp",
+          "imagem_alt": "O antigo estádio de Wembley com as duas torres",
+          "imagem_credito": "O Wembley original, das duas torres, palco do Live Aid e da Magic Tour; demolido em 2003. Foto: autor não identificado, domínio público, via Wikimedia Commons.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Wembley_Stadium_Twin_Towers,_5_June_1999.jpg"
         },
         {
           "nome": "Knebworth Park, Stevenage",
           "anos": "9/8/1986",
           "nota": "O último show da formação clássica, para 120 mil pessoas, sem que ninguém soubesse que era a despedida.",
-          "fonte": "https://en.wikipedia.org/wiki/Knebworth_Festival"
+          "fonte": "https://en.wikipedia.org/wiki/Knebworth_Festival",
+          "imagem": "/img/bandas/queen/lugar-knebworth-1986.webp",
+          "imagem_alt": "O palco de Knebworth Park visto da plateia, de dia",
+          "imagem_credito": "O palco de Knebworth em 9 de agosto de 1986, horas antes do último show da formação clássica. Foto: Londonmusicinfo, CC BY-SA 4.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Belouis_Some_Knebworth_9_August_%2786._Queen_Magic_Tour_jpeg.jpg"
         },
         {
           "nome": "Queen + Adam Lambert no Brasil",
           "anos": "setembro de 2015",
           "nota": "Ginásio do Ibirapuera (16/9, esgotado), Rock in Rio, 30 anos depois da estreia (18/9), e Gigantinho, em Porto Alegre (21/9).",
-          "fonte": "https://en.wikipedia.org/wiki/Queen_%2B_Adam_Lambert_Tour_2014%E2%80%932015"
+          "fonte": "https://en.wikipedia.org/wiki/Queen_%2B_Adam_Lambert_Tour_2014%E2%80%932015",
+          "imagem": "/img/bandas/queen/lugar-ibirapuera.webp",
+          "imagem_alt": "O Ginásio do Ibirapuera, em São Paulo",
+          "imagem_credito": "O Ginásio do Ibirapuera, palco do Queen + Adam Lambert em 2015. Foto: paulisson miura, CC BY 2.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Gin%C3%A1sio_do_Ibirapuera_(13832993524).jpg"
         }
       ],
       "setups": [
@@ -11249,7 +11347,11 @@
           "instrumento": "guitarra",
           "equipamento": "Red Special, construída por ele e pelo pai, Harold, em 1963–64: braço de mogno de uma lareira antiga, captadores Burns Tri-Sonic com chave de liga e de fase para cada um",
           "regulagem": "Tremolo feito em casa, com molas de válvula de motocicleta",
-          "fonte": "https://www.edgepedia.org/"
+          "fonte": "https://www.edgepedia.org/",
+          "imagem": "/img/bandas/queen/setup-red-special-real.webp",
+          "imagem_alt": "Brian May tocando a Red Special",
+          "imagem_credito": "A Red Special original nas mãos de Brian May, Dublin, 1979. Foto: Eddie Mallin, CC BY-SA 2.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Brian-May_with_red_special.jpg"
         },
         {
           "integrante": "Brian May",
@@ -11262,13 +11364,21 @@
           "integrante": "Freddie Mercury",
           "instrumento": "piano e microfone",
           "equipamento": "Piano de cauda Steinway, no estúdio e no palco; o microfone preso só à metade de cima do pedestal, usado como extensão do gesto",
-          "fonte": "https://en.wikipedia.org/wiki/Queen_(band)"
+          "fonte": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "imagem": "/img/bandas/queen/setup-piano-modelo.webp",
+          "imagem_alt": "Piano de cauda Steinway & Sons",
+          "imagem_credito": "Um piano de cauda Steinway. (ilustrativa, o modelo) Foto: Metropolitan Museum of Art, CC0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Grand_Piano_MET_DT8236.jpg"
         },
         {
           "integrante": "Roger Taylor",
           "instrumento": "bateria",
           "equipamento": "Ludwig na era clássica, com dois bumbos e pratos Zildjian na fase dos estádios",
-          "fonte": "https://en.wikipedia.org/wiki/Queen_(band)"
+          "fonte": "https://en.wikipedia.org/wiki/Queen_(band)",
+          "imagem": "/img/bandas/queen/setup-bateria-roger-taylor.webp",
+          "imagem_alt": "Roger Taylor tocando bateria no palco",
+          "imagem_credito": "Roger Taylor na bateria, já na fase com Adam Lambert, 2013. Foto: Mark Kent, CC BY-SA 2.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Roger_Taylor_on_drums_(8880627264).jpg"
         },
         {
           "integrante": "John Deacon",
@@ -11306,7 +11416,8 @@
           "fato": "Os primeiros shows ainda tinham covers de rock'n'roll: Jailhouse Rock aparece 482 vezes nos setlists registrados.",
           "fonte": "https://www.setlist.fm/setlists/queen-43d6e37f.html"
         }
-      ]
+      ],
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Freddie_Mercury_performing_in_New_Haven,_CT,_November_1977.jpg"
     },
     {
       "nome": "Radiohead",
