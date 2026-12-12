@@ -406,7 +406,7 @@
         "alternative metal",
         "acoustic rock"
       ],
-      "texto": "",
+      "texto": "Formado em Seattle em 1987 por Jerry Cantrell (guitarra e voz) e Sean Kinney (bateria), com Layne Staley (voz) e Mike Starr (baixo), o Alice in Chains foi a banda mais pesada da cena grunge: sobre riffs de metal, Cantrell e Staley construíram harmonias vocais sombrias que viraram a assinatura do grupo. Facelift (1990) abriu caminho antes da explosão do gênero, Dirt (1992) se tornou um dos discos definidores dos anos 90 e o álbum homônimo (1995) estreou no topo da Billboard 200; entre eles, os EPs acústicos Sap (1992) e Jar of Flies (1994) e o MTV Unplugged (1996) mostraram o outro lado da banda. O vício de Staley foi paralisando o grupo depois de 1996, e o vocalista morreu em 2002. Cantrell, Kinney e Mike Inez (baixista desde 1993) retomaram a banda em 2005 e, com William DuVall na voz e na guitarra desde 2006, gravaram mais três álbuns — Black Gives Way to Blue (2009), The Devil Put Dinosaurs Here (2013) e Rainier Fog (2018) — e seguem na estrada.",
       "site": "https://aliceinchains.com/",
       "instagram": "https://www.instagram.com/aliceinchains/",
       "youtube": "https://www.youtube.com/channel/UChf0Knt-e9Pw8VywfuTZCjA",
@@ -460,24 +460,12 @@
       ],
       "discografia": [
         {
-          "titulo": "Alice in Chains",
-          "ano": "1989"
-        },
-        {
           "titulo": "Facelift",
           "ano": "1990"
         },
         {
           "titulo": "Dirt",
           "ano": "1992"
-        },
-        {
-          "titulo": "Them Bones",
-          "ano": "1993"
-        },
-        {
-          "titulo": "Savage Messiah",
-          "ano": "1993"
         },
         {
           "titulo": "Alice in Chains",
@@ -591,7 +579,7 @@
         "neoclassical metal",
         "speed metal"
       ],
-      "texto": "",
+      "texto": "Formado em 1991 em São Paulo por Andre Matos e Rafael Bittencourt, o Angra fundiu power e progressive metal com música clássica e ritmos brasileiros como baião, frevo e maracatu, fórmula de clássicos como Angels Cry (1993) e Holy Land (1996), que renderam disco de ouro e turnês esgotadas no Japão e na Europa. A banda atravessou as eras dos vocalistas Andre Matos, Edu Falaschi e Fabio Lione, viu Kiko Loureiro partir para o Megadeth em 2015 e superou os hiatos de 2007–2009 e 2025–2026, sempre com Bittencourt como fio condutor; desde 2026, com Alírio Netto nos vocais, roda o mundo na turnê de 30 anos de Holy Land e prepara um novo álbum de inéditas para 2028.",
       "site": "https://angra.net/",
       "instagram": "https://www.instagram.com/angraofficial/",
       "youtube": "https://www.youtube.com/channel/UCs2d4-YjBHDwQn4tgwvDNRw",
@@ -613,6 +601,24 @@
           "ate": "2000"
         },
         {
+          "nome": "André Linhares",
+          "funcao": "guitarra",
+          "desde": "1991",
+          "ate": "1992"
+        },
+        {
+          "nome": "André Lichewitz",
+          "funcao": "baixo",
+          "desde": "1991",
+          "ate": "1991"
+        },
+        {
+          "nome": "Marco Antunes",
+          "funcao": "bateria",
+          "desde": "1991",
+          "ate": "1993"
+        },
+        {
           "nome": "Luis Mariutti",
           "funcao": "baixo",
           "desde": "1991",
@@ -625,16 +631,28 @@
           "ate": ""
         },
         {
+          "nome": "André Hernandes",
+          "funcao": "guitarra",
+          "desde": "1992",
+          "ate": "1992"
+        },
+        {
           "nome": "Kiko Loureiro",
           "funcao": "guitarra",
           "desde": "1992",
           "ate": "2015"
         },
         {
+          "nome": "Alex Holzwarth",
+          "funcao": "bateria (sessão)",
+          "desde": "1993",
+          "ate": "1993"
+        },
+        {
           "nome": "Ricardo Confessori",
           "funcao": "bateria",
           "desde": "1993",
-          "ate": "2014"
+          "ate": "2000"
         },
         {
           "nome": "Eduardo Falaschi",
@@ -656,15 +674,21 @@
         },
         {
           "nome": "Fábio Laguna",
-          "funcao": "teclados",
+          "funcao": "teclados (turnê)",
           "desde": "2001",
-          "ate": "2008"
+          "ate": "2007"
+        },
+        {
+          "nome": "Ricardo Confessori",
+          "funcao": "bateria",
+          "desde": "2009",
+          "ate": "2014"
         },
         {
           "nome": "Fabio Lione",
           "funcao": "voz",
           "desde": "2013",
-          "ate": ""
+          "ate": "2026"
         },
         {
           "nome": "Bruno Valverde",
@@ -676,6 +700,12 @@
           "nome": "Marcelo Barbosa",
           "funcao": "guitarra",
           "desde": "2015",
+          "ate": ""
+        },
+        {
+          "nome": "Alírio Netto",
+          "funcao": "voz",
+          "desde": "2025",
           "ate": ""
         }
       ],
@@ -3007,88 +3037,87 @@
       "foto_fonte": "https://commons.wikimedia.org/wiki/File:The_Clash_in_San_Diego,_1982_(cropped).jpg"
     },
     {
-      "nome": "Crypta",
-      "slug": "crypta",
-      "tipo": "banda",
-      "cena": "clássica",
-      "pais": "Brasil",
-      "cidade": "São Paulo",
-      "inicio": "2019-06",
-      "fim": "",
-      "estilos": [
-        "death metal",
-        "metal"
-      ],
-      "texto": "",
-      "site": "https://www.cryptaofficial.com/",
-      "instagram": "https://www.instagram.com/cryptadeath/",
-      "youtube": "https://www.youtube.com/channel/UCff12SEjON9Gsn7wbjApq_Q",
-      "youtube_canal": "UCff12SEjON9Gsn7wbjApq_Q",
-      "spotify": "https://open.spotify.com/artist/0w1xNkvjKVskWP7GvbiwRB",
-      "bandcamp": "https://cryptabrazil.bandcamp.com/",
-      "foto": "/img/bandas/crypta/crypta.webp",
-      "foto_credito": "\"Crypta ao vivo no Wacken Open Air 2022 — Fernanda Lira (baixo e voz) ao centro, com Tainá Bergamaschi e Jéssica di Falchi nas guitarras e Luana Dametto na bateria. Foto: Frank Schwichtenberg, CC BY-SA 4.0.\"",
-      "nomes_na_agenda": [],
-      "musicbrainz": "3b5bc4eb-d60e-406c-a5e4-f08197d4c9de",
-      "wikidata": "Q106617728",
       "ativa": true,
-      "foto_url": "",
-      "integrantes": [
-        {
-          "nome": "Jéssica di Falchi",
-          "funcao": "guitarra",
-          "desde": "2022",
-          "ate": "2025"
-        },
-        {
-          "nome": "Victoria Villarreal",
-          "funcao": "guitarra",
-          "desde": "2026",
-          "ate": ""
-        },
-        {
-          "nome": "Fernanda Lira",
-          "funcao": "voz, baixo",
-          "desde": "",
-          "ate": ""
-        },
-        {
-          "nome": "Luana Dametto",
-          "funcao": "bateria",
-          "desde": "",
-          "ate": ""
-        },
-        {
-          "nome": "Sonia Anubis",
-          "funcao": "guitarra",
-          "desde": "",
-          "ate": "2022"
-        },
-        {
-          "nome": "Tainá Bergamaschi",
-          "funcao": "guitarra",
-          "desde": "",
-          "ate": ""
-        }
-      ],
+      "bandcamp": "https://cryptabrazil.bandcamp.com/",
+      "cena": "clássica",
+      "cidade": "São Paulo",
       "discografia": [
         {
-          "titulo": "Echoes of the Soul",
-          "ano": "2021"
+          "ano": "2021",
+          "titulo": "Echoes of the Soul"
         },
         {
-          "titulo": "Shades of Sorrow",
-          "ano": "2023"
+          "ano": "2023",
+          "titulo": "Shades of Sorrow"
+        }
+      ],
+      "escala": "nacional",
+      "estilos": [
+        "death metal"
+      ],
+      "fim": "",
+      "foto": "/img/bandas/crypta/crypta.webp",
+      "foto_credito": "\"Crypta ao vivo no Wacken Open Air 2022 — Fernanda Lira (baixo e voz) ao centro, com Tainá Bergamaschi e Jéssica di Falchi nas guitarras e Luana Dametto na bateria. Foto: Frank Schwichtenberg, CC BY-SA 4.0.\"",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Crypta_-_Wacken_Open_Air_2022_30.jpg",
+      "foto_url": "",
+      "inicio": "2019-06",
+      "instagram": "https://www.instagram.com/cryptadeath/",
+      "integrantes": [
+        {
+          "ate": "",
+          "desde": "2019",
+          "funcao": "voz, baixo",
+          "nome": "Fernanda Lira"
+        },
+        {
+          "ate": "",
+          "desde": "2019",
+          "funcao": "bateria",
+          "nome": "Luana Dametto"
+        },
+        {
+          "ate": "2022",
+          "desde": "2019",
+          "funcao": "guitarra",
+          "nome": "Sonia Anubis"
+        },
+        {
+          "ate": "",
+          "desde": "2020",
+          "funcao": "guitarra",
+          "nome": "Tainá Bergamaschi"
+        },
+        {
+          "ate": "2025",
+          "desde": "2022",
+          "funcao": "guitarra",
+          "nome": "Jéssica di Falchi"
+        },
+        {
+          "ate": "",
+          "desde": "2026",
+          "funcao": "guitarra",
+          "nome": "Victoria Villarreal"
         }
       ],
       "logo": "",
       "logo_fonte": "",
-      "logo_licenca": "",
       "logo_fundo": "",
+      "logo_licenca": "",
+      "musicbrainz": "3b5bc4eb-d60e-406c-a5e4-f08197d4c9de",
+      "nome": "Crypta",
+      "nomes_na_agenda": [],
+      "pais": "Brasil",
       "pais_iso": "BR",
-      "escala": "nacional",
       "selo": "carreira internacional",
-      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Crypta_-_Wacken_Open_Air_2022_30.jpg"
+      "site": "https://www.cryptaofficial.com/",
+      "slug": "crypta",
+      "spotify": "https://open.spotify.com/artist/0w1xNkvjKVskWP7GvbiwRB",
+      "texto": "Crypta é uma banda brasileira de death metal formada em São Paulo em 2019 por Fernanda Lira (voz e baixo) e Luana Dametto (bateria), recém-saídas da Nervosa. Completada pelas guitarristas Tainá Bergamaschi e Sonia Anubis, a banda estreou com Echoes of the Soul (2021), pela Napalm Records, que entrou nas paradas da Alemanha e dos EUA; Shades of Sorrow (2023) ampliou a presença internacional do quarteto, com turnês extensas pela Europa e pelas Américas e passagens por festivais como Wacken e Rock in Rio. Após a saída de Jéssica di Falchi em 2025, a guitarra solo foi assumida oficialmente em 2026 pela americana Victoria Villarreal, já presente no single 'A Portrait of Decay' e na composição do terceiro álbum, previsto para 2027.",
+      "tipo": "banda",
+      "wikidata": "Q106617728",
+      "youtube": "https://www.youtube.com/channel/UCff12SEjON9Gsn7wbjApq_Q",
+      "youtube_canal": "UCff12SEjON9Gsn7wbjApq_Q"
     },
     {
       "nome": "The Cure",
@@ -5014,12 +5043,11 @@
       "inicio": "1994",
       "fim": "",
       "estilos": [
-        "rock",
         "alternative rock",
         "post-grunge",
         "hard rock"
       ],
-      "texto": "",
+      "texto": "Nascido em Seattle em 1994 como projeto solo de Dave Grohl — que gravou praticamente sozinho o disco de estreia, meses depois do fim do Nirvana —, o Foo Fighters se tornou uma das maiores bandas de estádio do rock. Do post-grunge de The Colour and the Shape (1997) ao luto de But Here We Are (2023), escrito após a morte de Taylor Hawkins, baterista e parceiro de Grohl por 25 anos, a banda manteve a formação de guitarras em torno de Nate Mendel, Pat Smear, Chris Shiflett e Rami Jaffee. Com Ilan Rubin na bateria, lançou em 2026 o décimo segundo álbum de estúdio, Your Favorite Toy, e segue em turnê mundial.",
       "site": "https://www.foofighters.com/",
       "instagram": "https://www.instagram.com/foofighters/",
       "youtube": "https://www.youtube.com/channel/UCGRjJrpD2bmk9Ilq6nq80qg",
@@ -5050,6 +5078,18 @@
           "nome": "Pat Smear",
           "funcao": "guitarra",
           "desde": "1995",
+          "ate": "1997"
+        },
+        {
+          "nome": "Pat Smear",
+          "funcao": "guitarra (turnê)",
+          "desde": "2005",
+          "ate": "2010"
+        },
+        {
+          "nome": "Pat Smear",
+          "funcao": "guitarra",
+          "desde": "2010",
           "ate": ""
         },
         {
@@ -5078,6 +5118,12 @@
         },
         {
           "nome": "Rami Jaffee",
+          "funcao": "teclados (turnê)",
+          "desde": "2005",
+          "ate": "2017"
+        },
+        {
+          "nome": "Rami Jaffee",
           "funcao": "teclados",
           "desde": "2017",
           "ate": ""
@@ -5087,6 +5133,12 @@
           "funcao": "bateria",
           "desde": "2023",
           "ate": "2025"
+        },
+        {
+          "nome": "Ilan Rubin",
+          "funcao": "bateria",
+          "desde": "2025",
+          "ate": ""
         }
       ],
       "discografia": [
@@ -5125,10 +5177,6 @@
         {
           "titulo": "Concrete and Gold",
           "ano": "2017"
-        },
-        {
-          "titulo": "Hail Satin",
-          "ano": "2021"
         },
         {
           "titulo": "Medicine at Midnight",
@@ -8630,7 +8678,7 @@
         "progressive rock",
         "experimental rock"
       ],
-      "texto": "",
+      "texto": "Os Mutantes nasceram em São Paulo em 1966, dos irmãos Arnaldo Baptista (baixo e teclados) e Sérgio Dias (guitarra) com Rita Lee (voz), e viraram a banda de frente da Tropicália: acompanharam Gilberto Gil e Caetano Veloso nos festivais, participaram do disco-manifesto Tropicália: ou Panis et Circencis (1968) e lançaram uma sequência de discos que fundiu rock psicodélico, música brasileira e experimentalismo de estúdio — Os Mutantes (1968), Mutantes (1969), A Divina Comédia ou Ando Meio Desligado (1970), Jardim Elétrico (1971) e Mutantes e Seus Cometas no País do Baurets (1972), já com Liminha (baixo) e Dinho Leme (bateria). Rita Lee saiu em 1972 e Arnaldo em 1973; Sérgio conduziu a banda por uma fase progressiva — Tudo Foi Feito pelo Sol (1974) — até o fim, em 1978, deixando dois discos engavetados que só sairiam décadas depois: O A e o Z (gravado em 1973, lançado em 1992) e Tecnicolor (gravado em 1970, lançado em 2000). Redescobertos nos anos 90 por fãs como Kurt Cobain, Beck e David Byrne — que os relançou pelo selo Luaka Bop —, Os Mutantes voltaram aos palcos em 2006, no Barbican de Londres, com Arnaldo e Dinho de volta e Zélia Duncan na voz. Desde a saída de Arnaldo, em 2007, Sérgio Dias — único integrante presente em todas as formações — mantém a banda ativa com uma formação estável (Esmeria Bulgari, Vinícius Junqueira, Henrique Peters, Claudio Tchernev e Camilo Macedo) e três discos de inéditas: Haih Or Amortecedor (2009), Fool Metal Jack (2013) e Zzyzx (2020).",
       "site": "https://www.osmutantes.com.br/",
       "instagram": "https://www.instagram.com/osmutantesbanda/",
       "youtube": "https://www.youtube.com/channel/UCYWiftf497p7kNAmlbJexew",
@@ -8647,8 +8695,14 @@
       "integrantes": [
         {
           "nome": "Arnaldo Baptista",
-          "funcao": "baixo, teclados",
+          "funcao": "baixo, teclados, voz",
           "desde": "1966",
+          "ate": "1973"
+        },
+        {
+          "nome": "Arnaldo Baptista",
+          "funcao": "baixo, teclados, voz",
+          "desde": "2006",
           "ate": "2007"
         },
         {
@@ -8661,19 +8715,43 @@
           "nome": "Sérgio Dias",
           "funcao": "guitarra, voz",
           "desde": "1966",
+          "ate": "1978"
+        },
+        {
+          "nome": "Sérgio Dias",
+          "funcao": "guitarra, voz",
+          "desde": "2006",
           "ate": ""
         },
         {
+          "nome": "Cláudio César Dias Baptista",
+          "funcao": "geração de áudio (instrumentos e efeitos)",
+          "desde": "1967",
+          "ate": "1969"
+        },
+        {
           "nome": "Liminha",
-          "funcao": "baixo",
+          "funcao": "baixo, voz",
           "desde": "1969",
           "ate": "1974"
         },
         {
           "nome": "Dinho Leme",
-          "funcao": "bateria",
-          "desde": "1971",
-          "ate": ""
+          "funcao": "bateria, percussão",
+          "desde": "1969",
+          "ate": "1973"
+        },
+        {
+          "nome": "Dinho Leme",
+          "funcao": "bateria, percussão",
+          "desde": "2006",
+          "ate": "2012"
+        },
+        {
+          "nome": "Manito",
+          "funcao": "teclados, saxofone, flauta",
+          "desde": "1973",
+          "ate": "1973"
         },
         {
           "nome": "Rui Motta",
@@ -8683,7 +8761,7 @@
         },
         {
           "nome": "Túlio Mourão",
-          "funcao": "",
+          "funcao": "teclados, voz",
           "desde": "1973",
           "ate": "1976"
         },
@@ -8692,6 +8770,12 @@
           "funcao": "baixo",
           "desde": "1974",
           "ate": "1976"
+        },
+        {
+          "nome": "Luciano Alves",
+          "funcao": "teclados",
+          "desde": "1976",
+          "ate": "1978"
         },
         {
           "nome": "Paulo de Castro",
@@ -8713,21 +8797,21 @@
         },
         {
           "nome": "Bia Mendes",
-          "funcao": "voz",
+          "funcao": "voz, percussão",
           "desde": "2008",
-          "ate": "2013"
-        },
-        {
-          "nome": "Esmeria Bulgari",
-          "funcao": "voz",
-          "desde": "2008",
-          "ate": ""
+          "ate": "2012"
         },
         {
           "nome": "Fábio Recco",
-          "funcao": "voz",
+          "funcao": "voz, piano",
           "desde": "2008",
-          "ate": "2013"
+          "ate": "2012"
+        },
+        {
+          "nome": "Henrique Peters",
+          "funcao": "voz, teclados",
+          "desde": "2008",
+          "ate": ""
         },
         {
           "nome": "Simone Soul",
@@ -8745,12 +8829,36 @@
           "nome": "Vitor Trida",
           "funcao": "guitarra, teclados",
           "desde": "2008",
+          "ate": "2016"
+        },
+        {
+          "nome": "Esmeria Bulgari",
+          "funcao": "voz, percussão",
+          "desde": "2012",
           "ate": ""
+        },
+        {
+          "nome": "Ani Cordero",
+          "funcao": "bateria, percussão",
+          "desde": "2012",
+          "ate": "2013"
+        },
+        {
+          "nome": "Amy Crawford",
+          "funcao": "teclados",
+          "desde": "2012",
+          "ate": "2013"
         },
         {
           "nome": "Claudio Tchernev",
           "funcao": "bateria",
           "desde": "2013",
+          "ate": ""
+        },
+        {
+          "nome": "Camilo Macedo",
+          "funcao": "guitarra",
+          "desde": "2019",
           "ate": ""
         }
       ],
@@ -8764,31 +8872,31 @@
           "ano": "1969"
         },
         {
-          "titulo": "A divina comédia ou ando meio desligado",
+          "titulo": "A Divina Comédia ou Ando Meio Desligado",
           "ano": "1970"
         },
         {
-          "titulo": "Jardim elétrico",
+          "titulo": "Jardim Elétrico",
           "ano": "1971"
         },
         {
-          "titulo": "Mutantes e seus cometas no país do baurets",
+          "titulo": "Mutantes e Seus Cometas no País do Baurets",
           "ano": "1972"
         },
         {
-          "titulo": "Tudo foi feito pelo sol",
+          "titulo": "Tudo Foi Feito pelo Sol",
           "ano": "1974"
         },
         {
-          "titulo": "\"A\" e o \"Z\"",
-          "ano": "1986"
+          "titulo": "O A e o Z",
+          "ano": "1992"
         },
         {
           "titulo": "Tecnicolor",
-          "ano": "1999"
+          "ano": "2000"
         },
         {
-          "titulo": "Haih or amortecedor",
+          "titulo": "Haih Or Amortecedor",
           "ano": "2009"
         },
         {
@@ -9099,7 +9207,7 @@
       "estilos": [
         "thrash metal"
       ],
-      "texto": "",
+      "texto": "Formada em São Paulo em 2010 pela guitarrista Prika Amaral, a Nervosa se firmou como um dos principais nomes do thrash metal brasileiro, com turnês mundiais e contrato com a Napalm Records. Depois da saída de Fernanda Lira e Luana Dametto em 2020, Prika reconstruiu a banda com uma formação internacional — a espanhola Diva Satánica, a italiana Mia Wallace e a grega Eleni Nota — e, em 2023, assumiu também o vocal principal. Hoje baseada na Grécia e com seis álbuns de estúdio, do Victim of Yourself (2014) ao Slave Machine (2026), a Nervosa segue em plena atividade, com Prika como único membro constante desde a fundação.",
       "site": "https://www.nervosaofficial.com/",
       "instagram": "https://www.instagram.com/nervosathrash/",
       "youtube": "https://www.youtube.com/channel/UCiw4u85PXdgzmJ27awOo5Tg",
@@ -9129,8 +9237,8 @@
         {
           "nome": "Karen Ramos",
           "funcao": "guitarra",
-          "desde": "2011",
-          "ate": "2012"
+          "desde": "2010",
+          "ate": "2011"
         },
         {
           "nome": "Jully Lee",
@@ -9147,7 +9255,7 @@
         {
           "nome": "Luana Dametto",
           "funcao": "bateria",
-          "desde": "2017",
+          "desde": "2016",
           "ate": "2020"
         },
         {
@@ -9182,12 +9290,12 @@
         },
         {
           "nome": "Hel Pyre",
-          "funcao": "baixo",
+          "funcao": "baixo, voz",
           "desde": "2023",
           "ate": ""
         },
         {
-          "nome": "Mihaela Naydenova",
+          "nome": "Michaela Naydenova",
           "funcao": "bateria",
           "desde": "2023",
           "ate": "2024"
@@ -9196,12 +9304,24 @@
           "nome": "Gabriela Abud",
           "funcao": "bateria",
           "desde": "2024",
+          "ate": "2026"
+        },
+        {
+          "nome": "Emmelie Herwegh",
+          "funcao": "baixo",
+          "desde": "2025",
+          "ate": ""
+        },
+        {
+          "nome": "Michaela Naydenova",
+          "funcao": "bateria",
+          "desde": "2026",
           "ate": ""
         },
         {
           "nome": "Prika Amaral",
           "funcao": "guitarra, voz",
-          "desde": "",
+          "desde": "2010",
           "ate": ""
         }
       ],
@@ -10597,10 +10717,9 @@
       "estilos": [
         "grunge",
         "alternative rock",
-        "rock",
         "hard rock"
       ],
-      "texto": "",
+      "texto": "Formado em Seattle em 1990 por Jeff Ament e Stone Gossard (vindos do Mother Love Bone) e Mike McCready, com Eddie Vedder na voz, o Pearl Jam virou a cara do grunge com Ten (1991), um dos discos de rock mais vendidos da história, e manteve esse núcleo intacto por mais de três décadas — atravessando a briga com a Ticketmaster nos anos 1990, a entrada no Rock and Roll Hall of Fame em 2017 e doze álbuns de estúdio, até Dark Matter (2024). A bateria foi o posto mais trocado da banda: cinco bateristas até Matt Cameron, que ficou 27 anos e saiu em 2025; nos palcos, o tecladista Boom Gaspar acompanha o grupo como músico de turnê desde 2002.",
       "site": "https://pearljam.com/",
       "instagram": "https://www.instagram.com/pearljam/",
       "youtube": "https://www.youtube.com/channel/UClQT6Vnsm6BUm0I5kR26EkQ",
@@ -10615,12 +10734,6 @@
       "ativa": true,
       "foto_url": "",
       "integrantes": [
-        {
-          "nome": "Dave Krusen",
-          "funcao": "bateria",
-          "desde": "1990",
-          "ate": "1991"
-        },
         {
           "nome": "Eddie Vedder",
           "funcao": "acordeão, guitarra, gaita, voz, pandeiro",
@@ -10646,16 +10759,22 @@
           "ate": ""
         },
         {
-          "nome": "Dave Abbruzzese",
+          "nome": "Dave Krusen",
           "funcao": "bateria",
-          "desde": "1991",
-          "ate": "1994"
+          "desde": "1990",
+          "ate": "1991"
         },
         {
           "nome": "Matt Chamberlain",
           "funcao": "bateria",
           "desde": "1991",
           "ate": "1991"
+        },
+        {
+          "nome": "Dave Abbruzzese",
+          "funcao": "bateria",
+          "desde": "1991",
+          "ate": "1994"
         },
         {
           "nome": "Jack Irons",
@@ -10667,6 +10786,18 @@
           "nome": "Matt Cameron",
           "funcao": "backing vocal, bateria",
           "desde": "1998",
+          "ate": "2025"
+        },
+        {
+          "nome": "Boom Gaspar",
+          "funcao": "teclados (turnê)",
+          "desde": "2002",
+          "ate": ""
+        },
+        {
+          "nome": "Abe Laboriel Jr.",
+          "funcao": "bateria (turnê)",
+          "desde": "2026",
           "ate": ""
         }
       ],
@@ -14534,7 +14665,7 @@
         "alternative metal",
         "hard rock"
       ],
-      "texto": "",
+      "texto": "Formado em Seattle em 1984 por Chris Cornell, Kim Thayil e Hiro Yamamoto, o Soundgarden foi o pioneiro pesado da cena que o mundo chamaria de grunge: afinações graves, compassos quebrados e a voz de quatro oitavas de Cornell. Depois dos primeiros discos por selos independentes e da estreia em gravadora grande com Louder Than Love (1989), a formação clássica — com Matt Cameron na bateria e Ben Shepherd no baixo — gravou Badmotorfinger (1991) e o monumental Superunknown (1994), de \"Black Hole Sun\" e \"Spoonman\". A banda se desfez em 1997, voltou em 2010 e lançou King Animal (2012); a morte de Cornell, em maio de 2017, encerrou a história. Em 2025, os integrantes sobreviventes subiram ao palco da indução do Soundgarden ao Rock and Roll Hall of Fame, com Hiro Yamamoto e convidados como Taylor Momsen e Brandi Carlile nos vocais.",
       "site": "https://soundgardenworld.com/",
       "instagram": "https://www.instagram.com/soundgarden/",
       "youtube": "https://www.youtube.com/user/soundgarden",
@@ -14546,7 +14677,7 @@
       "nomes_na_agenda": [],
       "musicbrainz": "153c9281-268f-4cf3-8938-f5a4593e5df4",
       "wikidata": "Q174817",
-      "ativa": true,
+      "ativa": false,
       "foto_url": "",
       "integrantes": [
         {
@@ -14568,6 +14699,12 @@
           "ate": "2017"
         },
         {
+          "nome": "Scott Sundquist",
+          "funcao": "bateria",
+          "desde": "1985",
+          "ate": "1986"
+        },
+        {
           "nome": "Matt Cameron",
           "funcao": "bateria",
           "desde": "1986",
@@ -14575,7 +14712,7 @@
         },
         {
           "nome": "Jason Everman",
-          "funcao": "",
+          "funcao": "baixo",
           "desde": "1989",
           "ate": "1990"
         },
@@ -14601,10 +14738,6 @@
         },
         {
           "titulo": "Superunknown",
-          "ano": "1994"
-        },
-        {
-          "titulo": "Gardenheads",
           "ano": "1994"
         },
         {
