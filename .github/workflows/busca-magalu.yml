@@ -1,0 +1,29 @@
+# Busca manual na loja Magalu do Awhuuu! (scripts/busca_magalu.py). Não grava nada no site:
+# os anúncios achados aparecem como avisos no resumo da execução. Criado em 12/12/2026 para trocar ofertas dos kits.
+name: Buscar na loja Magalu
+
+on:
+  workflow_dispatch:
+    inputs:
+      termos:
+        description: "Termos separados por ponto e vírgula"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  busca:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Buscar
+        env:
+          TERMOS: ${{ inputs.termos }}
+        run: |
+          IFS=';' read -ra T <<< "$TERMOS"
+          python scripts/busca_magalu.py "${T[@]}"
