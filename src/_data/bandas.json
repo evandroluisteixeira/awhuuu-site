@@ -6729,8 +6729,8 @@
       "youtube_canal": "UCL0dlEc0rXV1CIawUKeme4g",
       "spotify": "https://open.spotify.com/artist/07XSN3sPlIlB2L2XNcTwJw",
       "bandcamp": "",
-      "foto": "",
-      "foto_credito": "",
+      "foto": "/img/bandas/kiss/kiss.webp",
+      "foto_credito": "O Kiss na End of the Road World Tour, em Cracóvia, Polônia, em 18 de junho de 2019. Foto: Nashville69 / CC BY-SA 4.0, via Wikimedia Commons",
       "nomes_na_agenda": [],
       "musicbrainz": "e1f1e33e-2e4c-4d43-b91b-7064068d3283",
       "wikidata": "Q124179",
@@ -6893,7 +6893,11 @@
           "nome": "Maracanã, Rio de Janeiro (Creatures of the Night Tour)",
           "anos": "18/6/1983",
           "nota": "A primeira vinda ao Brasil, tida como o maior público da carreira num show só da banda: estimativas entre 200 e 250 mil, sem número oficial.",
-          "fonte": "https://en.wikipedia.org/wiki/Kiss_(band)"
+          "fonte": "https://en.wikipedia.org/wiki/Kiss_(band)",
+          "imagem": "/img/bandas/kiss/casa-maracana-rio.webp",
+          "imagem_alt": "O Estádio do Maracanã, no Rio de Janeiro",
+          "imagem_credito": "O Maracanã, palco da primeira vinda do Kiss ao Brasil, em 1983. Foto: Diego Baravelli / CC BY-SA 4.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Maracan%C3%A3_2.jpg"
         },
         {
           "nome": "Monsters of Rock, Pacaembu, São Paulo",
@@ -6917,13 +6921,21 @@
           "nome": "End of the Road World Tour",
           "anos": "2019–2023",
           "nota": "A despedida, com nove shows no Brasil em duas etapas.",
-          "fonte": "https://www.setlist.fm/setlists/kiss-6bd69ec6.html"
+          "fonte": "https://www.setlist.fm/setlists/kiss-6bd69ec6.html",
+          "imagem": "/img/bandas/kiss/show-sao-paulo-2023-paul-stanley.webp",
+          "imagem_alt": "Paul Stanley maquiado, cantando no palco",
+          "imagem_credito": "Paul Stanley no Monsters of Rock, Allianz Parque, São Paulo, 22 de abril de 2023, na turnê de despedida. Foto: Sepguilherme / CC BY-SA 4.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Paul_Stanley_Monsters_Of_Rock_Sao_Paulo_2023.jpg"
         },
         {
           "nome": "Madison Square Garden, Nova York",
           "anos": "2/12/2023",
           "nota": "O último show de turnê, na cidade onde a banda nasceu.",
-          "fonte": "https://www.setlist.fm/setlists/kiss-6bd69ec6.html"
+          "fonte": "https://www.setlist.fm/setlists/kiss-6bd69ec6.html",
+          "imagem": "/img/bandas/kiss/casa-madison-square-garden.webp",
+          "imagem_alt": "A entrada do Madison Square Garden, em Nova York",
+          "imagem_credito": "A entrada do Madison Square Garden, palco dos dois últimos shows do Kiss. Foto: Andrew nyr / CC BY-SA 4.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Madison_Square_Garden_Front_Entrance.jpg"
         }
       ],
       "setups": [
@@ -6931,7 +6943,11 @@
           "integrante": "Ace Frehley",
           "instrumento": "guitarra",
           "equipamento": "Gibson Les Paul Custom 1976 \"Budokan\", com três captadores (o do meio só decorativo); a Les Paul que solta fumaça no solo de Shock Me",
-          "fonte": "https://equipboard.com/"
+          "fonte": "https://equipboard.com/",
+          "imagem": "/img/bandas/kiss/setup-les-paul-ace-modelo.webp",
+          "imagem_alt": "Guitarra Gibson Les Paul Custom com três captadores",
+          "imagem_credito": "Uma Les Paul Custom da série de assinatura de Ace Frehley, de 1997; não é a guitarra dele. (ilustrativa, o modelo) Foto: RJV Guitars / CC0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:1997_Gibson_Les_Paul_Custom_Ace_Frehley_Custom_Shop_'The_300%22.jpg"
         },
         {
           "integrante": "Ace Frehley",
@@ -6943,19 +6959,31 @@
           "integrante": "Paul Stanley",
           "instrumento": "guitarra",
           "equipamento": "Ibanez PS10, a Iceman que ele redesenhou em 1978; a versão coberta de espelhos, de 1979",
-          "fonte": "https://equipboard.com/"
+          "fonte": "https://equipboard.com/",
+          "imagem": "/img/bandas/kiss/setup-iceman-modelo.webp",
+          "imagem_alt": "Guitarra Ibanez Iceman",
+          "imagem_credito": "Uma Ibanez Iceman. (ilustrativa, o modelo) Foto: Ozone Ferd / CC BY 2.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Ibanez_-_Iceman.jpg"
         },
         {
           "integrante": "Gene Simmons",
           "instrumento": "baixo",
           "equipamento": "O baixo em forma de machado, desenhado por ele em 1979, e o Punisher, de 1992; amplificação Ampeg SVT",
-          "fonte": "https://equipboard.com/"
+          "fonte": "https://equipboard.com/",
+          "imagem": "/img/bandas/kiss/setup-baixo-machado-real-lisboa.webp",
+          "imagem_alt": "O baixo em forma de machado de Gene Simmons em exposição",
+          "imagem_credito": "Um baixo-machado usado por Gene Simmons no palco, autografado, no Hard Rock Cafe de Lisboa. Foto: Vintage Fan 5678 / CC BY 4.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Gene_Simmons_KISS_Stage_Used_Signed_Battle_Axe_Bass_Guitar_in_'Hard_Rock_Cafe_Lisbon'_in_2019.jpg"
         },
         {
           "integrante": "Eric Singer",
           "instrumento": "bateria",
           "equipamento": "Kit inteiro Pearl, com pratos Zildjian",
-          "fonte": "https://www.moderndrummer.com/"
+          "fonte": "https://www.moderndrummer.com/",
+          "imagem": "/img/bandas/kiss/show-sao-paulo-2023-eric-singer.webp",
+          "imagem_alt": "Eric Singer maquiado de gato, na bateria",
+          "imagem_credito": "Eric Singer no Monsters of Rock, São Paulo, 2023. Foto: Sepguilherme / CC BY-SA 4.0.",
+          "imagem_fonte": "https://commons.wikimedia.org/wiki/File:Eric_Singer_Monsters_of_Rock_2023.jpg"
         }
       ],
       "curiosidades": [
@@ -6987,7 +7015,8 @@
           "fato": "Rock and Roll All Nite é a música mais tocada nos setlists registrados: 2.258 vezes.",
           "fonte": "https://www.setlist.fm/setlists/kiss-6bd69ec6.html"
         }
-      ]
+      ],
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Kiss_Cracow_2019.jpg"
     },
     {
       "nome": "Led Zeppelin",
