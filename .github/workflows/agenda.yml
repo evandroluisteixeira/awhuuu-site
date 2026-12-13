@@ -54,5 +54,5 @@ jobs:
           git config user.email "agenda@awhuuu.com.br"
           git add src/_data/agenda.json
           git commit -m "Agenda: busca semanal ($N no saldo de shows; triagem e revisão com Gemini)"
-          git push
+          for i in 1 2 3 4; do git pull --rebase -q && git push && break; sleep 10; done
           gh workflow run deploy.yml --ref main
