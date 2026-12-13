@@ -24,7 +24,7 @@
   var est, recorde = 0;
   try { recorde = +localStorage.getItem('awhuuu-e6-recorde') || 0; } catch (e) {}
   function novo() {
-    est = { modo: 'inicio', t: 0, vel: 30, dist: 0, discos: 0, vidas: 3, lane: 0, x: 0, objs: [], prox: 2, inv: 0, tremor: 0, faiscas: [] };
+    est = { modo: 'inicio', t: 0, vel: 30, dist: 0, discos: 0, vidas: 3, lane: 0, x: 0, objs: [], prox: 2, inv: 0, tremor: 0, faiscas: [], marco: -1, placa: 0 };
   }
   novo();
 
@@ -32,6 +32,7 @@
 
   var TIPOS = [
     { n: 'disco', p: 0.42, bom: true },
+    { n: 'lua', p: 0.03, bom: true },
     { n: 'palheta', p: 0.06, bom: true },
     { n: 'lapide', p: 0.2 },
     { n: 'cacto', p: 0.17 },
@@ -110,6 +111,15 @@
       g.strokeStyle = '#333'; g.lineWidth = 2; for (var r = 22; r < 54; r += 7) { g.beginPath(); g.arc(0, 0, r, 0, 7); g.stroke(); }
       g.fillStyle = COR.sangue; g.beginPath(); g.arc(0, 0, 18, 0, 7); g.fill();
       g.fillStyle = COR.osso; g.beginPath(); g.arc(0, 0, 4, 0, 7); g.fill();
+    } else if (o.tipo === 'lua') {
+      g.translate(0, -80);
+      var gl2 = g.createRadialGradient(0, 0, 20, 0, 0, 95);
+      gl2.addColorStop(0, 'rgba(213,6,12,0.55)'); gl2.addColorStop(1, 'rgba(213,6,12,0)');
+      g.fillStyle = gl2; g.beginPath(); g.arc(0, 0, 95, 0, 7); g.fill();
+      g.fillStyle = '#c2280f'; g.beginPath(); g.arc(0, 0, 52, 0, 7); g.fill();
+      g.fillStyle = 'rgba(80,10,5,0.35)';
+      [[-16, -12, 10], [14, 10, 13], [-6, 20, 7]].forEach(function (c) { g.beginPath(); g.arc(c[0], c[1], c[2], 0, 7); g.fill(); });
+      g.fillStyle = COR.osso; g.font = '20px "Saira Stencil One", sans-serif'; g.textAlign = 'center'; g.fillText('LUA CHEIA', 0, 84);
     } else if (o.tipo === 'palheta') {
       g.translate(0, -70); g.rotate(o.giro);
       g.fillStyle = COR.osso; g.beginPath(); g.moveTo(0, 45); g.quadraticCurveTo(-48, -10, -30, -38); g.quadraticCurveTo(0, -55, 30, -38); g.quadraticCurveTo(48, -10, 0, 45); g.fill();
@@ -193,6 +203,25 @@
   }
   function explode(x, y, c, n) { for (var i = 0; i < n; i++) est.faiscas.push({ x: x, y: y, vx: (Math.random() - 0.5) * 500, vy: -Math.random() * 500, v: 1, c: c }); }
 
+  // marcos da Cena (Grande Florianópolis) cruzados na estrada: nome + distância em metros
+  var MARCOS = [
+    { m: 400, nome: 'PONTE HERCÍLIO LUZ' },
+    { m: 1000, nome: 'CÉLULA SHOWCASE' },
+    { m: 1800, nome: 'BEIRA-MAR DE SÃO JOSÉ' },
+    { m: 2800, nome: 'LA MADRE · GUARDA DO EMBAÚ' },
+    { m: 4200, nome: 'PEDRAS DE ITAGUAÇU' }
+  ];
+  function placaMarco() {
+    if (est.modo !== 'jogo' || est.marco < 0) return;
+    var mk = MARCOS[est.marco];
+    g.fillStyle = 'rgba(10,10,10,.78)'; g.fillRect(W * 0.08, H * 0.16, W * 0.84, 108);
+    g.strokeStyle = COR.sangue; g.lineWidth = 3; g.strokeRect(W * 0.08, H * 0.16, W * 0.84, 108);
+    g.textAlign = 'center'; g.fillStyle = COR.sepia; g.font = '22px "Space Mono", monospace';
+    g.fillText('VOCÊ PASSOU POR', CX, H * 0.16 + 38);
+    g.fillStyle = COR.osso; g.font = '34px Anton, Impact, sans-serif';
+    g.fillText(mk.nome, CX, H * 0.16 + 82);
+  }
+
   // ---------- lógica ----------
   function passo(dt) {
     est.t += dt;
@@ -200,6 +229,9 @@
     if (est.modo !== 'jogo') return;
     est.vel = Math.min(95, 30 + est.dist / 120);
     var dd = est.vel * dt; est.dist += dd * 10 / 3;
+    var metros = Math.floor(est.dist / 10);
+    if (est.marco + 1 < MARCOS.length && metros >= MARCOS[est.marco + 1].m) { est.marco++; est.placa = 2.6; bip(440, 0.3, 'triangle', 0.1); }
+    est.placa = Math.max(0, est.placa - dt);
     est.x += (est.lane - est.x) * Math.min(1, dt * 14);
     est.inv = Math.max(0, est.inv - dt); est.tremor = Math.max(0, est.tremor - dt);
     est.prox -= dt; if (est.prox <= 0) gera();
@@ -210,6 +242,7 @@
         var px = CX + est.x * LANE, py = H - 150;
         if (o.bom) {
           if (o.tipo === 'disco') { est.discos++; bip(660, 0.12); explode(px, py, COR.osso, 10); }
+          else if (o.tipo === 'lua') { est.discos += 3; est.vidas++; bip(520, 0.4, 'triangle', 0.12); explode(px, py, '#c2280f', 26); }
           else { est.discos += 5; est.dist += 300; bip(880, 0.25, 'triangle'); explode(px, py, COR.sangue, 18); }
           return false;
         }
@@ -229,9 +262,15 @@
     var p = pontos();
     if (p > recorde) { recorde = p; try { localStorage.setItem('awhuuu-e6-recorde', p); } catch (e) {} }
     document.getElementById('e6-comp').hidden = false;
+    var box = document.getElementById('e6-fim');
+    if (box && window.jogoFim) {
+      box.innerHTML = '<p class="botoes e6-ponte"><a class="botao" href="/jogos/banda-do-dia/">Jogar a Banda do Dia de hoje</a> <a class="botao contorno" href="/cena/grande-florianopolis/">Conhecer os lugares de verdade, na Cena</a></p><div id="e6-social"></div>';
+      jogoFim(document.getElementById('e6-social'), { slug: 'estrada-666', texto: 'Fiz ' + p + ' pontos na Estrada 666 do Awhuuu!. Bate?', convite: 'Bateu o recorde? Deixa teu e-mail que eu te mando o cartão do recorde em tamanho cheio — e quando abrir a temporada nova da Estrada, com os marcos da Cena de verdade, você é o primeiro a saber. De quebra, toda quinta tem o Bilhete do Lobo, grátis.' });
+    }
   }
   function comeca() {
     novo(); est.modo = 'jogo'; document.getElementById('e6-comp').hidden = true;
+    var boxF = document.getElementById('e6-fim'); if (boxF) boxF.innerHTML = '';
     if (trilha && !mudo) { trilha.currentTime = 0; trilha.play().catch(function () {}); }
     bip(330, 0.2, 'triangle');
   }
@@ -239,8 +278,9 @@
     ceu(); estrada();
     est.objs.slice().sort(function (a, b) { return b.d - a.d; }).forEach(objeto);
     moto(); faiscas();
+    if (est.placa > 0) placaMarco();
     if (est.modo !== 'inicio') hud();
-    if (est.modo === 'inicio') tela('ESTRADA 666', ['Junte discos ● e palhetas', 'Desvie de lápide, cacto e barril', '← → ou toque nos lados da tela', 'Recorde: ' + recorde], 'TOQUE PARA ACELERAR');
+    if (est.modo === 'inicio') tela('ESTRADA 666', ['Junte discos ● e palhetas', 'A lua cheia 🌕 vale 3 discos e 1 vida', 'Cruze os marcos da Cena até Itaguaçu', 'Desvie de lápide, cacto e barril', '← → ou toque nos lados da tela', 'Recorde: ' + recorde], 'TOQUE PARA ACELERAR');
     if (est.modo === 'pausa') tela('PAUSA', ['Toque para voltar'], '');
     if (est.modo === 'fim') tela('FIM DA ESTRADA', [Math.floor(est.dist / 10) + ' m · ' + est.discos + ' discos', 'Pontos: ' + pontos(), 'Recorde: ' + recorde], 'TOQUE PARA TENTAR DE NOVO');
   }

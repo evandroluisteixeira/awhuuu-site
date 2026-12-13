@@ -357,7 +357,18 @@ content:
                 list: true
                 fields:
                   - { name: texto, label: Texto, type: string }
-                  - { name: monstro, label: "Monstro (a chave de um resultado)", type: string }
+                  - name: pontos
+                    label: "Pontos por monstro (0 = nada; identidade pesa 2, gosto pesa 1)"
+                    type: object
+                    fields:
+                      - { name: lobo, label: Lobo, type: number }
+                      - { name: vampira, label: Vampira, type: number }
+                      - { name: frank, label: "Remendo (frank)", type: number }
+                      - { name: bruxa, label: Bruxa, type: number }
+                      - { name: doutora, label: Doutora, type: number }
+                      - { name: morto-vivo, label: Morto-Vivo, type: number }
+                      - { name: curupira, label: Curupira, type: number }
+                      - { name: monstro-da-lagoa, label: Monstro da Lagoa, type: number }
           - name: resultados
             label: Resultados (um por monstro)
             type: object
@@ -366,7 +377,9 @@ content:
               - { name: chave, label: "Chave (ex.: lobo, vampira, frank)", type: string }
               - { name: nome, label: Nome, type: string }
               - { name: texto, label: Texto, type: text }
-              - { name: imagem, label: Imagem, type: string, description: "Caminho de uma imagem do site, ex.: /img/capas/remendo.webp" }
+              - { name: disco, label: "O disco que é você (sem link de loja)", type: string }
+              - { name: frase, label: "Frase-chamada (desempate e cartão)", type: string }
+              - { name: imagem, label: Imagem, type: string, description: "Caminho de uma imagem do site, ex.: /img/personagens/bruxa.webp" }
               - { name: editoria, label: Editoria (endereço), type: string }
               - { name: link_texto, label: Texto do botão, type: string }
       - name: copas
@@ -389,7 +402,6 @@ content:
               - { name: banda, label: Banda, type: string }
               - { name: ano, label: Ano, type: number }
               - { name: spotify, label: Código do disco no Spotify, type: string, description: "O código no fim do link open.spotify.com/album/CÓDIGO. Traz a capa e o player." }
-              - { name: amazon, label: Código do produto na Amazon (ASIN), type: string, description: "Opcional. Sem ele, o botão Comprar abre a busca do disco na Amazon com a tag de afiliado." }
           - name: rodadas
             label: Rodadas
             type: object
@@ -405,6 +417,18 @@ content:
           - { name: titulo, label: Título, type: string }
           - { name: texto, label: Texto, type: text }
           - { name: inicio, label: "Dia do nº 1 (AAAA-MM-DD)", type: string, description: "As bandas sorteadas vêm da lista de Bandas e artistas." }
+          - name: destaques
+            label: "Sexta da Cena (banda-alvo fixa numa data)"
+            description: "Na data, o alvo é esta banda da Cena em vez da sorteada. Dados como constam no cadastro da Cena."
+            type: object
+            list: true
+            fields:
+              - { name: data, label: "Data (AAAA-MM-DD)", type: string }
+              - { name: nome, label: "Nome da banda", type: string }
+              - { name: cidade, label: Cidade, type: string }
+              - { name: estilo, label: Estilo, type: string }
+              - { name: inicio, label: "Ano de início", type: number }
+              - { name: integrantes, label: "Nº de integrantes (0 se não souber)", type: number }
       - name: estrada
         label: Estrada 666
         type: object
@@ -412,6 +436,7 @@ content:
           - { name: titulo, label: Título, type: string }
           - { name: texto, label: Texto, type: text }
           - { name: trilha, label: "Trilha (link de um arquivo .mp3 seu)", type: string, description: "Toca em loop durante a corrida. Deixe vazio para jogar só com os efeitos." }
+          - { name: trilha_nota, label: "Nota da trilha (uso interno)", type: string }
 
   - name: links
     label: Página de links (bio do Instagram e TikTok)

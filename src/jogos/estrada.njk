@@ -13,8 +13,10 @@ descricao: Corrida arcade do Awhuuu!. O lobo pegou a moto na estrada do deserto.
     <div class="e6-moldura"><canvas id="e6" aria-label="Jogo Estrada 666. Use as setas ou toque nos lados da tela para trocar de pista."></canvas></div>
     <p class="botoes"><button type="button" class="botao" id="e6-comp" hidden>Compartilhar pontuação</button> <button type="button" class="botao contorno" id="e6-som">Som</button></p>
     <p class="miudo">No computador: setas ← →, espaço para começar. No celular: toque no lado da tela para onde quer ir. O recorde fica guardado neste aparelho.</p>
+    <div id="e6-fim"></div>
   </div>
 </section>
 {% if jogos.estrada.trilha %}<script>window.E6_TRILHA={{ jogos.estrada.trilha | dump | safe }};</script>{% endif %}
 <script src="/js/cartao.js?v={{ versao }}"></script>
+<script src="/js/jogo-social.js?v={{ versao }}"></script>
 <script src="/js/estrada666.js?v={{ versao }}"></script>

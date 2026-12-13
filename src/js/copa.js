@@ -1,4 +1,5 @@
-// Copa do Rock: mata-mata de discos com capas e player do Spotify, compra na Amazon e votos no Supabase.
+// Copa do Rock: mata-mata de discos com capas e player do Spotify e votos no Supabase.
+// Sem link de loja dentro do jogo (regra da casa): o caminho é a página da banda -> matéria -> /p/<id>/.
 (function(){
   var C=window.COPA, DB=window.COPA_DB||{}, CAPAS=window.CAPAS||{}, porId={};
   C.discos.forEach(function(d){porId[d.id]=d;});
@@ -11,7 +12,6 @@
   var placar={};
   function capa(d,tam){ var u=d&&d.spotify&&CAPAS[d.spotify]; return u?'<img src="'+u+'" alt="Capa de '+e_(d.disco)+'" width="'+tam+'" height="'+tam+'" loading="lazy">':'<span class="sem-capa" aria-hidden="true"></span>'; }
   function spotifyUrl(d){ return d.spotify?'https://open.spotify.com/album/'+d.spotify:'https://open.spotify.com/search/'+encodeURIComponent(d.banda+' '+d.disco); }
-  function amazonUrl(d){ return d.amazon?'https://www.amazon.com.br/dp/'+d.amazon+'?tag=awhuuu-20':'https://www.amazon.com.br/s?k='+encodeURIComponent(d.banda+' '+d.disco+' vinil cd')+'&tag=awhuuu-20'; }
   function rodadaAtual(){ for(var r=0;r<C.rodadas.length;r++){ if(hoje>=C.rodadas[r].inicio && hoje<=C.rodadas[r].fim) return r; } return hoje<C.rodadas[0].inicio?-1:C.rodadas.length; }
   function votos(cid,id){ return (placar[cid]&&placar[cid][id])||0; }
   function chave(){
@@ -32,7 +32,7 @@
       '<div class="acoes">'+
         (aberta&&!votou?'<button type="button" class="botao votar" data-c="'+c.id+'" data-d="'+id+'">Votar</button>':'')+
         '<button type="button" class="botao contorno tocar" data-sp="'+e_(d.spotify||'')+'" data-u="'+spotifyUrl(d)+'">Ouvir</button>'+
-        '<a class="botao contorno comprar" href="'+amazonUrl(d)+'" target="_blank" rel="noopener sponsored">Comprar</a>'+
+        (s?'<a class="botao contorno" href="/bandas/'+s+'/">A banda</a>':'')+
       '</div></div>';
   }
   function desenha(){
@@ -41,7 +41,8 @@
     else if(atual>=C.rodadas.length){
       var fin=R[R.length-1][0], camp=venc(fin,R.length-1,C.rodadas.length), d=porId[camp];
       st.textContent='A Copa acabou.';
-      box.innerHTML=d?'<div class="campeao"><a class="capa" href="'+spotifyUrl(d)+'" target="_blank" rel="noopener">'+capa(d,600)+'</a><div><p class="rotulo">Campeão</p><h2 class="grande">'+e_(d.disco)+'</h2><p>'+e_(d.banda)+', '+d.ano+'</p><p class="botoes"><a class="botao" href="'+amazonUrl(d)+'" target="_blank" rel="noopener sponsored">Comprar o disco</a> <a class="botao contorno" href="'+spotifyUrl(d)+'" target="_blank" rel="noopener">Ouvir no Spotify</a></p></div></div>':'';
+      var sc=d?window.FICHAS[d.banda.toLowerCase()]:null;
+      box.innerHTML=d?'<div class="campeao"><a class="capa" href="'+spotifyUrl(d)+'" target="_blank" rel="noopener">'+capa(d,600)+'</a><div><p class="rotulo">Campeão</p><h2 class="grande">'+e_(d.disco)+'</h2><p>'+e_(d.banda)+', '+d.ano+'</p><p class="miudo">A história desse disco vira matéria no Awhuuu! — e é pela matéria que ele chega à sua prateleira.</p><p class="botoes">'+(sc?'<a class="botao" href="/bandas/'+sc+'/">Ver a página da banda</a> ':'')+'<a class="botao contorno" href="'+spotifyUrl(d)+'" target="_blank" rel="noopener">Ouvir no Spotify</a></p></div></div>':'';
       ligar(); chaveDesenha(R,atual); return;
     } else st.textContent=C.rodadas[atual].nome+': vote até '+br(C.rodadas[atual].fim)+'.';
     box.innerHTML=R[mostra].map(function(c){ return '<div class="duelo">'+lado(c,c.a,atual===mostra)+'<span class="x">×</span>'+lado(c,c.b,atual===mostra)+'</div>'; }).join('');
@@ -66,9 +67,10 @@
     p.hidden=false;
   }
   document.getElementById('cp-fechar').onclick=function(){ document.getElementById('cp-player').hidden=true; document.getElementById('cp-iframe').innerHTML=''; };
+  function mostraCaptura(){ var cap=document.getElementById('copa-captura'); if(cap) cap.hidden=false; }
   function vota(cid,id){
     meus[cid]=id; try{ localStorage.setItem('awhuuu-copa-'+C.slug,JSON.stringify(meus)); }catch(e){}
-    placar[cid]=placar[cid]||{}; placar[cid][id]=(placar[cid][id]||0)+1; desenha();
+    placar[cid]=placar[cid]||{}; placar[cid][id]=(placar[cid][id]||0)+1; desenha(); mostraCaptura();
     if(DB.url) fetch(DB.url.replace(/\/$/,'')+'/rest/v1/votos_copa',{method:'POST',headers:Object.assign({'Prefer':'return=minimal'},H),body:JSON.stringify({copa:C.slug,confronto:cid,escolha:id,visitante:vis})}).then(carrega);
   }
   function carrega(){
@@ -77,5 +79,6 @@
       .then(function(r){return r.json();}).then(function(l){ placar={}; (l||[]).forEach(function(x){ (placar[x.confronto]=placar[x.confronto]||{})[x.escolha]=+x.votos; }); desenha(); })
       .catch(function(){ desenha(); });
   }
+  if(Object.keys(meus).length) mostraCaptura();
   carrega();
 })();

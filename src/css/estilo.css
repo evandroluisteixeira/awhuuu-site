@@ -864,3 +864,35 @@ body.com-aviso{padding-bottom:150px}
 /* portas da loja com endereço próprio (#vinil, #cd...): o título não fica atrás da barra fixa */
 .ancora-porta{display:block;height:0;scroll-margin-top:84px}
 #dos-textos,#shopee-titulo,#proprios-titulo,#por-banda{scroll-margin-top:84px}
+
+/* jogos: fim de partida, captura do Bilhete e refinamentos (upgrade 13/12/2026) */
+.jogo-fim{margin-top:34px;padding:22px;border:1px solid var(--sangue);background:linear-gradient(160deg,rgba(213,6,12,.10),rgba(244,212,154,.03) 55%,transparent)}
+.jogo-fim-titulo{font-family:var(--stencil);font-size:20px;letter-spacing:.06em;color:var(--osso);margin:0 0 12px}
+.jogo-fim-botoes{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 8px}
+.jogo-fim-btn{display:inline-block;font-family:var(--stencil);font-size:17px;letter-spacing:.05em;text-decoration:none;color:var(--noite);background:var(--sepia);padding:10px 18px;min-height:44px;border:0;cursor:pointer}
+.jogo-fim-btn:hover{background:var(--osso);color:var(--noite)}
+.jogo-fim-captura{margin-top:18px;border-top:1px solid var(--linha);padding-top:18px}
+.jogo-fim-convite{font-size:1.02rem;line-height:1.55;margin:0 0 14px;max-width:62ch}
+.jogo-fim-embed{width:100%;max-width:480px;height:150px;border:0;background:transparent;display:block}
+.jogo-fim-nota{font-size:.85rem;color:var(--cinza);margin:10px 0 0}
+.jogo-fim-sociais{margin:18px 0 0;font-size:.9rem;color:var(--cinza)}
+.jogo-fim-sociais a{color:var(--sepia)}
+.jogo-captura{margin-top:40px}
+#copa-captura{margin-top:26px}
+.bd-selo{display:inline-block;font-family:var(--stencil);font-size:17px;letter-spacing:.05em;color:var(--noite);background:var(--sepia);padding:6px 14px}
+.prova-arquivo{margin-top:48px;border-top:1px solid var(--linha);padding-top:8px}
+.prova-lista{list-style:none;padding:0;margin:14px 0}
+.prova-lista li{padding:10px 12px;border:1px solid #2a2a2a;margin-bottom:8px;background:#121212}
+.prova-lista a{font-family:var(--stencil);font-size:18px;letter-spacing:.04em;text-decoration:none}
+.prova-lista a:hover{color:#fff}
+.prova-selo{display:inline-block;font-family:var(--stencil);font-size:19px;letter-spacing:.05em;color:var(--osso);border:1px solid var(--sepia);padding:8px 16px}
+.resultado .mq-retrato{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border:1px solid var(--linha)}
+.mq-disco{color:var(--sepia)}
+.mq-desempate h2{font:400 clamp(1.7rem,4.5vw,2.6rem)/1.1 var(--titulo);margin:6px 0 20px}
+.mq-duelo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:640px){.mq-duelo{grid-template-columns:1fr}}
+.mq-lado{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.mq-lado img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.mq-lado strong{font-family:var(--titulo);font-weight:400;font-size:1.5rem;text-transform:uppercase;color:var(--osso)}
+.mq-lado span{font-size:.95rem;color:var(--cinza)}
+.e6-ponte{margin-top:26px;text-align:center}

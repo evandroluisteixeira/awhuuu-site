@@ -1,0 +1,17 @@
+{# jogo-captura.njk — captura do Bilhete do Lobo em versão estática (Copa, /jogos/).
+   Uso: {% set captura_slug = "copa-do-rock" %}{% set captura_convite = "…" %}
+        {% include "jogo-captura.njk" %}
+   Mesma costura do jogoFim (src/js/jogo-social.js): embed oficial do Substack
+   + link de assinatura com UTM por jogo. Convite com recompensa, nunca portão. #}
+<section class="jogo-fim jogo-captura" aria-label="Receber o Bilhete do Lobo">
+  <div class="jogo-fim-captura">
+    <p class="jogo-fim-convite">{{ captura_convite }}</p>
+    <iframe class="jogo-fim-embed" src="https://awhuuu.substack.com/embed" title="Assinar o Bilhete do Lobo"
+      width="100%" height="150" frameborder="0" scrolling="no" loading="lazy"></iframe>
+    <p class="jogo-fim-nota">Grátis, toda quinta. Ao assinar, você recebe o Bilhete do Lobo e os avisos do Awhuuu! —
+      <a href="https://awhuuu.substack.com/subscribe?utm_source=awhuuu-jogos&amp;utm_medium=jogo&amp;utm_campaign={{ captura_slug }}" target="_blank" rel="noopener">ou assine direto no Substack</a>.</p>
+  </div>
+  <p class="jogo-fim-sociais">Segue a matilha:
+    <a href="https://www.instagram.com/awhuuu.rock" target="_blank" rel="noopener">Instagram @awhuuu.rock</a> ·
+    <a href="https://www.tiktok.com/@awhuuu.rock" target="_blank" rel="noopener">TikTok @awhuuu.rock</a></p>
+</section>

@@ -12,5 +12,7 @@
   <div class="faixa jogo">
     {% include "copa-ui.njk" %}
     {% include "copa-lista.njk" %}
+    {%- set url = "https://awhuuu.com.br" + page.url %}{% set textoComp = "Copa do Rock do Awhuuu!: " + C.titulo + ". Ouça os discos e vote no seu." %}
+    {% include "compartilhar.njk" %}
   </div>
 </section>
