@@ -648,6 +648,146 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/destaques/story-comece-aqui.jpg"
    ],
    "titulo": "Story Comece aqui (destaque)"
+  },
+  {
+   "id": "avulso:20261214T1800:instagram",
+   "quando": "2026-12-14T18:00",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "3 presentes de rock até R$ 30 cada: cinto de tachas, camiseta do Slipknot e kit de 50 palhetas.\n\nEstá em Presentes, no link da bio.\n💬 Comenta LOBO e o link chega no seu direct.\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#presentedenatal #amigosecreto #slipknot #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/presentes/presentes-ate-30.mp4"
+   ],
+   "capa_ms": 2500
+  },
+  {
+   "id": "avulso:20261214T1800:facebook",
+   "quando": "2026-12-14T18:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "3 presentes de rock até R$ 30 cada: cinto de tachas, camiseta do Slipknot e kit de 50 palhetas.\n\n🛒 Presentes do lobo: https://awhuuu.com.br/presentes/?utm_source=facebook&utm_medium=reel&utm_campaign=natal\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#presentedenatal #amigosecreto #slipknot #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/presentes/presentes-ate-30.mp4"
+   ],
+   "titulo": "3 presentes de rock até R$ 30"
+  },
+  {
+   "id": "avulso:20261214T1800:tiktok",
+   "quando": "2026-12-14T18:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "3 presentes de rock até R$ 30 cada: cinto de tachas, camiseta do Slipknot e kit de 50 palhetas. Está em Presentes, no link do perfil. #publi Link de afiliado: o Awhuuu! ganha comissão e você não paga nada a mais. #presentedenatal #amigosecreto #slipknot #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/presentes/presentes-ate-30.mp4"
+   ],
+   "titulo": "3 presentes de rock até R$ 30",
+   "capa_ms": 2500,
+   "comercial": "afiliado"
+  },
+  {
+   "id": "avulso:20261216T1000:instagram",
+   "quando": "2026-12-16T10:00",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "Pra quem ainda chora no Unplugged: kit grunge com o CD MTV Unplugged in New York e a camiseta do In Utero, os dois por menos de R$ 100.\n\nEstá em Presentes, no link da bio.\n💬 Comenta LOBO e o link chega no seu direct.\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#nirvana #grunge #presentedenatal #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/presentes/presentes-kit-grunge.mp4"
+   ],
+   "capa_ms": 2500
+  },
+  {
+   "id": "avulso:20261216T1000:facebook",
+   "quando": "2026-12-16T10:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "Pra quem ainda chora no Unplugged: kit grunge com o CD MTV Unplugged in New York e a camiseta do In Utero, os dois por menos de R$ 100.\n\n🛒 Presentes do lobo: https://awhuuu.com.br/presentes/?utm_source=facebook&utm_medium=reel&utm_campaign=natal\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#nirvana #grunge #presentedenatal #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/presentes/presentes-kit-grunge.mp4"
+   ],
+   "titulo": "Kit grunge: pra quem chora no Unplugged"
+  },
+  {
+   "id": "avulso:20261216T1000:tiktok",
+   "quando": "2026-12-16T10:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Pra quem ainda chora no Unplugged: kit grunge com o CD MTV Unplugged in New York e a camiseta do In Utero, os dois por menos de R$ 100. Está em Presentes, no link do perfil. #publi Link de afiliado: o Awhuuu! ganha comissão e você não paga nada a mais. #nirvana #grunge #presentedenatal #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/presentes/presentes-kit-grunge.mp4"
+   ],
+   "titulo": "Kit grunge: pra quem chora no Unplugged",
+   "capa_ms": 2500,
+   "comercial": "afiliado"
+  },
+  {
+   "id": "avulso:20261217T1000:instagram",
+   "quando": "2026-12-17T10:00",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "Kit Kiss por menos de R$ 100: CD Destroyer, camiseta e a tinta pra pintar a cara do integrante favorito. Hoje à noite sai a matéria do gibi do Kiss.\n\nEstá em Presentes, no link da bio.\n💬 Comenta LOBO e o link chega no seu direct.\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#kiss #presentedenatal #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/presentes/presentes-kit-kiss.mp4"
+   ],
+   "capa_ms": 2500
+  },
+  {
+   "id": "avulso:20261217T1000:facebook",
+   "quando": "2026-12-17T10:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "Kit Kiss por menos de R$ 100: CD Destroyer, camiseta e a tinta pra pintar a cara do integrante favorito. Hoje à noite sai a matéria do gibi do Kiss.\n\n🛒 Presentes do lobo: https://awhuuu.com.br/presentes/?utm_source=facebook&utm_medium=reel&utm_campaign=natal\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#kiss #presentedenatal #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/presentes/presentes-kit-kiss.mp4"
+   ],
+   "titulo": "Kit Kiss: Destroyer, camiseta e tinta"
+  },
+  {
+   "id": "avulso:20261217T1000:tiktok",
+   "quando": "2026-12-17T10:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Kit Kiss por menos de R$ 100: CD Destroyer, camiseta e a tinta pra pintar a cara do integrante favorito. Hoje à noite sai a matéria do gibi do Kiss. Está em Presentes, no link do perfil. #publi Link de afiliado: o Awhuuu! ganha comissão e você não paga nada a mais. #kiss #presentedenatal #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/presentes/presentes-kit-kiss.mp4"
+   ],
+   "titulo": "Kit Kiss: Destroyer, camiseta e tinta",
+   "capa_ms": 2500,
+   "comercial": "afiliado"
+  },
+  {
+   "id": "avulso:20261218T1800:instagram",
+   "quando": "2026-12-18T18:00",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "Tirou um roqueiro no amigo secreto? Kit pronto por menos de R$ 50: CD Please Please Me, dos Beatles, e pulseira de couro com spikes.\n\nEstá em Presentes, no link da bio.\n💬 Comenta LOBO e o link chega no seu direct.\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#amigosecreto #beatles #presentedenatal #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/presentes/presentes-amigo-secreto.mp4"
+   ],
+   "capa_ms": 2500
+  },
+  {
+   "id": "avulso:20261218T1800:facebook",
+   "quando": "2026-12-18T18:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "Tirou um roqueiro no amigo secreto? Kit pronto por menos de R$ 50: CD Please Please Me, dos Beatles, e pulseira de couro com spikes.\n\n🛒 Presentes do lobo: https://awhuuu.com.br/presentes/?utm_source=facebook&utm_medium=reel&utm_campaign=natal\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#amigosecreto #beatles #presentedenatal #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/presentes/presentes-amigo-secreto.mp4"
+   ],
+   "titulo": "Tirou um roqueiro no amigo secreto?"
+  },
+  {
+   "id": "avulso:20261218T1800:tiktok",
+   "quando": "2026-12-18T18:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Tirou um roqueiro no amigo secreto? Kit pronto por menos de R$ 50: CD Please Please Me, dos Beatles, e pulseira de couro com spikes. Está em Presentes, no link do perfil. #publi Link de afiliado: o Awhuuu! ganha comissão e você não paga nada a mais. #amigosecreto #beatles #presentedenatal #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/presentes/presentes-amigo-secreto.mp4"
+   ],
+   "titulo": "Tirou um roqueiro no amigo secreto?",
+   "capa_ms": 2500,
+   "comercial": "afiliado"
   }
  ]
 }

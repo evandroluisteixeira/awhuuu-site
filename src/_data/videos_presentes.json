@@ -16,7 +16,16 @@
       "personagem": "src/img/personagens/lobo-guitarra-quarto.webp",
       "trilha": "ferramentas/video/trilhas/punk.mp3",
       "chamada": "TÁ EM PRESENTES",
-      "linha_cta": "link no perfil · awhuuu.com.br/presentes"
+      "linha_cta": "link no perfil · awhuuu.com.br/presentes",
+      "recortes": {
+        "2": [
+          0.0,
+          0.45,
+          1.0,
+          1.0
+        ]
+      },
+      "_recortes": "a foto das palhetas tem um selo do vendedor (melhor custo-benefício) na metade de cima; fica só a metade de baixo"
     },
     {
       "id": "presentes-kit-grunge",

@@ -40,9 +40,19 @@ def caber(im, w, h):
     return im.resize((int(im.width * esc), int(im.height * esc)), Image.LANCZOS)
 
 
-def colagem(fotos):
-    """2 fotos: lado a lado. 3 fotos: duas em cima, uma embaixo no meio. Fundo branco."""
-    ims = [baixar(f) for f in fotos]
+def recortar(im, frac):
+    """frac = [x0, y0, x1, y1] em fração da foto (tira selo de vendedor, por exemplo)."""
+    if not frac:
+        return im
+    w, h = im.size
+    return im.crop((int(frac[0] * w), int(frac[1] * h), int(frac[2] * w), int(frac[3] * h)))
+
+
+def colagem(fotos, recortes=None):
+    """2 fotos: lado a lado. 3 fotos: duas em cima, uma embaixo no meio. Fundo branco.
+    recortes: {"<posição da foto, de 0>": [x0, y0, x1, y1]}."""
+    recortes = recortes or {}
+    ims = [recortar(baixar(f), recortes.get(str(i))) for i, f in enumerate(fotos)]
     if len(ims) == 1:
         return caber(ims[0], 1000, 1000)
     if len(ims) == 2:
@@ -68,7 +78,7 @@ def main(ids):
             continue
         print('vídeo', f['id'])
         try:
-            col = colagem(f['fotos'])
+            col = colagem(f['fotos'], f.get('recortes'))
         except Exception as e:
             print('  foto falhou:', e)
             continue
