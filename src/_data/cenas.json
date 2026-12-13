@@ -439,7 +439,10 @@
               "nome": "Beira-Mar de São José + Centro Multiuso (Arena Multiuso e Teatro Hermelinda Izabel Merize)",
               "bairro": "Campinas (Av. Acioni Souza Filho, s/n)",
               "programacao": "Espaço público de grandes eventos: sede do Mundial Rock e do Circuito Mundial Rock",
-              "status": "Ativa"
+              "status": "Ativa",
+              "foto": "/img/cena/casas/beira-mar-centro-multiuso.webp",
+              "foto_credito": "Divulgação / Centro Multiuso de São José (Secom/PMSJ)",
+              "foto_fonte": "https://conectasc.com.br/2024/02/07/sao-jose-recebe-a-elite-do-volei-brasileiro-em-marco/"
             },
             {
               "nome": "Mundial Rock / Circuito Mundial Rock (festival, não é casa fixa)",
