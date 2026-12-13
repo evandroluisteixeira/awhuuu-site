@@ -1,0 +1,6 @@
+{#- Estante de selos dos jogos (vai em /jogos/). Os selos são calculados no aparelho por /js/selos.js -#}
+<link rel="stylesheet" href="/css/selos.css?v={{ versao }}">
+<section class="selos" id="selos" aria-label="Selos de conquista"><div id="selos-estante"><noscript><p class="miudo">Os selos precisam de JavaScript.</p></noscript></div></section>
+<script>window.SELOS_TEXTOS={{ (jogos.selos or {}) | dump | safe }};</script>
+<script src="/js/cartao.js?v={{ versao }}"></script>
+<script src="/js/selos.js?v={{ versao }}"></script>

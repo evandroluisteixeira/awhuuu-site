@@ -1,0 +1,18 @@
+---
+layout: base.njk
+title: Banda do Dia (prévia)
+permalink: /jogos/banda-do-dia/previa/
+noindex: true
+eleventyExcludeFromCollections: true
+descricao: Prévia da nova Banda do Dia.
+---
+{#- PRÉVIA da Banda do Dia v2 (13/12/2026, Claude). Some na virada: ver jogos/propostas/banda-do-dia/LEIA.md no awhuuu-cerebro. -#}
+{%- set BD = jogos.banda_do_dia %}{% set previa = true %}
+{%- set jcTitulo = BD.titulo %}{% set jcTexto = BD.texto %}{% set jcImagem = jogos.imagens.banda_do_dia %}{% set jcQuando = "Uma banda nova todo dia, à meia-noite" %}
+{% include "jogo-cab.njk" %}
+<section class="secao jogo-palco">
+  <div class="faixa jogo">
+    <p class="previa-aviso"><b>Prévia.</b> É a nova Banda do Dia para o Evandro aprovar. A banda é a mesma de hoje; o que você jogar aqui fica à parte e não mexe na sua sequência. Aqui todas as bandas mostram a foto; no ar, só as da lista liberada.</p>
+    {% include "banda-ui-v2.njk" %}
+  </div>
+</section>

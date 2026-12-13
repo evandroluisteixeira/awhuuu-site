@@ -1,0 +1,39 @@
+/* Banda do Dia — versão 2 (carrega depois de estilo.css) */
+.bd2{max-width:900px}
+.bd2 .bd-grade{display:grid;grid-template-columns:1fr;gap:18px;align-items:start}
+.bd2 .bd-grade:has(.bd-foto:not([hidden])){grid-template-columns:minmax(0,300px) 1fr}
+@media (max-width:700px){.bd2 .bd-grade:has(.bd-foto:not([hidden])){grid-template-columns:1fr}}
+.bd-foto{margin:14px 0 0;border:1px solid var(--linha);background:#111;overflow:hidden}
+.bd-foto img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;--blur:26px;--cinza:1;
+  filter:blur(var(--blur)) grayscale(var(--cinza)) contrast(1.1);transform:scale(1.15);transition:filter 1.2s ease,transform 1.2s ease}
+.bd-foto.revelada img{transform:none}
+.bd-foto figcaption{font-size:.78rem;line-height:1.4;color:var(--apagado);padding:8px 10px}
+.bd2 .bd-pistas{counter-reset:none}
+.bd2 .bd-pistas li{padding-left:52px}
+.bd2 .bd-pistas li::before{content:none}
+.bd2 .bd-ic{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:28px;text-align:center;font-size:1.1rem}
+.bd2 .bd-pistas li.fechada .bd-ic{font:400 1.2rem var(--titulo);color:#5e574c}
+.bd2 .bd-pistas li.nova{animation:bdAbre .6s ease-out;border-color:var(--sepia)}
+@keyframes bdAbre{0%{transform:rotateX(90deg);opacity:0}100%{transform:none;opacity:1}}
+.bd-dif{font-size:.88rem;color:var(--cinza);margin:4px 0 0}
+.bd-dif input{accent-color:var(--sangue);margin-right:6px}
+.bd2 .bd-chutes{flex-direction:column;align-items:stretch}
+.bd2 .bd-chutes li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.bd2 .bd-chutes .errado{text-decoration:none}
+.bd2 .bd-chutes .errado>span:first-child{text-decoration:line-through}
+.bd2 .bd-chutes li.treme{animation:bdTreme .35s}
+@keyframes bdTreme{0%,100%{transform:none}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.bd-comp{display:flex;flex-wrap:wrap;gap:6px}
+.bd-tag{font:700 .72rem var(--mono);padding:2px 8px;border:1px solid #444;color:var(--cinza);text-decoration:none}
+.bd-tag.sim{border-color:#3d9b4b;color:#9be0a5}
+.bd-tag.nao{border-color:#5a2a28;color:#c98b86}
+.bd-placar{margin-top:20px}
+.bd-lua{display:flex;align-items:center;gap:14px}
+.bd-lua-grande{font-size:2.6rem;line-height:1;filter:drop-shadow(0 0 12px rgba(244,212,154,.35))}
+.bd-noites{list-style:none;padding:0;margin:12px 0 0;display:flex;gap:10px}
+.bd-noites li{display:flex;flex-direction:column;align-items:center;font-size:1.4rem;line-height:1.1}
+.bd-noites li small{font:700 .7rem var(--mono);color:var(--apagado);margin-top:4px}
+.bd-noites li.dif{outline:1px solid var(--sangue);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.bd-foto img{transition:none}.bd2 .bd-pistas li.nova,.bd2 .bd-chutes li.treme{animation:none}}
+.previa-aviso{border:1px dashed var(--sepia);padding:10px 14px;color:var(--sepia);font-size:.9rem}

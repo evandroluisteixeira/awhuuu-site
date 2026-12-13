@@ -1,0 +1,18 @@
+---
+layout: base.njk
+title: Copa do Rock (prévia)
+permalink: /jogos/copa-do-rock/previa/
+noindex: true
+eleventyExcludeFromCollections: true
+descricao: Prévia da nova Copa do Rock. Os votos desta página não contam.
+---
+{#- PRÉVIA da Copa v2 (13/12/2026, Claude). Some na virada: ver jogos/propostas/copa/LEIA.md no awhuuu-cerebro. -#}
+{%- set C = jogos.copas | copaAtual %}{% set previa = true %}
+{%- set jcTitulo = C.titulo %}{% set jcTexto = C.texto %}{% set jcImagem = jogos.imagens.copa %}{% set jcCapas = [] %}{% for d in C.discos | limite(4) %}{% if capas[d.spotify] %}{% set jcCapas = (jcCapas.push(capas[d.spotify]), jcCapas) %}{% endif %}{% endfor %}{% set jcQuando = "" %}
+{% include "jogo-cab.njk" %}
+<section class="secao jogo-palco">
+  <div class="faixa jogo">
+    <p class="previa-aviso"><b>Prévia.</b> É a nova Copa do Rock para o Evandro aprovar. Os votos daqui não contam no placar; o placar mostrado é o real.</p>
+    {% include "copa-ui-v2.njk" %}
+  </div>
+</section>

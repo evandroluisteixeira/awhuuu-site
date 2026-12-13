@@ -1,0 +1,33 @@
+/* Prova do Lobo — versão 2 (carrega depois de estilo.css) */
+.pq-topo{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.pq-placar{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.pq-pts{font:400 2rem/1 var(--titulo);color:var(--osso);min-width:2.5ch;text-align:right}
+.pq-pts-rot{font:700 .72rem var(--mono);text-transform:uppercase;letter-spacing:.15em;color:var(--cinza)}
+.pq-seq{font:700 .78rem var(--mono);color:var(--apagado);margin-left:6px}
+.pq-seq.quente{color:var(--sepia);animation:pqPulsa .5s ease-out}
+@keyframes pqPulsa{0%{transform:scale(1.25)}100%{transform:none}}
+.pq-relogio{height:6px;background:#1c1c1c;margin:10px 0 4px;overflow:hidden}
+.pq-relogio span{display:block;height:100%;width:100%;background:var(--osso);transition:width .1s linear,background .3s}
+.pq-relogio span.meio{background:var(--sepia)}
+.pq-relogio span.fim{background:var(--sangue)}
+.pq-cena{animation:pqEntra .3s ease-out}
+@keyframes pqEntra{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+#pq .opcao{position:relative;transition:border-color .2s,background .2s}
+#pq .opcao.errada{animation:pqTreme .35s}
+@keyframes pqTreme{0%,100%{transform:none}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.pq-ganho{position:absolute;right:14px;top:50%;font:400 1.3rem var(--titulo);color:#7fd18b;animation:pqSobe 1s ease-out forwards}
+@keyframes pqSobe{from{opacity:1;transform:translateY(-50%)}to{opacity:0;transform:translateY(-160%)}}
+.pq-conta{font-size:.9rem;color:var(--cinza)}
+.pq-conta b{color:#7fd18b}
+.pq-materia{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:center;text-decoration:none;border:1px solid var(--linha);background:#141414;margin:6px 0 16px;max-width:560px}
+.pq-materia:hover,.pq-materia:focus{border-color:var(--osso)}
+.pq-materia img{width:120px;height:90px;object-fit:cover;display:block}
+.pq-materia span{padding:8px 12px 8px 0;line-height:1.3;color:var(--osso);font-size:.95rem}
+.pq-materia small{display:block;font:700 .68rem var(--mono);text-transform:uppercase;letter-spacing:.15em;color:var(--sangue);margin-bottom:4px}
+.pq-ajuste{margin-top:22px;font-size:.85rem;color:var(--apagado)}
+.pq-ajuste input{accent-color:var(--sangue);margin-right:6px}
+.pq-resumo{color:var(--sepia);font-weight:700}
+.pq-recorde{display:inline-block;background:var(--sangue);color:var(--noite);padding:4px 10px;font-weight:700}
+@media (max-width:640px){.pq-materia{grid-template-columns:90px 1fr}.pq-materia img{width:90px;height:72px}}
+@media (prefers-reduced-motion:reduce){.pq-cena,.pq-seq.quente,#pq .opcao.errada,.pq-ganho{animation:none!important}.pq-relogio span{transition:none}}
+.previa-aviso{border:1px dashed var(--sepia);padding:10px 14px;color:var(--sepia);font-size:.9rem}

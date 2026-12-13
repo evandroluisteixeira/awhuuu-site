@@ -1,0 +1,34 @@
+/* Selos de conquista dos jogos */
+.selos{margin-top:56px}
+.selos-topo{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.selos-conta{font-family:var(--titulo);font-size:1.6rem;margin:0;color:var(--cinza)}
+.selos-conta strong{color:var(--osso);font-weight:400}
+.selos-grade{list-style:none;padding:0;margin:22px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px 16px}
+.selo{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
+.selo strong{font-family:var(--stencil);font-weight:400;font-size:1.05rem;letter-spacing:.03em;color:var(--apagado)}
+.selo .selo-txt{font-size:.78rem;line-height:1.35;color:var(--apagado)}
+.selo .selo-data{font:700 .68rem var(--mono);color:var(--sepia);letter-spacing:.1em}
+.selo-patch{--c:#1a1a1a;display:grid;place-items:center;width:96px;height:96px;border-radius:50%;background:var(--c);
+  box-shadow:0 0 0 3px #0a0a0a,0 0 0 5px #333;position:relative}
+.selo-patch::before{content:"";position:absolute;inset:7px;border-radius:50%;border:2px dashed #3a3a3a}
+.selo-ic{font-size:2.4rem;line-height:1;filter:grayscale(1) brightness(.5)}
+.selo:not(.ganho) .selo-ic{font-family:var(--titulo);font-size:2.2rem;color:#4a4a4a;filter:none}
+.selo.ganho .selo-patch{--c:radial-gradient(circle at 35% 30%,#3a0a08,#1a0303 70%);box-shadow:0 0 0 3px #0a0a0a,0 0 0 5px var(--sangue),0 8px 22px rgba(213,6,12,.25)}
+.selo.ganho .selo-patch::before{border-color:var(--sepia)}
+.selo.ganho .selo-ic{filter:none}
+.selo.ganho strong{color:var(--osso)}
+.selo.ganho .selo-txt{color:var(--cinza)}
+.selo.novo .selo-patch{animation:seloBorda 1s .3s ease-out both}
+@keyframes seloBorda{0%{transform:scale(.4) rotate(-20deg);opacity:0}70%{transform:scale(1.12) rotate(4deg)}100%{transform:none;opacity:1}}
+.selo-aviso{position:fixed;left:50%;bottom:22px;z-index:90;display:flex;align-items:center;gap:12px;transform:translateX(-50%);
+  background:#141414;border:1px solid var(--sangue);padding:10px 16px 10px 10px;text-decoration:none;color:var(--osso);
+  box-shadow:0 12px 30px rgba(0,0,0,.6);animation:seloEntra .5s ease-out;max-width:calc(100vw - 32px)}
+.selo-aviso small{display:block;font:700 .68rem var(--mono);text-transform:uppercase;letter-spacing:.15em;color:var(--sangue)}
+.selo-aviso strong{font-family:var(--stencil);font-weight:400;font-size:1.15rem}
+.selo-aviso.sai{opacity:0;transition:opacity .7s}
+.selo-patch.pequeno{width:48px;height:48px;--c:radial-gradient(circle at 35% 30%,#3a0a08,#1a0303 70%);box-shadow:0 0 0 2px var(--sangue)}
+.selo-patch.pequeno::before{inset:4px;border-width:1px;border-color:var(--sepia)}
+.selo-patch.pequeno .selo-ic{font-size:1.3rem;filter:none}
+@keyframes seloEntra{from{transform:translate(-50%,30px);opacity:0}to{transform:translateX(-50%);opacity:1}}
+@media (prefers-reduced-motion:reduce){.selo.novo .selo-patch,.selo-aviso{animation:none}}
+.previa-aviso{border:1px dashed var(--sepia);padding:10px 14px;color:var(--sepia);font-size:.9rem}

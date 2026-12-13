@@ -1,0 +1,19 @@
+{#- Interface da Prova do Lobo (v2). Precisa de: prova, liberadas, jogos.provas, collections.materias -#}
+<link rel="stylesheet" href="/css/prova-v2.css?v={{ versao }}">
+{% if prova %}<div id="pq" class="quiz"></div>{% else %}<p class="chamada-pag">Enquanto isso, <a href="/materias/">vai lendo as matérias</a>: a prova cai em cima delas.</p>{% endif %}
+    <div id="pq-social"></div>
+    {% if liberadas.length > 1 %}
+    <div class="prova-arquivo">
+      <h2 class="sub-pag">Arquivo de provas</h2>
+      <p class="miudo">As provas antigas continuam jogáveis — fora do ranking: no placar da temporada, só vale a primeira tentativa de cada uma.</p>
+      <ul class="prova-lista">
+        {% for p in liberadas %}<li><a href="?p={{ p.data }}">{{ p.titulo }}</a> <span class="miudo">{{ p.data | dataParcial }}</span> <span class="miudo" data-placar="{{ p.data }}"></span></li>{% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+{% if prova %}
+<script>{% if previa %}window.PROVA_PREVIA=true;{% endif %}window.PROVAS={{ jogos.provas | dump | safe }};window.MATS={{ collections.materias | mapaMaterias | dump | safe }};</script>
+<script src="/js/cartao.js?v={{ versao }}"></script>
+<script src="/js/jogo-social.js?v={{ versao }}"></script>
+<script src="/js/prova-v2.js?v={{ versao }}"></script>
+{% endif %}

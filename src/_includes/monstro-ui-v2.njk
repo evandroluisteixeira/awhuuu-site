@@ -1,0 +1,7 @@
+{#- Interface do Qual monstro (v2). Precisa de: M (jogos.monstro). Textos do desafio: jogos.json → monstro.desafio (opcional). -#}
+<link rel="stylesheet" href="/css/monstro-v2.css?v={{ versao }}">
+<div id="mq" class="quiz" aria-live="polite"></div><div id="mq-social"></div>
+<script>window.MONSTRO={{ M | dump | safe }};</script>
+<script src="/js/cartao.js?v={{ versao }}"></script>
+<script src="/js/jogo-social.js?v={{ versao }}"></script>
+<script src="/js/monstro-v2.js?v={{ versao }}"></script>

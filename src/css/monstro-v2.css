@@ -1,0 +1,60 @@
+/* Qual monstro é você? — versão 2 (carrega depois de estilo.css) */
+.jogo-palco .faixa.jogo{position:relative;isolation:isolate}
+.mq-nevoa{--n:0;position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden;
+  background-repeat:no-repeat;background-position:right 8% top 20px;background-size:auto 85%;
+  opacity:calc(.05 + var(--n) * .17);filter:blur(calc(26px - var(--n) * 14px)) grayscale(.6);transition:opacity 1.2s,filter 1.2s}
+.mq-nevoa::after{content:"";position:absolute;inset:-20%;
+  background:radial-gradient(ellipse at 20% 70%,rgba(185,178,162,.10),transparent 55%),radial-gradient(ellipse at 80% 30%,rgba(185,178,162,.08),transparent 50%);
+  animation:mqDeriva 18s ease-in-out infinite alternate}
+@keyframes mqDeriva{from{transform:translateX(-4%)}to{transform:translateX(4%)}}
+
+.mq2 .mq-prog{display:flex;gap:4px;margin:0 0 18px}
+.mq2 .mq-prog span{flex:1;height:5px;background:#222;transition:background .4s}
+.mq2 .mq-prog span.feito{background:var(--sangue)}
+.mq2 .mq-prog span.agora{background:var(--sepia)}
+.mq-voltar{font:inherit;color:var(--cinza);background:none;border:0;padding:4px 2px;text-decoration:underline;cursor:pointer;text-transform:uppercase;letter-spacing:.15em}
+.mq-voltar:hover,.mq-voltar:focus{color:var(--osso)}
+.mq-cena.de-frente{animation:mqEntra .35s ease-out}
+.mq-cena.de-tras{animation:mqVolta .35s ease-out}
+@keyframes mqEntra{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+@keyframes mqVolta{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+.mq2 .opcao{transition:border-color .2s,background .2s,transform .15s}
+.mq2 .opcao.marcada{border-color:var(--sangue);background:#2a0605;transform:scale(.99)}
+
+.mq-convite{display:grid;grid-template-columns:minmax(0,200px) 1fr;gap:24px;align-items:center}
+.mq-convite h2{font:400 clamp(1.6rem,4vw,2.3rem)/1.15 var(--titulo);margin:6px 0 18px}
+.mq-sombra{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;filter:brightness(.15) blur(3px);border:1px solid var(--linha)}
+@media (max-width:640px){.mq-convite{grid-template-columns:1fr}.mq-sombra{max-width:180px}}
+
+.mq-res .mq-moldura{position:relative;overflow:hidden;border:1px solid var(--linha)}
+.mq-res .mq-retrato{display:block;border:0;animation:mqSurge 2.4s cubic-bezier(.2,.7,.2,1) both}
+.mq-res .mq-fumaca{position:absolute;inset:-30%;pointer-events:none;
+  background:radial-gradient(ellipse at 30% 60%,rgba(220,214,200,.85),transparent 60%),radial-gradient(ellipse at 70% 40%,rgba(200,194,180,.7),transparent 55%);
+  animation:mqDissipa 2.6s ease-out forwards}
+@keyframes mqSurge{0%{filter:brightness(.05) blur(16px);transform:scale(1.08)}60%{filter:brightness(.6) blur(4px)}100%{filter:none;transform:none}}
+@keyframes mqDissipa{0%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-18%) scale(1.2)}}
+.mq-res .mq-texto>*{animation:mqTexto .6s ease-out both}
+.mq-res .mq-texto>*:nth-child(1){animation-delay:1.2s}.mq-res .mq-texto>*:nth-child(2){animation-delay:1.4s}
+.mq-res .mq-texto>*:nth-child(3){animation-delay:1.6s}.mq-res .mq-texto>*:nth-child(n+4){animation-delay:1.8s}
+@keyframes mqTexto{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.mq-frase{font-family:var(--stencil);font-size:1.2rem;color:var(--sepia);margin:-6px 0 18px}
+.mq-sub{font:700 .78rem var(--mono);text-transform:uppercase;letter-spacing:.15em;color:var(--cinza);margin:0 0 8px}
+.mq-mistura{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:8px}
+.mq-mistura li{display:grid;grid-template-columns:minmax(0,11em) 1fr 3.2em;gap:10px;align-items:center;font-size:.95rem}
+.mq-mistura .mq-nome{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--cinza)}
+.mq-mistura .mq-principal .mq-nome{color:var(--osso);font-weight:700}
+.mq-trilho{height:10px;background:#1c1c1c;position:relative;overflow:hidden}
+.mq-enche{position:absolute;inset:0 auto 0 0;width:var(--p);background:var(--sepia);animation:mqEnche 1s 2s ease-out both;transform-origin:left}
+.mq-principal .mq-enche{background:var(--sangue)}
+.mq-resto .mq-enche{background:#444}
+@keyframes mqEnche{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.mq-pct{text-align:right;font-weight:700}
+.mq-compara{border-left:3px solid var(--sangue);padding:6px 12px;background:#141414}
+@media (max-width:640px){.mq-mistura li{grid-template-columns:minmax(0,8.5em) 1fr 3em}}
+
+@media (prefers-reduced-motion:reduce){
+  .mq-nevoa::after,.mq-cena,.mq-res .mq-retrato,.mq-res .mq-texto>*,.mq-enche{animation:none!important}
+  .mq-res .mq-fumaca{display:none}
+  .mq-nevoa{transition:none}
+}
+.previa-aviso{border:1px dashed var(--sepia);padding:10px 14px;color:var(--sepia);font-size:.9rem}

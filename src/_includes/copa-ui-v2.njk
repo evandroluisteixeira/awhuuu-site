@@ -1,0 +1,33 @@
+{#- Interface de uma Copa do Rock (v2). Precisa de: C (a copa), capas, clube, bandas; opcional: previa -#}
+<link rel="stylesheet" href="/css/copa-v2.css?v={{ versao }}">
+{%- set f = clube.formulario %}
+<div class="copa" id="copa">
+  <p class="jogo-quando" id="cp-status"></p>
+  <div id="cp-palpite" class="copa-palpite" hidden></div>
+  <div class="copa-palco" id="cp-palco">
+    <div class="palco-topo" id="cp-topo" hidden>
+      <button type="button" class="palco-seta" id="cp-ant" aria-label="Confronto anterior">‹</button>
+      <div class="palco-pos"><span id="cp-pos"></span><span class="palco-pontos" id="cp-pontos" aria-hidden="true"></span></div>
+      <button type="button" class="palco-seta" id="cp-prox" aria-label="Próximo confronto">›</button>
+    </div>
+    <div id="cp-atual" class="copa-atual" aria-live="polite"></div>
+    <p class="palco-modo"><button type="button" class="botao contorno" id="cp-modo" hidden>Ver todos os confrontos</button></p>
+  </div>
+  <div class="copa-player" id="cp-player" hidden><button type="button" class="fechar" id="cp-fechar" aria-label="Fechar o player">×</button><div id="cp-iframe"></div></div>
+  <h2 class="sub-pag">A chave</h2>
+  <div id="cp-chave" class="copa-chave"></div>
+  <p class="miudo">Um voto por confronto em cada aparelho. Empate dá a vaga para o disco de cima da chave. Seu palpite de campeão fica guardado só neste aparelho. Capas e player: Spotify. A história dos discos vira matéria — e é pela matéria que o disco chega à sua prateleira.</p>
+  <div id="copa-captura" hidden>
+    {%- set captura_slug = "copa-do-rock" %}{% set captura_convite = "Voto computado. Quer saber como a rodada está andando sem ficar atualizando a página? No Bilhete de quinta eu conto o parcial, o que vem na próxima rodada e quem está com cheiro de campeão. Deixa teu e-mail — o Bilhete é grátis e a final a gente assiste junto." %}
+    {% include "jogo-captura.njk" %}
+  </div>
+</div>
+<script>
+window.COPA={{ C | dump | safe }};{% if previa %}
+window.COPA_PREVIA=true;{% endif %}
+window.CAPAS={{ capas | dump | safe }};
+window.COPA_DB={{ {url: f.supabase_url, chave: f.chave_publica} | dump | safe }};
+window.FICHAS={{ bandas | bandasAtivas | dump | safe }}.reduce(function(o,b){o[b.nome.toLowerCase()]=b.slug;return o;},{});
+</script>
+<script src="/js/cartao.js?v={{ versao }}"></script>
+<script src="/js/copa-v2.js?v={{ versao }}"></script>

@@ -1,0 +1,5 @@
+/* Estrada 666 v2 (Claude, 13/12/2026) */
+.e6-botoes{justify-content:center;text-align:center}
+.e6-video-saida{text-align:center;margin:14px auto 0;max-width:540px}
+.e6-video-saida video{display:block;width:180px;max-width:50%;aspect-ratio:9/16;margin:0 auto 10px;border:1px solid #2a2a2a;background:#0a0a0a}
+.previa-aviso{border:1px dashed var(--sepia);padding:10px 14px;color:var(--sepia);font-size:.9rem}

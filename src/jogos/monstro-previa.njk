@@ -1,0 +1,18 @@
+---
+layout: base.njk
+title: Qual monstro é você? (prévia)
+permalink: /jogos/qual-monstro/previa/
+noindex: true
+eleventyExcludeFromCollections: true
+descricao: Prévia do novo teste Qual monstro é você?
+---
+{#- PRÉVIA do Qual monstro v2 (13/12/2026, Claude). Some na virada: ver jogos/propostas/monstro/LEIA.md no awhuuu-cerebro. -#}
+{%- set M = jogos.monstro %}
+{%- set jcTitulo = M.titulo %}{% set jcTexto = M.texto %}{% set jcImagem = jogos.imagens.monstro %}{% set jcQuando = "Teste rápido, uns dois minutos" %}
+{% include "jogo-cab.njk" %}
+<section class="secao jogo-palco">
+  <div class="faixa jogo">
+    <p class="previa-aviso"><b>Prévia.</b> É o novo teste para o Evandro aprovar. O de verdade continua em /jogos/qual-monstro/.</p>
+    {% include "monstro-ui-v2.njk" %}
+  </div>
+</section>

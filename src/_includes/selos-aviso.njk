@@ -1,0 +1,4 @@
+{#- Aviso de selo novo nas páginas de jogo -#}
+<link rel="stylesheet" href="/css/selos.css?v={{ versao }}">
+<script>window.SELOS_TEXTOS={{ (jogos.selos or {}) | dump | safe }};</script>
+<script src="/js/selos.js?v={{ versao }}" defer></script>

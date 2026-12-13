@@ -1,0 +1,12 @@
+{#- Interface da Estrada 666 (v2, Claude 13/12/2026). Opcional em jogos.json → estrada: "motor": true liga o ronco do motor (som novo); "uivo_meta": discos para encher o Uivo (padrão 10). Na prévia, defina e6previa = true antes do include. -#}
+<link rel="stylesheet" href="/css/estrada-v2.css?v={{ versao }}">
+<div class="e6-moldura"><canvas id="e6" aria-label="Jogo Estrada 666. Use as setas ou toque nos lados da tela para trocar de pista. Com o Uivo cheio, seta para cima ou toque no lobo."></canvas></div>
+<p class="botoes e6-botoes"><button type="button" class="botao" id="e6-comp" hidden>Compartilhar pontuação</button> <button type="button" class="botao contorno" id="e6-video" hidden>Gerar vídeo de 6 s</button> <button type="button" class="botao contorno" id="e6-som">Som</button></p>
+<div id="e6-video-saida" class="e6-video-saida" hidden></div>
+<p class="miudo">No computador: setas ← → trocam de pista, ↑ solta o Uivo, espaço começa. No celular: toque no lado para onde quer ir; com o Uivo cheio, toque no lobo. O recorde fica guardado neste aparelho.</p>
+<div id="e6-fim"></div>
+<script>window.E6_CFG={{ { motor: (true if e6previa else jogos.estrada.motor), uivo_meta: jogos.estrada.uivo_meta } | dump | safe }};{% if e6previa %}window.E6_PREVIA=true;{% endif %}</script>
+{% if jogos.estrada.trilha %}<script>window.E6_TRILHA={{ jogos.estrada.trilha | dump | safe }};</script>{% endif %}
+<script src="/js/cartao.js?v={{ versao }}"></script>
+<script src="/js/jogo-social.js?v={{ versao }}"></script>
+<script src="/js/estrada666-v2.js?v={{ versao }}"></script>

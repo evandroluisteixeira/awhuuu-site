@@ -1,0 +1,93 @@
+/* Copa do Rock v2 (13/12/2026): palco, palpite de campeão e chave em árvore.
+   Carregado depois de estilo.css, só nas páginas da Copa. */
+.copa-palco{margin:18px 0 40px}
+.palco-topo{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.palco-seta{flex:none;width:48px;height:48px;border-radius:50%;border:1px solid var(--linha);background:#141313;color:var(--osso);font:400 1.8rem/1 var(--titulo);cursor:pointer}
+.palco-seta:hover,.palco-seta:focus-visible{border-color:var(--sangue);color:#fff}
+.palco-pos{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--sepia);text-align:center}
+.palco-pontos{display:flex;gap:6px}
+.palco-pontos i{width:10px;height:10px;border-radius:50%;border:1px solid var(--apagado);display:block}
+.palco-pontos i.feito{background:var(--sepia);border-color:var(--sepia)}
+.palco-pontos i.agora{border-color:var(--sangue);box-shadow:0 0 0 2px var(--sangue)}
+.palco-modo{text-align:center;margin:18px 0 0}
+.palco-modo .botao{font-size:16px;padding:10px 18px}
+.palco-fim{text-align:center;color:var(--osso);border:1px dashed var(--sepia);padding:12px 16px;margin:18px auto 0;max-width:640px}
+.copa-atual{margin:0}
+.copa-atual.um .duelo{max-width:780px;margin:0 auto}
+.copa-atual.todos{grid-template-columns:repeat(auto-fill,minmax(440px,1fr));gap:22px}
+.copa-atual.todos .lado .info strong{font-size:1.1rem}
+.copa-atual.todos .lado .acoes .botao{font-size:.8rem;padding:8px 8px}
+.duelo .x{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--sangue);color:var(--osso);font-size:2.2rem;line-height:1;box-shadow:0 0 0 6px rgba(213,6,12,.18)}
+.duelo.entra .lado:first-child{animation:entraEsq .45s ease both}
+.duelo.entra .lado:last-child{animation:entraDir .45s ease both}
+.duelo.entra .x{animation:bate .5s .2s ease both}
+@keyframes entraEsq{from{opacity:0;transform:translateX(-40px)}to{opacity:1;transform:none}}
+@keyframes entraDir{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
+@keyframes bate{0%{transform:scale(.2);opacity:0}70%{transform:scale(1.15)}100%{transform:scale(1);opacity:1}}
+.lado.outro{opacity:.72}
+.lado.lider .barra::before{background:var(--sangue)}
+.lado.outro .barra::before{background:#6b1012}
+.lado .barra.anima::before{animation:enche .9s ease both}
+@keyframes enche{from{width:0}}
+.selo-voto{position:absolute;right:10px;top:10px;font:400 .85rem var(--titulo);letter-spacing:.06em;text-transform:uppercase;background:var(--sangue);color:var(--osso);padding:4px 10px}
+.jogo-quando .falta{display:inline-block;margin-left:8px;padding:2px 10px;border:1px solid var(--sangue);color:var(--osso);font-size:.85em}
+/* palpite de campeão */
+.copa-palpite{margin:10px 0 8px;background:#121111;border:1px solid var(--linha);padding:18px}
+.copa-palpite h3{font:400 1.8rem/1.05 var(--titulo);margin:0 0 6px}
+.copa-palpite .rotulo{margin:0 0 6px}
+.copa-palpite .botoes{margin:10px 0 0}
+.copa-palpite .botao{font-size:17px;padding:10px 18px}
+.palpite-vazio{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.palpite-meu{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center}
+.palpite-meu .capa img{width:120px;height:120px;object-fit:cover}
+.palpite-meu.acertou{box-shadow:0 0 0 2px var(--sepia)}
+.palpite-meu.caiu .capa img{filter:grayscale(1) brightness(.6)}
+.palpite-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px;margin-top:12px}
+.palpite-op{display:flex;flex-direction:column;gap:4px;text-align:left;background:#0d0d0d;border:1px solid var(--linha);color:var(--osso);padding:0 0 8px;cursor:pointer;font:inherit}
+.palpite-op img,.palpite-op .sem-capa{width:100%;aspect-ratio:1;object-fit:cover}
+.palpite-op span{font:400 .95rem/1.1 var(--titulo);padding:0 8px}
+.palpite-op small{font-size:.7rem;color:var(--cinza);padding:0 8px}
+.palpite-op:hover,.palpite-op:focus-visible,.palpite-op.escolhido{border-color:var(--sangue)}
+/* chave em árvore */
+.copa-chave.arvore{display:flex;gap:0;overflow-x:auto;padding:4px 2px 14px;align-items:stretch}
+.copa-chave .coluna{flex:1 0 150px;display:flex;flex-direction:column;justify-content:flex-start;gap:0;min-width:150px}
+.copa-chave .coluna h3{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--apagado);margin:0 0 8px;text-align:center}
+.copa-chave .coluna.atual h3{color:var(--sangue)}
+.copa-chave .col-jogos{flex:1;display:flex;flex-direction:column;justify-content:space-around;gap:10px}
+.copa-chave .par{position:relative;display:flex;flex-direction:column;justify-content:space-around;gap:10px;flex:1}
+.copa-chave .jogo-chave{position:relative;margin:0 14px}
+.copa-chave .esq .jogo-chave::after,.copa-chave .dir .jogo-chave::before{content:"";position:absolute;top:50%;width:14px;border-top:1px solid #3a3634}
+.copa-chave .esq .jogo-chave::after{right:-14px}
+.copa-chave .dir .jogo-chave::before{left:-14px}
+.copa-chave .esq .par:not(.so)::after,.copa-chave .dir .par:not(.so)::before{content:"";position:absolute;top:25%;bottom:25%;border-right:1px solid #3a3634}
+.copa-chave .esq .par:not(.so)::after{right:0}
+.copa-chave .dir .par:not(.so)::before{left:0}
+.copa-chave.linear .coluna:not(.c0) .jogo-chave::before,.copa-chave.espelho .esq:not(.c0) .jogo-chave::before{content:"";position:absolute;top:50%;left:-14px;width:14px;border-top:1px solid #3a3634}
+.copa-chave.espelho .dir:not(.c0) .jogo-chave::after{content:"";position:absolute;top:50%;right:-14px;width:14px;border-top:1px solid #3a3634}
+.copa-chave .final .jogo-chave::before,.copa-chave .final .jogo-chave::after{content:"";position:absolute;top:50%;width:14px;border-top:1px solid #3a3634}
+.copa-chave .final .jogo-chave::before{left:-14px}.copa-chave .final .jogo-chave::after{right:-14px}
+.copa-chave .final .col-jogos{justify-content:center;gap:18px}
+.jogo-chave.aberto{border-color:var(--sangue);animation:pulsa 2.4s ease-in-out infinite}
+@keyframes pulsa{50%{box-shadow:0 0 0 3px rgba(213,6,12,.25)}}
+.jogo-chave p.meu::after{content:"";width:7px;height:7px;border-radius:50%;background:var(--sangue);flex:none;margin-left:auto}
+.jogo-chave p.palpite span{color:var(--sepia)}
+.jogo-chave p.venceu{animation:sobe .5s calc(var(--i,0)*.15s) ease both}
+@keyframes sobe{from{opacity:.2;transform:translateX(-8px)}to{opacity:1;transform:none}}
+.trofeu{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;margin:0 14px}
+.trofeu img{width:120px;height:120px;object-fit:cover;box-shadow:0 0 0 3px var(--sepia),0 0 40px rgba(217,158,98,.35)}
+.trofeu strong{font:400 1.2rem/1.05 var(--titulo)}
+.trofeu small{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--sepia)}
+.trofeu .taca{font-size:2.6rem;filter:grayscale(.3)}
+@media (max-width:700px){
+  .palco-seta{width:42px;height:42px}
+  .palco-pos{font-size:.7rem}
+  .copa-atual.todos{grid-template-columns:1fr}
+  .duelo{position:relative}
+  .duelo .x{position:absolute;z-index:2;left:calc(50% - 20px);top:calc(25vw - 20px);width:40px;height:40px;font-size:1.4rem;box-shadow:0 0 0 4px var(--noite)}
+  .palpite-meu{grid-template-columns:84px 1fr;gap:12px}
+  .palpite-meu .capa img{width:84px;height:84px}
+  .copa-palpite h3{font-size:1.4rem}
+  .copa-chave .coluna{flex-basis:138px;min-width:138px}
+}
+@media (prefers-reduced-motion:reduce){.duelo.entra .lado,.duelo.entra .x,.lado .barra.anima::before,.jogo-chave.aberto,.jogo-chave p.venceu{animation:none}}
+.previa-aviso{border:1px solid var(--sepia);color:var(--osso);padding:10px 14px;margin:0 0 18px;font-size:.9rem}

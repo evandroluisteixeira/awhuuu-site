@@ -9,6 +9,8 @@
 {%- set imgPag = (capa_social or capa or "/img/og-awhuuu.jpg") | absoluta(site.url) %}
 <title>{{ tituloPag }}</title>
 <meta name="description" content="{{ descPag }}">
+{%- if noindex %}
+<meta name="robots" content="noindex">{% endif %}
 <link rel="canonical" href="{{ page.url | absoluta(site.url) }}">
 <meta property="og:title" content="{{ title or tituloPag }}">
 <meta property="og:description" content="{{ descPag }}">

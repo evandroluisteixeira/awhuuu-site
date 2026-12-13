@@ -386,7 +386,7 @@ export default function (eleventyConfig) {
     });
   });
 
-  eleventyConfig.addFilter("mapaMaterias", (materias) => Object.fromEntries((materias || []).map((m) => [m.fileSlug, { url: m.url, titulo: m.data.title }])));
+  eleventyConfig.addFilter("mapaMaterias", (materias) => Object.fromEntries((materias || []).map((m) => [m.fileSlug, { url: m.url, titulo: m.data.title, capa: m.data.capa || "" }])));
   // família visual do patch da banda, pelo estilo (só muda a cor do patch; não aparece escrita)
   // cartão sem foto nem logo: um tom próprio por nome (estável), em vez do mesmo cabeçalho para todos
   eleventyConfig.addFilter("tom", (nome) => {
