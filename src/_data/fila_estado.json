@@ -588,6 +588,11 @@
    "situacao": "no_buffer",
    "buffer": "6b1ecf7bcc218f1d97b8f1d4",
    "em": "2026-12-13T14:01-03:00"
+  },
+  "achado:beatles-album-branco:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b1f02e15f81751efe2b51bd",
+   "em": "2026-12-13T17:41-03:00"
   }
  }
 }
