@@ -329,8 +329,13 @@
               "nome": "Ghost SC",
               "estilo": "tributo a Ghost",
               "inicio": "",
-              "instagram": "",
-              "site": ""
+              "instagram": "https://www.instagram.com/ghostcoversc/",
+              "site": "",
+              "foto": "/img/cena/bandas/ghost-sc.webp",
+              "foto_credito": "Divulgação / Ghost SC",
+              "foto_fonte": "https://www.instagram.com/p/DM9Cj9HA8Vp/",
+              "logo": "/img/cena/bandas/ghost-sc-logo.webp",
+              "logo_fundo": "escuro"
             }
           ],
           "lojas": [
@@ -404,7 +409,9 @@
               "bairro": "Barra da Lagoa",
               "foco": "Compra e venda de discos de vinil (vendedor local, atendimento online/agendado)",
               "instagram": "https://www.instagram.com/ilhavinil/",
-              "site": ""
+              "site": "",
+              "logo": "/img/cena/lojas/ilha-vinil-logo.webp",
+              "logo_fundo": "claro"
             }
           ],
           "tatuagem": []
@@ -518,7 +525,9 @@
               "bairro": "sem loja física (virtual desde 2021)",
               "foco": "Sebo virtual: livros usados e raros, revistas antigas e discos de vinil usados",
               "instagram": "",
-              "site": "https://ilhadasletras.wixsite.com/website"
+              "site": "https://ilhadasletras.wixsite.com/website",
+              "logo": "/img/cena/lojas/ilha-das-letras-logo.webp",
+              "logo_fundo": "claro"
             }
           ],
           "tatuagem": []
@@ -546,7 +555,13 @@
               "nome": "La Madre (La Madre Guarda)",
               "bairro": "Guarda do Embaú (R. da Praia / R. Hercílio Nicolau dos Santos, 10 — endereços divergem entre listagens)",
               "programacao": "Restaurante/beach club à beira do Rio da Madre: música ao vivo variada (rock, reggae, surf music) e festas de eventos de surfe",
-              "status": "Ativa"
+              "status": "Ativa",
+              "foto": "/img/cena/casas/la-madre.webp",
+              "foto_credito": "Divulgação / La Madre",
+              "foto_fonte": "https://www.instagram.com/p/DeVLSUklVyQ/",
+              "logo": "/img/cena/casas/la-madre-logo.webp",
+              "logo_fundo": "escuro",
+              "instagram": "https://www.instagram.com/lamadreguarda/"
             },
             {
               "nome": "Parque da Praia da Barra do Aririú (espaço público)",
