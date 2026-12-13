@@ -752,11 +752,11 @@
     "trilha_nota": "PROPOSTA (13/12/2026): loop gerado por síntese, sem música de catálogo, aguardando a aprovação do Evandro. Se reprovar, trocar o arquivo mantendo o caminho /audio/estrada-666-loop.mp3 (há também /audio/estrada-666-loop.ogg de reserva)."
   },
   "imagens": {
-    "banda_do_dia": "/img/jogos/banda-do-dia.svg",
-    "monstro": "/img/jogos/qual-monstro.svg",
-    "prova": "/img/jogos/prova-do-lobo.svg",
-    "copa": "/img/jogos/copa-do-rock.svg",
-    "estrada": "/img/jogos/estrada-666.svg"
+    "banda_do_dia": "/img/jogos/banda-do-dia.webp",
+    "monstro": "/img/jogos/qual-monstro.webp",
+    "prova": "/img/jogos/prova-do-lobo.webp",
+    "copa": "/img/jogos/copa-do-rock.webp",
+    "estrada": "/img/jogos/estrada-666.webp"
   },
   "copas": [
     {
