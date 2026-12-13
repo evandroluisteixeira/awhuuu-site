@@ -11,7 +11,7 @@
      "preco": "R$ 649",
      "imagem": "https://down-aka-br.img.susercontent.com/br-11134207-7r98o-lsc1aiwqj12zf6.webp",
      "url": "https://s.shopee.com.br/8KrXews6Q5",
-     "vendas_txt": "554 vendidas"
+     "vendas_txt": "554 vendidos"
     },
     {
      "id": "22293946362",
@@ -19,7 +19,7 @@
      "preco": "R$ 167",
      "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-m9z7p2xl1u0pf2.webp",
      "url": "https://s.shopee.com.br/8VAy9ZYYSb",
-     "vendas_txt": "824 vendidas"
+     "vendas_txt": "824 vendidos"
     },
     {
      "id": "19799846212",
@@ -87,7 +87,8 @@
      "preco": "R$ 23,99",
      "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-820ld-motz98hekgsl41.webp",
      "url": "https://s.shopee.com.br/50b6KYmXtW",
-     "vendas_txt": "mais de 3 mil vendidos · nota 4,9"
+     "vendas_txt": "mais de 3 mil vendidos",
+     "nota": 4.90
     },
     {
      "id": "misfits-camiseta-shopee",
@@ -95,7 +96,8 @@
      "preco": "R$ 24,90",
      "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-820mg-mlnm5bc9ni126e.webp",
      "url": "https://s.shopee.com.br/6VPu7G46de",
-     "vendas_txt": "mais de 2 mil vendidos · nota 4,94"
+     "vendas_txt": "mais de 2 mil vendidos",
+     "nota": 4.94
     },
     {
      "id": "kiss-camiseta-destroyer-shopee",
@@ -103,7 +105,8 @@
      "preco": "R$ 25,65",
      "imagem": "https://down-zl-br.img.susercontent.com/br-11134207-7r98o-m23vd4l1lp0188.webp",
      "url": "https://s.shopee.com.br/1W1EA2tECB",
-     "vendas_txt": "194 vendidos · nota 4,89"
+     "vendas_txt": "194 vendidos",
+     "nota": 4.89
     },
     {
      "id": "nirvana-camiseta-plus-size-shopee",
@@ -111,7 +114,8 @@
      "preco": "R$ 45,77",
      "imagem": "https://down-zl-br.img.susercontent.com/3a409f95d10b54f09a6e9638fb51ad3c.webp",
      "url": "https://s.shopee.com.br/2qWbkY8s0U",
-     "vendas_txt": "136 vendidos · nota 4,96"
+     "vendas_txt": "136 vendidos",
+     "nota": 4.96
     },
     {
      "id": "cannibal-corpse-camiseta-shopee",
@@ -119,7 +123,8 @@
      "preco": "R$ 45,90",
      "imagem": "https://down-zl-br.img.susercontent.com/sg-11134201-7rdxx-md0z6i2jh43kbe.webp",
      "url": "https://s.shopee.com.br/7pvHhnAccc",
-     "vendas_txt": "5 vendidos · nota 5"
+     "vendas_txt": "5 vendidos",
+     "nota": 5.0
     },
     {
      "id": "50006255022",

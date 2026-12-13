@@ -10,6 +10,6 @@
     <span class="achado-preco">{{ a.preco }}<small>{{ a.loja }}</small></span>
   </a>
   {% endfor %}
-  <p class="achado-nota">Preços conferidos na data do post; podem mudar na loja. Comprando por aqui, o Awhuuu! ganha uma comissão e você não paga nada a mais.</p>
+  <p class="achado-nota">Preços conferidos na data do post; podem mudar na loja.{% if not achadosSemAviso %} Comprando por aqui, o Awhuuu! ganha uma comissão e você não paga nada a mais.{% endif %}</p>
 </div>
 {% endif %}

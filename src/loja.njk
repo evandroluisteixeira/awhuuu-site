@@ -35,7 +35,7 @@ descricao: Discos, livros, instrumentos e roupas que aparecem nos textos do Awhu
     </section>
     <p class="aviso miudo">{{ site.aviso_afiliados }} Cada produto tem uma página com as lojas lado a lado, do preço menor para o maior.</p>
 
-    <div class="faixa estreita" style="padding:0;margin:0 0 40px">{% include "achados.njk" %}</div>
+    <div class="faixa estreita" style="padding:0;margin:0 0 40px">{% set achadosSemAviso = true %}{% include "achados.njk" %}</div>
 
     {% if loja.proprios and loja.proprios.ativo %}
     <section class="loja-proprios" aria-labelledby="proprios-titulo">
@@ -72,7 +72,9 @@ descricao: Discos, livros, instrumentos e roupas que aparecem nos textos do Awhu
           {% if p.imagem %}<img src="{{ p.imagem }}" alt="" width="300" height="300" loading="lazy" referrerpolicy="no-referrer">{% endif %}
           <h3>{{ p.nome }}</h3>
           <p class="loja-preco">{{ (p.url | precoVivo(p.preco, p.preco_em or shopee.atualizado)).txt }}</p>
-          {% if p.vendas_txt %}<p>{{ p.vendas_txt }}</p>{% elif p.vendas %}<p>Nota {{ p.nota | string | replace(".", ",") }} · {{ p.vendas }} vendidas</p>{% endif %}
+          {%- set vend = p.vendas_txt or ((p.vendas ~ " vendidos") if p.vendas else "") %}
+          {%- if p.nota %}{% set nt = (p.nota | round(1)) | string %}{% if "." not in nt %}{% set nt = nt ~ ".0" %}{% endif %}{% endif %}
+          {% if vend or p.nota %}<p>{% if p.nota %}Nota {{ nt | replace(".", ",") }}{% endif %}{% if p.nota and vend %} · {% endif %}{{ vend }}</p>{% endif %}
           {%- set pg = p.url | paginaDoLink %}
           <div class="loja-lojas">{% if pg %}<a class="loja-botao" href="{{ pg }}">Comparar preços</a>{% else %}<a class="loja-botao" href="{{ p.url }}" target="_blank" rel="sponsored noopener">Ver na Shopee</a>{% endif %}</div>
         </li>
@@ -80,7 +82,6 @@ descricao: Discos, livros, instrumentos e roupas que aparecem nos textos do Awhu
       </ul>
       {% if sec.itens.length > 4 %}<p><button type="button" class="botao contorno mostra-mais">Mostrar mais {{ sec.itens.length - 4 }} de {{ sec.nome | lower }}</button></p>{% endif %}
       {% endfor %}
-      <p class="loja-origem">Links de afiliado: comprando por eles, o Awhuuu! ganha uma comissão e você não paga nada a mais.</p>
     </section>
     {% endif %}
     {% if itens.length %}
@@ -121,7 +122,7 @@ descricao: Discos, livros, instrumentos e roupas que aparecem nos textos do Awhu
     </section>
     {% endif %}
 
-    <p class="aviso-loja">{{ loja.aviso }}</p>
+    <p class="aviso-loja">O preço e a entrega são os da loja.</p>
   </div>
 </section>
 <script>
