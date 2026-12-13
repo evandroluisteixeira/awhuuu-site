@@ -1,0 +1,71 @@
+{
+  "_leia": "Vídeos de presente do Natal (pedido do Evandro em 13/12: \"Fazer e agendar\"). Cada ficha vira img/posts/presentes/<id>.mp4 por ferramentas/video/presentes.py (roda no GitHub Actions, workflow Vídeos de presente). O carimbo diz a faixa de preço, não o preço do dia (regra dos achados de 9/12: preço exato fica no site). Os posts estão em src/_data/posts_avulsos.json.",
+  "fichas": [
+    {
+      "id": "presentes-ate-30",
+      "gancho": "PRESENTE ATÉ R$ 30",
+      "nome": "Na Shopee — Três presentes de rock",
+      "detalhe": "Cinto de tachas, camiseta do Slipknot e kit de 50 palhetas",
+      "selo": "ATÉ R$ 30",
+      "loja_video": "cada um · preço do dia no site",
+      "fotos": [
+        "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m9np4syyh05e68",
+        "https://down-zl-br.img.susercontent.com/br-11134207-820ld-motz98hekgsl41.webp",
+        "https://cf.shopee.com.br/file/br-11134207-820l5-mssm98yqqupy7f"
+      ],
+      "personagem": "src/img/personagens/lobo-guitarra-quarto.webp",
+      "trilha": "ferramentas/video/trilhas/punk.mp3",
+      "chamada": "TÁ EM PRESENTES",
+      "linha_cta": "link no perfil · awhuuu.com.br/presentes"
+    },
+    {
+      "id": "presentes-kit-grunge",
+      "gancho": "PRA QUEM CHORA NO UNPLUGGED",
+      "nome": "Nirvana — Kit grunge",
+      "detalhe": "CD MTV Unplugged in New York e camiseta do In Utero",
+      "selo": "ATÉ R$ 100",
+      "loja_video": "os dois juntos · preço do dia no site",
+      "fotos": [
+        "src/img/capas/unplugged.jpg",
+        "https://down-br.img.susercontent.com/file/br-11134207-820ls-mslneu1hfvuucd"
+      ],
+      "personagem": "src/img/personagens/lobo-vinil-lua.webp",
+      "trilha": "ferramentas/video/trilhas/lama.mp3",
+      "chamada": "TÁ EM PRESENTES",
+      "linha_cta": "link no perfil · awhuuu.com.br/presentes"
+    },
+    {
+      "id": "presentes-kit-kiss",
+      "gancho": "PRESENTE PRA FÃ DO KISS",
+      "nome": "Kiss — Kit Kiss",
+      "detalhe": "CD Destroyer, camiseta e tinta pra pintar a cara",
+      "selo": "ATÉ R$ 100",
+      "loja_video": "os três juntos · preço do dia no site",
+      "fotos": [
+        "https://m.media-amazon.com/images/I/813yHC4q0yL._SL500_.jpg",
+        "https://http2.mlstatic.com/D_Q_NP_2X_764264-MLB109733049568_042026-E--camiseta-banda-rock-estampada-kiss-banda-musica-classica.webp",
+        "https://http2.mlstatic.com/D_Q_NP_2X_752435-MLB120361217685_102026-E.webp"
+      ],
+      "personagem": "src/img/personagens/vampira-loja-de-discos.webp",
+      "trilha": "ferramentas/video/trilhas/galope.mp3",
+      "chamada": "TÁ EM PRESENTES",
+      "linha_cta": "link no perfil · awhuuu.com.br/presentes"
+    },
+    {
+      "id": "presentes-amigo-secreto",
+      "gancho": "TIROU UM ROQUEIRO?",
+      "nome": "Amigo secreto — Beatles e spikes",
+      "detalhe": "CD Please Please Me e pulseira de couro com spikes",
+      "selo": "ATÉ R$ 50",
+      "loja_video": "os dois juntos · preço do dia no site",
+      "fotos": [
+        "https://m.media-amazon.com/images/I/81eir5QTKhL._SL500_.jpg",
+        "https://down-br.img.susercontent.com/file/cn-11134207-820l4-mr6q4m1m79xg61"
+      ],
+      "personagem": "src/img/personagens/matilha-sofa.webp",
+      "trilha": "ferramentas/video/trilhas/estrada.mp3",
+      "chamada": "TÁ EM PRESENTES",
+      "linha_cta": "link no perfil · awhuuu.com.br/presentes"
+    }
+  ]
+}
