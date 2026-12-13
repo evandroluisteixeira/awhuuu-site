@@ -1,10 +1,13 @@
 {#- Interface de uma Copa do Rock (v2). Precisa de: C (a copa), capas, clube, bandas; opcional: previa -#}
+{#- Primeira tela na ordem da spec do Muse aprovada pelo Evandro (13/12/2026): promessa → faixa de estado → instrução → duelo em palco → ouvir → "como funciona" → chave recolhida → regras miúdas. -#}
 <link rel="stylesheet" href="/css/copa-v2.css?v={{ versao }}">
 {%- set f = clube.formulario %}
 <div class="copa" id="copa">
+  <p class="copa-promessa">{{ C.discos.length }} discos. Um campeão. Você decide.</p>
   <p class="jogo-quando" id="cp-status"></p>
   <div id="cp-palpite" class="copa-palpite" hidden></div>
   <div class="copa-palco" id="cp-palco">
+    <p class="palco-instrucao">Toque no disco que merece avançar</p>
     <div class="palco-topo" id="cp-topo" hidden>
       <button type="button" class="palco-seta" id="cp-ant" aria-label="Confronto anterior">‹</button>
       <div class="palco-pos"><span id="cp-pos"></span><span class="palco-pontos" id="cp-pontos" aria-hidden="true"></span></div>
@@ -14,8 +17,20 @@
     <p class="palco-modo"><button type="button" class="botao contorno" id="cp-modo" hidden>Ver todos os confrontos</button></p>
   </div>
   <div class="copa-player" id="cp-player" hidden><button type="button" class="fechar" id="cp-fechar" aria-label="Fechar o player">×</button><div id="cp-iframe"></div></div>
-  <h2 class="sub-pag">A chave</h2>
-  <div id="cp-chave" class="copa-chave"></div>
+  <div class="copa-como">
+    <h2 class="sub-pag">Como funciona</h2>
+    <p><b>É um mata-mata de discos, igual à Copa do Mundo — só que quem joga é o vinil.</b></p>
+    <ol>
+      <li><b>{{ C.discos.length }} discos</b> de um tema se enfrentam em <b>duelos de 2 em 2</b>.</li>
+      <li><b>Você vota no seu favorito em cada duelo.</b> Um voto por confronto, sem cadastro. Pode ouvir os discos no Spotify ali mesmo, na página, antes de votar.</li>
+      <li><b>Toda semana fecha uma rodada:</b> quem teve mais votos passa pra próxima fase — oitavas, quartas, semifinal e final — até sobrar <b>um disco campeão</b>.</li>
+    </ol>
+    <p><b>Vota em todos os duelos da rodada: cada voto muda o chaveamento da semana que vem.</b></p>
+  </div>
+  <details class="copa-chave-detalhe">
+    <summary>Ver a chave completa <span aria-hidden="true">⌄</span></summary>
+    <div id="cp-chave" class="copa-chave"></div>
+  </details>
   <p class="miudo">Um voto por confronto em cada aparelho. Empate dá a vaga para o disco de cima da chave. Seu palpite de campeão fica guardado só neste aparelho. Capas e player: Spotify. A história dos discos vira matéria — e é pela matéria que o disco chega à sua prateleira.</p>
   <div id="copa-captura" hidden>
     {%- set captura_slug = "copa-do-rock" %}{% set captura_convite = "Voto computado. Quer saber como a rodada está andando sem ficar atualizando a página? No Bilhete de quinta eu conto o parcial, o que vem na próxima rodada e quem está com cheiro de campeão. Deixa teu e-mail — o Bilhete é grátis e a final a gente assiste junto." %}

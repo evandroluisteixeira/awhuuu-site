@@ -91,3 +91,18 @@
 }
 @media (prefers-reduced-motion:reduce){.duelo.entra .lado,.duelo.entra .x,.lado .barra.anima::before,.jogo-chave.aberto,.jogo-chave p.venceu{animation:none}}
 .previa-aviso{border:1px solid var(--sepia);color:var(--osso);padding:10px 14px;margin:0 0 18px;font-size:.9rem}
+
+
+/* Primeira tela na ordem da spec do Muse (aprovada pelo Evandro, 13/12/2026):
+   promessa, instrução do palco, bloco "como funciona" e chave recolhida. */
+.copa-promessa{font:400 1.3rem/1.3 var(--titulo);color:var(--osso);text-align:center;margin:4px 0 0}
+.copa-promessa + .jogo-quando{text-align:center}
+.palco-instrucao{text-align:center;color:var(--sepia);font-size:.95rem;letter-spacing:.05em;margin:0 0 12px}
+.copa-como{max-width:680px;margin:36px auto 4px;color:var(--osso)}
+.copa-como ol{margin:10px 0;padding-left:22px}
+.copa-como li{margin:9px 0}
+.copa-chave-detalhe{margin:28px 0 8px}
+.copa-chave-detalhe > summary{cursor:pointer;list-style:none;text-align:center;font:400 1.1rem var(--titulo);letter-spacing:.04em;color:var(--sepia);padding:12px 10px;border:1px solid var(--linha);border-radius:8px}
+.copa-chave-detalhe > summary::-webkit-details-marker{display:none}
+.copa-chave-detalhe > summary:hover,.copa-chave-detalhe > summary:focus-visible{color:var(--osso);border-color:var(--sangue)}
+.copa-chave-detalhe[open ] > summary{margin-bottom:12px}
