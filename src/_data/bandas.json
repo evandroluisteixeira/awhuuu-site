@@ -278,13 +278,12 @@
       "fim": "",
       "estilos": [
         "punk rock",
-        "punk",
         "folk punk",
-        "acoustic rock"
+        "anarcho-punk"
       ],
-      "texto": "",
+      "texto": "Nascida em 1997 como o projeto solo de Laura Jane Grace e enraizada em Gainesville, na Flórida, a Against Me! transformou o folk punk cru dos primeiros anos em um dos catálogos mais confessionais do punk americano: da estreia Reinventing Axl Rose (2002) ao salto para uma grande gravadora em New Wave (2007), o disco de “Thrash Unreal”. Em 2012, Grace se assumiu publicamente uma mulher trans, e a experiência deu forma a Transgender Dysphoria Blues (2014), disco-manifesto lançado pelo selo próprio do grupo e celebrado como um marco do rock queer. Depois de Shape Shift with Me (2016) e do retorno do baixista Andrew Seward em 2018, a banda entrou em hiato indefinido em 2020, com os planos de um oitavo disco interrompidos pela pandemia; desde então, Grace segue em carreira solo, e a Against Me! permanece em pausa, sem anúncio de fim.",
       "site": "https://againstme.net/",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/againstme/",
       "youtube": "https://www.youtube.com/user/totaltreblemusic1",
       "youtube_canal": "",
       "spotify": "https://open.spotify.com/artist/29lz7gs8edwnnfuXW4FhMl",
@@ -331,16 +330,22 @@
           "nome": "Andrew Seward",
           "funcao": "baixo",
           "desde": "2002",
-          "ate": ""
+          "ate": "2013"
+        },
+        {
+          "nome": "George Rebelo",
+          "funcao": "bateria",
+          "desde": "2009",
+          "ate": "2010"
         },
         {
           "nome": "Jay Weinberg",
           "funcao": "bateria",
-          "desde": "2011",
+          "desde": "2010",
           "ate": "2012"
         },
         {
-          "nome": "Atom",
+          "nome": "Atom Willard",
           "funcao": "bateria",
           "desde": "2013",
           "ate": ""
@@ -349,6 +354,12 @@
           "nome": "Inge Johansson",
           "funcao": "baixo",
           "desde": "2013",
+          "ate": "2018"
+        },
+        {
+          "nome": "Andrew Seward",
+          "funcao": "baixo",
+          "desde": "2018",
           "ate": ""
         }
       ],
@@ -770,23 +781,79 @@
       "inicio": "2008",
       "fim": "",
       "estilos": [
-        "folk metal"
+        "folk metal",
+        "heavy metal"
       ],
-      "texto": "",
+      "texto": "Formada em abril de 2008 no Recanto das Emas, no Distrito Federal, pelo multi-instrumentista Zândhio Huku, a Arandu Arakuaa é a pioneira do metal indígena no Brasil: heavy metal com viola caipira, maracá e flautas indígenas, e letras em tupi antigo, xavante e akwẽ-xerente sobre lendas, rituais e a luta dos povos originários. Depois do EP de estreia, em 2012, lançou três álbuns de estúdio — Kó Yby Oré (2013), Wdê Nnãkrda (2015) e Mrã Waze (2018) — e passou por palcos como o Porão do Rock. Em novembro de 2026, já com Andressa Barbosa, Guilherme Cezario e João Mancha ao lado de Zândhio, a banda anunciou um hiato até julho de 2027, durante a pós-graduação do fundador em Portugal.",
       "site": "https://web.archive.org/web/20191231175501/https://www.aranduarakuaa.tnb.art.br/",
       "instagram": "https://www.instagram.com/aranduarakuaa/",
       "youtube": "https://www.youtube.com/channel/UCBvvDkUutlYUwXRGYKSfDNQ",
       "youtube_canal": "UCBvvDkUutlYUwXRGYKSfDNQ",
-      "spotify": "",
+      "spotify": "https://open.spotify.com/artist/7pROvcUEXH7vldjQJ2z8PH",
       "bandcamp": "https://aranduarakuaa.bandcamp.com/",
       "foto": "/img/bandas/arandu-arakuaa/arandu-arakuaa.webp",
       "foto_credito": "Arandu Arakuaa em sua formação atual: Guilherme Cezario, Zândhio Huku, João Mancha e Andressa Barbosa. Foto: Divulgação / Arandu Arakuaa",
       "nomes_na_agenda": [],
       "musicbrainz": "5147f448-03d2-408b-b02b-20a27ec98030",
-      "wikidata": "",
+      "wikidata": "Q16493277",
       "ativa": true,
       "foto_url": "",
-      "integrantes": [],
+      "integrantes": [
+        {
+          "nome": "Zândhio Huku",
+          "funcao": "guitarra, viola caipira, vocais, teclados, instrumentos indígenas",
+          "desde": "2008",
+          "ate": ""
+        },
+        {
+          "nome": "Nájila Cristina",
+          "funcao": "vocais, maracá",
+          "desde": "2011",
+          "ate": "2016"
+        },
+        {
+          "nome": "Adriano Ferreira",
+          "funcao": "bateria, percussão",
+          "desde": "2011",
+          "ate": "2016"
+        },
+        {
+          "nome": "Saulo Lucena",
+          "funcao": "baixo, vocais de apoio",
+          "desde": "2011",
+          "ate": "2018"
+        },
+        {
+          "nome": "Karine Aguiar",
+          "funcao": "vocais (turnê)",
+          "desde": "2017",
+          "ate": "2017"
+        },
+        {
+          "nome": "Lís Carvalho",
+          "funcao": "vocais",
+          "desde": "2018",
+          "ate": "2018"
+        },
+        {
+          "nome": "Andressa Barbosa",
+          "funcao": "baixo, vocais",
+          "desde": "2018",
+          "ate": ""
+        },
+        {
+          "nome": "Guilherme Cezario",
+          "funcao": "guitarra, vocais de apoio",
+          "desde": "2018",
+          "ate": ""
+        },
+        {
+          "nome": "João Mancha",
+          "funcao": "bateria, percussão",
+          "desde": "2018",
+          "ate": ""
+        }
+      ],
       "discografia": [
         {
           "titulo": "Kó Yby Oré",
@@ -998,13 +1065,12 @@
       "fim": "",
       "estilos": [
         "hardcore punk",
-        "punk",
-        "christian hardcore",
-        "reggae"
+        "reggae",
+        "dub"
       ],
-      "texto": "",
+      "texto": "Formados em Washington, D.C. em 1977 a partir de uma banda de jazz fusion, os Bad Brains viraram a página do punk ao unir a velocidade e a fúria do hardcore — que ajudaram a inventar, com clássicos como \"Pay to Cum\" e \"Banned in D.C.\" — ao reggae e ao dub da fé rastafari. Com H.R. (voz), Dr. Know (guitarra), Darryl Jenifer (baixo) e Earl Hudson (bateria), lançaram marcos como a estreia em cassete de 1982, Rock for Light (1983) e I Against I (1986), influência declarada de Beastie Boys, Rage Against the Machine e Living Colour. A trajetória foi marcada por idas e vindas do H.R. — substituído por Chuck Mosley e Israel Joseph I no começo dos anos 90 — e por hiatos; desde Into the Future (2012), a banda faz shows esporádicos, limitada pela saúde do vocalista, que convive com a síndrome SUNCT.",
       "site": "https://badbrains.com/",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/badbrainsofficial/",
       "youtube": "https://www.youtube.com/channel/UCbi76RXqjPzi80HMMa2V8Tw",
       "youtube_canal": "UCbi76RXqjPzi80HMMa2V8Tw",
       "spotify": "https://open.spotify.com/artist/1oVj9JmPUPg4SQ2uerV2xc",
@@ -1018,10 +1084,22 @@
       "foto_url": "",
       "integrantes": [
         {
-          "nome": "Darryl Jenifer",
-          "funcao": "baixo",
+          "nome": "Sid McCray",
+          "funcao": "voz",
           "desde": "1977",
-          "ate": ""
+          "ate": "1978"
+        },
+        {
+          "nome": "H.R.",
+          "funcao": "guitarra",
+          "desde": "1977",
+          "ate": "1978"
+        },
+        {
+          "nome": "H.R.",
+          "funcao": "voz",
+          "desde": "1978",
+          "ate": "1990"
         },
         {
           "nome": "Dr. Know",
@@ -1030,22 +1108,28 @@
           "ate": ""
         },
         {
+          "nome": "Darryl Jenifer",
+          "funcao": "baixo",
+          "desde": "1977",
+          "ate": ""
+        },
+        {
           "nome": "Earl Hudson",
           "funcao": "bateria",
           "desde": "1977",
-          "ate": ""
+          "ate": "1990"
         },
         {
-          "nome": "H.R.",
-          "funcao": "voz",
-          "desde": "1977",
-          "ate": ""
+          "nome": "Taj Singleton",
+          "funcao": "voz (turnê)",
+          "desde": "1987",
+          "ate": "1989"
         },
         {
-          "nome": "Sid McCray",
-          "funcao": "voz",
-          "desde": "1977",
-          "ate": "1978"
+          "nome": "Mackie Jayson",
+          "funcao": "bateria (turnê)",
+          "desde": "1987",
+          "ate": "1989"
         },
         {
           "nome": "Chuck Mosley",
@@ -1064,6 +1148,24 @@
           "funcao": "bateria",
           "desde": "1991",
           "ate": "1994"
+        },
+        {
+          "nome": "Chuck Treece",
+          "funcao": "bateria (turnê)",
+          "desde": "1994",
+          "ate": "1994"
+        },
+        {
+          "nome": "H.R.",
+          "funcao": "voz",
+          "desde": "1994",
+          "ate": ""
+        },
+        {
+          "nome": "Earl Hudson",
+          "funcao": "bateria",
+          "desde": "1994",
+          "ate": ""
         }
       ],
       "discografia": [
@@ -1092,11 +1194,7 @@
           "ano": "1995"
         },
         {
-          "titulo": "Black Dots",
-          "ano": "1996"
-        },
-        {
-          "titulo": "I & I Survived (dub)",
+          "titulo": "I & I Survived",
           "ano": "2002"
         },
         {
@@ -1106,10 +1204,6 @@
         {
           "titulo": "Into the Future",
           "ano": "2012"
-        },
-        {
-          "titulo": "Old Waldorf, San Francisco '82",
-          "ano": "2015"
         }
       ],
       "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Bad_Brains.png",
@@ -1731,13 +1825,11 @@
       "fim": "",
       "estilos": [
         "riot grrrl",
-        "punk rock",
-        "punk",
-        "rock"
+        "punk rock"
       ],
-      "texto": "",
+      "texto": "Formado em Olympia, Washington, em outubro de 1990, o Bikini Kill é a banda central do riot grrrl, movimento feminista do punk underground americano: Kathleen Hanna (voz), Tobi Vail (bateria) e Kathi Wilcox (baixo) — com Billy Karren na guitarra a partir de 1991 — misturaram punk rápido e abrasivo, fanzines e shows que chamavam as garotas para a frente do palco (\"girls to the front\"), com letras contra o machismo, o abuso e a cultura do estupro, em hinos como \"Rebel Girl\". Depois da demo Revolution Girl Style Now! (1991) e dos primeiros EPs, lançaram dois álbuns de estúdio, Pussy Whipped (1993) e Reject All American (1996), e se separaram em 1997, sob o peso da atenção hostil da mídia. Voltaram para um show isolado em 2017 e retomaram as turnês em 2019, com guitarristas de turnê no lugar de Karren — hoje Sara Landeau —, tocando inclusive no Brasil pela primeira vez, em São Paulo, em 2024.",
       "site": "https://bikinikill.com/",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/bikinikillrecords/",
       "youtube": "https://www.youtube.com/channel/UCAQNGukCiNGtrTXGRv4M97A",
       "youtube_canal": "UCAQNGukCiNGtrTXGRv4M97A",
       "spotify": "https://open.spotify.com/artist/0gvHPdYxlU94W7V5MSIlFe",
@@ -1752,34 +1844,60 @@
       "integrantes": [
         {
           "nome": "Kathleen Hanna",
-          "funcao": "",
+          "funcao": "voz",
           "desde": "1990",
+          "ate": "1997"
+        },
+        {
+          "nome": "Kathleen Hanna",
+          "funcao": "voz",
+          "desde": "2019",
           "ate": ""
         },
         {
           "nome": "Tobi Vail",
-          "funcao": "",
+          "funcao": "bateria",
           "desde": "1990",
+          "ate": "1997"
+        },
+        {
+          "nome": "Tobi Vail",
+          "funcao": "bateria",
+          "desde": "2019",
           "ate": ""
         },
         {
-          "nome": "Billy Karren",
-          "funcao": "",
-          "desde": "1991",
+          "nome": "Kathi Wilcox",
+          "funcao": "baixo",
+          "desde": "1990",
           "ate": "1997"
         },
         {
           "nome": "Kathi Wilcox",
-          "funcao": "",
+          "funcao": "baixo",
+          "desde": "2019",
+          "ate": ""
+        },
+        {
+          "nome": "Billy Karren",
+          "funcao": "guitarra",
           "desde": "1991",
+          "ate": "1997"
+        },
+        {
+          "nome": "Erica Dawn Lyle",
+          "funcao": "guitarra (turnê)",
+          "desde": "2017",
+          "ate": "2022"
+        },
+        {
+          "nome": "Sara Landeau",
+          "funcao": "guitarra (turnê)",
+          "desde": "2022",
           "ate": ""
         }
       ],
       "discografia": [
-        {
-          "titulo": "Yeah Yeah Yeah Yeah / Our Troubled Youth",
-          "ano": "1992"
-        },
         {
           "titulo": "Pussy Whipped",
           "ano": "1993"
@@ -6671,11 +6789,10 @@
       "inicio": "1958-09-22",
       "fim": "",
       "estilos": [
-        "rock",
         "hard rock",
-        "classic rock"
+        "punk rock"
       ],
-      "texto": "",
+      "texto": "Joan Jett (nascida Joan Marie Larkin, em 1958, na Pensilvânia) fundou ainda adolescente as Runaways (1975–1979), banda só de mulheres que gravou quatro álbuns e deixou o clássico \"Cherry Bomb\" — a história delas tem página própria aqui no Awhuuu!. Rejeitada por 23 gravadoras, lançou o primeiro disco solo, Bad Reputation (1980), pelo selo que criou com o produtor Kenny Laguna, a Blackheart Records, e montou a banda de apoio Blackhearts: com eles, I Love Rock 'n Roll (1981) ficou sete semanas no topo da Billboard e virou hino definitivo do rock. A sequência mistura hard rock e punk sem mudar a fórmula — Album (1983), Up Your Alley (1988, de \"I Hate Myself for Loving You\"), o disco de covers The Hit List (1990), Pure and Simple (1994, abraçado pela geração riot grrrl), Sinner (2006) e Unvarnished (2013); em 2022, regravou o repertório em formato acústico em Changeup, e em 2023 lançou o EP Mindsets, só de material novo. Entrou para o Rock and Roll Hall of Fame em 2015, com os Blackhearts.",
       "site": "https://www.joanjett.com/",
       "instagram": "https://www.instagram.com/joanjett/",
       "youtube": "https://www.youtube.com/channel/UCURhGCLPWhW4Ssy2bA0kbJg",
@@ -6696,8 +6813,52 @@
           "ano": "1980"
         },
         {
+          "titulo": "I Love Rock 'n Roll",
+          "ano": "1981"
+        },
+        {
+          "titulo": "Album",
+          "ano": "1983"
+        },
+        {
+          "titulo": "Glorious Results of a Misspent Youth",
+          "ano": "1984"
+        },
+        {
+          "titulo": "Good Music",
+          "ano": "1986"
+        },
+        {
+          "titulo": "Up Your Alley",
+          "ano": "1988"
+        },
+        {
           "titulo": "The Hit List",
           "ano": "1990"
+        },
+        {
+          "titulo": "Notorious",
+          "ano": "1991"
+        },
+        {
+          "titulo": "Pure and Simple",
+          "ano": "1994"
+        },
+        {
+          "titulo": "Naked",
+          "ano": "2004"
+        },
+        {
+          "titulo": "Sinner",
+          "ano": "2006"
+        },
+        {
+          "titulo": "Unvarnished",
+          "ano": "2013"
+        },
+        {
+          "titulo": "Changeup",
+          "ano": "2022"
         }
       ],
       "logo": "",
@@ -6721,10 +6882,9 @@
       "estilos": [
         "post-punk",
         "new wave",
-        "gothic rock",
-        "rock"
+        "gothic rock"
       ],
-      "texto": "",
+      "texto": "O Joy Division nasceu em Salford, na Grande Manchester, em 1976, quando Bernard Sumner e Peter Hook, inspirados por um show dos Sex Pistols, montaram uma banda com o baterista Terry Mason e recrutaram o vocalista Ian Curtis; depois de uma rápida sucessão de bateristas, Stephen Morris fechou a formação em agosto de 1977. O grupo passou brevemente pelo nome Stiff Kittens, estreou em 1977 como Warsaw e adotou o nome Joy Division no começo de 1978, para não ser confundido com o Warsaw Pakt. Chamou a atenção de Tony Wilson e entrou para a Factory Records, onde o produtor Martin Hannett moldou o som esparso, atmosférico e carregado de eco que fez da banda uma das fundadoras do post-punk: o baixo melódico de Hook à frente, a bateria precisa de Morris, a guitarra cortante de Sumner e, no centro, o barítono e as letras sombrias de Curtis. *Unknown Pleasures* (1979), com a capa de Peter Saville feita das ondas de um pulsar, e o single \"Transmission\" construíram o culto, enquanto Curtis lutava contra a epilepsia e a depressão, com crises convulsivas no meio dos shows. O segundo álbum, *Closer*, foi gravado em março de 1980; em 2 de maio a banda fez seu último show, em Birmingham, e em 18 de maio de 1980, aos 23 anos, na véspera da primeira turnê americana, Curtis se suicidou. *Closer* saiu dois meses depois, e \"Love Will Tear Us Apart\" virou o maior sucesso do grupo; os três remanescentes seguiram adiante com Gillian Gilbert sob um novo nome: New Order. A obra curta do Joy Division — dois álbuns de estúdio — virou fundação do rock gótico e de gerações de bandas alternativas; em 2026, Joy Division e New Order foram induzidos juntos ao Rock and Roll Hall of Fame.",
       "site": "https://www.joydivisionofficial.com/",
       "instagram": "https://www.instagram.com/officialjoydivision/",
       "youtube": "https://www.youtube.com/channel/UCMnHk6_QgQT1KQkbUlxhTYw",
@@ -6736,31 +6896,31 @@
       "nomes_na_agenda": [],
       "musicbrainz": "9a58fda3-f4ed-4080-a3a5-f457aac9fcdd",
       "wikidata": "Q172763",
-      "ativa": true,
+      "ativa": false,
       "foto_url": "",
       "integrantes": [
         {
           "nome": "Bernard Sumner",
-          "funcao": "sintetizador, guitarra",
-          "desde": "",
+          "funcao": "guitarra, sintetizador",
+          "desde": "1976",
           "ate": "1980"
         },
         {
           "nome": "Ian Curtis",
           "funcao": "voz, guitarra",
-          "desde": "",
+          "desde": "1976",
           "ate": "1980"
         },
         {
           "nome": "Peter Hook",
-          "funcao": "backing vocal, baixo",
-          "desde": "",
+          "funcao": "baixo, backing vocal",
+          "desde": "1976",
           "ate": "1980"
         },
         {
           "nome": "Stephen Morris",
           "funcao": "bateria",
-          "desde": "",
+          "desde": "1977",
           "ate": "1980"
         }
       ],
@@ -13508,7 +13668,7 @@
         "glam rock",
         "punk rock"
       ],
-      "texto": "",
+      "texto": "Formadas em Los Angeles em agosto de 1975, quando o produtor Kim Fowley juntou a guitarrista Joan Jett e a baterista Sandy West — adolescentes de 16 e 15 anos —, as Runaways foram uma das primeiras bandas de rock formadas só por mulheres a assinar com uma grande gravadora, a Mercury, e a excursionar pelo mundo tocando os próprios instrumentos. Com Cherie Currie nos vocais, Lita Ford na guitarra solo e Jackie Fox no baixo, estrearam com The Runaways (1976), de \"Cherry Bomb\", e viraram fenômeno no Japão, onde registraram o ao vivo Live in Japan (1977), disco de ouro. Currie e Fox saíram em 1977, Jett assumiu os vocais e a banda seguiu como quarteto por Queens of Noise (1977), Waitin' for the Night (1977) e And Now... The Runaways (1978), até o fim oficial em abril de 1979, quando as divergências entre o punk/glam de Jett e o hard rock de Ford falaram mais alto. Foram só quatro anos — e deles saíram duas carreiras solo enormes e o caminho aberto para todas as mulheres que pegaram uma guitarra depois.",
       "site": "https://therunaways.com/",
       "instagram": "https://www.instagram.com/therunawaysofficial/",
       "youtube": "",
@@ -13520,43 +13680,61 @@
       "nomes_na_agenda": [],
       "musicbrainz": "ded0d67a-eb71-4fe9-83c0-1d18b8ed497e",
       "wikidata": "Q908458",
-      "ativa": true,
+      "ativa": false,
       "foto_url": "",
       "integrantes": [
         {
-          "nome": "Cherie Currie",
-          "funcao": "",
-          "desde": "",
-          "ate": "1979"
-        },
-        {
-          "nome": "Jackie Fox",
-          "funcao": "baixo",
-          "desde": "",
-          "ate": "1979"
-        },
-        {
           "nome": "Joan Jett",
-          "funcao": "",
-          "desde": "",
-          "ate": "1979"
-        },
-        {
-          "nome": "Lita Ford",
-          "funcao": "",
-          "desde": "",
+          "funcao": "guitarra rítmica, voz",
+          "desde": "1975",
           "ate": "1979"
         },
         {
           "nome": "Sandy West",
-          "funcao": "",
-          "desde": "",
+          "funcao": "bateria, voz",
+          "desde": "1975",
           "ate": "1979"
         },
         {
+          "nome": "Micki Steele",
+          "funcao": "baixo, voz",
+          "desde": "1975",
+          "ate": "1975"
+        },
+        {
+          "nome": "Peggy Foster",
+          "funcao": "baixo",
+          "desde": "1975",
+          "ate": "1975"
+        },
+        {
+          "nome": "Lita Ford",
+          "funcao": "guitarra solo, voz",
+          "desde": "1975",
+          "ate": "1979"
+        },
+        {
+          "nome": "Cherie Currie",
+          "funcao": "voz",
+          "desde": "1975",
+          "ate": "1977"
+        },
+        {
+          "nome": "Jackie Fox",
+          "funcao": "baixo, voz",
+          "desde": "1975",
+          "ate": "1977"
+        },
+        {
           "nome": "Vicki Blue",
-          "funcao": "",
-          "desde": "",
+          "funcao": "baixo, voz",
+          "desde": "1977",
+          "ate": "1978"
+        },
+        {
+          "nome": "Laurie McAllister",
+          "funcao": "baixo",
+          "desde": "1978",
           "ate": "1979"
         }
       ],
@@ -13566,20 +13744,16 @@
           "ano": "1976"
         },
         {
-          "titulo": "Waitin’ for the Night",
-          "ano": "1977"
-        },
-        {
           "titulo": "Queens of Noise",
           "ano": "1977"
         },
         {
-          "titulo": "And Now... The Runaways",
-          "ano": "1979"
+          "titulo": "Waitin’ for the Night",
+          "ano": "1977"
         },
         {
-          "titulo": "Young and Fast",
-          "ano": "1985"
+          "titulo": "And Now... The Runaways",
+          "ano": "1978"
         }
       ],
       "logo": "/img/bandas/logos/the-runaways.webp",
@@ -14384,7 +14558,7 @@
         "gothic rock",
         "art rock"
       ],
-      "texto": "",
+      "texto": "Formados em Londres em 1976, num show improvisado no festival punk do 100 Club, Siouxsie and the Banshees viraram uma das bandas mais influentes do pós-punk: em torno da voz e da imagem de Siouxsie Sioux e do baixo de Steven Severin — os dois únicos integrantes de todas as formações —, o grupo atravessou o frio de The Scream (1978), o feitiço de Juju (1981) e a psicodelia de A Kiss in the Dreamhouse (1982), ajudou a inventar o rock gótico e ainda emplacou hits como 'Cities in Dust' e 'Kiss Them for Me'. Foram 11 álbuns de estúdio até The Rapture (1995); a banda se desfez em 1996, com uma única reunião de turnê em 2002.",
       "site": "https://www.siouxsieandthebanshees.co.uk/",
       "instagram": "https://www.instagram.com/siouxsieandthebanshees/",
       "youtube": "https://www.youtube.com/user/bansheesofficial",
@@ -14396,7 +14570,7 @@
       "nomes_na_agenda": [],
       "musicbrainz": "78ea5ea1-3c4d-4b7e-ac5d-68900319ebe2",
       "wikidata": "Q323834",
-      "ativa": true,
+      "ativa": false,
       "foto_url": "",
       "integrantes": [
         {
@@ -14448,15 +14622,21 @@
           "ate": "1996"
         },
         {
+          "nome": "Robert Smith",
+          "funcao": "guitarra (turnê)",
+          "desde": "1979",
+          "ate": "1979"
+        },
+        {
           "nome": "John McGeoch",
           "funcao": "guitarra",
-          "desde": "1979",
+          "desde": "1980",
           "ate": "1982"
         },
         {
           "nome": "Robert Smith",
-          "funcao": "guitarra",
-          "desde": "1979",
+          "funcao": "guitarra (turnê)",
+          "desde": "1982",
           "ate": "1984"
         },
         {
@@ -14522,20 +14702,8 @@
           "ano": "1988"
         },
         {
-          "titulo": "Break Up",
-          "ano": "1989"
-        },
-        {
-          "titulo": "Overground",
-          "ano": "1991"
-        },
-        {
           "titulo": "Superstition",
           "ano": "1991"
-        },
-        {
-          "titulo": "Cascade",
-          "ano": "1992"
         },
         {
           "titulo": "The Rapture",
