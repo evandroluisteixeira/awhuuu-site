@@ -1,10 +1,16 @@
 #!/usr/bin/env python3
-"""Busca semanal de shows de rock: Sympla (fonte principal, sem IA) + sites das casas lidos pelo Gemini (plano gratuito).
+"""Busca semanal de shows de rock, sem gastar créditos do Claude (roda no GitHub Actions, Gemini no plano gratuito).
 
-Roda no GitHub Actions (.github/workflows/agenda.yml), sem gastar créditos do Claude.
-Pede ao Gemini, com busca do Google, shows de rock confirmados em página oficial,
-confere cada link (tem de abrir e citar a banda ou a data) e acrescenta os aprovados
-em src/_data/agenda.json. Nunca apaga nem altera shows que já estão lá.
+Fontes (versão 2, 13/12/2026):
+1. Sympla (endpoint público de busca), SC toda semana e um grupo de capitais por semana.
+   Cada evento novo tem a página lida (descrição e preço) e passa por uma triagem do Gemini,
+   que diz se é rock de verdade, o gênero (uma das FAMILIAS) e escreve 1 ou 2 frases factuais.
+2. Sites das casas (casas.json), lidos e resumidos pelo Gemini.
+3. Busca do Google pelo Gemini (bilheterias, sites das casas, imprensa local), só entra o que o
+   link oficial confirma (pagina_confirma).
+Revisão: shows futuros que o próprio robô trouxe da Sympla com texto padrão são triados de novo;
+os que não são rock saem, os outros ganham gênero, preço e texto melhor. Shows escritos à mão
+nunca são mexidos.
 
 Variáveis de ambiente: GEMINI_API_KEY (segredo do repositório), GEMINI_MODEL (opcional).
 """
@@ -23,7 +29,7 @@ AGENDA = os.path.join(RAIZ, "src", "_data", "agenda.json")
 CASAS = os.path.join(RAIZ, "src", "_data", "casas.json")
 MODELO = (os.environ.get("GEMINI_MODEL") or "").strip()
 CHAVE = os.environ.get("GEMINI_API_KEY", "")
-MAX_NOVOS = 10
+MAX_NOVOS = 20
 
 REGIOES = [
     ("Sul fora de SC", "Curitiba, Porto Alegre, Londrina, Caxias do Sul"),
@@ -32,7 +38,11 @@ REGIOES = [
     ("Centro-Oeste e interior", "Brasília, Goiânia, Campo Grande, Cuiabá, Uberlândia, Ribeirão Preto"),
 ]
 CAMPOS = ["banda", "data", "hora", "local", "cidade", "estado", "pais", "preco", "link_ingresso",
-          "cartaz", "cartaz_url", "credito", "texto", "destaque", "publicidade", "link_evento"]
+          "cartaz", "cartaz_url", "credito", "texto", "genero", "destaque", "publicidade", "link_evento"]
+# Gêneros que aparecem no filtro da página /agenda/ (campo "genero" de cada show).
+FAMILIAS = ["Rock", "Metal", "Punk e hardcore", "Gótico e post-punk", "Indie e alternativo", "Blues e rockabilly"]
+TEXTO_PADRAO = re.compile(r"^(Show|Noite) de [^.]*\. Ingressos pela Sympla\.$")
+MAX_REVISAO = 40
 REVENDA = ("stubhub", "viagogo", "ticketswap")
 
 
@@ -134,7 +144,11 @@ FORA_DO_ROCK = ("britney", "michael jackson", "mj the show", "tinder", "cringe",
                 "o rappa", "skank", "john mayer", "pista", "baile",
                 # MPB e afins que a busca por "tributo" traz (9/12: "Elis em Nós" entrou no Último Bonde)
                 "mpb", "elis", "canta elis", "bossa nova", "chorinho", "choro ", "djavan", "caetano", "gal costa",
-                "chico buarque", "milton nascimento", "tim maia", "roberto carlos", "marisa monte", "jazz e bossa")
+                "chico buarque", "milton nascimento", "tim maia", "roberto carlos", "marisa monte", "jazz e bossa",
+                # 13/12: entraram na agenda e não eram rock
+                "stand up", "stand-up", "comedy", "comédia", "humor", "só toca pop", "so toca pop", "justin", "coldplay",
+                "adele", "reginaldo rossi", "belchior", "belchian", "jazz", "lô borges", "lo borges", "hip hop", "hip-hop",
+                "rap ", "trap", "r&b", "reggaeton", "pop anos 2000", "eletrônic", "eletronic", "techno", "house music")
 ENDERECO = re.compile(r"(rua|r\.|av\.|av|avenida|alameda|rodovia|estrada|travessa|praça|servidão)(\s|$)", re.I)
 
 
@@ -152,6 +166,8 @@ def _sympla_eh_show(e):
         return False
     if any(k in texto for k in SOMBRA) and not any(k in texto for k in ("curso", "workshop", "oficina", "palestra")):
         return True
+    # A marca "ROCK" da Sympla sozinha não basta: entram festas pop e tributos de MPB. Quem decide é a
+    # triagem do Gemini (triar); aqui só sai o que claramente não é show.
     rock = e.get("subtheme") == "ROCK" or any(g in texto for g in ROCK)
     if not rock:
         return False
@@ -202,7 +218,8 @@ def buscar_sympla(hoje, limite, cidades):
                     "preco": "", "link_ingresso": e.get("url") or e.get("event_url", ""),
                     "cartaz_url": ((e.get("images") or {}).get("lg") or ""), "credito": "Divulgação (Sympla)",
                     "texto": f"{'Noite' if (str(e.get('format') or '').lower() == 'boate' or 'dj' in tags.split()) else 'Show'} de {gen}{' em ' + local if local and not ENDERECO.match(local) else ''}. Ingressos pela Sympla.",
-                    "_fonte": "sympla"})
+                    "genero": familia(tags), "_fonte": "sympla", "_tags": tags[:400],
+                    "_rock_no_nome": any(g in tags for g in ROCK), "_formato": str(e.get("format") or "")})
             time.sleep(1)
         por_cidade.sort(key=lambda x: x["data"])
         achados += por_cidade[:MAX_POR_CIDADE]
@@ -239,8 +256,10 @@ def listar_modelos():
     return sorted(set(nomes), key=chave)
 
 
-def gemini(prompt):
+def gemini(prompt, busca=False):
     corpo = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.1}}
+    if busca:
+        corpo["tools"] = [{"google_search": {}}]
     tentativas = []
     for modelo in listar_modelos()[:8]:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent?key={CHAVE}"
@@ -289,12 +308,179 @@ def pagina_confirma(url, show):
     return any(p in texto for p in palavras) or data_br in html
 
 
+def familia(texto):
+    """Gênero do filtro da agenda a partir de nome, etiquetas e descrição."""
+    t = (texto or "").lower()
+    regras = [
+        ("Gótico e post-punk", ("gótic", "gotic", "goth", "post-punk", "pós-punk", "post punk", "darkwave", "deathrock",
+                                "coldwave", "batcave", "new wave")),
+        ("Metal", ("metal", "thrash", "doom", "stoner", "death", "black ", "sepultura", "iron maiden", "metallica",
+                   "slayer", "megadeth", "pantera", "rammstein", "arch enemy", "nu metal", "korn", "system of a down")),
+        ("Punk e hardcore", ("punk", "hardcore", "hc", "ska", "emo", "ramones", "offspring", "green day", "blink")),
+        ("Blues e rockabilly", ("blues", "rockabilly", "psychobilly", "surf music")),
+        ("Indie e alternativo", ("indie", "alternativ", "grunge", "shoegaze", "pixies", "los hermanos", "nirvana")),
+    ]
+    for nome, chaves in regras:
+        if any(k in t for k in chaves):
+            return nome
+    return "Rock"
+
+
+def ler_pagina(url):
+    """Descrição e preço da página do evento (JSON-LD ou metatag), para a triagem e o card."""
+    try:
+        html = baixar(url, 1_200_000)
+    except Exception:
+        return {"descricao": "", "preco": ""}
+    descricao, preco = "", ""
+    for ev in eventos_jsonld(html, url):
+        descricao = descricao or ev.get("descricao", "")
+        preco = preco or ev.get("preco", "")
+    if not descricao:
+        m = re.search(r'<meta[^>]+(?:name|property)="(?:og:)?description"[^>]+content="([^"]{20,})"', html, re.I)
+        descricao = re.sub(r"\s+", " ", m.group(1)) if m else ""
+    if not preco:
+        m = re.search(r'"(?:lowPrice|price)"\s*:\s*"?(\d+(?:[.,]\d{1,2})?)', html)
+        preco = m.group(1) if m else ""
+    try:
+        valor = float(str(preco).replace(",", "."))
+    except ValueError:
+        valor = 0
+    preco_txt = ""
+    if valor > 0:
+        preco_txt = "a partir de R$ " + (f"{valor:.2f}".replace(".", ",") if valor % 1 else f"{int(valor)}")
+    return {"descricao": descricao[:600], "preco": preco_txt}
+
+
+def triar(itens):
+    """Gemini diz, para cada evento, se é show de rock, o gênero e um texto curto e factual.
+
+    Devolve {indice: {"rock": bool, "genero": str, "texto": str}}. Sem Gemini, devolve {}.
+    """
+    if not CHAVE or not itens:
+        return {}
+    lista = [{"i": i, "nome": c.get("banda", ""), "local": c.get("local", ""), "cidade": c.get("cidade", ""),
+              "formato": c.get("_formato", ""), "etiquetas": c.get("_tags", ""), "descricao": c.get("_descricao", "")}
+             for i, c in enumerate(itens)]
+    respostas = {}
+    for ini in range(0, len(lista), 40):
+        bloco = lista[ini:ini + 40]
+        prompt = f"""Você faz a triagem da agenda de um site de ROCK brasileiro. Para cada evento abaixo, decida:
+- "rock": true só se for show ou festa de rock em sentido amplo: rock, hard rock, heavy metal e subgêneros, punk,
+  hardcore, grunge, emo e pop punk, post-punk, gótico e darkwave, rock alternativo e indie de guitarra, blues rock,
+  rock nacional, rockabilly, psicodelia, manguebeat, tributos e covers de bandas de rock.
+  false para: pop, MPB, samba, pagode, sertanejo, forró, funk, hip hop, rap, R&B, eletrônico, jazz, stand up e humor,
+  festas genéricas de anos 80/90/2000 sem foco em rock, tributos a artistas que não são de rock, cursos e palestras.
+  Na dúvida, false.
+- "genero": um destes, exatamente: {", ".join(FAMILIAS)}.
+- "texto": 1 ou 2 frases em português do Brasil, factuais, só com o que está no nome, nas etiquetas e na descrição
+  (bandas, tributo a quem, estilo, convidados). Não invente nada, não elogie, não use exclamação. Termine com
+  "Ingressos pela Sympla." Máximo de 220 caracteres.
+Responda SÓ com um bloco ```json com uma lista de objetos {{"i", "rock", "genero", "texto"}}.
+
+EVENTOS:
+{json.dumps(bloco, ensure_ascii=False)}"""
+        try:
+            for r in extrair_json(gemini(prompt)):
+                if isinstance(r, dict) and isinstance(r.get("i"), int):
+                    gen = r.get("genero") if r.get("genero") in FAMILIAS else ""
+                    respostas[r["i"]] = {"rock": r.get("rock") is True, "genero": gen,
+                                         "texto": str(r.get("texto") or "").strip()[:260]}
+        except Exception as e:
+            resumo(f"Triagem do Gemini falhou ({e}); usando só as palavras-chave.")
+            return {}
+    return respostas
+
+
+def aplicar_triagem(itens):
+    """Lê a página de cada item, faz a triagem e devolve (aprovados, recusados_por_nome)."""
+    for c in itens:
+        pagina = ler_pagina(c.get("link_ingresso", ""))
+        c["_descricao"] = pagina["descricao"]
+        if pagina["preco"] and not c.get("preco"):
+            c["preco"] = pagina["preco"]
+        time.sleep(0.7)
+    triagem = triar(itens)
+    aprovados, recusados = [], []
+    triou = bool(triagem)
+    for i, c in enumerate(itens):
+        t = triagem.get(i)
+        if t is None:
+            # sem resposta do Gemini: só entra o que tem palavra de rock no nome ou nas etiquetas
+            if c.get("_rock_no_nome") or any(k in (c.get("_tags", "") + " " + c.get("_descricao", "")).lower() for k in ROCK):
+                c["genero"] = c.get("genero") or familia(c.get("_tags", "") + " " + c.get("_descricao", ""))
+                aprovados.append(c)
+            else:
+                recusados.append((c.get("banda"), "sem palavra de rock e sem triagem"))
+            continue
+        if not t["rock"]:
+            recusados.append((c.get("banda"), "triagem: não é rock"))
+            continue
+        c["genero"] = t["genero"] or c.get("genero") or familia(c.get("_tags", ""))
+        if t["texto"] and len(t["texto"]) > 20:
+            c["texto"] = t["texto"]
+        aprovados.append(c)
+    return aprovados, recusados, triou
+
+
+def buscar_na_web(hoje, limite, regiao, cidades, ja_listados):
+    """Gemini com busca do Google: bilheterias, sites das casas e imprensa local."""
+    if not CHAVE:
+        return []
+    prompt = f"""Hoje é {hoje.isoformat()}. Procure na web shows de ROCK (rock, metal e subgêneros, punk, hardcore,
+grunge, post-punk, gótico, indie de guitarra, blues rock, rock nacional, tributos de bandas de rock) entre
+{hoje.isoformat()} e {limite.isoformat()} em Santa Catarina (Florianópolis, Joinville, Blumenau, Balneário Camboriú,
+Itajaí, Criciúma, Chapecó, Lages, Jaraguá do Sul) e em {cidades} ({regiao}).
+Procure em: Eventim, Ticketmaster, Blueticket, Ticket360, Bilheteria Digital, Minha Entrada, Pensa no Evento, Ingresse,
+Shotgun, sites das casas de show e das produtoras (30e, Live Nation, Mercury Concerts, Move Concerts), guias e jornais locais.
+Regras: só shows confirmados; link_ingresso tem de ser a página DAQUELE show na bilheteria ou no site da casa
+(nunca página inicial, busca ou revenda). Não repita estes: {ja_listados[:6000]}.
+Responda SÓ com um bloco ```json com até 15 objetos: banda, data (AAAA-MM-DD), hora ("21h" ou ""), local, cidade,
+estado (sigla), preco ("a partir de R$ 80" ou ""), link_ingresso, genero (um destes: {", ".join(FAMILIAS)}),
+texto (1 ou 2 frases factuais em português do Brasil: estilo, turnê ou disco, abertura, e onde comprar). Sem informação, use ""."""
+    try:
+        return extrair_json(gemini(prompt, busca=True))
+    except Exception as e:
+        resumo(f"Busca na web pelo Gemini falhou ({e}).")
+        return []
+
+
+def revisar_existentes(agenda, hoje):
+    """Shows futuros que o robô trouxe da Sympla com texto padrão: tria de novo, tira o que não é rock."""
+    alvo = [s for s in agenda["shows"] if s.get("data", "") >= hoje.isoformat()
+            and s.get("credito") == "Divulgação (Sympla)" and TEXTO_PADRAO.match(s.get("texto", "") or "")
+            and not s.get("destaque") and not s.get("publicidade")][:MAX_REVISAO]
+    if not alvo or not CHAVE:
+        return 0, 0
+    itens = [dict(s, _tags=s.get("banda", ""), _rock_no_nome=False) for s in alvo]
+    aprovados, recusados, triou = aplicar_triagem(itens)
+    if not triou:
+        resumo("Revisão: sem triagem do Gemini nesta rodada; nada foi mexido.")
+        return 0, 0
+    if not aprovados and recusados and len(recusados) == len(itens):
+        resumo("Revisão: a triagem recusou tudo; nada foi tirado por segurança.")
+        return 0, 0
+    ok = {a["link_ingresso"]: a for a in aprovados}
+    fora = {c.get("link_ingresso") for c in itens if c.get("link_ingresso") not in ok}
+    for s in agenda["shows"]:
+        a = ok.get(s.get("link_ingresso"))
+        if a and s in alvo:
+            s["texto"], s["genero"] = a["texto"], a.get("genero", "")
+            if a.get("preco") and not s.get("preco"):
+                s["preco"] = a["preco"]
+    tirados = [s for s in alvo if s.get("link_ingresso") in fora]
+    agenda["shows"] = [s for s in agenda["shows"] if not (s in alvo and s.get("link_ingresso") in fora)]
+    for s in tirados:
+        resumo(f"- revisão tirou: {s['data']} · {s['banda']} · {s.get('cidade', '')}")
+    return len(aprovados), len(tirados)
+
+
 def main():
     if not CHAVE:
         resumo("Sem GEMINI_API_KEY: só os eventos estruturados serão usados.")
     hoje = dt.date.today()
     limite = hoje + dt.timedelta(days=45)
-    regiao, cidades = REGIOES[hoje.isocalendar()[1] % 4]
+    regiao, cidades_web = REGIOES[hoje.isocalendar()[1] % 4]
     agenda = json.load(open(AGENDA, encoding="utf-8"))
     casas = json.load(open(CASAS, encoding="utf-8")).get("casas", [])
     existentes = {(s.get("data"), norm(s.get("banda"))) for s in agenda["shows"]}
@@ -303,7 +489,15 @@ def main():
     limite_sympla = hoje + dt.timedelta(days=60)
     cidades = SYMPLA_SC + SYMPLA_BR[hoje.isocalendar()[1] % 4]
     da_sympla, erros_sympla = buscar_sympla(hoje, limite_sympla, cidades)
-    resumo(f"Sympla: {len(da_sympla)} shows de rock em {len(cidades)} cidades (SC toda semana; fora de SC: {', '.join(SYMPLA_BR[hoje.isocalendar()[1] % 4])}); consultas com erro: {erros_sympla}")
+    resumo(f"Sympla: {len(da_sympla)} candidatos em {len(cidades)} cidades (SC toda semana; fora de SC: {', '.join(SYMPLA_BR[hoje.isocalendar()[1] % 4])}); consultas com erro: {erros_sympla}")
+    links_ja = {s.get("link_ingresso") for s in agenda["shows"]}
+    da_sympla = [c for c in da_sympla if c.get("link_ingresso") not in links_ja
+                 and (c.get("data"), norm(c.get("banda"))) not in existentes]
+    da_sympla, recusados_sympla, _ = aplicar_triagem(da_sympla)
+    resumo(f"Sympla depois da triagem: {len(da_sympla)} aprovados, {len(recusados_sympla)} recusados.")
+    revistos, tirados = revisar_existentes(agenda, hoje)
+    resumo(f"Revisão dos shows já listados: {revistos} melhorados, {tirados} tirados por não serem rock.")
+    existentes = {(s.get("data"), norm(s.get("banda"))) for s in agenda["shows"]}
 
     eventos, textos, falhas = coletar(hoje.isocalendar()[1] % 4, casas)
     resumo(f"Páginas lidas: {len(textos)}; eventos estruturados achados: {len(eventos)}; fontes com falha: {len(falhas)}")
@@ -335,8 +529,11 @@ MATERIAL:
                                    "local": ev["local"], "cidade": ev["cidade"], "estado": ev["estado"],
                                    "preco": f"a partir de R$ {ev['preco']}" if ev["preco"] not in ("", "0", "0.0") else "",
                                    "link_ingresso": ev["link"], "texto": ""})
+    da_web = buscar_na_web(hoje, limite, regiao, cidades_web, ja_listados)
+    resumo(f"Busca na web (Google pelo Gemini): {len(da_web)} sugestões.")
+    candidatos += [c for c in da_web if isinstance(c, dict)]
 
-    novos, recusados = [], []
+    novos, recusados = [], list(recusados_sympla)
     links_existentes = {s.get("link_ingresso") for s in agenda["shows"] if s.get("link_ingresso")}
     for c in da_sympla + candidatos:
         sympla = c.get("_fonte") == "sympla"
@@ -357,7 +554,9 @@ MATERIAL:
             continue
         show = {k: "" for k in CAMPOS}
         show.update({k: str(c.get(k, "") or "").strip() for k in
-                     ("banda", "data", "hora", "local", "cidade", "estado", "preco", "link_ingresso", "texto", "cartaz_url", "credito")})
+                     ("banda", "data", "hora", "local", "cidade", "estado", "preco", "link_ingresso", "texto", "cartaz_url", "credito", "genero")})
+        if show["genero"] not in FAMILIAS:
+            show["genero"] = familia(show["banda"] + " " + show["texto"])
         show.update({"pais": "Brasil", "destaque": False, "publicidade": False, "link_evento": show["link_ingresso"]})
         if sympla:
             show["_s"] = True
@@ -373,7 +572,7 @@ MATERIAL:
         resumo(f"- recusado: {b} ({motivo})")
     for s_ in novos:
         s_.pop("_s", None)
-    if novos:
+    if novos or tirados or revistos:
         agenda["shows"].extend(novos)
         agenda["shows"].sort(key=lambda s: s.get("data", ""))
         with open(AGENDA, "w", encoding="utf-8") as f:

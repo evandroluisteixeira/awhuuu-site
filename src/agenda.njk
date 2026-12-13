@@ -16,6 +16,7 @@ descricao: Shows de rock no Brasil e no mundo, com foto, data, local e link do i
       <label>País<select data-campo="pais"><option value="">Todos</option></select></label>
       <label>Estado ou região<select data-campo="estado"><option value="">Todos</option></select></label>
       <label>Cidade<select data-campo="cidade"><option value="">Todas</option></select></label>
+      <label>Gênero<select data-campo="genero"><option value="">Todos</option></select></label>
       <label class="busca">Banda<input type="search" data-campo="banda" placeholder="Digite um nome" list="bandas-lista"></label>
       <datalist id="bandas-lista"></datalist>
       <button type="button" class="limpar" id="limpar">Ver tudo</button>
@@ -25,14 +26,14 @@ descricao: Shows de rock no Brasil e no mundo, com foto, data, local e link do i
       {% for s in lista %}
       {%- set foto = s.cartaz or s.cartaz_url or previews[s.link_evento or s.link_ingresso] %}
       {%- set credito = s.credito or ("Divulgação" if (foto and not s.cartaz and not s.cartaz_url) else "") %}
-      <li class="show{% if s.destaque %} destaque{% endif %}" data-pais="{{ s.pais }}" data-estado="{{ s.estado }}" data-cidade="{{ s.cidade }}" data-banda="{{ s.banda }}">
+      <li class="show{% if s.destaque %} destaque{% endif %}" data-pais="{{ s.pais }}" data-estado="{{ s.estado }}" data-cidade="{{ s.cidade }}" data-genero="{{ s.genero }}" data-banda="{{ s.banda }}">
         <div class="foto-show">
           {% if foto %}<img src="{{ foto }}" alt="Divulgação: {{ s.banda }}" loading="lazy" referrerpolicy="no-referrer">
           {% if credito %}<span class="credito">{{ credito }}</span>{% endif %}
           {% else %}<span class="sem-foto" aria-hidden="true">{{ s.banda }}</span>{% endif %}
         </div>
         <div class="info-show">
-          <p class="quando"><time datetime="{{ s.data }}">{{ s.data | diaShow }}</time>{% if s.hora %} · {{ s.hora }}{% endif %}</p>
+          <p class="quando"><time datetime="{{ s.data }}">{{ s.data | diaShow }}</time>{% if s.hora %} · {{ s.hora }}{% endif %}{% if s.genero %} · <span class="genero-show">{{ s.genero }}</span>{% endif %}</p>
           {%- set bandaShow = s.banda | bandaDoShow(bandas) %}
           <h2>{% if bandaShow %}<a href="/bandas/{{ bandaShow.slug }}/">{{ s.banda }}</a>{% else %}{{ s.banda }}{% endif %}</h2>
           {%- set casaShow = s.local | casaDoLocal(casas) %}
@@ -74,26 +75,29 @@ descricao: Shows de rock no Brasil e no mundo, com foto, data, local e link do i
     f.estado=sel.estado.value;
     preencher('cidade',valores('cidade',f),sel.cidade.value);
     f.cidade=sel.cidade.value;
+    f.genero=sel.genero.value;
     var termo=(sel.banda.value||'').trim().toLowerCase(), vistos=0;
     itens.forEach(function(li){
-      var ok=['pais','estado','cidade'].every(function(k){return !f[k]||li.dataset[k]===f[k];}) && (!termo||li.dataset.banda.toLowerCase().indexOf(termo)>=0);
+      var ok=['pais','estado','cidade','genero'].every(function(k){return !f[k]||li.dataset[k]===f[k];}) && (!termo||li.dataset.banda.toLowerCase().indexOf(termo)>=0);
       li.hidden=!ok; if(ok) vistos++;
     });
     document.getElementById('vazio').hidden=vistos>0;
-    if(salvar){ try{ localStorage.setItem(CHAVE,JSON.stringify({pais:f.pais,estado:f.estado,cidade:f.cidade})); }catch(e){} }
+    if(salvar){ try{ localStorage.setItem(CHAVE,JSON.stringify({pais:f.pais,estado:f.estado,cidade:f.cidade,genero:f.genero})); }catch(e){} }
   }
   preencher('pais',valores('pais'),'');
+  preencher('genero',valores('genero'),'');
   document.getElementById('bandas-lista').innerHTML=valores('banda').map(function(b){return '<option value="'+b.replace(/"/g,'&quot;')+'">';}).join('');
   try{ var s=JSON.parse(localStorage.getItem(CHAVE)||'{}');
     if(s.pais){ sel.pais.value=s.pais; } aplicar(false);
     if(s.estado){ sel.estado.value=s.estado; } aplicar(false);
     if(s.cidade){ sel.cidade.value=s.cidade; }
+    if(s.genero){ sel.genero.value=s.genero; }
   }catch(e){}
   aplicar(false);
   form.addEventListener('change',function(){aplicar(true);});
   sel.banda.addEventListener('input',function(){aplicar(false);});
   document.getElementById('limpar').addEventListener('click',function(){
-    ['pais','estado','cidade','banda'].forEach(function(k){sel[k].value='';}); aplicar(true);
+    ['pais','estado','cidade','genero','banda'].forEach(function(k){sel[k].value='';}); aplicar(true);
   });
   form.hidden=false;
 })();

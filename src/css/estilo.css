@@ -291,6 +291,7 @@ footer a{color:var(--cinza)}
 .info-show .botao{margin-top:auto;align-self:flex-start}
 .show h2{font-family:var(--titulo);font-weight:400;font-size:34px;line-height:1;margin:4px 0 6px}
 .show .quando{font-family:var(--stencil);color:var(--sangue);margin:0;text-transform:capitalize}
+.show .genero-show{text-transform:none;color:var(--sepia)}
 .show .onde{color:var(--sepia);margin:0 0 8px}
 .show p{margin:0 0 10px;color:var(--cinza)}
 .show.destaque{border-color:var(--sangue);grid-column:1/-1}

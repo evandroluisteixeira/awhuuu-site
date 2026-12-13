@@ -12,12 +12,13 @@
       "pais": "Brasil",
       "preco": "",
       "link_ingresso": "https://shotgun.live/pt-br/events/27-11-sex-led-zeppelin-por-hermeticca",
+      "cartaz": "",
       "cartaz_url": "https://assets.shotgun.live/image/upload/c_limit,w_1200,h_630,f_jpg,q_auto:good/production/artworks/4d20b8f5-20b0-4f6e-a82b-5b54acfe85a9_gyxnwe.jpg",
       "credito": "Divulgação (Shotgun)",
       "texto": "Tributo ao Led Zeppelin com a banda Hermettica. A casa abre às 19h.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -30,12 +31,13 @@
       "pais": "Brasil",
       "preco": "",
       "link_ingresso": "https://www.sympla.com.br/evento/rock-hour-classic-70-s/3645991",
+      "cartaz": "",
       "cartaz_url": "",
       "credito": "",
       "texto": "Noite de rock dos anos 1970 com duas bandas de Jaraguá do Sul: a ZepDoor, de classic rock, e o trio Another Side, de rock dos anos 60 e 70. Ingressos na Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -48,12 +50,13 @@
       "pais": "Brasil",
       "preco": "",
       "link_ingresso": "https://www.sympla.com.br/evento/budang-no-sinners-pub-jaragua-do-sul/3647440",
+      "cartaz": "",
       "cartaz_url": "",
       "credito": "",
       "texto": "Show de hardcore do Budang, com abertura da banda Spoils às 18h e discotecagem de Gab Barg. Ingressos na Sympla e na loja O Limbo Bazar do Rock. Para maiores de 18 anos.",
+      "genero": "Punk e hardcore",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -66,12 +69,13 @@
       "pais": "Brasil",
       "preco": "",
       "link_ingresso": "https://www.sympla.com.br/evento/verao-do-caos-com-aeternus-centinex-orthostat-red-razor/3462481",
+      "cartaz": "",
       "cartaz_url": "",
       "credito": "",
       "texto": "Metal extremo norueguês (Aeternus) e death metal sueco da velha escola (Centinex), na primeira data da turnê pelo Sul e Sudeste. Ingressos pelo Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": "https://www.sympla.com.br/evento/verao-do-caos-com-aeternus-centinex-orthostat-red-razor/3462481"
     },
     {
@@ -84,12 +88,13 @@
       "pais": "Brasil",
       "preco": "",
       "link_ingresso": "https://shotgun.live/pt-br/events/preferia-nao-desculpa-hey-jhon",
+      "cartaz": "",
       "cartaz_url": "https://assets.shotgun.live/image/upload/c_limit,w_1200,h_630,f_jpg,q_auto:good/production/artworks/76CA709E-D2A0-4793-8CF2-B2506BC9D4FA_vfumt6.png",
       "credito": "Divulgação (Shotgun)",
       "texto": "Preferia Não, de Porto Alegre, traz o EP \"Eu Era Feliz e Sabia\"; completam a noite os locais Desculpa (grunge e post-hardcore) e Hey Jhon (rock com rap).",
+      "genero": "Punk e hardcore",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -106,6 +111,7 @@
       "cartaz_url": "",
       "credito": "",
       "texto": "Indie rock e pós-hardcore: a Polara, de São Paulo, traz a turnê do disco Partilha (2023), com abertura das catarinenses Cama de Prego e sorosoro. Ingressos na Sympla.",
+      "genero": "Punk e hardcore",
       "destaque": false,
       "publicidade": false,
       "link_evento": ""
@@ -124,6 +130,7 @@
       "cartaz_url": "",
       "credito": "",
       "texto": "Tributo ao U2 com a banda U2 Trio, que também passa pelo rock dos anos 80 e 90, no pub de Campo Grande, na Zona Oeste. Ingressos na Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": ""
@@ -142,6 +149,7 @@
       "cartaz_url": "",
       "credito": "",
       "texto": "Show de nu metal no Tork N Roll. Ingressos disponíveis na Meaple.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": ""
@@ -160,6 +168,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b08d9fe7e0a4-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Pink Pub Floripa. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/ultradrama/3668418"
@@ -178,6 +187,7 @@
       "cartaz_url": "https://images.sympla.com.br/6ad6cc731729d-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de metal em R. Pref. Helmuth Fallgatter, 3333. Ingressos pela Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/festa-do-fundidor-2026/3620962"
@@ -196,6 +206,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b11d6923b96c-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Tribus Bar. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/banda-hunters/3675061"
@@ -214,6 +225,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b0db981128e5-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em MISTER ROCK IN SAMPA. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/kiss-ac-dc-led-zeppelin-mister-rock-in-sampa-04-12-sexta-feira/3670973"
@@ -232,6 +244,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b00501e40563-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Teatro Jardim Sul. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/o-terco-60-anos-de-rock-progressivo/3661897"
@@ -250,6 +263,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b0b38357daeb-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de metal em St Patrick Pub Tatuapé. Ingressos pela Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/freaks-korn-tribute-brasil-lady-in-hell/3577719"
@@ -268,6 +282,7 @@
       "cartaz_url": "https://images.sympla.com.br/6af7053bd55cb-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em DISGRACERA CERVEJARIA. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/igor-van-der-laan-zaguaraz-nao-tem-outro-du-no-disgracera-cervejaria/3654155"
@@ -286,6 +301,7 @@
       "cartaz_url": "https://images.sympla.com.br/6979510b1ce1b-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em The Raven Music Bar. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/midnight-delight-the-raven-music-bar/3670653"
@@ -304,6 +320,7 @@
       "cartaz_url": "https://images.sympla.com.br/6ac7bb77d546f-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Jai Club. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/aquecimento-primavera-sound-the-strokes-arctic-monkeys-cover-sao-paulo-jai-club-04-12/3612062"
@@ -322,6 +339,7 @@
       "cartaz_url": "https://images.sympla.com.br/6afe06fa8fbc4-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock alternativo em FFFront. Ingressos pela Sympla.",
+      "genero": "Indie e alternativo",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/mulheres-no-fffront-infinito-latente-bel-aurora-e-miragem/3660233"
@@ -340,6 +358,7 @@
       "cartaz_url": "https://images.sympla.com.br/6af5ff1dc613e-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de metal em TT Garage. Ingressos pela Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/o-melhor-do-grunge-e-do-new-metal-com-a-banda-killpop-sexta-04-12/3653529"
@@ -358,6 +377,7 @@
       "cartaz_url": "https://images.sympla.com.br/6aaade67425be-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de heavy metal em Heavy Beer Bar. Ingressos pela Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/slayer-tributo-por-marcello-pompeu-do-korzus/3582303"
@@ -376,6 +396,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b0f4117f0d8c-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de heavy metal em Heavy Beer Bar. Ingressos pela Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/cortesia-slayer-tributo-por-marcello-pompeu/3672939"
@@ -394,6 +415,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b0d9bb6833d8-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de metal em Jack Rock Bar. Ingressos pela Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/sexta-jack-ca-h-hits-do-rock-hh-classic-rock/3669306"
@@ -412,6 +434,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b0f07fe249fc-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Why American Pub. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/sextou-why-04-12-beatles-rock-show-coffee-rock-harlley-queen/3672414"
@@ -430,6 +453,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b0d5f19d063c-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em R. Vila Rica, 677. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/rock-friday-mixtape-lurex-04-12-rota-677-19h/3652210"
@@ -448,6 +472,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b059eeb3cd16-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em MADALENA. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/banda-route-66-reservas-de-assento-whatsapp-31-99699-1698/3665014"
@@ -466,6 +491,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b0dd50549457-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Caverna Rock Pub. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/04-12-especial-pink-floyd-open-doors-the-doors-e-pink-floyd-collection/3671192"
@@ -484,6 +510,7 @@
       "cartaz_url": "https://assets.bileto.sympla.com.br/eventmanager/production/13mkgcbsuseot4mainc2svefh6e5fikh9di4pa6mbkbgcabdg6surmba10r2nr9sdmo6v6pnchb56nhacf057g6tgslc3pt1629gv6u.webp",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Sesc Palladium. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://bileto.sympla.com.br/event/126665"
@@ -502,6 +529,7 @@
       "cartaz_url": "https://assets.bileto.sympla.com.br/eventmanager/production/3n2546h55rskapvicgouck27a55t7bjiob8ljrkp7ph2a1sa32t6sku9m9siqds5v9mu9dpel8o8crv1th761ta5n8o6ejg13d1k3gc.jpeg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Teatro de Bolso. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://bileto.sympla.com.br/event/129845"
@@ -520,6 +548,7 @@
       "cartaz_url": "https://images.sympla.com.br/6ae3b008438c4-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de hardcore em Mucha Breja Rock Pub - Cervejas Artesanais. Ingressos pela Sympla.",
+      "genero": "Punk e hardcore",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/bayside-kings-budang-e-gossip-no-mucha-breja-em-santos/3637718"
@@ -534,12 +563,13 @@
       "pais": "Brasil",
       "preco": "",
       "link_ingresso": "",
+      "cartaz": "",
       "cartaz_url": "https://images.sympla.com.br/6a2b1deb165f2-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Segunda data catarinense da turnê, no Vale do Itajaí. Ingressos com a casa.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -552,12 +582,13 @@
       "pais": "Brasil",
       "preco": "",
       "link_ingresso": "https://www.sympla.com.br/evento/tagore-tutu-nana-no-celula-showcase/3648800",
+      "cartaz": "",
       "cartaz_url": "",
       "credito": "",
       "texto": "Do psicodélico nordestino ao noise etéreo, numa noite só.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -574,6 +605,7 @@
       "cartaz_url": "",
       "credito": "",
       "texto": "Show de thrash metal com a banda Testament no Tork N Roll. Ingressos à venda no Clube do Ingresso.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": ""
@@ -592,6 +624,7 @@
       "cartaz_url": "https://images.sympla.com.br/6aecf52e07c19-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de metal em O BAIXO CENTRO. Ingressos pela Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/glamslam-party-floripa-05-12/3645643"
@@ -610,6 +643,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b0c9781b3f53-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Pink Pub Floripa. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/scott-pilgrim-vs-the-world/3670159"
@@ -628,6 +662,7 @@
       "cartaz_url": "https://images.sympla.com.br/6afb8183db8a9-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de punk rock em Ahoy! Tavern Club. Ingressos pela Sympla.",
+      "genero": "Punk e hardcore",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/police-play-eggs-25-anos-no-ahoy-tavern-club/3657461"
@@ -646,6 +681,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b11d6b7763e1-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Tribus Bar. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/banda-billbird/3675063"
@@ -664,6 +700,7 @@
       "cartaz_url": "https://images.sympla.com.br/6aed07719fe1f-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock nacional em Espaço Ecovalle. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/franz-schubert-legacy-80s-90s-2000s/3616495"
@@ -682,6 +719,7 @@
       "cartaz_url": "https://images.sympla.com.br/6aeb8fc61a3ba-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de metal em R. Arapoca, 86. Ingressos pela Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/christmas-metal-queens/3644016"
@@ -700,6 +738,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b082aae5abab-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de doom em CA.FUNDO. Ingressos pela Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/morcegada/3667413"
@@ -718,6 +757,7 @@
       "cartaz_url": "https://images.sympla.com.br/6ae4c286af024-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de hardcore em Tarantino Cervejaria. Ingressos pela Sympla.",
+      "genero": "Punk e hardcore",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/palco-tarantino-a-grande-final/3635861"
@@ -736,6 +776,7 @@
       "cartaz_url": "https://assets.bileto.sympla.com.br/eventmanager/production/18s58ecgastnfsp590apjig7c0s5qme6rba607e0ackltr2skerbikdi3dkbutfn9r8al4ce6arqt8n524k3cva63iphaa8l95lm9i8.jpeg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Bourbon Street. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://bileto.sympla.com.br/event/115342"
@@ -754,6 +795,7 @@
       "cartaz_url": "https://images.sympla.com.br/6af1e01c8705f-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em DRUNKS PUB. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/drunks-rock-a-festa-banda-rio-hard-roxx/3648546"
@@ -772,6 +814,7 @@
       "cartaz_url": "https://images.sympla.com.br/5f282a0c6a2d9.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Garage Grindhouse. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/05-12-lets-rock-3-albuns-na-integra/3611268"
@@ -790,6 +833,7 @@
       "cartaz_url": "https://assets.bileto.sympla.com.br/eventmanager/production/28kip8ep5h5us5sqtrkr2ih3go1pl3dj065h79u2tjgih7ublsrhdkagovj90qk29u9shthmce53gpppnmstqvjdjkafdnfresok88t.webp",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Centro da Música Carioca Artur da Távola. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://bileto.sympla.com.br/event/130214"
@@ -808,6 +852,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b03069312c39-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Cave Music Lounge. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/badcops/3662758"
@@ -826,6 +871,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b0990bed95d2-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/grc-tributo-a-legiao-urbana-e-the-smiths/3668743"
@@ -844,6 +890,7 @@
       "cartaz_url": "https://images.sympla.com.br/6ababe08639c3-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock nacional em Heavy Beer Bar. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/colera-40-anos-pela-paz-em-todo-mundo-na-integra/3597766"
@@ -862,6 +909,7 @@
       "cartaz_url": "https://images.sympla.com.br/6ab2bac0345b0-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/musicorum-apresenta-straits-time/3589715"
@@ -880,6 +928,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b06e1945d173-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Estr. dos Bandeirantes, 22774. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/tributo-raul-seixas-renato-russo-nectar-som/3666273"
@@ -898,6 +947,7 @@
       "cartaz_url": "https://images.sympla.com.br/6aebabb2713fa-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Serraria Souza Pinto. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/beaga-rock-festival-marcelo-falcao/3609376"
@@ -916,6 +966,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b0d9bbcc623d-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock nacional em Jack Rock Bar. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/sabado-jack-beatles-rockshow-satelite-hits-do-rock-tomarock-rock-nacional-90-2000/3669307"
@@ -934,6 +985,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b0f0948efc2e-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Why American Pub. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/sabado-why-05-12-satellite-the-miners-mary-pops/3672430"
@@ -952,6 +1004,7 @@
       "cartaz_url": "https://images.sympla.com.br/6adfe180e4547-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Madalena. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/guitar-festival-vi/3632918"
@@ -970,6 +1023,7 @@
       "cartaz_url": "https://images.sympla.com.br/6af4e7cea8594-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de grunge em Espetinho do Pinóquio. Ingressos pela Sympla.",
+      "genero": "Indie e alternativo",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/noite-grunge/3652619"
@@ -988,6 +1042,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b0878975d323-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de grunge em Alma Grey Bowl. Ingressos pela Sympla.",
+      "genero": "Indie e alternativo",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/grungerina-no-alma-grey-bowl-05-12/3667962"
@@ -1006,6 +1061,7 @@
       "cartaz_url": "https://images.sympla.com.br/5f282a0c6a2d9.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de punk rock em Tetriz club. Ingressos pela Sympla.",
+      "genero": "Punk e hardcore",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/festival-atitude-19/3604501"
@@ -1024,6 +1080,7 @@
       "cartaz_url": "https://images.sympla.com.br/6afce49590bc0-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de metal em Noturna Club. Ingressos pela Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/decode-emo-party-especial-the-black-parade-djs-kams-tokage-e-funi-emo-metalcore-numetal/3659077"
@@ -1038,12 +1095,13 @@
       "pais": "Brasil",
       "preco": "",
       "link_ingresso": "https://shotgun.live/pt-br/events/naimaculada26",
+      "cartaz": "",
       "cartaz_url": "https://assets.shotgun.live/image/upload/c_limit,w_1200,h_630,f_jpg,q_auto:good/production/artworks/Flyer_Vit.jpg_vxdl1t.jpg",
       "credito": "Divulgação (Shotgun)",
       "texto": "Hard rock, psicodelia e punk com Naimaculada (SP), Tapete Tapete e Carta Oro. Último show do Tapete Tapete em 2026.",
+      "genero": "Punk e hardcore",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -1060,6 +1118,7 @@
       "cartaz_url": "https://images.sympla.com.br/6afdd6a2c8f76-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Noite de rock em Studio Pub. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/pink-floyd-project-especial-the-best-of-pink-floyd-studiopub-07-12/3659812"
@@ -1078,6 +1137,7 @@
       "cartaz_url": "https://images.sympla.com.br/5f282a0c6a2d9.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Noite de rock em BARON CLUB. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/inimigos-do-fim-baron-club/3676399"
@@ -1096,6 +1156,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b16eb366ef8e-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de blues em Floripa Blues Session. Ingressos pela Sympla.",
+      "genero": "Blues e rockabilly",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/floripa-blues-session-convida-46-doutor-blues-john-li-brick/3677631"
@@ -1114,6 +1175,7 @@
       "cartaz_url": "",
       "credito": "",
       "texto": "Black e death metal: o norueguês Aeternus e o sueco Centinex, que vem ao Brasil pela primeira vez, com Critical Fear na abertura. Ingressos na Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": ""
@@ -1132,6 +1194,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b0a06d0ab40b-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de blues em Casa da Mãe. Ingressos pela Sympla.",
+      "genero": "Blues e rockabilly",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/quarta-jazz-com-tarcisio-santos/3669299"
@@ -1150,6 +1213,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b097b5fa56a7-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de heavy metal em Studio Pub. Ingressos pela Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/quarta-autoral-orp-20/3668475"
@@ -1168,6 +1232,7 @@
       "cartaz_url": "",
       "credito": "",
       "texto": "Show de heavy metal com o Massacration no Tork N Roll. Ingressos disponíveis na Articket.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": ""
@@ -1186,6 +1251,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b0dd872a2154-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock alternativo em Ahoy! Tavern Club. Ingressos pela Sympla.",
+      "genero": "Indie e alternativo",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/ensaio-de-5a-the-winamps-no-ahoy-tavern-club/3664846"
@@ -1204,6 +1270,7 @@
       "cartaz_url": "https://images.sympla.com.br/6ac42b98d8593-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Noite de rock em Largo Quincas Berro D'água. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/ravi-lobo-convida-edi-rock-racionais-mcs-em-salvador/3605228"
@@ -1222,6 +1289,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b0da87cbad2b-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Casa da Mãe. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/sandra-simoes-em-rita-in-roll/3670855"
@@ -1240,6 +1308,7 @@
       "cartaz_url": "",
       "credito": "",
       "texto": "Show de rock no Tork N Roll. Ingressos à venda na Meaple.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": ""
@@ -1258,6 +1327,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b0980ebd729e-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de grunge em Hangar 7 Music Bar. Ingressos pela Sympla.",
+      "genero": "Indie e alternativo",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/somaa-e-pesoleve-no-hangar-7-music-bar-11-12/3668641"
@@ -1276,6 +1346,7 @@
       "cartaz_url": "https://images.sympla.com.br/5f282a0c6a2d9.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Tribus Bar. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/banda-tempestade/3675070"
@@ -1294,6 +1365,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b0460aba4fa7-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Casa Preta Espaço de Cultura. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/exu-do-amor-11-12/3663652"
@@ -1312,6 +1384,7 @@
       "cartaz_url": "https://images.sympla.com.br/6af72da54f1ca-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de indie rock em Estelita. Ingressos pela Sympla.",
+      "genero": "Indie e alternativo",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/indie-rokkers-nite/3654359"
@@ -1330,6 +1403,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b048614e1707-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Noite de grunge em Na Figueredo. Ingressos pela Sympla.",
+      "genero": "Indie e alternativo",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/grungenation-festival/3664049"
@@ -1348,6 +1422,7 @@
       "cartaz_url": "",
       "credito": "",
       "texto": "Terceira edição do festival: a Antropia faz o último show com a formação original, a Kombs toca hardcore que canta contra a desigualdade e a violência nas periferias, e a Nyoze mostra o novo projeto de rock. Ingressos na Sympla.",
+      "genero": "Punk e hardcore",
       "destaque": false,
       "publicidade": false,
       "link_evento": ""
@@ -1366,6 +1441,7 @@
       "cartaz_url": "https://images.sympla.com.br/5f282a0c6a2d9.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock nacional em The Frostbier Pub. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/show-cover-mamonas-assasinas-butias-perigosos/3649060"
@@ -1384,6 +1460,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b11d712d159e-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Tribus Bar. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/banda-tres-caras/3675081"
@@ -1402,6 +1479,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b08a93cb0432-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de metal em Woodstock Music Bar. Ingressos pela Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/autoral-fest/3668277"
@@ -1420,6 +1498,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b0f3156ddcc0-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock nacional em Lola Bar. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/varanda-eliminadorzinho-no-lola-show-ao-vivo/3672798"
@@ -1438,6 +1517,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b16ea72e2e28-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Ahoy! Tavern Club. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/os-naufragados-com-pineaple-xps-no-ahoy-tavern-club/3672740"
@@ -1456,6 +1536,7 @@
       "cartaz_url": "https://images.sympla.com.br/6aeca6943f5d8-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Teatro SESI Rio Vermelho. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/astoria-pink-floyd-cover-a-essencia-do-pink-floyd-ao-vivo/3644665"
@@ -1474,6 +1555,7 @@
       "cartaz_url": "https://images.sympla.com.br/6ac96a6544ed4-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de black metal em Darkside Studio . Ingressos pela Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/chamado-das-hordas-ix-sinfonia-bestial/3614118"
@@ -1492,6 +1574,7 @@
       "cartaz_url": "",
       "credito": "",
       "texto": "Tributo ao Rammstein: a Rammstein Cover Brasil estreia a Zeit Tour e comemora 23 anos com cerca de duas horas de show, à tarde, em Pinheiros. Ingressos na Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": ""
@@ -1510,6 +1593,7 @@
       "cartaz_url": "",
       "credito": "",
       "texto": "Festival de tributos: Blinded Summer (Deftones e Korn), Destroya (Avenged Sevenfold, Bring Me the Horizon e Bad Omens), Escape Reality (System of a Down), Ice N' Fire (Guns N' Roses) e Road Crew (Slayer, Megadeth e Pantera). Ingressos na Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": ""
@@ -1528,45 +1612,10 @@
       "cartaz_url": "https://images.sympla.com.br/6af1dfda83117-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Tetriz club. Ingressos pela Sympla.",
+      "genero": "Punk e hardcore",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/farofa-com-marafo-3a-edicao-natal-hc/3648553"
-    },
-    {
-      "banda": "13° tributo as músicas de Reginaldo Rossi",
-      "data": "2026-12-13",
-      "hora": "13h",
-      "local": "Clube Bela Vista",
-      "cidade": "Recife",
-      "estado": "PE",
-      "pais": "Brasil",
-      "preco": "",
-      "link_ingresso": "https://www.sympla.com.br/evento/13-tributo-as-musicas-de-reginaldo-rossi/3628742",
-      "cartaz": "",
-      "cartaz_url": "https://images.sympla.com.br/6ada3dea4979c-lg.jpg",
-      "credito": "Divulgação (Sympla)",
-      "texto": "Noite de rock em Clube Bela Vista. Ingressos pela Sympla.",
-      "destaque": false,
-      "publicidade": false,
-      "link_evento": "https://www.sympla.com.br/evento/13-tributo-as-musicas-de-reginaldo-rossi/3628742"
-    },
-    {
-      "banda": "NOITE BELCHIANA RECIFE",
-      "data": "2026-12-13",
-      "hora": "17h",
-      "local": "Pitaco - COMEDORIA DE QUINTAL",
-      "cidade": "Recife",
-      "estado": "PE",
-      "pais": "Brasil",
-      "preco": "",
-      "link_ingresso": "https://www.sympla.com.br/evento/noite-belchiana-recife/3664010",
-      "cartaz": "",
-      "cartaz_url": "https://images.sympla.com.br/6b04858a20f66-lg.jpg",
-      "credito": "Divulgação (Sympla)",
-      "texto": "Show de rock em Pitaco - COMEDORIA DE QUINTAL. Ingressos pela Sympla.",
-      "destaque": false,
-      "publicidade": false,
-      "link_evento": "https://www.sympla.com.br/evento/noite-belchiana-recife/3664010"
     },
     {
       "banda": "Nordeste em Chamas",
@@ -1582,6 +1631,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b05b4cc7a487-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/nordeste-em-chamas-fortaleza/3665169"
@@ -1600,27 +1650,10 @@
       "cartaz_url": "https://images.sympla.com.br/6b0890be60569-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Teatro Experimental Waldemar Henrique. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/um-rock-para-giselle-griz/3667150"
-    },
-    {
-      "banda": "Desafinado - Stand Up Comedy Especial de Natal",
-      "data": "2026-12-14",
-      "hora": "20h",
-      "local": "Studio Pub",
-      "cidade": "Belém",
-      "estado": "PA",
-      "pais": "Brasil",
-      "preco": "",
-      "link_ingresso": "https://www.sympla.com.br/evento/desafinado-stand-up-comedy-especial-de-natal/3654260",
-      "cartaz": "",
-      "cartaz_url": "https://images.sympla.com.br/6af71d7734b02-lg.jpg",
-      "credito": "Divulgação (Sympla)",
-      "texto": "Show de rock em Studio Pub. Ingressos pela Sympla.",
-      "destaque": false,
-      "publicidade": false,
-      "link_evento": "https://www.sympla.com.br/evento/desafinado-stand-up-comedy-especial-de-natal/3654260"
     },
     {
       "banda": "Gravação Show Ao Vivo - Jornada 18 Anos",
@@ -1635,7 +1668,8 @@
       "cartaz": "",
       "cartaz_url": "https://images.sympla.com.br/6af6ff718fba7-lg.png",
       "credito": "Divulgação (Sympla)",
-      "texto": "Show de rock em Teatro - Usina da Paz - Icoaraci / Outeiro. Ingressos pela Sympla.",
+      "texto": "A banda Jornada, de rock nacional, grava o primeiro disco ao vivo para comemorar 18 anos. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/gravacao-show-ao-vivo-jornada-18-anos/3650160"
@@ -1654,6 +1688,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b11aef742575-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/abbey-monsters-apresenta-alibi-de-orfeu-vinyl-laranja-e-junoplast-cave/3674886"
@@ -1672,27 +1707,10 @@
       "cartaz_url": "https://images.sympla.com.br/6b0e0db245d49-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Mucha Breja Rock Pub - Cervejas Artesanais. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/rock-wav-013-festival-autoral/3666424"
-    },
-    {
-      "banda": "ELAS CANTAM ELAS | Especial 70s/80s/90s @StudioPub 17/12",
-      "data": "2026-12-17",
-      "hora": "20h",
-      "local": "Studio Pub",
-      "cidade": "Belém",
-      "estado": "PA",
-      "pais": "Brasil",
-      "preco": "",
-      "link_ingresso": "https://www.sympla.com.br/evento/elas-cantam-elas-especial-70s-80s-90s-studiopub-17-12/3582513",
-      "cartaz": "",
-      "cartaz_url": "https://images.sympla.com.br/6adbd45146b6b-lg.jpg",
-      "credito": "Divulgação (Sympla)",
-      "texto": "Show de rock em Studio Pub. Ingressos pela Sympla.",
-      "destaque": false,
-      "publicidade": false,
-      "link_evento": "https://www.sympla.com.br/evento/elas-cantam-elas-especial-70s-80s-90s-studiopub-17-12/3582513"
     },
     {
       "banda": "Blaster Party Fest 2: Monkeypoo + Krokodile Trio + Glória Maria",
@@ -1708,6 +1726,7 @@
       "cartaz_url": "",
       "credito": "",
       "texto": "Noite da trilha dos jogos Tony Hawk's Pro Skater: Monkeypoo, Krokodile Trio e Glória Maria tocam ao vivo Green Day, Bad Religion, Dead Kennedys, Charlie Brown Jr. e CPM 22, entre outras. Casa abre às 19h; ingressos na Sympla.",
+      "genero": "Punk e hardcore",
       "destaque": false,
       "publicidade": false,
       "link_evento": ""
@@ -1726,6 +1745,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b057a7c93b60-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Casa Vermelha. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/do-delirio-aos-pes-leo-caipora/3664744"
@@ -1744,6 +1764,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b0854036d5e6-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Cafundó Bar Cultural. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/casa-de-orates-atmos-e-dj-rafa-barros-no-cafundo/3666388"
@@ -1762,6 +1783,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b11f9e916606-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Tribus Bar. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/banda-vintage-cult/3675245"
@@ -1780,6 +1802,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b09abf40a52b-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Hawking's Pub. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/sorosoro-vini-lagos-e-elegia-quase-ode-no-hawking-s-pub-18-12/3651236"
@@ -1798,6 +1821,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b12b90269b98-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em LOOPING UNDERGROUND ROOM. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/p-115-other-plane-especial-red-hot-chili-peppers-no-looping/3675479"
@@ -1816,6 +1840,7 @@
       "cartaz_url": "https://images.sympla.com.br/6aa084b4d7a19-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de metal. Ingressos pela Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/glamslam-party-santos-18-12-2026/3571600"
@@ -1834,27 +1859,10 @@
       "cartaz_url": "https://images.sympla.com.br/6acebce8e595c-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Rusbé. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/fuzz-fest-2026/3617383"
-    },
-    {
-      "banda": "Festa do Justin em Florianópolis/SC @ SÓ TOCA POP",
-      "data": "2026-12-18",
-      "hora": "21h",
-      "local": "John Bull Floripa",
-      "cidade": "Florianópolis",
-      "estado": "SC",
-      "pais": "Brasil",
-      "preco": "",
-      "link_ingresso": "https://www.sympla.com.br/evento/festa-do-justin-em-florianopolis-sc-so-toca-pop/3580943",
-      "cartaz": "",
-      "cartaz_url": "https://images.sympla.com.br/6aea1558de5d3-lg.jpg",
-      "credito": "Divulgação (Sympla)",
-      "texto": "Noite de rock em John Bull Floripa. Ingressos pela Sympla.",
-      "destaque": false,
-      "publicidade": false,
-      "link_evento": "https://www.sympla.com.br/evento/festa-do-justin-em-florianopolis-sc-so-toca-pop/3580943"
     },
     {
       "banda": "TRIBUTO AO THE DOORS - BANDA ROADHOUSE",
@@ -1870,27 +1878,10 @@
       "cartaz_url": "https://images.sympla.com.br/6ae4eda87ad48-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Armazém São Jorge. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/tributo-ao-the-doors-banda-roadhouse/3639358"
-    },
-    {
-      "banda": "Viva la Vida: Especial de Luzes e Cores com Coldplay + Pop Rock por Parachutes e Gatunos",
-      "data": "2026-12-18",
-      "hora": "21h",
-      "local": "Downtown Pub ZN",
-      "cidade": "Recife",
-      "estado": "PE",
-      "pais": "Brasil",
-      "preco": "",
-      "link_ingresso": "https://www.sympla.com.br/evento/viva-la-vida-especial-de-luzes-e-cores-com-coldplay-pop-rock-por-parachutes-e-gatunos/3655744",
-      "cartaz": "",
-      "cartaz_url": "https://images.sympla.com.br/6afa306965a0e-lg.png",
-      "credito": "Divulgação (Sympla)",
-      "texto": "Show de rock em Downtown Pub ZN. Ingressos pela Sympla.",
-      "destaque": false,
-      "publicidade": false,
-      "link_evento": "https://www.sympla.com.br/evento/viva-la-vida-especial-de-luzes-e-cores-com-coldplay-pop-rock-por-parachutes-e-gatunos/3655744"
     },
     {
       "banda": "FLORESTA ALTERNATIVE 2000",
@@ -1906,6 +1897,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b05e240325d3-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Noite de punk em Floresta Bar. Ingressos pela Sympla.",
+      "genero": "Punk e hardcore",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/floresta-alternative-2000/3665521"
@@ -1924,27 +1916,10 @@
       "cartaz_url": "https://images.sympla.com.br/6b10c1e13b787-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Noite de rock em Studio Pub. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/studio-pub-rock-festival-celebration-days-2026/3674296"
-    },
-    {
-      "banda": "Brasil 70  10 Anos de Banda | A  Festa",
-      "data": "2026-12-19",
-      "hora": "18h",
-      "local": "Av. Santos Dumont, 1890",
-      "cidade": "Joinville",
-      "estado": "SC",
-      "pais": "Brasil",
-      "preco": "",
-      "link_ingresso": "https://www.sympla.com.br/evento/brasil-70-10-anos-de-banda-a-festa/3674493",
-      "cartaz": "",
-      "cartaz_url": "https://images.sympla.com.br/6b1167652a4b9-lg.jpg",
-      "credito": "Divulgação (Sympla)",
-      "texto": "Show de rock. Ingressos pela Sympla.",
-      "destaque": false,
-      "publicidade": false,
-      "link_evento": "https://www.sympla.com.br/evento/brasil-70-10-anos-de-banda-a-festa/3674493"
     },
     {
       "banda": "[RESERVAS DE MESA] TRIBUTO AO LINKIN PARK + SOAD no Ahoy! Tavern Club",
@@ -1960,6 +1935,7 @@
       "cartaz_url": "https://images.sympla.com.br/6ac7966a86a8d-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de metal em Ahoy! Tavern Club. Ingressos pela Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/reservas-de-mesa-tributo-ao-linkin-park-soad-no-ahoy-tavern-club/3611718"
@@ -1978,6 +1954,7 @@
       "cartaz_url": "https://images.sympla.com.br/6aea1a8302042-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Casa Cinza. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/aliados-cinza-logo-mais-final-de-tarde-19-12-26/3641733"
@@ -1996,6 +1973,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b05bebc41fa2-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Noite de darkwave em HANGAR 7. Ingressos pela Sympla.",
+      "genero": "Gótico e post-punk",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/gothmas-natal-gotico-darkwave-goth-80s-synth/3665200"
@@ -2014,27 +1992,10 @@
       "cartaz_url": "https://images.sympla.com.br/6afe0dc3af562-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Noite de rock em Floresta Bar. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/festival-de-ferias-do-floresta/3660264"
-    },
-    {
-      "banda": "Hello Adele Tribute",
-      "data": "2026-12-21",
-      "hora": "18h",
-      "local": "Teatro Jorge Amado",
-      "cidade": "Salvador",
-      "estado": "BA",
-      "pais": "Brasil",
-      "preco": "",
-      "link_ingresso": "https://bileto.sympla.com.br/event/129653",
-      "cartaz": "",
-      "cartaz_url": "https://assets.bileto.sympla.com.br/eventmanager/production/3e0uv0unjf5ekidije4d6ps2vbfugthfr672fcdhb2q5r35a0rtbsa3pv667i6lp1hgl3grhsenprv9hlgb58703c1m6sdr5gajpvco.webp",
-      "credito": "Divulgação (Sympla)",
-      "texto": "Show de rock em Teatro Jorge Amado. Ingressos pela Sympla.",
-      "destaque": false,
-      "publicidade": false,
-      "link_evento": "https://bileto.sympla.com.br/event/129653"
     },
     {
       "banda": "Festival Banda de Garagem",
@@ -2050,6 +2011,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b0440006daef-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Teatro Bruno Nitz . Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/festival-banda-de-garagem/3663377"
@@ -2068,6 +2030,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b09dc3d68079-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Centro Bugio. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/lamacau-tributo-a-chico-science/3669141"
@@ -2086,6 +2049,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b0754706de5b-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de metal em Noturna Club. Ingressos pela Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/nookie-x-punked-nightmare-revisited-nu-metal-e-pop-punk/3666907"
@@ -2104,6 +2068,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b1054080a299-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Noite de metal em Floresta Bar. Ingressos pela Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/lapada-floresta-metal/3673768"
@@ -2122,27 +2087,10 @@
       "cartaz_url": "https://images.sympla.com.br/6b0dde3307256-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Bujas Garagem Bar. Ingressos pela Sympla.",
+      "genero": "Punk e hardcore",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/luau-no-bujas-com-skasu-acustico-charlie-brown-jr-santos-sp/3671276"
-    },
-    {
-      "banda": "[SHOW NACIONAL] DAVI DOGDOG",
-      "data": "2026-12-26",
-      "hora": "23h",
-      "local": "Maandhoo Club",
-      "cidade": "Balneário Camboriú",
-      "estado": "SC",
-      "pais": "Brasil",
-      "preco": "",
-      "link_ingresso": "https://www.sympla.com.br/evento/show-nacional-davi-dogdog/3676087",
-      "cartaz": "",
-      "cartaz_url": "https://images.sympla.com.br/6b132e48e4915-lg.png",
-      "credito": "Divulgação (Sympla)",
-      "texto": "Show de rock em Maandhoo Club. Ingressos pela Sympla.",
-      "destaque": false,
-      "publicidade": false,
-      "link_evento": "https://www.sympla.com.br/evento/show-nacional-davi-dogdog/3676087"
     },
     {
       "banda": "Pitty",
@@ -2154,31 +2102,14 @@
       "pais": "Brasil",
       "preco": "",
       "link_ingresso": "https://www.blueticket.com.br/evento/41713/turne-pitty-balneario-camboriu-sc-28122026",
+      "cartaz": "",
       "cartaz_url": "https://cdn.blueticket.com.br/images/imagens/full/lId7WKrVVr45iKqJ6YorRvrUdoc8ovCaO34NYs2e.jpeg",
       "credito": "Divulgação (Blueticket)",
       "texto": "Turnê do sexto disco, ⚡ PITTY ⚡. Ingressos pela Blueticket.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
-    },
-    {
-      "banda": "QUARTA-JAZZ COM JORDI AMORIM NA CASA DA MÃE",
-      "data": "2026-12-30",
-      "hora": "17h",
-      "local": "Casa da Mãe",
-      "cidade": "Salvador",
-      "estado": "BA",
-      "pais": "Brasil",
-      "preco": "",
-      "link_ingresso": "https://www.sympla.com.br/evento/quarta-jazz-com-jordi-amorim-na-casa-da-mae/3669634",
-      "cartaz": "",
-      "cartaz_url": "https://images.sympla.com.br/6b0b1e018f894-lg.jpg",
-      "credito": "Divulgação (Sympla)",
-      "texto": "Show de blues em Casa da Mãe. Ingressos pela Sympla.",
-      "destaque": false,
-      "publicidade": false,
-      "link_evento": "https://www.sympla.com.br/evento/quarta-jazz-com-jordi-amorim-na-casa-da-mae/3669634"
     },
     {
       "banda": "PRIMEIRO SÁBADO DO ANO",
@@ -2193,7 +2124,8 @@
       "cartaz": "",
       "cartaz_url": "https://images.sympla.com.br/6b084c14ceeb9-lg.jpg",
       "credito": "Divulgação (Sympla)",
-      "texto": "Show de rock em Café Central espaço de eventos. Ingressos pela Sympla.",
+      "texto": "Noite de rock com as bandas Via Rock, Siderais e General Tequila, e abertura do DJ Daniel Rato. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/primeiro-sabado-do-ano/3667731"
@@ -2212,27 +2144,10 @@
       "cartaz_url": "https://images.sympla.com.br/6b16cbfa161bf-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Noite de rock nacional em Floresta Bar. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/rock-brasil/3677463"
-    },
-    {
-      "banda": "TYLER NIGHT",
-      "data": "2027-01-15",
-      "hora": "21h",
-      "local": "Célula Showcase",
-      "cidade": "Florianópolis",
-      "estado": "SC",
-      "pais": "Brasil",
-      "preco": "",
-      "link_ingresso": "https://www.sympla.com.br/evento/tyler-night-florianopolis-sc/3674313",
-      "cartaz": "",
-      "cartaz_url": "https://images.sympla.com.br/6b10ca801b37f-lg.png",
-      "credito": "Divulgação (Sympla)",
-      "texto": "Show de rock em Célula Showcase. Ingressos pela Sympla.",
-      "destaque": false,
-      "publicidade": false,
-      "link_evento": "https://www.sympla.com.br/evento/tyler-night-florianopolis-sc/3674313"
     },
     {
       "banda": "Baterista da Los Hermanos em Fortaleza / CE | Rodrigo Barba apresenta 25 Anos do Bloco do Eu Sozinho",
@@ -2248,6 +2163,7 @@
       "cartaz_url": "https://images.sympla.com.br/6b04458822451-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em JamRock. Ingressos pela Sympla.",
+      "genero": "Indie e alternativo",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/baterista-da-los-hermanos-em-fortaleza-ce-rodrigo-barba-apresenta-25-anos-do-bloco-do-eu-sozinho/3663402"
@@ -2262,12 +2178,13 @@
       "pais": "Brasil",
       "preco": "",
       "link_ingresso": "https://www.sympla.com.br/evento/floripa-camping-rock/3650605",
+      "cartaz": "",
       "cartaz_url": "",
       "credito": "",
       "texto": "Dois dias de rock com acampamento, 16 e 17 de janeiro.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -2284,45 +2201,10 @@
       "cartaz_url": "https://images.sympla.com.br/6b0448d8628ca-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em Largo Quincas Berro D'água. Ingressos pela Sympla.",
+      "genero": "Indie e alternativo",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/baterista-da-los-hermanos-em-salvador-ba-rodrigo-barba-apresenta-25-anos-do-bloco-do-eu-sozinho/3663429"
-    },
-    {
-      "banda": "Seu Pereira e Coletivo 401 em Fortaleza / CE",
-      "data": "2027-01-16",
-      "hora": "22h",
-      "local": "JamRock",
-      "cidade": "Fortaleza",
-      "estado": "CE",
-      "pais": "Brasil",
-      "preco": "",
-      "link_ingresso": "https://www.sympla.com.br/evento/seu-pereira-e-coletivo-401-em-fortaleza-ce/3667038",
-      "cartaz": "",
-      "cartaz_url": "https://images.sympla.com.br/6b07539caeaef-lg.jpg",
-      "credito": "Divulgação (Sympla)",
-      "texto": "Show de rock em JamRock. Ingressos pela Sympla.",
-      "destaque": false,
-      "publicidade": false,
-      "link_evento": "https://www.sympla.com.br/evento/seu-pereira-e-coletivo-401-em-fortaleza-ce/3667038"
-    },
-    {
-      "banda": "Sonho Real - Tributo a Lô Borges",
-      "data": "2027-01-20",
-      "hora": "19h",
-      "local": "Teatro Apolo",
-      "cidade": "Recife",
-      "estado": "PE",
-      "pais": "Brasil",
-      "preco": "",
-      "link_ingresso": "https://www.sympla.com.br/evento/sonho-real-tributo-a-lo-borges/3662479",
-      "cartaz": "",
-      "cartaz_url": "https://images.sympla.com.br/6b083f61d3df3-lg.jpg",
-      "credito": "Divulgação (Sympla)",
-      "texto": "Show de rock em Teatro Apolo. Ingressos pela Sympla.",
-      "destaque": false,
-      "publicidade": false,
-      "link_evento": "https://www.sympla.com.br/evento/sonho-real-tributo-a-lo-borges/3662479"
     },
     {
       "banda": "Rush",
@@ -2334,31 +2216,14 @@
       "pais": "Brasil",
       "preco": "a partir de R$ 222,50 (meia)",
       "link_ingresso": "https://www.eventim.com.br/event/rush-fifty-something-tour-arena-da-baixada-21333537/",
+      "cartaz": "",
       "cartaz_url": "https://www.eventim.com.br/obj/media/BR-eventim/teaser/evo/artwork/2020/Rush_eventimV2-2_1242x480.png",
       "credito": "Divulgação (Eventim)",
       "texto": "Turnê Fifty Something, em homenagem a Neil Peart: a primeira das cinco datas brasileiras, depois de 17 anos sem o Rush no país.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
-    },
-    {
-      "banda": "Era só um MP3 em Natal",
-      "data": "2027-01-23",
-      "hora": "22h",
-      "local": "Ávalon - Experiência Medieval - Restaurante & Pub",
-      "cidade": "Natal",
-      "estado": "RN",
-      "pais": "Brasil",
-      "preco": "",
-      "link_ingresso": "https://www.sympla.com.br/evento/era-so-um-mp3-em-natal/3666993",
-      "cartaz": "",
-      "cartaz_url": "https://images.sympla.com.br/6b074a5fcad04-lg.png",
-      "credito": "Divulgação (Sympla)",
-      "texto": "Noite de rock em Ávalon - Experiência Medieval - Restaurante & Pub. Ingressos pela Sympla.",
-      "destaque": false,
-      "publicidade": false,
-      "link_evento": "https://www.sympla.com.br/evento/era-so-um-mp3-em-natal/3666993"
     },
     {
       "banda": "Rush",
@@ -2370,12 +2235,13 @@
       "pais": "Brasil",
       "preco": "a partir de R$ 222,50 (meia)",
       "link_ingresso": "https://www.eventim.com.br/event/rush-fifty-something-tour-nubank-parque-21331336/",
+      "cartaz": "",
       "cartaz_url": "https://www.eventim.com.br/obj/media/BR-eventim/teaser/evo/artwork/2020/Rush_eventimV2-2_1242x480.png",
       "credito": "Divulgação (Eventim)",
       "texto": "Turnê Fifty Something. Depois vêm Rio (30/1), Belo Horizonte (1/2) e Brasília (4/2).",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -2388,12 +2254,13 @@
       "pais": "Brasil",
       "preco": "a partir de R$ 222,50 (meia)",
       "link_ingresso": "https://www.eventim.com.br/event/rush-fifty-something-tour-nubank-parque-21372528/",
+      "cartaz": "",
       "cartaz_url": "https://www.eventim.com.br/obj/media/BR-eventim/teaser/evo/artwork/2020/Rush_eventimV2-2_1242x480.png",
       "credito": "Divulgação (Eventim)",
       "texto": "Segunda noite da turnê Fifty Something no Nubank Parque.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -2410,6 +2277,7 @@
       "cartaz_url": "https://images.sympla.com.br/6afb8d80a4f34-lg.png",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de rock em John Bull Floripa. Ingressos pela Sympla.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/4o-cerati-day-brasil-tributo-a-soda-stereo-e-gustavo-cerati-edicao-floripa/3657462"
@@ -2428,6 +2296,7 @@
       "cartaz_url": "https://images.sympla.com.br/6aff60e5d56fe-lg.jpg",
       "credito": "Divulgação (Sympla)",
       "texto": "Show de metal em Ahoy! Tavern Club. Ingressos pela Sympla.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
       "link_evento": "https://www.sympla.com.br/evento/reservas-de-mesa-nu-metal-experience-tour-no-ahoy-tavern-club/3661609"
@@ -2442,12 +2311,13 @@
       "pais": "Brasil",
       "preco": "a partir de R$ 230 (meia, mais taxa)",
       "link_ingresso": "http://clubedoingresso.com/evento/archenemy-curitiba",
+      "cartaz": "",
       "cartaz_url": "",
       "credito": "",
       "texto": "Abertura da turnê Back for More: Brazil 2027, que segue por Porto Alegre, São Paulo, Brasília e Belo Horizonte.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -2460,12 +2330,13 @@
       "pais": "Brasil",
       "preco": "",
       "link_ingresso": "https://www.eventim.com.br/event/pixies-espaco-unimed-22054307/",
+      "cartaz": "",
       "cartaz_url": "https://www.eventim.com.br/obj/media/BR-eventim/teaser/evo/artwork/2020/pixies-header-eventim.png",
       "credito": "Divulgação (Eventim)",
       "texto": "Show solo dos Pixies em São Paulo. Portões às 19h30; classificação 18 anos.",
+      "genero": "Indie e alternativo",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -2478,12 +2349,13 @@
       "pais": "Brasil",
       "preco": "",
       "link_ingresso": "https://minhaentrada.com.br/evento/slash-featuring-myles-kennedy-and-the-conspirators--30517",
+      "cartaz": "",
       "cartaz_url": "https://me-gestao-imagens.s3.amazonaws.com/minhaentrada/gestao/fotos/30517_banner6.png",
       "credito": "Divulgação (Minha Entrada)",
       "texto": "Estreia brasileira da Flying Blind World Tour 2027, do quinto disco de estúdio do grupo. Depois vêm Curitiba, Rio e São Paulo.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -2496,12 +2368,13 @@
       "pais": "Brasil",
       "preco": "a partir de R$ 215 (meia)",
       "link_ingresso": "https://www.eventim.com.br/event/europe-e-jayler-suhai-music-hall-22396122/",
+      "cartaz": "",
       "cartaz_url": "https://www.eventim.com.br/obj/media/BR-eventim/teaser/evo/artwork/2020/EUROPE-27_EVT_Header-Evento_(1240x480)v2.png",
       "credito": "Divulgação (Eventim)",
       "texto": "Turnê do disco Come This Madness, com abertura do Jayler às 20h.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -2514,12 +2387,13 @@
       "pais": "Brasil",
       "preco": "a partir de R$ 350 (meia)",
       "link_ingresso": "https://www.eventim.com.br/event/slash-featuring-myles-kennedy-and-the-conspirators-2027-live-curitiba-22225241/",
+      "cartaz": "",
       "cartaz_url": "https://www.eventim.com.br/obj/media/BR-eventim/teaser/evo/artwork/2020/Slash_PacoteEventim_1242x480v2.png",
       "credito": "Divulgação (Eventim)",
       "texto": "Turnê do disco Flying Blind, um dia depois da estreia em São José (SC).",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -2532,12 +2406,13 @@
       "pais": "Brasil",
       "preco": "",
       "link_ingresso": "https://www.bilheteriadigital.com/europe-2027-curitiba-11-de-abril",
+      "cartaz": "",
       "cartaz_url": "",
       "credito": "",
       "texto": "Turnê Come This Madness, com abertura do Jayler. A data mais perto de Santa Catarina.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -2550,12 +2425,13 @@
       "pais": "Brasil",
       "preco": "",
       "link_ingresso": "https://www.bilheteriadigital.com/europe-2027-porto-alegre-13-de-abril",
+      "cartaz": "",
       "cartaz_url": "",
       "credito": "",
       "texto": "Última data brasileira da turnê Come This Madness, com abertura do Jayler.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -2568,12 +2444,13 @@
       "pais": "Estados Unidos",
       "preco": "",
       "link_ingresso": "https://www.livenation.com/event/vvG1HZ_flwRsB3/iron-maiden-run-for-your-lives-north-american-tour-2027",
+      "cartaz": "",
       "cartaz_url": "",
       "credito": "",
       "texto": "Abertura da última perna da Run For Your Lives, com Bullet For My Valentine e The Raven Age. Repertório só dos nove primeiros discos.",
+      "genero": "Metal",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -2586,12 +2463,13 @@
       "pais": "Brasil",
       "preco": "a partir de R$ 197,50 (meia)",
       "link_ingresso": "https://www.eventim.com.br/event/slash-featuring-myles-kennedy-and-the-conspirators-2027-espaco-unimed-22229536/",
+      "cartaz": "",
       "cartaz_url": "https://www.eventim.com.br/obj/media/BR-eventim/teaser/evo/artwork/2020/Slash_PacoteEventim_1242x480v2.png",
       "credito": "Divulgação (Eventim)",
       "texto": "Última data brasileira da turnê Flying Blind.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -2604,12 +2482,13 @@
       "pais": "Argentina",
       "preco": "",
       "link_ingresso": "https://fullticket.com/tickets/es/entradas-musica-europe",
+      "cartaz": "",
       "cartaz_url": "https://ft-ar.palco4.com/tickets/img_web/3/8/187/m_poster.jpg",
       "credito": "Divulgação (Fullticket)",
       "texto": "Turnê sul-americana do disco Come This Madness, com abertura do Jayler. A banda também toca em São Paulo, Curitiba e Porto Alegre em abril.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -2622,12 +2501,13 @@
       "pais": "Chile",
       "preco": "",
       "link_ingresso": "https://www.puntoticket.com/europe",
+      "cartaz": "",
       "cartaz_url": "",
       "credito": "",
       "texto": "Turnê Come This Madness, com abertura do Jayler.",
+      "genero": "Rock",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -2640,12 +2520,13 @@
       "pais": "Brasil",
       "preco": "a partir de R$ 107,50 (meia)",
       "link_ingresso": "https://www.eventim.com.br/event/simple-plan-the-bigger-than-you-think-south-america-tour-arena-da-baixada-22327521/",
+      "cartaz": "",
       "cartaz_url": "https://www.eventim.com.br/obj/media/BR-eventim/teaser/evo/artwork/2020/SP_PacoteEventim_1240x480.png",
       "credito": "Divulgação (Eventim)",
       "texto": "Pop punk da turnê Bigger Than You Think!, com All Time Low, Set It Off, Fresno, Di Ferrero e Supercombo na abertura.",
+      "genero": "Punk e hardcore",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     },
     {
@@ -2658,12 +2539,13 @@
       "pais": "Brasil",
       "preco": "a partir de R$ 107,50 (meia)",
       "link_ingresso": "https://www.eventim.com.br/event/simple-plan-the-bigger-than-you-think-south-america-tour-nubank-parque-22327204/",
+      "cartaz": "",
       "cartaz_url": "https://www.eventim.com.br/obj/media/BR-eventim/teaser/evo/artwork/2020/SP_PacoteEventim_1240x480.png",
       "credito": "Divulgação (Eventim)",
       "texto": "Turnê Bigger Than You Think!, com All Time Low, Set It Off, Fresno, Di Ferrero e Supercombo na abertura.",
+      "genero": "Punk e hardcore",
       "destaque": false,
       "publicidade": false,
-      "cartaz": "",
       "link_evento": ""
     }
   ]
