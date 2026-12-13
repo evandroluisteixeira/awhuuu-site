@@ -510,15 +510,14 @@
       "tipo": "banda",
       "cena": "clássica",
       "pais": "Nova Zelândia",
-      "cidade": "Auckland",
+      "cidade": "Waipu",
       "inicio": "2010",
       "fim": "",
       "estilos": [
-        "metal",
         "thrash metal",
         "groove metal"
       ],
-      "texto": "",
+      "texto": "O Alien Weaponry nasceu em Auckland, na Nova Zelândia, em 2010, quando os irmãos Henry (bateria) e Lewis de Jong (guitarra e voz) tinham 10 e 8 anos — o nome veio do filme Distrito 9. Radicada na pequena Waipu, a banda virou trio com a entrada do baixista Ethan Trembath em 2013 e chamou atenção ao vencer, em 2016, as finais nacionais do Smokefreerockquest e do Pacifica Beats. De ascendência maori (Ngāti Pikiao e Ngāti Raukawa), os irmãos escrevem boa parte das letras em te reo maori, contando a história e as lutas do seu povo sobre uma base de thrash e groove metal — daí a comparação frequente com o Sepultura da era Roots. Estrearam com *Tū* (2018), já pela Napalm Records, o disco de \"Kai Tangata\"; em 2020, Trembath saiu e o amigo de escola Tūranga Morgan-Edmonds assumiu o baixo, estreando em disco em *Tangaroa* (2021). *Te Rā* (2025), o terceiro álbum, traz Randy Blythe (Lamb of God) como convidado em \"Taniwha\" e manteve a banda na estrada ao lado de nomes como Gojira, Kerry King e Avatar.",
       "site": "https://alienweaponry.com/",
       "instagram": "https://www.instagram.com/alienweaponry/",
       "youtube": "https://www.youtube.com/channel/UC0NV5iRVirkMhR9XJbZoePQ",
@@ -534,22 +533,34 @@
       "foto_url": "",
       "integrantes": [
         {
-          "nome": "Ethan Trembath",
-          "funcao": "backing vocal, baixo",
-          "desde": "",
-          "ate": ""
-        },
-        {
           "nome": "Henry de Jong",
-          "funcao": "backing vocal, bateria",
-          "desde": "",
-          "ate": ""
+          "funcao": "bateria, backing vocal",
+          "desde": "2010",
+          "ate": "2026"
         },
         {
           "nome": "Lewis de Jong",
           "funcao": "guitarra, voz",
-          "desde": "",
-          "ate": ""
+          "desde": "2010",
+          "ate": "2026"
+        },
+        {
+          "nome": "Wyatt Channings",
+          "funcao": "baixo, backing vocal",
+          "desde": "2012",
+          "ate": "2012"
+        },
+        {
+          "nome": "Ethan Trembath",
+          "funcao": "baixo, backing vocal",
+          "desde": "2013",
+          "ate": "2020"
+        },
+        {
+          "nome": "Tūranga Morgan-Edmonds",
+          "funcao": "baixo, backing vocal",
+          "desde": "2020",
+          "ate": "2026"
         }
       ],
       "discografia": [
@@ -884,14 +895,13 @@
       "cena": "clássica",
       "pais": "Suécia",
       "cidade": "Halmstad",
-      "inicio": "1996",
+      "inicio": "1995",
       "fim": "",
       "estilos": [
         "melodic death metal",
-        "death metal",
-        "metal"
+        "death metal"
       ],
-      "texto": "",
+      "texto": "O Arch Enemy nasceu em Halmstad, na Suécia, em 1995, quando o guitarrista Michael Amott, recém-saído do Carcass, montou a banda com o vocalista Johan Liiva (os dois vinham do Carnage), o irmão Christopher Amott na segunda guitarra e Daniel Erlandsson na bateria — com o próprio Michael acumulando o baixo nos primeiros anos. A estreia *Black Earth* (1996), gravada em nove dias, e os seguintes *Stigmata* (1998) e *Burning Bridges* (1999) firmaram o grupo no death metal melódico de Gotemburgo, já com Sharlee D'Angelo no baixo. A virada veio em novembro de 2000, quando Liiva foi demitido e a alemã Angela Gossow assumiu o microfone: *Wages of Sin* (2001), de \"Ravenous\" e \"Enemy Within\", projetou a banda no mundo, e Gossow empilhou clássicos como *Anthems of Rebellion* (2003), de \"We Will Rise\", *Doomsday Machine* (2005), de \"Nemesis\", e *Khaos Legions* (2011) — Christopher saiu entre 2005 e 2007, substituído por Fredrik Åkesson, e de novo em 2012. Em 2014, Gossow virou empresária da banda e indicou a canadense Alissa White-Gluz, que estreou em *War Eternal* (2014) e cantou em *Will to Power* (2017), *Deceivers* (2022) e *Blood Dynasty* (2025), o décimo segundo álbum de estúdio do grupo; Jeff Loomis foi o segundo guitarrista de 2014 a 2023, quando Joey Concepcion assumiu o posto. Em novembro de 2025, Alissa deixou a banda, e em fevereiro de 2026 o Arch Enemy apresentou a americana Lauren Hart (ex-Once Human) como a quarta vocalista da sua história, lançada no single \"To the Last Breath\".",
       "site": "https://www.archenemy.net/",
       "instagram": "https://www.instagram.com/archenemyofficial/",
       "youtube": "https://www.youtube.com/channel/UCIPN3XIDtyAVP6GWYsE7pQQ",
@@ -907,28 +917,28 @@
       "foto_url": "",
       "integrantes": [
         {
-          "nome": "Christopher Amott",
-          "funcao": "guitarra",
-          "desde": "1996",
-          "ate": "2012"
+          "nome": "Michael Amott",
+          "funcao": "baixo, guitarra, teclados",
+          "desde": "1995",
+          "ate": ""
         },
         {
-          "nome": "Daniel Erlandsson",
-          "funcao": "bateria",
-          "desde": "1996",
-          "ate": ""
+          "nome": "Christopher Amott",
+          "funcao": "guitarra",
+          "desde": "1995",
+          "ate": "2005"
         },
         {
           "nome": "Johan Liiva",
           "funcao": "voz",
-          "desde": "1996",
-          "ate": "2001"
+          "desde": "1995",
+          "ate": "2000"
         },
         {
-          "nome": "Michael Amott",
-          "funcao": "baixo, guitarra, teclados",
-          "desde": "1996",
-          "ate": ""
+          "nome": "Daniel Erlandsson",
+          "funcao": "bateria, teclados",
+          "desde": "1995",
+          "ate": "1997"
         },
         {
           "nome": "Martin Bengtsson",
@@ -940,7 +950,13 @@
           "nome": "Peter Wildoer",
           "funcao": "bateria",
           "desde": "1997",
-          "ate": "1997"
+          "ate": "1998"
+        },
+        {
+          "nome": "Daniel Erlandsson",
+          "funcao": "bateria, teclados",
+          "desde": "1998",
+          "ate": ""
         },
         {
           "nome": "Sharlee D’Angelo",
@@ -951,7 +967,7 @@
         {
           "nome": "Angela Gossow",
           "funcao": "voz",
-          "desde": "2001",
+          "desde": "2000",
           "ate": "2014"
         },
         {
@@ -959,6 +975,12 @@
           "funcao": "guitarra",
           "desde": "2005",
           "ate": "2007"
+        },
+        {
+          "nome": "Christopher Amott",
+          "funcao": "guitarra",
+          "desde": "2007",
+          "ate": "2012"
         },
         {
           "nome": "Nick Cordle",
@@ -1019,10 +1041,6 @@
         {
           "titulo": "Rise of the Tyrant",
           "ano": "2007"
-        },
-        {
-          "titulo": "The Root of All Evil",
-          "ano": "2009"
         },
         {
           "titulo": "Khaos Legions",
@@ -4886,17 +4904,16 @@
       "cena": "clássica",
       "pais": "Suécia",
       "cidade": "Upplands Väsby",
-      "inicio": "1982",
+      "inicio": "1979",
       "fim": "",
       "estilos": [
         "hard rock",
         "glam metal",
-        "heavy metal",
-        "rock"
+        "heavy metal"
       ],
-      "texto": "",
+      "texto": "Formado em 1979 em Upplands Väsby, nos arredores de Estocolmo, ainda com o nome Force, o Europe virou sinônimo do hard rock melódico dos anos 80 ao vencer o concurso Rock-SM em 1982, já com o nome definitivo, e explodir no mundo inteiro com The Final Countdown (1986), cuja faixa-título virou hino de estádio. Depois de cinco discos e um hiato iniciado em 1992, a formação clássica — Joey Tempest, John Norum, John Levén, Mic Michaeli e Ian Haugland — se reuniu em 2003 e nunca mais parou: de Start from the Dark (2004) ao blues rock de Bag of Bones e ao peso de War of Kings, a banda construiu uma segunda carreira mais crua que a primeira, coroada em 2026 pelo 12º álbum de estúdio, Come This Madness.",
       "site": "https://www.europetheband.com/",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/officialeuropetheband/",
       "youtube": "https://www.youtube.com/channel/UCcVWnNUkJcqn2-7QUIk_wIQ",
       "youtube_canal": "UCcVWnNUkJcqn2-7QUIk_wIQ",
       "spotify": "https://open.spotify.com/artist/7Js6Lde8thlIHXggv2SCBz",
@@ -4910,46 +4927,58 @@
       "foto_url": "",
       "integrantes": [
         {
-          "nome": "John Norum",
-          "funcao": "guitarra",
+          "nome": "Joey Tempest",
+          "funcao": "voz",
           "desde": "1979",
           "ate": ""
         },
         {
-          "nome": "Joey Tempest",
-          "funcao": "voz",
-          "desde": "1982",
-          "ate": ""
+          "nome": "John Norum",
+          "funcao": "guitarra",
+          "desde": "1979",
+          "ate": "1986"
         },
         {
-          "nome": "John Levén",
-          "funcao": "",
-          "desde": "1982",
-          "ate": ""
+          "nome": "Peter Olsson",
+          "funcao": "baixo",
+          "desde": "1979",
+          "ate": "1981"
         },
         {
           "nome": "Tony Reno",
-          "funcao": "",
-          "desde": "1982",
+          "funcao": "bateria",
+          "desde": "1979",
           "ate": "1984"
         },
         {
-          "nome": "Ian Haugland",
-          "funcao": "",
-          "desde": "1984",
+          "nome": "John Levén",
+          "funcao": "baixo",
+          "desde": "1981",
           "ate": ""
         },
         {
           "nome": "Mic Michaeli",
-          "funcao": "",
+          "funcao": "teclados",
+          "desde": "1984",
+          "ate": ""
+        },
+        {
+          "nome": "Ian Haugland",
+          "funcao": "bateria",
           "desde": "1984",
           "ate": ""
         },
         {
           "nome": "Kee Marcello",
-          "funcao": "",
+          "funcao": "guitarra",
           "desde": "1986",
           "ate": "1992"
+        },
+        {
+          "nome": "John Norum",
+          "funcao": "guitarra",
+          "desde": "2003",
+          "ate": ""
         }
       ],
       "discografia": [
@@ -4974,7 +5003,7 @@
           "ano": "1991"
         },
         {
-          "titulo": "Start From the Dark",
+          "titulo": "Start from the Dark",
           "ano": "2004"
         },
         {
@@ -5024,13 +5053,13 @@
         "ska",
         "funk rock",
         "funk",
-        "rock"
+        "punk rock"
       ],
-      "texto": "",
+      "texto": "Formado em 1979 em Los Angeles por seis colegas de escola, o Fishbone misturou ska, punk, funk, metal e soul numa das sonoridades mais explosivas e inclassificáveis do rock americano, com crítica social afiada e shows caóticos que viraram lenda. O auge criativo e comercial veio com Truth and Soul (1988) e The Reality of My Surroundings (1991), mas as décadas seguintes foram de trocas constantes de formação: da clássica, restaram Angelo Moore e Christopher Dowd, de volta em 2018 depois de 24 anos fora. Em 2024, as saídas dos fundadores John Norwood Fisher e Walter Kibby fecharam um ciclo, e a banda, renovada, lançou Stockholm Syndrome (2025), o primeiro álbum de estúdio em 19 anos.",
       "site": "https://fishbone.net/",
-      "instagram": "",
-      "youtube": "https://www.youtube.com/user/fishbonedotnet",
-      "youtube_canal": "",
+      "instagram": "https://www.instagram.com/fishbonesoldier",
+      "youtube": "https://www.youtube.com/channel/UCDJIMcwP7bH8Ya4vRjd3bcA",
+      "youtube_canal": "UCDJIMcwP7bH8Ya4vRjd3bcA",
       "spotify": "https://open.spotify.com/artist/2X3pNc13eRGofTO9Yt3sMi",
       "bandcamp": "",
       "foto": "/img/bandas/fishbone/fishbone.webp",
@@ -5043,98 +5072,188 @@
       "integrantes": [
         {
           "nome": "Angelo Moore",
-          "funcao": "",
+          "funcao": "voz, saxofone, theremin",
           "desde": "1979",
           "ate": ""
         },
         {
-          "nome": "Christopher Dowd",
-          "funcao": "",
+          "nome": "John Norwood Fisher",
+          "funcao": "baixo, voz",
           "desde": "1979",
-          "ate": ""
+          "ate": "2024"
         },
         {
-          "nome": "Fish",
-          "funcao": "",
+          "nome": "Philip \"Fish\" Fisher",
+          "funcao": "bateria, voz",
           "desde": "1979",
           "ate": "1998"
         },
         {
-          "nome": "John Norwood Fisher",
-          "funcao": "",
-          "desde": "1979",
-          "ate": ""
+          "nome": "Philip \"Fish\" Fisher",
+          "funcao": "bateria, voz",
+          "desde": "2016",
+          "ate": "2021"
         },
         {
           "nome": "Kendall Jones",
-          "funcao": "",
+          "funcao": "guitarra, voz",
           "desde": "1979",
           "ate": "1993"
         },
         {
-          "nome": "Walter Adam Kibby II",
-          "funcao": "",
+          "nome": "Walter A. Kibby II",
+          "funcao": "trompete, voz",
           "desde": "1979",
           "ate": "2003"
         },
         {
+          "nome": "Walter A. Kibby II",
+          "funcao": "trompete, voz",
+          "desde": "2010",
+          "ate": "2024"
+        },
+        {
+          "nome": "Christopher Dowd",
+          "funcao": "teclados, trombone, voz",
+          "desde": "1979",
+          "ate": "1994"
+        },
+        {
+          "nome": "Christopher Dowd",
+          "funcao": "teclados, trombone, voz",
+          "desde": "2018",
+          "ate": ""
+        },
+        {
           "nome": "John Bigham",
-          "funcao": "",
+          "funcao": "guitarra, teclados",
           "desde": "1989",
           "ate": "1997"
         },
         {
-          "nome": "André Holmes",
-          "funcao": "trompete",
-          "desde": "2004",
-          "ate": "2011"
+          "nome": "John Bigham",
+          "funcao": "guitarra, teclados",
+          "desde": "2017",
+          "ate": "2019"
+        },
+        {
+          "nome": "Tracey \"Spacey T\" Singleton",
+          "funcao": "guitarra",
+          "desde": "1997",
+          "ate": "2003"
+        },
+        {
+          "nome": "Tracey \"Spacey T\" Singleton",
+          "funcao": "guitarra",
+          "desde": "2024",
+          "ate": ""
         },
         {
           "nome": "Anthony Brewster",
-          "funcao": "",
-          "desde": "",
-          "ate": ""
+          "funcao": "teclados, trombone",
+          "desde": "1997",
+          "ate": "1998"
         },
         {
-          "nome": "Cheyenne Star Forever Moore",
-          "funcao": "",
-          "desde": "",
-          "ate": ""
+          "nome": "Anthony Brewster",
+          "funcao": "teclados, trombone",
+          "desde": "2003",
+          "ate": "2003"
         },
         {
-          "nome": "Drè Gipson",
-          "funcao": "",
-          "desde": "",
-          "ate": ""
+          "nome": "John McKnight",
+          "funcao": "teclados, trombone, guitarra",
+          "desde": "1998",
+          "ate": "2001"
         },
         {
-          "nome": "Joe McCreary",
-          "funcao": "",
-          "desde": "",
-          "ate": ""
+          "nome": "John McKnight",
+          "funcao": "teclados, trombone, guitarra",
+          "desde": "2005",
+          "ate": "2010"
         },
         {
-          "nome": "Marlon Williams",
-          "funcao": "",
-          "desde": "",
-          "ate": "1988"
+          "nome": "John Steward",
+          "funcao": "bateria",
+          "desde": "1999",
+          "ate": "2016"
         },
         {
-          "nome": "Paul Hampton",
-          "funcao": "",
-          "desde": "",
-          "ate": ""
+          "nome": "John Steward",
+          "funcao": "bateria",
+          "desde": "2021",
+          "ate": "2024"
         },
         {
           "nome": "Rocky George",
-          "funcao": "",
-          "desde": "",
+          "funcao": "guitarra",
+          "desde": "2003",
+          "ate": "2017"
+        },
+        {
+          "nome": "Dre Gipson",
+          "funcao": "teclados, voz",
+          "desde": "2003",
+          "ate": "2013"
+        },
+        {
+          "nome": "André \"PaDre\" Holmes",
+          "funcao": "trompete, voz",
+          "desde": "2004",
+          "ate": "2005"
+        },
+        {
+          "nome": "André \"PaDre\" Holmes",
+          "funcao": "trompete, voz",
+          "desde": "2007",
+          "ate": "2008"
+        },
+        {
+          "nome": "Curtis Storey",
+          "funcao": "trompete",
+          "desde": "2005",
+          "ate": "2007"
+        },
+        {
+          "nome": "Jay Armant",
+          "funcao": "trombone, voz",
+          "desde": "2011",
+          "ate": "2018"
+        },
+        {
+          "nome": "Paul Hampton",
+          "funcao": "teclados",
+          "desde": "2013",
+          "ate": "2018"
+        },
+        {
+          "nome": "Mark Phillips",
+          "funcao": "guitarra",
+          "desde": "2019",
+          "ate": "2024"
+        },
+        {
+          "nome": "Aroyn Day",
+          "funcao": "baixo",
+          "desde": "2024",
+          "ate": "2025"
+        },
+        {
+          "nome": "Hassan Hurd",
+          "funcao": "bateria",
+          "desde": "2024",
           "ate": ""
         },
         {
-          "nome": "Spacey T.",
-          "funcao": "",
-          "desde": "",
+          "nome": "JS Williams",
+          "funcao": "trompete, voz",
+          "desde": "2024",
+          "ate": ""
+        },
+        {
+          "nome": "James Jones",
+          "funcao": "baixo, voz",
+          "desde": "2025",
           "ate": ""
         }
       ],
@@ -5699,10 +5818,9 @@
       "estilos": [
         "progressive metal",
         "death metal",
-        "groove metal",
-        "metal"
+        "groove metal"
       ],
-      "texto": "",
+      "texto": "Formado em 1996 em Ondres, no sudoeste da França, pelos irmãos Joe (voz e guitarra) e Mario Duplantier (bateria) com Christian Andreu (guitarra) — primeiro sob o nome Godzilla, rebatizado Gojira em 2001 —, o grupo se completou com Jean-Michel Labadie no baixo e construiu uma discografia de sete álbuns de estúdio que vai do death metal técnico de From Mars to Sirius (2005) ao reconhecimento mundial de Magma (2016) e Fortitude (2021), com letras sobre ecologia, espiritualidade e a relação do homem com o planeta. Em julho de 2024, o Gojira entrou para a história como a primeira banda de metal a tocar numa cerimônia de abertura dos Jogos Olímpicos, com \"Ah! Ça Ira\" diante da Conciergerie, em Paris — performance que rendeu ao grupo o Grammy de Melhor Performance de Metal em 2025. O oitavo álbum de estúdio está em produção, com lançamento previsto para 2026.",
       "site": "https://www.gojira-music.com/",
       "instagram": "https://www.instagram.com/gojiraofficial/",
       "youtube": "https://www.youtube.com/channel/UC34wpCgr3l9cG0RtFdTTS-Q",
@@ -5718,18 +5836,6 @@
       "foto_url": "",
       "integrantes": [
         {
-          "nome": "Christian Andreu",
-          "funcao": "guitarra",
-          "desde": "1996",
-          "ate": ""
-        },
-        {
-          "nome": "Jean‐Michel Labadie",
-          "funcao": "baixo",
-          "desde": "1996",
-          "ate": ""
-        },
-        {
           "nome": "Joe Duplantier",
           "funcao": "guitarra, voz",
           "desde": "1996",
@@ -5740,11 +5846,29 @@
           "funcao": "bateria",
           "desde": "1996",
           "ate": ""
+        },
+        {
+          "nome": "Christian Andreu",
+          "funcao": "guitarra",
+          "desde": "1996",
+          "ate": ""
+        },
+        {
+          "nome": "Alexandre Cornillon",
+          "funcao": "baixo",
+          "desde": "1996",
+          "ate": "1998"
+        },
+        {
+          "nome": "Jean-Michel Labadie",
+          "funcao": "baixo",
+          "desde": "1998",
+          "ate": ""
         }
       ],
       "discografia": [
         {
-          "titulo": "Terra incognita",
+          "titulo": "Terra Incognita",
           "ano": "2001"
         },
         {
@@ -5760,7 +5884,7 @@
           "ano": "2008"
         },
         {
-          "titulo": "L’Enfant sauvage",
+          "titulo": "L’Enfant Sauvage",
           "ano": "2012"
         },
         {
@@ -8150,7 +8274,7 @@
       "cena": "clássica",
       "pais": "Estados Unidos",
       "cidade": "Nova York",
-      "inicio": "1983",
+      "inicio": "1984",
       "fim": "",
       "estilos": [
         "hard rock",
@@ -8158,7 +8282,7 @@
         "funk rock",
         "alternative metal"
       ],
-      "texto": "",
+      "texto": "Formado em Nova York em 1984 pelo guitarrista Vernon Reid, cofundador da Black Rock Coalition, o Living Colour misturou heavy metal, funk, jazz e hip hop numa época em que o rock pesado não tinha espaço para uma banda de músicos negros — e estourou com \"Cult of Personality\", de Vivid (1988), vencedor do Grammy, repetindo o prêmio com Time's Up (1990). Com a formação clássica de Reid, Corey Glover (voz), Will Calhoun (bateria) e Muzz Skillings (baixo, substituído por Doug Wimbish em 1992), a banda lançou Stain (1993), se desfez em 1995 e voltou em 2000, seguindo ativa desde então com Collideøscope (2003), The Chair in the Doorway (2009) e Shade (2017), um mergulho no blues; um sétimo álbum de estúdio está em produção.",
       "site": "https://www.livingcolour.com/",
       "instagram": "https://www.instagram.com/LivingColourOfficial/",
       "youtube": "https://www.youtube.com/user/livingcolourmusic",
@@ -8176,37 +8300,61 @@
         {
           "nome": "J.T. Lewis",
           "funcao": "bateria",
-          "desde": "1983",
-          "ate": ""
+          "desde": "1984",
+          "ate": "1986"
         },
         {
           "nome": "Vernon Reid",
           "funcao": "guitarra",
-          "desde": "1983",
+          "desde": "1984",
+          "ate": "1995"
+        },
+        {
+          "nome": "Vernon Reid",
+          "funcao": "guitarra",
+          "desde": "2000",
+          "ate": ""
+        },
+        {
+          "nome": "Corey Glover",
+          "funcao": "voz",
+          "desde": "1985",
+          "ate": "1995"
+        },
+        {
+          "nome": "Corey Glover",
+          "funcao": "voz",
+          "desde": "2000",
           "ate": ""
         },
         {
           "nome": "Muzz Skillings",
           "funcao": "baixo",
           "desde": "1986",
-          "ate": "1991"
+          "ate": "1992"
+        },
+        {
+          "nome": "Will Calhoun",
+          "funcao": "bateria",
+          "desde": "1986",
+          "ate": "1995"
+        },
+        {
+          "nome": "Will Calhoun",
+          "funcao": "bateria",
+          "desde": "2000",
+          "ate": ""
         },
         {
           "nome": "Doug Wimbish",
           "funcao": "baixo",
           "desde": "1992",
-          "ate": ""
+          "ate": "1995"
         },
         {
-          "nome": "Corey Glover",
-          "funcao": "voz",
-          "desde": "",
-          "ate": ""
-        },
-        {
-          "nome": "Will Calhoun",
-          "funcao": "bateria",
-          "desde": "",
+          "nome": "Doug Wimbish",
+          "funcao": "baixo",
+          "desde": "2000",
           "ate": ""
         }
       ],
@@ -14460,9 +14608,10 @@
       "fim": "",
       "estilos": [
         "pop punk",
-        "alternative rock"
+        "alternative rock",
+        "pop rock"
       ],
-      "texto": "",
+      "texto": "Formado em Montreal em 1999 por amigos de escola — Pierre Bouvier, Chuck Comeau, Jeff Stinco e Sébastien Lefebvre, com David Desrosiers no baixo a partir de 2000 —, o Simple Plan virou um dos maiores nomes do pop punk dos anos 2000 com a estreia *No Pads, No Helmets…Just Balls* (2002), de \"I'm Just a Kid\" e \"Perfect\", e com *Still Not Getting Any…* (2004), de \"Welcome to My Life\". Depois da virada pop rock do disco homônimo (2008) e de *Get Your Heart On!* (2011) e *Taking One for the Team* (2016), a banda seguiu como quarteto após a saída de Desrosiers em 2020 e lançou de forma independente *Harder Than It Looks* (2022), o retorno ao pop punk nos 20 anos da estreia; em 2025, celebrou os 25 anos de carreira com o documentário *The Kids in the Crowd*.",
       "site": "https://officialsimpleplan.com/",
       "instagram": "https://www.instagram.com/simpleplan/",
       "youtube": "https://www.youtube.com/channel/UCKI33Zd-b17rDIcPSv9E_-w",
@@ -14478,33 +14627,39 @@
       "foto_url": "",
       "integrantes": [
         {
+          "nome": "Pierre Bouvier",
+          "funcao": "voz, baixo (estúdio)",
+          "desde": "1999",
+          "ate": ""
+        },
+        {
           "nome": "Chuck Comeau",
           "funcao": "bateria, percussão",
-          "desde": "",
+          "desde": "1999",
+          "ate": ""
+        },
+        {
+          "nome": "Jeff Stinco",
+          "funcao": "guitarra solo",
+          "desde": "1999",
+          "ate": ""
+        },
+        {
+          "nome": "Sébastien Lefebvre",
+          "funcao": "guitarra rítmica, backing vocal",
+          "desde": "1999",
           "ate": ""
         },
         {
           "nome": "David Desrosiers",
-          "funcao": "backing vocal, baixo",
-          "desde": "",
+          "funcao": "baixo, backing vocal",
+          "desde": "2000",
           "ate": "2020"
         },
         {
-          "nome": "Jean-François Stinco",
-          "funcao": "guitarra",
-          "desde": "",
-          "ate": ""
-        },
-        {
-          "nome": "Pierre Bouvier",
-          "funcao": "guitarra, voz",
-          "desde": "",
-          "ate": ""
-        },
-        {
-          "nome": "Sebastien Lefebvre",
-          "funcao": "backing vocal, guitarra",
-          "desde": "",
+          "nome": "Nicholas Kennedy",
+          "funcao": "baixo (turnê)",
+          "desde": "2021",
           "ate": ""
         }
       ],
@@ -15573,10 +15728,9 @@
       "fim": "",
       "estilos": [
         "hard rock",
-        "alternative rock",
-        "rock"
+        "alternative rock"
       ],
-      "texto": "",
+      "texto": "Formado em Monterrey, no México, em 2013, o The Warning é o power trio das irmãs Daniela (guitarra e voz), Paulina (bateria e voz) e Alejandra Villarreal (baixo) — formação única desde o começo, quando ainda eram crianças e viralizaram com covers na internet. Depois de dois discos independentes, XXI Century Blood (2017) e o conceitual Queen of the Murder Scene (2018), assinaram com a Lava/Republic e romperam internacionalmente com ERROR (2022) e Keep Me Fed (2024), dividindo palco com Muse, Guns N' Roses e Def Leppard; o quinto álbum, Everything's Falling (2026), é o maior sucesso comercial da banda até aqui.",
       "site": "https://www.thewarningband.com/",
       "instagram": "https://www.instagram.com/thewarningrockband/",
       "youtube": "https://www.youtube.com/channel/UCeZHVOA5rP9rHoa7zKCx7kQ",
@@ -15592,21 +15746,21 @@
       "foto_url": "",
       "integrantes": [
         {
-          "nome": "Alejandra Villarreal",
-          "funcao": "",
-          "desde": "",
+          "nome": "Daniela Villarreal Vélez",
+          "funcao": "guitarra, voz",
+          "desde": "2013",
           "ate": ""
         },
         {
-          "nome": "Daniela Villarreal",
-          "funcao": "",
-          "desde": "",
+          "nome": "Paulina Villarreal Vélez",
+          "funcao": "bateria, voz",
+          "desde": "2013",
           "ate": ""
         },
         {
-          "nome": "Paulina Villarreal",
-          "funcao": "",
-          "desde": "",
+          "nome": "Alejandra Villarreal Vélez",
+          "funcao": "baixo, backing vocal",
+          "desde": "2013",
           "ate": ""
         }
       ],
