@@ -41,7 +41,8 @@ CAMPOS = ["banda", "data", "hora", "local", "cidade", "estado", "pais", "preco",
           "cartaz", "cartaz_url", "credito", "texto", "genero", "destaque", "publicidade", "link_evento"]
 # Gêneros que aparecem no filtro da página /agenda/ (campo "genero" de cada show).
 FAMILIAS = ["Rock", "Metal", "Punk e hardcore", "Gótico e post-punk", "Indie e alternativo", "Blues e rockabilly"]
-TEXTO_PADRAO = re.compile(r"^(Show|Noite) de [^.]*\. Ingressos pela Sympla\.$")
+# Só o texto que o próprio robô escrevia ("Show de rock em Bar X. Ingressos pela Sympla."); texto à mão não casa.
+TEXTO_PADRAO = re.compile(r"^(Show|Noite) de [a-zà-ú -]+( em [^.,]+)?\. Ingressos pela Sympla\.$", re.I)
 MAX_REVISAO = 40
 REVENDA = ("stubhub", "viagogo", "ticketswap")
 
@@ -352,6 +353,25 @@ def ler_pagina(url):
     return {"descricao": descricao[:600], "preco": preco_txt}
 
 
+def casas_de_rock():
+    """Nomes (normalizados) das casas de rock cadastradas, incluindo os apelidos usados na agenda."""
+    try:
+        casas = json.load(open(CASAS, encoding="utf-8")).get("casas", [])
+    except Exception:
+        return set()
+    nomes = set()
+    for c in casas:
+        for n in [c.get("nome", "")] + list(c.get("nomes_na_agenda") or []):
+            if norm(n):
+                nomes.add(norm(n))
+    return nomes
+
+
+def eh_casa_de_rock(local, nomes):
+    l = norm(local)
+    return bool(l) and any(n == l or (len(n) > 5 and n in l) for n in nomes)
+
+
 def triar(itens):
     """Gemini diz, para cada evento, se é show de rock, o gênero e um texto curto e factual.
 
@@ -359,24 +379,27 @@ def triar(itens):
     """
     if not CHAVE or not itens:
         return {}
+    casas = casas_de_rock()
     lista = [{"i": i, "nome": c.get("banda", ""), "local": c.get("local", ""), "cidade": c.get("cidade", ""),
+              "casa_de_rock": eh_casa_de_rock(c.get("local", ""), casas),
               "formato": c.get("_formato", ""), "etiquetas": c.get("_tags", ""), "descricao": c.get("_descricao", "")}
              for i, c in enumerate(itens)]
     respostas = {}
     for ini in range(0, len(lista), 40):
         bloco = lista[ini:ini + 40]
         prompt = f"""Você faz a triagem da agenda de um site de ROCK brasileiro. Para cada evento abaixo, decida:
-- "rock": true só se for show ou festa de rock em sentido amplo: rock, hard rock, heavy metal e subgêneros, punk,
+- "rock": "sim" se for show ou festa de rock em sentido amplo: rock, hard rock, heavy metal e subgêneros, punk,
   hardcore, grunge, emo e pop punk, post-punk, gótico e darkwave, rock alternativo e indie de guitarra, blues rock,
-  rock nacional, rockabilly, psicodelia, manguebeat, tributos e covers de bandas de rock.
-  false para: pop, MPB, samba, pagode, sertanejo, forró, funk, hip hop, rap, R&B, eletrônico, jazz, stand up e humor,
-  festas genéricas de anos 80/90/2000 sem foco em rock, tributos a artistas que não são de rock, cursos e palestras.
-  Na dúvida, false.
+  rock nacional, rockabilly, psicodelia, manguebeat, tributos e covers de bandas de rock. Bandas autorais pequenas
+  tocando numa casa de rock ("casa_de_rock": true) contam como "sim", mesmo sem você conhecer a banda.
+  "nao" para: pop, MPB, samba, pagode, sertanejo, forró, funk, hip hop, rap, R&B, reggae, eletrônico, jazz, stand up e
+  humor, festas de anos 80/90/2000 de pop ou pop rock, tributos a artistas que não são de rock, cursos e palestras.
+  "duvida" quando o material não deixa claro.
 - "genero": um destes, exatamente: {", ".join(FAMILIAS)}.
 - "texto": 1 ou 2 frases em português do Brasil, factuais, só com o que está no nome, nas etiquetas e na descrição
   (bandas, tributo a quem, estilo, convidados). Não invente nada, não elogie, não use exclamação. Termine com
   "Ingressos pela Sympla." Máximo de 220 caracteres.
-Responda SÓ com um bloco ```json com uma lista de objetos {{"i", "rock", "genero", "texto"}}.
+Responda SÓ com um bloco ```json com uma lista de objetos {{"i", "rock", "genero", "texto"}}, um para cada evento.
 
 EVENTOS:
 {json.dumps(bloco, ensure_ascii=False)}"""
@@ -384,7 +407,9 @@ EVENTOS:
             for r in extrair_json(gemini(prompt)):
                 if isinstance(r, dict) and isinstance(r.get("i"), int):
                     gen = r.get("genero") if r.get("genero") in FAMILIAS else ""
-                    respostas[r["i"]] = {"rock": r.get("rock") is True, "genero": gen,
+                    v = str(r.get("rock")).lower()
+                    veredito = "sim" if v in ("sim", "true") else "nao" if v in ("nao", "não", "false") else "duvida"
+                    respostas[r["i"]] = {"rock": veredito, "genero": gen,
                                          "texto": str(r.get("texto") or "").strip()[:260]}
         except Exception as e:
             resumo(f"Triagem do Gemini falhou ({e}); usando só as palavras-chave.")
@@ -392,8 +417,12 @@ EVENTOS:
     return respostas
 
 
-def aplicar_triagem(itens):
-    """Lê a página de cada item, faz a triagem e devolve (aprovados, recusados_por_nome)."""
+def aplicar_triagem(itens, revisao=False):
+    """Lê a página de cada item, faz a triagem e devolve (aprovados, recusados, triou).
+
+    "nao" recusa. "duvida" entra se o nome, as etiquetas ou a descrição falam de rock ou se o local é casa de
+    rock cadastrada; na revisão de shows já listados, a dúvida sempre fica (só sai o que a triagem diz que não é)."""
+    casas = casas_de_rock()
     for c in itens:
         pagina = ler_pagina(c.get("link_ingresso", ""))
         c["_descricao"] = pagina["descricao"]
@@ -413,9 +442,14 @@ def aplicar_triagem(itens):
             else:
                 recusados.append((c.get("banda"), "sem palavra de rock e sem triagem"))
             continue
-        if not t["rock"]:
+        if t["rock"] == "nao":
             recusados.append((c.get("banda"), "triagem: não é rock"))
             continue
+        if t["rock"] == "duvida" and not revisao:
+            pista = (c.get("banda", "") + " " + c.get("_tags", "") + " " + c.get("_descricao", "")).lower()
+            if not (any(k in pista for k in ROCK) or eh_casa_de_rock(c.get("local", ""), casas)):
+                recusados.append((c.get("banda"), "triagem: dúvida, sem pista de rock"))
+                continue
         c["genero"] = t["genero"] or c.get("genero") or familia(c.get("_tags", ""))
         if t["texto"] and len(t["texto"]) > 20:
             c["texto"] = t["texto"]
@@ -438,11 +472,15 @@ Regras: só shows confirmados; link_ingresso tem de ser a página DAQUELE show n
 Responda SÓ com um bloco ```json com até 15 objetos: banda, data (AAAA-MM-DD), hora ("21h" ou ""), local, cidade,
 estado (sigla), preco ("a partir de R$ 80" ou ""), link_ingresso, genero (um destes: {", ".join(FAMILIAS)}),
 texto (1 ou 2 frases factuais em português do Brasil: estilo, turnê ou disco, abertura, e onde comprar). Sem informação, use ""."""
-    try:
-        return extrair_json(gemini(prompt, busca=True))
-    except Exception as e:
-        resumo(f"Busca na web pelo Gemini falhou ({e}).")
-        return []
+    erro = None
+    for espera in (40, 90):
+        time.sleep(espera)  # o plano gratuito limita pedidos por minuto; a triagem acabou de usar alguns
+        try:
+            return extrair_json(gemini(prompt, busca=True))
+        except Exception as e:
+            erro = e
+    resumo(f"Busca na web pelo Gemini falhou ({erro}).")
+    return []
 
 
 def revisar_existentes(agenda, hoje):
@@ -453,7 +491,7 @@ def revisar_existentes(agenda, hoje):
     if not alvo or not CHAVE:
         return 0, 0
     itens = [dict(s, _tags=s.get("banda", ""), _rock_no_nome=False) for s in alvo]
-    aprovados, recusados, triou = aplicar_triagem(itens)
+    aprovados, recusados, triou = aplicar_triagem(itens, revisao=True)
     if not triou:
         resumo("Revisão: sem triagem do Gemini nesta rodada; nada foi mexido.")
         return 0, 0
@@ -461,7 +499,8 @@ def revisar_existentes(agenda, hoje):
         resumo("Revisão: a triagem recusou tudo; nada foi tirado por segurança.")
         return 0, 0
     ok = {a["link_ingresso"]: a for a in aprovados}
-    fora = {c.get("link_ingresso") for c in itens if c.get("link_ingresso") not in ok}
+    nomes_fora = {b for b, motivo in recusados if motivo == "triagem: não é rock"}
+    fora = {c.get("link_ingresso") for c in itens if c.get("link_ingresso") not in ok and c.get("banda") in nomes_fora}
     for s in agenda["shows"]:
         a = ok.get(s.get("link_ingresso"))
         if a and s in alvo:
