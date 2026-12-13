@@ -1,5 +1,5 @@
 {
- "_leia": "Buscas da vitrine Shopee (scripts/shopee_vitrine.py, toda segunda pelo GitHub Actions). Cada seção junta as buscas e fica com os melhores itens: nota mínima, vendas mínimas e, entre esses, comissão mais alta. Para mudar a vitrine, edite as buscas aqui. 11/12: fora bota de segurança/trabalho e botina (não é coturno de rock) e anúncio repetido. Cada seção tem deve_ter (palavra obrigatória no nome) e pode ter fixos (itens escolhidos à mão que abrem a seção). 11/12: camisetas de banda da Shopee liberadas pelo Evandro (a exclusão anterior tinha sido posta pela operação sem decisão dele).",
+ "_leia": "Buscas da vitrine Shopee (scripts/shopee_vitrine.py, toda segunda pelo GitHub Actions). Cada seção junta as buscas e fica com os melhores itens: nota mínima, vendas mínimas e, entre esses, comissão mais alta. Para mudar a vitrine, edite as buscas aqui. 11/12: fora bota de segurança/trabalho e botina (não é coturno de rock) e anúncio repetido. Cada seção tem deve_ter (palavra obrigatória no nome) e pode ter fixos (itens escolhidos à mão que abrem a seção). 11/12: camisetas de banda da Shopee liberadas pelo Evandro (a exclusão anterior tinha sido posta pela operação sem decisão dele). 13/12: \"fora\" tira anúncios pelo id (jaqueta \"de couro\" a R$ 33,90, que não é couro), e o robô agora limpa o título do anúncio (tira propaganda e código, põe em minúsculas, menos siglas e nomes de banda).",
  "minimo_nota": 4.6,
  "minimo_vendas": 30,
  "itens_por_secao": 8,
@@ -28,6 +28,9 @@
   "strass",
   "blogueira",
   "infantil"
+ ],
+ "fora": [
+  "23997383878"
  ],
  "secoes": [
   {

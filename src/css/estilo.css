@@ -27,6 +27,23 @@ a:hover{color:#fff}
 .barra nav{display:flex;flex-wrap:wrap;gap:4px 18px}
 .barra nav a{font-family:var(--stencil);font-size:17px;text-decoration:none;color:var(--cinza);padding:10px 0}
 .barra nav a:hover,.barra nav a[aria-current]{color:var(--osso)}
+.menu-botao{display:none;align-items:center;gap:10px;font-family:var(--stencil);font-size:18px;letter-spacing:.04em;color:var(--osso);background:transparent;border:1px solid var(--linha);padding:8px 14px;min-height:44px;cursor:pointer}
+.menu-botao:hover,.menu-botao[aria-expanded="true"]{border-color:var(--osso)}
+.menu-icone,.menu-icone::before,.menu-icone::after{display:block;width:18px;height:2px;background:currentColor;position:relative}
+.menu-icone::before,.menu-icone::after{content:"";position:absolute;left:0}
+.menu-icone::before{top:-6px}.menu-icone::after{top:6px}
+.menu-botao[aria-expanded="true"] .menu-icone{background:transparent}
+.menu-botao[aria-expanded="true"] .menu-icone::before{top:0;transform:rotate(45deg)}
+.menu-botao[aria-expanded="true"] .menu-icone::after{top:0;transform:rotate(-45deg)}
+/* até tablet: os 10 itens não cabem numa linha, então viram um menu que abre */
+@media (max-width:960px){
+  .com-js .menu-botao{display:inline-flex}
+  .barra .faixa{position:relative}
+  .com-js .barra nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--noite);border-bottom:1px solid var(--linha);padding:8px 24px 20px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:0 24px;box-shadow:0 20px 40px rgba(0,0,0,.6)}
+  .com-js .barra.aberta nav{display:grid}
+  .com-js .barra nav a{font-size:19px;padding:12px 0;border-bottom:1px solid var(--linha)}
+}
+@media (max-width:960px){html:not(.com-js) .barra nav{flex-wrap:wrap;justify-content:flex-end}}
 
 /* botões */
 .botao{display:inline-block;font-family:var(--stencil);font-size:22px;letter-spacing:.06em;text-decoration:none;color:var(--noite);background:var(--sangue);padding:14px 28px;min-height:44px}
@@ -38,6 +55,16 @@ a:hover{color:#fff}
 .topo{min-height:88vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:48px 24px;text-align:center}
 .topo img{width:min(600px,90vw)}
 .assinatura{font-size:clamp(14px,2.2vw,18px);letter-spacing:.3em;text-transform:uppercase;color:var(--cinza);margin:0}
+.topo-oque{max-width:40ch;margin:0;font-size:clamp(16px,2vw,19px);line-height:1.5;color:var(--osso)}
+.topo-ultima{display:block;width:100%;max-width:560px;text-align:left;text-decoration:none;border:1px solid var(--linha);border-left:3px solid var(--sangue);padding:14px 18px;background:rgba(244,212,154,.04)}
+.topo-ultima-rotulo{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--sepia);margin:0 0 6px}
+.topo-ultima strong{display:block;font-family:var(--titulo);font-weight:400;font-size:clamp(22px,3vw,28px);line-height:1.15;color:var(--osso)}
+.topo-ultima:hover strong,.topo-ultima:focus-visible strong{color:#fff;text-decoration:underline}
+@media (max-width:640px){
+  .topo{min-height:0;gap:16px;padding:24px 20px 40px}
+  .topo img{width:min(280px,62vw)}
+  .assinatura{letter-spacing:.22em}
+}
 
 /* manifesto */
 .manifesto h1{font-family:var(--titulo);font-weight:400;font-size:clamp(44px,8vw,96px);line-height:1;margin:0 0 32px;max-width:14ch}
@@ -177,10 +204,6 @@ footer a{color:var(--cinza)}
 
 @media (max-width:640px){
   .barra .marca img{height:32px}
-  .barra nav a{font-size:15px}
-  .barra nav{flex-wrap:nowrap;overflow-x:auto;gap:14px;min-width:0;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent)}
-  .barra nav::-webkit-scrollbar{display:none}
-  .barra nav a{white-space:nowrap}
   .corpo{font-size:17px}
   .navega{grid-template-columns:1fr}
 }
@@ -685,6 +708,12 @@ a.patch:focus-visible{outline-color:var(--sangue)}
 .consentimento-botoes{display:flex;gap:10px;flex-wrap:wrap}
 .consentimento .botao{font-size:17px;padding:10px 18px;border:0;cursor:pointer}
 .consentimento .botao.contorno{border:1px solid var(--osso)}
+@media (max-width:640px){
+  .consentimento{left:8px;right:8px;bottom:8px;padding:12px 14px}
+  .consentimento p{font-size:13px;margin:0 0 10px}
+  .consentimento .botao{font-size:15px;padding:8px 14px;min-height:40px}
+}
+body.com-aviso{padding-bottom:150px}
 /* Vitrine da banda: "Leve a banda pra casa" */
 .vitrine-banda{margin-top:8px;margin-bottom:40px}
 .vitrine-banda>h2{margin-bottom:4px}
@@ -825,3 +854,7 @@ a.patch:focus-visible{outline-color:var(--sangue)}
 .lista-parceiras span{font-size:13px;opacity:.85;flex:1}
 .loja-item[hidden]{display:none}
 @media (max-width:600px){.loja-grade{grid-template-columns:repeat(2,1fr)}.loja-item{padding:12px}.portas-loja{grid-template-columns:repeat(2,1fr);gap:10px}.porta-nome{font-size:20px}}
+
+/* portas da loja com endereço próprio (#vinil, #cd...): o título não fica atrás da barra fixa */
+.ancora-porta{display:block;height:0;scroll-margin-top:84px}
+#dos-textos,#shopee-titulo,#proprios-titulo,#por-banda{scroll-margin-top:84px}

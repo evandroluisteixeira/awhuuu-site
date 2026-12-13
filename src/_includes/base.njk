@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
+<script>document.documentElement.classList.add('com-js')</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {%- set tituloPag = (title + " · " + site.nome) if title else (site.nome + " — " + site.lema) %}
@@ -55,7 +56,8 @@ document.addEventListener('click',function(e){
 <header class="barra">
   <div class="faixa">
     <a class="marca" href="/" aria-label="Awhuuu!, página inicial"><img src="/img/awhuuu-palavra.webp" width="900" height="560" alt="Awhuuu!"></a>
-    <nav aria-label="Principal">
+    <button type="button" class="menu-botao" aria-expanded="false" aria-controls="menu-principal"><span class="menu-icone" aria-hidden="true"></span>Menu</button>
+    <nav aria-label="Principal" id="menu-principal">
       <a href="/materias/"{% if page.url == "/materias/" %} aria-current="page"{% endif %}>Matérias</a>
       <a href="/#editorias">Editorias</a>
       <a href="/agenda/"{% if page.url == "/agenda/" %} aria-current="page"{% endif %}>Agenda</a>
@@ -81,6 +83,17 @@ document.addEventListener('click',function(e){
   <p>{% for r in site.redes %}<a href="{{ r.url }}" target="_blank" rel="noopener">{{ r.nome }}</a>{% if not loop.last %} · {% endif %}{% endfor %} · <a href="/feed.xml">RSS</a> · <a href="/pra-quem/">Pra quem é</a> · <a href="/quem-escreve/">Quem escreve</a> · <a href="/privacidade/">Privacidade</a>{% if site.analytics and site.analytics.meta_pixel %} · <a href="/privacidade/#pixel" data-rever-pixel>Cookies</a>{% endif %}</p>
 </footer>
 <script>document.getElementById('ano').textContent = new Date().getFullYear();</script>
+<script>
+/* menu no celular e no tablet: botão abre e fecha a lista (13/12) */
+(function(){
+  var barra=document.querySelector('.barra'), b=barra&&barra.querySelector('.menu-botao'); if(!b) return;
+  function poe(aberto){ barra.classList.toggle('aberta',aberto); b.setAttribute('aria-expanded',aberto?'true':'false'); }
+  b.addEventListener('click',function(){ poe(b.getAttribute('aria-expanded')!=='true'); });
+  barra.querySelector('nav').addEventListener('click',function(e){ if(e.target.closest('a')) poe(false); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&barra.classList.contains('aberta')){ poe(false); b.focus(); } });
+  document.addEventListener('click',function(e){ if(barra.classList.contains('aberta')&&!barra.contains(e.target)) poe(false); });
+})();
+</script>
 <script>
 (function(){
   // YouTube só carrega quando a pessoa clica (página mais leve)
@@ -136,14 +149,14 @@ document.addEventListener('click',function(e){
     if(document.querySelector('.materia-cab')) fbq('track','ViewContent',{content_name:document.title});
   }
   var v=le();
-  if(v==='sim') liga(); else if(v!=='nao' && caixa) caixa.hidden=false;
+  if(v==='sim') liga(); else if(v!=='nao' && caixa){ caixa.hidden=false; document.body.classList.add('com-aviso'); }
   caixa&&caixa.addEventListener('click',function(e){
     var b=e.target.closest('[data-escolha]'); if(!b) return;
-    grava(b.dataset.escolha); caixa.hidden=true; if(b.dataset.escolha==='sim') liga();
+    grava(b.dataset.escolha); caixa.hidden=true; document.body.classList.remove('com-aviso'); if(b.dataset.escolha==='sim') liga();
   });
   document.addEventListener('click',function(e){
     var r=e.target.closest&&e.target.closest('[data-rever-pixel]'); if(!r) return;
-    e.preventDefault(); try{localStorage.removeItem(CHAVE);}catch(_){} if(caixa) caixa.hidden=false;
+    e.preventDefault(); try{localStorage.removeItem(CHAVE);}catch(_){} if(caixa){ caixa.hidden=false; document.body.classList.add('com-aviso'); }
   });
   /* Clique que sai para loja (afiliado ou loja própria) vira evento no pixel, para a Meta saber quais anúncios trazem gente que compra */
   document.addEventListener('click',function(e){

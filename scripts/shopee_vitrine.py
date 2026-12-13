@@ -28,6 +28,79 @@ def _norm(t):
     return re.sub(r"[^a-z0-9]+", " ", t).strip()
 
 
+# Título de anúncio da Shopee vira nome de vitrine (13/12, revisão do site: títulos crus,
+# em Title Case e com propaganda, pareciam loja bagunçada). Tira propaganda e código,
+# põe em minúsculas (menos siglas e nomes de banda) e corta palavra repetida.
+_LIXO = re.compile(
+    r"\b(oferta rel[aâ]mpago|promo[cç][aã]o|envio r[aá]pido|pronta entrega|frete gr[aá]tis|"
+    r"lan[cç]amento|linha premium|tend[eê]ncia moda feminina|ref\.?\s*:?\s*\w+|20[2-3]\d)\b",
+    re.I,
+)
+_TROCAS = [
+    (r"(?i)^\s*(novo|nova)\b", ""),
+    (r"(?i)\b(\d+)\s*pcs\b", r"\1 peças"),
+    (r"(\d+)%(?=\S)", r"\1% "),
+    (r"(?i)\bmetalalicas\b", "metálicas"),
+    (r"(?i)\bsliver\b", "prata"),
+    (r"(?i)\btendencia\b", "tendência"),
+    (r"(?i)\bsintetico\b", "sintético"),
+    (r"(?i)\bclassico\b", "clássico"),
+    (r"(?i)\bgotico\b", "gótico"),
+    (r"(?i)\bziper\b", "zíper"),
+    (r"(?i)\bremovivel\b", "removível"),
+    (r"(?i)\bviolao\b", "violão"),
+    (r"(?i)\bacessorios\b", "acessórios"),
+    (r"(?i)\bjoias\b|\bjóias\b", "joias"),
+    (r"\s*[|–—/]\s*(?=[A-Za-zÀ-ú])(?<![A-Za-z]/)", ", "),
+    (r"(?<=[a-zà-ú]{3})/(?=[A-Za-zÀ-ú]{3})", ", "),
+    (r"，", ","),
+    (r"\s+,", ","),
+    (r",\s*,", ","),
+    (r",(?=[A-Za-zÀ-ú])", ", "),
+]
+_EXTRAS = ["Destroyer", "Lord of This World", "Snapshoes", "Notorian", "Raveo", "Sonetto", "Chelsea", "Y2K", "Hip Hop", "Rock N Roll"]
+_PENDURADOS_FIM = {"com", "de", "da", "do", "das", "dos", "e", "para", "pra", "em", "na", "no", "a", "o", "ou", "nas", "nos"}
+
+
+def _nomes_proprios(raiz):
+    try:
+        bandas = [b["nome"] for b in json.load(open(os.path.join(raiz, "src", "_data", "bandas.json"), encoding="utf-8"))["bandas"]]
+    except Exception:
+        bandas = []
+    base = ["Metallica", "Iron Maiden", "AC/DC", "Nirvana", "Ramones", "Black Sabbath", "Legião Urbana", "Slipknot", "Misfits", "Kiss", "Queen", "Guns N' Roses"]
+    return sorted(set(bandas + base + _EXTRAS), key=len, reverse=True)
+
+
+def _sigla(p):
+    letras = re.sub(r"[^A-Za-zÀ-ú]", "", p)
+    return (bool(re.search(r"\d", p) and re.search(r"[A-Z]", p)) or "/" in p
+            or (letras.isupper() and 1 < len(letras) <= 4))
+
+
+def nome_vitrine(nome, raiz=RAIZ):
+    t = re.sub(r"\s+", " ", str(nome or "")).strip()
+    t = _LIXO.sub(" ", t)
+    for a, b in _TROCAS:
+        t = re.sub(a, b, t)
+    t = re.sub(r"\s+", " ", t).strip(" ,;:-")
+    # minúsculas, menos siglas (AC/DC, PU, LP, Y2K) e palavras repetidas fora
+    vistas, saida = set(), []
+    for p in t.split(" "):
+        chave = re.sub(r"[^a-zà-ú0-9]", "", p.lower())
+        if len(chave) >= 5 and chave in vistas:
+            continue
+        vistas.add(chave)
+        saida.append(p if _sigla(p) else p.lower())
+    t = " ".join(saida)
+    for n in _nomes_proprios(raiz):
+        t = re.sub(r"(?<![\w])" + re.escape(n) + r"(?![\w])", n, t, flags=re.I)
+    palavras = t.split(" ")
+    while palavras and palavras[-1].lower().strip(",;:") in _PENDURADOS_FIM:
+        palavras.pop()
+    t = " ".join(palavras).strip(" ,;:-")
+    return t[:1].upper() + t[1:]
+
+
 # Nome do anúncio cabendo no cartão (11/12, pedido do Evandro: títulos cortados no meio da palavra).
 # Corta na última palavra inteira antes do limite e tira o que fica pendurado no fim
 # (vírgula, barra, "com", "de", "para"...).
@@ -126,6 +199,8 @@ def main():
     cfg = json.load(open(BUSCAS, encoding="utf-8"))
     excluir = re.compile("|".join(re.escape(x) for x in cfg["excluir"]), re.I)
     nmin, vmin, por = cfg["minimo_nota"], cfg["minimo_vendas"], cfg["itens_por_secao"]
+    # anúncios tirados à mão da vitrine, pelo id (13/12: jaqueta "de couro" a R$ 33,90 não é couro)
+    fora = {str(x) for x in cfg.get("fora", [])}
     vistos, secoes = set(), []
     try:
         anteriores = {x["nome"]: x["itens"] for x in json.load(open(SAIDA, encoding="utf-8")).get("secoes", [])}
@@ -143,7 +218,7 @@ def main():
                 continue
             for n in nodes:
                 nome = (n.get("productName") or "").strip()
-                if not nome or excluir.search(nome) or n.get("itemId") in vistos or (deve and not deve.search(nome)):
+                if not nome or str(n.get("itemId")) in fora or excluir.search(nome) or n.get("itemId") in vistos or (deve and not deve.search(nome)):
                     continue
                 if num(n.get("ratingStar")) < nmin or num(n.get("sales")) < vmin:
                     continue
@@ -171,7 +246,7 @@ def main():
             vistos.add(n["itemId"]); vistos.add(chave)
             itens.append({
                 "id": str(n["itemId"]),
-                "nome": nome_curto(n["productName"]),
+                "nome": nome_curto(nome_vitrine(n["productName"])),
                 "preco": preco_br(n.get("priceMin") or n.get("price")),
                 "imagem": n.get("imageUrl"),
                 "url": url,

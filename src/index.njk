@@ -5,6 +5,14 @@ layout: base.njk
 <section class="topo">
   <img src="/img/awhuuu-emblema.webp" width="1100" height="1100" alt="Awhuuu!: um lobisomem toca guitarra e uiva diante da lua cheia">
   <p class="assinatura">rock · noite · estrada</p>
+  <p class="topo-oque">Revista de rock feita em Santa Catarina: matérias, agenda de shows pelo Brasil, casas, bandas e a cena daqui.</p>
+  {%- set ultimaMateria = collections.materias | first %}
+  {%- if ultimaMateria %}
+  <a class="topo-ultima" href="{{ ultimaMateria.url }}">
+    <span class="topo-ultima-rotulo">Matéria nova · <time datetime="{{ ultimaMateria.date | dataISO }}">{{ ultimaMateria.date | dataBR }}</time></span>
+    <strong>{{ ultimaMateria.data.title }}</strong>
+  </a>
+  {%- endif %}
   <a class="botao" href="#ultimas">Ler as matérias</a>
 </section>
 

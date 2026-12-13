@@ -15,7 +15,7 @@ descricao: Discos, livros, instrumentos e roupas que aparecem nos textos do Awhu
     <h2 class="sub-pag" style="margin-top:8px">Por onde você quer entrar?</h2>
     <ul class="portas-loja">
       {%- for pt in loja.portas %}
-      {%- set href = pt.url or (('#dos-textos' if pt.cat else '') if not pt.ancora else pt.ancora) %}
+      {%- set href = pt.url or (('#' + (pt.nome | slugify) if pt.cat else '') if not pt.ancora else pt.ancora) %}
       <li><a class="porta-loja" href="{{ href }}"{% if pt.cat %} data-cat="{{ pt.cat }}"{% endif %}>
         <img src="{{ pt.imagem }}" alt="" loading="lazy">
         <span class="porta-nome">{{ pt.nome }}</span>
@@ -72,7 +72,7 @@ descricao: Discos, livros, instrumentos e roupas que aparecem nos textos do Awhu
           {% if p.imagem %}<img src="{{ p.imagem }}" alt="" width="300" height="300" loading="lazy" referrerpolicy="no-referrer">{% endif %}
           <h3>{{ p.nome }}</h3>
           <p class="loja-preco">{{ (p.url | precoVivo(p.preco, p.preco_em or shopee.atualizado)).txt }}</p>
-          {% if p.vendas_txt %}<p>{{ p.vendas_txt }}</p>{% elif p.vendas %}<p>Nota {{ p.nota }} · {{ p.vendas }} vendidos</p>{% endif %}
+          {% if p.vendas_txt %}<p>{{ p.vendas_txt }}</p>{% elif p.vendas %}<p>Nota {{ p.nota | string | replace(".", ",") }} · {{ p.vendas }} vendidas</p>{% endif %}
           {%- set pg = p.url | paginaDoLink %}
           <div class="loja-lojas">{% if pg %}<a class="loja-botao" href="{{ pg }}">Comparar preços</a>{% else %}<a class="loja-botao" href="{{ p.url }}" target="_blank" rel="sponsored noopener">Ver na Shopee</a>{% endif %}</div>
         </li>
@@ -84,6 +84,8 @@ descricao: Discos, livros, instrumentos e roupas que aparecem nos textos do Awhu
     </section>
     {% endif %}
     {% if itens.length %}
+    {#- cada porta de categoria tem endereço próprio (#vinil, #cd...): abre a lista já filtrada e dá para mandar o link (13/12) #}
+    {%- for pt in loja.portas %}{% if pt.cat and not pt.ancora and not pt.url %}<span id="{{ pt.nome | slugify }}" class="ancora-porta" data-cat="{{ pt.cat }}"></span>{% endif %}{% endfor %}
     <h2 id="dos-textos" class="sub-pag">Discos, livros e equipamento dos textos</h2>
     <p>O que aparece nas matérias do Awhuuu!. Toque em "Comparar preços" para ver as lojas lado a lado; os discos de cada banda também ficam na página dela.</p>
     <div class="loja-filtro" role="group" aria-label="Filtrar por tipo">
@@ -120,7 +122,6 @@ descricao: Discos, livros, instrumentos e roupas que aparecem nos textos do Awhu
     {% endif %}
 
     <p class="aviso-loja">{{ loja.aviso }}</p>
-    <p class="aviso miudo">{{ site.aviso_afiliados }}</p>
   </div>
 </section>
 <script>
@@ -134,12 +135,16 @@ descricao: Discos, livros, instrumentos e roupas que aparecem nos textos do Awhu
   }
   bs.forEach(function(b){b.addEventListener('click',function(){aplicar(b.dataset.cat||'');});});
   if(mais) mais.addEventListener('click',function(){aberto=true; aplicar('');});
-  document.querySelectorAll('.porta-loja[data-cat]').forEach(function(a){a.addEventListener('click',function(){
-    var c=a.dataset.cat, tem=bs.some(function(x){return x.dataset.cat===c;}); aplicar(tem?c:'');
-  });});
+  function peloEndereco(){
+    var h=decodeURIComponent((location.hash||'').slice(1)); if(!h) return;
+    var alvo=document.querySelector('.ancora-porta[id="'+h.replace(/"/g,'')+'"]'); if(!alvo) return;
+    var c=alvo.dataset.cat, tem=bs.some(function(x){return x.dataset.cat===c;}); aplicar(tem?c:'');
+  }
+  window.addEventListener('hashchange',peloEndereco);
   document.querySelectorAll('.mostra-mais').forEach(function(b){b.addEventListener('click',function(){
     var ul=b.parentNode.previousElementSibling; ul.querySelectorAll('[data-extra]').forEach(function(li){li.hidden=false;}); b.parentNode.hidden=true;
   });});
   aplicar('');
+  peloEndereco();
 })();
 </script>
