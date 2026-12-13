@@ -3134,11 +3134,11 @@
         "new wave",
         "alternative rock"
       ],
-      "texto": "",
+      "texto": "Formado em Crawley, na Inglaterra, o The Cure nasceu no fim dos anos 1970, a partir do Easy Cure, e virou — sob o comando permanente de Robert Smith, voz, guitarra e autor de quase tudo — a banda que definiu o pós-punk sombrio com Seventeen Seconds, Faith e Pornography, antes de abraçar o pop sem perder a melancolia em The Head on the Door, Kiss Me Kiss Me Kiss Me e no monumental Disintegration. Entre as idas e vindas de Simon Gallup, Roger O'Donnell e Porl Thompson, sustentou clássicos como “Just Like Heaven”, “Lovesong” e “Friday I'm in Love”, entrou para o Rock and Roll Hall of Fame em 2019 e, depois de 16 anos sem disco novo, voltou ao topo das paradas com Songs of a Lost World (2024), seu 14º álbum de estúdio.",
       "site": "https://www.thecure.com/",
       "instagram": "https://www.instagram.com/thecure/",
-      "youtube": "https://www.youtube.com/channel/UC9YTouco1dW1KIZL-P3znoA",
-      "youtube_canal": "UC9YTouco1dW1KIZL-P3znoA",
+      "youtube": "https://www.youtube.com/channel/UCL_zMdXdM51oSi5XpxTvRtQ",
+      "youtube_canal": "UCL_zMdXdM51oSi5XpxTvRtQ",
       "spotify": "https://open.spotify.com/artist/7bu3H8JO7d0UbMoVzbo70s",
       "bandcamp": "",
       "foto": "/img/bandas/the-cure/the-cure.webp",
@@ -3150,12 +3150,6 @@
       "foto_url": "",
       "integrantes": [
         {
-          "nome": "Porl Thompson",
-          "funcao": "",
-          "desde": "1976",
-          "ate": "2009"
-        },
-        {
           "nome": "Robert Smith",
           "funcao": "voz, guitarra",
           "desde": "1976",
@@ -3163,27 +3157,51 @@
         },
         {
           "nome": "Lol Tolhurst",
-          "funcao": "",
-          "desde": "1977",
+          "funcao": "bateria, teclados",
+          "desde": "1976",
           "ate": "1989"
         },
         {
           "nome": "Michael Dempsey",
-          "funcao": "",
-          "desde": "1977",
+          "funcao": "baixo",
+          "desde": "1976",
           "ate": "1979"
         },
         {
-          "nome": "Matthieu Hartley",
-          "funcao": "",
-          "desde": "1979",
-          "ate": "1980"
+          "nome": "Porl Thompson",
+          "funcao": "guitarra",
+          "desde": "1976",
+          "ate": "1978"
+        },
+        {
+          "nome": "Porl Thompson",
+          "funcao": "guitarra",
+          "desde": "1984",
+          "ate": "1993"
+        },
+        {
+          "nome": "Porl Thompson",
+          "funcao": "guitarra",
+          "desde": "2005",
+          "ate": "2011"
         },
         {
           "nome": "Simon Gallup",
-          "funcao": "",
+          "funcao": "baixo",
           "desde": "1979",
+          "ate": "1982"
+        },
+        {
+          "nome": "Simon Gallup",
+          "funcao": "baixo",
+          "desde": "1984",
           "ate": ""
+        },
+        {
+          "nome": "Matthieu Hartley",
+          "funcao": "teclados",
+          "desde": "1979",
+          "ate": "1980"
         },
         {
           "nome": "Andy Anderson",
@@ -3193,32 +3211,56 @@
         },
         {
           "nome": "Phil Thornalley",
-          "funcao": "",
+          "funcao": "baixo",
           "desde": "1983",
           "ate": "1984"
         },
         {
           "nome": "Boris Williams",
-          "funcao": "",
-          "desde": "1985",
-          "ate": "1993"
+          "funcao": "bateria",
+          "desde": "1984",
+          "ate": "1994"
         },
         {
           "nome": "Roger O’Donnell",
-          "funcao": "",
+          "funcao": "teclados",
           "desde": "1987",
+          "ate": "1990"
+        },
+        {
+          "nome": "Roger O’Donnell",
+          "funcao": "teclados",
+          "desde": "1995",
+          "ate": "2005"
+        },
+        {
+          "nome": "Roger O’Donnell",
+          "funcao": "teclados",
+          "desde": "2011",
           "ate": ""
         },
         {
           "nome": "Perry Bamonte",
-          "funcao": "",
+          "funcao": "guitarra, teclados",
           "desde": "1990",
+          "ate": "2005"
+        },
+        {
+          "nome": "Perry Bamonte",
+          "funcao": "guitarra, teclados",
+          "desde": "2022",
           "ate": "2025"
         },
         {
           "nome": "Jason Cooper",
-          "funcao": "",
+          "funcao": "bateria",
           "desde": "1995",
+          "ate": ""
+        },
+        {
+          "nome": "Reeves Gabrels",
+          "funcao": "guitarra",
+          "desde": "2012",
           "ate": ""
         }
       ],
@@ -3276,20 +3318,8 @@
           "ano": "2008"
         },
         {
-          "titulo": "All Is Yellow, Hot, Hot, Hot.",
-          "ano": "2021"
-        },
-        {
           "titulo": "Songs of a Lost World",
           "ano": "2024"
-        },
-        {
-          "titulo": "The Broadcast Collection 1979–1996",
-          "ano": "2024"
-        },
-        {
-          "titulo": "A Night Like This 2005 & 2008",
-          "ano": "2025"
         }
       ],
       "logo": "",
@@ -11281,10 +11311,10 @@
       "estilos": [
         "alternative rock",
         "indie rock",
-        "rock",
-        "grunge"
+        "noise pop",
+        "punk rock"
       ],
-      "texto": "",
+      "texto": "Formados em Boston em 1986 por Black Francis, Joey Santiago, Kim Deal e David Lovering, os Pixies definiram a gramática do rock alternativo com a dinâmica do silêncio à explosão — o famoso \"loud-quiet-loud\" — em discos como Surfer Rosa (1988) e Doolittle (1989), influência declarada de Nirvana, Radiohead e Weezer. A banda se desfez em 1993, voltou em 2004 com turnês esgotadas e, depois da saída de Kim Deal, retomou os lançamentos de estúdio com Indie Cindy (2014). Com Emma Richardson no baixo desde 2024, os Pixies seguem em atividade e lançaram o nono álbum de estúdio, The Night the Zombies Came (2024).",
       "site": "https://www.pixiesmusic.com/",
       "instagram": "https://www.instagram.com/pixiesofficial/",
       "youtube": "https://www.youtube.com/user/PixiesOfficialTV",
@@ -11306,7 +11336,7 @@
           "ate": ""
         },
         {
-          "nome": "Dave Lovering",
+          "nome": "David Lovering",
           "funcao": "bateria",
           "desde": "1986",
           "ate": ""
@@ -11332,7 +11362,7 @@
         {
           "nome": "Paz Lenchantin",
           "funcao": "backing vocal, baixo",
-          "desde": "2013",
+          "desde": "2014",
           "ate": "2024"
         },
         {
@@ -11360,20 +11390,12 @@
           "ano": "1991"
         },
         {
-          "titulo": "Return of the Fat Man",
-          "ano": "1998"
-        },
-        {
           "titulo": "Indie Cindy",
           "ano": "2014"
         },
         {
           "titulo": "Head Carrier",
           "ano": "2016"
-        },
-        {
-          "titulo": "Doolittle Demos",
-          "ano": "2017"
         },
         {
           "titulo": "Beneath the Eyrie",
@@ -11864,14 +11886,14 @@
       "estilos": [
         "alternative rock",
         "art rock",
-        "rock",
+        "experimental rock",
         "electronic"
       ],
-      "texto": "",
+      "texto": "Formado em Abingdon, na Inglaterra, o Radiohead é o quinteto de Thom Yorke, Jonny e Colin Greenwood, Ed O'Brien e Philip Selway — a mesma formação desde a estreia. Depois do sucesso improvável de \"Creep\" e do guitar rock de *The Bends* (1995), a banda virou a mesa com *OK Computer* (1997), retrato ansioso do fim do século, e radicalizou de vez em *Kid A* (2000) e *Amnesiac* (2001), trocando as guitarras por eletrônica, jazz e música ambiente. Seguiram-se o retorno às canções de *Hail to the Thief* (2003), o lançamento por download pague-quanto-quiser de *In Rainbows* (2007), os ritmos quebrados de *The King of Limbs* (2011) e a elegia orquestral de *A Moon Shaped Pool* (2016). Após sete anos longe dos palcos, o Radiohead voltou em 2025 com 20 shows esgotados em arenas da Europa — e a promessa de mais turnês a partir de 2027.",
       "site": "https://radiohead.com/",
       "instagram": "https://www.instagram.com/radiohead/",
-      "youtube": "",
-      "youtube_canal": "",
+      "youtube": "https://www.youtube.com/@radiohead",
+      "youtube_canal": "UCq19-LqvG35A-30oyAiPiqA",
       "spotify": "https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb",
       "bandcamp": "https://radiohead.bandcamp.com/",
       "foto": "/img/bandas/radiohead/radiohead.webp",
@@ -11885,32 +11907,38 @@
         {
           "nome": "Colin Greenwood",
           "funcao": "contrabaixo, baixo, sampler, sintetizador",
-          "desde": "",
+          "desde": "1991",
           "ate": ""
         },
         {
           "nome": "Ed O’Brien",
           "funcao": "backing vocal, guitarra, efeitos",
-          "desde": "",
+          "desde": "1991",
           "ate": ""
         },
         {
           "nome": "Jonny Greenwood",
           "funcao": "guitarra, ondes Martenot, glockenspiel, piano de brinquedo, sintetizador",
-          "desde": "",
+          "desde": "1991",
           "ate": ""
         },
         {
           "nome": "Philip Selway",
           "funcao": "percussão, bateria",
-          "desde": "",
+          "desde": "1991",
           "ate": ""
         },
         {
           "nome": "Thom Yorke",
           "funcao": "voz, violão, guitarra, sintetizador, piano",
-          "desde": "",
+          "desde": "1991",
           "ate": ""
+        },
+        {
+          "nome": "Clive Deamer",
+          "funcao": "bateria (turnê)",
+          "desde": "2011",
+          "ate": "2018"
         }
       ],
       "discografia": [
@@ -11920,11 +11948,7 @@
         },
         {
           "titulo": "The Bends",
-          "ano": "1994"
-        },
-        {
-          "titulo": "Radiotick Tracks 2",
-          "ano": "1997"
+          "ano": "1995"
         },
         {
           "titulo": "OK Computer",
@@ -11979,7 +12003,7 @@
         "funk metal",
         "rap rock"
       ],
-      "texto": "",
+      "texto": "O Rage Against the Machine se formou em Los Angeles, em 1991, juntando Zack de la Rocha (voz), Tom Morello (guitarra), Tim Commerford (baixo) e Brad Wilk (bateria) — a única formação que a banda já teve. A mistura de rap, funk e metal a serviço de letras de protesto contra o racismo, a violência policial e o imperialismo americano explodiu já na estreia, *Rage Against the Machine* (1992), o disco da capa com o monge budista em chamas e de “Killing in the Name”. *Evil Empire* (1996) e *The Battle of Los Angeles* (1999) estrearam no topo da Billboard 200, e “Guerrilla Radio” rendeu um Grammy. Em outubro de 2000, de la Rocha anunciou sua saída; semanas depois saiu *Renegades* (2000), o álbum de versões — de Springsteen e Dylan a MC5 e Afrika Bambaataa. Morello, Commerford e Wilk seguiram com Chris Cornell no Audioslave. O quarteto se reuniu para shows entre 2007 e 2011 e anunciou nova volta em 2019; adiada pela pandemia, a turnê Public Service Announcement rodou em 2022, com de la Rocha cantando sentado depois de romper o tendão de Aquiles — a perna de 2023 foi cancelada. Em novembro de 2023, a banda entrou para o Rock and Roll Hall of Fame; em janeiro de 2024, Brad Wilk anunciou que o Rage não voltaria mais aos palcos.",
       "site": "https://www.ratm.com/",
       "instagram": "https://www.instagram.com/rageagainstthemachine/",
       "youtube": "https://www.youtube.com/channel/UCFcytuxeGAHyM67L_nHDTIA",
@@ -11991,31 +12015,31 @@
       "nomes_na_agenda": [],
       "musicbrainz": "3798b104-01cb-484c-a3b0-56adc6399b80",
       "wikidata": "Q72092",
-      "ativa": true,
+      "ativa": false,
       "foto_url": "",
       "integrantes": [
         {
           "nome": "Brad Wilk",
           "funcao": "bateria",
-          "desde": "",
+          "desde": "1991",
           "ate": "2024"
         },
         {
           "nome": "Tim Commerford",
           "funcao": "baixo",
-          "desde": "",
+          "desde": "1991",
           "ate": "2024"
         },
         {
           "nome": "Tom Morello",
           "funcao": "guitarra",
-          "desde": "",
+          "desde": "1991",
           "ate": "2024"
         },
         {
           "nome": "Zack de la Rocha",
           "funcao": "voz",
-          "desde": "",
+          "desde": "1991",
           "ate": "2024"
         }
       ],
@@ -13578,11 +13602,9 @@
       "fim": "",
       "estilos": [
         "progressive rock",
-        "rock",
-        "hard rock",
-        "classic rock"
+        "hard rock"
       ],
-      "texto": "",
+      "texto": "Formado em Toronto em 1968, o Rush se firmou como o power trio de Geddy Lee (baixo, teclados e voz), Alex Lifeson (guitarra) e, a partir de 1974, Neil Peart na bateria e nas letras — um dos bateristas mais influentes do rock. Do hard rock inicial ao progressivo de 2112 (1976) e Moving Pictures (1981), passando pela fase de sintetizadores dos anos 1980, a banda construiu 19 álbuns de estúdio marcados por virtuosismo e ambição conceitual. Encerrou as turnês em 2015 e as atividades em 2018; Peart morreu em 2020. Em 2025, Lee e Lifeson anunciaram o retorno com a turnê Fifty Something (2026–2027), com Anika Nilles na bateria, celebrando os 50 anos da banda e a memória de Peart.",
       "site": "https://www.rush.com/",
       "instagram": "https://www.instagram.com/rush/",
       "youtube": "https://www.youtube.com/channel/UC5C-Asy_myoWCkLEtZR72SA",
@@ -13626,6 +13648,18 @@
           "funcao": "bateria, percussão",
           "desde": "1974",
           "ate": "2018"
+        },
+        {
+          "nome": "Anika Nilles",
+          "funcao": "bateria (turnê)",
+          "desde": "2026",
+          "ate": ""
+        },
+        {
+          "nome": "Loren Gold",
+          "funcao": "teclados (turnê)",
+          "desde": "2026",
+          "ate": ""
         }
       ],
       "discografia": [
@@ -13698,20 +13732,12 @@
           "ano": "2002"
         },
         {
-          "titulo": "See You Again Sometime",
-          "ano": "2003"
-        },
-        {
           "titulo": "Snakes & Arrows",
           "ano": "2007"
         },
         {
           "titulo": "Clockwork Angels",
           "ano": "2012"
-        },
-        {
-          "titulo": "Roll Of The Dice",
-          "ano": "2024"
         }
       ],
       "logo": "",
@@ -14088,12 +14114,11 @@
       "pais": "Inglaterra",
       "cidade": "Londres",
       "inicio": "1975-10",
-      "fim": "1978-01-14",
+      "fim": "",
       "estilos": [
-        "punk rock",
-        "punk"
+        "punk rock"
       ],
-      "texto": "",
+      "texto": "Formados em Londres em 1975 em torno da loja Sex, do empresário Malcolm McLaren, os Sex Pistols — Johnny Rotten (John Lydon) na voz, Steve Jones na guitarra, Paul Cook na bateria e Glen Matlock no baixo — viraram em poucos meses o estopim do punk britânico: o palavrão ao vivo na televisão em dezembro de 1976, os contratos rompidos com a EMI e a A&M e o single “God Save the Queen” banido pela BBC em pleno Jubileu de Prata da rainha fizeram da banda um escândalo nacional. Matlock saiu no começo de 1977 e entrou Sid Vicious, mais imagem do que músico. O único álbum de estúdio, Never Mind the Bollocks, Here's the Sex Pistols (1977), com “Anarchy in the U.K.”, “God Save the Queen”, “Pretty Vacant” e “Holidays in the Sun”, chegou ao nº 1 no Reino Unido e virou o disco-manifesto do punk. A banda implodiu no fim da turnê americana, em janeiro de 1978, quando Rotten abandonou o palco em San Francisco; Vicious morreu de overdose em fevereiro de 1979. Os quatro originais sobreviventes se reuniram para turnês em 1996, 2002–2003 e 2007–2008. Desde 2024, Jones, Cook e Matlock voltaram aos palcos sem Lydon, como Sex Pistols featuring Frank Carter, com o ex-vocalista do Gallows à frente — colaboração que se encerra na turnê final de dezembro de 2026, sem que a banda decrete o próprio fim.",
       "site": "https://www.sexpistolsofficial.com/",
       "instagram": "https://www.instagram.com/sexpistols/",
       "youtube": "https://www.youtube.com/channel/UCcjWoLUPOkEVhevjI8DB5vQ",
@@ -14109,62 +14134,136 @@
       "foto_url": "",
       "integrantes": [
         {
-          "nome": "Glen Matlock",
-          "funcao": "",
-          "desde": "1975",
-          "ate": "1977"
-        },
-        {
           "nome": "John Lydon",
-          "funcao": "",
+          "funcao": "voz",
           "desde": "1975",
           "ate": "1978"
         },
         {
-          "nome": "Paul Cook",
-          "funcao": "",
+          "nome": "John Lydon",
+          "funcao": "voz",
+          "desde": "1996",
+          "ate": "1996"
+        },
+        {
+          "nome": "John Lydon",
+          "funcao": "voz",
+          "desde": "2002",
+          "ate": "2003"
+        },
+        {
+          "nome": "John Lydon",
+          "funcao": "voz",
+          "desde": "2007",
+          "ate": "2008"
+        },
+        {
+          "nome": "Steve Jones",
+          "funcao": "guitarra, voz",
           "desde": "1975",
           "ate": "1978"
         },
         {
           "nome": "Steve Jones",
-          "funcao": "",
+          "funcao": "guitarra, voz",
+          "desde": "1996",
+          "ate": "1996"
+        },
+        {
+          "nome": "Steve Jones",
+          "funcao": "guitarra, voz",
+          "desde": "2002",
+          "ate": "2003"
+        },
+        {
+          "nome": "Steve Jones",
+          "funcao": "guitarra, voz",
+          "desde": "2007",
+          "ate": "2008"
+        },
+        {
+          "nome": "Steve Jones",
+          "funcao": "guitarra, voz",
+          "desde": "2024",
+          "ate": ""
+        },
+        {
+          "nome": "Paul Cook",
+          "funcao": "bateria",
           "desde": "1975",
           "ate": "1978"
         },
         {
+          "nome": "Paul Cook",
+          "funcao": "bateria",
+          "desde": "1996",
+          "ate": "1996"
+        },
+        {
+          "nome": "Paul Cook",
+          "funcao": "bateria",
+          "desde": "2002",
+          "ate": "2003"
+        },
+        {
+          "nome": "Paul Cook",
+          "funcao": "bateria",
+          "desde": "2007",
+          "ate": "2008"
+        },
+        {
+          "nome": "Paul Cook",
+          "funcao": "bateria",
+          "desde": "2024",
+          "ate": ""
+        },
+        {
+          "nome": "Glen Matlock",
+          "funcao": "baixo, voz",
+          "desde": "1975",
+          "ate": "1977"
+        },
+        {
+          "nome": "Glen Matlock",
+          "funcao": "baixo, voz",
+          "desde": "1996",
+          "ate": "1996"
+        },
+        {
+          "nome": "Glen Matlock",
+          "funcao": "baixo, voz",
+          "desde": "2002",
+          "ate": "2003"
+        },
+        {
+          "nome": "Glen Matlock",
+          "funcao": "baixo, voz",
+          "desde": "2007",
+          "ate": "2008"
+        },
+        {
+          "nome": "Glen Matlock",
+          "funcao": "baixo, voz",
+          "desde": "2024",
+          "ate": ""
+        },
+        {
           "nome": "Sid Vicious",
-          "funcao": "",
+          "funcao": "baixo",
           "desde": "1977",
           "ate": "1978"
         },
         {
-          "nome": "Sex Pistols feat. Frank Carter",
-          "funcao": "",
-          "desde": "",
-          "ate": "1978"
+          "nome": "Frank Carter",
+          "funcao": "voz (convidado)",
+          "desde": "2024",
+          "ate": ""
         }
       ],
       "discografia": [
         {
           "titulo": "Never Mind the Bollocks Here’s the Sex Pistols",
           "ano": "1977"
-        },
-        {
-          "titulo": "The Mini Album",
-          "ano": "1988"
-        },
-        {
-          "titulo": "Anarchy in the UK",
-          "ano": "2001"
-        },
-        {
-          "titulo": "More Product",
-          "ano": "2017"
-        },
-        {
-          "titulo": "76–77",
-          "ano": "2021"
         }
       ],
       "logo": "/img/bandas/logos/sex-pistols.webp",
@@ -14605,12 +14704,11 @@
       "inicio": "1965-07-23",
       "fim": "",
       "estilos": [
-        "heavy metal",
-        "blues",
         "hard rock",
-        "rock"
+        "heavy metal",
+        "blues rock"
       ],
-      "texto": "",
+      "texto": "Slash (Saul Hudson, nascido em Londres em 1965 e criado em Los Angeles) é o guitarrista de cartola e Les Paul que definiu o som do Guns N' Roses em Appetite for Destruction e nos Use Your Illusion, e voltou à banda em 2016. Fora dela, montou o Slash's Snakepit nos anos 1990 (It's Five O'Clock Somewhere, de 1995, e Ain't Life Grand, de 2000) e cofundou o Velvet Revolver com Scott Weiland (Contraband, de 2004, e Libertad, de 2007). A carreira solo começou em 2010 com Slash, disco de um convidado por faixa, e ganhou banda fixa com Myles Kennedy & The Conspirators — Apocalyptic Love (2012), World on Fire (2014), Living the Dream (2018) e 4 (2022); em 2024, trocou o hard rock pelo blues de raiz em Orgy of the Damned, álbum de covers com convidados como Brian Johnson, Billy Gibbons e Gary Clark Jr.",
       "site": "https://slashonline.com/",
       "instagram": "https://www.instagram.com/slash/",
       "youtube": "https://www.youtube.com/channel/UC6WCQjfkWnDWvFfw_YDrq5g",
@@ -14629,12 +14727,24 @@
       "integrantes": [],
       "discografia": [
         {
-          "titulo": "Thunder",
-          "ano": "1995"
-        },
-        {
           "titulo": "Slash",
           "ano": "2010"
+        },
+        {
+          "titulo": "Apocalyptic Love",
+          "ano": "2012"
+        },
+        {
+          "titulo": "World on Fire",
+          "ano": "2014"
+        },
+        {
+          "titulo": "Living the Dream",
+          "ano": "2018"
+        },
+        {
+          "titulo": "4",
+          "ano": "2022"
         },
         {
           "titulo": "Orgy of the Damned",
@@ -14765,7 +14875,7 @@
       "cena": "clássica",
       "pais": "Estados Unidos",
       "cidade": "Glendale",
-      "inicio": "1995-02-01",
+      "inicio": "1994",
       "fim": "",
       "estilos": [
         "alternative metal",
@@ -14773,7 +14883,7 @@
         "nu metal",
         "heavy metal"
       ],
-      "texto": "",
+      "texto": "Quarteto armênio-americano formado em Glendale, Califórnia, em 1994, o System of a Down misturou metal alternativo, nu metal e música armênia numa das sonoridades mais inconfundíveis do rock pesado — os vocais operísticos e políticos de Serj Tankian contra os riffs quebrados de Daron Malakian. Com o baterista John Dolmayan no lugar de Andy Khachaturian a partir de 1997, a formação clássica gravou os cinco álbuns de estúdio da banda, do disco de estreia (1998) ao fenômeno Toxicity (2001) e ao díptico Mezmerize/Hypnotize (2005). Entrou em hiato em 2006, voltou aos palcos em 2011 para shows esporádicos e, em 2025, fez a turnê sul-americana de estádios Wake Up!, com datas em Curitiba, Rio de Janeiro e São Paulo.",
       "site": "https://systemofadown.com/",
       "instagram": "https://www.instagram.com/systemofadown/",
       "youtube": "https://www.youtube.com/channel/UC7-YMmnc0ppcWmio8t1WdcA",
@@ -14789,7 +14899,7 @@
       "foto_url": "",
       "integrantes": [
         {
-          "nome": "Andy Khatchaturian",
+          "nome": "Andy Khachaturian",
           "funcao": "bateria",
           "desde": "1994",
           "ate": "1997"
@@ -14801,20 +14911,14 @@
           "ate": ""
         },
         {
-          "nome": "Ontronik Khachaturian",
-          "funcao": "bateria",
-          "desde": "1994",
-          "ate": "1997"
-        },
-        {
           "nome": "Serj Tankian",
-          "funcao": "voz",
+          "funcao": "voz, teclados",
           "desde": "1994",
           "ate": ""
         },
         {
           "nome": "Shavo Odadjian",
-          "funcao": "backing vocal, baixo",
+          "funcao": "baixo, backing vocal",
           "desde": "1994",
           "ate": ""
         },
@@ -14839,11 +14943,11 @@
           "ano": "2002"
         },
         {
-          "titulo": "Hypnotize",
+          "titulo": "Mezmerize",
           "ano": "2005"
         },
         {
-          "titulo": "Mezmerize",
+          "titulo": "Hypnotize",
           "ano": "2005"
         }
       ],
