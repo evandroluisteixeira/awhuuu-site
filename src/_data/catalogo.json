@@ -353,7 +353,9 @@
    "ofertas": [
     {
      "rotulo": "DVD",
-     "url": "https://meli.la/1dBQVDr"
+     "preco": "R$ 197,40",
+     "precos_em": "14/12/2026",
+     "url": "https://meli.la/1vayn4Z"
     }
    ]
   },
@@ -461,7 +463,9 @@
    "ofertas": [
     {
      "rotulo": "CD triplo",
-     "url": "https://meli.la/2ydrBuB"
+     "preco": "R$ 460",
+     "precos_em": "14/12/2026",
+     "url": "https://meli.la/2d81Uu7"
     }
    ],
    "banda": "sister-rosetta-tharpe"
@@ -471,10 +475,6 @@
    "nome": "Shout, Sister, Shout! The Rock'n'Roll Originator 1938-56",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_814398-CBT121413312127_112026-O-sister-rosetta-tharpe--shout-sister-shout-the-rock-n.webp",
    "ofertas": [
-    {
-     "rotulo": "Vinil",
-     "url": "https://meli.la/2xxcUXS"
-    },
     {
      "rotulo": "Vinil",
      "url": "https://www.amazon.com.br/dp/B0DVZLD85K?tag=awhuuu-20"
@@ -912,12 +912,17 @@
    "imagem": "https://a-static.mlcdn.com.br/470x352/album-de-vinil-the-doors-autointitulado-classic-rock-marca-propria/nocnocestadosunidos/buybox-cpb0dt7hmrj9/f88bb3547a3a17f10ae1b477edef9a0c.jpeg",
    "ofertas": [
     {
+     "rotulo": "CD",
+     "preco": "R$ 148",
+     "precos_em": "14/12/2026",
+     "url": "https://meli.la/1MNHhpW"
+    },
+    {
      "rotulo": "Vinil · importado",
-     "preco": "R$ 616,06",
-     "precos_em": "9/12",
-     "vendedor": "nocnocestadosunidos",
-     "aviso": "Compra internacional: entrega da Nocnoc, vinda do Uruguai, com prazo maior; impostos podem ser cobrados à parte.",
-     "url": "https://www.magazinevoce.com.br/magazineawhuuu/album-de-vinil-the-doors-autointitulado-classic-rock-marca-propria/p/hke5jc6b61/ms/rnri/"
+     "preco": "R$ 500",
+     "precos_em": "14/12/2026",
+     "aviso": "Compra internacional: vem de fora do Brasil, com prazo maior; impostos podem ser cobrados à parte.",
+     "url": "https://meli.la/1XkUvcB"
     }
    ]
   },

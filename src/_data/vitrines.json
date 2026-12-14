@@ -46,9 +46,11 @@
             "imagem": "https://m.media-amazon.com/images/I/61HLFpye-IL._SL500_.jpg",
             "ofertas": [
               {
-                "rotulo": "CD",
-                "preco": "R$ 62",
-                "url": "https://meli.la/1zmFfuL"
+                "rotulo": "CD importado",
+                "preco": "R$ 52,32",
+                "precos_em": "14/12/2026",
+                "aviso": "Compra internacional: vem de fora do Brasil, com prazo maior; impostos podem ser cobrados à parte.",
+                "url": "https://meli.la/2N4SUoP"
               },
               {
                 "rotulo": "Vinil importado",
@@ -83,8 +85,9 @@
             "ofertas": [
               {
                 "rotulo": "CD",
-                "preco": "R$ 39",
-                "url": "https://meli.la/1XLZXQR"
+                "preco": "R$ 50,99",
+                "precos_em": "14/12/2026",
+                "url": "https://meli.la/2EGh847"
               },
               {
                 "rotulo": "CD",
@@ -1088,11 +1091,6 @@
                 "url": "https://meli.la/18Tne5k"
               },
               {
-                "rotulo": "Vinil Uah-Bap",
-                "preco": "R$ 261",
-                "url": "https://meli.la/2NT1Quw"
-              },
-              {
                 "rotulo": "Vinil Pedra do Gênesis",
                 "preco": "R$ 250",
                 "url": "https://meli.la/1KC4szy"
@@ -2032,8 +2030,9 @@
             "ofertas": [
               {
                 "rotulo": "CD",
-                "preco": "R$ 45",
-                "url": "https://meli.la/12dFGzC"
+                "preco": "R$ 34,90",
+                "precos_em": "14/12/2026",
+                "url": "https://meli.la/18HafmY"
               },
               {
                 "rotulo": "Vinil importado",
@@ -2068,8 +2067,9 @@
             "ofertas": [
               {
                 "rotulo": "CD",
-                "preco": "R$ 34",
-                "url": "https://meli.la/344P1qq"
+                "preco": "R$ 56,99",
+                "precos_em": "14/12/2026",
+                "url": "https://meli.la/1ghcRmc"
               },
               {
                 "rotulo": "Vinil importado",
@@ -2574,8 +2574,9 @@
               },
               {
                 "rotulo": "Vinil",
-                "preco": "R$ 349",
-                "url": "https://meli.la/1zC8a5n"
+                "preco": "R$ 338",
+                "precos_em": "14/12/2026",
+                "url": "https://meli.la/1e87Xvb"
               }
             ],
             "nota": "O primeiro disco com título, e a faixa-título ficou de fora dele: saiu dois anos depois, em Physical Graffiti."
