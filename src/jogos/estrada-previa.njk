@@ -13,7 +13,11 @@ descricao: Prévia da nova Estrada 666.
     <p class="rotulo"><a href="/jogos/">Jogos</a></p>
     <h1 class="titulo-pag">{{ jogos.estrada.titulo }} (prévia)</h1>
     <p class="chamada-pag">{{ jogos.estrada.texto }}</p>
-    <p class="previa-aviso"><b>Prévia.</b> É a nova Estrada 666 para o Evandro aprovar. O recorde daqui fica à parte. Aqui o ronco do motor vem ligado para ouvir; no ar, só se for aprovado. Novo: ranking da semana com apelido opcional e o recorde da matilha em cima da tela (a sua corrida daqui não entra). Novo também: as <a href="/jogos/palhetas/previa/">Palhetas</a>, a moeda dos jogos (saldo de teste, à parte). Pacote de 14/12: a estrada começa mais devagar e vem em sequências com respiro, chegam o Feitiço, os carros para trombar, os caminhões, a chuva de discos e o comboio, a câmera ficou mais perto e, ao bater, dá para continuar uma vez (carona da matilha ou 15 palhetas). Carro, caminhão e Feitiço ainda estão com desenho e som provisórios, até chegar a arte do Muse.</p>
-    {% include "estrada-ui-v3.njk" %}
+    <p class="previa-aviso"><b>Prévia.</b> É a nova Estrada 666 para o Evandro aprovar. O recorde daqui fica à parte. Aqui o ronco do motor vem ligado para ouvir; no ar, só se for aprovado. Novo: ranking da semana com apelido opcional e o recorde da matilha em cima da tela (a sua corrida daqui não entra). Novo também: as <a href="/jogos/palhetas/previa/">Palhetas</a>, a moeda dos jogos (saldo de teste, à parte). Pacote de 14/12: a estrada começa mais devagar e vem em sequências com respiro, chegam o Feitiço, os carros para trombar, os caminhões, a chuva de discos e o comboio, a câmera ficou mais perto e, ao bater, dá para continuar uma vez (carona da matilha ou 15 palhetas). Carro, caminhão e Feitiço já estão com a arte e os sons do Muse (14/12).</p>
+    <script>
+window.E6_ARTE = { carro: '/img/estrada/carro.png', caminhao: '/img/estrada/caminhao.png', feitico: '/img/estrada/feitico.png' };
+window.E6_SONS = { feitico: '/audio/e6-feitico.mp3', trombada: '/audio/e6-trombada.mp3', esmaga: '/audio/e6-esmaga.mp3', sequencia: '/audio/e6-sequencia.mp3' };
+</script>
+{% include "estrada-ui-v3.njk" %}
   </div>
 </section>
