@@ -521,6 +521,11 @@ a.patch:focus-visible{outline-color:var(--sangue)}
 .card-jogo .tag{align-self:flex-start;margin:14px 16px 0;font-size:.72rem;letter-spacing:.06em;color:var(--sangue);font-weight:700}
 .card-jogo strong{font:400 1.55rem/1.02 var(--titulo);margin:4px 16px 6px}
 .card-jogo .desc{font-size:.86rem;line-height:1.45;color:var(--cinza);margin:0 16px 18px}
+.ouvir-faixa{margin-top:1.2rem}
+.ouvir-card{flex-direction:row;align-items:stretch;height:auto}
+.ouvir-card img{width:150px;aspect-ratio:auto;object-fit:cover;border-bottom:0;border-right:3px solid var(--sangue)}
+.ouvir-card .tag{margin-top:18px}
+@media (max-width:560px){.ouvir-card img{width:104px}}
 .destaque .card-jogo strong{font-size:clamp(2rem,4vw,3.2rem)}
 .destaque .card-jogo .desc{font-size:1rem}
 .card-jogo:hover,.card-jogo:focus-visible{border-color:var(--sangue);transform:translateY(-4px)}

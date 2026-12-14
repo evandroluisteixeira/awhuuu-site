@@ -1,8 +1,8 @@
 // Jukebox do Awhuuu! (Claude, 14/12/2026). Desenho: muse/entregas/2026-12-13-sistema-moedas-jukebox.md (seção 4).
 // Catálogo em src/_data/jukebox.json (window.JUKEBOX). Usa palhetas.js.
-// Regras: faixa do dia (1 comum por dia, em rodízio) toca grátis o dia todo; comum fora do dia = 3 palhetas por play;
-// rara não toca por play, só destravando por 60 (fica sua). Pausar e voltar não cobra; tocar de novo depois que acabou cobra;
-// trocar de faixa no meio não devolve (é jukebox de bar). Faixa sem áudio aparece como "em breve".
+// Regras (revisão 14/12/2026, pedido do Evandro): TODAS as faixas são GRÁTIS — ouvir trilha da casa
+// não custa palheta. A rara continua "rara": destrava uma vez (grátis) e fica sua; a de lua cheia
+// só aparece em noite de lua cheia. Faixa sem áudio aparece como "em breve".
 (function () {
   "use strict";
   var J = window.JUKEBOX, P = window.Palhetas, raiz = document.getElementById("jb");
@@ -21,9 +21,9 @@
   function acha(slot) { for (var i = 0; i < faixas.length; i++) if (faixas[i].slot === slot) return faixas[i]; return null; }
   function situacao(f) {
     if (!f.audio) return { tag: "em breve", tipo: "breve" };
-    if (f.tipo === "rara") return P.tem("jukebox-rara", f.slot) ? { tag: "sua", tipo: "sua" } : { tag: "rara · " + P.preco("jukebox-rara"), tipo: "rara" };
+    if (f.tipo === "rara") return P.tem("jukebox-rara", f.slot) ? { tag: "sua", tipo: "sua" } : { tag: "rara · grátis", tipo: "rara" };
     if (f.slot === doDia) return { tag: "hoje é grátis", tipo: "gratis" };
-    return { tag: P.preco("jukebox-play") + " palhetas", tipo: "comum" };
+    return { tag: "grátis", tipo: "comum" };
   }
   function fmt(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ":" + ("0" + (s % 60)).slice(-2); }
 
@@ -42,17 +42,16 @@
     else if (st.tipo === "gratis" || st.tipo === "sua") botao = '<button type="button" class="botao" data-acao="tocar">' + (atual && atual.slot === f.slot && !audio.paused ? "Tocando" : "Tocar" + (st.tipo === "gratis" ? " grátis" : "")) + "</button>";
     else if (st.tipo === "comum") {
       var retoma = atual && atual.slot === f.slot && pago;
-      if (retoma || P.pode("jukebox-play")) botao = '<button type="button" class="botao" data-acao="tocar">' + (retoma ? (audio.paused ? "Continuar" : "Tocando") : "Tocar por " + P.preco("jukebox-play") + " palhetas") + "</button>";
-      else { botao = '<button type="button" class="botao" disabled>Tocar por ' + P.preco("jukebox-play") + " palhetas</button>"; nota = "Faltam " + (P.preco("jukebox-play") - saldo) + " palhetas. Uma partida em qualquer jogo resolve."; }
+      botao = '<button type="button" class="botao" data-acao="tocar">' + (retoma ? (audio.paused ? "Continuar" : "Tocando") : "Tocar") + "</button>";
     } else if (st.tipo === "rara") {
-      if (P.pode("jukebox-rara")) botao = '<button type="button" class="botao" data-acao="destravar">Destravar por ' + P.preco("jukebox-rara") + " palhetas, para sempre</button>";
-      else { botao = '<button type="button" class="botao" disabled>Destravar por ' + P.preco("jukebox-rara") + " palhetas</button>"; nota = "Faixa rara: não toca por play, só destravando. Faltam " + (P.preco("jukebox-rara") - saldo) + " palhetas."; }
+      botao = '<button type="button" class="botao" data-acao="destravar">Destravar grátis, para sempre</button>';
+      nota = "Faixa rara: destrava uma vez e fica sua — sem custo.";
     }
     var convite = "";
     if (f.url_jogo) convite = (f.jogo_id && !P.jogou(f.jogo_id) ? '<p class="miudo">Esta é a trilha de um jogo que você ainda não jogou.</p>' : "") + '<p><a class="botao contorno" href="' + esc(f.url_jogo) + '">Jogar o jogo desta faixa</a></p>';
     box.innerHTML = (f.capa ? '<img class="jb-capa" src="' + esc(f.capa) + '" alt="" width="160" height="160" loading="lazy">' : '<div class="jb-capa jb-sem-capa" aria-hidden="true">' + esc(f.slot) + "</div>") +
       '<div class="jb-info"><p class="rotulo">' + esc(f.slot) + " · " + esc(f.jogo) + '</p><h2 class="jb-nome">' + esc(f.titulo) + "</h2>" +
-      '<p class="jb-preco">' + esc(st.tipo === "breve" ? "Em breve na vitrine" : st.tipo === "gratis" ? "Hoje é grátis" : st.tipo === "sua" ? "Sua para sempre" : st.tipo === "rara" ? "Rara: destrava por " + P.preco("jukebox-rara") : P.preco("jukebox-play") + " palhetas por play") + "</p>" +
+      '<p class="jb-preco">' + esc(st.tipo === "breve" ? "Em breve na vitrine" : st.tipo === "gratis" ? "Hoje é grátis" : st.tipo === "sua" ? "Sua para sempre" : st.tipo === "rara" ? "Rara: destrava grátis, pra sempre" : "Grátis") + "</p>" +
       '<p class="botoes">' + botao + "</p>" + (nota ? '<p class="miudo jb-nota">' + esc(nota) + "</p>" : "") + convite + "</div>";
   }
   function pinta() { vitrine(); painel(); player(); }
@@ -67,7 +66,6 @@
     var st = situacao(f), mesma = atual && atual.slot === f.slot;
     if (mesma && pago && audio.paused && !audio.ended) { audio.play().catch(function () {}); return; }
     if (mesma && !audio.paused) return;
-    if (st.tipo === "comum") { if (!P.gasta("jukebox-play", null, "Tocou " + f.slot + " no Jukebox")) { pinta(); return; } }
     carrega(f); pago = true;
     audio.play().catch(function () { mensagem("O navegador não deixou tocar. Toque de novo no play."); });
     if (window.AwKit) window.AwKit.vibra(20);
