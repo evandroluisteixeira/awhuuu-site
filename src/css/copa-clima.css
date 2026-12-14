@@ -1,0 +1,34 @@
+/* Clima da Copa (14/12/2026, Muse): apresentadora, botão de votar em destaque e final pessoal.
+   Carrega depois de copa-v2.css e só acrescenta/sobrepõe o necessário. */
+.clima-anfitria { display: flex; gap: 0.8rem; align-items: flex-start; margin: 0.6rem 0 1rem; }
+.clima-anfitria img { border-radius: 50%; object-fit: cover; border: 2px solid #D99E62; flex: none; }
+.clima-balao { background: #17130E; border: 1px solid rgba(217,158,98,.5); border-radius: 12px; padding: 0.6rem 0.85rem; position: relative; }
+.clima-balao::before { content: ""; position: absolute; left: -7px; top: 26px; width: 12px; height: 12px; background: #17130E; border-left: 1px solid rgba(217,158,98,.5); border-bottom: 1px solid rgba(217,158,98,.5); transform: rotate(45deg); }
+.clima-nome { font-family: "Space Mono", monospace; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: #D99E62; margin: 0 0 0.2rem; }
+.clima-fala { margin: 0; font-size: 1rem; }
+
+/* o botão de votar deixa de parecer "cancelar": vira o botão da página */
+.copa .lado .acoes .botao.votar {
+  background: #D5060C; color: #FFF6E8; border: 2px solid #FF3B47;
+  font-size: 1.12rem; font-weight: bold; letter-spacing: 0.04em; text-transform: uppercase;
+  padding: 0.75rem 1.6rem; border-radius: 12px; width: 100%;
+  box-shadow: 0 0 0 3px rgba(213,6,12,.25), 0 6px 18px rgba(213,6,12,.35);
+  animation: climaPulso 1.6s ease-in-out infinite;
+}
+.copa .lado .acoes .botao.votar:hover { background: #F0141F; }
+@keyframes climaPulso { 0%,100% { transform: scale(1); } 50% { transform: scale(1.03); } }
+@media (prefers-reduced-motion: reduce) { .copa .lado .acoes .botao.votar { animation: none; } }
+
+/* final pessoal */
+.clima-final { margin-top: 1.6rem; border-top: 2px dashed rgba(217,158,98,.5); padding-top: 1.1rem; }
+.clima-final-tit { margin: 0.2rem 0 0.3rem; }
+.clima-duelo { display: flex; align-items: stretch; gap: 0.6rem; justify-content: center; margin-top: 0.8rem; }
+.clima-duelo .x { align-self: center; font-size: 1.4rem; opacity: 0.7; }
+.clima-lado { flex: 1; max-width: 240px; display: flex; flex-direction: column; align-items: center; gap: 0.35rem; background: #17130E; color: inherit; border: 2px solid rgba(217,158,98,.45); border-radius: 14px; padding: 0.7rem; cursor: pointer; }
+.clima-lado:hover { border-color: #D5060C; }
+.clima-lado img { width: 100%; height: auto; border-radius: 8px; }
+.clima-lado strong { text-align: center; }
+.clima-lado span { font-size: 0.85rem; opacity: 0.8; text-align: center; }
+.clima-campeao { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
+.clima-campeao img { border-radius: 12px; border: 3px solid #D99E62; max-width: 240px; height: auto; }
+.clima-campeao-nome { font-size: 1.7rem; margin: 0.1rem 0 0.3rem; }

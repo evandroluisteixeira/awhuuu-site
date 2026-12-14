@@ -1,6 +1,7 @@
 {#- Interface de uma Copa do Rock (v2). Precisa de: C (a copa), capas, clube, bandas; opcional: previa -#}
 {#- Primeira tela na ordem da spec do Muse aprovada pelo Evandro (13/12/2026): promessa → faixa de estado → instrução → duelo em palco → ouvir → "como funciona" → chave recolhida → regras miúdas. -#}
 <link rel="stylesheet" href="/css/copa-v2.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/copa-clima.css?v={{ versao }}">
 {%- set f = clube.formulario %}
 <div class="copa" id="copa">
   <p class="copa-promessa">{{ C.discos.length }} discos. Um campeão. Você decide.</p>
@@ -46,3 +47,5 @@ window.FICHAS={{ bandas | bandasAtivas | dump | safe }}.reduce(function(o,b){o[b
 </script>
 <script src="/js/cartao.js?v={{ versao }}"></script>
 <script src="/js/copa-v2.js?v={{ versao }}"></script>
+<script>window.COPA_VOZ={abertura:'/audio/copa-abertura.mp3',duelo:'/audio/copa-duelo.mp3',final:'/audio/copa-final.mp3',campeao:'/audio/copa-campeao.mp3'};</script>
+<script src="/js/copa-clima.js?v={{ versao }}"></script>
