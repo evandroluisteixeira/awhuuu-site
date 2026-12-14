@@ -2,7 +2,7 @@
 :root{
   --noite:#0A0A0A; --osso:#F4D49A; --sepia:#D99E62; --sangue:#D5060C;
   --cinza:#B9B2A2; --linha:#2A2A28; --apagado:#8A8475;
-  --titulo:'Anton',sans-serif; --stencil:'Saira Stencil One',sans-serif; --mono:'Space Mono',monospace;
+  --titulo:'Anton',sans-serif; --stencil:'Saira Stencil One',sans-serif; --mono:'Space Mono',monospace; --leitura:'Literata',Georgia,serif;
 }
 *{box-sizing:border-box}
 [hidden]{display:none!important}
@@ -116,11 +116,17 @@ a:hover{color:#fff}
 .quem{border-top:1px solid var(--linha);padding:24px 0}
 .quem h2{font-family:var(--titulo);font-weight:400;font-size:36px;margin:0 0 4px}
 .quem .papel{color:var(--sepia);margin:0 0 8px}
+.quem.com-foto{display:grid;grid-template-columns:180px 1fr;gap:28px;align-items:start}
+.quem-foto{width:180px;aspect-ratio:3/4;object-fit:cover;border:1px solid var(--linha)}
+@media (max-width:560px){.quem.com-foto{grid-template-columns:1fr;gap:16px}.quem-foto{width:160px}}
 .materia-capa{max-width:1120px;margin:24px auto 0;padding:0 24px}
 .materia-capa img{width:100%;max-height:78vh;object-fit:cover;border:1px solid var(--linha)}
 .materia-capa figcaption{font-size:12px;color:var(--apagado);margin-top:8px}
 .corpo{padding-top:48px;padding-bottom:24px;font-size:18px}
 .corpo p{margin:0 0 22px}
+/* texto corrido das matérias em fonte de leitura (14/12); Space Mono fica nos rótulos, legendas e fichas */
+.corpo>p:not(.relato):not(.pergunta),.corpo>ul,.corpo>ol:not(.faixas),.corpo>table{font-family:var(--leitura);font-size:19px;line-height:1.7;font-optical-sizing:auto}
+@media (max-width:640px){.corpo>p:not(.relato):not(.pergunta),.corpo>ul,.corpo>ol:not(.faixas),.corpo>table{font-size:18px}}
 .corpo h2{font-family:var(--titulo);font-weight:400;font-size:clamp(30px,4vw,40px);line-height:1.05;margin:48px 0 18px;color:var(--osso)}
 .corpo h3{font-family:var(--stencil);font-weight:400;font-size:24px;margin:32px 0 10px;color:var(--sepia)}
 .corpo blockquote{margin:32px 0;padding:8px 0 8px 24px;border-left:4px solid var(--sangue);font-family:var(--titulo);font-size:clamp(26px,3.4vw,36px);line-height:1.15;color:var(--osso)}
@@ -902,3 +908,9 @@ body.com-aviso{padding-bottom:150px}
 .mq-lado strong{font-family:var(--titulo);font-weight:400;font-size:1.5rem;text-transform:uppercase;color:var(--osso)}
 .mq-lado span{font-size:.95rem;color:var(--cinza)}
 .e6-ponte{margin-top:26px;text-align:center}
+
+/* home mais curta (14/12): lua numa linha dentro da Fita Gasta; 4 matérias no celular */
+.lua-linha{display:flex;align-items:center;gap:14px;margin:8px 0 0;color:var(--cinza);font-size:15px}
+.lua-linha strong{color:var(--osso)}
+.lua-mini{width:28px;height:28px;flex-shrink:0;border-radius:50%;background:radial-gradient(circle at 38% 35%,#FBE3B3 0%,var(--osso) 45%,var(--sepia) 100%);box-shadow:0 0 18px rgba(244,212,154,.25)}
+@media (max-width:640px){.lista-home .cartao:nth-child(n+5){display:none}}

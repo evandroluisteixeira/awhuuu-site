@@ -8,10 +8,13 @@ descricao: "Quem assina as matérias do Awhuuu!: o editor e os personagens da ca
 <p>{{ assinaturas.chamada }}</p>
 <p><strong>{{ assinaturas.aviso }}</strong></p>
 {% for a in assinaturas.pessoas %}
-<section class="quem" id="{{ a.id }}">
+<section class="quem{% if a.foto %} com-foto{% endif %}" id="{{ a.id }}">
+  {% if a.foto %}<img class="quem-foto" src="{{ a.foto }}" alt="{{ a.foto_alt or a.nome }}" width="480" height="640">{% endif %}
+  <div>
   <h2>{{ a.nome }}</h2>
   <p class="papel">{{ a.papel }}{% if a.tipo != "pessoa" %} · <span class="selo-personagem">personagem da casa</span>{% endif %}</p>
   <p>{{ a.bio }}</p>
   {% if a.link %}<p><a href="{{ a.link }}" target="_blank" rel="noopener">Perfil</a></p>{% endif %}
+  </div>
 </section>
 {% endfor %}

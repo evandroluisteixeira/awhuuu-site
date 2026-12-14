@@ -27,7 +27,7 @@
 <link rel="alternate" type="application/rss+xml" title="{{ site.nome }}" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Saira+Stencil+One&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;1,7..72,400&family=Saira+Stencil+One&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/estilo.css?v={{ versao }}">
 {%- if site.analytics and site.analytics.umami_id %}
 <script defer src="https://cloud.umami.is/script.js" data-website-id="{{ site.analytics.umami_id }}" data-domains="awhuuu.com.br"></script>
@@ -82,7 +82,7 @@ document.addEventListener('click',function(e){
   <img src="/img/awhuuu-palavra.webp" width="900" height="560" alt="Awhuuu!">
   <p>{{ site.lema }} · feito em Santa Catarina · © <span id="ano">2026</span></p>
   {% if site.afiliados_ativos %}<p class="miudo">Como Associado Amazon, o Awhuuu! ganha com compras qualificadas.</p>{% endif %}
-  <p>{% for r in site.redes %}<a href="{{ r.url }}" target="_blank" rel="noopener">{{ r.nome }}</a>{% if not loop.last %} · {% endif %}{% endfor %} · <a href="/feed.xml">RSS</a> · <a href="/pra-quem/">Pra quem é</a> · <a href="/quem-escreve/">Quem escreve</a>{% if site.email %} · <a href="mailto:{{ site.email }}">Contato</a>{% endif %} · <a href="/privacidade/">Privacidade</a>{% if site.analytics and site.analytics.meta_pixel %} · <a href="/privacidade/#pixel" data-rever-pixel>Cookies</a>{% endif %}</p>
+  <p>{% for r in site.redes %}<a href="{{ r.url }}" target="_blank" rel="noopener">{{ r.nome }}</a>{% if not loop.last %} · {% endif %}{% endfor %} · <a href="/feed.xml">RSS</a> · <a href="/pra-quem/">Pra quem é</a> · <a href="/quem-escreve/">Quem escreve</a> · <a href="/parcerias/">Parcerias</a>{% if site.email %} · <a href="mailto:{{ site.email }}">Contato</a>{% endif %} · <a href="/privacidade/">Privacidade</a>{% if site.analytics and site.analytics.meta_pixel %} · <a href="/privacidade/#pixel" data-rever-pixel>Cookies</a>{% endif %}</p>
 </footer>
 <script>document.getElementById('ano').textContent = new Date().getFullYear();</script>
 <script>

@@ -8,7 +8,9 @@
       "tipo": "pessoa",
       "papel": "Editor e repórter",
       "bio": "Músico, professor de canto e doutor em artes cênicas pela UDESC. Escreve de Palhoça (SC) e assina as reportagens em primeira pessoa.",
-      "link": "https://www.linkedin.com/in/evandroluisteixeira/"
+      "link": "https://www.linkedin.com/in/evandroluisteixeira/",
+  "foto": "/img/evandro-teixeira.webp",
+  "foto_alt": "Evandro Teixeira, editor do Awhuuu!, sorrindo de jaqueta de couro preta num estúdio, com um microfone ao fundo"
     },
     {
       "id": "lobo",
