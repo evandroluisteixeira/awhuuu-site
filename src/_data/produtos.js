@@ -135,6 +135,15 @@ export default function () {
     }
   }
 
+  // reposição automática (scripts/reposicao.py): oferta de Magalu ou Shopee que entra no lugar da que esgotou
+  let reposicao = { produtos: {} };
+  try { reposicao = ler("./reposicao.json"); } catch (e) { /* robô ainda não rodou */ }
+  for (const [id, ofertas] of Object.entries(reposicao.produtos || {})) {
+    const alvo = porId[id];
+    if (!alvo) continue;
+    for (const o of ofertas) if (!alvo.ofertas.some((x) => x.url === o.url)) alvo.ofertas.push(comAviso({ ...o, loja: loja(o.url) }));
+  }
+
   // preço e estoque vivos (lib/precos.js): esgotadas saem, a mais barata vem primeiro
   for (const p of lista) {
     const { ativas, esgotadas } = arrumaOfertas(p.ofertas, p.precos_em);

@@ -1,0 +1,70 @@
+# Reposição de ofertas (scripts/reposicao.py), sem créditos do Claude.
+# Para cada produto que ficou sem uma oferta (o robô de preços marcou esgotada), procura substituto no Magalu
+# e na Shopee com link de afiliado e grava src/_data/reposicao.json; Mercado Livre e Amazon ficam em "pendentes".
+# Por ora só roda à mão (Actions > Reposição de ofertas > Run workflow). Agendamento: só com o sim do Evandro.
+# Sugestão quando ele aprovar: logo depois do robô de preços, segunda e quinta (cron "23 10 * * 1,4").
+name: Reposição de ofertas
+
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "previa (só mostra) ou aplicar (grava e publica)"
+        required: true
+        default: previa
+      simular:
+        description: "Só na prévia: links para tratar como esgotados, separados por espaço (teste)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: dados-do-site
+  cancel-in-progress: false
+
+jobs:
+  reposicao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Procurar substitutos
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+          MODO: ${{ inputs.modo }}
+          SIMULAR: ${{ inputs.simular }}
+        run: |
+          if [ "$MODO" = "aplicar" ]; then
+            python scripts/reposicao.py --aplicar
+          elif [ -n "$SIMULAR" ]; then
+            python scripts/reposicao.py --simular $SIMULAR
+          else
+            python scripts/reposicao.py
+          fi
+      - uses: actions/setup-node@v5
+        if: inputs.modo == 'aplicar'
+        with:
+          node-version: 22
+          cache: npm
+      - name: Conferir se o site compila, gravar e publicar
+        if: inputs.modo == 'aplicar'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          npm ci && npx @11ty/eleventy --quiet
+          git add -N src/_data/reposicao.json
+          if git diff --quiet src/_data/reposicao.json; then echo "Nada mudou."; exit 0; fi
+          git config user.name "reposicao-awhuuu[bot]"
+          git config user.email "reposicao@awhuuu.com.br"
+          git add src/_data/reposicao.json
+          git commit -m "Reposição de ofertas: $(date +%d/%m)"
+          git pull --rebase -q origin main
+          git push
+          gh workflow run deploy.yml --ref main
