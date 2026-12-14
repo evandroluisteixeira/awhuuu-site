@@ -67,21 +67,26 @@
     if (faixaNome === nome && faixa && !faixa.paused) return;
     paraTrilha();
     if (!nome || !SONS[nome] || mudo()) return;
-    try { faixa = new Audio(SONS[nome]); faixa.loop = nome !== "vinheta"; faixa.volume = 0.5; faixaNome = nome; var p = faixa.play(); if (p && p.catch) p.catch(function () {}); } catch (e) { faixa = null; }
+    try { faixa = new Audio(SONS[nome]); faixa.loop = nome !== "vinheta"; faixa.volume = (typeof vozAtual !== "undefined" && vozAtual && !vozAtual.paused && !vozAtual.ended) ? 0.14 : 0.5; faixaNome = nome; var p = faixa.play(); if (p && p.catch) p.catch(function () {}); } catch (e) { faixa = null; }
   }
   function paraTrilha() { if (faixa) { try { faixa.pause(); } catch (e) {} } faixa = null; faixaNome = ""; }
   var som = function (n) { if (K) K.som(n); }, vibra = function (p) { if (K) K.vibra(p); };
   document.addEventListener("click", function (ev) { if (ev.target && ev.target.id === "kit-som") setTimeout(function () { if (mudo()) paraTrilha(); }, 0); });
   // voz do apresentador (áudios do Muse, 14/12): cada fala-chave toca a sua
   var VOZ = window.SHOW_VOZ || {}, vozAtual = null;
+  // a trilha abaixa enquanto ele fala (ducking, pedido do Evandro 14/12: a voz ficava baixa com a trilha)
+  function preparaVoz(a) {
+    if (faixa) { try { faixa.volume = 0.14; } catch (e) {} }
+    a.onended = function () { if (vozAtual === a && faixa) { try { faixa.volume = 0.5; } catch (e) {} } };
+  }
   function tocaVoz(chave) {
     var u = VOZ[chave]; if (!u || mudo()) return;
-    try { if (vozAtual) vozAtual.pause(); vozAtual = new Audio(u); vozAtual.volume = 0.9; var pr = vozAtual.play(); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {}
+    try { if (vozAtual) vozAtual.pause(); vozAtual = new Audio(u); vozAtual.volume = 1.0; preparaVoz(vozAtual); var pr = vozAtual.play(); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {}
   }
   // voz lendo a pergunta em si (áudio por id: /audio/perguntas/<id>.mp3)
   function tocaPergunta(id) {
     if (mudo()) return;
-    try { if (vozAtual) vozAtual.pause(); vozAtual = new Audio("/audio/perguntas/" + id + ".mp3"); vozAtual.volume = 0.95; var pr = vozAtual.play(); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {}
+    try { if (vozAtual) vozAtual.pause(); vozAtual = new Audio("/audio/perguntas/" + id + ".mp3"); vozAtual.volume = 1.0; preparaVoz(vozAtual); var pr = vozAtual.play(); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {}
   }
   // tic-tac do relógio (arquivo do Muse já no site: /audio/show-tic-tac.mp3)
   function ticTac() {
