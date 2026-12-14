@@ -314,6 +314,7 @@
       '<p class="sh-resumo">' + est.certas + " de " + TOTAL + " certas · " + e_(ate) + "</p>" +
       (novoRec && rec > 0 ? '<p class="pq-recorde">Recorde seu! O anterior era ' + fmt(rec) + ".</p>" : "") +
       '<p class="botoes"><button type="button" class="botao" id="sh-de-novo">Jogar de novo</button> <button type="button" class="botao contorno" id="sh-cartao">Cartão pros Stories</button> ' +
+      (!PREVIA && window.RoletaBonus && RoletaBonus.resta() ? '<button type="button" class="botao contorno" id="sh-roleta">Roleta bônus</button> ' : '') +
       '<a class="botao contorno" href="' + (PREVIA ? "/jogos/jukebox/previa/" : "/jogos/jukebox/") + '">Ouvir a trilha no Jukebox</a></p>' +
       '<div id="sh-ranking"></div></div>',
       fala, como === "venceu" || como === "parou" ? "feliz" : "triste",
@@ -322,6 +323,7 @@
       if (como === "venceu" || (novoRec && rec > 0)) K.confete(box, 70);
       K.painelRanking(document.getElementById("sh-ranking"), { jogo: JOGO, edicao: K.semana(), titulo: "Ranking da semana", unidade: "pts", pontos: pontos, resultado: est.certas + "/" + TOTAL + (como === "venceu" ? " · campeão" : ""), enviar: !PREVIA });
     }
+    var rb = document.getElementById("sh-roleta"); if (rb) rb.onclick = function () { RoletaBonus.abrir(); };
     var txt = "Fiz " + fmt(pontos) + " pontos (" + est.certas + " de " + TOTAL + ") no Show do Morto-Vivo, no Awhuuu!. Encara?";
     var dn = document.getElementById("sh-de-novo"); dn.onclick = abertura; dn.focus();
     document.getElementById("sh-cartao").onclick = function () {

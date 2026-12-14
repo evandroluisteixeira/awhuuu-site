@@ -1,26 +1,7 @@
 ---
-layout: base.njk
-title: Ritmo da Matilha
 permalink: /jogos/ritmo-da-matilha/
-descricao: O jogo de ritmo do Awhuuu! — as notas descem no compasso da trilha da casa e você toca junto, no teclado ou no toque.
+eleventyExcludeFromCollections: true
 ---
-{%- set jcTitulo = "Ritmo da Matilha" %}{% set jcImagem = "/img/jogos/ritmo-da-matilha.webp" %}{% set jcTexto = "As notas descem no compasso e você toca junto: reflexo, combo e precisão pagando palhetas." %}
-{% include "jogo-cab.njk" %}
-<link rel="stylesheet" href="/css/ritmo.css?v={{ versao }}">
-<section class="secao jogo-palco">
-  <div class="faixa jogo">
-    <p class="miudo">A trilha é da casa, a 112 BPM. As notas descem pelas quatro pistas: acerte quando elas cruzarem a linha vermelha. No teclado: <b>D F J K</b>. No celular: toque nas pistas. Combo enfileirado multiplica os pontos — e precisão acima de 60% paga palhetas.</p>
-    <div class="rt-hud"><span class="rt-pts" id="rt-pts">0</span><span id="rt-combo"></span></div>
-    <p class="rt-juiz" id="rt-juiz"></p>
-    <div class="rt-palco" id="rt-palco">
-      <div class="rt-lane" data-tecla="D"></div><div class="rt-lane" data-tecla="F"></div><div class="rt-lane" data-tecla="J"></div><div class="rt-lane" data-tecla="K"></div>
-      <div class="rt-linha"></div><div id="rt-notas"></div>
-    </div>
-    <div class="rt-comeca" id="rt-comeca"><p>A banda tá afinada e esperando. Fone de ouvido ajuda — o Morto-Vivo julga em silêncio.</p><button type="button" class="rt-btn" id="rt-vai">Tocar</button></div>
-    <div class="rt-fim" id="rt-fim" hidden></div>
-    {% include "selos-aviso.njk" %}
-  </div>
-</section>
-<script>window.PALHETA_ICONE="/img/palheta.svg";</script>
-<script src="/js/palhetas.js?v={{ versao }}"></script>
-<script src="/js/ritmo.js?v={{ versao }}"></script>
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=/jogos/"><link rel="canonical" href="/jogos/"><title>Jogo encerrado — Awhuuu!</title></head>
+<body><p>Este jogo foi encerrado — a matilha concentrou as forças nos jogos que o público abraçou. <a href="/jogos/">Ver os jogos do Awhuuu!</a></p></body></html>
