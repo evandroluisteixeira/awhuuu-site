@@ -1,8 +1,48 @@
 {
   "nota": "Claude 14/12/2026: vitrine dos destraves das Palhetas. Item novo = mais uma linha na lista do tipo. Campos: id (único no tipo), titulo, resumo (1 linha), capa (imagem, opcional), conteudo (endereço do que a pessoa recebe: página do capítulo, página/âncora da ficha, arquivo da arte), arquivo (só arte-casa: nome do download). Listas vazias mostram 'em breve'. Conteúdo é do Muse; nada aqui foi inventado.",
   "tipos": {
-    "quadrinho-cap": { "nome": "Quadrinho da turnê", "acao": "Ler o capítulo", "vazio": "Os capítulos do quadrinho entram aqui quando forem lançados.", "itens": [] },
-    "ficha-completa": { "nome": "Fichas completas", "acao": "Ler a ficha completa", "vazio": "As fichas completas dos personagens, com bastidores, entram aqui.", "itens": [] },
-    "arte-casa": { "nome": "Arte da casa", "acao": "Baixar", "vazio": "Wallpapers e cartões da casa para baixar entram aqui.", "itens": [] }
+    "quadrinho-cap": {
+      "nome": "Quadrinho da turnê",
+      "acao": "Ler o capítulo",
+      "vazio": "Os capítulos do quadrinho entram aqui quando forem lançados.",
+      "itens": []
+    },
+    "ficha-completa": {
+      "nome": "Fichas completas",
+      "acao": "Ler a ficha completa",
+      "vazio": "As fichas completas dos personagens, com bastidores, entram aqui.",
+      "itens": []
+    },
+    "arte-casa": {
+      "nome": "Arte da casa",
+      "acao": "Baixar",
+      "vazio": "Wallpapers e cartões da casa para baixar entram aqui.",
+      "itens": [
+        {
+          "id": "wallpaper-estrada-666",
+          "titulo": "Wallpaper — O Lobo na Estrada",
+          "resumo": "O Lobo de moto sob a lua cheia, no formato do celular.",
+          "capa": "/img/destraves/awhuuu-wallpaper-estrada-666.webp",
+          "conteudo": "/img/destraves/awhuuu-wallpaper-estrada-666.webp",
+          "arquivo": "awhuuu-wallpaper-estrada-666.webp"
+        },
+        {
+          "id": "wallpaper-matilha",
+          "titulo": "Wallpaper — A Matilha no Sofá",
+          "resumo": "A família inteira no sofá da meia-noite, entre vinis.",
+          "capa": "/img/destraves/awhuuu-wallpaper-matilha.webp",
+          "conteudo": "/img/destraves/awhuuu-wallpaper-matilha.webp",
+          "arquivo": "awhuuu-wallpaper-matilha.webp"
+        },
+        {
+          "id": "wallpaper-loja-lua-cheia",
+          "titulo": "Wallpaper — A Loja sob a Lua",
+          "resumo": "A loja acesa de madrugada e a lua que é um disco.",
+          "capa": "/img/destraves/awhuuu-wallpaper-loja-lua-cheia.webp",
+          "conteudo": "/img/destraves/awhuuu-wallpaper-loja-lua-cheia.webp",
+          "arquivo": "awhuuu-wallpaper-loja-lua-cheia.webp"
+        }
+      ]
+    }
   }
 }
