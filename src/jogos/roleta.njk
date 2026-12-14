@@ -1,0 +1,16 @@
+---
+layout: base.njk
+title: Roleta da Matilha
+permalink: /jogos/roleta-da-matilha/
+descricao: A roleta do Awhuuu!: aposte palhetas na matilha, na cor ou na Lua Cheia e veja a roda do cemitério girar.
+---
+{#- Roleta da Matilha (14/12/2026): ideia do Evandro (movimentar as palhetas); desenho, motor e textos do Muse. -#}
+{%- set jcTitulo = "Roleta da Matilha" %}{% set jcImagem = jogos.imagens.roleta %}
+{%- set jcTexto = "A roda do cemitério gira toda noite: aposte suas palhetas num da matilha, numa cor ou na Lua Cheia. A sorte decide — e a casa cobra o pedágio." %}
+{% include "jogo-cab.njk" %}
+<section class="secao jogo-palco">
+  <div class="faixa jogo">
+{% include "roleta-ui.njk" %}
+{% include "selos-aviso.njk" %}
+  </div>
+</section>

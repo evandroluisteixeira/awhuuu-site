@@ -25,6 +25,7 @@
     "detetive-caso":    { base: 25, rotulo: "Caso resolvido no Detetive Musical", unica: true },
     "detetive-perfeito":{ base: 10, rotulo: "Caso sem dica no Detetive Musical", unica: true },
     "detetive-caso-do-dia": { base: 10, rotulo: "Caso do Dia no Detetive Musical", teto_dia: 1 }, // proposta do Muse, sim do Evandro 14/12
+    "roleta-premio":    { base: 0, rotulo: "Prêmio da Roleta da Matilha", bonus: function (c) { return Math.max(0, c.valor | 0); } }, // prêmio variável, sempre sob o teto do dia
     "memoria-par":      { base: 1, rotulo: "Par na Memória da Matilha", teto_dia: 16 },
     "memoria-partida":  { base: 5, rotulo: "Partida completa na Memória da Matilha", teto_dia: 2 },
     "copa-voto":        { base: 1, rotulo: "Voto na Copa do Rock", teto_dia: 4, unica: true },
@@ -41,10 +42,13 @@
     "quadrinho-cap":    { preco: 45, rotulo: "Capítulo do quadrinho", tipo: "permanente" },
     "ficha-completa":   { preco: 30, rotulo: "Ficha completa de personagem", tipo: "permanente" },
     "arte-casa":        { preco: 20, rotulo: "Arte da casa para baixar", tipo: "permanente" },
-    "detetive-dica":    { preco: 8, rotulo: "Dica extra no Detetive", tipo: "consumo" }
+    "detetive-dica":    { preco: 8, rotulo: "Dica extra no Detetive", tipo: "consumo" },
+    "roleta-5":         { preco: 5, rotulo: "Ficha de 5 na Roleta da Matilha", tipo: "consumo" },
+    "roleta-10":        { preco: 10, rotulo: "Ficha de 10 na Roleta da Matilha", tipo: "consumo" },
+    "roleta-20":        { preco: 20, rotulo: "Ficha de 20 na Roleta da Matilha", tipo: "consumo" }
   };
   // Nomes dos jogos para "primeira vez" (só estes pagam; jogo novo entra aqui com a linha dele aprovada).
-  var JOGOS = { "estrada-666": "Estrada 666", "show-morto-vivo": "Show do Morto-Vivo", "detetive-musical": "Detetive Musical", "copa-do-rock": "Copa do Rock", "memoria-matilha": "Memória da Matilha" };
+  var JOGOS = { "estrada-666": "Estrada 666", "show-morto-vivo": "Show do Morto-Vivo", "detetive-musical": "Detetive Musical", "copa-do-rock": "Copa do Rock", "memoria-matilha": "Memória da Matilha", "roleta-matilha": "Roleta da Matilha" };
 
   function hojeBR(t) { return new Date((t || Date.now()) - 3 * 3600e3).toISOString().slice(0, 10); }
   function diasEntre(a, b) { return Math.round((Date.parse(b) - Date.parse(a)) / 864e5); }

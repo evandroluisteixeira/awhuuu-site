@@ -19,6 +19,7 @@
     { id: 'profeta', jogo: 'copa-do-rock', ic: '🔮', nome: 'Profeta', texto: 'Cravou um campeão na Copa do Rock.', ok: function () { return chaves('awhuuu-copa-palpite-').length > 0; } },
     { id: 'pe-na-estrada', jogo: 'estrada-666', ic: '🏍️', nome: 'Pé na estrada', texto: '500 pontos na Estrada 666.', ok: function () { return +(LS.getItem('awhuuu-e6-recorde') || 0) >= 500; } },
     { id: 'memoria-de-lobo', jogo: 'memoria-matilha', ic: '🧠', nome: 'Memória de lobo', texto: 'Completou a Memória da Matilha com os 12 pares.', ok: function () { return !!LS.getItem('awhuuu-memoria-dificil'); } },
+    { id: 'roleta-lua', jogo: 'roleta-matilha', ic: '🌕', nome: 'Lua cheia na roleta', texto: 'A roda da Roleta da Matilha parou na Lua Cheia.', ok: function () { return !!LS.getItem('awhuuu-roleta-lua'); } },
     { id: 'lenda-da-666', jogo: 'estrada-666', ic: '🔥', nome: 'Lenda da 666', texto: '2.000 pontos na Estrada 666.', ok: function () { return +(LS.getItem('awhuuu-e6-recorde') || 0) >= 2000; } },
     // Detetive Musical: um selo por caso, com nome e texto do próprio caso (window.SELOS_DETETIVE vem de detetive_casos.json).
   ].concat((window.SELOS_DETETIVE || []).map(function (c) {
