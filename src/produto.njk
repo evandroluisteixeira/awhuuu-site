@@ -31,7 +31,7 @@
         <ul class="produto-ofertas-lista">
           {% for o in p.ofertas %}
           <li class="produto-oferta{% if o.menor %} menor{% endif %}" data-loja="{{ o.loja }}">
-            <span class="po-loja">{{ o.loja }}{% if o.rotulo and o.rotulo != "Achado do lobo" %} · {{ o.rotulo }}{% endif %}</span>
+            <span class="po-loja">{%- set lgo = o.loja | logoDaLoja(loja.parceiras) %}{% if lgo %}<img class="po-logo" src="{{ lgo }}" alt="{{ o.loja }}">{% else %}{{ o.loja }}{% endif %}{% if o.rotulo and o.rotulo != "Achado do lobo" %} · {{ o.rotulo }}{% endif %}</span>
             <span class="po-preco">{{ o.preco_txt }}{% if o.menor %} <em>menor preço</em>{% endif %}</span>
             <span class="po-data">{% if o.amazon %}preço atualizado na loja{% elif o.precos_em %}conferido em {{ o.precos_em }}{% else %}confira na loja{% endif %}</span>
             {% if o.aviso %}<span class="po-aviso">{{ o.aviso }}</span>{% endif %}

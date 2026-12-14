@@ -29,7 +29,7 @@ descricao: Discos, livros, instrumentos e roupas que aparecem nos textos do Awhu
       <p>Prefere passear direto na loja? Estas são as vitrines do Awhuuu! nas lojas parceiras. Comprando por elas, o Awhuuu! ganha uma comissão e você não paga nada a mais.</p>
       <ul class="lista-parceiras">
         {%- for lp in loja.parceiras %}{% if lp.url %}
-        <li><strong>{{ lp.nome }}</strong><span>{{ lp.texto }}</span><a class="loja-botao" href="{{ lp.url }}" target="_blank" rel="sponsored noopener">{{ lp.botao }}</a></li>
+        <li data-loja="{{ lp.nome }}"><strong class="lp-marca">{% if lp.logo %}<img src="{{ lp.logo }}" alt="{{ lp.nome }}" loading="lazy">{% else %}{{ lp.nome }}{% endif %}</strong><span>{{ lp.texto }}</span><a class="loja-botao" href="{{ lp.url }}" target="_blank" rel="sponsored noopener">{{ lp.botao }}</a></li>
         {%- endif %}{% endfor %}
       </ul>
     </section>

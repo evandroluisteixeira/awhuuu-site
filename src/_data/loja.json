@@ -188,25 +188,29 @@
    "nome": "Shopee",
    "texto": "A vitrine do lobo: couro, coturno, camiseta de banda e coisas pra tocar.",
    "url": "https://collshp.com/awhuuu",
-   "botao": "Abrir a vitrine na Shopee"
+   "botao": "Abrir a vitrine na Shopee",
+   "logo": ""
   },
   {
    "nome": "Magalu",
    "texto": "A loja do Awhuuu! no Magazine Você: CDs, vinis e equipamento com entrega do Magalu.",
    "url": "https://www.magazinevoce.com.br/magazineawhuuu/",
-   "botao": "Abrir a loja no Magalu"
+   "botao": "Abrir a loja no Magalu",
+   "logo": ""
   },
   {
    "nome": "Amazon",
    "texto": "Vinis de rock na Amazon, já com o link do Awhuuu!.",
    "url": "https://www.amazon.com.br/s?k=vinil+rock&tag=awhuuu-20",
-   "botao": "Ver vinis de rock na Amazon"
+   "botao": "Ver vinis de rock na Amazon",
+   "logo": ""
   },
   {
    "nome": "Mercado Livre",
    "texto": "O perfil de afiliado do Awhuuu! no Mercado Livre, com as recomendações do lobo.",
    "url": "https://www.mercadolivre.com.br/social/evandroteixeira81",
-   "botao": "Abrir o perfil no Mercado Livre"
+   "botao": "Abrir o perfil no Mercado Livre",
+   "logo": ""
   }
  ]
 }

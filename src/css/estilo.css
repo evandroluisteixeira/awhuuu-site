@@ -875,6 +875,14 @@ body.com-aviso{padding-bottom:150px}
 .lista-parceiras li{display:flex;flex-direction:column;gap:8px;border:1px solid var(--linha);padding:18px;background:var(--noite)}
 .lista-parceiras strong{font:400 28px/1 var(--titulo);text-transform:uppercase;color:var(--osso)}
 .lista-parceiras span{font-size:13px;opacity:.85;flex:1}
+/* Lojas parceiras com a cor de cada marca (pedido do Evandro, 14/12/2026); com logo oficial em loja.json, mostra o logo */
+.lista-parceiras li[data-loja] .lp-marca{margin:-18px -18px 6px;padding:14px 18px;font-size:24px;display:flex;align-items:center;min-height:58px}
+.lista-parceiras li[data-loja="Amazon"] .lp-marca{background:#131921;color:#FF9900}
+.lista-parceiras li[data-loja="Mercado Livre"] .lp-marca{background:#FFE600;color:#2D3277}
+.lista-parceiras li[data-loja="Magalu"] .lp-marca{background:#0086FF;color:#fff}
+.lista-parceiras li[data-loja="Shopee"] .lp-marca{background:#EE4D2D;color:#fff}
+.lista-parceiras .lp-marca img{height:30px;width:auto;max-width:100%;display:block}
+.produto-oferta .po-logo{height:20px;width:auto;vertical-align:middle;display:inline-block}
 .loja-item[hidden]{display:none}
 @media (max-width:600px){.loja-grade{grid-template-columns:repeat(2,1fr)}.loja-item{padding:12px}.portas-loja{grid-template-columns:repeat(2,1fr);gap:10px}.porta-nome{font-size:20px}}
 

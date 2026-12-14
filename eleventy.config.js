@@ -84,6 +84,8 @@ export default function (eleventyConfig) {
   });
 
   // lugares marcados nas matérias publicadas, para o mapa
+  // Logo oficial da loja parceira (src/_data/loja.json, campo logo); vazio = mostra o nome na cor da loja.
+  eleventyConfig.addFilter("logoDaLoja", (nome, parceiras) => ((parceiras || []).find((p) => p.nome === nome) || {}).logo || "");
   eleventyConfig.addFilter("lugaresDe", (materias, editorias) => {
     const lista = [];
     for (const m of materias || []) {
