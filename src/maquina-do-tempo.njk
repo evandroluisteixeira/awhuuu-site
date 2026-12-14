@@ -2,84 +2,14 @@
 layout: base.njk
 title: Máquina do Tempo
 permalink: /maquina-do-tempo/
-descricao: A Máquina do Tempo do Awhuuu! — programe o dia, o mês e o ano no painel e viaje ao que aconteceu no rock naquela data.
+descricao: A Máquina do Tempo virou a casa do Neste dia no rock — o projetor mora lá agora.
 ---
-<link rel="stylesheet" href="/css/maquina.css?v={{ versao }}">
 <section class="secao" style="border-top:0">
   <div class="faixa">
-    <p class="rotulo">De volta para o rock</p>
-    <h1 class="titulo-pag">Máquina do Tempo</h1>
-    <p class="chamada-pag">Programe o dia e o mês no painel, aperte VIAJAR e a máquina te leva: quem nasceu, quem se foi, que disco saiu e o que aconteceu no rock naquela data, em qualquer ano.</p>
-
-    <div class="mq-painel" id="mq-painel">
-      <div class="mq-linha mq-destino">
-        <span class="mq-rotulo">Destino</span>
-        <span class="mq-led" id="mq-led-destino">-- / --</span>
-      </div>
-      <div class="mq-linha mq-hoje">
-        <span class="mq-rotulo">Hoje</span>
-        <span class="mq-led" id="mq-led-hoje">-- / --</span>
-      </div>
-      <div class="mq-linha mq-ultima">
-        <span class="mq-rotulo">Última viagem</span>
-        <span class="mq-led" id="mq-led-ultima">—</span>
-      </div>
-      <div class="mq-controles">
-        <label>Dia <input type="number" id="mq-dia" min="1" max="31" inputmode="numeric"></label>
-        <label>Mês <input type="number" id="mq-mes" min="1" max="12" inputmode="numeric"></label>
-        <button type="button" class="mq-viajar" id="mq-viajar">Viajar</button>
-        <button type="button" class="mq-surpresa" id="mq-surpresa">Data surpresa</button>
-      </div>
-      <p class="mq-capacitor" aria-hidden="true"><span></span><span></span><span></span> capacitor de fluxo ligado</p>
-    </div>
-
-    <h2 class="mq-titulo" id="mq-titulo">Programando a primeira viagem…</h2>
-    <div class="mq-registros" id="mq-registros" aria-live="polite"></div>
-    <p class="miudo">A mesma base do <a href="/neste-dia/">Neste dia no rock</a>: Wikidata, MusicBrainz e as matérias do Awhuuu!. Cada registro leva à fonte ou à história.</p>
+    <p class="rotulo">A Máquina mudou de sala</p>
+    <h1 class="titulo-pag">A Máquina agora projeta no Neste Dia</h1>
+    <p class="chamada-pag">Fundimos as duas: o painel de circuitos, o capacitor de fluxo e as projeções moram na página do <a href="/neste-dia/">Neste dia no rock</a> — é lá que a viagem acontece.</p>
+    <p class="botoes"><a class="botao" href="/neste-dia/">Ligar a Máquina →</a></p>
   </div>
 </section>
-<div class="mq-flash" id="mq-flash" aria-hidden="true"></div>
-<script>
-(function(){
-  var MESES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
-  var dados=null, ultima=null;
-  var $=function(id){return document.getElementById(id);};
-  function hojeBR(){ var d=new Date(Date.now()-3*3600e3); return {dia:d.getUTCDate(), mes:d.getUTCMonth()+1}; }
-  function chave(dia,mes){ return String(mes).padStart(2,'0')+'-'+String(dia).padStart(2,'0'); }
-  function esc_(t){ return String(t||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
-  var ROTS={fato:'História',nasce:'Aniversário',morre:'Despedida',banda:'Formação',disco:'Disco'};
-  function cartao(e){
-    var fonte = e.wd ? 'https://www.wikidata.org/wiki/'+e.wd : (e.mb ? 'https://musicbrainz.org/artist/'+e.mb : '');
-    var nome = e.ficha ? '<a href="'+e.ficha+'">'+esc_(e.nome)+'</a>' : esc_(e.nome);
-    var txt, midia='';
-    if(e.tipo==='fato'){ txt = esc_(e.texto) + (e.url ? ' <a href="'+e.url+'">Leia a história →</a>' : ''); }
-    else if(e.tipo==='nasce') txt = 'Nasce '+nome+'.';
-    else if(e.tipo==='morre') txt = 'Morre '+nome+'.';
-    else if(e.tipo==='banda') txt = 'Nasce a banda '+nome+'.';
-    else { txt = 'Sai o disco <em>'+esc_(e.nome)+'</em>, de '+esc_(e.de)+'.';
-      midia = '<p class="mq-midia"><a href="https://open.spotify.com/search/'+encodeURIComponent(e.de+' '+e.nome)+'" target="_blank" rel="noopener">Ouvir</a> · <a href="https://www.youtube.com/results?search_query='+encodeURIComponent(e.de+' '+e.nome)+'" target="_blank" rel="noopener">Ver vídeos</a></p>'; }
-    return '<article class="mq-cartao mq-'+e.tipo+(e.br?' mq-br':'')+'"><span class="mq-ano">'+e.ano+'</span><div><span class="mq-tipo">'+(ROTS[e.tipo]||'')+'</span><p>'+txt+'</p>'+midia+(fonte&&e.tipo!=='fato'?'<p class="mq-fonte"><a href="'+fonte+'" target="_blank" rel="noopener">fonte</a></p>':'')+'</div></article>';
-  }
-  function viaja(dia, mes){
-    if(!(dia>=1&&dia<=31&&mes>=1&&mes<=12)) return;
-    var flash=$('mq-flash'), painel=$('mq-painel');
-    flash.classList.remove('vai'); void flash.offsetWidth; flash.classList.add('vai');
-    painel.classList.remove('treme'); void painel.offsetWidth; painel.classList.add('treme');
-    $('mq-led-destino').textContent = String(dia).padStart(2,'0')+' / '+String(mes).padStart(2,'0');
-    if(ultima) $('mq-led-ultima').textContent = ultima;
-    ultima = String(dia).padStart(2,'0')+' / '+String(mes).padStart(2,'0');
-    $('mq-dia').value=dia; $('mq-mes').value=mes;
-    $('mq-titulo').textContent = dia+' de '+MESES[mes-1]+' — registros da viagem';
-    var itens=(dados&&dados[chave(dia,mes)])||[];
-    $('mq-registros').innerHTML = itens.length ? itens.map(cartao).join('') : '<p class="mq-vazio">A máquina voltou de mãos vazias: nada anotado para este dia ainda. Sabe de algo? Conta pra gente.</p>';
-    try{ history.replaceState(null,'','#'+chave(dia,mes)); }catch(e){}
-  }
-  var h=hojeBR();
-  $('mq-led-hoje').textContent = String(h.dia).padStart(2,'0')+' / '+String(h.mes).padStart(2,'0');
-  $('mq-viajar').onclick=function(){ viaja(+$('mq-dia').value, +$('mq-mes').value); };
-  $('mq-surpresa').onclick=function(){ viaja(1+Math.floor(Math.random()*28), 1+Math.floor(Math.random()*12)); };
-  var ini=h, m=location.hash.match(/^#(\d\d)-(\d\d)$/);
-  if(m){ ini={dia:+m[2], mes:+m[1]}; }
-  fetch('/dados/neste-dia.json').then(function(r){return r.json();}).then(function(j){ dados=j; viaja(ini.dia, ini.mes); }).catch(function(){ $('mq-titulo').textContent='O capacitor falhou. Tenta de novo daqui a pouco.'; });
-})();
-</script>
+<script>location.replace('/neste-dia/' + location.hash);</script>
