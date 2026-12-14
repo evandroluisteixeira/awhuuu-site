@@ -22,6 +22,11 @@
   var lerJ = function (k, pad) { try { var v = JSON.parse(localStorage.getItem(PFX + k)); return v == null ? pad : v; } catch (e) { return pad; } };
   var gravaJ = function (k, v) { try { localStorage.setItem(PFX + k, JSON.stringify(v)); } catch (e) {} };
   var som = function (n) { if (K) K.som(n); }, vibra = function (p) { if (K) K.vibra(p); };
+  var trilha = null;
+  function ligaTrilha() {
+    if (!ARTE.trilha || trilha) return;
+    try { trilha = new Audio(ARTE.trilha); trilha.loop = true; trilha.volume = 0.32; var pr = trilha.play(); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {}
+  }
 
   var qs = new URLSearchParams(location.search);
   var RAPIDO = qs.get("modo") === "rapido";
@@ -90,21 +95,25 @@
   function telaAbertura() {
     est.ve = "abertura"; salva();
     var r = resolvidos()[CHAVE];
+    var cenaImg = (ARTE.cenas || {})[String(caso.numero)];
     box.innerHTML = '<div class="dt-cena">' +
       '<p class="rotulo">' + (RAPIDO ? "Caso do Dia · " : "Temporada " + e_(caso.temporada) + " · ") + "Caso nº " + e_(caso.numero) + "</p>" +
-      '<h2 class="dt-tit">' + e_(caso.titulo) + "</h2>" + narra(abertura) +
+      '<h2 class="dt-tit">' + e_(caso.titulo) + "</h2>" +
+      (cenaImg ? '<img class="dt-cena-img" src="' + e_(cenaImg) + '" alt="" loading="lazy">' : "") + narra(abertura) +
       (r ? '<p class="dt-ja">Você já resolveu este caso' + (r.distincao ? " com distinção" : "") + ". Pode jogar de novo; as palhetas do caso só pagam uma vez.</p>" : "") +
       '<p class="botoes"><button type="button" class="botao" id="dt-abre">' + (est.pistas ? "Voltar ao caderno" : "Abrir o caderno") + "</button>" +
       (est.pistas ? ' <button type="button" class="botao contorno" id="dt-zera">Recomeçar o caso</button>' : "") + "</p>" +
       '<p class="miudo">' + suspeitos.length + " suspeitos · " + pistas.length + " pistas" + (interrog ? " · 1 interrogatório" : "") + " · " + CAFES + " cafés para errar.</p></div>";
-    var b = document.getElementById("dt-abre"); b.onclick = function () { som("escolha"); if (!est.pistas) est.pistas = 1; caderno(); }; b.focus();
+    var b = document.getElementById("dt-abre"); b.onclick = function () { som("escolha"); ligaTrilha(); if (!est.pistas) est.pistas = 1; caderno(); }; b.focus();
     var z = document.getElementById("dt-zera"); if (z) z.onclick = function () { est = novo(); salva(); telaAbertura(); };
   }
 
   function caderno(foco) {
     est.ve = "caderno"; salva();
+    var pistaImg = (ARTE.pistasImg || {})[String(caso.numero)];
     var lista = pistas.slice(0, est.pistas).map(function (p, n) {
-      return '<li class="dt-pista' + (n === est.pistas - 1 ? " nova" : "") + '"><p class="dt-pista-tit">Pista ' + (n + 1) + " · " + e_(p.titulo) + "</p><p>" + e_(p.texto) + "</p></li>";
+      return '<li class="dt-pista' + (n === est.pistas - 1 ? " nova" : "") + '"><p class="dt-pista-tit">Pista ' + (n + 1) + " · " + e_(p.titulo) + "</p><p>" + e_(p.texto) + "</p>" +
+        (n === 0 && pistaImg ? '<img class="dt-pista-img" src="' + e_(pistaImg) + '" alt="" loading="lazy">' : "") + "</li>";
     }).join("");
     var podeInterrog = interrog && est.pistas >= quandoInterrog;
     var inter = podeInterrog ? '<div class="dt-inter"><p class="dt-pista-tit">Interrogatório · ' + e_(interrog.personagem) + "</p>" +

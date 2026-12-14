@@ -122,12 +122,12 @@
 
   var TIPOS = [
     { n: 'disco', p: 0.46, bom: true }, { n: 'lua', p: 0.03, bom: true }, { n: 'palheta', p: 0.06, bom: true },
-    { n: 'lapide', p: 0.17 }, { n: 'cacto', p: 0.15 }, { n: 'barril', p: 0.13 }
+    { n: 'lapide', p: 0.17 }, { n: 'barreira', p: 0.15 }, { n: 'barril', p: 0.13 }
   ];
   var BONS = { disco: 1, lua: 1, palheta: 1, feitico: 1 };
   var VEICULO = { carro: 0.3, caminhao: 0.2 }; // quanto eles andam (fração da velocidade do lobo): chegam mais devagar
   function sorteia() { var r = Math.random(), a = 0; for (var i = 0; i < TIPOS.length; i++) { a += TIPOS[i].p; if (r < a) return TIPOS[i]; } return TIPOS[0]; }
-  function obst() { var r = Math.random(); return r < 0.4 ? 'lapide' : r < 0.72 ? 'cacto' : 'barril'; }
+  function obst() { var r = Math.random(); return r < 0.4 ? 'lapide' : r < 0.72 ? 'barreira' : 'barril'; }
   // pistas com veículo ainda longe ficam por último, para nada nascer em cima dele
   function ocupadas() { var o = {}; est.objs.forEach(function (x) { if (x.mov && x.voa == null && x.d > 25) o[x.lane] = 1; }); return o; }
   function lanes() {
@@ -410,10 +410,15 @@
       g.fillStyle = '#6d665a'; g.beginPath(); g.moveTo(-50, 0); g.lineTo(-50, -100); g.arc(0, -100, 50, Math.PI, 0); g.lineTo(50, 0); g.closePath(); g.fill();
       g.fillStyle = '#857d6f'; g.fillRect(-50, -100, 12, 100);
       g.fillStyle = '#4b463d'; g.fillRect(-8, -120, 16, 70); g.fillRect(-28, -100, 56, 14);
-    } else if (o.tipo === 'cacto') {
-      g.fillStyle = 'rgba(0,0,0,.4)'; g.beginPath(); g.ellipse(0, 0, 50, 10, 0, 0, 7); g.fill();
-      g.fillStyle = '#2f5a2a'; rr(-16, -170, 32, 170, 16); rr(-62, -120, 22, 60, 11); rr(-62, -72, 50, 20, 10); rr(40, -140, 22, 70, 11); rr(14, -80, 48, 20, 10);
-      g.fillStyle = '#3d7236'; rr(-8, -164, 8, 150, 4);
+    } else if (o.tipo === 'barreira') {
+      g.fillStyle = 'rgba(0,0,0,.4)'; g.beginPath(); g.ellipse(0, 0, 95, 11, 0, 0, 7); g.fill();
+      var imb = ARTE.barreira;
+      if (imb && imb.complete && imb.naturalWidth) { var wb = 190, hb = wb * imb.naturalHeight / imb.naturalWidth; g.drawImage(imb, -wb / 2, -hb, wb, hb); }
+      else {
+        g.fillStyle = COR.osso; rr(-85, -105, 170, 34, 6);
+        g.fillStyle = COR.sangue; for (var bx = -85; bx < 70; bx += 34) { g.beginPath(); g.moveTo(bx, -71); g.lineTo(bx + 17, -105); g.lineTo(bx + 34, -105); g.lineTo(bx + 17, -71); g.closePath(); g.fill(); }
+        g.fillStyle = '#2b2622'; g.fillRect(-78, -71, 12, 71); g.fillRect(66, -71, 12, 71);
+      }
     } else if (o.tipo === 'barril') {
       g.fillStyle = 'rgba(0,0,0,.4)'; g.beginPath(); g.ellipse(0, 0, 56, 10, 0, 0, 7); g.fill();
       g.fillStyle = COR.sangue; rr(-45, -110, 90, 110, 10);
