@@ -4,6 +4,7 @@
 // completa em fala manezinha; os demais casos ganham o guia visual e os sons por enquanto.
 // Não toca no motor: observa cliques e telas do #det.
 (function () {
+  if (window.__DET_V2_ATIVO) return;
   "use strict";
   var box = document.getElementById("det");
   if (!box || !window.DET_CASOS) return;

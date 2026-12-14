@@ -33,7 +33,11 @@ window.DET_ARTE = { trilha: '/audio/tema-detetive.mp3',
   'racional': '/img/detetive/racional.webp'
 } };
 </script>
+<script>if(!new URLSearchParams(location.search).get('modo')&&(new URLSearchParams(location.search).get('caso')||'1')==='1'){window.__DET_V2_ATIVO=true;}</script>
 {% include "detetive-ui.njk" %}
 {% include "selos-aviso.njk" %}
+<div id="det2" hidden></div>
+<link rel="stylesheet" href="/css/detetive-v2.css?v={{ versao }}">
+<script src="/js/detetive-v2.js?v={{ versao }}"></script>
   </div>
 </section>

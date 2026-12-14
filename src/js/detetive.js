@@ -12,6 +12,7 @@
 // em balões curtos (frase a frase, texto original intacto) e fichas de suspeito. Lógica,
 // estado, recompensas, regras e dados dos casos NÃO mudam — só a apresentação.
 (function () {
+  if (window.__DET_V2_ATIVO) return;
   "use strict";
   var box = document.getElementById("det"), CASOS = (window.DET_CASOS || {}).casos;
   if (!box || !CASOS || !CASOS.length) return;
