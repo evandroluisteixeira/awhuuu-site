@@ -42,7 +42,7 @@
     "detetive-dica":    { preco: 8, rotulo: "Dica extra no Detetive", tipo: "consumo" }
   };
   // Nomes dos jogos para "primeira vez" (só estes pagam; jogo novo entra aqui com a linha dele aprovada).
-  var JOGOS = { "estrada-666": "Estrada 666", "show-morto-vivo": "Show do Morto-Vivo", "detetive-musical": "Detetive Musical", "copa-do-rock": "Copa do Rock", "banda-do-dia": "Banda do Dia", "prova-do-lobo": "Prova do Lobo", "qual-monstro": "Qual Monstro" };
+  var JOGOS = { "estrada-666": "Estrada 666", "show-morto-vivo": "Show do Morto-Vivo", "detetive-musical": "Detetive Musical", "copa-do-rock": "Copa do Rock", "memoria-matilha": "Memória da Matilha" };
 
   function hojeBR(t) { return new Date((t || Date.now()) - 3 * 3600e3).toISOString().slice(0, 10); }
   function diasEntre(a, b) { return Math.round((Date.parse(b) - Date.parse(a)) / 864e5); }

@@ -14,14 +14,7 @@
   var votos = function () { return chaves('awhuuu-copa-').filter(function (k) { return k.indexOf('awhuuu-copa-palpite-') !== 0; }).reduce(function (n, k) { var v = J(k); return n + (v ? Object.keys(v).length : 0); }, 0); };
 
   var SELOS = [
-    { id: 'primeiro-uivo', jogo: 'todos', ic: '🐺', nome: 'Primeiro uivo', texto: 'Jogou um jogo do Awhuuu! até o fim.', ok: function () { return !!(LS.getItem('awhuuu-bd-placar') || provas().length || LS.getItem('awhuuu-monstro') || +LS.getItem('awhuuu-e6-recorde') > 0 || votos() || LS.getItem('awhuuu-show-recorde') !== null || LS.getItem('awhuuu-detetive-resolvidos')); } },
-    { id: 'lua-cheia', jogo: 'banda-do-dia', ic: '🌕', nome: 'Lua cheia', texto: '7 noites seguidas acertando a Banda do Dia.', ok: function () { var s = J('awhuuu-bd-placar'); return !!s && s.seq >= 7; } },
-    { id: 'matilha-raiz', jogo: 'banda-do-dia', ic: '🏆', nome: 'Matilha raiz', texto: '30 noites seguidas acertando a Banda do Dia.', ok: function () { var s = J('awhuuu-bd-placar'); return !!s && s.seq >= 30; } },
-    { id: 'uivo-no-escuro', jogo: 'banda-do-dia', ic: '🕯️', nome: 'Uivo no escuro', texto: 'Acertou a Banda do Dia no modo difícil.', ok: function () { var h = J('awhuuu-bd-hist') || {}; return Object.keys(h).some(function (d) { return h[d] === 'V'; }); } },
-    { id: 'lobo-alfa', jogo: 'prova-do-lobo', ic: '📜', nome: 'Lobo alfa', texto: 'Gabaritou uma Prova do Lobo.', ok: function () { return provas().some(function (k) { var v = String(LS.getItem(k) || '').split('/'); return v.length === 2 && v[0] === v[1] && +v[1] > 0; }); } },
-    { id: 'leitor-voraz', jogo: 'prova-do-lobo', ic: '📚', nome: 'Leitor voraz', texto: 'Fez 4 Provas do Lobo diferentes.', ok: function () { return provas().length >= 4; } },
-    { id: 'rapidez-de-lobo', jogo: 'prova-do-lobo', ic: '⚡', nome: 'Rapidez de lobo', texto: '1.200 pontos numa Prova do Lobo.', ok: function () { return +(LS.getItem('awhuuu-prova-recorde') || 0) >= 1200; } },
-    { id: 'conhece-teu-monstro', jogo: 'qual-monstro', ic: '🦇', nome: 'Conhece teu monstro', texto: 'Descobriu qual monstro você é.', ok: function () { return !!LS.getItem('awhuuu-monstro'); } },
+    { id: 'primeiro-uivo', jogo: 'todos', ic: '🐺', nome: 'Primeiro uivo', texto: 'Jogou um jogo do Awhuuu! até o fim.', ok: function () { return !!(+LS.getItem('awhuuu-e6-recorde') > 0 || votos() || LS.getItem('awhuuu-show-recorde') !== null || LS.getItem('awhuuu-detetive-resolvidos')); } },
     { id: 'eleitor', jogo: 'copa-do-rock', ic: '🗳️', nome: 'Eleitor da Copa', texto: 'Votou em 8 confrontos da Copa do Rock.', ok: function () { return votos() >= 8; } },
     { id: 'profeta', jogo: 'copa-do-rock', ic: '🔮', nome: 'Profeta', texto: 'Cravou um campeão na Copa do Rock.', ok: function () { return chaves('awhuuu-copa-palpite-').length > 0; } },
     { id: 'pe-na-estrada', jogo: 'estrada-666', ic: '🏍️', nome: 'Pé na estrada', texto: '500 pontos na Estrada 666.', ok: function () { return +(LS.getItem('awhuuu-e6-recorde') || 0) >= 500; } },
@@ -30,7 +23,7 @@
   ].concat((window.SELOS_DETETIVE || []).map(function (c) {
     return { id: c.id, jogo: 'detetive-musical', ic: '🔎', nome: c.nome, texto: c.texto, ok: function () { return (J('awhuuu-detetive-selos') || []).indexOf(c.id) >= 0; } };
   })).concat([
-    { id: 'matilha-completa', jogo: 'todos', ic: '🎖️', nome: 'Matilha completa', texto: 'Ganhou selo em 4 jogos diferentes.', ok: function (ganhos) { var j = {}; ganhos.forEach(function (s) { if (s.jogo !== 'todos') j[s.jogo] = 1; }); return Object.keys(j).length >= 4; } }
+    { id: 'matilha-completa', jogo: 'todos', ic: '🎖️', nome: 'Matilha completa', texto: 'Ganhou selo em 3 jogos diferentes.', ok: function (ganhos) { var j = {}; ganhos.forEach(function (s) { if (s.jogo !== 'todos') j[s.jogo] = 1; }); return Object.keys(j).length >= 3; } }
   ]);
   var textos = window.SELOS_TEXTOS || {};
   SELOS.forEach(function (s) { var t = textos[s.id]; if (t) { if (t.nome) s.nome = t.nome; if (t.texto) s.texto = t.texto; } });

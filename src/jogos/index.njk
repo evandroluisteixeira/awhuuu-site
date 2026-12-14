@@ -2,7 +2,7 @@
 layout: base.njk
 title: Jogos
 permalink: /jogos/
-descricao: Jogos de rock do Awhuuu!. Estrada 666, Show do Morto-Vivo, Detetive Musical, Banda do Dia, Qual monstro você é, Prova do Lobo e Copa do Rock. De graça, sem cadastro.
+descricao: Jogos de rock do Awhuuu!. Estrada 666, Show do Morto-Vivo, Detetive Musical e Copa do Rock. De graça, sem cadastro.
 ---
 <section class="secao" style="border-top:0">
   <div class="faixa">
@@ -14,9 +14,6 @@ descricao: Jogos de rock do Awhuuu!. Estrada 666, Show do Morto-Vivo, Detetive M
       <li class="destaque"><a class="card-jogo" href="/jogos/estrada-666/"><img src="{{ I.estrada }}" alt="" loading="lazy"><span class="tag">Arcade</span><strong>{{ jogos.estrada.titulo }}</strong><span class="desc">Junte discos, desvie de carro e caminhão, solte o Uivo. Quanto mais longe, mais rápido.</span></a></li>
       <li><a class="card-jogo" href="/jogos/show-do-morto-vivo/"><img src="{{ I.show }}" alt="" loading="lazy"><span class="tag">Quiz</span><strong>Show do Morto-Vivo</strong><span class="desc">Quinze perguntas, três fases e um relógio. O prêmio cresce a cada acerto.</span></a></li>
       <li><a class="card-jogo" href="/jogos/detetive-musical/"><img src="{{ I.detetive }}" alt="" loading="lazy"><span class="tag">Mistério</span><strong>Detetive Musical</strong><span class="desc">Um disco sumiu da Coleção. Leia as pistas e aponte o culpado. Tem Caso do Dia.</span></a></li>
-      <li><a class="card-jogo" href="/jogos/banda-do-dia/"><img src="{{ I.banda_do_dia }}" alt="" loading="lazy"><span class="tag">Todo dia</span><strong>{{ jogos.banda_do_dia.titulo }}</strong><span class="desc">{{ jogos.banda_do_dia.texto }}</span></a></li>
-      <li><a class="card-jogo" href="/jogos/qual-monstro/"><img src="{{ I.monstro }}" alt="" loading="lazy"><span class="tag">Teste</span><strong>{{ jogos.monstro.titulo }}</strong><span class="desc">{{ jogos.monstro.texto }}</span></a></li>
-      <li><a class="card-jogo" href="/jogos/prova-do-lobo/"><img src="{{ I.prova }}" alt="" loading="lazy"><span class="tag">Toda semana</span><strong>Prova do Lobo</strong><span class="desc">Cinco perguntas sobre as matérias da semana.</span></a></li>
       {%- set CA = jogos.copas | copaAtual %}<li><a class="card-jogo" href="/jogos/copa-do-rock/"><span class="mosaico-capas">{% for d in CA.discos | limite(4) %}{% if capas[d.spotify] %}<img src="{{ capas[d.spotify] }}" alt="" loading="lazy">{% endif %}{% endfor %}</span><span class="tag">Votação</span><strong>Copa do Rock</strong><span class="desc">{{ CA.tema }}. Ouça e vote no seu disco.</span></a></li>
     </ul>
     <p class="miudo">Jogando, você ganha <a href="/jogos/palhetas/">Palhetas</a>, a moeda da casa, e gasta no <a href="/jogos/jukebox/">Jukebox</a> com as trilhas dos jogos.</p>

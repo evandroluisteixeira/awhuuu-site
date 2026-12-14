@@ -1,24 +1,7 @@
 ---
-layout: base.njk
-title: Prova do Lobo (prévia)
 permalink: /jogos/prova-do-lobo/previa/
-noindex: true
 eleventyExcludeFromCollections: true
-descricao: Cinco perguntas sobre as matérias da semana do Awhuuu!. Toda semana uma prova nova — e as antigas ficam no arquivo, jogáveis.
 ---
-{#- PRÉVIA da Prova v3 (13/12/2026, Claude). Some na virada: ver jogos/propostas/copa-nova/kit-4-jogos.md no awhuuu-cerebro. -#}
-{%- set previa = true %}
-{%- set hoje = "" | hojeISO %}
-{%- set liberadas = [] %}{% for p in jogos.provas %}{% if p.data <= hoje %}{% set liberadas = (liberadas.push(p), liberadas) %}{% endif %}{% endfor %}
-{%- set liberadas = liberadas | sort(true, false, "data") %}
-{%- set prova = liberadas[0] %}
-{%- set jcTitulo = "Prova do Lobo" %}{% set jcImagem = jogos.imagens.prova %}
-{%- if prova %}{% set jcTexto = "Cinco perguntas sobre as matérias que saíram no Awhuuu!. Errou? A resposta leva pra matéria." %}{% set jcQuando = prova.titulo + ", liberada em " + (prova.data | dataParcial) %}
-{%- else %}{% set jcTexto = "Cinco perguntas por semana sobre as matérias do Awhuuu!. Leu? Prova." %}{% set jcQuando = "A primeira prova sai em " + ((jogos.provas | sort(false, false, "data"))[0].data | dataParcial) + "." %}{% endif %}
-{% include "jogo-cab.njk" %}
-<section class="secao jogo-palco">
-  <div class="faixa jogo">
-    <p class="previa-aviso"><b>Prévia.</b> É a nova Prova do Lobo para o Evandro aprovar. Agora com resposta na hora (som e vibração), teclas 1 a 4 e o ranking da prova. O que você fizer aqui não entra no seu placar nem no ranking; o ranking mostrado é o real. Novo também: as <a href="/jogos/palhetas/previa/">Palhetas</a>, a moeda dos jogos (saldo de teste, à parte).</p>
-    {% include "prova-ui-v3.njk" %}
-  </div>
-</section>
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=/jogos/"><link rel="canonical" href="/jogos/"><title>Jogo encerrado — Awhuuu!</title></head>
+<body><p>Este jogo foi encerrado — a matilha concentrou as forças nos jogos que o público abraçou. <a href="/jogos/">Ver os jogos do Awhuuu!</a></p></body></html>

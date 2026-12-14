@@ -1,51 +1,7 @@
 ---
-layout: base.njk
 permalink: /jogos/qual-monstro/
-eleventyComputed:
-  title: "{{ jogos.monstro.titulo }}"
-descricao: Doze perguntas pra descobrir qual monstro da matilha do Awhuuu! é você. No fim, um cartão pra postar nos Stories.
+eleventyExcludeFromCollections: true
 ---
-{%- set M = jogos.monstro %}
-{%- set jcTitulo = M.titulo %}{% set jcTexto = M.texto %}{% set jcImagem = jogos.imagens.monstro %}{% set jcQuando = "Teste rápido, uns dois minutos" %}
-{% include "jogo-cab.njk" %}
-<section class="secao jogo-palco">
-  <div class="faixa jogo"><div id="mq" class="quiz"></div><div id="mq-social"></div></div>
-</section>
-<script>window.MONSTRO={{ M | dump | safe }};</script>
-<script src="/js/cartao.js?v={{ versao }}"></script>
-<script src="/js/jogo-social.js?v={{ versao }}"></script>
-<script>
-(function(){
-  var M=window.MONSTRO, box=document.getElementById('mq'), i=0, pontos={};
-  var e_=function(t){return String(t||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
-  function soma(o){ Object.keys(o||{}).forEach(function(k){ pontos[k]=(pontos[k]||0)+(+o[k]||0); }); } // pontos: mapa {chave: peso} (editável no CMS)
-  function pergunta(){
-    var p=M.perguntas[i];
-    var ops=p.opcoes.slice().sort(function(){return Math.random()-.5;});
-    box.innerHTML='<p class="passo">'+(i+1)+' de '+M.perguntas.length+'</p><h2>'+e_(p.pergunta)+'</h2><div class="opcoes">'+ops.map(function(o,k){return '<button type="button" class="opcao" data-k="'+k+'">'+e_(o.texto)+'</button>';}).join('')+'</div>';
-    box.querySelectorAll('.opcao').forEach(function(b){ b.onclick=function(){ soma(ops[+b.dataset.k].pontos); i++; i<M.perguntas.length?pergunta():decide(); }; });
-    box.querySelector('.opcao').focus();
-  }
-  function decide(){
-    var ordem=Object.keys(pontos).sort(function(a,b){return pontos[b]-pontos[a];});
-    if(ordem.length>1 && pontos[ordem[0]]===pontos[ordem[1]]) return desempate(ordem[0],ordem[1]);
-    resultado(ordem[0]);
-  }
-  function desempate(a,b){
-    var ra=M.resultados.find(function(x){return x.chave===a;}), rb=M.resultados.find(function(x){return x.chave===b;});
-    box.innerHTML='<div class="mq-desempate"><p class="rotulo">Dois monstros disputam você</p><h2>Quem te chama?</h2><div class="mq-duelo">'+
-      '<button type="button" class="opcao mq-lado" data-m="'+a+'"><img src="'+ra.imagem+'" alt=""><strong>'+e_(ra.nome)+'</strong><span>'+e_(ra.frase||'')+'</span></button>'+
-      '<button type="button" class="opcao mq-lado" data-m="'+b+'"><img src="'+rb.imagem+'" alt=""><strong>'+e_(rb.nome)+'</strong><span>'+e_(rb.frase||'')+'</span></button>'+
-      '</div></div>';
-    box.querySelectorAll('.mq-lado').forEach(function(bt){ bt.onclick=function(){ resultado(bt.dataset.m); }; });
-  }
-  function resultado(chave){
-    var r=M.resultados.find(function(x){return x.chave===chave;})||M.resultados[0];
-    box.innerHTML='<div class="resultado"><img class="mq-retrato" src="'+r.imagem+'" alt=""><div><p class="rotulo">Você é</p><h2 class="grande">'+e_(r.nome)+'</h2><p>'+e_(r.texto)+'</p>'+(r.disco?'<p class="mq-disco">🎵 '+e_(r.disco)+'</p>':'')+'<p class="botoes"><button type="button" class="botao" id="mq-comp">Compartilhar</button> <a class="botao contorno" href="/'+r.editoria+'/">'+e_(r.link_texto)+'</a> <button type="button" class="botao contorno" id="mq-de-novo">Jogar de novo</button></p></div></div>';
-    document.getElementById('mq-de-novo').onclick=function(){i=0;pontos={};pergunta();};
-    document.getElementById('mq-comp').onclick=function(){ cartaoAwhuuu({img:r.imagem, rotulo:'QUAL MONSTRO É VOCÊ?', titulo:r.nome, linha:'awhuuu.com.br/jogos', arquivo:'awhuuu-monstro.png', texto:'Deu '+r.nome+' no teste do Awhuuu!. Qual monstro é você?', url:location.origin+location.pathname}); };
-    jogoFim(document.getElementById('mq-social'),{slug:'qual-monstro',texto:'Deu '+r.nome+' no teste do Awhuuu!. Qual monstro é você?',convite:'Quer o cartão do seu monstro em tamanho cheio, pra postar nos Stories? E a prévia da Ficha da Criatura dele, quando ela sair no Clube? Deixa teu e-mail no Bilhete do Lobo — grátis, toda quinta.'});
-  }
-  pergunta();
-})();
-</script>
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=/jogos/"><link rel="canonical" href="/jogos/"><title>Jogo encerrado — Awhuuu!</title></head>
+<body><p>Este jogo foi encerrado — a matilha concentrou as forças nos jogos que o público abraçou. <a href="/jogos/">Ver os jogos do Awhuuu!</a></p></body></html>
