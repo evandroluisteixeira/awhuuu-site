@@ -294,6 +294,296 @@
    "titulo": "O disco que juntou o samba e o rock",
    "versao_pacote": 1,
    "dica_texto": "A Bruxa sopra, sem nem olhar pra prateleira: 'Esse aí eu garanto, meu bem — não foi ele. Risca sem dó.'"
+  },
+  {
+   "id": "detetive-caso-02",
+   "numero": 2,
+   "jogo": "detetive-musical",
+   "titulo": "O disco que botou a rainha no comando",
+   "dificuldade": 2,
+   "temporada": 1,
+   "versao_pacote": "v1 — 14/12/2026 (Muse)",
+   "narradora": {
+    "personagem": "Vampira",
+    "papel": "narradora e testemunha do caso",
+    "nota_ficha_canonica": "Vampira do retrato oficial: cabelo preto curto repicado, brinco de cruz, gargantilha com argola, jaqueta de couro sobre vestido de renda preta",
+    "nota_mecanica": "Sem detetive fixo: quem investiga é o jogador. A Vampira conta o caso e responde ao interrogatório."
+   },
+   "selo": {
+    "nome": "O Fruto da Noite"
+   },
+   "abertura": {
+    "formato_sugerido": "texto ilustrado com o retrato da Vampira",
+    "texto": "Eu não costumo acordar cedo, querido — mas sumiu um disco da Coleção, e isso é pessoal. Um disco de meados dos anos setenta, de uma mulher que pegou uma banda inteira pela coleira e ensinou o rock brasileiro a obedecer. Não foi roubo: foi esconderijo, que é o jeito que a inveja tem de pedir autógrafo. Seis suspeitos na sua grade. Eu conto o resto no caminho — sem pressa, que a noite é longa."
+   },
+   "suspeitos": [
+    {
+     "id": "secos-molhados",
+     "disco": "Secos & Molhados",
+     "artista": "Secos & Molhados",
+     "ano": 1973,
+     "estilos": [
+      "rock progressivo",
+      "MPB"
+     ],
+     "ficha": "O trio de Ney Matogrosso: vozes agudas, poesia e maquiagem em plena ditadura.",
+     "capa": "/img/detetive/secos-molhados.webp"
+    },
+    {
+     "id": "divina-comedia",
+     "disco": "A Divina Comédia ou Ando Meio Desligado",
+     "artista": "Os Mutantes",
+     "ano": 1970,
+     "estilos": [
+      "psicodelia",
+      "rock"
+     ],
+     "ficha": "Os Mutantes em transe psicodélico, com orquestra e deboche.",
+     "capa": "/img/detetive/divina-comedia.webp"
+    },
+    {
+     "id": "fruto-proibido",
+     "disco": "Fruto Proibido",
+     "artista": "Rita Lee & Tutti Frutti",
+     "ano": 1975,
+     "estilos": [
+      "rock",
+      "soul"
+     ],
+     "ficha": "Rita Lee à frente da Tutti Frutti: o disco da Ovelha Negra.",
+     "capa": "/img/detetive/fruto-proibido.webp"
+    },
+    {
+     "id": "novo-aeon",
+     "disco": "Novo Aeon",
+     "artista": "Raul Seixas",
+     "ano": 1975,
+     "estilos": [
+      "rock",
+      "misticismo"
+     ],
+     "ficha": "Raul místico e elétrico, entre a sociedade alternativa e o palco.",
+     "capa": "/img/detetive/novo-aeon.webp"
+    },
+    {
+     "id": "alucinacao",
+     "disco": "Alucinação",
+     "artista": "Belchior",
+     "ano": 1976,
+     "estilos": [
+      "MPB",
+      "folk"
+     ],
+     "ficha": "Belchior de violão e urgência: apenas um rapaz latino-americano.",
+     "capa": "/img/detetive/alucinacao.webp"
+    },
+    {
+     "id": "racional",
+     "disco": "Tim Maia Racional, Vol. 1",
+     "artista": "Tim Maia",
+     "ano": 1975,
+     "estilos": [
+      "soul",
+      "funk"
+     ],
+     "ficha": "O síndico mergulhado numa seita, gravando funk de outro mundo.",
+     "capa": "/img/detetive/racional.webp"
+    }
+   ],
+   "pistas": [
+    {
+     "id": "pista-01",
+     "ordem": 1,
+     "texto": "Antes de qualquer solo, o que segura este disco é o balanço: baixo e bateria de soul e funk, com a guitarra cortando por cima.",
+     "referencia": "Fato real: Fruto Proibido é rock com espinha soul/funk — a Tutti Frutti era uma banda de palco afiada nesse groove.",
+     "efeito_grade": {
+      "reforca": [
+       "fruto-proibido",
+       "racional",
+       "novo-aeon"
+      ],
+      "em_duvida": [
+       "alucinacao"
+      ],
+      "elimina": [
+       "divina-comedia",
+       "secos-molhados"
+      ],
+      "nota": "A pista diz o fato (a base é o groove); quem marca a grade é o jogador."
+     }
+    },
+    {
+     "id": "pista-02",
+     "ordem": 2,
+     "texto": "Quem canta é uma mulher. E repare: ela não é a convidada da banda — a banda é que trabalha para ela.",
+     "referencia": "Fato real: Rita Lee é a líder e a voz de Fruto Proibido; a Tutti Frutti é a banda dela, creditada no nome do disco.",
+     "efeito_grade": {
+      "reforca": [
+       "fruto-proibido"
+      ],
+      "em_duvida": [],
+      "elimina": [
+       "secos-molhados",
+       "divina-comedia",
+       "novo-aeon",
+       "alucinacao",
+       "racional"
+      ],
+      "nota": "Pista forte, de meio de caso: sobra um nome, mas o esconderijo ainda é mistério."
+     }
+    },
+    {
+     "id": "pista-03",
+     "ordem": 3,
+     "texto": "Numa das faixas, a cantora se apresenta como a ovelha negra da família — e canta isso com orgulho, não com vergonha.",
+     "referencia": "Fato real: 'Ovelha Negra', faixa de Fruto Proibido, virou o hino e o apelido eterno de Rita Lee.",
+     "efeito_grade": {
+      "reforca": [
+       "fruto-proibido"
+      ],
+      "em_duvida": [],
+      "elimina": [],
+      "nota": "Confirmação para quem ainda duvidava."
+     }
+    },
+    {
+     "id": "pista-04",
+     "ordem": 4,
+     "texto": "O disco saiu com dois nomes no selo: o da cantora e o da banda de apoio, juntos, como sociedade — coisa rara na época.",
+     "referencia": "Fato real: o álbum é creditado a 'Rita Lee & Tutti Frutti', sociedade rara entre cantora e banda no Brasil de 1975.",
+     "efeito_grade": {
+      "reforca": [
+       "fruto-proibido"
+      ],
+      "em_duvida": [],
+      "elimina": [],
+      "nota": "Fecha o álbum; o esconderijo se resolve no camarim."
+     }
+    }
+   ],
+   "interrogatorio": {
+    "personagem": "Vampira",
+    "quando": "entre a pista 2 e a pista 3",
+    "perguntas": [
+     {
+      "id": "pergunta-01",
+      "pergunta": "Vampira, você viu quem tirou o disco da prateleira?",
+      "resposta": "Vi um vulto de unhas pintadas e pressa ensaiada, querido. Quem rouba por inveja sempre deixa cheiro de camarim.",
+      "funcao": "cor e mundo: o culpado é íntimo da Coleção, não um estranho",
+      "entrega_pista_chave": false
+     },
+     {
+      "id": "pergunta-02",
+      "pergunta": "Por que esconder justo esse disco?",
+      "resposta": "Porque ele prova uma coisa que muita gente da época não suportava: uma mulher mandando no rock — e vendendo mais que todos eles.",
+      "funcao": "aponta o tema do caso (o comando dela)",
+      "entrega_pista_chave": false
+     },
+     {
+      "id": "pergunta-03",
+      "pergunta": "Onde você esconderia um disco, se fosse você?",
+      "resposta": "Eu? Atrás de um espelho. É o único lugar desta casa onde eu nunca olho.",
+      "funcao": "a piada que entrega o esconderijo a quem prestar atenção",
+      "entrega_pista_chave": true
+     }
+    ]
+   },
+   "deducao": {
+    "instrucao": "Com a grade marcada, o jogador aponta o álbum E o esconderijo. Os dois certos = caso resolvido; o álbum certo basta para resolver, o esconderijo decide a distinção.",
+    "album": {
+     "campo": "suspeitos",
+     "opcoes": "os 6 ids da grade de suspeitos"
+    },
+    "esconderijo": {
+     "opcoes": [
+      {
+       "id": "camarim-espelho",
+       "texto": "Atrás do espelho do camarim da Vampira"
+      },
+      {
+       "id": "vitrola-sala",
+       "texto": "Embaixo da vitrola da sala de escuta"
+      },
+      {
+       "id": "capa-de-outro",
+       "texto": "Dentro da capa de um disco dos Secos & Molhados"
+      },
+      {
+       "id": "caixa-maquiagem",
+       "texto": "Na caixa de maquiagem da Criatura"
+      }
+     ]
+    }
+   },
+   "solucao": {
+    "album_id": "fruto-proibido",
+    "esconderijo_id": "camarim-espelho",
+    "justificativa": "Fruto Proibido (1975), de Rita Lee & Tutti Frutti: groove soul/funk, a ovelha negra, dois nomes no selo. Escondido atrás do espelho do camarim — onde a narradora nunca olha."
+   },
+   "desfechos": {
+    "acerto": {
+     "texto_cena": "A Vampira desliza o espelho do camarim para o lado, sem tocar no disco — deixa que você pegue. 'Fruto Proibido', ela lê, com um meio-sorriso. 'Esconderam a rainha atrás do meu espelho. Admito: é o único trono da casa que eu respeito.' O disco volta para a prateleira sob o olhar dela, que finge não se importar e falha.",
+     "historia_real": "Fruto Proibido (1975) é o quarto disco solo de Rita Lee e o segundo com a Tutti Frutti. Gravado com produção de Andy Mills, traz 'Ovelha Negra', 'Agora Só Falta Você', 'Esse Tal de Roque Enrow' e 'Fruto Proibido'. É considerado o disco que consolidou o rock cantado por uma mulher no comando no Brasil — Rita viria a ser a artista de rock mais popular do país, e a 'ovelha negra' virou seu título de honra.",
+     "destino_site": {
+      "tipo": "pagina_do_album",
+      "url": null,
+      "status": "a preencher pela operação",
+      "nota": "Não há hoje matéria nem página de Rita Lee ou de Fruto Proibido no site; vira encomenda de matéria quando a operação pautar.",
+      "captura": "Bloco do Bilhete/Clube no molde dos outros jogos: 'o próximo caso chega primeiro pra quem é da matilha'."
+     }
+    },
+    "erro": {
+     "custo_cafes": 1,
+     "texto": "A Vampira examina as unhas, sem pressa e sem castigo: 'Não foi esse, querido. Até eu, que não durmo, perderia a paciência com esse palpite. Toma um café e tenta de novo.'",
+     "alternativas": "Sem café, o jogador pode comprar uma dica por 8 Palhetas e tentar de novo, ou recomeçar o caso sem punição."
+    }
+   },
+   "mecanica": {
+    "cafes_por_caso": 3,
+    "custo_dica_palhetas": 8,
+    "custo_erro_deducao_cafes": 1,
+    "grade_suspeitos": 6,
+    "quem_marca_a_grade": "jogador",
+    "pista_falsa": false,
+    "nota_pista_falsa": "A pista falsa só entra a partir do caso 3 (decisão de dificuldade ainda pendente com o Evandro).",
+    "sem_cafe": "o caso recomeça, sem punição fora dele"
+   },
+   "dica_texto": "A Vampira examina as unhas, entediada com a dúvida: 'Esse aí não tem fome suficiente, querido. Risca.'",
+   "recompensas": {
+    "caso": 25,
+    "perfeito": 10,
+    "nota": "mesma tabela do caso 1: detetive-caso 25 (1x por caso), detetive-perfeito 10 (sem dica paga)"
+   },
+   "modo_rapido": {
+    "nome": "Caso do Dia",
+    "descricao": "Versão diária e curta do mesmo motor, derivada deste caso.",
+    "duracao_alvo": "1 minuto",
+    "reducao": {
+     "abertura": "Sumiu um disco de uma mulher que mandava numa banda inteira, querido. Quatro suspeitos, duas pistas: aponta qual é — a noite é longa, mas você tem um minuto.",
+     "suspeitos": {
+      "de": 6,
+      "para": 4,
+      "mantidos": [
+       "fruto-proibido",
+       "secos-molhados",
+       "novo-aeon",
+       "racional"
+      ]
+     },
+     "pistas": {
+      "de": 4,
+      "para": 2,
+      "mantidas": [
+       "pista-01",
+       "pista-02"
+      ]
+     },
+     "interrogatorio": "cortado",
+     "deducao": "só o álbum; o esconderijo é revelado no desfecho, sem palpite",
+     "recompensa_palhetas": 10,
+     "recompensa_status": "mesma decisão do caso 1 (Evandro, 14/12/2026): 10 palhetas, 1x por dia, sem bônus"
+    }
+   }
   }
  ]
 }
