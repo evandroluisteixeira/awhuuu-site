@@ -17,7 +17,13 @@ SEMANAIS = {
     "precos.yml": [(0, 10), (3, 10)],
     "bilhete.yml": [(2, 13)],
     "bonde.yml": [(3, 13)],
+    "shopee-precos.yml": [(0, 10), (3, 10)],
+    "shopee.yml": [(0, 10)],
 }
+# grupo de fila de cada robô (concurrency.group no workflow). Cada grupo guarda só uma rodada na espera,
+# então o vigia dispara no máximo um robô por grupo a cada chamada.
+GRUPO = {"garimpo.yml": "dados-do-site", "precos.yml": "dados-do-site",
+         "shopee-precos.yml": "shopee", "shopee.yml": "shopee"}
 TOLERANCIA = dt.timedelta(minutes=50)  # dá tempo ao agendamento do próprio GitHub
 VALIDADE = dt.timedelta(days=2)        # rodada atrasada demais perde o sentido: espera a da semana seguinte
 
@@ -44,7 +50,11 @@ def gh(*args):
 
 def main():
     agora = dt.datetime.now(dt.timezone.utc)
+    grupos_usados = set()
     for wf, horas in SEMANAIS.items():
+        grupo = GRUPO.get(wf, "dados-do-site")
+        if grupo in grupos_usados:
+            continue
         devida = max(ultima_hora(agora, d, h) for d, h in horas)
         if not (TOLERANCIA <= agora - devida <= VALIDADE):
             continue
@@ -63,8 +73,8 @@ def main():
             continue
         r = gh("workflow", "run", wf, "--repo", REPO, "--ref", "main")
         print(f"{wf}: não rodou desde {devida:%d/%m %H:%M} UTC; disparado ({'ok' if r.returncode == 0 else r.stderr.strip()[:120]})")
-        # um por vez: o grupo dados-do-site guarda só uma rodada na espera, e a mais nova cancela a anterior
-        return
+        # um por grupo: cada grupo guarda só uma rodada na espera, e a mais nova cancela a anterior
+        grupos_usados.add(grupo)
 
 
 if __name__ == "__main__":
