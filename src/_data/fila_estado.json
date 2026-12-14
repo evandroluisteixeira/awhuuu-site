@@ -603,6 +603,21 @@
    "situacao": "no_buffer",
    "buffer": "6b1f1897cc218f1d97cf5284",
    "em": "2026-12-13T19:13-03:00"
+  },
+  "avulso:20261214T1800:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b1f4c06cc218f1d97ddfc80",
+   "em": "2026-12-13T22:53-03:00"
+  },
+  "materia:the-number-of-the-beast:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b1f4c07cc218f1d97ddfc82",
+   "em": "2026-12-13T22:53-03:00"
+  },
+  "avulso:20261217T1000:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b1f4c07409ff95798a526f0",
+   "em": "2026-12-13T22:53-03:00"
   }
  }
 }
