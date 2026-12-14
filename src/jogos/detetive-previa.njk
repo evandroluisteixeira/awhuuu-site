@@ -1,0 +1,29 @@
+---
+layout: base.njk
+title: Detetive Musical (prévia)
+permalink: /jogos/detetive-musical/previa/
+noindex: true
+eleventyExcludeFromCollections: true
+descricao: Um disco sumiu da Coleção. Leia as pistas, marque os suspeitos e aponte o álbum e o esconderijo.
+---
+{#- PRÉVIA do Detetive Musical (14/12/2026, Claude). Pacote e virada: jogos/propostas/detetive/LEIA.md no awhuuu-cerebro. -#}
+{%- set previa = true %}
+{%- set jcTitulo = "Detetive Musical" %}{% set jcImagem = "/img/personagens/bruxa.webp" %}
+{%- set jcTexto = "Um disco sumiu da Coleção. Você lê as pistas, marca os suspeitos e aponta o álbum e o esconderijo." %}
+{% include "jogo-cab.njk" %}
+<section class="secao jogo-palco">
+  <div class="faixa jogo">
+    <p class="previa-aviso"><b>Prévia.</b> É o motor do Detetive com o caso nº 1 do Muse, sem mudar o texto dele. As capas dos suspeitos já são ilustrações da casa, feitas pelo Muse (14/12) — capa real de disco tem dono, então cada uma evoca o álbum sem copiar a original. O Caso do Dia, a versão de 1 minuto, está em <a href="?modo=rapido">?modo=rapido</a>. As <a href="/jogos/palhetas/previa/">Palhetas</a> aqui são as de teste.</p>
+    <script>
+window.DET_ARTE = { capas: {
+  'acabou-chorare': '/img/detetive/acabou-chorare.webp',
+  'clube-da-esquina': '/img/detetive/clube-da-esquina.webp',
+  'transa': '/img/detetive/transa.webp',
+  'india': '/img/detetive/india.webp',
+  'krig-ha-bandolo': '/img/detetive/krig-ha-bandolo.webp',
+  'a-tabua-de-esmeralda': '/img/detetive/a-tabua-de-esmeralda.webp'
+} };
+</script>
+{% include "detetive-ui.njk" %}
+  </div>
+</section>

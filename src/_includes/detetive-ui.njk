@@ -1,0 +1,14 @@
+{#- Interface do Detetive Musical (motor v1, 14/12/2026, Claude). Precisa de: detetive_casos; opcional: previa -#}
+<link rel="stylesheet" href="/css/jogo-kit.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/palhetas.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/detetive.css?v={{ versao }}">
+<p class="kit-linha"><a class="plt-selo" data-palhetas href="{{ '/jogos/palhetas/previa/' if previa else '/jogos/palhetas/' }}" title="Suas palhetas: ver a carteira"></a><button type="button" class="kit-som" id="kit-som" aria-pressed="false">som</button></p>
+<div id="det" class="dt-jogo"><noscript><p>O Detetive Musical precisa de JavaScript ligado.</p></noscript></div>
+<div id="det-social"></div>
+<script>{% if previa %}window.JOGO_PREVIA=true;{% endif %}window.DET_CASOS={{ detetive_casos | dump | safe }};</script>
+<script src="/js/cartao.js?v={{ versao }}"></script>
+<script src="/js/jogo-social.js?v={{ versao }}"></script>
+<script src="/js/jogo-kit.js?v={{ versao }}"></script>
+<script>window.PALHETA_ICONE="/img/palheta.svg";</script>
+<script src="/js/palhetas.js?v={{ versao }}"></script>
+<script src="/js/detetive.js?v={{ versao }}"></script>

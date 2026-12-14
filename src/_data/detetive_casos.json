@@ -1,0 +1,299 @@
+{
+ "nota": "Claude 14/12/2026: cada caso é o JSON do pacote do Muse, sem mudanças. Caso novo = mais um item na lista.",
+ "casos": [
+  {
+   "abertura": {
+    "formato_sugerido": "texto ilustrado com o retrato da Bruxa (v5)",
+    "texto": "Eu conheço cada disco da Coleção pelo cheiro da capa, meu bem. Então, quando amanheceu com a maré baixa e um vão na prateleira, eu senti na hora: faltava um. Um disco brasileiro, do começo dos anos setenta — a prova viva de que estilo é só um lugar onde a música pousa. Ele não foi roubado: foi escondido. E quem esconde, deixa rastro. Pega teu caderno: são seis suspeitos. Eu conto o resto no caminho."
+   },
+   "deducao": {
+    "album": {
+     "campo": "suspeitos",
+     "opcoes": "os 6 ids da grade de suspeitos"
+    },
+    "esconderijo": {
+     "opcoes": [
+      {
+       "id": "prateleira-samba",
+       "texto": "Na prateleira mais alta da loja, junto dos discos de samba"
+      },
+      {
+       "id": "case-violao-bruxa",
+       "texto": "Dentro da case de violão da Bruxa"
+      },
+      {
+       "id": "discos-importados",
+       "texto": "Embaixo dos discos de rock importado"
+      },
+      {
+       "id": "capa-trocada",
+       "texto": "Dentro da capa de outro disco, com o vinil trocado"
+      }
+     ]
+    },
+    "instrucao": "Com a grade marcada, o jogador aponta o álbum E o esconderijo. Os dois certos = resolvido com distinção; só o álbum = resolvido."
+   },
+   "desfechos": {
+    "acerto": {
+     "destino_site": {
+      "captura": "Bloco do Bilhete/Clube no molde dos outros jogos: 'o próximo caso chega primeiro pra quem é da matilha'.",
+      "nota": "Não há hoje matéria nem página /p/ de Novos Baianos ou de Acabou Chorare no site (conferido nos dados em 13/12/2026). Pelo desenho do jogo, o caso vira encomenda de matéria pra operação; quando a página existir, preencher a url aqui.",
+      "status": "a preencher pela operação",
+      "tipo": "pagina_do_album",
+      "url": null
+     },
+     "historia_real": "Acabou Chorare (1972) é o segundo disco dos Novos Baianos e nasceu de uma virada: depois da visita de João Gilberto à casa comunitária da banda em Botafogo, o grupo trocou a psicodelia importada pelas raízes brasileiras — sem largar a guitarra elétrica de Pepeu Gomes. O disco abre com 'Brasil Pandeiro', de Assis Valente, e mistura samba, choro, baião e rock como ninguém tinha feito. Em 2007, a Rolling Stone Brasil o elegeu o maior álbum brasileiro de todos os tempos.",
+     "texto_cena": "A Bruxa abre a case do violão devagar, como quem abre um segredo que já sabia. Lá dentro, dormindo sobre o veludo, está ele: Acabou Chorare, Novos Baianos, 1972. 'Eu não disse?', ela sorri, tirando o disco com as duas mãos. 'Estilo é só um lugar onde a música pousa — e este aqui pousou em todo lugar ao mesmo tempo.' Caso encerrado. O disco volta pra Coleção, e o selo O Pouso do Samba entra no teu mural."
+    },
+    "erro": {
+     "alternativas": "Sem café, o jogador pode comprar uma dica por 8 Palhetas e tentar de novo, ou recomeçar o caso do zero, sem perder nada fora dele.",
+     "custo_cafes": 1,
+     "texto": "A Bruxa balança a cabeça, sem pressa e sem castigo: 'Não foi esse, meu bem. Volta na grade, relê as pistas com o ouvido — o disco certo está cantando nelas.'"
+    }
+   },
+   "dificuldade": 1,
+   "id": "detetive-caso-01",
+   "interrogatorio": {
+    "perguntas": [
+     {
+      "entrega_pista_chave": false,
+      "funcao": "cor e mundo: o culpado é íntimo da Coleção, não um estranho",
+      "id": "pergunta-01",
+      "pergunta": "Bruxa, você viu quem tirou o disco da prateleira?",
+      "resposta": "Vi a maré baixar e ouvi corda de violão onde não devia ter corda nenhuma. Quem escondeu conhecia a Coleção por dentro — e conhecia o disco pelo nome. Isso, meu bem, é tudo o que a noite me contou."
+     },
+     {
+      "entrega_pista_chave": true,
+      "funcao": "meia pista oficial do desenho: reforça o eixo samba/violão e aponta pros suspeitos nº 1 (Acabou Chorare) e nº 6 (A Tábua de Esmeralda) — socorro pra quem travou na pista 2",
+      "id": "pergunta-02",
+      "pergunta": "O que esse disco tem de tão especial no violão?",
+      "resposta": "Disco brasileiro dessa época com violão bonito assim? Metade do caminho é o violão. A outra metade é saber onde ele pousou. Procura quem fez do violão uma roda de samba sem perder a alma de roqueiro."
+     },
+     {
+      "entrega_pista_chave": false,
+      "funcao": "charme e uma sombra de dica do esconderijo, sem entregar a resposta",
+      "id": "pergunta-03",
+      "pergunta": "Se fosse você, onde esconderia um disco amado?",
+      "resposta": "Eu guardo o que eu amo perto do que toca. Mas isso é mania minha, meu bem — não toma por confissão."
+     }
+    ],
+    "personagem": "Bruxa",
+    "quando": "entre a pista 2 e a pista 3"
+   },
+   "jogo": "detetive-musical",
+   "mecanica": {
+    "cafes_por_caso": 3,
+    "custo_dica_palhetas": 8,
+    "custo_erro_deducao_cafes": 1,
+    "grade_suspeitos": 6,
+    "nota_pista_falsa": "A pista falsa só entra a partir do caso 3 (decisão de dificuldade ainda pendente com o Evandro).",
+    "pista_falsa": false,
+    "quem_marca_a_grade": "jogador",
+    "sem_cafe": "o caso recomeça, sem punição fora dele"
+   },
+   "modo_rapido": {
+    "descricao": "Versão diária e curta do mesmo motor, derivada deste caso: é a forma que substitui a adivinhação seca da Banda do Dia.",
+    "duracao_alvo": "1 minuto",
+    "nome": "Caso do Dia",
+    "reducao": {
+     "abertura": "Um vão amanheceu na prateleira, meu bem — e eu conheço cada disco da Coleção pelo cheiro da capa. São quatro suspeitos e duas pistas: aponta o disco que sumiu.",
+     "deducao": "só o álbum; o esconderijo é revelado no desfecho, sem palpite",
+     "interrogatorio": "cortado",
+     "pistas": {
+      "de": 4,
+      "mantidas": [
+       "pista-01",
+       "pista-02"
+      ],
+      "para": 2
+     },
+     "recompensa_palhetas": 10,
+     "recompensa_status": "decidido pelo Evandro em 14/12/2026: 10 palhetas, 1x por dia, sem bônus de perfeito (linha detetive-caso-do-dia)",
+     "suspeitos": {
+      "de": 6,
+      "mantidos": [
+       "acabou-chorare",
+       "clube-da-esquina",
+       "krig-ha-bandolo",
+       "a-tabua-de-esmeralda"
+      ],
+      "para": 4
+     }
+    }
+   },
+   "narradora": {
+    "nota_ficha_canonica": "Bruxa do retrato oficial v5: violão, píer, Ponte Hercílio Luz ao fundo (Florianópolis/Itaguaçu). Nenhum elemento de outro personagem (sem costuras, sem tachas, sem osciloscópio etc.).",
+    "nota_mecanica": "Sem detetive fixo: quem investiga é o jogador. A Bruxa conta o caso e responde ao interrogatório.",
+    "papel": "narradora e testemunha do caso",
+    "personagem": "Bruxa"
+   },
+   "numero": 1,
+   "pistas": [
+    {
+     "efeito_grade": {
+      "elimina": [
+       "clube-da-esquina"
+      ],
+      "em_duvida": [
+       "transa",
+       "india"
+      ],
+      "nota": "A pista diz o fato (a base é o samba); quem marca a grade é o jogador.",
+      "reforca": [
+       "acabou-chorare",
+       "krig-ha-bandolo",
+       "a-tabua-de-esmeralda"
+      ]
+     },
+     "id": "pista-01",
+     "ordem": 1,
+     "referencia": "Fato real: a espinha rítmica de Acabou Chorare é o samba, sobre o qual a banda pousa rock, choro e baião. Clube da Esquina, de base MPB/jazz/progressiva, não tem o samba como ritmo-mestre.",
+     "texto": "Antes de qualquer guitarra, este disco nasce de um instrumento de percussão e de uma roda. O ritmo que manda nele é o samba — a guitarra chegou depois, pediu licença e aprendeu a tocar.",
+     "titulo": "O estilo de origem"
+    },
+    {
+     "efeito_grade": {
+      "elimina": [
+       "transa",
+       "india",
+       "krig-ha-bandolo",
+       "a-tabua-de-esmeralda"
+      ],
+      "em_duvida": [],
+      "nota": "Sobra um suspeito — mas o caso pede confirmação antes da dedução; as pistas 3 e 4 são a confirmação.",
+      "reforca": [
+       "acabou-chorare"
+      ]
+     },
+     "id": "pista-02",
+     "ordem": 2,
+     "referencia": "Fato real documentado: em 1972, João Gilberto visitou a casa comunitária dos Novos Baianos em Botafogo (Rio), tocou com eles e os empurrou de volta às raízes brasileiras. A virada desaguou em Acabou Chorare, lançado no mesmo ano.",
+     "texto": "Uma noite, João Gilberto apareceu na casa onde a banda morava em comunidade. Tocou a noite inteira e disse, sem precisar de discurso: voltem pro Brasil que mora dentro de vocês. O disco que a banda fez depois dessa visita mudou de rumo por causa dela.",
+     "titulo": "O visitante ilustre"
+    },
+    {
+     "efeito_grade": {
+      "elimina": [],
+      "em_duvida": [],
+      "nota": "Confirmação: nenhum outro suspeito abre com essa canção.",
+      "reforca": [
+       "acabou-chorare"
+      ]
+     },
+     "id": "pista-03",
+     "ordem": 3,
+     "referencia": "Fato real: 'Brasil Pandeiro', de Assis Valente, é a faixa de abertura de Acabou Chorare.",
+     "texto": "O disco abre com uma canção de Assis Valente escrita décadas antes, sobre o Brasil e um pandeiro — regravada como quem presta contas ao avô do samba.",
+     "titulo": "A faixa escondida"
+    },
+    {
+     "efeito_grade": {
+      "elimina": [],
+      "em_duvida": [],
+      "nota": "Confirmação final, redundante de propósito: o caso 1 é o tutorial disfarçado.",
+      "reforca": [
+       "acabou-chorare"
+      ]
+     },
+     "id": "pista-04",
+     "ordem": 4,
+     "referencia": "Fato real: Pepeu Gomes, guitarrista dos Novos Baianos, é presença central de Acabou Chorare e é rotineiramente citado entre os maiores guitarristas do Brasil.",
+     "texto": "E mesmo assim, no meio do samba, mora um dos guitarristas mais elétricos deste país — um rapaz que, anos depois, viraria sinônimo de guitarra brasileira.",
+     "titulo": "O som da guitarra"
+    }
+   ],
+   "recompensas": {
+    "bonus_pista_perfeita": 10,
+    "caso_resolvido": 25,
+    "condicao_bonus_pista_perfeita": "Resolver o caso sem gastar nenhuma dica paga.",
+    "moeda": "Palhetas",
+    "selo": {
+     "descricao": "Selo do caso nº 1 do Detetive Musical — entra na fileira do Detetive na página de Selos.",
+     "id": "selo-caso-01",
+     "nome": "O Pouso do Samba"
+    }
+   },
+   "solucao": {
+    "album_id": "acabou-chorare",
+    "esconderijo_id": "case-violao-bruxa",
+    "justificativa_esconderijo": "Quem esconde um disco de violão, esconde junto de um violão."
+   },
+   "suspeitos": [
+    {
+     "ano": 1972,
+     "artista": "Novos Baianos",
+     "disco": "Acabou Chorare",
+     "estilos": [
+      "samba",
+      "rock",
+      "choro",
+      "baião"
+     ],
+     "ficha": "Uma comunidade inteira morando junta e um violão que nunca descansa.",
+     "id": "acabou-chorare"
+    },
+    {
+     "ano": 1972,
+     "artista": "Milton Nascimento & Lô Borges",
+     "disco": "Clube da Esquina",
+     "estilos": [
+      "MPB",
+      "jazz",
+      "rock progressivo"
+     ],
+     "ficha": "Minas Gerais olhando pro mundo, com harmonia de outro planeta.",
+     "id": "clube-da-esquina"
+    },
+    {
+     "ano": 1972,
+     "artista": "Caetano Veloso",
+     "disco": "Transa",
+     "estilos": [
+      "MPB",
+      "rock",
+      "exílio"
+     ],
+     "ficha": "Gravado em Londres, com a cabeça e o coração no Brasil.",
+     "id": "transa"
+    },
+    {
+     "ano": 1973,
+     "artista": "Gal Costa",
+     "disco": "Índia",
+     "estilos": [
+      "MPB",
+      "tropicalismo tardio"
+     ],
+     "ficha": "A voz mais cristalina do país em clima de despedida da tropicália.",
+     "id": "india"
+    },
+    {
+     "ano": 1973,
+     "artista": "Raul Seixas",
+     "disco": "Krig-ha, Bandolo!",
+     "estilos": [
+      "rock",
+      "baião"
+     ],
+     "ficha": "Um grito de guerra de gibi misturando rock'n'roll com Nordeste.",
+     "id": "krig-ha-bandolo"
+    },
+    {
+     "ano": 1974,
+     "artista": "Jorge Ben",
+     "disco": "A Tábua de Esmeralda",
+     "estilos": [
+      "samba-rock",
+      "alquimia"
+     ],
+     "ficha": "Samba-rock com tratados de alquimia escondidos nas letras.",
+     "id": "a-tabua-de-esmeralda"
+    }
+   ],
+   "temporada": 1,
+   "titulo": "O disco que juntou o samba e o rock",
+   "versao_pacote": 1,
+   "dica_texto": "A Bruxa sopra, sem nem olhar pra prateleira: 'Esse aí eu garanto, meu bem — não foi ele. Risca sem dó.'"
+  }
+ ]
+}
