@@ -23,3 +23,11 @@
 .rol-regras { margin-top: 1.2rem; }
 .rol-regras ul { margin: 0.4rem 0 0 1.1rem; }
 @media (prefers-reduced-motion: reduce) { #rol-gira { transition: none; } }
+
+/* Missões do dia (v2, 14/12/2026) */
+.rol-missoes { margin-top: 1rem; border-top: 1px dashed rgba(217,158,98,.4); padding-top: 0.7rem; }
+.rol-missao { display: flex; gap: 0.6rem; align-items: baseline; margin: 0.3rem 0; }
+.rol-missao span:first-child { flex: 1; }
+.rol-missao-prog { font-family: "Space Mono", monospace; font-size: 0.8rem; color: #D99E62; }
+.rol-missao b { color: #F4D49A; }
+.rol-missao.feita { opacity: 0.65; }

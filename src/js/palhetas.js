@@ -26,6 +26,7 @@
     "detetive-perfeito":{ base: 10, rotulo: "Caso sem dica no Detetive Musical", unica: true },
     "detetive-caso-do-dia": { base: 10, rotulo: "Caso do Dia no Detetive Musical", teto_dia: 1 }, // proposta do Muse, sim do Evandro 14/12
     "roleta-premio":    { base: 0, rotulo: "Prêmio da Roleta da Matilha", bonus: function (c) { return Math.max(0, c.valor | 0); } }, // prêmio variável, sempre sob o teto do dia
+    "roleta-missao":    { base: 0, rotulo: "Missão da Roleta cumprida", teto_dia: 3, bonus: function (c) { return Math.max(0, c.valor | 0); } }, // missões do dia da Roleta (v2, 14/12)
     "memoria-par":      { base: 1, rotulo: "Par na Memória da Matilha", teto_dia: 16 },
     "memoria-partida":  { base: 5, rotulo: "Partida completa na Memória da Matilha", teto_dia: 2 },
     "copa-voto":        { base: 1, rotulo: "Voto na Copa do Rock", teto_dia: 4, unica: true },
@@ -36,8 +37,8 @@
   };
   // id: { preco, rotulo, tipo: "consumo" (some ao usar) | "permanente" (fica do jogador) }
   var TABELA_GASTO = {
-    "jukebox-play":     { preco: 3, rotulo: "Tocar uma faixa no jukebox", tipo: "consumo" },
-    "jukebox-rara":     { preco: 60, rotulo: "Destravar faixa rara", tipo: "permanente" },
+    "jukebox-play":     { preco: 0, rotulo: "Tocar uma faixa no jukebox", tipo: "consumo" },
+    "jukebox-rara":     { preco: 0, rotulo: "Destravar faixa rara", tipo: "permanente" },
     "estrada-continuar":{ preco: 15, rotulo: "Continuar na Estrada 666", tipo: "consumo" },
     "quadrinho-cap":    { preco: 45, rotulo: "Capítulo do quadrinho", tipo: "permanente" },
     "ficha-completa":   { preco: 30, rotulo: "Ficha completa de personagem", tipo: "permanente" },
@@ -124,9 +125,9 @@
     if (e.saldo < g.preco) return false;
     e.saldo -= g.preco;
     if (g.tipo === "permanente") e.destraves[item + ":" + id] = hojeBR();
-    anota(e, -g.preco, rotulo || g.rotulo);
+    if (g.preco > 0) anota(e, -g.preco, rotulo || g.rotulo);
     grava(e);
-    aviso("−" + g.preco, rotulo || g.rotulo, false);
+    if (g.preco > 0) aviso("−" + g.preco, rotulo || g.rotulo, false);
     return true;
   }
 

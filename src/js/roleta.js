@@ -84,10 +84,55 @@
     return s;
   }
 
+  // --- missões do dia (v2, 14/12/2026): propósito e recompensa além do prêmio ---
+  function leLS(k, pad) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? pad : v; } catch (e) { return pad; } }
+  function guardaLS(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  var MISSOES = [
+    { k: "personagem", nome: "Acertar um personagem", valor: 10 },
+    { k: "giros", nome: "Girar 5 vezes hoje", valor: 15, meta: 5 },
+    { k: "lua", nome: "Parar na Lua Cheia", valor: 25 }
+  ];
+  function diaBR() { return new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10); }
+  function missoes() {
+    var m = leLS("awhuuu-roleta-missoes", null);
+    if (!m || m.dia !== diaBR()) m = { dia: diaBR(), giros: 0, personagem: false, lua: false, pagas: {} };
+    return m;
+  }
+  function missoesHTML() {
+    var m = missoes();
+    return '<div class="rol-missoes" id="rol-missoes"><p class="rol-rotulo">Missões de hoje (pagam em palhetas)</p>' +
+      MISSOES.map(function (ms) {
+        var feita = !!m.pagas[ms.k];
+        var prog = ms.k === "giros" ? Math.min(m.giros, ms.meta) + "/" + ms.meta : (ms.k === "personagem" ? (m.personagem ? "1/1" : "0/1") : (m.lua ? "1/1" : "0/1"));
+        return '<p class="rol-missao' + (feita ? " feita" : "") + '"><span>' + (feita ? "✓ " : "") + ms.nome + '</span><span class="rol-missao-prog">' + prog + '</span><b>+' + ms.valor + '</b></p>';
+      }).join("") + '</div>';
+  }
+  function pintaMissoes() { var el = document.getElementById("rol-missoes"); if (el) el.outerHTML = missoesHTML(); }
+  function registraMissoes(seg, premio) {
+    var m = missoes(); m.giros++;
+    if (seg.k === "lua") m.lua = true;
+    if (premio > 0 && seg.k === est.alvo) m.personagem = true;
+    var novas = [];
+    MISSOES.forEach(function (ms) {
+      if (m.pagas[ms.k]) return;
+      var ok = ms.k === "giros" ? m.giros >= ms.meta : ms.k === "personagem" ? m.personagem : m.lua;
+      if (ok) { m.pagas[ms.k] = 1; novas.push(ms); }
+    });
+    guardaLS("awhuuu-roleta-missoes", m);
+    return novas;
+  }
+  // --- música de bar: começa no primeiro toque, abaixa durante o giro ---
+  var musica = null;
+  function comecaMusica() {
+    if (musica || mudo()) return;
+    try { musica = new Audio("/audio/roleta-bar.mp3"); musica.loop = true; musica.volume = 0.22; var pr = musica.play(); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {}
+  }
+  document.addEventListener("pointerdown", comecaMusica);
+
   function monta() {
     box.innerHTML =
       '<div class="rol-palco"><div class="rol-marcador" aria-hidden="true"></div><div id="rol-gira">' + rodaSVG() + '</div></div>' +
-      '<p class="rol-resultado" id="rol-resultado" aria-live="polite">Escolhe a ficha, escolhe onde apostar e gira. A roda decide; a casa cobra o pedágio.</p>' +
+      '<p class="rol-resultado" id="rol-resultado" aria-live="polite">① Escolhe a ficha ② escolhe onde apostar ③ gira. Aqui palheta vira mais palheta: é o caixa pra juntar o que a Vitrine pede.</p>' +
       '<div class="rol-painel">' +
         '<p class="rol-rotulo">Ficha</p><p class="rol-fichas">' +
           [5, 10, 20].map(function (v) { return '<button type="button" class="rol-ficha" data-v="' + v + '"' + (est.ficha === v ? " aria-pressed=\"true\"" : "") + '>' + v + '</button>'; }).join("") + '</p>' +
@@ -98,11 +143,13 @@
         '<p><button type="button" class="botao rol-girar" id="rol-girar">Girar a roda</button></p>' +
         '<p class="miudo" id="rol-aviso"></p>' +
       '</div>' +
+      missoesHTML() +
       '<details class="rol-regras"><summary>Como funciona</summary><ul>' +
       '<li>A roda tem 12 casas: os cinco da matilha aparecem duas vezes cada, a <b>Lua Cheia</b> uma, a <b>Caveira</b> uma.</li>' +
       '<li>Apostar num personagem paga <b>4×</b> a ficha; no <b>osso</b> (6 casas), <b>1,5×</b>; no <b>vermelho</b> (4 casas), <b>2×</b>; na <b>Lua Cheia</b>, <b>10×</b>.</li>' +
       '<li>Os pagamentos ficam um pouco abaixo da chance justa: é o pedágio da casa, que faz as palhetas circularem sem inflacionar.</li>' +
       '<li>Prêmio entra como ganho de jogo: vale o <b>teto de 60 palhetas de ganho por dia</b> do site. Palheta não se compra — só se ganha jogando.</li>' +
+      '<li><b>Pra que serve:</b> é o único lugar onde palheta vira mais palheta — o atalho (com risco) pra juntar o que a Vitrine pede: gibi (45), ficha completa (30) e arte da casa (20). As <b>missões do dia</b> pagam bônus por jogar.</li>' +
       '</ul></details>';
     box.querySelectorAll(".rol-ficha").forEach(function (b) { b.onclick = function () { est.ficha = +b.dataset.v; monta(); }; });
     box.querySelectorAll(".rol-alvo").forEach(function (b) { b.onclick = function () { est.alvo = b.dataset.k; box.querySelectorAll(".rol-alvo").forEach(function (x) { x.classList.toggle("sel", x === b); }); atualiza(); }; });
@@ -127,7 +174,7 @@
     if (est.girando || !est.alvo || !P) return;
     var item = "roleta-" + est.ficha;
     if (!P.gasta(item)) { atualiza(); return; }
-    est.girando = true; atualiza();
+    est.girando = true; atualiza(); if (musica) musica.volume = 0.07;
     var res = document.getElementById("rol-resultado");
     res.textContent = "A roda gira…";
     var idx = Math.floor(Math.random() * 12), seg = SEG[idx];
@@ -162,6 +209,15 @@
     else if (pago > 0) txt = "Parou em " + seg.nome + "! +" + pago + " palhetas pra sua carteira." + (teto ? " (O teto de ganhos do dia aparou o prêmio.)" : "");
     else if (premio > 0) txt = "Parou em " + seg.nome + " e você acertou — mas o teto de ganhos do dia já fechou, então o prêmio não entrou. Volta amanhã.";
     else txt = "Parou em " + seg.nome + ". Não foi dessa vez — a roda continua girando pra quem tiver ficha.";
+    var novas = registraMissoes(seg, premio);
+    if (novas.length) {
+      var bonus = 0;
+      novas.forEach(function (ms) { var r = P.ganha("roleta-missao", { valor: ms.valor, rotulo: "Missão da Roleta: " + ms.nome }); if (r && r.pago) bonus += r.pago; });
+      txt += " Missão cumprida: " + novas.map(function (ms) { return ms.nome; }).join(" · ") + (bonus > 0 ? " (+" + bonus + " palhetas de bônus)." : " (bônus aparado pelo teto do dia).");
+      fanfarra([784, 988, 1175], "triangle", 0.12);
+    }
+    pintaMissoes();
+    if (musica) musica.volume = 0.22;
     res.textContent = txt;
     if (P && P.partida) P.partida("roleta-matilha", {});
     atualiza();
