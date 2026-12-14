@@ -19,6 +19,8 @@ descricao: A carteira de Palhetas, a moeda dos jogos do Awhuuu!. Ganhe jogando e
     <p class="miudo" id="plt-seq"></p>
     <p class="chamada-pag">Suas Palhetas moram neste aparelho. Se trocar de celular ou limpar o navegador, elas vão embora.</p>
 
+    <div id="conta-matilha" class="conta-matilha"></div>
+
     <h2 class="rotulo">Como ganhar</h2>
     <table class="plt-tabela">
       <tr><td>Primeira partida em cada jogo (uma vez só)</td><td>10</td></tr>
@@ -59,6 +61,9 @@ descricao: A carteira de Palhetas, a moeda dos jogos do Awhuuu!. Ganhe jogando e
 <script>window.AW_DESTRAVES={{ destraves | dump | safe }};</script>
 <script src="/js/jogo-kit.js?v={{ versao }}"></script>
 <script src="/js/destraves.js?v={{ versao }}"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script>window.AW_SUPABASE={url:{{ clube.formulario.supabase_url | dump | safe }},chave:{{ clube.formulario.chave_publica | dump | safe }}};</script>
+<script src="/js/conta.js?v={{ versao }}"></script>
 <script>
 (function () {
   var P = window.Palhetas; if (!P) return;
