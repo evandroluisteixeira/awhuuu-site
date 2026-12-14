@@ -80,14 +80,15 @@
     },
     {
       "slot": "D2",
-      "titulo": "Faixa-surpresa de lua cheia",
+      "titulo": "Uivo de Lua Cheia",
       "jogo": "Rotativa",
       "url_jogo": null,
       "tipo": "rara",
-      "audio": null,
-      "capa": null,
+      "audio": "/audio/lua-cheia.mp3",
+      "capa": "/img/jukebox/lua-cheia.webp",
       "lua_cheia": true,
-      "jogo_id": null
+      "jogo_id": null,
+      "audio_ogg": "/audio/lua-cheia.ogg"
     }
   ]
 }
