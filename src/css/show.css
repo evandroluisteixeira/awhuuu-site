@@ -64,3 +64,16 @@
 }
 @media (max-width:560px){.sh-opcoes{grid-template-columns:1fr}.sh-trinca{gap:10px}}
 @media (prefers-reduced-motion:reduce){.sh-cena,.sh-seg.quente,.sh-op.sh-travada{animation:none!important}.sh-relogio span{transition:none}}
+
+/* suspense + transições do apresentador (pedido do Evandro, 14/12) */
+.sh-suspense{text-align:center;padding:48px 16px;animation:pqEntra .35s ease-out}
+.sh-valendo-grande{font-size:clamp(28px,5vw,44px);margin:12px 0;animation:shSuspense 1.6s ease-in-out}
+.sh-valendo-grande b{color:var(--sepia)}
+@keyframes shSuspense{0%{opacity:0;transform:scale(.94)}35%{opacity:1}70%{transform:scale(1.03)}100%{transform:none}}
+.sh-apres.fala img{animation:shFala 2.4s ease-in-out infinite}
+.sh-apres.feliz img{animation:shFeliz .6s ease-out}
+.sh-apres.triste img{animation:shTriste .8s ease-out}
+@keyframes shFala{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes shFeliz{0%{transform:translateY(0)}40%{transform:translateY(-10px) rotate(-1deg)}100%{transform:none}}
+@keyframes shTriste{0%{transform:none}100%{transform:translateY(6px) rotate(1deg)}}
+@media (prefers-reduced-motion:reduce){.sh-suspense,.sh-valendo-grande,.sh-apres.fala img,.sh-apres.feliz img,.sh-apres.triste img{animation:none!important}}

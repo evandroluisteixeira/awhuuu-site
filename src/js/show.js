@@ -72,6 +72,22 @@
   function paraTrilha() { if (faixa) { try { faixa.pause(); } catch (e) {} } faixa = null; faixaNome = ""; }
   var som = function (n) { if (K) K.som(n); }, vibra = function (p) { if (K) K.vibra(p); };
   document.addEventListener("click", function (ev) { if (ev.target && ev.target.id === "kit-som") setTimeout(function () { if (mudo()) paraTrilha(); }, 0); });
+  // voz do apresentador (áudios do Muse, 14/12): cada fala-chave toca a sua
+  var VOZ = window.SHOW_VOZ || {}, vozAtual = null;
+  function tocaVoz(chave) {
+    var u = VOZ[chave]; if (!u || mudo()) return;
+    try { if (vozAtual) vozAtual.pause(); vozAtual = new Audio(u); vozAtual.volume = 0.9; var pr = vozAtual.play(); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {}
+  }
+  // voz lendo a pergunta em si (áudio por id: /audio/perguntas/<id>.mp3)
+  function tocaPergunta(id) {
+    if (mudo()) return;
+    try { if (vozAtual) vozAtual.pause(); vozAtual = new Audio("/audio/perguntas/" + id + ".mp3"); vozAtual.volume = 0.95; var pr = vozAtual.play(); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {}
+  }
+  // tic-tac do relógio (arquivo do Muse já no site: /audio/show-tic-tac.mp3)
+  function ticTac() {
+    if (!SONS.tictac || mudo()) return;
+    try { var t = new Audio(SONS.tictac); t.volume = 0.55; var pr = t.play(); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {}
+  }
 
   // ---------- sorteio: sem repetir na partida e preferindo as que a pessoa não viu há pouco ----------
   function vistas() { try { return JSON.parse(ler("vistas")) || []; } catch (e) { return []; } }
@@ -106,7 +122,8 @@
     return h + "</ol>";
   }
   function fmt(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "."); }
-  function palco(conteudo, fala, humor) {
+  function palco(conteudo, fala, humor, chaveVoz) {
+    if (chaveVoz) tocaVoz(chaveVoz);
     box.innerHTML =
       '<div class="sh-palco">' +
         '<div class="sh-apres ' + (humor || "") + '"><img src="' + e_(RETRATO) + '" alt="O Morto-Vivo, apresentador do show" width="400" height="800">' +
@@ -132,11 +149,27 @@
       (rec ? '<p class="miudo">Seu recorde: ' + fmt(rec) + " pontos.</p>" : "") +
       '<p><button type="button" class="botao" id="sh-comeca">Começar o show</button></p>' +
       '<p class="miudo">Teclas: 1 a 4 (ou A a D) respondem · P para parar · Enter segue.</p>',
-      FALAS.abertura, "fala");
+      FALAS.abertura, "fala", "abertura");
     var b = document.getElementById("sh-comeca"); b.onclick = function () { som("escolha"); pergunta(); }; b.focus();
   }
 
-  function pergunta() {
+  function pergunta(semSuspense) {
+    var i0 = est.i;
+    if (!est.lista[i0]) return fim("venceu");
+    if (!semSuspense && !reduz) {
+      // suspense pedido pelo Evandro (14/12): segura a pergunta, relógio parado
+      est.modo = "suspense"; paraRelogio();
+      var chave = i0 === TOTAL - 1 ? "final" : (i0 % POR_FASE === 0 && i0 > 0 ? "fase" : "pergunta");
+      palco('<div class="sh-suspense" aria-live="polite"><p class="passo">Pergunta ' + (i0 + 1) + ' de ' + TOTAL + '</p>' +
+        '<p class="sh-valendo-grande">Valendo <b>' + fmt(ESCADA[i0]) + '</b> pontos…</p></div>',
+        FALAS[chave], "fala", chave);
+      trilha(Math.floor(i0 / POR_FASE) === FASES.length - 1 ? "climax" : "tensao");
+      setTimeout(function () { if (est.modo === "suspense" && est.i === i0) mostraPergunta(); }, 1600);
+      return;
+    }
+    mostraPergunta();
+  }
+  function mostraPergunta() {
     var i = est.i, f = FASES[Math.floor(i / POR_FASE)], q = est.lista[i];
     if (!q) return fim("venceu");
     est.modo = "pergunta"; est.q = q; est.ordem = embaralha([0, 1, 2, 3]); est.riscadas = [];
@@ -155,6 +188,11 @@
       '<p class="sh-trinca"><span>Se errar: <b>' + fmt(seErrar) + '</b></span><span>Se parar: <b>' + fmt(seParar) + '</b></span><span>Se acertar: <b>' + fmt(valendo) + "</b></span></p>" +
       '<p><button type="button" class="botao contorno sh-parar" id="sh-parar">Parar e levar ' + fmt(seParar) + " pontos</button></p>",
       i === TOTAL - 1 ? FALAS.final : (i % POR_FASE === 0 && i > 0 ? FALAS.fase : FALAS.pergunta), "fala");
+    // (a voz dessa fala já tocou no suspense; sem suspense, toca agora)
+    if (reduz) tocaVoz(i === TOTAL - 1 ? "final" : (i % POR_FASE === 0 && i > 0 ? "fase" : "pergunta"));
+    // e o Morto-Vivo lê a pergunta (um respiro depois da fala de abertura dela)
+    var qLida = q;
+    setTimeout(function () { if (est.modo === "pergunta" && est.q === qLida) tocaPergunta(qLida.id); }, 400);
     box.querySelectorAll(".sh-op").forEach(function (b) { b.onclick = function () { escolhe(b); }; });
     box.querySelectorAll(".sh-ajuda").forEach(function (b) { b.onclick = function () { usaAjuda(b.dataset.ajuda); }; });
     document.getElementById("sh-parar").onclick = parar;
@@ -170,7 +208,7 @@
     var r = resta(), fr = r / est.seg, inteiro = Math.ceil(r);
     b.style.width = (fr * 100).toFixed(1) + "%"; b.className = fr < 0.25 ? "fim" : fr < 0.5 ? "meio" : "";
     if (s) s.textContent = inteiro + " s";
-    if (inteiro !== est.ultSeg) { est.ultSeg = inteiro; if (inteiro <= 5 && inteiro > 0) { som("toque"); if (s) s.className = "sh-seg quente"; } }
+    if (inteiro !== est.ultSeg) { est.ultSeg = inteiro; if (inteiro <= 10 && inteiro > 0) { ticTac(); if (inteiro <= 5 && s) s.className = "sh-seg quente"; } }
     if (r <= 0) { paraRelogio(); estoura(); }
   }
 
@@ -217,6 +255,7 @@
       '<p><button type="button" class="botao" id="sh-seg-btn">' + e_(rotulo) + "</button></p>";
     cena.appendChild(exp);
     var fl = box.querySelector(".sh-fala"); if (fl) fl.innerHTML = "<b>Morto-Vivo:</b> " + e_(fala);
+    tocaVoz(ok ? "acerto" : b ? "erro" : "tempo");
     var ap = box.querySelector(".sh-apres"); if (ap) ap.className = "sh-apres " + humor;
     var tr = box.querySelector(".sh-trinca"); if (tr) tr.style.visibility = "hidden";
     var pr = document.getElementById("sh-parar"); if (pr) pr.style.display = "none";
@@ -232,14 +271,9 @@
     palcoFala(FALAS.parar);
     setTimeout(function () { fim("parou"); }, reduz ? 200 : 700);
   }
-  var VOZ = window.SHOW_VOZ || {}, vozAtual = null;
-  function tocaVoz(chave) {
-    var u = VOZ[chave]; if (!u) return;
-    try { if (vozAtual) vozAtual.pause(); vozAtual = new Audio(u); vozAtual.volume = 0.9; var pr = vozAtual.play(); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {}
-  }
   function palcoFala(t) {
     var fl = box.querySelector(".sh-fala"); if (fl) fl.innerHTML = "<b>Morto-Vivo:</b> " + e_(t);
-    Object.keys(FALAS).forEach(function (k) { if (FALAS[k] === t) tocaVoz(k); });
+    // a voz do "parar" toca na tela de fim, sem duplicar
   }
 
   // ---------- ajudas ----------
@@ -257,7 +291,7 @@
     var q = est.q, usadas = est.lista.map(function (x) { return x.id; });
     var outra = sorteia([+q.dificuldade], 1, usadas)[0];
     if (!outra) return;
-    est.lista[est.i] = outra; paraRelogio(); pergunta();
+    est.lista[est.i] = outra; paraRelogio(); pergunta(true);
   }
 
   // ---------- fim ----------
@@ -277,7 +311,8 @@
       '<p class="botoes"><button type="button" class="botao" id="sh-de-novo">Jogar de novo</button> <button type="button" class="botao contorno" id="sh-cartao">Cartão pros Stories</button> ' +
       '<a class="botao contorno" href="' + (PREVIA ? "/jogos/jukebox/previa/" : "/jogos/jukebox/") + '">Ouvir a trilha no Jukebox</a></p>' +
       '<div id="sh-ranking"></div></div>',
-      fala, como === "venceu" || como === "parou" ? "feliz" : "triste");
+      fala, como === "venceu" || como === "parou" ? "feliz" : "triste",
+      como === "venceu" ? "vitoria" : como === "parou" ? "parar" : como === "tempo" ? "tempo" : "erro");
     if (K) {
       if (como === "venceu" || (novoRec && rec > 0)) K.confete(box, 70);
       K.painelRanking(document.getElementById("sh-ranking"), { jogo: JOGO, edicao: K.semana(), titulo: "Ranking da semana", unidade: "pts", pontos: pontos, resultado: est.certas + "/" + TOTAL + (como === "venceu" ? " · campeão" : ""), enviar: !PREVIA });
