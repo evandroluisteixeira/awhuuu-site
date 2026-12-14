@@ -232,7 +232,15 @@
     palcoFala(FALAS.parar);
     setTimeout(function () { fim("parou"); }, reduz ? 200 : 700);
   }
-  function palcoFala(t) { var fl = box.querySelector(".sh-fala"); if (fl) fl.innerHTML = "<b>Morto-Vivo:</b> " + e_(t); }
+  var VOZ = window.SHOW_VOZ || {}, vozAtual = null;
+  function tocaVoz(chave) {
+    var u = VOZ[chave]; if (!u) return;
+    try { if (vozAtual) vozAtual.pause(); vozAtual = new Audio(u); vozAtual.volume = 0.9; var pr = vozAtual.play(); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {}
+  }
+  function palcoFala(t) {
+    var fl = box.querySelector(".sh-fala"); if (fl) fl.innerHTML = "<b>Morto-Vivo:</b> " + e_(t);
+    Object.keys(FALAS).forEach(function (k) { if (FALAS[k] === t) tocaVoz(k); });
+  }
 
   // ---------- ajudas ----------
   function usaAjuda(k) {
