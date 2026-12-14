@@ -2,14 +2,6 @@
 layout: base.njk
 title: Máquina do Tempo
 permalink: /maquina-do-tempo/
-descricao: A Máquina do Tempo virou a casa do Neste dia no rock — o projetor mora lá agora.
+descricao: A Máquina do Tempo do Awhuuu! — programe o dia e o ano e ela projeta o que aconteceu no rock naquela data, como destinos com imagem, som e vídeo.
 ---
-<section class="secao" style="border-top:0">
-  <div class="faixa">
-    <p class="rotulo">A Máquina mudou de sala</p>
-    <h1 class="titulo-pag">A Máquina agora projeta no Neste Dia</h1>
-    <p class="chamada-pag">Fundimos as duas: o painel de circuitos, o capacitor de fluxo e as projeções moram na página do <a href="/neste-dia/">Neste dia no rock</a> — é lá que a viagem acontece.</p>
-    <p class="botoes"><a class="botao" href="/neste-dia/">Ligar a Máquina →</a></p>
-  </div>
-</section>
-<script>location.replace('/neste-dia/' + location.hash);</script>
+{% include "maquina-pagina.njk" %}

@@ -1,0 +1,89 @@
+<link rel="stylesheet" href="/css/maquina.css?v={{ versao }}">
+<section class="secao" style="border-top:0">
+  <div class="faixa">
+    <p class="rotulo">Neste dia no rock · a Máquina projeta</p>
+    <h1 class="titulo-pag">Máquina do Tempo</h1>
+    <p class="chamada-pag">Neste dia no rock — e em qualquer outro dia do ano. Ajuste a rota no painel e a Máquina projeta cada fato como um destino: quem nasceu, quem se foi, que disco saiu e o que aconteceu, com imagem, som e vídeo quando eles existem.</p>
+
+    <div class="mq-painel" id="mq-painel">
+      <div class="mq-linha mq-destino"><span class="mq-rotulo">Destino</span><span class="mq-led" id="mq-led-destino">-- / --</span></div>
+      <div class="mq-linha mq-hoje"><span class="mq-rotulo">Hoje</span><span class="mq-led" id="mq-led-hoje">-- / --</span></div>
+      <div class="mq-linha mq-ultima"><span class="mq-rotulo">Última viagem</span><span class="mq-led" id="mq-led-ultima">—</span></div>
+      <div class="mq-controles">
+        <label>Dia <input type="number" id="mq-dia" min="1" max="31" inputmode="numeric"></label>
+        <label>Mês <input type="number" id="mq-mes" min="1" max="12" inputmode="numeric"></label>
+        <button type="button" class="mq-viajar" id="mq-viajar">Viajar</button>
+        <button type="button" class="mq-surpresa" id="mq-surpresa">Data surpresa</button>
+        <button type="button" class="mq-surpresa" id="mq-hoje">Voltar pra hoje</button>
+      </div>
+      <p class="mq-capacitor" aria-hidden="true"><span></span><span></span><span></span> capacitor de fluxo ligado · projetor calibrado</p>
+    </div>
+
+    <h2 class="mq-titulo" id="mq-titulo">Calibrando o projetor…</h2>
+    <div class="mq-destinos" id="mq-destinos" aria-live="polite"></div>
+    <p class="botoes"><button type="button" class="botao" id="mq-comp">Compartilhar este dia</button></p>
+    <p class="miudo">Fontes: Wikidata e MusicBrainz, bases públicas e colaborativas, e as matérias do Awhuuu!. Cada destino leva à sua fonte ou à história. Viu uma data errada? <a href="{{ site.redes[0].url }}" target="_blank" rel="noopener">Avisa a gente</a>.</p>
+  </div>
+</section>
+<div class="mq-flash" id="mq-flash" aria-hidden="true"></div>
+<script>
+(function(){
+  var MESES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+  var dados=null, ultima=null, atual=null;
+  var $=function(id){return document.getElementById(id);};
+  function hojeBR(){ var d=new Date(Date.now()-3*3600e3); return {dia:d.getUTCDate(), mes:d.getUTCMonth()+1}; }
+  function chave(dia,mes){ return String(mes).padStart(2,'0')+'-'+String(dia).padStart(2,'0'); }
+  function esc_(t){ return String(t||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+  var ROTS={fato:'História',nasce:'Aniversário',morre:'Despedida',banda:'Formação',disco:'Disco'};
+  function capaDe(e){
+    if(e.tipo==='fato'&&e.url){ var m=e.url.match(/materias\/([a-z0-9-]+)/); if(m) return '/img/capas/'+m[1]+'.webp'; }
+    return '';
+  }
+  function destino(e){
+    var fonte = e.wd ? 'https://www.wikidata.org/wiki/'+e.wd : (e.mb ? 'https://musicbrainz.org/artist/'+e.mb : '');
+    var nome = e.ficha ? '<a href="'+e.ficha+'">'+esc_(e.nome)+'</a>' : esc_(e.nome);
+    var capa = capaDe(e);
+    var visual = capa ? '<div class="mq-destino-img" style="background-image:url(\''+capa+'\')"></div>'
+      : '<div class="mq-destino-img mq-vinil"><span>'+e.ano+'</span></div>';
+    var txt, acoes='';
+    if(e.tipo==='fato'){ txt = esc_(e.texto); if(e.url) acoes='<a class="mq-acao" href="'+e.url+'">Ler a história →</a>'; }
+    else if(e.tipo==='nasce') txt = 'Nasce '+nome+'.';
+    else if(e.tipo==='morre') txt = 'Morre '+nome+'.';
+    else if(e.tipo==='banda') txt = 'Nasce a banda '+nome+'.';
+    else { txt = 'Sai o disco <em>'+esc_(e.nome)+'</em>, de '+esc_(e.de)+'.';
+      acoes = '<a class="mq-acao" href="https://open.spotify.com/search/'+encodeURIComponent(e.de+' '+e.nome)+'" target="_blank" rel="noopener">Ouvir</a><a class="mq-acao" href="https://www.youtube.com/results?search_query='+encodeURIComponent(e.de+' '+e.nome)+'" target="_blank" rel="noopener">Ver vídeos</a>'; }
+    return '<article class="mq-destino mq-'+e.tipo+(e.br?' mq-br':'')+'">'+visual+'<div class="mq-destino-corpo"><span class="mq-tipo">'+(ROTS[e.tipo]||'')+' · '+e.ano+'</span><p>'+txt+'</p>'+(acoes?'<p class="mq-acoes">'+acoes+'</p>':'')+(fonte&&e.tipo!=='fato'?'<p class="mq-fonte"><a href="'+fonte+'" target="_blank" rel="noopener">fonte</a></p>':'')+'</div></article>';
+  }
+  function viaja(dia, mes){
+    if(!(dia>=1&&dia<=31&&mes>=1&&mes<=12)) return;
+    var flash=$('mq-flash'), painel=$('mq-painel');
+    flash.classList.remove('vai'); void flash.offsetWidth; flash.classList.add('vai');
+    painel.classList.remove('treme'); void painel.offsetWidth; painel.classList.add('treme');
+    $('mq-led-destino').textContent = String(dia).padStart(2,'0')+' / '+String(mes).padStart(2,'0');
+    if(ultima) $('mq-led-ultima').textContent = ultima;
+    ultima = String(dia).padStart(2,'0')+' / '+String(mes).padStart(2,'0');
+    atual = {dia:dia, mes:mes};
+    $('mq-dia').value=dia; $('mq-mes').value=mes;
+    $('mq-titulo').textContent = 'Destinos de '+dia+' de '+MESES[mes-1];
+    var itens=(dados&&dados[chave(dia,mes)])||[];
+    itens = itens.slice().sort(function(a,b){ return (b.tipo==='fato')-(a.tipo==='fato') || (b.br?1:0)-(a.br?1:0); });
+    $('mq-destinos').innerHTML = itens.length ? itens.map(destino).join('') : '<p class="mq-vazio">O projetor voltou de mãos vazias: nada anotado para este dia ainda. Sabe de algo? Conta pra gente.</p>';
+    try{ history.replaceState(null,'','#'+chave(dia,mes)); }catch(e){}
+  }
+  var h=hojeBR();
+  $('mq-led-hoje').textContent = String(h.dia).padStart(2,'0')+' / '+String(h.mes).padStart(2,'0');
+  $('mq-viajar').onclick=function(){ viaja(+$('mq-dia').value, +$('mq-mes').value); };
+  $('mq-surpresa').onclick=function(){ viaja(1+Math.floor(Math.random()*28), 1+Math.floor(Math.random()*12)); };
+  $('mq-hoje').onclick=function(){ viaja(h.dia, h.mes); };
+  $('mq-comp').onclick=function(){
+    if(!atual) return;
+    var txt='Neste dia no rock ('+atual.dia+' de '+MESES[atual.mes-1]+') — Awhuuu!';
+    var url='https://awhuuu.com.br/neste-dia/#'+chave(atual.dia, atual.mes);
+    if(navigator.share){ navigator.share({title:txt, url:url}).catch(function(){}); }
+    else if(navigator.clipboard){ navigator.clipboard.writeText(url); $('mq-comp').textContent='Link copiado!'; setTimeout(function(){ $('mq-comp').textContent='Compartilhar este dia'; },2000); }
+  };
+  var ini=h, m=location.hash.match(/^#(\d\d)-(\d\d)$/);
+  if(m){ ini={dia:+m[2], mes:+m[1]}; }
+  fetch('/dados/neste-dia.json').then(function(r){return r.json();}).then(function(j){ dados=j; viaja(ini.dia, ini.mes); }).catch(function(){ $('mq-titulo').textContent='O projetor falhou. Tenta de novo daqui a pouco.'; });
+})();
+</script>
