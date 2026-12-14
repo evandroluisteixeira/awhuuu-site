@@ -31,3 +31,21 @@
 .rol-missao-prog { font-family: "Space Mono", monospace; font-size: 0.8rem; color: #D99E62; }
 .rol-missao b { color: #F4D49A; }
 .rol-missao.feita { opacity: 0.65; }
+
+/* Roleta v3 — emoção (14/12/2026) */
+.rol-acoes { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.rol-presets { display: flex; gap: 0.45rem; flex-wrap: wrap; align-items: center; margin: 0.5rem 0; }
+.rol-pre { background: #241B10; color: #F4D49A; border: 1px solid rgba(217,158,98,.55); border-radius: 999px; padding: 0.35rem 0.8rem; cursor: pointer; font-size: 0.88rem; }
+.rol-pre:hover { border-color: #D5060C; color: #FFF6E8; }
+.rol-meta, .rol-possib { background: #17130E; border: 1px dashed rgba(217,158,98,.5); border-radius: 10px; padding: 0.55rem 0.8rem; margin: 0.6rem 0 0; font-size: 0.94rem; }
+.rol-hist { font-family: "Space Mono", monospace; font-size: 0.8rem; opacity: 0.8; min-height: 1.1em; }
+#rol-gira.rol-brilha { filter: drop-shadow(0 0 18px rgba(244,212,154,.85)); }
+#rol-gira.rol-quase { animation: rolPulso .5s ease-in-out infinite alternate; }
+@keyframes rolPulso { from { transform-origin: center; } to { filter: brightness(1.18); } }
+.rol-palco { position: relative; }
+.rol-palco.rol-flash { animation: rolFlash .8s ease-out; }
+@keyframes rolFlash { 0% { filter: brightness(1.7); } 100% { filter: brightness(1); } }
+.rol-palco.rol-treme { animation: rolTreme .45s ease-in-out; }
+@keyframes rolTreme { 0%,100% { transform: translateX(0); } 20% { transform: translateX(-7px); } 45% { transform: translateX(6px); } 70% { transform: translateX(-4px); } }
+.rol-particula { position: absolute; color: #F4D49A; font-size: 1.15rem; pointer-events: none; animation: rolSobe 1.25s ease-out forwards; z-index: 3; }
+@keyframes rolSobe { to { transform: translate(var(--dx), var(--dy)) rotate(40deg); opacity: 0; } }

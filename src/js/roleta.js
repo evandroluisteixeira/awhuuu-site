@@ -140,7 +140,11 @@
           ALVOS.map(function (a) {
             return '<button type="button" class="rol-alvo" data-k="' + a.k + '">' + (a.img ? '<img src="' + a.img + '" alt="" width="34" height="34">' : '<span class="rol-alvo-ic ' + a.k + '"></span>') + '<span>' + a.nome + '</span><b>' + a.paga + '</b></button>';
           }).join("") + '</div>' +
-        '<p><button type="button" class="botao rol-girar" id="rol-girar">Girar a roda</button></p>' +
+        '<p class="rol-acoes"><button type="button" class="botao rol-girar" id="rol-girar">Girar a roda</button> <button type="button" class="botao contorno" id="rol-girar3">Girar ×3</button> <button type="button" class="botao contorno" id="rol-dobra">Dobrar a ficha</button></p>' +
+        '<p class="rol-presets"><span class="rol-rotulo">Aposta rápida:</span> <button type="button" class="rol-pre" data-pre="lobo">Tudo no Lobo</button> <button type="button" class="rol-pre" data-pre="lua">Na Lua (10×)</button> <button type="button" class="rol-pre" data-pre="vermelho">No vermelho (2×)</button></p>' +
+        '<div class="rol-meta" id="rol-meta"></div>' +
+        '<div class="rol-possib" id="rol-possib"></div>' +
+        '<p class="rol-hist" id="rol-hist"></p>' +
         '<p class="miudo" id="rol-aviso"></p>' +
       '</div>' +
       missoesHTML() +
@@ -153,16 +157,40 @@
       '</ul></details>';
     box.querySelectorAll(".rol-ficha").forEach(function (b) { b.onclick = function () { est.ficha = +b.dataset.v; monta(); }; });
     box.querySelectorAll(".rol-alvo").forEach(function (b) { b.onclick = function () { est.alvo = b.dataset.k; box.querySelectorAll(".rol-alvo").forEach(function (x) { x.classList.toggle("sel", x === b); }); atualiza(); }; });
-    document.getElementById("rol-girar").onclick = girar;
+    document.getElementById("rol-girar").onclick = function () { girar(); };
+    document.getElementById("rol-girar3").onclick = function () { girarSerie(3); };
+    document.getElementById("rol-dobra").onclick = function () { est.ficha = est.ficha === 5 ? 10 : est.ficha === 10 ? 20 : 5; monta(); };
+    box.querySelectorAll(".rol-pre").forEach(function (b) { b.onclick = function () { est.alvo = b.dataset.pre; if (!P.pode("roleta-" + est.ficha)) est.ficha = 5; monta(); }; });
     atualiza();
   }
+  var historico = [], maiorPremio = 0;
   function atualiza() {
     var btn = document.getElementById("rol-girar"), av = document.getElementById("rol-aviso");
     if (!btn) return;
     var item = "roleta-" + est.ficha;
     var saldoOk = P && P.pode(item);
     btn.disabled = est.girando || !est.alvo || !saldoOk;
+    var b3 = document.getElementById("rol-girar3"); if (b3) b3.disabled = btn.disabled;
     av.textContent = !P ? "" : !saldoOk ? "Palhetas insuficientes pra essa ficha — baixa a ficha ou enche a carteira nos outros jogos." : !est.alvo ? "Falta escolher onde apostar." : "";
+    var meta = document.getElementById("rol-meta");
+    if (meta && P) {
+      var saldo = P.saldo(), precoGibi = P.preco("quadrinho-cap") || 45;
+      meta.innerHTML = saldo >= precoGibi
+        ? "<b>Sua meta:</b> o capítulo do gibi (" + precoGibi + ") já tá pago com suas " + saldo + " palhetas. A roleta agora é só pela emoção."
+        : "<b>Sua meta:</b> juntar " + precoGibi + " palhetas pro capítulo do gibi. Você tem " + saldo + " — faltam " + (precoGibi - saldo) + ". Cada giro pode te deixar mais perto (ou mais longe).";
+    }
+    var pos = document.getElementById("rol-possib");
+    if (pos) {
+      if (!est.alvo) pos.innerHTML = "<b>O que pode acontecer:</b> a Lua Cheia paga <b>10×</b> a ficha; um personagem, <b>4×</b>; o vermelho, <b>2×</b>; o osso, <b>1,5×</b>. E a Caveira leva a ficha.";
+      else {
+        var melhor = premioDe(est.alvo, { k: "lua", cor: "lua" }, est.ficha);
+        var seu = null;
+        SEG.forEach(function (s) { var v = premioDe(est.alvo, s, est.ficha); if (v > 0 && (seu === null || v < seu)) seu = v; });
+        pos.innerHTML = "<b>Com essa aposta:</b> acertando, volta <b>" + (seu || 0) + " palhetas</b>" + (melhor > (seu || 0) ? " — e se a sorte for grande, até <b>" + melhor + "</b>" : "") + ". Errando, a ficha fica na casa.";
+      }
+    }
+    var hist = document.getElementById("rol-hist");
+    if (hist) hist.textContent = historico.length ? "Últimos giros: " + historico.slice(-6).join(" · ") + (maiorPremio > 0 ? " — maior prêmio da sessão: +" + maiorPremio : "") : "";
   }
   function premioDe(alvo, seg, ficha) {
     if (alvo === "lua") return seg.k === "lua" ? ficha * 10 : 0;
@@ -170,6 +198,7 @@
     if (alvo === "vermelho") return seg.cor === "vermelho" ? ficha * 2 : 0;
     return seg.k === alvo ? ficha * 4 : 0;
   }
+  function girarSerie(n) { est.serie = Math.max(0, n - 1); girar(); }
   function girar() {
     if (est.girando || !est.alvo || !P) return;
     var item = "roleta-" + est.ficha;
@@ -188,7 +217,12 @@
       var rot = ini + delta * e; est.rot = rot;
       giraEl.style.transform = "rotate(" + rot + "deg)";
       var s = Math.floor(((rot % 360) + 360) % 360 / 30);
-      if (s !== ultimoSeg) { ultimoSeg = s; clique(); }
+      if (s !== ultimoSeg) {
+        ultimoSeg = s; clique();
+        var segAtual = SEG[(12 - s) % 12];
+        giraEl.classList.toggle("rol-brilha", !!(segAtual && premioDe(est.alvo, segAtual, est.ficha) > 0));
+        if (p > 0.86) giraEl.classList.add("rol-quase");
+      }
       if (p < 1) requestAnimationFrame(passo); else fim(idx, seg);
     }
     requestAnimationFrame(passo);
@@ -216,8 +250,25 @@
       txt += " Missão cumprida: " + novas.map(function (ms) { return ms.nome; }).join(" · ") + (bonus > 0 ? " (+" + bonus + " palhetas de bônus)." : " (bônus aparado pelo teto do dia).");
       fanfarra([784, 988, 1175], "triangle", 0.12);
     }
+    historico.push(seg.nome + (pago > 0 ? " (+" + pago + ")" : ""));
+    if (pago > maiorPremio) maiorPremio = pago;
+    var palcoEl = document.querySelector(".rol-palco");
+    if (pago > 0 && palcoEl) {
+      palcoEl.classList.remove("rol-flash"); void palcoEl.offsetWidth; palcoEl.classList.add("rol-flash");
+      for (var i = 0; i < 12; i++) {
+        var sp = document.createElement("span"); sp.className = "rol-particula"; sp.textContent = "♪";
+        sp.style.setProperty("--dx", (Math.random() * 220 - 110) + "px");
+        sp.style.setProperty("--dy", (Math.random() * -160 - 30) + "px");
+        sp.style.left = "50%"; sp.style.top = "46%";
+        palcoEl.appendChild(sp); (function (el) { setTimeout(function () { el.remove(); }, 1300); })(sp);
+      }
+    }
+    if (seg.k === "caveira" && palcoEl) { palcoEl.classList.remove("rol-treme"); void palcoEl.offsetWidth; palcoEl.classList.add("rol-treme"); }
+    var giraEl2 = document.getElementById("rol-gira"); if (giraEl2) giraEl2.classList.remove("rol-brilha", "rol-quase");
+    if (seg.k !== "lua" && (SEG[(idx + 1) % 12].k === "lua" || SEG[(idx + 11) % 12].k === "lua") && est.alvo === "lua") txt += " POR UM TRIZ: a Lua passou raspando!";
     pintaMissoes();
     if (musica) musica.volume = 0.22;
+    if (est.serie > 0) { est.serie--; if (P.pode("roleta-" + est.ficha)) setTimeout(girar, 1100); else est.serie = 0; }
     res.textContent = txt;
     if (P && P.partida) P.partida("roleta-matilha", {});
     atualiza();
