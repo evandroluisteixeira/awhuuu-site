@@ -16,7 +16,7 @@
   var PFX = PREVIA ? "awhuuu-previa-detetive-" : "awhuuu-detetive-";
   var JOGO = "detetive-musical";
   var ARTE = window.DET_ARTE || {};
-  var RETRATOS = { "Bruxa": "/img/personagens/bruxa.webp", "Lobo": "/img/personagens/lobo-vinil-lua.webp", "Doutora": "/img/personagens/doutora.webp", "Curupira": "/img/personagens/curupira.webp", "Morto-Vivo": "/img/personagens/morto-vivo.webp" };
+  var RETRATOS = { "Bruxa": "/img/personagens/bruxa.webp", "Lobo": "/img/personagens/lobo-vinil-lua.webp", "Doutora": "/img/personagens/doutora.webp", "Curupira": "/img/personagens/curupira.webp", "Morto-Vivo": "/img/personagens/morto-vivo.webp", "Vampira": "/img/personagens/vampira-loja-de-discos.webp", "Monstro da Lagoa": "/img/personagens/monstro-da-lagoa.webp", "Criatura": "/img/personagens/criatura-costurando.webp" };
   Object.keys(ARTE.narradores || {}).forEach(function (k) { RETRATOS[k] = ARTE.narradores[k]; });
   var e_ = function (t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
   var lerJ = function (k, pad) { try { var v = JSON.parse(localStorage.getItem(PFX + k)); return v == null ? pad : v; } catch (e) { return pad; } };
@@ -61,6 +61,7 @@
   function resolvidos() { return lerJ("resolvidos", {}); }
 
   // ---------- peças ----------
+  function narraMini(txt) { return '<p class="dt-quem">' + e_(narrador) + "</p><p>" + e_(txt) + "</p>"; }
   function narra(txt, extra) {
     return '<div class="dt-narra">' + (retrato ? '<img src="' + e_(retrato) + '" alt="' + e_(narrador) + ', quem conta o caso" width="400" height="800">' : "") +
       '<div class="dt-balao"><p class="dt-quem">' + e_(narrador) + "</p><p>" + e_(txt) + "</p>" + (extra || "") + "</div></div>";
@@ -113,7 +114,14 @@
           : '<p><button type="button" class="dt-perg" data-q="' + e_(q.id) + '">' + e_(q.pergunta) + "</button></p>";
       }).join("") + "</div>" : "";
     var restam = pistas.length - est.pistas;
-    box.innerHTML = '<div class="dt-mesa">' +
+    // frase da dica (caso.dica_texto, do Muse): aparece uma vez, logo depois de pedir a dica
+    var fala = "";
+    if (est.dicaSus) {
+      var sd = suspeitos.filter(function (s) { return s.id === est.dicaSus; })[0];
+      fala = '<div class="dt-dica-fala" role="status">' + narraMini((caso.dica_texto || "Esse aí não foi. Pode riscar.") + (sd ? " (" + sd.disco + ", " + sd.artista + ")" : "")) + "</div>";
+      est.dicaSus = null; salva();
+    }
+    box.innerHTML = fala + '<div class="dt-mesa">' +
       '<section class="dt-col-grade" aria-label="Caderno do caso: suspeitos"><div class="dt-topo"><p class="rotulo">Caderno · caso nº ' + e_(caso.numero) + "</p>" + cafesHTML() + "</div>" +
         '<p class="miudo">Marque você mesmo: tache quem as pistas descartam.</p>' + grade() + "</section>" +
       '<section class="dt-col-pistas" aria-label="Pistas"><ol class="dt-pistas">' + lista + "</ol>" +
@@ -187,7 +195,7 @@
     if (!r || r.ok === false) return semCafe();
     est.dicas++; est.cafes = 1;
     var sol = (caso.solucao || {}).album_id, livres = suspeitos.filter(function (s) { return s.id !== sol && est.grade[s.id] !== "tachado"; });
-    if (livres.length) est.grade[livres[0].id] = "tachado";
+    if (livres.length) { est.grade[livres[0].id] = "tachado"; est.dicaSus = livres[0].id; }
     salva(); som("toque");
     caderno();
   }

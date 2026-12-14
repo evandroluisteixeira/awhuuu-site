@@ -5,18 +5,17 @@ eleventyComputed:
   title: "{{ jogos.estrada.titulo }}"
 descricao: Corrida arcade do Awhuuu!. O lobo pegou a moto na estrada do deserto. Junte discos e desvie do que aparecer.
 ---
+{#- Estrada 666 v3 (virada dos jogos, 14/12/2026). Arte e sons do Muse. Ronco do motor só se jogos.estrada.motor = true (desligado até o Evandro aprovar). Continuar: carona da matilha ou 15 palhetas (Evandro, 14/12: "pelas duas"). -#}
 <section class="secao" style="border-top:0">
   <div class="faixa jogo">
     <p class="rotulo"><a href="/jogos/">Jogos</a></p>
     <h1 class="titulo-pag">{{ jogos.estrada.titulo }}</h1>
     <p class="chamada-pag">{{ jogos.estrada.texto }}</p>
-    <div class="e6-moldura"><canvas id="e6" aria-label="Jogo Estrada 666. Use as setas ou toque nos lados da tela para trocar de pista."></canvas></div>
-    <p class="botoes"><button type="button" class="botao" id="e6-comp" hidden>Compartilhar pontuação</button> <button type="button" class="botao contorno" id="e6-som">Som</button></p>
-    <p class="miudo">No computador: setas ← →, espaço para começar. No celular: toque no lado da tela para onde quer ir. O recorde fica guardado neste aparelho.</p>
-    <div id="e6-fim"></div>
+    <script>
+window.E6_ARTE = { carro: '/img/estrada/carro.png', caminhao: '/img/estrada/caminhao.png', feitico: '/img/estrada/feitico.png' };
+window.E6_SONS = { feitico: '/audio/e6-feitico.mp3', trombada: '/audio/e6-trombada.mp3', esmaga: '/audio/e6-esmaga.mp3', sequencia: '/audio/e6-sequencia.mp3' };
+</script>
+{%- include "estrada-ui-v3.njk" %}
   </div>
 </section>
-{% if jogos.estrada.trilha %}<script>window.E6_TRILHA={{ jogos.estrada.trilha | dump | safe }};</script>{% endif %}
-<script src="/js/cartao.js?v={{ versao }}"></script>
-<script src="/js/jogo-social.js?v={{ versao }}"></script>
-<script src="/js/estrada666.js?v={{ versao }}"></script>
+{% include "selos-aviso.njk" %}

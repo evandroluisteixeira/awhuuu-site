@@ -1,0 +1,33 @@
+---
+layout: base.njk
+title: Detetive Musical
+permalink: /jogos/detetive-musical/
+descricao: Um disco sumiu da Coleção. Leia as pistas, marque os suspeitos e aponte o álbum e o esconderijo.
+---
+{#- Detetive Musical (virada dos jogos, 14/12/2026, Claude). Motor: jogos/propostas/detetive/ no awhuuu-cerebro. Caso, capas e textos do Muse. Caso do Dia em ?modo=rapido (10 palhetas, 1 por dia). -#}
+{%- set jcTitulo = "Detetive Musical" %}{% set jcImagem = "/img/personagens/bruxa.webp" %}
+{%- set jcTexto = "Um disco sumiu da Coleção. Você lê as pistas, marca os suspeitos e aponta o álbum e o esconderijo." %}
+{% include "jogo-cab.njk" %}
+<section class="secao jogo-palco">
+  <div class="faixa jogo">
+    <p class="miudo">Casos: {% for c in detetive_casos.casos %}<a href="/jogos/detetive-musical/?caso={{ c.numero }}">nº {{ c.numero }} · {{ c.titulo }}</a>{% if not loop.last %} · {% endif %}{% endfor %}<br><a href="/jogos/detetive-musical/?modo=rapido">Caso do Dia, em 1 minuto</a> (vale 10 palhetas, uma vez por dia)</p>
+    <script>
+window.DET_ARTE = { capas: {
+  'acabou-chorare': '/img/detetive/acabou-chorare.webp',
+  'clube-da-esquina': '/img/detetive/clube-da-esquina.webp',
+  'transa': '/img/detetive/transa.webp',
+  'india': '/img/detetive/india.webp',
+  'krig-ha-bandolo': '/img/detetive/krig-ha-bandolo.webp',
+  'a-tabua-de-esmeralda': '/img/detetive/a-tabua-de-esmeralda.webp',
+  'secos-molhados': '/img/detetive/secos-molhados.webp',
+  'divina-comedia': '/img/detetive/divina-comedia.webp',
+  'fruto-proibido': '/img/detetive/fruto-proibido.webp',
+  'novo-aeon': '/img/detetive/novo-aeon.webp',
+  'alucinacao': '/img/detetive/alucinacao.webp',
+  'racional': '/img/detetive/racional.webp'
+} };
+</script>
+{% include "detetive-ui.njk" %}
+{% include "selos-aviso.njk" %}
+  </div>
+</section>

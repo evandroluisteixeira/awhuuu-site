@@ -756,7 +756,9 @@
     "monstro": "/img/jogos/qual-monstro.webp",
     "prova": "/img/jogos/prova-do-lobo.webp",
     "copa": "/img/jogos/copa-do-rock.webp",
-    "estrada": "/img/jogos/estrada-666.webp"
+    "estrada": "/img/jogos/estrada-666.webp",
+    "show": "/img/jogos/show-do-morto-vivo.webp",
+    "detetive": "/img/jogos/detetive-musical.webp"
   },
   "copas": [
     {

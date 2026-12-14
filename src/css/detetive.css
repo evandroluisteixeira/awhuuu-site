@@ -61,3 +61,6 @@
   .dt-narra{grid-template-columns:72px minmax(0,1fr)}
 }
 @media (prefers-reduced-motion:reduce){.dt-cena,.dt-mesa,.dt-pista.nova{animation:none}}
+/* fala da dica (14/12) */
+.dt-dica-fala{background:#141414;border:1px solid var(--linha);border-left:3px solid var(--sepia);padding:10px 14px;margin:0 0 14px;line-height:1.55}
+.dt-dica-fala p{margin:0 0 6px}.dt-dica-fala p:last-child{margin:0}

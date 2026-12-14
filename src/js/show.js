@@ -7,7 +7,7 @@
 // Premiação crescente (escada de pontos): errar ou deixar o tempo acabar leva o último MARCO garantido
 // (fim da fase 1 e da fase 2); "Parar" antes de responder leva o que já ganhou.
 // Espaços para o Muse (sem código): window.SHOW_ARTE { apresentador }, window.SHOW_SONS { tensao, climax, vinheta },
-// window.SHOW_FALAS (substitui falas), window.SHOW_AJUDAS (lista de ajudas ligadas: 'cartas', 'pular'; padrão nenhuma).
+// window.SHOW_FALAS (substitui falas), window.SHOW_AJUDAS (lista de ajudas ligadas: 'cartas', 'pular'; padrão as duas, decisão do Evandro 14/12).
 (function () {
   "use strict";
   var box = document.getElementById("show"), K = window.AwKit, P = window.Palhetas;
@@ -53,12 +53,12 @@
   };
   var F = window.SHOW_FALAS || {}; Object.keys(F).forEach(function (k) { if (F[k]) FALAS[k] = F[k]; });
 
-  // ---------- ajudas (espaço pronto; ligadas só pelo window.SHOW_AJUDAS) ----------
+  // ---------- ajudas (ligadas pelo Evandro em 14/12; window.SHOW_AJUDAS = [] desliga) ----------
   var AJUDAS_DEF = {
     cartas: { rotulo: "Riscar duas", desc: "Tira duas alternativas erradas", usa: function () { riscaDuas(); } },
     pular: { rotulo: "Trocar pergunta", desc: "Troca por outra da mesma dificuldade", usa: function () { trocaPergunta(); } }
   };
-  var AJUDAS = (window.SHOW_AJUDAS || []).filter(function (k) { return AJUDAS_DEF[k]; });
+  var AJUDAS = (window.SHOW_AJUDAS || ["cartas", "pular"]).filter(function (k) { return AJUDAS_DEF[k]; });
 
   // ---------- som: trilha do Muse se houver; efeitos do kit ----------
   var SONS = window.SHOW_SONS || {}, faixa = null, faixaNome = "";

@@ -1,0 +1,26 @@
+---
+layout: base.njk
+title: Show do Morto-Vivo
+permalink: /jogos/show-do-morto-vivo/
+descricao: O programa de perguntas da casa, apresentado pelo Morto-Vivo. Quinze perguntas, três fases e um relógio.
+---
+{#- Show do Morto-Vivo (virada dos jogos, 14/12/2026, Claude). Motor: jogos/propostas/show/ no awhuuu-cerebro. Trilha, falas e convite do Muse. Ajudas: ligadas por padrão no show.js (Evandro, 14/12: "Liga"); para desligar, window.SHOW_AJUDAS = []. -#}
+{%- set jcTitulo = "Show do Morto-Vivo" %}{% set jcImagem = "/img/personagens/morto-vivo.webp" %}
+{%- set jcTexto = "O programa de perguntas da casa. Quinze perguntas sobre música em três fases, com relógio e prêmio que cresce a cada acerto." %}
+{% include "jogo-cab.njk" %}
+<section class="secao jogo-palco">
+  <div class="faixa jogo">
+    <script>
+window.SHOW_SONS = { tensao: '/audio/show-tensao.mp3', climax: '/audio/show-climax.mp3', vinheta: '/audio/show-vinheta.mp3' };
+window.SHOW_FALAS = {
+  tempo: 'O tempo acabou. Pros vivos ele sempre acaba; pra mim, virou cenário.',
+  parar: 'Parou por conta própria. Sábio: quem sai do palco aplaudido não precisa forçar o bis.',
+  fase: 'Fase vencida. Pode respirar — eu dispenso, mas recomendo pra você.',
+  pergunta: 'Valendo! Eu seguro o silêncio daqui; você segura a resposta daí.'
+};
+window.SHOW_CONVITE = 'Gostou do show? Toda quinta, o Bilhete do Lobo chega de graça no seu e-mail: as histórias, os achados e os bastidores da casa — contados por quem ainda respira. Deixa teu e-mail e entra pra plateia.';
+</script>
+{% include "show-ui.njk" %}
+{% include "selos-aviso.njk" %}
+  </div>
+</section>
