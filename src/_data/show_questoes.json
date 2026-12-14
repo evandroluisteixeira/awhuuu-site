@@ -676,16 +676,16 @@
   {
    "id": "q148",
    "dificuldade": 4,
-   "categoria": "musica-geral",
-   "pergunta": "Qual termo indica tocar as cordas com os dedos, sem palheta, na guitarra ou violão?",
+   "categoria": "rock-mundial",
+   "pergunta": "Quem produziu quase todos os discos dos Beatles e é chamado de 'o quinto Beatle'?",
    "alternativas": [
-    "Bend",
-    "Fingerstyle",
-    "Slide",
-    "Tapping"
+    "Phil Spector",
+    "Brian Epstein",
+    "George Martin",
+    "Alan Parsons"
    ],
-   "correta": 1,
-   "explicacao": "Fingerstyle: cinco palhetas que já nascem com a gente."
+   "correta": 2,
+   "explicacao": "George Martin — o homem de terno que traduzia as loucuras dos quatro para a orquestra."
   },
   {
    "id": "q149",
