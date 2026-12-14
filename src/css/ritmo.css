@@ -1,0 +1,15 @@
+/* Ritmo da Matilha (14/12/2026, Muse). */
+.rt-hud { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font-family: "Space Mono", monospace; margin: 0.4rem 0 0.6rem; }
+.rt-hud .rt-pts { font-size: 1.5rem; font-weight: bold; color: #F4D49A; }
+.rt-juiz { min-height: 1.4em; text-align: center; font-family: "Space Mono", monospace; letter-spacing: 0.08em; margin: 0.2rem 0; }
+.rt-juiz.perf { color: #59FF8F; font-weight: bold; } .rt-juiz.bom { color: #F4D49A; } .rt-juiz.fora { color: #8A7B63; }
+.rt-palco { position: relative; height: 430px; background: linear-gradient(180deg, #0D0B09, #171310); border: 2px solid rgba(217,158,98,.5); border-radius: 16px; overflow: hidden; display: flex; }
+.rt-lane { flex: 1; position: relative; border-left: 1px solid rgba(217,158,98,.18); cursor: pointer; }
+.rt-lane:first-child { border-left: 0; }
+.rt-lane::after { content: attr(data-tecla); position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); width: 52px; height: 52px; border-radius: 50%; border: 2px solid rgba(244,212,154,.55); display: flex; align-items: center; justify-content: center; font-family: "Space Mono", monospace; font-weight: bold; color: #F4D49A; background: rgba(0,0,0,.35); }
+.rt-lane.ativa::after { background: #D5060C; border-color: #FF3B47; color: #FFF6E8; }
+.rt-linha { position: absolute; left: 0; right: 0; bottom: 70px; height: 2px; background: rgba(213,6,12,.65); box-shadow: 0 0 10px rgba(213,6,12,.5); }
+.rt-nota { position: absolute; width: 46px; height: 46px; margin-left: -23px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #F4D49A, #D99E62 60%, #8A5A24); border: 2px solid #0D0B09; box-shadow: 0 4px 14px rgba(0,0,0,.5); }
+.rt-nota.l0 { left: 12.5%; } .rt-nota.l1 { left: 37.5%; } .rt-nota.l2 { left: 62.5%; } .rt-nota.l3 { left: 87.5%; }
+.rt-comeca, .rt-fim { background: #171310; border: 1px solid rgba(217,158,98,.5); border-radius: 12px; padding: 1rem; margin-top: 0.8rem; text-align: center; }
+.rt-btn { background: #D5060C; color: #FFF6E8; border: 2px solid #FF3B47; border-radius: 12px; padding: 0.7rem 1.6rem; font-weight: bold; letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; }

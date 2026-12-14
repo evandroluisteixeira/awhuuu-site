@@ -1,43 +1,31 @@
 ---
 layout: base.njk
-title: Detetive Musical
+title: Arquivo da Meia-Noite
 permalink: /jogos/detetive-musical/
-descricao: Um disco sumiu da Coleção. Leia as pistas, marque os suspeitos e aponte o álbum e o esconderijo.
+descricao: Os casos da Coleção viraram áudio noir — a Bruxa conta o caso do disco que sumiu, com sotaque da ilha e gargalhada no fim.
 ---
-{#- Detetive Musical (virada dos jogos, 14/12/2026, Claude). Motor: jogos/propostas/detetive/ no awhuuu-cerebro. Caso, capas e textos do Muse. Caso do Dia em ?modo=rapido (10 palhetas, 1 por dia). -#}
-{%- set jcTitulo = "Detetive Musical" %}{% set jcImagem = "/img/personagens/bruxa.webp" %}
-{%- set jcTexto = "Um disco sumiu da Coleção. Você lê as pistas, marca os suspeitos e aponta o álbum e o esconderijo." %}
+{%- set jcTitulo = "Arquivo da Meia-Noite" %}{% set jcImagem = "/img/personagens/bruxa.webp" %}{% set jcTexto = "Os casos do Detetive Musical se aposentaram do tabuleiro e viraram histórias contadas em áudio, no escuro." %}
 {% include "jogo-cab.njk" %}
 <section class="secao jogo-palco">
   <div class="faixa jogo">
-    <nav class="dt-casos" aria-label="Casos do Detetive Musical">
-      {% for c in detetive_casos.casos %}<a class="dt-caso-link" href="/jogos/detetive-musical/?caso={{ c.numero }}"><span><small>Caso nº {{ c.numero }}</small><b>{{ c.titulo }}</b></span><span class="dt-caso-seta" aria-hidden="true">›</span></a>{% endfor %}
-      <a class="dt-caso-link dia" href="/jogos/detetive-musical/?modo=rapido"><span><small>Caso do Dia · 1 minuto</small><b>Vale 10 palhetas, uma vez por dia</b></span><span class="dt-caso-seta" aria-hidden="true">›</span></a>
-    </nav>
-    <script>
-window.DET_ARTE = { trilha: '/audio/tema-detetive.mp3',
-  cenas: { '1': '/img/detetive/detetive-cena-caso1.webp', '2': '/img/detetive/detetive-cena-caso2.webp' },
-  pistasImg: { '1': '/img/detetive/detetive-pista-caso1.webp', '2': '/img/detetive/detetive-pista-caso2.webp' },
-  capas: {
-  'acabou-chorare': '/img/detetive/acabou-chorare.webp',
-  'clube-da-esquina': '/img/detetive/clube-da-esquina.webp',
-  'transa': '/img/detetive/transa.webp',
-  'india': '/img/detetive/india.webp',
-  'krig-ha-bandolo': '/img/detetive/krig-ha-bandolo.webp',
-  'a-tabua-de-esmeralda': '/img/detetive/a-tabua-de-esmeralda.webp',
-  'secos-molhados': '/img/detetive/secos-molhados.webp',
-  'divina-comedia': '/img/detetive/divina-comedia.webp',
-  'fruto-proibido': '/img/detetive/fruto-proibido.webp',
-  'novo-aeon': '/img/detetive/novo-aeon.webp',
-  'alucinacao': '/img/detetive/alucinacao.webp',
-  'racional': '/img/detetive/racional.webp'
-} };
-</script>
-<script>if(!new URLSearchParams(location.search).get('modo')&&(new URLSearchParams(location.search).get('caso')||'1')==='1'){window.__DET_V2_ATIVO=true;}</script>
-{% include "detetive-ui.njk" %}
-{% include "selos-aviso.njk" %}
-<div id="det2" hidden></div>
-<link rel="stylesheet" href="/css/detetive-v2.css?v={{ versao }}">
-<script src="/js/detetive-v2.js?v={{ versao }}"></script>
+    <p class="rotulo">Detetive Musical virou podcast noir</p>
+    <h2 style="margin-top:0">Arquivo da Meia-Noite</h2>
+    <p>O tabuleiro de pistas se aposentou: os casos da Coleção agora são **histórias contadas em áudio**, no escuro, por quem viveu eles. O primeiro é o caso que você investigava aqui — contado pela Bruxa, com o manezinho dela, a confissão do Colecionador e o desfecho do case do violão.</p>
+    <article class="arq-ep">
+      <h3>Ep. 1 — O disco que sumiu da Coleção</h3>
+      <p class="miudo">A Bruxa conta · 3 min · Caso nº 1 do antigo Detetive Musical</p>
+      <audio controls preload="metadata" src="/audio/arquivo-meia-noite-ep1.mp3" style="width:100%"></audio>
+      <p>Um vão na prateleira, uma vitrola que ligou sozinha às 23h, um recado do João Gilberto e um costume antigo da narradora. O álbum: <em>Acabou Chorare</em>, Novos Baianos (1972) — a história completa está na <a href="/materias/">matéria da casa</a> quando ela sair.</p>
+    </article>
+    <article class="arq-ep">
+      <h3>Ep. 2 — O camarim da Vampira</h3>
+      <p class="miudo">A Vampira conta · em produção</p>
+      <p>O caso do <em>Fruto Proibido</em> atrás do espelho do camarim, na voz da própria dona do camarim — assim que a voz dela for aprovada.</p>
+    </article>
+    <p class="miudo">Quer investigação com as mãos? O slot do Detetive virou ação: conheça o <a href="/jogos/ritmo-da-matilha/">Ritmo da Matilha</a>. E o Morto-Vivo conta outras histórias no podcast dele.</p>
   </div>
 </section>
+<style>
+.arq-ep { background:#171310; border:1px solid rgba(217,158,98,.45); border-radius:14px; padding:1rem 1.1rem; margin:0.9rem 0; }
+.arq-ep h3 { margin:0 0 0.3rem; }
+</style>

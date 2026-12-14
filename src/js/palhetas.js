@@ -27,6 +27,7 @@
     "detetive-caso-do-dia": { base: 10, rotulo: "Caso do Dia no Detetive Musical", teto_dia: 1 }, // proposta do Muse, sim do Evandro 14/12
     "roleta-premio":    { base: 0, rotulo: "Prêmio da Roleta da Matilha", bonus: function (c) { return Math.max(0, c.valor | 0); } }, // prêmio variável, sempre sob o teto do dia
     "roleta-missao":    { base: 0, rotulo: "Missão da Roleta cumprida", teto_dia: 3, bonus: function (c) { return Math.max(0, c.valor | 0); } }, // missões do dia da Roleta (v2, 14/12)
+    "ritmo-partida":    { base: 8, rotulo: "Partida no Ritmo da Matilha", teto_dia: 2 }, // ação nova (Muse, 14/12): precisão >= 60% paga
     "memoria-par":      { base: 1, rotulo: "Par na Memória da Matilha", teto_dia: 16 },
     "memoria-partida":  { base: 5, rotulo: "Partida completa na Memória da Matilha", teto_dia: 2 },
     "copa-voto":        { base: 1, rotulo: "Voto na Copa do Rock", teto_dia: 4, unica: true },
