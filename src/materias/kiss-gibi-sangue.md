@@ -211,3 +211,7 @@ Quarenta anos depois, o fim da história passou por Santa Catarina. A turnê de 
 ## O que é verdade numa banda que é personagem
 
 De volta à cena do DC-3. Quatro homens pintados de super-herói despejando o próprio sangue num tonel, um editor de gibi sorrindo, um tabelião carimbando o papel para provar que a encenação era verdadeira. É a imagem mais honesta do Kiss: uma banda que nunca escondeu que estava vendendo, e que vendia justamente a dúvida. O sangue estava na tinta, o documento existe, a foto existe. O resto, a data, o lugar da coleta, a tiragem, a Sports Illustrated e os pintinhos do Maracanã, é o que cada um quis acreditar. O Kiss sempre deixou.
+
+## Vira presente
+
+Para o fã do Kiss, o [Kit Kiss](/presentes/?de=mondo-bizarro#kit-3) junta o CD Destroyer, a camiseta e a tinta para fazer a cara do integrante favorito, por menos de R$ 100. Os outros kits do lobo estão na mesma página.

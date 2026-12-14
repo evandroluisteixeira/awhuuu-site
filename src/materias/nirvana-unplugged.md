@@ -202,3 +202,7 @@ O Unplugged do Nirvana não foi ponte de safena de ninguém. A banda estava no t
 ## Nenhuma segunda chance
 
 Volto à cena do começo. A equipe desmonta o cenário, os lírios de tecido vão para uma caixa, o estúdio se prepara para o Stone Temple Pilots. Ninguém naquela sala sabia que estava gravando um adeus. É por isso que o disco funciona: não tem pose de testamento. Tem uma banda nervosa, seis músicas dos outros, uma microfonia que ninguém quis apagar e um cantor que decide, na última nota, não guardar nada. Não houve ensaio para isso, e não houve segundo take.
+
+## Vira presente
+
+O CD do Unplugged virou kit: junto com a camiseta do In Utero, o [kit grunge](/presentes/?de=hora-do-lobo#kit-2) sai por menos de R$ 100. Os outros kits do lobo, por faixa de preço, estão na mesma página.

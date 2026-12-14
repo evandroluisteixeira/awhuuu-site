@@ -95,3 +95,7 @@ A faixa nunca saiu como single e mesmo assim virou uma das canções mais celebr
 O disco foi direto ao topo no Reino Unido e chegou ao 33º lugar nos Estados Unidos, onde os protestos só ajudaram a vender. Ganhou disco de platina nos dois países e soma cerca de 20 milhões de cópias no mundo, segundo levantamento de 2023. O Iron Maiden que conquistou o planeta nos anos seguintes, com *Piece of Mind* e *Powerslave*, começa aqui: a voz nova, as músicas longas, o Eddie na capa e uma fama de diabólica que a banda nunca pediu, mas soube usar.
 
 Para quem pega o disco hoje: a edição remasterizada de 1998 traz "Total Eclipse", a faixa que tinha ficado no lado B de "Run to the Hills".
+
+## Vira presente
+
+Tem fã de metal na lista de Natal? O lobo separou [presentes de rock por faixa de preço](/presentes/?de=pedrada#kits), do amigo secreto de até R$ 50 ao kit caprichado. Cada item abre na loja onde estava mais barato.
