@@ -1,0 +1,28 @@
+/* jogo-kit.css — peças comuns dos jogos individuais (Claude, 13/12/2026) */
+.kit-confete{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+.kit-confete i{position:absolute;top:-12px;width:8px;height:14px;opacity:0;animation-name:kit-cai;animation-timing-function:cubic-bezier(.25,.6,.5,1);animation-fill-mode:both}
+@keyframes kit-cai{0%{opacity:1;transform:translate(0,0) rotate(0)}100%{opacity:0;transform:translate(var(--x),520px) rotate(var(--r))}}
+.kit-som{background:transparent;border:1px solid var(--linha);color:var(--cinza);font-family:var(--mono);font-size:12px;padding:6px 10px;min-height:36px;cursor:pointer}
+.kit-som:hover{border-color:var(--osso);color:var(--osso)}
+.kit-ranking{max-width:520px;margin:24px auto 0;text-align:left;border-top:1px solid var(--linha);padding-top:18px}
+.kit-ranking .rotulo{margin:0 0 10px}
+.kit-top{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+.kit-top li{display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--linha);font-size:14px}
+.kit-top li:first-child .nome{color:var(--sangue)}
+.kit-top .pos{font-family:var(--titulo);color:var(--apagado);font-size:18px;text-align:right}
+.kit-top .nome{color:var(--osso);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kit-top .pts{color:var(--sepia);font-variant-numeric:tabular-nums}
+.kit-sua{margin:12px 0 0;color:var(--osso)}
+.kit-apelido label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--cinza)}
+.kit-apelido input{background:#151513;border:1px solid var(--linha);color:var(--osso);font-family:var(--mono);font-size:16px;padding:10px 12px;min-height:44px;max-width:320px}
+.kit-apelido input:focus{outline:2px solid var(--sepia);outline-offset:1px}
+.kit-sug{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.kit-sug button{background:transparent;border:1px dashed var(--linha);color:var(--cinza);font-family:var(--mono);font-size:12px;padding:6px 10px;min-height:34px;cursor:pointer}
+.kit-sug button:hover{border-color:var(--sepia);color:var(--osso)}
+.kit-aviso{margin:6px 0 0;min-height:1.2em}
+.kit-treme{animation:kit-treme .38s ease}
+@keyframes kit-treme{0%,100%{transform:none}20%{transform:translateX(-8px)}40%{transform:translateX(7px)}60%{transform:translateX(-5px)}80%{transform:translateX(3px)}}
+.kit-pulso{animation:kit-pulso .45s ease}
+@keyframes kit-pulso{0%{transform:scale(1)}40%{transform:scale(1.06)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.kit-treme,.kit-pulso,.kit-confete i{animation:none!important}}
+.kit-linha{display:flex;justify-content:flex-end;margin:0 0 10px}

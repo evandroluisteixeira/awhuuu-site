@@ -1,0 +1,13 @@
+/* Banda do Dia v3 (Claude, 13/12/2026): sugestões próprias, conta da matilha */
+.bd2 .bd-form{position:relative}
+.bd-sug{position:absolute;left:0;right:0;top:100%;z-index:20;list-style:none;margin:4px 0 0;padding:4px 0;background:#141412;border:1px solid var(--sepia);box-shadow:0 14px 30px rgba(0,0,0,.6);max-height:300px;overflow:auto}
+.bd-sug li{padding:10px 14px;cursor:pointer;color:var(--osso);font-size:15px;min-height:44px;display:flex;align-items:center}
+.bd-sug li:hover,.bd-sug li.sel{background:var(--sangue);color:var(--noite)}
+.bd-matilha{margin:22px 0 0;border-top:1px solid var(--linha);padding-top:16px}
+.bd-matilha .rotulo{margin:0 0 6px}
+.bd-dist{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:4px;max-width:420px}
+.bd-dist li{display:grid;grid-template-columns:20px 1fr 40px;gap:8px;align-items:center;font-size:13px;color:var(--cinza)}
+.bd-dist i{display:block;height:14px;background:var(--linha)}
+.bd-dist li.meu i{background:var(--sangue)}
+.bd-dist li.meu span{color:var(--osso);font-weight:700}
+.bd-dist small{text-align:right}

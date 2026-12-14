@@ -1,0 +1,91 @@
+---
+layout: base.njk
+title: Palhetas (prévia)
+permalink: /jogos/palhetas/previa/
+noindex: true
+eleventyExcludeFromCollections: true
+descricao: Prévia da carteira de Palhetas, a moeda dos jogos.
+---
+{#- PRÉVIA da carteira de Palhetas (14/12/2026, Claude). Desenho: muse/entregas/2026-12-13-sistema-moedas-jukebox.md no awhuuu-cerebro.
+    Textos revisados pelo Muse em 14/12/2026 (fora as linhas da Copa: em revisão, não decidida). Ícone da palheta: /img/palheta.svg (window.PALHETA_ICONE). -#}
+<link rel="stylesheet" href="/css/jogo-kit.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/palhetas.css?v={{ versao }}">
+<section class="secao" style="border-top:0">
+  <div class="faixa jogo plt-carteira">
+    <p class="rotulo"><a href="/jogos/">Jogos</a></p>
+    <h1 class="titulo-pag">Palhetas (prévia)</h1>
+    <p class="previa-aviso"><b>Prévia.</b> É a carteira de Palhetas para o Evandro aprovar. O saldo daqui é de teste e fica à parte do site. Jogue as prévias da <a href="/jogos/estrada-666/previa/">Estrada 666</a>, da <a href="/jogos/banda-do-dia/previa/">Banda do Dia</a>, da <a href="/jogos/prova-do-lobo/previa/">Prova do Lobo</a> ou do <a href="/jogos/qual-monstro/previa/">Qual monstro</a> e volte aqui.</p>
+
+    <div class="plt-saldo"><b id="plt-saldo">0</b><span id="plt-nome">palhetas</span></div>
+    <p class="miudo" id="plt-hoje">Hoje: 0 de 60</p>
+    <div class="plt-barra" aria-hidden="true"><i id="plt-barra"></i></div>
+    <p class="miudo" id="plt-seq"></p>
+    <p class="chamada-pag">Suas Palhetas moram neste aparelho. Se trocar de celular ou limpar o navegador, elas vão embora.</p>
+
+    <h2 class="rotulo">Como ganhar</h2>
+    <table class="plt-tabela">
+      <tr><td>Primeira partida em cada jogo (uma vez só)</td><td>10</td></tr>
+      <tr><td>Estrada 666: corrida que passa do primeiro trecho</td><td>5 + 1 por disco, até 10</td></tr>
+      <tr><td>Estrada 666: bater o seu recorde</td><td>10</td></tr>
+      <tr><td>Show do Morto-Vivo: cada acerto (em breve)</td><td>2</td></tr>
+      <tr><td>Show do Morto-Vivo: fase vencida (em breve)</td><td>10 · 20 · 40</td></tr>
+      <tr><td>Detetive Musical: caso resolvido (em breve)</td><td>25, +10 sem dica</td></tr>
+      <tr><td>Ler uma Ficha de Criatura (1 por dia) (em breve)</td><td>2</td></tr>
+      <tr><td>Voltar no dia seguinte (a partir do 2º dia seguido; zera se pular um dia)</td><td>3, +1 por dia, até 9</td></tr>
+    </table>
+    <p class="miudo">Teto de 60 por dia. Passou disso, o jogo continua, mas as palhetas só voltam no dia seguinte (o dia vira à meia-noite de Brasília). Tempo parado e clique à toa não pagam.</p>
+
+    <h2 class="rotulo">Onde gastar (no <a href="/jogos/jukebox/previa/">Jukebox</a> e nos próximos jogos)</h2>
+    <table class="plt-tabela">
+      <tr><td>Tocar uma faixa no Jukebox (a faixa do dia é grátis)</td><td>3</td></tr>
+      <tr><td>Destravar uma faixa rara, para sempre</td><td>60</td></tr>
+      <tr><td>Continuar a corrida na Estrada 666 (uma vez por corrida)</td><td>15</td></tr>
+      <tr><td>Capítulo do quadrinho, para sempre</td><td>45</td></tr>
+      <tr><td>Ficha completa de personagem, para sempre</td><td>30</td></tr>
+      <tr><td>Arte da casa para baixar</td><td>20</td></tr>
+      <tr><td>Dica extra no Detetive Musical</td><td>8</td></tr>
+    </table>
+    <p class="miudo">Nada essencial é pago: todo jogo se joga inteiro sem gastar.</p>
+
+    <h2 class="rotulo">Extrato</h2>
+    <table class="plt-tabela plt-extrato" id="plt-extrato"><tr><td>Nada ainda. Termine uma partida para ganhar as primeiras.</td><td></td></tr></table>
+
+    <div id="plt-teste" hidden>
+      <h2 class="rotulo">Testar (só na prévia)</h2>
+      <div class="plt-botoes">
+        <button type="button" data-t="corrida">Simular corrida na Estrada com 3 discos</button>
+        <button type="button" data-t="tocar">Simular tocar uma faixa (−3)</button>
+        <button type="button" data-t="zerar">Zerar a prévia</button>
+      </div>
+    </div>
+  </div>
+</section>
+<script>window.JOGO_PREVIA=true;window.PALHETA_ICONE="/img/palheta.svg";</script>
+<script src="/js/palhetas.js?v={{ versao }}"></script>
+<script>
+(function () {
+  var P = window.Palhetas; if (!P) return;
+  function $(i) { return document.getElementById(i); }
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function quando(t) { var d = new Date(t); return d.toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit", timeZone: "America/Sao_Paulo" }) + " " + d.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit", timeZone: "America/Sao_Paulo" }); }
+  function pinta() {
+    var e = P.estado();
+    $("plt-saldo").textContent = e.saldo; $("plt-nome").textContent = e.saldo === 1 ? "palheta" : "palhetas";
+    $("plt-hoje").textContent = "Hoje: " + e.ganhoHoje + " de " + e.teto;
+    $("plt-barra").style.width = Math.min(100, e.ganhoHoje / e.teto * 100) + "%";
+    $("plt-seq").textContent = e.sequencia >= 2 ? "Você está jogando há " + e.sequencia + " dias seguidos." : e.sequencia === 1 ? "Volte amanhã para começar uma sequência." : "";
+    if (e.extrato.length) $("plt-extrato").innerHTML = e.extrato.map(function (x) { return '<tr class="' + (x.q < 0 ? "menos" : "") + '"><td>' + esc(x.r) + ' <span class="miudo">' + quando(x.t) + '</span></td><td>' + (x.q > 0 ? "+" : "−") + Math.abs(x.q) + "</td></tr>"; }).join("");
+    else $("plt-extrato").innerHTML = '<tr><td>Nada ainda. Termine uma partida para ganhar as primeiras.</td><td></td></tr>';
+  }
+  P.ouve(pinta); pinta();
+  if (P.previa) {
+    $("plt-teste").hidden = false;
+    $("plt-teste").addEventListener("click", function (ev) {
+      var t = ev.target.getAttribute && ev.target.getAttribute("data-t"); if (!t) return;
+      if (t === "corrida") P.resumo([P.ganha("estrada-corrida", { discos: 3, silencio: true })]);
+      if (t === "tocar") { if (!P.gasta("jukebox-play", null, "Tocou uma faixa (teste)")) P.aviso("", "Saldo curto: faltam palhetas para tocar.", false); }
+      if (t === "zerar") { try { localStorage.removeItem("awhuuu-previa-palhetas"); } catch (x) {} pinta(); }
+    });
+  }
+})();
+</script>

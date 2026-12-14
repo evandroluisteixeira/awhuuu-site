@@ -1,0 +1,13 @@
+{#- Interface do Qual monstro (v3: v2 + jogo-kit e a conta da matilha). Precisa também de: clube; opcional: previa. Precisa de: M (jogos.monstro). Textos do desafio: jogos.json → monstro.desafio (opcional). -#}
+<link rel="stylesheet" href="/css/monstro-v2.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/jogo-kit.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/palhetas.css?v={{ versao }}">
+<p class="kit-linha"><a class="plt-selo" data-palhetas href="{{ '/jogos/palhetas/previa/' if (previa or e6previa) else '/jogos/palhetas/' }}" title="Suas palhetas: ver a carteira"></a><button type="button" class="kit-som" id="kit-som" aria-pressed="false">som</button></p>
+<div id="mq" class="quiz" aria-live="polite"></div><div id="mq-social"></div>
+<script>window.MONSTRO={{ M | dump | safe }};{% if previa %}window.JOGO_PREVIA=true;{% endif %}window.JOGO_DB={{ {url: clube.formulario.supabase_url, chave: clube.formulario.chave_publica} | dump | safe }};</script>
+<script src="/js/cartao.js?v={{ versao }}"></script>
+<script src="/js/jogo-social.js?v={{ versao }}"></script>
+<script src="/js/jogo-kit.js?v={{ versao }}"></script>
+<script>window.PALHETA_ICONE="/img/palheta.svg";</script>
+<script src="/js/palhetas.js?v={{ versao }}"></script>
+<script src="/js/monstro-v3.js?v={{ versao }}"></script>

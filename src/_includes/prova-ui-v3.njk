@@ -1,0 +1,24 @@
+{#- Interface da Prova do Lobo (v3: v2 + jogo-kit e ranking). Precisa de: prova, liberadas, jogos.provas, collections.materias, clube; opcional: previa -#}
+<link rel="stylesheet" href="/css/prova-v2.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/jogo-kit.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/palhetas.css?v={{ versao }}">
+{% if prova %}<p class="kit-linha"><a class="plt-selo" data-palhetas href="{{ '/jogos/palhetas/previa/' if (previa or e6previa) else '/jogos/palhetas/' }}" title="Suas palhetas: ver a carteira"></a><button type="button" class="kit-som" id="kit-som" aria-pressed="false">som</button></p><div id="pq" class="quiz"></div>{% else %}<p class="chamada-pag">Enquanto isso, <a href="/materias/">vai lendo as matérias</a>: a prova cai em cima delas.</p>{% endif %}
+    <div id="pq-social"></div>
+    {% if liberadas.length > 1 %}
+    <div class="prova-arquivo">
+      <h2 class="sub-pag">Arquivo de provas</h2>
+      <p class="miudo">As provas antigas continuam jogáveis — fora do ranking: no placar da temporada, só vale a primeira tentativa de cada uma.</p>
+      <ul class="prova-lista">
+        {% for p in liberadas %}<li><a href="?p={{ p.data }}">{{ p.titulo }}</a> <span class="miudo">{{ p.data | dataParcial }}</span> <span class="miudo" data-placar="{{ p.data }}"></span></li>{% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+{% if prova %}
+<script>{% if previa %}window.PROVA_PREVIA=true;window.JOGO_PREVIA=true;{% endif %}window.JOGO_DB={{ {url: clube.formulario.supabase_url, chave: clube.formulario.chave_publica} | dump | safe }};window.PROVAS={{ jogos.provas | dump | safe }};window.MATS={{ collections.materias | mapaMaterias | dump | safe }};</script>
+<script src="/js/cartao.js?v={{ versao }}"></script>
+<script src="/js/jogo-social.js?v={{ versao }}"></script>
+<script src="/js/jogo-kit.js?v={{ versao }}"></script>
+<script>window.PALHETA_ICONE="/img/palheta.svg";</script>
+<script src="/js/palhetas.js?v={{ versao }}"></script>
+<script src="/js/prova-v3.js?v={{ versao }}"></script>
+{% endif %}

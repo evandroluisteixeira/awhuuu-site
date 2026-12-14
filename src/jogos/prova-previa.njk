@@ -6,7 +6,7 @@ noindex: true
 eleventyExcludeFromCollections: true
 descricao: Cinco perguntas sobre as matérias da semana do Awhuuu!. Toda semana uma prova nova — e as antigas ficam no arquivo, jogáveis.
 ---
-{#- PRÉVIA da Prova v2 (13/12/2026, Claude). Some na virada: ver jogos/propostas/prova/LEIA.md no awhuuu-cerebro. -#}
+{#- PRÉVIA da Prova v3 (13/12/2026, Claude). Some na virada: ver jogos/propostas/copa-nova/kit-4-jogos.md no awhuuu-cerebro. -#}
 {%- set previa = true %}
 {%- set hoje = "" | hojeISO %}
 {%- set liberadas = [] %}{% for p in jogos.provas %}{% if p.data <= hoje %}{% set liberadas = (liberadas.push(p), liberadas) %}{% endif %}{% endfor %}
@@ -18,7 +18,7 @@ descricao: Cinco perguntas sobre as matérias da semana do Awhuuu!. Toda semana 
 {% include "jogo-cab.njk" %}
 <section class="secao jogo-palco">
   <div class="faixa jogo">
-    <p class="previa-aviso"><b>Prévia.</b> É a nova Prova do Lobo para o Evandro aprovar. O que você fizer aqui não entra no seu placar da prova de verdade.</p>
-    {% include "prova-ui-v2.njk" %}
+    <p class="previa-aviso"><b>Prévia.</b> É a nova Prova do Lobo para o Evandro aprovar. Agora com resposta na hora (som e vibração), teclas 1 a 4 e o ranking da prova. O que você fizer aqui não entra no seu placar nem no ranking; o ranking mostrado é o real. Novo também: as <a href="/jogos/palhetas/previa/">Palhetas</a>, a moeda dos jogos (saldo de teste, à parte).</p>
+    {% include "prova-ui-v3.njk" %}
   </div>
 </section>

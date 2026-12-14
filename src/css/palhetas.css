@@ -1,0 +1,25 @@
+/* palhetas.css — selo de saldo e aviso de ganho (Claude, 14/12/2026). O objeto visual da palheta vem do Muse. */
+.plt-selo{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:13px;color:var(--cinza);border:1px solid var(--linha);padding:4px 10px;min-height:32px;white-space:nowrap}
+.plt-selo b{color:var(--osso);font-variant-numeric:tabular-nums;font-size:15px}
+.plt-ico{width:18px;height:18px;object-fit:contain;flex:none}
+.plt-aviso{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translate(-50%,140%);z-index:60;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;max-width:min(92vw,420px);background:#151513;border:1px solid var(--sepia);color:var(--osso);font-family:var(--mono);font-size:14px;padding:10px 14px;box-shadow:0 6px 24px rgba(0,0,0,.5);opacity:0;transition:transform .28s ease,opacity .28s ease;pointer-events:none}
+.plt-aviso b{color:var(--sepia);font-size:17px;font-variant-numeric:tabular-nums}
+.plt-aviso small{flex-basis:100%;text-align:center;color:var(--cinza);font-size:12px}
+.plt-aviso.mostra{transform:translate(-50%,0);opacity:1}
+.plt-aviso.some{transform:translate(-50%,140%);opacity:0}
+@media (prefers-reduced-motion:reduce){.plt-aviso{transition:opacity .2s}}
+/* carteira */
+.plt-carteira{max-width:620px;margin:0 auto}
+.plt-saldo{display:flex;align-items:baseline;gap:10px;margin:8px 0 4px}
+.plt-saldo b{font-family:var(--titulo);font-size:64px;line-height:1;color:var(--osso);font-variant-numeric:tabular-nums}
+.plt-saldo span{color:var(--cinza);font-family:var(--mono)}
+.plt-barra{height:8px;background:#151513;border:1px solid var(--linha);margin:6px 0 4px}
+.plt-barra i{display:block;height:100%;background:var(--sepia);width:0;transition:width .3s}
+.plt-tabela{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0 18px}
+.plt-tabela td{padding:7px 4px;border-bottom:1px solid var(--linha);vertical-align:top}
+.plt-tabela td:last-child{text-align:right;color:var(--sepia);font-variant-numeric:tabular-nums;white-space:nowrap}
+.plt-extrato .menos td:last-child{color:var(--cinza)}
+.plt-botoes{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.plt-botoes button{background:transparent;border:1px solid var(--linha);color:var(--osso);font-family:var(--mono);font-size:13px;padding:8px 12px;min-height:40px;cursor:pointer}
+.plt-botoes button:hover{border-color:var(--sepia)}
+.kit-linha{gap:8px;align-items:center;flex-wrap:wrap}

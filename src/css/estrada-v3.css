@@ -1,0 +1,17 @@
+/* Estrada 666 v3, pacote de 14/12 (Claude): painel da batida por cima da tela do jogo */
+.e6-moldura{position:relative}
+.e6-go{position:absolute;left:0;right:0;bottom:0;max-height:70%;overflow:auto;padding:18px 16px 14px;
+  background:linear-gradient(rgba(10,10,10,0),rgba(10,10,10,.94) 14%);text-align:center}
+.e6-go[hidden]{display:none}
+.e6-go-passagem{font-family:var(--titulo);color:var(--osso);font-size:clamp(1.05rem,4.2vw,1.45rem);line-height:1.25;margin:0 auto 14px;max-width:28ch}
+.e6-go-botoes{display:flex;flex-direction:column;gap:8px;max-width:340px;margin:0 auto}
+.e6-go-botoes .botao{width:100%;min-height:44px;margin:0}
+.e6-go-botoes .botao[disabled]{opacity:.5;cursor:not-allowed}
+.e6-go-carona{max-width:340px;margin:14px auto 0;text-align:left}
+.e6-go-carona label{display:block;font-family:var(--mono);font-size:.8rem;color:var(--sepia);margin:8px 0 4px}
+.e6-go-carona input{width:100%;box-sizing:border-box;min-height:44px;padding:8px 10px;background:#111;color:var(--osso);border:1px solid var(--linha,#2a2a2a);font-size:16px}
+.e6-go-carona .e6-go-botoes{margin-top:10px}
+.e6-go-erro{color:#ff6a6f;font-size:.85rem;min-height:1.1em;margin:4px 0 0}
+.e6-go-rodape{margin:10px 0 0}
+.e6-go-link{background:none;border:0;color:var(--sepia);text-decoration:underline;font:inherit;font-size:.9rem;cursor:pointer;min-height:44px;padding:0 8px}
+@media (max-width:420px){.e6-go{padding:14px 10px 10px;max-height:78%}}

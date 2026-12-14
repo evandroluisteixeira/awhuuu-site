@@ -1,0 +1,34 @@
+{#- Interface da Banda do Dia (v3: v2 + jogo-kit, sugestões próprias e a conta da matilha). Precisa de: BD (jogos.banda_do_dia), bandas, clube; opcional: previa -#}
+<link rel="stylesheet" href="/css/banda-v2.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/jogo-kit.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/palhetas.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/banda-v3.css?v={{ versao }}">
+<div class="bd bd2">
+  <p class="kit-linha"><a class="plt-selo" data-palhetas href="{{ '/jogos/palhetas/previa/' if (previa or e6previa) else '/jogos/palhetas/' }}" title="Suas palhetas: ver a carteira"></a><button type="button" class="kit-som" id="kit-som" aria-pressed="false">som</button></p>
+  <p class="passo" id="bd-num"></p>
+  <div class="bd-grade">
+    <figure class="bd-foto" id="bd-foto" hidden><img alt="Foto da banda do dia" decoding="async"><figcaption></figcaption></figure>
+    <ol class="bd-pistas" id="bd-pistas"></ol>
+  </div>
+  <p class="bd-dif" id="bd-dif" hidden><label><input type="checkbox"> Modo difícil: 4 chances, sem sugestões, sem foto e sem a letra inicial</label></p>
+  <form id="bd-form" class="bd-form" autocomplete="off">
+    <label class="sr" for="bd-chute">Seu palpite</label>
+    <input id="bd-chute" list="bd-nomes" placeholder="Digite o nome da banda ou artista" required>
+    <datalist id="bd-nomes">{% for b in bandas | bandasAtivas %}<option value="{{ b.nome }}">{% endfor %}</datalist>
+    <button class="botao" type="submit">Chutar</button>
+  </form>
+  <ul class="bd-chutes" id="bd-chutes" aria-live="polite"></ul>
+  <div id="bd-fim" aria-live="polite"></div>
+  <div class="bd-placar" id="bd-placar"></div>
+  <div id="bd-social"></div>
+</div>
+<script>
+window.BANDAS={{ bandas | bandasAtivas | dump | safe }};
+window.BD={{ BD | dump | safe }};{% if previa %}window.BD_PREVIA=true;window.JOGO_PREVIA=true;{% endif %}
+window.JOGO_DB={{ {url: clube.formulario.supabase_url, chave: clube.formulario.chave_publica} | dump | safe }};
+</script>
+<script src="/js/jogo-social.js?v={{ versao }}"></script>
+<script src="/js/jogo-kit.js?v={{ versao }}"></script>
+<script>window.PALHETA_ICONE="/img/palheta.svg";</script>
+<script src="/js/palhetas.js?v={{ versao }}"></script>
+<script src="/js/banda-v3.js?v={{ versao }}"></script>
