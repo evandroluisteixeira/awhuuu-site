@@ -10,7 +10,10 @@ descricao: Um disco sumiu da Coleção. Leia as pistas, marque os suspeitos e ap
 {% include "jogo-cab.njk" %}
 <section class="secao jogo-palco">
   <div class="faixa jogo">
-    <p class="miudo">Casos: {% for c in detetive_casos.casos %}<a href="/jogos/detetive-musical/?caso={{ c.numero }}">nº {{ c.numero }} · {{ c.titulo }}</a>{% if not loop.last %} · {% endif %}{% endfor %}<br><a href="/jogos/detetive-musical/?modo=rapido">Caso do Dia, em 1 minuto</a> (vale 10 palhetas, uma vez por dia)</p>
+    <nav class="dt-casos" aria-label="Casos do Detetive Musical">
+      {% for c in detetive_casos.casos %}<a class="dt-caso-link" href="/jogos/detetive-musical/?caso={{ c.numero }}"><span><small>Caso nº {{ c.numero }}</small><b>{{ c.titulo }}</b></span><span class="dt-caso-seta" aria-hidden="true">›</span></a>{% endfor %}
+      <a class="dt-caso-link dia" href="/jogos/detetive-musical/?modo=rapido"><span><small>Caso do Dia · 1 minuto</small><b>Vale 10 palhetas, uma vez por dia</b></span><span class="dt-caso-seta" aria-hidden="true">›</span></a>
+    </nav>
     <script>
 window.DET_ARTE = { trilha: '/audio/tema-detetive.mp3',
   cenas: { '1': '/img/detetive/detetive-cena-caso1.webp', '2': '/img/detetive/detetive-cena-caso2.webp' },

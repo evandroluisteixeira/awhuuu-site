@@ -8,6 +8,9 @@
 // ou recomeçar o caso. Palhetas: detetive-caso 25 (1x por caso) + detetive-perfeito 10 (sem dica paga).
 // Modo rápido ("Caso do Dia", ?modo=rapido): o recorte do próprio caso (modo_rapido.reducao), só o álbum; sem ?caso, roda um caso por dia; paga detetive-caso-do-dia 10, 1x por dia (sim do Evandro 14/12)
 // Espaços sem código: window.DET_ARTE { narradores: { Bruxa: url }, capas: { id: url } }.
+// Remontagem visual (14/12/2026, pacote p/ aprovação): mesa de evidências, falas do narrador
+// em balões curtos (frase a frase, texto original intacto) e fichas de suspeito. Lógica,
+// estado, recompensas, regras e dados dos casos NÃO mudam — só a apresentação.
 (function () {
   "use strict";
   var box = document.getElementById("det"), CASOS = (window.DET_CASOS || {}).casos;
@@ -66,10 +69,31 @@
   function resolvidos() { return lerJ("resolvidos", {}); }
 
   // ---------- peças ----------
-  function narraMini(txt) { return '<p class="dt-quem">' + e_(narrador) + "</p><p>" + e_(txt) + "</p>"; }
+  // fala em balões curtos: quebra o texto ORIGINAL em frases, sem reescrever nada
+  function frases(txt) {
+    var partes = String(txt || "").match(/[^.!?…]+[.!?…]+["'”)]?\s*|[^.!?…]+$/g);
+    var limpas = (partes && partes.length ? partes : [String(txt || "")]).map(function (f) { return f.trim(); }).filter(Boolean);
+    // fala citada seguida de vírgula ("'Eu não disse?', ela sorri") fica no mesmo balão
+    return limpas.reduce(function (acc, f) {
+      if (acc.length && /^[,;:]/.test(f)) acc[acc.length - 1] += f; else acc.push(f);
+      return acc;
+    }, []);
+  }
+  function baloes(txt) {
+    return frases(txt).map(function (f, i) {
+      return '<p class="dt-fala" style="--i:' + i + '">' + e_(f) + "</p>";
+    }).join("");
+  }
+  function narraMini(txt) {
+    return (retrato ? '<img class="dt-mini" src="' + e_(retrato) + '" alt="" width="400" height="800">' : "") +
+      '<div class="dt-balao mini"><p class="dt-quem">' + e_(narrador) + "</p>" + baloes(txt) + "</div>";
+  }
   function narra(txt, extra) {
-    return '<div class="dt-narra">' + (retrato ? '<img src="' + e_(retrato) + '" alt="' + e_(narrador) + ', quem conta o caso" width="400" height="800">' : "") +
-      '<div class="dt-balao"><p class="dt-quem">' + e_(narrador) + "</p><p>" + e_(txt) + "</p>" + (extra || "") + "</div></div>";
+    return '<div class="dt-narra">' + (retrato ? '<figure class="dt-retrato"><img src="' + e_(retrato) + '" alt="' + e_(narrador) + ', quem conta o caso" width="400" height="800"><figcaption>' + e_(narrador) + " · conta o caso</figcaption></figure>" : "") +
+      '<div class="dt-baloes"><p class="dt-quem">' + e_(narrador) + "</p>" + baloes(txt) + (extra || "") + "</div></div>";
+  }
+  function chips(itens) {
+    return '<ul class="dt-chips">' + itens.map(function (t) { return "<li>" + t + "</li>"; }).join("") + "</ul>";
   }
   function cafesHTML() {
     var h = ""; for (var i = 0; i < CAFES; i++) h += '<span class="dt-cafe' + (i < est.cafes ? "" : " gasto") + '" aria-hidden="true">☕</span>';
@@ -82,12 +106,12 @@
   function grade() {
     return '<ul class="dt-grade">' + suspeitos.map(function (s, n) {
       var m = est.grade[s.id] || "";
-      return '<li class="dt-susp ' + m + '" data-id="' + e_(s.id) + '">' +
-        '<div class="dt-capa">' + capa(s) + '<span class="dt-num">' + (n + 1) + "</span></div>" +
-        '<div class="dt-ficha"><p class="dt-disco">' + e_(s.disco) + '</p><p class="dt-art">' + e_(s.artista) + " · " + e_(s.ano) + "</p>" +
+      return '<li class="dt-susp ' + m + '" data-id="' + e_(s.id) + '" data-estado="' + e_(m) + '">' +
+        '<div class="dt-capa">' + capa(s) + '<span class="dt-num" aria-hidden="true">' + (n + 1) + '</span><span class="dt-carimbo" aria-hidden="true"></span></div>' +
+        '<div class="dt-ficha"><p class="dt-susp-rot">Suspeito ' + (n + 1) + '</p><p class="dt-disco">' + e_(s.disco) + '</p><p class="dt-art">' + e_(s.artista) + " · " + e_(s.ano) + "</p>" +
         '<p class="dt-est">' + (s.estilos || []).map(e_).join(" · ") + '</p><p class="dt-nota">' + e_(s.ficha || "") + "</p>" +
-        '<p class="dt-marcas"><button type="button" data-marca="tachado" aria-pressed="' + (m === "tachado") + '">Tachar</button>' +
-        '<button type="button" data-marca="forte" aria-pressed="' + (m === "forte") + '">Desconfio</button></p></div></li>';
+        '<p class="dt-marcas"><button type="button" data-marca="tachado" aria-pressed="' + (m === "tachado") + '"><span aria-hidden="true">✕</span> Tachar</button>' +
+        '<button type="button" data-marca="forte" aria-pressed="' + (m === "forte") + '"><span aria-hidden="true">◎</span> Desconfio</button></p></div></li>';
     }).join("") + "</ul>";
   }
 
@@ -96,14 +120,14 @@
     est.ve = "abertura"; salva();
     var r = resolvidos()[CHAVE];
     var cenaImg = (ARTE.cenas || {})[String(caso.numero)];
-    box.innerHTML = '<div class="dt-cena">' +
-      '<p class="rotulo">' + (RAPIDO ? "Caso do Dia · " : "Temporada " + e_(caso.temporada) + " · ") + "Caso nº " + e_(caso.numero) + "</p>" +
+    box.innerHTML = '<div class="dt-cena dt-dossie">' +
+      '<div class="dt-dossie-topo"><p class="rotulo">' + (RAPIDO ? "Caso do Dia · " : "Temporada " + e_(caso.temporada) + " · ") + "Caso nº " + e_(caso.numero) + '</p><span class="dt-selo-caso" aria-hidden="true">Arquivo da Coleção</span></div>' +
       '<h2 class="dt-tit">' + e_(caso.titulo) + "</h2>" +
-      (cenaImg ? '<img class="dt-cena-img" src="' + e_(cenaImg) + '" alt="" loading="lazy">' : "") + narra(abertura) +
+      (cenaImg ? '<figure class="dt-foto-cena"><img class="dt-cena-img" src="' + e_(cenaImg) + '" alt="" loading="lazy"><figcaption>Foto da cena · caso nº ' + e_(caso.numero) + "</figcaption></figure>" : "") + narra(abertura) +
+      chips([suspeitos.length + " suspeitos", pistas.length + " pistas", interrog ? "1 interrogatório" : "sem interrogatório", CAFES + " cafés para errar"]) +
       (r ? '<p class="dt-ja">Você já resolveu este caso' + (r.distincao ? " com distinção" : "") + ". Pode jogar de novo; as palhetas do caso só pagam uma vez.</p>" : "") +
-      '<p class="botoes"><button type="button" class="botao" id="dt-abre">' + (est.pistas ? "Voltar ao caderno" : "Abrir o caderno") + "</button>" +
-      (est.pistas ? ' <button type="button" class="botao contorno" id="dt-zera">Recomeçar o caso</button>' : "") + "</p>" +
-      '<p class="miudo">' + suspeitos.length + " suspeitos · " + pistas.length + " pistas" + (interrog ? " · 1 interrogatório" : "") + " · " + CAFES + " cafés para errar.</p></div>";
+      '<p class="botoes dt-cta"><button type="button" class="botao" id="dt-abre">' + (est.pistas ? "Voltar à mesa de evidências" : "Abrir a mesa de evidências") + "</button>" +
+      (est.pistas ? ' <button type="button" class="botao contorno" id="dt-zera">Recomeçar o caso</button>' : "") + "</p></div>";
     var b = document.getElementById("dt-abre"); b.onclick = function () { som("escolha"); ligaTrilha(); if (!est.pistas) est.pistas = 1; caderno(); }; b.focus();
     var z = document.getElementById("dt-zera"); if (z) z.onclick = function () { est = novo(); salva(); telaAbertura(); };
   }
@@ -112,15 +136,18 @@
     est.ve = "caderno"; salva();
     var pistaImg = (ARTE.pistasImg || {})[String(caso.numero)];
     var lista = pistas.slice(0, est.pistas).map(function (p, n) {
-      return '<li class="dt-pista' + (n === est.pistas - 1 ? " nova" : "") + '"><p class="dt-pista-tit">Pista ' + (n + 1) + " · " + e_(p.titulo) + "</p><p>" + e_(p.texto) + "</p>" +
-        (n === 0 && pistaImg ? '<img class="dt-pista-img" src="' + e_(pistaImg) + '" alt="" loading="lazy">' : "") + "</li>";
+      var nova = n === est.pistas - 1;
+      return '<li class="dt-pista' + (nova ? " nova" : "") + '"><span class="dt-pista-num" aria-hidden="true">' + (n + 1) + "</span>" +
+        '<div class="dt-pista-corpo"><p class="dt-pista-tit">Evidência ' + (n + 1) + (p.titulo ? " · " + e_(p.titulo) : "") + (nova ? ' <span class="dt-nova">nova</span>' : "") + "</p>" + baloes(p.texto) +
+        (n === 0 && pistaImg ? '<figure class="dt-foto-pista"><img class="dt-pista-img" src="' + e_(pistaImg) + '" alt="" loading="lazy"><figcaption>Pista-chave do caso</figcaption></figure>' : "") + "</div></li>";
     }).join("");
     var podeInterrog = interrog && est.pistas >= quandoInterrog;
-    var inter = podeInterrog ? '<div class="dt-inter"><p class="dt-pista-tit">Interrogatório · ' + e_(interrog.personagem) + "</p>" +
+    var inter = podeInterrog ? '<div class="dt-inter"><p class="dt-pista-tit">Interrogatório</p>' +
+      '<div class="dt-inter-quem">' + (retrato ? '<img class="dt-mini" src="' + e_(retrato) + '" alt="" width="400" height="800">' : "") + "<p><b>" + e_(interrog.personagem) + '</b><span>testemunha do caso</span></p></div>' +
       interrog.perguntas.map(function (q) {
         var feita = est.perguntas.indexOf(q.id) >= 0;
-        return feita ? '<div class="dt-qa"><p class="dt-q">' + e_(q.pergunta) + '</p><p class="dt-a"><b>' + e_(interrog.personagem) + ":</b> " + e_(q.resposta) + "</p></div>"
-          : '<p><button type="button" class="dt-perg" data-q="' + e_(q.id) + '">' + e_(q.pergunta) + "</button></p>";
+        return feita ? '<div class="dt-qa"><p class="dt-q">' + e_(q.pergunta) + '</p><div class="dt-balao mini"><p class="dt-quem">' + e_(interrog.personagem) + "</p>" + baloes(q.resposta) + "</div></div>"
+          : '<p class="dt-perg-linha"><button type="button" class="dt-perg" data-q="' + e_(q.id) + '">' + e_(q.pergunta) + "</button></p>";
       }).join("") + "</div>" : "";
     var restam = pistas.length - est.pistas;
     // frase da dica (caso.dica_texto, do Muse): aparece uma vez, logo depois de pedir a dica
@@ -130,18 +157,26 @@
       fala = '<div class="dt-dica-fala" role="status">' + narraMini((caso.dica_texto || "Esse aí não foi. Pode riscar.") + (sd ? " (" + sd.disco + ", " + sd.artista + ")" : "")) + "</div>";
       est.dicaSus = null; salva();
     }
-    box.innerHTML = fala + '<div class="dt-mesa">' +
-      '<section class="dt-col-grade" aria-label="Caderno do caso: suspeitos"><div class="dt-topo"><p class="rotulo">Caderno · caso nº ' + e_(caso.numero) + "</p>" + cafesHTML() + "</div>" +
-        '<p class="miudo">Marque você mesmo: tache quem as pistas descartam.</p>' + grade() + "</section>" +
-      '<section class="dt-col-pistas" aria-label="Pistas"><ol class="dt-pistas">' + lista + "</ol>" +
-        (restam > 0 ? '<p><button type="button" class="botao contorno" id="dt-mais">Próxima pista (' + restam + " restante" + (restam > 1 ? "s" : "") + ")</button></p>" : '<p class="miudo">Todas as pistas na mesa.</p>') +
-        inter +
-        '<p><button type="button" class="botao" id="dt-deduz">Fazer a dedução</button></p></section></div>';
+    var nTach = suspeitos.filter(function (x) { return est.grade[x.id] === "tachado"; }).length;
+    var nForte = suspeitos.filter(function (x) { return est.grade[x.id] === "forte"; }).length;
+    var progresso = '<div class="dt-progresso" role="img" aria-label="' + est.pistas + " de " + pistas.length + ' pistas reveladas">' +
+      pistas.map(function (_, i) { return '<span class="' + (i < est.pistas ? "on" : "") + '"></span>'; }).join("") + "</div>";
+    box.innerHTML = fala + '<div class="dt-mesa-cab"><div><p class="rotulo">Mesa de evidências · caso nº ' + e_(caso.numero) + "</p>" +
+        '<p class="dt-mesa-sub">' + e_(caso.titulo) + "</p></div>" + cafesHTML() + "</div>" +
+      '<div class="dt-mesa">' +
+      '<section class="dt-col-grade" aria-label="Suspeitos"><div class="dt-col-cab"><h3>Suspeitos</h3>' +
+        chips([nTach + " tachado" + (nTach === 1 ? "" : "s"), nForte + " sob desconfiança"]) + "</div>" +
+        '<p class="miudo dt-instr">Marque você mesmo: <b>✕</b> tacha quem a evidência descarta, <b>◎</b> guarda quem você desconfia.</p>' + grade() + "</section>" +
+      '<section class="dt-col-pistas" aria-label="Evidências"><div class="dt-col-cab"><h3>Evidências</h3><p class="dt-conta">' + est.pistas + "/" + pistas.length + "</p></div>" + progresso +
+        '<ol class="dt-pistas">' + lista + "</ol>" + inter +
+        '<div class="dt-acoes">' +
+        (restam > 0 ? '<button type="button" class="botao contorno" id="dt-mais">Revelar próxima evidência (' + restam + ")</button>" : '<p class="miudo dt-todas">Todas as evidências na mesa.</p>') +
+        '<button type="button" class="botao" id="dt-deduz">Fazer a dedução</button></div></section></div>';
     box.querySelectorAll(".dt-susp [data-marca]").forEach(function (b) {
       b.onclick = function () {
         var id = b.closest(".dt-susp").dataset.id, m = b.dataset.marca;
         est.grade[id] = est.grade[id] === m ? "" : m; salva(); som("toque");
-        var li = b.closest(".dt-susp"); li.className = "dt-susp " + (est.grade[id] || "");
+        var li = b.closest(".dt-susp"); li.className = "dt-susp " + (est.grade[id] || ""); li.dataset.estado = est.grade[id] || "";
         li.querySelectorAll("[data-marca]").forEach(function (x) { x.setAttribute("aria-pressed", String(est.grade[id] === x.dataset.marca)); });
       };
     });
@@ -155,14 +190,18 @@
 
   function deducao(msg) {
     est.ve = "deducao"; salva();
-    box.innerHTML = '<div class="dt-cena dt-ded">' + '<div class="dt-topo"><p class="rotulo">A dedução</p>' + cafesHTML() + "</div>" +
+    box.innerHTML = '<div class="dt-cena dt-ded">' + '<div class="dt-mesa-cab"><div><p class="rotulo">A dedução</p><p class="dt-mesa-sub">Confira as evidências antes de apontar.</p></div>' + cafesHTML() + "</div>" +
       (msg ? narra(msg) : "") +
-      '<fieldset class="dt-escolha"><legend>Qual é o álbum perdido?</legend>' +
-        suspeitos.map(function (s) {
-          return '<label class="dt-opt' + (est.grade[s.id] === "tachado" ? " tachado" : "") + '"><input type="radio" name="dt-album" value="' + e_(s.id) + '"> <span><b>' + e_(s.disco) + "</b> · " + e_(s.artista) + ", " + e_(s.ano) + "</span></label>";
-        }).join("") + "</fieldset>" +
-      (esconderijos.length ? '<fieldset class="dt-escolha"><legend>Onde ele está escondido?</legend>' +
-        esconderijos.map(function (o) { return '<label class="dt-opt"><input type="radio" name="dt-esc" value="' + e_(o.id) + '"> <span>' + e_(o.texto) + "</span></label>"; }).join("") + "</fieldset>" : "") +
+      '<fieldset class="dt-escolha"><legend>Qual é o álbum perdido?</legend><div class="dt-opts">' +
+        suspeitos.map(function (s, n) {
+          var cap = (ARTE.capas || {})[s.id] || s.capa;
+          return '<label class="dt-opt cartao' + (est.grade[s.id] === "tachado" ? " tachado" : "") + (est.grade[s.id] === "forte" ? " forte" : "") + '">' +
+            '<input type="radio" name="dt-album" value="' + e_(s.id) + '">' +
+            (cap ? '<img src="' + e_(cap) + '" alt="" loading="lazy">' : '<span class="dt-opt-vinil" aria-hidden="true"></span>') +
+            '<span class="dt-opt-txt"><small>Suspeito ' + (n + 1) + "</small><b>" + e_(s.disco) + "</b><i>" + e_(s.artista) + " · " + e_(s.ano) + "</i></span></label>";
+        }).join("") + "</div></fieldset>" +
+      (esconderijos.length ? '<fieldset class="dt-escolha"><legend>Onde ele está escondido?</legend><div class="dt-opts lugares">' +
+        esconderijos.map(function (o, n) { return '<label class="dt-opt lugar"><input type="radio" name="dt-esc" value="' + e_(o.id) + '"> <span class="dt-opt-txt"><small>Esconderijo ' + (n + 1) + "</small><b>" + e_(o.texto) + "</b></span></label>"; }).join("") + "</div></fieldset>" : "") +
       '<p class="kit-aviso" id="dt-aviso" aria-live="polite"></p>' +
       '<p class="botoes"><button type="button" class="botao" id="dt-aponta">Apontar</button> <button type="button" class="botao contorno" id="dt-volta">Voltar ao caderno</button></p></div>';
     document.getElementById("dt-volta").onclick = function () { caderno(); };
@@ -191,7 +230,7 @@
   function semCafe() {
     est.ve = "semcafe"; salva();
     var pode = P ? P.pode("detetive-dica") : false, saldo = P ? P.saldo() : 0;
-    box.innerHTML = '<div class="dt-cena">' + cafesHTML() + narra(caso.desfechos.erro.texto, "<p>Acabou o café.</p>") +
+    box.innerHTML = '<div class="dt-cena dt-dossie"><div class="dt-mesa-cab"><p class="rotulo">Sem café</p>' + cafesHTML() + "</div>" + narra(caso.desfechos.erro.texto, '<p class="dt-fala forte">Acabou o café.</p>') +
       '<p class="botoes"><button type="button" class="botao" id="dt-dica"' + (pode ? "" : " disabled") + ">Pedir uma dica por " + PRECO_DICA + " palhetas" + (pode ? "" : " (faltam " + (PRECO_DICA - saldo) + ")") + "</button> " +
       '<button type="button" class="botao contorno" id="dt-recomeca">Recomeçar o caso</button></p>' +
       '<p class="miudo">A dica devolve um café e tacha na sua grade um suspeito que não é. Recomeçar não tira nada que você já ganhou.</p></div>';
@@ -227,14 +266,15 @@
     som(distincao ? "uivo" : "vitoria"); vibra(20);
     var ac = caso.desfechos.acerto, sol = caso.solucao || {}, escTxt = (TODOS_ESC.filter(function (o) { return o.id === sol.esconderijo_id; })[0] || {}).texto;
     var dest = ac.destino_site && ac.destino_site.url ? '<p><a class="botao contorno" href="' + e_(ac.destino_site.url) + '">Conhecer o disco no Awhuuu!</a></p>' : "";
-    box.innerHTML = '<div class="dt-cena dt-desfecho">' +
-      '<p class="rotulo">Caso encerrado' + (distincao ? " · com distinção" : "") + "</p>" +
+    box.innerHTML = '<div class="dt-cena dt-desfecho dt-dossie">' +
+      '<div class="dt-dossie-topo"><p class="rotulo">Caso encerrado' + (distincao ? " · com distinção" : "") + '</p><span class="dt-selo-caso resolvido" aria-hidden="true">Resolvido</span></div>' +
+      '<h2 class="dt-tit">' + e_(caso.titulo) + "</h2>" +
       narra(ac.texto_cena) +
       (esconderijos.length && !distincaoEsc ? '<p class="dt-ja">Você achou o álbum. O esconderijo era outro: ' + e_(escTxt || "") + (sol.justificativa_esconderijo ? " " + e_(sol.justificativa_esconderijo) : "") + "</p>" : "") +
       (RAPIDO && escTxt ? '<p class="dt-ja">Estava ' + e_(escTxt.charAt(0).toLowerCase() + escTxt.slice(1)) + ".</p>" : "") +
-      '<div class="dt-real"><p class="dt-pista-tit">A história de verdade</p><p>' + e_(ac.historia_real) + "</p></div>" + dest +
+      '<div class="dt-real"><p class="dt-pista-tit">Recorte · a história de verdade</p>' + baloes(ac.historia_real) + "</div>" + dest +
       (selo && !RAPIDO ? '<p class="dt-selo"><span>🏅</span> Selo <b>' + e_(selo.nome) + "</b> no seu mural.</p>" : "") +
-      '<p class="miudo">' + est.tentativas + " palpite" + (est.tentativas > 1 ? "s" : "") + " · " + (CAFES - est.cafes) + " café" + (CAFES - est.cafes === 1 ? "" : "s") + " gasto" + (CAFES - est.cafes === 1 ? "" : "s") + (est.dicas ? " · " + est.dicas + " dica" : "") + "</p>" +
+      chips([est.tentativas + " palpite" + (est.tentativas > 1 ? "s" : ""), (CAFES - est.cafes) + " café" + (CAFES - est.cafes === 1 ? "" : "s") + " gasto" + (CAFES - est.cafes === 1 ? "" : "s")].concat(est.dicas ? [est.dicas + " dica"] : [])) +
       '<p class="botoes"><button type="button" class="botao" id="dt-cartao">Cartão pros Stories</button> <button type="button" class="botao contorno" id="dt-denovo">Jogar o caso de novo</button></p></div>';
     if (K && distincao) K.confete(box, 60);
     var txt = "Resolvi o caso \"" + caso.titulo + "\" no Detetive Musical do Awhuuu!" + (distincao ? " Com distinção." : "") + " Encara?";

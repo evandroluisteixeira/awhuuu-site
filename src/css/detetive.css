@@ -1,70 +1,190 @@
-/* Detetive Musical — motor v1 (Claude, 14/12/2026). Carrega depois de estilo.css e jogo-kit.css.
-   Só tipografia, linhas e cores da casa: capas, retratos e cenário entram quando o Muse mandar (window.DET_ARTE). */
+/* Detetive Musical — remontagem visual (14/12/2026, pacote p/ aprovação do Evandro).
+   Mesa de evidências: dossiê, foto da cena, falas do narrador em balões curtos,
+   fichas de suspeito e cartões de dedução. Carrega depois de estilo.css e jogo-kit.css.
+   Cores/tipografia da casa via variáveis de estilo.css (--noite/--osso/--sepia/--sangue,
+   --titulo Anton, --stencil Saira Stencil One, --mono Space Mono). Celular primeiro.
+   Nenhuma imagem é distorcida: foto/cena/pista em height:auto; retrato e capa com
+   object-fit:cover na proporção do quadro. */
 .dt-jogo{max-width:1100px;margin:0 auto}
-.dt-cena{animation:dtEntra .3s ease-out;max-width:760px}
+.dt-cena{animation:dtEntra .3s ease-out;max-width:820px}
 @keyframes dtEntra{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.dt-tit{font:400 clamp(1.6rem,4vw,2.4rem)/1.1 var(--titulo);margin:6px 0 16px}
-.dt-narra{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:start;margin:0 0 16px}
-.dt-narra img{width:100%;height:auto;aspect-ratio:1/2;object-fit:cover;object-position:top;border:1px solid var(--linha)}
-.dt-balao{position:relative;background:#141414;border:1px solid var(--linha);padding:12px 14px;line-height:1.55}
-.dt-balao p{margin:0 0 8px}.dt-balao p:last-child{margin:0}
-.dt-quem{font:700 .75rem var(--mono);text-transform:uppercase;letter-spacing:.12em;color:var(--sepia)}
+@keyframes dtFala{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+/* ---------- dossiê (abertura, sem café, desfecho) ---------- */
+.dt-dossie{border:1px solid var(--linha);background:linear-gradient(180deg,#121110,#0d0d0c);padding:18px 16px 20px;position:relative}
+.dt-dossie::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:repeating-linear-gradient(90deg,var(--sangue) 0 26px,var(--sepia) 26px 52px,var(--osso) 52px 78px)}
+.dt-dossie-topo{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.dt-dossie-topo .rotulo{margin:4px 0 8px}
+.dt-selo-caso{font:400 .72rem var(--stencil);letter-spacing:.14em;text-transform:uppercase;color:var(--sepia);border:2px solid var(--sepia);padding:4px 8px;transform:rotate(2deg);opacity:.9}
+.dt-selo-caso.resolvido{color:var(--sangue);border-color:var(--sangue);transform:rotate(-3deg)}
+.dt-tit{font:400 clamp(1.9rem,6vw,3rem)/1.02 var(--titulo);text-transform:uppercase;margin:2px 0 16px;max-width:16ch}
+.dt-foto-cena{margin:0 0 18px;border:1px solid var(--linha);background:#080808;padding:8px 8px 0;transform:rotate(-.4deg)}
+.dt-cena-img{display:block;width:100%;height:auto}
+.dt-foto-cena figcaption,.dt-foto-pista figcaption{font:.72rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--cinza);padding:8px 2px}
+.dt-cta{margin-top:18px}
+.dt-cta .botao{flex:1 1 auto;text-align:center}
+
+/* ---------- narrador: retrato + balões curtos ---------- */
+.dt-narra{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;align-items:start;margin:0 0 16px}
+.dt-retrato{margin:0;position:sticky;top:12px}
+.dt-retrato img{display:block;width:100%;height:auto;aspect-ratio:1/2;object-fit:cover;object-position:top;border:1px solid var(--linha);background:#111}
+.dt-retrato figcaption{font:.66rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--sepia);margin-top:6px;line-height:1.4}
+.dt-quem{font:700 .72rem var(--mono);text-transform:uppercase;letter-spacing:.14em;color:var(--sepia);margin:0 0 8px}
+.dt-baloes{min-width:0}
+.dt-fala{position:relative;background:#171512;border:1px solid var(--linha);border-left:3px solid var(--sepia);padding:10px 13px;margin:0 0 8px;line-height:1.5;max-width:56ch;animation:dtFala .35s ease-out both;animation-delay:calc(var(--i,0)*90ms)}
+.dt-fala::before{content:"";position:absolute;left:-8px;top:14px;border:4px solid transparent;border-right-color:var(--sepia)}
+.dt-fala.forte{border-left-color:var(--sangue);font-weight:700}
+.dt-balao{background:#171512;border:1px solid var(--linha);border-left:3px solid var(--sepia);padding:10px 13px;line-height:1.5}
+.dt-balao .dt-fala{background:transparent;border:0;padding:0;margin:0 0 6px;animation:none}
+.dt-balao .dt-fala::before{display:none}
+.dt-balao .dt-fala:last-child{margin:0}
+.dt-mini{width:52px;height:76px;object-fit:cover;object-position:top;border:1px solid var(--linha);background:#111;flex:none}
+.dt-dica-fala{display:flex;gap:12px;align-items:flex-start;border:1px dashed var(--sepia);background:rgba(217,158,98,.06);padding:12px;margin:0 0 16px}
+.dt-dica-fala .dt-balao{flex:1;min-width:0}
 .dt-ja{border-left:3px solid var(--sepia);padding:6px 12px;color:var(--cinza);font-size:.92rem}
+
+/* chips de resumo (contagens, nunca regra nova) */
+.dt-chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0}
+.dt-chips li{font:.74rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--osso);border:1px solid var(--linha);background:#111;padding:6px 10px}
+
+/* ---------- cabeçalho da mesa / progresso / cafés ---------- */
+.dt-mesa-cab{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap;border:1px solid var(--linha);border-bottom:3px solid var(--sangue);background:#111;padding:14px 16px;margin:0 0 18px}
+.dt-mesa-cab .rotulo{margin:0 0 4px}
+.dt-mesa-sub{margin:0;font:400 clamp(1.05rem,3vw,1.4rem)/1.15 var(--titulo);text-transform:uppercase}
 .dt-topo{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
-.dt-cafes{margin:0;font-size:1.25rem;letter-spacing:.15em}
-.dt-cafe.gasto{opacity:.2;filter:grayscale(1)}
-.dt-mesa{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start;animation:dtEntra .3s ease-out}
-.dt-grade{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
-.dt-susp{border:1px solid var(--linha);background:#111;display:flex;flex-direction:column;transition:opacity .25s,border-color .25s,transform .2s}
-.dt-susp.forte{border-color:var(--sepia);box-shadow:0 0 0 2px rgba(217,158,98,.25)}
-.dt-susp.tachado{opacity:.45}
+.dt-cafes{margin:0;font-size:1.3rem;letter-spacing:.15em;line-height:1}
+.dt-cafe.gasto{opacity:.18;filter:grayscale(1)}
+.dt-col-cab{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 8px}
+.dt-col-cab h3{font:400 1.35rem var(--titulo);text-transform:uppercase;letter-spacing:.04em;margin:0}
+.dt-col-cab .dt-chips{margin:0}
+.dt-conta{font:700 .85rem var(--mono);color:var(--sepia);margin:0}
+.dt-progresso{display:flex;gap:5px;margin:0 0 14px}
+.dt-progresso span{flex:1;height:6px;background:#242220}
+.dt-progresso span.on{background:var(--sangue)}
+.dt-instr{margin:0 0 12px}
+.dt-instr b{color:var(--sepia)}
+
+/* ---------- mesa: evidências primeiro no celular ---------- */
+.dt-mesa{display:grid;grid-template-columns:1fr;gap:30px;align-items:start;animation:dtEntra .3s ease-out}
+.dt-col-pistas{order:-1;min-width:0}
+.dt-col-grade{min-width:0}
+
+/* evidências */
+.dt-pistas{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.dt-pista{display:flex;gap:12px;border:1px solid var(--linha);background:linear-gradient(180deg,#151310,#101010);padding:13px 14px;position:relative}
+.dt-pista:nth-child(odd){transform:rotate(-.25deg)}
+.dt-pista:nth-child(even){transform:rotate(.25deg)}
+.dt-pista-num{font:400 2rem/1 var(--titulo);color:transparent;-webkit-text-stroke:1.5px var(--sepia);flex:none;min-width:1.1em;text-align:center}
+.dt-pista-corpo{min-width:0;flex:1}
+.dt-pista-tit{font:700 .74rem var(--mono);text-transform:uppercase;letter-spacing:.11em;color:var(--sepia);margin:2px 0 8px}
+.dt-nova{display:inline-block;background:var(--sangue);color:var(--osso);padding:2px 7px;margin-left:6px;letter-spacing:.14em;transform:rotate(-2deg)}
+.dt-pista .dt-fala{background:transparent;border:0;padding:0;margin:0 0 6px;max-width:none}
+.dt-pista .dt-fala::before{display:none}
+.dt-pista .dt-fala:last-child{margin:0}
+.dt-pista.nova{border-color:var(--sepia);box-shadow:0 0 0 2px rgba(217,158,98,.22);animation:dtPista .45s ease-out}
+@keyframes dtPista{from{opacity:0;transform:translateY(8px) rotate(-1deg)}to{opacity:1}}
+.dt-foto-pista{margin:10px 0 0;border:1px solid var(--linha);background:#080808;padding:6px 6px 0;max-width:360px;transform:rotate(-.6deg)}
+.dt-pista-img{display:block;width:100%;height:auto}
+
+/* interrogatório */
+.dt-inter{border:1px dashed var(--sepia);background:rgba(217,158,98,.05);padding:14px;margin:16px 0 0}
+.dt-inter-quem{display:flex;gap:12px;align-items:center;margin:0 0 12px}
+.dt-inter-quem p{margin:0;line-height:1.35}
+.dt-inter-quem b{display:block;font:400 1.15rem var(--titulo);text-transform:uppercase;letter-spacing:.04em}
+.dt-inter-quem span{font:.72rem var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--cinza)}
+.dt-perg-linha{margin:0 0 8px}
+.dt-perg{background:#141414;border:1px solid var(--linha);color:var(--osso);text-align:left;padding:11px 13px;min-height:44px;width:100%;cursor:pointer;font:inherit;line-height:1.4}
+.dt-perg::before{content:"? ";color:var(--sangue);font-weight:700}
+.dt-perg:hover,.dt-perg:focus-visible{border-color:var(--sepia)}
+.dt-qa{margin:0 0 14px}
+.dt-q{margin:0 0 7px;color:var(--cinza);font-size:.9rem}
+.dt-q::before{content:"Você: ";color:var(--sepia);font-weight:700}
+
+/* ações da mesa: grudadas embaixo no celular */
+.dt-acoes{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0;position:sticky;bottom:0;background:rgba(10,10,10,.94);padding:12px 0;border-top:1px solid var(--linha);z-index:5}
+.dt-acoes .botao{flex:1 1 200px;text-align:center}
+.dt-todas{flex:1 1 200px;align-self:center;margin:0}
+
+/* ---------- fichas de suspeito ---------- */
+.dt-grade{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.dt-susp{border:1px solid var(--linha);background:#111;display:flex;flex-direction:column;position:relative;transition:opacity .25s,border-color .25s,box-shadow .25s}
+.dt-susp.forte{border-color:var(--sepia);box-shadow:0 0 0 2px rgba(217,158,98,.3)}
+.dt-susp.tachado{opacity:.5}
 .dt-susp.tachado .dt-disco{text-decoration:line-through;text-decoration-color:var(--sangue);text-decoration-thickness:2px}
 .dt-capa{position:relative;aspect-ratio:1;background:#1b1b1b;overflow:hidden;border-bottom:1px solid var(--linha)}
 .dt-capa-img{width:100%;height:100%;object-fit:cover;display:block}
 .dt-capa-vinil{position:absolute;inset:14%;border-radius:50%;background:repeating-radial-gradient(circle,#0c0c0c 0 2px,#191919 2px 4px)}
 .dt-capa-vinil i{position:absolute;inset:38%;border-radius:50%;background:var(--sepia)}
-.dt-num{position:absolute;top:6px;left:8px;font:400 1.3rem var(--titulo);color:var(--osso)}
-.dt-susp.tachado .dt-capa::after{content:"";position:absolute;left:-10%;right:-10%;top:50%;height:3px;background:var(--sangue);transform:rotate(-35deg)}
-.dt-ficha{padding:8px 10px 10px;display:flex;flex-direction:column;gap:3px;flex:1}
+.dt-num{position:absolute;top:6px;left:6px;font:400 1.15rem var(--titulo);color:var(--noite);background:var(--osso);min-width:1.6em;text-align:center;padding:2px 4px}
+.dt-carimbo{position:absolute;right:8px;bottom:10px;font:400 .78rem var(--stencil);letter-spacing:.12em;text-transform:uppercase;padding:3px 7px;transform:rotate(-6deg);pointer-events:none}
+.dt-susp[data-estado="tachado"] .dt-carimbo{color:var(--osso);background:var(--sangue)}
+.dt-susp[data-estado="tachado"] .dt-carimbo::after{content:"Fora"}
+.dt-susp[data-estado="forte"] .dt-carimbo{color:var(--noite);background:var(--sepia)}
+.dt-susp[data-estado="forte"] .dt-carimbo::after{content:"Desconfio"}
+.dt-susp.tachado .dt-capa::after{content:"";position:absolute;left:-10%;right:-10%;top:50%;height:3px;background:var(--sangue);transform:rotate(-32deg)}
+.dt-ficha{padding:10px;display:flex;flex-direction:column;gap:3px;flex:1}
 .dt-ficha p{margin:0}
+.dt-susp-rot{font:.66rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--sepia)}
 .dt-disco{font-weight:700;line-height:1.2}
 .dt-art{font-size:.82rem;color:var(--cinza)}
 .dt-est{font:.72rem var(--mono);color:var(--sepia)}
-.dt-nota{font-size:.8rem;color:var(--cinza);line-height:1.35;flex:1}
-.dt-marcas{display:flex;gap:6px;margin-top:6px!important}
-.dt-marcas button{flex:1;min-height:40px;background:transparent;border:1px solid var(--linha);color:var(--osso);font:13px var(--mono);cursor:pointer}
-.dt-marcas button[aria-pressed="true"]{background:var(--osso);color:#0b0b0b;border-color:var(--osso)}
+.dt-nota{font-size:.8rem;color:var(--cinza);line-height:1.4;flex:1}
+.dt-marcas{display:flex;gap:6px;margin-top:8px!important}
+.dt-marcas button{flex:1;min-height:44px;background:transparent;border:1px solid var(--linha);color:var(--osso);font:13px var(--mono);cursor:pointer;padding:6px 4px}
+.dt-marcas button:hover,.dt-marcas button:focus-visible{border-color:var(--sepia)}
+.dt-marcas button[aria-pressed="true"]{background:var(--sepia);color:#0b0b0b;border-color:var(--sepia);font-weight:700}
 .dt-marcas button[data-marca="tachado"][aria-pressed="true"]{background:var(--sangue);border-color:var(--sangue);color:var(--osso)}
-.dt-pistas{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-direction:column;gap:10px}
-.dt-pista{border:1px solid var(--linha);padding:10px 12px;background:#121212}
-.dt-pista p{margin:0}.dt-pista p+p{margin-top:6px;line-height:1.5}
-.dt-pista.nova{animation:dtPista .5s ease-out;border-color:var(--sepia)}
-@keyframes dtPista{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:none}}
-.dt-pista-tit{font:700 .75rem var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--sepia)}
-.dt-inter{border:1px dashed var(--sepia);padding:10px 12px;margin:0 0 12px}
-.dt-perg{background:transparent;border:0;border-bottom:1px solid var(--linha);color:var(--osso);text-align:left;padding:8px 0;min-height:40px;width:100%;cursor:pointer;font:inherit}
-.dt-perg::before{content:"? ";color:var(--sepia);font-weight:700}
-.dt-qa{margin:8px 0}.dt-q{margin:0;color:var(--cinza);font-size:.88rem}.dt-a{margin:4px 0 0;line-height:1.5}
-.dt-escolha{border:1px solid var(--linha);padding:10px 12px 12px;margin:0 0 14px}
-.dt-escolha legend{font:700 .8rem var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--sepia);padding:0 6px}
-.dt-opt{display:flex;gap:10px;align-items:baseline;padding:8px 4px;min-height:40px;cursor:pointer;border-bottom:1px solid #1c1c1c}
-.dt-opt:last-child{border-bottom:0}
-.dt-opt.tachado span{opacity:.45;text-decoration:line-through}
-.dt-opt input{accent-color:var(--sepia)}
-.dt-real{border-left:3px solid var(--osso);padding:8px 14px;margin:14px 0;line-height:1.6}
-.dt-real p{margin:0}.dt-real p+p{margin-top:6px}
-.dt-selo{font-size:1rem}.dt-selo span{font-size:1.4rem;margin-right:4px}
-@media (max-width:820px){
-  .dt-mesa{grid-template-columns:1fr}
-  .dt-col-pistas{order:-1}
-  .dt-grade{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .dt-narra{grid-template-columns:72px minmax(0,1fr)}
-}
-@media (prefers-reduced-motion:reduce){.dt-cena,.dt-mesa,.dt-pista.nova{animation:none}}
-/* fala da dica (14/12) */
-.dt-dica-fala{background:#141414;border:1px solid var(--linha);border-left:3px solid var(--sepia);padding:10px 14px;margin:0 0 14px;line-height:1.55}
-.dt-dica-fala p{margin:0 0 6px}.dt-dica-fala p:last-child{margin:0}
 
-/* Cenas e pistas ilustradas (redesign imagético, Muse, 14/12/2026) */
-.dt-cena-img { display:block; width:100%; height:auto; border-radius:10px; margin:.4rem 0 1rem; }
-.dt-pista-img { display:block; width:100%; max-width:340px; height:auto; border-radius:8px; margin:.6rem 0 .2rem; }
+/* ---------- dedução: cartões apontáveis ---------- */
+.dt-escolha{border:1px solid var(--linha);background:#101010;padding:14px;margin:0 0 16px}
+.dt-escolha legend{font:400 1.05rem var(--titulo);text-transform:uppercase;letter-spacing:.05em;color:var(--osso);padding:0 8px}
+.dt-opts{display:grid;grid-template-columns:1fr;gap:10px}
+.dt-opt{display:flex;gap:12px;align-items:center;border:1px solid var(--linha);background:#141414;padding:10px;min-height:44px;cursor:pointer;position:relative}
+.dt-opt:hover{border-color:var(--sepia)}
+.dt-opt:has(input:checked){border-color:var(--sangue);box-shadow:0 0 0 2px rgba(213,6,12,.35);background:#1a1111}
+.dt-opt:has(input:focus-visible){outline:2px solid var(--osso);outline-offset:2px}
+.dt-opt input{accent-color:var(--sangue);width:20px;height:20px;flex:none;margin:0}
+.dt-opt img{width:58px;height:58px;object-fit:cover;flex:none;border:1px solid var(--linha)}
+.dt-opt-vinil{width:58px;height:58px;border-radius:50%;flex:none;background:repeating-radial-gradient(circle,#0c0c0c 0 2px,#1d1d1d 2px 4px)}
+.dt-opt-txt{display:flex;flex-direction:column;gap:2px;min-width:0;line-height:1.3}
+.dt-opt-txt small{font:.66rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--sepia)}
+.dt-opt-txt i{font-style:normal;font-size:.85rem;color:var(--cinza)}
+.dt-opt.tachado{opacity:.55}
+.dt-opt.tachado b{text-decoration:line-through;text-decoration-color:var(--sangue);text-decoration-thickness:2px}
+.dt-opt.forte{border-color:var(--sepia)}
+
+/* ---------- desfecho ---------- */
+.dt-real{border:1px solid var(--linha);border-top:3px solid var(--osso);background:#14120f;padding:14px 16px;margin:16px 0;transform:rotate(-.3deg)}
+.dt-real .dt-fala{background:transparent;border:0;padding:0;margin:0 0 7px;max-width:62ch;animation:none}
+.dt-real .dt-fala::before{display:none}
+.dt-selo{font-size:1rem}.dt-selo span{font-size:1.4rem;margin-right:4px}
+
+/* ---------- seletor de casos (detetive.njk) ---------- */
+.dt-casos{display:grid;grid-template-columns:1fr;gap:10px;margin:0 0 22px}
+.dt-caso-link{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--linha);background:#111;color:var(--osso);text-decoration:none;padding:13px 15px;line-height:1.35}
+.dt-caso-link:hover,.dt-caso-link:focus-visible{border-color:var(--sepia)}
+.dt-caso-link small{display:block;font:.68rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--sepia);margin-bottom:3px}
+.dt-caso-link b{font:400 1.08rem var(--titulo);text-transform:uppercase;letter-spacing:.03em}
+.dt-caso-link .dt-caso-seta{font:400 1.3rem var(--titulo);color:var(--sangue);flex:none}
+.dt-caso-link.dia{border-color:var(--sangue);background:linear-gradient(90deg,rgba(213,6,12,.16),#111 55%)}
+.dt-caso-link.dia small{color:var(--osso)}
+
+/* ---------- telas maiores ---------- */
+@media (min-width:640px){
+  .dt-dossie{padding:24px 26px 26px}
+  .dt-narra{grid-template-columns:132px minmax(0,1fr);gap:20px}
+  .dt-grade{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .dt-opts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .dt-opts.lugares{grid-template-columns:1fr}
+  .dt-casos{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .dt-acoes{position:static;background:none;border-top:0;padding:0}
+}
+@media (min-width:920px){
+  .dt-mesa{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px}
+  .dt-col-pistas{order:0}
+  .dt-grade{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (prefers-reduced-motion:reduce){
+  .dt-cena,.dt-mesa,.dt-pista.nova,.dt-fala{animation:none}
+  .dt-pista,.dt-foto-cena,.dt-foto-pista,.dt-real,.dt-selo-caso{transform:none}
+}
