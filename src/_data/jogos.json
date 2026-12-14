@@ -301,5 +301,245 @@
         }
       ]
     }
+  ],
+  "desafios": [
+    {
+      "slug": "copa-rock-nacional-80",
+      "titulo": "discos nacionais dos anos 80",
+      "tema": "Rock nacional dos anos 80",
+      "discos": [
+        {
+          "id": "dois",
+          "disco": "Dois",
+          "banda": "Legião Urbana",
+          "ano": 1986,
+          "spotify": "4OCJTpOLqSgysGY4yBCGhn"
+        },
+        {
+          "id": "ritalee80",
+          "disco": "Rita Lee",
+          "banda": "Rita Lee e Roberto de Carvalho",
+          "ano": 1980,
+          "spotify": "77whDq0J0bYLftDVMKAlK7"
+        },
+        {
+          "id": "cabeca",
+          "disco": "Cabeça Dinossauro",
+          "banda": "Titãs",
+          "ano": 1986,
+          "spotify": "557bzwt1Yb2hUSGIZNrToj"
+        },
+        {
+          "id": "seuespiao",
+          "disco": "Seu Espião",
+          "banda": "Kid Abelha",
+          "ano": 1984,
+          "spotify": "4NLVOcRYthD3SL6gm7fyVN"
+        },
+        {
+          "id": "selvagem",
+          "disco": "Selvagem?",
+          "banda": "Os Paralamas do Sucesso",
+          "ano": 1986,
+          "spotify": "3ZsGNvzweYcvGf2NlIe7VX"
+        },
+        {
+          "id": "crucificados",
+          "disco": "Crucificados pelo Sistema",
+          "banda": "Ratos de Porão",
+          "ano": 1984,
+          "spotify": "4CigBRCIUDLTIpfEfbSbQ4"
+        },
+        {
+          "id": "vivendo",
+          "disco": "Vivendo e Não Aprendendo",
+          "banda": "Ira!",
+          "ano": 1986,
+          "spotify": "7tMZCSJn9O7uEEOTczU9T9"
+        },
+        {
+          "id": "ideologia",
+          "disco": "Ideologia",
+          "banda": "Cazuza",
+          "ano": 1988,
+          "spotify": "0EeQ43GyKU8pVTULAlx5be"
+        },
+        {
+          "id": "maiorabandonado",
+          "disco": "Maior Abandonado",
+          "banda": "Barão Vermelho",
+          "ano": 1984,
+          "spotify": "6k3oXZh66IHJ9EznRhC9kR"
+        },
+        {
+          "id": "beneath",
+          "disco": "Beneath the Remains",
+          "banda": "Sepultura",
+          "ano": 1989,
+          "spotify": "3BDZvMYxZ6E8IuSQL2ew6Z"
+        },
+        {
+          "id": "invadir",
+          "disco": "Nós Vamos Invadir Sua Praia",
+          "banda": "Ultraje a Rigor",
+          "ano": 1985,
+          "spotify": "3FDWDH4o2aAp9aDwMWo8aK"
+        },
+        {
+          "id": "batalhoes",
+          "disco": "Batalhões de Estranhos",
+          "banda": "Camisa de Vênus",
+          "ano": 1984,
+          "spotify": "5Le2qjifHoAvAO0Yzl8E7T"
+        },
+        {
+          "id": "capital",
+          "disco": "Capital Inicial",
+          "banda": "Capital Inicial",
+          "ano": 1986,
+          "spotify": "05tsAf1h467AEWN46GtKnD"
+        },
+        {
+          "id": "vidabandida",
+          "disco": "Vida Bandida",
+          "banda": "Lobão",
+          "ano": 1987,
+          "spotify": "0x3jNrBUztseRbz840pGnr"
+        },
+        {
+          "id": "dandis",
+          "disco": "A Revolta dos Dândis",
+          "banda": "Engenheiros do Hawaii",
+          "ano": 1987,
+          "spotify": "3EYoZQUIKrDPd1teAZbSsC"
+        },
+        {
+          "id": "blitz",
+          "disco": "As Aventuras da Blitz",
+          "banda": "Blitz",
+          "ano": 1982,
+          "spotify": "40wuumo6MyuWUGBdZwcjGP"
+        }
+      ]
+    },
+    {
+      "slug": "copa-das-imortais",
+      "titulo": "Imortais: discos de mulheres no rock",
+      "tema": "Mulheres que fizeram o rock",
+      "discos": [
+        {
+          "id": "horses",
+          "disco": "Horses",
+          "banda": "Patti Smith",
+          "ano": 1975,
+          "spotify": "0OeuSeP8wp8n8OuTqYb61C"
+        },
+        {
+          "id": "frutoproibido",
+          "disco": "Fruto Proibido",
+          "banda": "Rita Lee e Tutti Frutti",
+          "ano": 1975,
+          "spotify": "48SnM2iORxlYTyCefwJZvs"
+        },
+        {
+          "id": "runaways",
+          "disco": "The Runaways",
+          "banda": "The Runaways",
+          "ano": 1976,
+          "spotify": "5DVNCzpvDrSEIFiU7hm8ey"
+        },
+        {
+          "id": "crypta",
+          "disco": "Echoes of the Soul",
+          "banda": "Crypta",
+          "ano": 2021,
+          "spotify": "4Qn60MSSzOZ3JJuKuy9JLc"
+        },
+        {
+          "id": "parallel",
+          "disco": "Parallel Lines",
+          "banda": "Blondie",
+          "ano": 1978,
+          "spotify": "5wc12ZsmXNIlppTmNFZFLU"
+        },
+        {
+          "id": "chipnovo",
+          "disco": "Admirável Chip Novo",
+          "banda": "Pitty",
+          "ano": 2003,
+          "spotify": "6t9HEcqxPe5dsIlHyYwATK"
+        },
+        {
+          "id": "pretenders",
+          "disco": "Pretenders",
+          "banda": "Pretenders",
+          "ano": 1980,
+          "spotify": "28Eu96aUziJU9iemBomWRs"
+        },
+        {
+          "id": "error",
+          "disco": "Error",
+          "banda": "The Warning",
+          "ano": 2022,
+          "spotify": "0el7KHRPZwYXPwXNeSNdJB"
+        },
+        {
+          "id": "iloverock",
+          "disco": "I Love Rock 'n' Roll",
+          "banda": "Joan Jett & the Blackhearts",
+          "ano": 1981,
+          "spotify": "1MYPH5YMxk1auN13mcfLvh"
+        },
+        {
+          "id": "victim",
+          "disco": "Victim of Yourself",
+          "banda": "Nervosa",
+          "ano": 2014,
+          "spotify": "63FMeHus1um7rz3CADXMK7"
+        },
+        {
+          "id": "juju",
+          "disco": "Juju",
+          "banda": "Siouxsie and the Banshees",
+          "ano": 1981,
+          "spotify": "5OEum65e1HMGX51Ifu51Wb"
+        },
+        {
+          "id": "digmeout",
+          "disco": "Dig Me Out",
+          "banda": "Sleater-Kinney",
+          "ano": 1997,
+          "spotify": "3tshnNFNhHrO6NUQ0BHw42"
+        },
+        {
+          "id": "bricks",
+          "disco": "Bricks Are Heavy",
+          "banda": "L7",
+          "ano": 1992,
+          "spotify": "0z7Dc7FRsDH7E4kj32mKyM"
+        },
+        {
+          "id": "pussywhipped",
+          "disco": "Pussy Whipped",
+          "banda": "Bikini Kill",
+          "ano": 1993,
+          "spotify": "4rCgFExY3JIJdFij2kwB1w"
+        },
+        {
+          "id": "ridofme",
+          "disco": "Rid of Me",
+          "banda": "PJ Harvey",
+          "ano": 1993,
+          "spotify": "2fDJpBJhtloxzUENHlU9JB"
+        },
+        {
+          "id": "livethrough",
+          "disco": "Live Through This",
+          "banda": "Hole",
+          "ano": 1994,
+          "spotify": "2Rwf2nPYZQ9aIe4QXACTC7"
+        }
+      ]
+    }
   ]
 }

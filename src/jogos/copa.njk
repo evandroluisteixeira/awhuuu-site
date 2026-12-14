@@ -1,18 +1,15 @@
 ---
 layout: base.njk
-title: Copa do Rock
+title: Desafios da Copa
 permalink: /jogos/copa-do-rock/
-descricao: Mata-mata de discos de rock com votação dos leitores do Awhuuu!. Ouça os discos no Spotify e vote no seu.
+descricao: Desafios da Copa do Rock do Awhuuu! — chaves temáticas de 16 discos pra jogar a qualquer hora, até sobrar o seu favorito. Sem data, sem rodada.
 ---
-{%- set C = jogos.copas | copaAtual %}
-{%- set jcTitulo = C.titulo %}{% set jcTexto = C.texto %}{% set jcImagem = jogos.imagens.copa %}{% set jcQuando = "" %}
+{%- set jcTitulo = "Desafios da Copa" %}{% set jcTexto = "Chaves temáticas de 16 discos, pra jogar inteiras numa sentada. No fim sobra o seu favorito — e um cartão pra compartilhar." %}{% set jcImagem = jogos.imagens.copa %}{% set jcQuando = "" %}
 {% include "jogo-cab.njk" %}
 <section class="secao jogo-palco">
   <div class="faixa jogo">
-    {% include "copa-ui-v2.njk" %}
-    {% include "copa-lista.njk" %}
-    {%- set url = "https://awhuuu.com.br" + page.url %}{% set textoComp = "Copa do Rock do Awhuuu!: " + C.titulo + ". Ouça os discos e vote no seu." %}
+    {% include "desafios-ui.njk" %}
+    {%- set url = "https://awhuuu.com.br" + page.url %}{% set textoComp = "Desafios da Copa do Awhuuu!: 16 discos, uma chave, e no fim o meu favorito. Joga e mostra o teu." %}
     {% include "compartilhar.njk" %}
   </div>
 </section>
-

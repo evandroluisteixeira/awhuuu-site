@@ -1,0 +1,15 @@
+{#- Desafios da Copa (14/12/2026, Muse): a Copa sem calendário. Prateleira de desafios
+    temáticos jogáveis a qualquer hora; a chave inteira numa sentada, até o favorito do jogador. -#}
+<link rel="stylesheet" href="/css/copa-v2.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/copa-clima.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/desafios.css?v={{ versao }}">
+<div class="copa desafios">
+  <h2 class="rotulo" id="df-prateleira-tit">Escolha o desafio</h2>
+  <p class="chamada-pag">Sem rodada, sem data, sem pressa: cada desafio é uma chave de 16 discos pra jogar inteira numa sentada. No fim, sobra o <b>seu favorito</b> — e um cartão pra mostrar pra todo mundo.</p>
+  <ul class="df-prateleira" id="df-prateleira"></ul>
+  <div id="df-palco" hidden></div>
+</div>
+<script>window.CAPAS={{ capas | dump | safe }};</script>
+<script>window.DESAFIOS={{ jogos.desafios | dump | safe }};</script>
+<script>window.COPA_VOZ={abertura:'/audio/copa-abertura.mp3',duelo:'/audio/copa-duelo.mp3',final:'/audio/copa-final.mp3',campeao:'/audio/copa-campeao.mp3'};</script>
+<script src="/js/desafios.js?v={{ versao }}"></script>

@@ -1,0 +1,20 @@
+/* Desafios da Copa (14/12/2026, Muse): prateleira e palco dos desafios. */
+.df-prateleira { list-style: none; padding: 0; margin: 0.8rem 0 1.2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0.7rem; }
+.df-card { width: 100%; text-align: left; display: flex; flex-direction: column; gap: 0.25rem; background: #17130E; color: inherit; border: 2px solid rgba(217,158,98,.45); border-radius: 14px; padding: 0.9rem 1rem; cursor: pointer; }
+.df-card:hover { border-color: #D5060C; }
+.df-card strong { font-size: 1.15rem; }
+.df-card span { opacity: 0.85; font-size: 0.92rem; }
+.df-card small { color: #D99E62; font-family: "Space Mono", monospace; font-size: 0.75rem; letter-spacing: 0.04em; }
+.df-duelo { align-items: stretch; }
+.df-lado { flex: 1; max-width: 260px; display: flex; flex-direction: column; align-items: center; gap: 0.4rem; background: #17130E; border: 2px solid rgba(217,158,98,.45); border-radius: 14px; padding: 0.8rem; }
+.df-lado img { width: 100%; height: auto; border-radius: 8px; }
+.df-lado strong { text-align: center; }
+.df-lado span { text-align: center; font-size: 0.9rem; opacity: 0.85; }
+.df-lado .botoes { display: flex; gap: 0.5rem; flex-wrap: wrap; justify-content: center; margin-top: 0.3rem; opacity: 1; }
+.df-lado .botao.votar {
+  background: #D5060C; color: #FFF6E8; border: 2px solid #FF3B47;
+  font-weight: bold; letter-spacing: 0.04em; text-transform: uppercase;
+  padding: 0.6rem 1.1rem; border-radius: 12px;
+  box-shadow: 0 0 0 3px rgba(213,6,12,.25), 0 6px 18px rgba(213,6,12,.35);
+}
+.df-lado .botao.votar:hover { background: #F0141F; }
