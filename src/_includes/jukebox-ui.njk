@@ -1,0 +1,25 @@
+{#- Interface do Jukebox (Claude, 14/12/2026). Precisa de: jukebox (src/_data/jukebox.json); opcional: previa. A arte do arco (jukebox.arco) e as capas são do Muse. -#}
+<link rel="stylesheet" href="/css/jogo-kit.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/palhetas.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/jukebox.css?v={{ versao }}">
+<div id="jb" class="jb">
+  <div class="jb-topo">
+    {% if jukebox.arco %}<img class="jb-arco" src="{{ jukebox.arco }}" alt="" width="640" height="200">{% endif %}
+    <p class="kit-linha"><a class="plt-selo" data-palhetas href="{{ '/jogos/palhetas/previa/' if previa else '/jogos/palhetas/' }}" title="Suas palhetas: ver a carteira"></a></p>
+  </div>
+  <div class="jb-corpo">
+    <ol class="jb-vitrine" aria-label="Faixas da vitrine"></ol>
+    <div class="jb-lado">
+      <div class="jb-painel" aria-live="polite"></div>
+      <p class="jb-msg miudo" aria-live="polite"></p>
+    </div>
+  </div>
+  <div class="jb-player" hidden>
+    <button type="button" class="jb-pp" aria-label="Tocar">▶</button>
+    <div class="jb-pl-info"><p class="jb-agora"></p><div class="jb-barra" role="presentation"><i></i></div><p class="jb-tempo miudo"></p></div>
+  </div>
+</div>
+<script>{% if previa %}window.JOGO_PREVIA=true;{% endif %}window.JUKEBOX={{ jukebox | dump | safe }};</script>
+<script src="/js/jogo-kit.js?v={{ versao }}"></script>
+<script src="/js/palhetas.js?v={{ versao }}"></script>
+<script src="/js/jukebox.js?v={{ versao }}"></script>

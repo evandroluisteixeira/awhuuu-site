@@ -1,0 +1,19 @@
+---
+layout: base.njk
+title: Jukebox (prévia)
+permalink: /jogos/jukebox/previa/
+noindex: true
+eleventyExcludeFromCollections: true
+descricao: Prévia do Jukebox, onde as palhetas tocam as trilhas dos jogos.
+---
+{#- PRÉVIA do Jukebox (14/12/2026, Claude). Desenho: muse/entregas/2026-12-13-sistema-moedas-jukebox.md. Textos revisados pelo Muse em 14/12/2026. -#}
+{%- set previa = true %}
+<section class="secao" style="border-top:0">
+  <div class="faixa jogo">
+    <p class="rotulo"><a href="/jogos/">Jogos</a></p>
+    <h1 class="titulo-pag">Jukebox (prévia)</h1>
+    <p class="chamada-pag">As trilhas dos jogos da casa. Uma faixa toca grátis por dia; as outras custam palhetas.</p>
+    <p class="previa-aviso"><b>Prévia.</b> É o Jukebox para o Evandro aprovar. Usa as palhetas de teste da <a href="/jogos/palhetas/previa/">carteira da prévia</a> (dá para ganhar jogando as prévias ou pelos botões de teste da carteira). Já têm áudio: a Estrada (tema e versão estendida), a tensão do Show, o tema do Detetive, o tema do Monstro e a Meia-Noite. O resto aparece como “em breve”.</p>
+    {% include "jukebox-ui.njk" %}
+  </div>
+</section>

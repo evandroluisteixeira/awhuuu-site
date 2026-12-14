@@ -1,0 +1,93 @@
+{
+  "_nota": "Catálogo do Jukebox (Claude, 14/12/2026), do desenho do Muse em muse/entregas/2026-12-13-sistema-moedas-jukebox.md. Faixa sem 'audio' aparece como 'em breve'. tipo: comum (3 palhetas por play, grátis no dia dela) ou rara (só destravando por 60, para sempre). lua_cheia: true = só aparece em noite de lua cheia. 'arco' e 'capa' são artes do Muse (opcionais).",
+  "arco": null,
+  "faixas": [
+    {
+      "slot": "A1",
+      "titulo": "Estrada 666 — Tema",
+      "jogo": "Estrada 666",
+      "url_jogo": "/jogos/estrada-666/",
+      "tipo": "comum",
+      "audio": "/audio/estrada-666-loop.mp3",
+      "audio_ogg": "/audio/estrada-666-loop.ogg",
+      "capa": "/img/jogos/estrada-666.webp",
+      "jogo_id": "estrada-666"
+    },
+    {
+      "slot": "A2",
+      "titulo": "Estrada 666 — Versão estendida",
+      "jogo": "Estrada 666",
+      "url_jogo": "/jogos/estrada-666/",
+      "tipo": "rara",
+      "audio": "/audio/estrada-666-estendida.mp3",
+      "capa": "/img/jogos/estrada-666.webp",
+      "jogo_id": "estrada-666",
+      "audio_ogg": "/audio/estrada-666-estendida.ogg"
+    },
+    {
+      "slot": "B1",
+      "titulo": "Tensão do Show",
+      "jogo": "Show do Morto-Vivo",
+      "url_jogo": null,
+      "tipo": "comum",
+      "audio": "/audio/show-tensao-base.mp3",
+      "capa": "/img/jukebox/show.webp",
+      "jogo_id": "show-morto-vivo",
+      "audio_ogg": "/audio/show-tensao-base.ogg"
+    },
+    {
+      "slot": "B2",
+      "titulo": "Tema do Detetive",
+      "jogo": "Detetive Musical",
+      "url_jogo": null,
+      "tipo": "comum",
+      "audio": "/audio/tema-detetive.mp3",
+      "capa": "/img/jukebox/detetive.webp",
+      "jogo_id": "detetive-musical",
+      "audio_ogg": "/audio/tema-detetive.ogg"
+    },
+    {
+      "slot": "C1",
+      "titulo": "Tema do Monstro",
+      "jogo": "Qual Monstro",
+      "url_jogo": "/jogos/qual-monstro/",
+      "tipo": "comum",
+      "audio": "/audio/tema-monstro.mp3",
+      "capa": "/img/jogos/qual-monstro.webp",
+      "jogo_id": "qual-monstro",
+      "audio_ogg": "/audio/tema-monstro.ogg"
+    },
+    {
+      "slot": "C2",
+      "titulo": "Hino da Copa",
+      "jogo": "Copa do Rock",
+      "url_jogo": "/jogos/copa-do-rock/",
+      "tipo": "comum",
+      "audio": null,
+      "capa": "/img/jogos/copa-do-rock.webp",
+      "jogo_id": "copa-do-rock"
+    },
+    {
+      "slot": "D1",
+      "titulo": "Meia-Noite — tema da personagem",
+      "jogo": "Elenco da casa",
+      "url_jogo": null,
+      "tipo": "rara",
+      "audio": "/audio/meia-noite.mp3",
+      "capa": "/img/jukebox/meia-noite.webp",
+      "jogo_id": null,
+      "audio_ogg": "/audio/meia-noite.ogg"
+    },
+    {
+      "slot": "D2",
+      "titulo": "Faixa-surpresa de lua cheia",
+      "jogo": "Rotativa",
+      "url_jogo": null,
+      "tipo": "rara",
+      "audio": null,
+      "capa": null,
+      "lua_cheia": true,
+      "jogo_id": null
+    }
+  ]
+}
