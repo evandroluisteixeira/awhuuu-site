@@ -1,0 +1,18 @@
+{#- Interface gerada na leva dos clássicos (14/12/2026, Muse). -#}
+<link rel="stylesheet" href="/css/jogo-kit.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/palhetas.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/classicos.css?v={{ versao }}">
+<p class="kit-linha"><a class="plt-selo" data-palhetas href="/jogos/palhetas/" title="Suas palhetas: ver a carteira"></a></p>
+<div class="cls-jogo">
+  <div class="cls-hud"><span>Tempo: <b id="bg-tempo">60</b>s</span></div>
+  <canvas id="bg-tela" width="720" height="400"></canvas>
+  <p id="bg-msg" class="miudo">Entrando no beco...</p>
+  <div class="cls-toque"><button type="button" id="bg-esq">◀</button><button type="button" id="bg-soco">SOCO</button><button type="button" id="bg-chute">CHUTE</button><button type="button" id="bg-def">DEFESA</button><button type="button" id="bg-dir">▶</button></div>
+  <div class="cls-fim" id="bg-fim"><p id="bg-fim-txt"></p>
+    <p class="botoes"><button type="button" class="botao" id="bg-de-novo">Jogar de novo</button> <button type="button" class="botao contorno" id="bg-roleta">Roleta bônus</button></p></div>
+</div>
+<script src="/js/jogo-kit.js?v={{ versao }}"></script>
+<script>window.PALHETA_ICONE="/img/palheta.svg";</script>
+<script src="/js/palhetas.js?v={{ versao }}"></script>
+<script src="/js/roleta-bonus.js?v={{ versao }}"></script>
+<script src="/js/briga.js?v={{ versao }}"></script>
