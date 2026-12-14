@@ -1,23 +1,20 @@
 ---
 layout: base.njk
-title: Máquina do Tempo
+title: Neste dia no rock
 permalink: /neste-dia/
-descricao: A Máquina do Tempo do Awhuuu! — configure uma data e veja quem nasceu, quem se foi, que disco saiu e o que aconteceu no rock naquele dia.
+descricao: Quem nasceu, quem se foi, que disco saiu e o que aconteceu no rock em cada dia do ano. Atualiza sozinho todo dia.
 ---
-<link rel="stylesheet" href="/css/copa-clima.css?v={{ versao }}">
 <section class="secao" style="border-top:0">
   <div class="faixa">
     <p class="rotulo">Calendário do rock</p>
-    <h1 class="titulo-pag">Máquina do Tempo</h1>
-    <p class="chamada-pag">Configure uma data e aperte viajar: a máquina te leva ao que aconteceu no rock naquele dia — quem nasceu, quem se foi, que disco saiu e as histórias da casa. Abre sempre no dia de hoje.</p>
-    <div class="clima-anfitria"><img src="/img/personagens/bruxa.webp" alt="A Bruxa, guardiã da máquina" width="76" height="76"><div class="clima-balao"><p class="clima-nome">A Bruxa · guardiã da máquina</p><p class="clima-fala">Escolhe o dia, viajante. Eu giro a manivela e te mostro o que o rock aprontou nele — em qualquer ano.</p></div></div>
+    <h1 class="titulo-pag">Neste dia no rock</h1>
+    <p class="chamada-pag">Aniversários, despedidas, discos lançados e as histórias do Awhuuu! que caem em cada dia do ano. Abre sempre no dia de hoje.</p>
 
     <div class="nd-controles">
       <button type="button" class="botao contorno" id="nd-ant" aria-label="Dia anterior">←</button>
       <label class="nd-data"><span class="sr">Escolher o dia</span><input type="date" id="nd-escolha"></label>
       <button type="button" class="botao contorno" id="nd-prox" aria-label="Dia seguinte">→</button>
       <button type="button" class="botao contorno" id="nd-hoje">Hoje</button>
-      <button type="button" class="botao" id="nd-surpresa">Data surpresa</button>
     </div>
     <h2 class="nd-titulo" id="nd-titulo">Carregando o dia...</h2>
     <ol class="nd-lista" id="nd-lista" aria-live="polite"></ol>
@@ -58,7 +55,6 @@ descricao: A Máquina do Tempo do Awhuuu! — configure uma data e veja quem nas
   document.getElementById('nd-ant').onclick=function(){passo(-1);};
   document.getElementById('nd-prox').onclick=function(){passo(1);};
   document.getElementById('nd-hoje').onclick=function(){mostra(hojeBR());};
-  document.getElementById('nd-surpresa').onclick=function(){ var base=new Date(Date.UTC(2024,0,1)); mostra(new Date(base.getTime()+Math.floor(Math.random()*366)*864e5)); };
   esc.onchange=function(){ if(esc.value){ var p=esc.value.split('-'); mostra(new Date(Date.UTC(+p[0],+p[1]-1,+p[2]))); } };
   document.getElementById('nd-comp').onclick=function(){
     var url=location.href, t='Neste dia no rock: '+tit.textContent;
