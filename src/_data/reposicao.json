@@ -1,0 +1,6 @@
+{
+ "_leia": "Ofertas de reposição achadas pelo robô scripts/reposicao.py (Actions > Reposição de ofertas). Não editar à mão: o robô reescreve. Para tirar uma oferta, ponha o vendedor, o trecho do link ou o id do produto em garimpo_vetos.json. 'pendentes' lista o que o robô não consegue fazer sozinho: Mercado Livre (link só sai do Gerador, na conta do Evandro) e Amazon (troca à mão).",
+ "atualizado": "2026-12-14",
+ "produtos": {},
+ "pendentes": []
+}
