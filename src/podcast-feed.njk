@@ -1,0 +1,36 @@
+---
+permalink: /podcast/feed.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>{{ podcast.titulo }}</title>
+  <link>{{ site.url }}/podcast/</link>
+  <atom:link href="{{ site.url }}/podcast/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>{{ podcast.descricao }}</description>
+  <language>{{ podcast.idioma }}</language>
+  <itunes:author>{{ podcast.autor }}</itunes:author>
+  <itunes:subtitle>{{ podcast.subtitulo }}</itunes:subtitle>
+  <itunes:summary>{{ podcast.descricao }}</itunes:summary>
+  <itunes:owner>
+    <itunes:name>{{ podcast.autor }}</itunes:name>
+    <itunes:email>{{ site.email }}</itunes:email>
+  </itunes:owner>
+  <itunes:image href="{{ site.url }}{{ podcast.capa }}"/>
+  <itunes:category text="{{ podcast.categoria }}"/>
+  <itunes:explicit>false</itunes:explicit>
+  {%- for ep in podcast.episodios | reverse %}
+  <item>
+    <title>{{ ep.titulo }}</title>
+    <link>{{ site.url }}{{ ep.materia }}</link>
+    <guid isPermaLink="false">awhuuu-podcast-ep{{ ep.numero }}</guid>
+    <description>{{ ep.descricao }}</description>
+    <itunes:episode>{{ ep.numero }}</itunes:episode>
+    <itunes:duration>{{ ep.duracao_segundos }}</itunes:duration>
+    <pubDate>{{ ep.data }}</pubDate>
+    <enclosure url="{{ site.url }}{{ ep.audio }}" length="{{ ep.tamanho_bytes }}" type="audio/mpeg"/>
+  </item>
+  {%- endfor %}
+</channel>
+</rss>

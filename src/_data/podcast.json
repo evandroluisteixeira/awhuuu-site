@@ -1,0 +1,31 @@
+{
+  "autor": "Awhuuu!",
+  "capa": "/img/podcast/capa.jpg",
+  "categoria": "Music",
+  "descricao": "O Morto-Vivo conta as histórias das matérias do Awhuuu!: os bares, os discos e as noites que fizeram o rock, narrados por quem já viu de tudo e continua vendo. Um podcast só, uma voz só, toda semana uma história.",
+  "episodios": [
+    {
+      "audio": "/audio/podcast/ep01-cbgb.mp3",
+      "data": "Mon, 14 Dec 2026 18:30:00 -0300",
+      "descricao": "315 Bowery, Nova York. O dono queria country, bluegrass e blues. Recebeu Ramones, Blondie, Television, Talking Heads e Patti Smith. O Morto-Vivo conta como um barzinho falido virou o berço do punk.",
+      "duracao_segundos": 258,
+      "materia": "/rota-666/cbgb/",
+      "numero": 1,
+      "tamanho_bytes": 2126109,
+      "titulo": "CBGB: o bar de country que virou berço do punk"
+    },
+    {
+      "audio": "/audio/podcast/ep02-keith-moon.mp3",
+      "data": "Mon, 14 Dec 2026 18:35:00 -0300",
+      "descricao": "Flint, Michigan, 1967. O baterista do The Who faz 21 anos, a festa acaba em guerra de bolo, polícia e dentista. E um Lincoln Continental vai parar no fundo da piscina. Ou não. Com a ligação da Dona Cleusa, de Palhoça.",
+      "duracao_segundos": 216,
+      "materia": "/mondo-bizarro/keith-moon-piscina/",
+      "numero": 2,
+      "tamanho_bytes": 1794802,
+      "titulo": "Keith Moon e o carro na piscina"
+    }
+  ],
+  "idioma": "pt-BR",
+  "subtitulo": "As histórias do Awhuuu!, contadas de madrugada",
+  "titulo": "Morto-Vivo Conta"
+}
