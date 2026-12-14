@@ -1,0 +1,8 @@
+{
+  "nota": "Claude 14/12/2026: vitrine dos destraves das Palhetas. Item novo = mais uma linha na lista do tipo. Campos: id (único no tipo), titulo, resumo (1 linha), capa (imagem, opcional), conteudo (endereço do que a pessoa recebe: página do capítulo, página/âncora da ficha, arquivo da arte), arquivo (só arte-casa: nome do download). Listas vazias mostram 'em breve'. Conteúdo é do Muse; nada aqui foi inventado.",
+  "tipos": {
+    "quadrinho-cap": { "nome": "Quadrinho da turnê", "acao": "Ler o capítulo", "vazio": "Os capítulos do quadrinho entram aqui quando forem lançados.", "itens": [] },
+    "ficha-completa": { "nome": "Fichas completas", "acao": "Ler a ficha completa", "vazio": "As fichas completas dos personagens, com bastidores, entram aqui.", "itens": [] },
+    "arte-casa": { "nome": "Arte da casa", "acao": "Baixar", "vazio": "Wallpapers e cartões da casa para baixar entram aqui.", "itens": [] }
+  }
+}

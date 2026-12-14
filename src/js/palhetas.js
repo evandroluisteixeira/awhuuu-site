@@ -24,6 +24,7 @@
     "show-fase":        { base: 0, rotulo: "Fase vencida no Show do Morto-Vivo", bonus: function (c) { return ({ inicial: 10, media: 20, final: 40 })[c.faixa] || 0; } },
     "detetive-caso":    { base: 25, rotulo: "Caso resolvido no Detetive Musical", unica: true },
     "detetive-perfeito":{ base: 10, rotulo: "Caso sem dica no Detetive Musical", unica: true },
+    "detetive-caso-do-dia": { base: 10, rotulo: "Caso do Dia no Detetive Musical", teto_dia: 1 }, // proposta do Muse, sim do Evandro 14/12
     "copa-voto":        { base: 1, rotulo: "Voto na Copa do Rock", teto_dia: 4, unica: true },
     "copa-campeao":     { base: 15, rotulo: "Seu campeão venceu a Copa", unica: true },
     "ficha-lida":       { base: 2, rotulo: "Ficha de criatura lida", teto_dia: 1 },

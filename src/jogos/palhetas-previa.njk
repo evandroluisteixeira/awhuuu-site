@@ -14,7 +14,7 @@ descricao: Prévia da carteira de Palhetas, a moeda dos jogos.
   <div class="faixa jogo plt-carteira">
     <p class="rotulo"><a href="/jogos/">Jogos</a></p>
     <h1 class="titulo-pag">Palhetas (prévia)</h1>
-    <p class="previa-aviso"><b>Prévia.</b> É a carteira de Palhetas para o Evandro aprovar. O saldo daqui é de teste e fica à parte do site. Jogue as prévias da <a href="/jogos/estrada-666/previa/">Estrada 666</a>, da <a href="/jogos/banda-do-dia/previa/">Banda do Dia</a>, da <a href="/jogos/prova-do-lobo/previa/">Prova do Lobo</a> ou do <a href="/jogos/qual-monstro/previa/">Qual monstro</a> e volte aqui.</p>
+    <p class="previa-aviso"><b>Prévia.</b> É a carteira de Palhetas para o Evandro aprovar. O saldo daqui é de teste e fica à parte do site. Jogue as prévias da <a href="/jogos/estrada-666/previa/">Estrada 666</a>, do <a href="/jogos/show-do-morto-vivo/previa/">Show do Morto-Vivo</a>, do <a href="/jogos/detetive-musical/previa/">Detetive Musical</a> ou da <a href="/jogos/banda-do-dia/previa/">Banda do Dia</a> e volte aqui.</p>
 
     <div class="plt-saldo"><b id="plt-saldo">0</b><span id="plt-nome">palhetas</span></div>
     <p class="miudo" id="plt-hoje">Hoje: 0 de 60</p>
@@ -27,9 +27,10 @@ descricao: Prévia da carteira de Palhetas, a moeda dos jogos.
       <tr><td>Primeira partida em cada jogo (uma vez só)</td><td>10</td></tr>
       <tr><td>Estrada 666: corrida que passa do primeiro trecho</td><td>5 + 1 por disco, até 10</td></tr>
       <tr><td>Estrada 666: bater o seu recorde</td><td>10</td></tr>
-      <tr><td>Show do Morto-Vivo: cada acerto (em breve)</td><td>2</td></tr>
-      <tr><td>Show do Morto-Vivo: fase vencida (em breve)</td><td>10 · 20 · 40</td></tr>
-      <tr><td>Detetive Musical: caso resolvido (em breve)</td><td>25, +10 sem dica</td></tr>
+      <tr><td>Show do Morto-Vivo: cada acerto</td><td>2</td></tr>
+      <tr><td>Show do Morto-Vivo: fase vencida</td><td>10 · 20 · 40</td></tr>
+      <tr><td>Detetive Musical: caso resolvido (uma vez por caso)</td><td>25, +10 sem dica</td></tr>
+      <tr><td>Detetive Musical: Caso do Dia (1 por dia)</td><td>10</td></tr>
       <tr><td>Ler uma Ficha de Criatura (1 por dia) (em breve)</td><td>2</td></tr>
       <tr><td>Voltar no dia seguinte (a partir do 2º dia seguido; zera se pular um dia)</td><td>3, +1 por dia, até 9</td></tr>
     </table>
@@ -47,6 +48,10 @@ descricao: Prévia da carteira de Palhetas, a moeda dos jogos.
     </table>
     <p class="miudo">Nada essencial é pago: todo jogo se joga inteiro sem gastar.</p>
 
+    <h2 class="rotulo">Vitrine</h2>
+    <p class="miudo">O que se destrava aqui fica seu para sempre neste aparelho. Na prévia, <a href="?demo=1">?demo=1</a> mostra itens de teste para ver como funciona.</p>
+    <div data-vitrine></div>
+
     <h2 class="rotulo">Extrato</h2>
     <table class="plt-tabela plt-extrato" id="plt-extrato"><tr><td>Nada ainda. Termine uma partida para ganhar as primeiras.</td><td></td></tr></table>
 
@@ -55,6 +60,7 @@ descricao: Prévia da carteira de Palhetas, a moeda dos jogos.
       <div class="plt-botoes">
         <button type="button" data-t="corrida">Simular corrida na Estrada com 3 discos</button>
         <button type="button" data-t="tocar">Simular tocar uma faixa (−3)</button>
+        <button type="button" data-t="mais">Ganhar 60 de teste (ignora o teto)</button>
         <button type="button" data-t="zerar">Zerar a prévia</button>
       </div>
     </div>
@@ -62,6 +68,9 @@ descricao: Prévia da carteira de Palhetas, a moeda dos jogos.
 </section>
 <script>window.JOGO_PREVIA=true;window.PALHETA_ICONE="/img/palheta.svg";</script>
 <script src="/js/palhetas.js?v={{ versao }}"></script>
+<script>window.AW_DESTRAVES={{ destraves | dump | safe }};</script>
+<script src="/js/jogo-kit.js?v={{ versao }}"></script>
+<script src="/js/destraves.js?v={{ versao }}"></script>
 <script>
 (function () {
   var P = window.Palhetas; if (!P) return;
@@ -84,7 +93,8 @@ descricao: Prévia da carteira de Palhetas, a moeda dos jogos.
       var t = ev.target.getAttribute && ev.target.getAttribute("data-t"); if (!t) return;
       if (t === "corrida") P.resumo([P.ganha("estrada-corrida", { discos: 3, silencio: true })]);
       if (t === "tocar") { if (!P.gasta("jukebox-play", null, "Tocou uma faixa (teste)")) P.aviso("", "Saldo curto: faltam palhetas para tocar.", false); }
-      if (t === "zerar") { try { localStorage.removeItem("awhuuu-previa-palhetas"); } catch (x) {} pinta(); }
+      if (t === "mais") { try { var k = "awhuuu-previa-palhetas", e = JSON.parse(localStorage.getItem(k) || "null") || { v: 1, saldo: 0, total: 0, dia: P._hoje(), ganhoDia: 0, vezesDia: {}, chaves: {}, destraves: {}, seq: { ult: "", dias: 0 }, extrato: [] }; e.saldo += 60; e.extrato.unshift({ q: 60, r: "Teste da prévia", t: Date.now() }); localStorage.setItem(k, JSON.stringify(e)); } catch (x) {} pinta(); if (window.Destraves) Destraves.refaz(); }
+      if (t === "zerar") { try { localStorage.removeItem("awhuuu-previa-palhetas"); } catch (x) {} pinta(); if (window.Destraves) Destraves.refaz(); }
     });
   }
 })();

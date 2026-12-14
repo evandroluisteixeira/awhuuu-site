@@ -23,3 +23,22 @@
 .plt-botoes button{background:transparent;border:1px solid var(--linha);color:var(--osso);font-family:var(--mono);font-size:13px;padding:8px 12px;min-height:40px;cursor:pointer}
 .plt-botoes button:hover{border-color:var(--sepia)}
 .kit-linha{gap:8px;align-items:center;flex-wrap:wrap}
+/* vitrine dos destraves (Claude, 14/12/2026). Capas entram pelo campo capa; sem capa, um bloco sépia vazio. */
+.dtv-tipo{margin:0 0 20px}
+.dtv-nome{font:400 1.3rem var(--titulo);margin:0 0 8px}
+.dtv-nome .miudo{font-family:var(--mono);font-size:12px;margin-left:6px}
+.dtv-lista{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.dtv-item{border:1px solid var(--linha);background:#111;display:flex;flex-direction:column}
+.dtv-item.sua{border-color:var(--sepia)}
+.dtv-capa{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-bottom:1px solid var(--linha)}
+.dtv-capa-vazia{background:repeating-linear-gradient(135deg,#161512 0 10px,#1b1914 10px 20px)}
+.dtv-texto{padding:10px;display:flex;flex-direction:column;gap:6px;flex:1}
+.dtv-texto p{margin:0}
+.dtv-tit{font-weight:700;line-height:1.25}
+.dtv-tit small{color:var(--cinza);font-weight:400}
+.dtv-zona{margin-top:auto}
+.dtv-acao{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.dtv-acao .botao{font-size:15px;padding:8px 12px;min-height:40px}
+.dtv-sua{font:700 12px var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--sepia)}
+.dtv-confirma{font-size:.9rem;margin:0 0 8px!important}
+.dtv-vazio{border:1px dashed var(--linha);padding:10px 12px}
