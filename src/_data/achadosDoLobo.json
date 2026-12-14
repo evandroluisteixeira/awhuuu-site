@@ -430,22 +430,6 @@
    "banda": "david-bowie"
   },
   {
-   "id": "dvd-madame-sata-2002",
-   "data": "2026-12-28T12:00:00-03:00",
-   "nome": "Madame Satã, de Karim Aïnouz",
-   "detalhe": "DVD · o filme de 2002, com Lázaro Ramos",
-   "preco": "R$ 99,90",
-   "loja": "Mercado Livre",
-   "url": "https://meli.la/1dBQVDr",
-   "foto": "https://http2.mlstatic.com/D_NQ_NP_790226-MLB117314983204_102026-O.webp",
-   "personagem": "src/img/personagens/criatura-fitas.webp",
-   "trilha": "ferramentas/video/trilhas/galope.mp3",
-   "preco_em": "3/12",
-   "chamada": "COMENTA MADAME",
-   "trilha_inicio": 0,
-   "palavra": "MADAME"
-  },
-  {
    "id": "abbey-road",
    "data": "2026-12-29T12:00:00-03:00",
    "nome": "The Beatles — Abbey Road",

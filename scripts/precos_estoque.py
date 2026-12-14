@@ -170,6 +170,7 @@ def main():
     visto = f"{hoje.day}/{hoje.month}"
     antigo = json.load(open(SAIDA, encoding="utf-8")) if os.path.exists(SAIDA) else {"ofertas": {}}
     ofertas = antigo.get("ofertas", {})
+    antes = {u: dict(v) for u, v in ofertas.items()}  # leitura anterior, para não repetir aviso já dado
     onde = links_do_site()
     # a página inicial da loja do Magalu não é produto: não tem preço e caía como "fora do ar" (falso alarme de 11/12)
     urls = sorted(u for u in onde if not (so_ml and "magazinevoce" in u) and not ("magazinevoce" in u and "/p/" not in u))
@@ -213,6 +214,12 @@ def main():
     no_ar = lambda u: not (u in ofertas and ofertas[u].get("disponivel") is False)
     prods, achados = catalogo()
     sem_loja = [(pid, nome) for pid, (nome, us) in prods.items() if us and not any(no_ar(u) for u in us)]
+    # 14/12 (revisão de pendências): produto que já estava sem loja na leitura anterior não dispara o alerta de novo
+    # (o e-mail de segunda e quinta repetia os mesmos itens). Ele vai para "continuam sem loja", no fim do relatório.
+    no_ar_antes = lambda u: not (u in antes and antes[u].get("disponivel") is False)
+    ja_sem = {pid for pid, (nome, us) in prods.items() if us and not any(no_ar_antes(u) for u in us)}
+    continuam = [(pid, nome) for pid, nome in sem_loja if pid in ja_sem]
+    sem_loja = [(pid, nome) for pid, nome in sem_loja if pid not in ja_sem]
     limite_urg = (hoje + dt.timedelta(days=14)).isoformat()
     urgentes = [a for a in achados if hoje.isoformat() <= a["data"][:10] <= limite_urg and not no_ar(a["url"])]
 
@@ -225,6 +232,10 @@ def main():
             L.append(f"- Achado de {a['data'][:10]}, **{a['nome']}**: a loja do achado esgotou ({a['url']}). O site já manda para /p/{a.get('produto') or a['id']}/; trocar o link ou o achado.")
         for pid, nome in sem_loja:
             L.append(f"- **{nome}** (/p/{pid}/) ficou sem nenhuma loja no ar. Achar novo link ou tirar do site.")
+        L.append("")
+    if continuam:
+        L += [f"## Continuam sem loja ({len(continuam)}): já avisados; a página do produto diz esgotado e aponta a banda", ""]
+        L += [f"- {nome} (/p/{pid}/)" for pid, nome in continuam]
         L.append("")
     if esgotados:
         L += [f"## Esgotados ou fora do ar ({len(esgotados)}): já saíram do site sozinhos", "", "| link | onde aparece |", "|---|---|"]

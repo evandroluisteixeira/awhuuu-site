@@ -51,6 +51,10 @@ _TROCAS = [
     (r"(?i)\bviolao\b", "violão"),
     (r"(?i)\bacessorios\b", "acessórios"),
     (r"(?i)\bjoias\b|\bjóias\b", "joias"),
+    # 14/12: anúncio traduzido por máquina ("caneta da substituição para o jogador" = agulha de reposição)
+    (r"(?i)\bda substitui[cç][aã]o\b", "de reposição"),
+    (r"(?i)\s*\bcaneta\b", ""),
+    (r"(?i)\s*\bpara o jogador\b", ""),
     (r"\s*[|–—/]\s*(?=[A-Za-zÀ-ú])(?<![A-Za-z]/)", ", "),
     (r"(?<=[a-zà-ú]{3})/(?=[A-Za-zÀ-ú]{3})", ", "),
     (r"，", ","),
@@ -104,7 +108,7 @@ def nome_vitrine(nome, raiz=RAIZ):
 # Nome do anúncio cabendo no cartão (11/12, pedido do Evandro: títulos cortados no meio da palavra).
 # Corta na última palavra inteira antes do limite e tira o que fica pendurado no fim
 # (vírgula, barra, "com", "de", "para"...).
-_PENDURADOS = {"com", "de", "da", "do", "das", "dos", "e", "para", "pra", "em", "na", "no", "a", "o", "ou", "|", "-", "/", "+"}
+_PENDURADOS = {"com", "de", "da", "do", "das", "dos", "e", "para", "pra", "em", "na", "no", "a", "o", "ou", "|", "-", "/", "+", "plus"}
 
 
 def nome_curto(nome, limite=90):
@@ -119,7 +123,14 @@ def nome_curto(nome, limite=90):
         while len(partes) > 1 and partes[-1].lower() in _PENDURADOS:
             partes.pop()
         palavras[-1] = "/".join(partes)
-    return " ".join(palavras).rstrip(",;:|/-+ ，") or t[:limite]
+    t2 = " ".join(palavras).rstrip(",;:|/-+ ，")
+    # 14/12: o pedaço depois da última vírgula costuma ficar sem sentido quando corta ("..., nas cores",
+    # "..., timbre"): se esse pedaço for curto (até 3 palavras) e sobrar um nome razoável, ele sai.
+    if "," in t2:
+        antes, resto = t2.rsplit(",", 1)
+        if len(resto.split()) <= 3 and len(antes) >= 40:
+            t2 = antes.rstrip(",;:|/-+ ，")
+    return t2 or t[:limite]
 
 
 # Vendedores vetados (mesmo arquivo do garimpo do Magalu; ex.: Total Cd's, CD Músicas, 9/12).

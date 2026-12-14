@@ -277,8 +277,22 @@ def main():
     linhas = []
 
     # 1. achados automáticos que ainda não saíram: preço novo, ou sai se o disco sumiu do garimpo
+    # 14/12: achado feito à mão também sai (e outro entra) se a loja dele esgotou e nenhuma outra loja do
+    # produto está no ar (src/_data/precos.json), desde que ainda não tenha ido para o Buffer.
+    try:
+        lidas = ler("precos.json").get("ofertas", {})
+    except Exception:
+        lidas = {}
+    esgotou = lambda u: (lidas.get(u) or {}).get("disponivel") is False
+    lojas_do = {c["id"]: [o["url"] for o in c.get("ofertas", [])] for c in ler("catalogo.json").get("produtos", [])}
     manter = []
     for a in achados:
+        if not a.get("auto") and dia_do(a) > hoje + dt.timedelta(days=1):
+            us = [a["url"]] + lojas_do.get(a.get("produto") or a["id"], [])
+            no_buffer = any(k.startswith(f"achado:{a['id']}:") for k in estado)
+            if all(esgotou(u) for u in us) and not no_buffer:
+                linhas.append(f"- ↩️ {a['data'][:10]} {a['nome']} (feito à mão): loja esgotada, sai e outro entra")
+                continue
         if not a.get("auto") or dia_do(a) < hoje:
             manter.append(a)
             continue
