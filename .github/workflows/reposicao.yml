@@ -1,17 +1,19 @@
 # Reposição de ofertas (scripts/reposicao.py), sem créditos do Claude.
 # Para cada produto que ficou sem uma oferta (o robô de preços marcou esgotada), procura substituto no Magalu
 # e na Shopee com link de afiliado e grava src/_data/reposicao.json; Mercado Livre e Amazon ficam em "pendentes".
-# Por ora só roda à mão (Actions > Reposição de ofertas > Run workflow). Agendamento: só com o sim do Evandro.
-# Sugestão quando ele aprovar: logo depois do robô de preços, segunda e quinta (cron "23 10 * * 1,4").
+# Ligado pelo Evandro em 14/12/2026 ("Liga"): segunda e quinta, logo depois do robô de preços, gravando e publicando sozinho.
+# O vigia (scripts/vigia.py) dispara de novo se o GitHub pular a rodada. Rodada à mão: escolha previa para só ver.
 name: Reposição de ofertas
 
 on:
+  schedule:
+    - cron: "23 10 * * 1,4"   # segunda e quinta, por volta das 7h23 de Brasília (o robô de preços roda 6h53)
   workflow_dispatch:
     inputs:
       modo:
-        description: "previa (só mostra) ou aplicar (grava e publica)"
+        description: "aplicar (grava e publica) ou previa (só mostra)"
         required: true
-        default: previa
+        default: aplicar
       simular:
         description: "Só na prévia: links para tratar como esgotados, separados por espaço (teste)"
         required: false
@@ -38,7 +40,7 @@ jobs:
         env:
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
-          MODO: ${{ inputs.modo }}
+          MODO: ${{ inputs.modo || 'aplicar' }}
           SIMULAR: ${{ inputs.simular }}
         run: |
           if [ "$MODO" = "aplicar" ]; then
@@ -49,12 +51,12 @@ jobs:
             python scripts/reposicao.py
           fi
       - uses: actions/setup-node@v5
-        if: inputs.modo == 'aplicar'
+        if: inputs.modo != 'previa'
         with:
           node-version: 22
           cache: npm
       - name: Conferir se o site compila, gravar e publicar
-        if: inputs.modo == 'aplicar'
+        if: inputs.modo != 'previa'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

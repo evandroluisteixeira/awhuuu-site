@@ -15,6 +15,7 @@ SEMANAIS = {
     "agenda.yml": [(0, 10)],
     "garimpo.yml": [(0, 9), (3, 9)],
     "precos.yml": [(0, 10), (3, 10)],
+    "reposicao.yml": [(0, 10), (3, 10)],  # 23 10 * * 1,4 (14/12): roda depois do precos, mesmo grupo
     "bilhete.yml": [(2, 13)],
     "bonde.yml": [(3, 13)],
     "shopee-precos.yml": [(0, 10), (3, 10)],
@@ -22,7 +23,7 @@ SEMANAIS = {
 }
 # grupo de fila de cada robô (concurrency.group no workflow). Cada grupo guarda só uma rodada na espera,
 # então o vigia dispara no máximo um robô por grupo a cada chamada.
-GRUPO = {"garimpo.yml": "dados-do-site", "precos.yml": "dados-do-site",
+GRUPO = {"garimpo.yml": "dados-do-site", "precos.yml": "dados-do-site", "reposicao.yml": "dados-do-site",
          "shopee-precos.yml": "shopee", "shopee.yml": "shopee"}
 TOLERANCIA = dt.timedelta(minutes=50)  # dá tempo ao agendamento do próprio GitHub
 VALIDADE = dt.timedelta(days=2)        # rodada atrasada demais perde o sentido: espera a da semana seguinte
