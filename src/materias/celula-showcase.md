@@ -76,6 +76,7 @@ fontes:
 pergunta: "Qual foi o melhor show que você viu na Célula?"
 lugares:
   - nome: Célula Showcase
+    mapa: false
     endereco: Rodovia João Paulo, 75, João Paulo, Florianópolis (SC)
     nota: "A casa do bairro João Paulo, a caminho do norte da Ilha. Pegou fogo em 13 de junho de 2026 e voltou à agenda em agosto."
     lat: -27.5716435

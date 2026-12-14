@@ -88,6 +88,8 @@ export default function (eleventyConfig) {
     const lista = [];
     for (const m of materias || []) {
       for (const l of m.data.lugares || []) {
+        // mapa: false = lugar da cena local, fica na matéria mas fora do Mapa do Rock (Evandro, 14/12: o mapa é de grandes feitos e lugares icônicos)
+        if (l.mapa === false) continue;
         const lat = Number(l.lat), lng = Number(l.lng);
         if (!Number.isFinite(lat) || !Number.isFinite(lng)) continue;
         const ed = (editorias || []).find((e) => e.slug === m.data.editoria) || {};
