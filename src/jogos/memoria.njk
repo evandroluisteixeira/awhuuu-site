@@ -1,0 +1,16 @@
+---
+layout: base.njk
+title: Memória da Matilha
+permalink: /jogos/memoria-da-matilha/
+descricao: O jogo da memória do Awhuuu! com as capas reais dos discos que a matilha venera. Ache os pares e descubra a história de cada capa.
+---
+{#- Memória da Matilha (14/12/2026): ideia e decisão do Evandro (capas reais), curadoria/textos/motor do Muse. -#}
+{%- set jcTitulo = "Memória da Matilha" %}{% set jcImagem = "/img/jogos/memoria-verso.webp" %}
+{%- set jcTexto = "O jogo da memória da casa: capas reais dos discos eternos, pares pra achar e uma história por capa." %}
+{% include "jogo-cab.njk" %}
+<section class="secao jogo-palco">
+  <div class="faixa jogo">
+{% include "memoria-ui.njk" %}
+{% include "selos-aviso.njk" %}
+  </div>
+</section>

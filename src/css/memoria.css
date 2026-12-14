@@ -1,0 +1,18 @@
+/* Memória da Matilha (Muse, 14/12/2026) */
+.mem-topo { display:flex; justify-content:space-between; align-items:baseline; gap:1rem; flex-wrap:wrap; }
+.mem-stats { font-family:var(--mono, monospace); color:var(--sepia); }
+.mem-grade { display:grid; gap:8px; margin:1rem 0; }
+.mem-grade.n8 { grid-template-columns:repeat(4, 1fr); }
+.mem-grade.n12 { grid-template-columns:repeat(4, 1fr); }
+@media (min-width:640px){ .mem-grade.n12 { grid-template-columns:repeat(6, 1fr); } }
+.mem-carta { position:relative; aspect-ratio:3/4; padding:0; border:0; background:none; cursor:pointer; perspective:600px; }
+.mem-face { position:absolute; inset:0; border-radius:8px; backface-visibility:hidden; -webkit-backface-visibility:hidden; transition:transform .35s ease; overflow:hidden; }
+.mem-verso { background:#0A0A0A url('/img/jogos/memoria-verso.webp') center/cover no-repeat; border:1px solid rgba(244,212,154,.35); }
+.mem-frente { transform:rotateY(180deg); border:1px solid rgba(244,212,154,.35); }
+.mem-frente img { width:100%; height:100%; object-fit:cover; display:block; }
+.mem-carta.aberta .mem-verso, .mem-carta.par .mem-verso { transform:rotateY(180deg); }
+.mem-carta.aberta .mem-frente, .mem-carta.par .mem-frente { transform:rotateY(0); }
+.mem-carta.par { cursor:default; }
+.mem-carta.par .mem-frente { box-shadow:0 0 0 2px var(--sangue, #D5060C); }
+.mem-desc { min-height:3.2em; margin:.4rem 0 1rem; color:var(--osso); }
+.mem-desc strong { color:var(--sepia); }

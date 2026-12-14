@@ -1,0 +1,28 @@
+{#- Interface da Memória da Matilha (14/12/2026, Muse). Capas reais por decisão do Evandro. -#}
+<link rel="stylesheet" href="/css/jogo-kit.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/palhetas.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/memoria.css?v={{ versao }}">
+<p class="kit-linha"><a class="plt-selo" data-palhetas href="/jogos/palhetas/" title="Suas palhetas: ver a carteira"></a></p>
+<div id="mem" class="mem-jogo"><noscript><p>A Memória da Matilha precisa de JavaScript ligado.</p></noscript></div>
+<script>
+window.MEM_DISCOS = [
+  { slug: 'dark-side-of-the-moon', banda: 'Pink Floyd', disco: 'The Dark Side of the Moon', ano: 1973, linha: 'O prisma que vendeu mais de 45 milhões de cópias — e ainda bate na Billboard meio século depois.' },
+  { slug: 'abbey-road', banda: 'The Beatles', disco: 'Abbey Road', ano: 1969, linha: 'Quatro homens atravessando uma faixa de pedestres: a foto mais imitada da história do rock.' },
+  { slug: 'nevermind', banda: 'Nirvana', disco: 'Nevermind', ano: 1991, linha: 'O bebê atrás do dólar tirou Michael Jackson do topo e colocou a flanela no trono.' },
+  { slug: 'paranoid', banda: 'Black Sabbath', disco: 'Paranoid', ano: 1970, linha: 'Gravado às pressas, virou a certidão de nascimento do heavy metal.' },
+  { slug: 'number-of-the-beast', banda: 'Iron Maiden', disco: 'The Number of the Beast', ano: 1982, linha: 'O disco que apresentou o Eddie ao mundo e escandalizou quem não entendeu a ironia.' },
+  { slug: 'back-in-black', banda: 'AC/DC', disco: 'Back in Black', ano: 1980, linha: 'Capa preta em luto por Bon Scott — e 50 milhões de cópias de pura eletricidade.' },
+  { slug: 'dois', banda: 'Legião Urbana', disco: 'Dois', ano: 1986, linha: '"Eduardo e Mônica" e "Tempo Perdido" no mesmo disco: o Brasil jovem se reconheceu ali.' },
+  { slug: 'acabou-chorare', banda: 'Novos Baianos', disco: 'Acabou Chorare', ano: 1972, linha: 'Nasceu de uma visita de João Gilberto e virou o disco brasileiro mais celebrado de todos.' },
+  { slug: 'fruto-proibido', banda: 'Rita Lee & Tutti Frutti', disco: 'Fruto Proibido', ano: 1975, linha: 'A ovelha negra virou rainha: "Ovelha Negra" e "Agora Só Falta Você" moram aqui.' },
+  { slug: 'krig-ha-bandolo', banda: 'Raul Seixas', disco: 'Krig-ha, Bandolo!', ano: 1973, linha: 'A estreia solo do Raul: o grito do Flash Gordon virando rock brasileiro.' },
+  { slug: 'roots', banda: 'Sepultura', disco: 'Roots', ano: 1996, linha: 'Gravado com os Xavante, levou o metal brasileiro pro mundo inteiro de uma vez.' },
+  { slug: 'night-at-the-opera', banda: 'Queen', disco: 'A Night at the Opera', ano: 1975, linha: 'O disco de "Bohemian Rhapsody" — o mais caro da época, e valeu cada centavo.' }
+];
+</script>
+<script src="/js/cartao.js?v={{ versao }}"></script>
+<script src="/js/jogo-social.js?v={{ versao }}"></script>
+<script src="/js/jogo-kit.js?v={{ versao }}"></script>
+<script>window.PALHETA_ICONE="/img/palheta.svg";</script>
+<script src="/js/palhetas.js?v={{ versao }}"></script>
+<script src="/js/memoria.js?v={{ versao }}"></script>
