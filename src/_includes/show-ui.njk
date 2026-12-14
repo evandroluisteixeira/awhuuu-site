@@ -1,0 +1,15 @@
+{#- Interface do Show do Morto-Vivo (motor v1, 14/12/2026, Claude). Precisa de: show_questoes, clube; opcional: previa -#}
+<link rel="stylesheet" href="/css/jogo-kit.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/palhetas.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/prova-v2.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/show.css?v={{ versao }}">
+<p class="kit-linha"><a class="plt-selo" data-palhetas href="{{ '/jogos/palhetas/previa/' if previa else '/jogos/palhetas/' }}" title="Suas palhetas: ver a carteira"></a><button type="button" class="kit-som" id="kit-som" aria-pressed="false">som</button></p>
+<div id="show" class="quiz sh-quiz"><noscript><p>O Show do Morto-Vivo precisa de JavaScript ligado.</p></noscript></div>
+<div id="show-social"></div>
+<script>{% if previa %}window.JOGO_PREVIA=true;{% endif %}window.JOGO_DB={{ {url: clube.formulario.supabase_url, chave: clube.formulario.chave_publica} | dump | safe }};window.SHOW_Q={{ show_questoes | dump | safe }};</script>
+<script src="/js/cartao.js?v={{ versao }}"></script>
+<script src="/js/jogo-social.js?v={{ versao }}"></script>
+<script src="/js/jogo-kit.js?v={{ versao }}"></script>
+<script>window.PALHETA_ICONE="/img/palheta.svg";</script>
+<script src="/js/palhetas.js?v={{ versao }}"></script>
+<script src="/js/show.js?v={{ versao }}"></script>

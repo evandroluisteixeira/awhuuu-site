@@ -1,0 +1,29 @@
+---
+layout: base.njk
+title: Show do Morto-Vivo (prévia)
+permalink: /jogos/show-do-morto-vivo/previa/
+noindex: true
+eleventyExcludeFromCollections: true
+descricao: O programa de perguntas da casa, apresentado pelo Morto-Vivo. Quinze perguntas, três fases e um relógio.
+---
+{#- PRÉVIA do Show do Morto-Vivo (14/12/2026, Claude). Pacote e virada: jogos/propostas/show/LEIA.md no awhuuu-cerebro. -#}
+{%- set previa = true %}
+{%- set jcTitulo = "Show do Morto-Vivo" %}{% set jcImagem = "/img/personagens/morto-vivo.webp" %}
+{%- set jcTexto = "O programa de perguntas da casa. Quinze perguntas sobre música em três fases, com relógio e prêmio que cresce a cada acerto." %}
+{% include "jogo-cab.njk" %}
+<section class="secao jogo-palco">
+  <div class="faixa jogo">
+    <p class="previa-aviso"><b>Prévia.</b> É o motor do Show para o Evandro aprovar, com as 60 perguntas do banco v1 do Muse. A trilha de tensão, a vinheta e as falas do apresentador já são as do Muse (14/12). O que você fizer aqui não entra no ranking; as <a href="/jogos/palhetas/previa/">Palhetas</a> são as de teste.</p>
+    <script>
+window.SHOW_SONS = { tensao: '/audio/show-tensao.mp3', climax: '/audio/show-climax.mp3', vinheta: '/audio/show-vinheta.mp3' };
+window.SHOW_FALAS = {
+  tempo: 'O tempo acabou. Pros vivos ele sempre acaba; pra mim, virou cenário.',
+  parar: 'Parou por conta própria. Sábio: quem sai do palco aplaudido não precisa forçar o bis.',
+  fase: 'Fase vencida. Pode respirar — eu dispenso, mas recomendo pra você.',
+  pergunta: 'Valendo! Eu seguro o silêncio daqui; você segura a resposta daí.'
+};
+window.SHOW_CONVITE = 'Gostou do show? Toda quinta, o Bilhete do Lobo chega de graça no seu e-mail: as histórias, os achados e os bastidores da casa — contados por quem ainda respira. Deixa teu e-mail e entra pra plateia.';
+</script>
+{% include "show-ui.njk" %}
+  </div>
+</section>
