@@ -25,6 +25,47 @@
         { texto: "Feira de vinil e brechó no centro, com a Matilha.", look: "rua" },
         { texto: "Capa de revista: ensaio de fotos e entrevista.", look: "entrevista" },
         { texto: "Tarde de sol no parque — ela odeia, mas a Matilha chamou.", look: "verao" } ] }
+,
+    { id: "criatura", nome: "CRIATURA", looks: [
+      { id: "palco", nome: "Palco", img: "/img/veste/criatura-palco.webp", desc: "Colete de patches, costuras à mostra e coturno." },
+      { id: "rua", nome: "Rua", img: "/img/veste/criatura-rua.webp", desc: "Jaqueta remendada, calça rasgada e tênis surrado." },
+      { id: "entrevista", nome: "Entrevista", img: "/img/veste/criatura-entrevista.webp", desc: "Blazer preto e camisa de osso — costuras inclusas." },
+      { id: "verao", nome: "Verão", img: "/img/veste/criatura-verao.webp", desc: "Regata de patches, bermuda e chinelo remendado." } ],
+      missoes: [
+        { texto: "Show punk no galpão: ela segura a base da banda.", look: "palco" },
+        { texto: "Mutirão pra montar o palco do festival da Cena.", look: "rua" },
+        { texto: "Entrevista sobre o som da banda pra um zine.", look: "entrevista" },
+        { texto: "Domingo de calor: churrasco e piscina de caixa d'água.", look: "verao" } ] },
+    { id: "morto-vivo", nome: "MORTO-VIVO", looks: [
+      { id: "palco", nome: "Palco", img: "/img/veste/morto-vivo-palco.webp", desc: "Fraque, cartola e gravata-borboleta vermelha." },
+      { id: "rua", nome: "Rua", img: "/img/veste/morto-vivo-rua.webp", desc: "Sobretudo surrado e cartola amassada de todo dia." },
+      { id: "entrevista", nome: "Entrevista", img: "/img/veste/morto-vivo-entrevista.webp", desc: "Fraque alinhado, colete de osso e microfone vintage." },
+      { id: "verao", nome: "Verão", img: "/img/veste/morto-vivo-verao.webp", desc: "Camisa leve, bermuda social e a cartola de sempre." } ],
+      missoes: [
+        { texto: "Noite de gravação do podcast: ele apresenta a Matilha.", look: "palco" },
+        { texto: "Compras no centro: discos e um caixão novo.", look: "rua" },
+        { texto: "Entrevista de TV sobre o podcast do cemitério.", look: "entrevista" },
+        { texto: "Piquenique da Matilha no parque, em pleno sol.", look: "verao" } ] },
+    { id: "bruxa", nome: "BRUXA", looks: [
+      { id: "palco", nome: "Palco", img: "/img/veste/bruxa-palco.webp", desc: "Xale de rendas, saia rodada e ervas no bolso." },
+      { id: "rua", nome: "Rua", img: "/img/veste/bruxa-rua.webp", desc: "Vestido florido gasto, chinelo e sacola de feira." },
+      { id: "entrevista", nome: "Entrevista", img: "/img/veste/bruxa-entrevista.webp", desc: "Conjuntinho arrumado e o colar de alho de gala." },
+      { id: "verao", nome: "Verão", img: "/img/veste/bruxa-verao.webp", desc: "Saída de praia sobre o vestido, chapéu de palha torto." } ],
+      missoes: [
+        { texto: "Roda de histórias na festa da tainha: ela é a atração.", look: "palco" },
+        { texto: "Feira de manhã cedo: peixe, ervas e fofoca da ilha.", look: "rua" },
+        { texto: "Entrevista pra TV sobre as lendas de Florianópolis.", look: "entrevista" },
+        { texto: "Praia com as netas da vizinha — e a Matilha junto.", look: "verao" } ] },
+    { id: "curupira", nome: "CURUPIRA", looks: [
+      { id: "palco", nome: "Palco", img: "/img/veste/curupira-palco.webp", desc: "Pintura de urucum, colares de sementes e os pés virados." },
+      { id: "rua", nome: "Rua", img: "/img/veste/curupira-rua.webp", desc: "Camiseta de banda, bermuda e fones no pescoço." },
+      { id: "entrevista", nome: "Entrevista", img: "/img/veste/curupira-entrevista.webp", desc: "Camisa de linho e o cabelo de fogo bem penteado." },
+      { id: "verao", nome: "Verão", img: "/img/veste/curupira-verao.webp", desc: "Bermuda de banho e nada mais — a mata é o guarda-roupa." } ],
+      missoes: [
+        { texto: "Festa na clareira: ele guarda a entrada da mata.", look: "palco" },
+        { texto: "Visita à cidade pra um show da Cena na praça.", look: "rua" },
+        { texto: "Entrevista sobre a defesa das matas da ilha.", look: "entrevista" },
+        { texto: "Banho de cachoeira com a Matilha no calorão.", look: "verao" } ] }
   ];
   var img = document.getElementById("vm-img"), nomeLook = document.getElementById("vm-look-nome"),
       descLook = document.getElementById("vm-look-desc"), missaoEl = document.getElementById("vm-missao"),
