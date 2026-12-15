@@ -1,11 +1,11 @@
-# Carta da Lua Cheia (Substack, só assinantes): todo dia 25 monta o rascunho do mês seguinte
+# Carta da Lua Cheia (Substack, só assinantes): no dia da lua cheia monta o rascunho do mês seguinte
 # a partir da agenda e dos achados, sem créditos do Claude. Fica em substack/carta-AAAA-MM.md;
 # o Evandro completa as seções marcadas e cola num post só para assinantes pagos.
 name: Carta do mês
 
 on:
   schedule:
-    - cron: "17 11 25 * *"   # dia 25, por volta das 8h17 de Brasília
+    - cron: "17 11 * * *"   # todo dia ~8h17 de Brasília; a guarda (scripts/lua_cheia.py) só deixa passar no dia da lua cheia
   workflow_dispatch:
 
 permissions:
@@ -24,9 +24,14 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      - name: Hoje é lua cheia?
+        id: lua
+        run: python scripts/lua_cheia.py
       - name: Montar a carta
+        if: steps.lua.outputs.hoje == 'true' || github.event_name == 'workflow_dispatch'
         run: python scripts/carta_mensal.py
       - name: Gravar
+        if: steps.lua.outputs.hoje == 'true' || github.event_name == 'workflow_dispatch'
         run: |
           git add substack/
           if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
