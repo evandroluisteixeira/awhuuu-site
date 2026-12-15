@@ -52,7 +52,7 @@
     "roleta-20":        { preco: 20, rotulo: "Ficha de 20 na Roleta da Matilha", tipo: "consumo" }
   };
   // Nomes dos jogos para "primeira vez" (só estes pagam; jogo novo entra aqui com a linha dele aprovada).
-  var JOGOS = { "estrada-666": "Estrada 666", "show-morto-vivo": "Show do Morto-Vivo", "detetive-musical": "Detetive Musical", "copa-do-rock": "Copa do Rock", "memoria-matilha": "Memória da Matilha", "roleta-matilha": "Roleta da Matilha" };
+  var JOGOS = { "estrada-666": "Estrada 666", "show-morto-vivo": "Show do Morto-Vivo", "detetive-musical": "Detetive Musical", "copa-do-rock": "Copa do Rock", "memoria-matilha": "Memória da Matilha", "roleta-matilha": "Roleta da Matilha", "pinball-lobo": "Pinball do Lobo", "salto-lobo": "Salto do Lobo", "briga-matilha": "Briga da Matilha" }; // clássicos entram em 15/12 (escolha deixada ao Claude pelo Evandro; teto do dia igual)
 
   function hojeBR(t) { return new Date((t || Date.now()) - 3 * 3600e3).toISOString().slice(0, 10); }
   function diasEntre(a, b) { return Math.round((Date.parse(b) - Date.parse(a)) / 864e5); }
@@ -118,6 +118,12 @@
     else if (barrado) aviso("", "O teto de hoje já foi. O jogo segue, as palhetas voltam amanhã.", false);
     return tot;
   }
+  // Texto curto dos bônus de fim de partida (primeira vez, sequência) para a caixa de fim do jogo.
+  function bonusTexto(lista) {
+    var tot = 0, nomes = [];
+    (lista || []).forEach(function (r) { if (r && r.pago > 0) { tot += r.pago; nomes.push(r.rotulo); } });
+    return tot > 0 ? " Mais " + tot + " de bônus (" + nomes.join(", ").replace(/[<>&]/g, "") + ")." : "";
+  }
   function pode(item) { var g = TABELA_GASTO[item]; return !!g && le().saldo >= g.preco; }
   function tem(item, id) { return !!le().destraves[item + ":" + id]; }
   // Gasta. item da TABELA_GASTO, id para os permanentes (qual faixa, qual capítulo). Devolve true/false.
@@ -159,7 +165,7 @@
     previa: PREVIA, TETO_DIA: TETO_DIA, TABELA_GANHO: TABELA_GANHO, TABELA_GASTO: TABELA_GASTO, JOGOS: JOGOS,
     saldo: function () { return le().saldo; },
     estado: function () { var e = le(); return { saldo: e.saldo, total: e.total, ganhoHoje: e.ganhoDia, teto: TETO_DIA, sequencia: e.seq.ult === hojeBR() || diasEntre(e.seq.ult || hojeBR(), hojeBR()) === 1 ? e.seq.dias : 0, extrato: e.extrato.slice(), destraves: Object.keys(e.destraves) }; },
-    ganha: ganha, partida: partida, resumo: resumo, pode: pode, gasta: gasta, tem: tem,
+    ganha: ganha, partida: partida, resumo: resumo, bonusTexto: bonusTexto, pode: pode, gasta: gasta, tem: tem,
     jogou: function (jogo) { var e = le(); return !!((e.jogados && e.jogados[jogo]) || e.chaves["primeira-vez:" + jogo]); },
     preco: function (item) { var g = TABELA_GASTO[item]; return g ? g.preco : null; },
     selo: selo, aviso: aviso, ouve: function (f) { ouvintes.push(f); },

@@ -37,7 +37,7 @@
     };
   }
   function pintaArea(perfil, carteira, extrato, selos, destraves) {
-    var nomesSelos = { "primeiro-uivo": "Primeiro uivo", "pe-na-estrada": "Pé na estrada", "lenda-da-666": "Lenda da 666", "memoria-de-lobo": "Memória de lobo", "roleta-lua": "Lua cheia na roleta", "eleitor": "Eleitor da Copa", "profeta": "Profeta" };
+    var nomesSelos = { "primeiro-uivo": "Primeiro uivo", "pe-na-estrada": "Pé na estrada", "lenda-da-666": "Lenda da 666", "memoria-de-lobo": "Memória de lobo", "rei-do-beco": "Rei do beco", "travessia": "Travessia do deserto", "mao-quente": "Mão quente", "eleitor": "Eleitor da Copa", "profeta": "Profeta" };
     box.innerHTML =
       '<h2 class="rotulo">Minha Matilha</h2>' +
       '<p class="chamada-pag"><b>A casa é sua, ' + esc(perfil.nome_exibicao) + '.</b> Saldo, selos, destraves e o que a lua trouxer — guardados na sua conta.</p>' +
@@ -74,10 +74,11 @@
     if (rec >= 500) s.push("pe-na-estrada");
     if (rec >= 2000) s.push("lenda-da-666");
     if (localStorage.getItem("awhuuu-memoria-dificil")) s.push("memoria-de-lobo");
-    if (localStorage.getItem("awhuuu-roleta-lua")) s.push("roleta-lua");
+    if (localStorage.getItem("awhuuu-briga-venceu")) s.push("rei-do-beco");
+    if (localStorage.getItem("awhuuu-salto-cruzou")) s.push("travessia");
+    if (+(localStorage.getItem("awhuuu-pinball-recorde") || 0) >= 2000) s.push("mao-quente");
     if (votosCopa >= 8) s.push("eleitor");
     if (palpiteCopa) s.push("profeta");
-    (J("awhuuu-detetive-selos") || []).forEach(function (id) { s.push(id); });
     return s;
   }
   function migra(uid) {

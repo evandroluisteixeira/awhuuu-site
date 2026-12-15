@@ -16,3 +16,10 @@
 .mem-carta.par .mem-frente { box-shadow:0 0 0 2px var(--sangue, #D5060C); }
 .mem-desc { min-height:3.2em; margin:.4rem 0 1rem; color:var(--osso); }
 .mem-desc strong { color:var(--sepia); }
+
+/* Refino 15/12/2026 (Claude): aviso curto do par achado, fixo embaixo da tela. No telefone a história do
+   disco (.mem-desc) fica abaixo da grade, fora da vista enquanto se joga; o aviso mostra o par na hora. */
+.mem-aviso { position:fixed; left:50%; bottom:16px; transform:translate(-50%, 140%); max-width:min(92vw, 520px); padding:.6rem .9rem; background:#101010; color:var(--osso); border:1px solid var(--sepia); border-radius:10px; font-size:.95rem; z-index:40; opacity:0; transition:transform .25s ease, opacity .25s ease; pointer-events:none; }
+.mem-aviso.on { transform:translate(-50%, 0); opacity:1; }
+.mem-aviso strong { color:var(--sepia); }
+@media (prefers-reduced-motion: reduce) { .mem-aviso { transition:none; } }

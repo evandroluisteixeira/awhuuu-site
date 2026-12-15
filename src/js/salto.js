@@ -20,10 +20,17 @@
     .map(function (c) { return { x: c.x, y: CHAO - 36, min: c.min, max: c.max, dir: c.dir, vivo: true }; });
   var META = 4587, MUNDO = 4800;
   var j, vidas, discos, pontos, cam, estado, teclas = {}, tempo = 0;
+  // Refino 15/12 (Claude): pulo com tolerância (dá para pular até 0,1 s depois de sair da beirada e o
+  // aperto vale 0,15 s antes de pousar), altura variável (soltar cedo faz pulo baixo), volta à última
+  // beirada segura depois de perder vida e 1,5 s piscando sem levar dano.
+  var COYOTE = 0.1, BUFFER = 0.15, PULO = -1010;
+  var chaoT = 0, pedidoT = 0, seguroX = 50, invT = 0;
+  function pula() { pedidoT = BUFFER; }
+  function soltaPulo() { if (j && j.vy < -380) j.vy *= 0.6; }
   var FUNDO = new Image(); FUNDO.src = "/img/jogos/salto-fundo.webp";
   function comeca() {
     j = { x: 50, y: CHAO - 56, vx: 0, vy: 0, w: 40, h: 56, noChao: false, dir: 1 };
-    vidas = 3; discos = 0; pontos = 0; cam = 0; estado = "jogando";
+    vidas = 3; discos = 0; pontos = 0; cam = 0; estado = "jogando"; chaoT = 0; pedidoT = 0; seguroX = 50; invT = 0;
     DISCOS.forEach(function (d) { d.pego = false; }); CORVOS.forEach(function (c) { c.vivo = true; });
     elFim.style.display = "none"; elMsg.textContent = "Setas pra correr, ↑ ou Espaço pra pular. Pise nos corvos!";
     atualiza();
@@ -31,13 +38,24 @@
   function atualiza() { elPts.textContent = pontos; elVidas.textContent = "♥".repeat(vidas) + "♡".repeat(Math.max(0, 3 - vidas)); }
   function fim(venceu) {
     estado = "fim";
-    if (venceu && window.Palhetas) Palhetas.ganha("salto-partida", { discos: discos });
-    elFimTxt.innerHTML = venceu
-      ? "Você cruzou o deserto com <b>" + discos + " discos de ouro</b> e <b>" + pontos + " pontos</b>. As palhetas da travessia caíram na carteira."
-      : "A estrada venceu desta vez: <b>" + pontos + " pontos</b> e " + discos + " discos pelo caminho. O Lobo sempre tenta de novo.";
+    if (venceu) { try { localStorage.setItem("awhuuu-salto-cruzou", "1"); } catch (e) {} }
+    var P = window.Palhetas;
+    var g = venceu && P ? P.ganha("salto-partida", { discos: discos, silencio: true }) : null;
+    var b = P ? P.partida("salto-lobo", { silencio: true }) : [];
+    if (P) P.resumo([g].concat(b));
+    elFimTxt.innerHTML = (venceu
+      ? "Você cruzou o deserto com <b>" + discos + " discos de ouro</b> e <b>" + pontos + " pontos</b>." + (g && g.pago > 0 ? " " + g.pago + " palhetas da travessia caíram na carteira." : (g ? " As palhetas de travessia de hoje já foram; amanhã tem mais." : ""))
+      : "A estrada venceu desta vez: <b>" + pontos + " pontos</b> e " + discos + " discos pelo caminho. O Lobo sempre tenta de novo.") + (P && P.bonusTexto ? P.bonusTexto(b) : "");
     elFim.style.display = "block";
   }
-  function morre() { vidas--; atualiza(); if (vidas <= 0) return fim(false); j.x = Math.max(50, j.x - 340); j.y = 160; j.vx = 0; j.vy = 0; elMsg.textContent = "Ai! Vida a menos. De volta à estrada."; }
+  function morre() {
+    if (invT > 0) return;
+    vidas--; atualiza(); if (vidas <= 0) return fim(false);
+    j.x = seguroX; j.y = CHAO - j.h; j.vx = 0; j.vy = 0; j.noChao = true; invT = 1.5; pedidoT = 0;
+    elMsg.textContent = "Ai! Vida a menos. De volta à última beirada segura.";
+  }
+  // Ponto de volta: no chão firme, recuado até 120 px da beirada que vem à frente e longe de buraco atrás.
+  function beirada(x) { for (var i = 0; i < SOLO.length; i++) if (x >= SOLO[i][0] - 20 && x <= SOLO[i][1]) return Math.max(SOLO[i][0] + 30, Math.min(x, SOLO[i][1] - 120)); return x; }
   function noSolo(x, w) { for (var i = 0; i < SOLO.length; i++) if (x + w > SOLO[i][0] && x < SOLO[i][1]) return true; return false; }
   function passo(dt) {
     if (estado !== "jogando") return;
@@ -46,6 +64,9 @@
     if (teclas.esq) { j.vx = Math.max(-maxv, j.vx - acel * dt); j.dir = -1; }
     else if (teclas.dir) { j.vx = Math.min(maxv, j.vx + acel * dt); j.dir = 1; }
     else j.vx *= Math.pow(0.0001, dt);
+    if (invT > 0) invT -= dt;
+    if (pedidoT > 0) pedidoT -= dt;
+    if (pedidoT > 0 && chaoT > 0) { j.vy = PULO; j.noChao = false; chaoT = 0; pedidoT = 0; }
     j.vy += 2200 * dt;
     j.x += j.vx * dt; j.y += j.vy * dt;
     if (j.x < 0) j.x = 0; if (j.x > MUNDO - 60) j.x = MUNDO - 60;
@@ -53,18 +74,22 @@
     if (j.vy >= 0 && noSolo(j.x + 5, j.w - 10) && j.y + j.h >= CHAO && j.y + j.h - j.vy * dt <= CHAO + 30) { j.y = CHAO - j.h; j.vy = 0; j.noChao = true; }
     for (var i = 0; i < PLAT.length; i++) { var p = PLAT[i];
       if (j.vy >= 0 && j.x + j.w > p.x && j.x < p.x + p.w && j.y + j.h >= p.y && j.y + j.h - j.vy * dt <= p.y + 20) { j.y = p.y - j.h; j.vy = 0; j.noChao = true; } }
-    if (j.y > H + 100) return morre();
+    if (j.noChao) { chaoT = COYOTE; if (j.y + j.h >= CHAO - 1 && noSolo(j.x - 10, j.w + 20)) seguroX = beirada(j.x); } else if (chaoT > 0) chaoT -= dt;
+    if (j.y > H + 100) { invT = 0; return morre(); }
     DISCOS.forEach(function (d) { if (!d.pego && Math.abs(j.x + 20 - d.x) < 40 && Math.abs(j.y + 28 - d.y) < 56) { d.pego = true; discos++; pontos += 50; atualiza(); } });
     CORVOS.forEach(function (c) { if (!c.vivo) return; c.x += c.dir * 84 * dt; if (c.x < c.min) c.dir = 1; if (c.x > c.max) c.dir = -1;
       if (Math.abs(j.x + 20 - c.x) < 40 && Math.abs(j.y + j.h - c.y - 18) < 40) {
         if (j.vy > 160 && j.y + j.h - c.y < 30) { c.vivo = false; j.vy = -740; pontos += 100; atualiza(); }
-        else if (estado === "jogando") morre();
+        else if (estado === "jogando" && invT <= 0) { morre(); if (estado === "jogando") { if (c.max - j.x > j.x - c.min) { c.x = Math.min(c.max, j.x + 260); c.dir = 1; } else { c.x = Math.max(c.min, j.x - 260); c.dir = -1; } } }
       } });
     if (j.x + j.w >= META) return fim(true);
     cam = Math.max(0, Math.min(MUNDO - W, j.x - 320));
   }
   function lobo(x, y) {
+    if (invT > 0 && Math.floor(invT * 10) % 2 === 0) return; // pisca enquanto está protegido
+    ctx.fillStyle = "rgba(0,0,0,.4)"; ctx.beginPath(); ctx.ellipse(x + 20, (j.noChao ? y + j.h : CHAO) + 2, 22, 5, 0, 0, 7); ctx.fill();
     ctx.save(); ctx.translate(x, y); if (j.dir < 0) { ctx.scale(-1, 1); ctx.translate(-40, 0); }
+    ctx.shadowColor = "rgba(244,212,154,.85)"; ctx.shadowBlur = 8; // contorno claro: o Lobo preto não some no deserto à noite
     ctx.fillStyle = "#151312"; ctx.fillRect(8, 21, 25, 27);
     ctx.fillStyle = "#2c3e70"; ctx.fillRect(11, 45, 9, 11); ctx.fillRect(25, 45, 9, 11);
     ctx.fillStyle = "#0A0A0A"; ctx.fillRect(5, 3, 29, 21);
@@ -84,6 +109,11 @@
     } else { var g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#2e1a0c"); g.addColorStop(1, "#bd8438"); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); }
     ctx.save(); ctx.translate(-cam, 0);
     SOLO.forEach(function (s) { ctx.fillStyle = "rgba(16,9,4,.92)"; ctx.fillRect(s[0], CHAO, s[1] - s[0], H - CHAO); ctx.fillStyle = "#D99E62"; ctx.fillRect(s[0], CHAO, s[1] - s[0], 5); });
+    // Refino 15/12: buraco com fundo vermelho escuro e beiradas marcadas, para ser lido de longe.
+    for (var bi = 0; bi < SOLO.length - 1; bi++) { var b0 = SOLO[bi][1], b1 = SOLO[bi + 1][0];
+      var gb = ctx.createLinearGradient(0, CHAO, 0, H); gb.addColorStop(0, "rgba(90,8,8,.75)"); gb.addColorStop(1, "rgba(0,0,0,.95)"); ctx.fillStyle = gb; ctx.fillRect(b0, CHAO + 6, b1 - b0, H - CHAO);
+      ctx.fillStyle = "#F4D49A"; ctx.fillRect(b0 - 6, CHAO, 6, 22); ctx.fillRect(b1, CHAO, 6, 22);
+      ctx.fillStyle = "#D5060C"; for (var pi = 0; pi < 3; pi++) { ctx.beginPath(); ctx.moveTo(b0 + 10 + pi * ((b1 - b0 - 20) / 2), H); ctx.lineTo(b0 + 18 + pi * ((b1 - b0 - 20) / 2), H - 18); ctx.lineTo(b0 + 26 + pi * ((b1 - b0 - 20) / 2), H); ctx.fill(); } }
     cacto(300, CHAO, 1); cacto(1500, CHAO, 1.3); cacto(2400, CHAO, 0.9); cacto(3300, CHAO, 1.2); cacto(4300, CHAO, 1);
     ctx.fillStyle = "#0A0A0A"; ctx.fillRect(120, CHAO - 120, 7, 120);
     ctx.fillStyle = "#F4D49A"; ctx.fillRect(84, CHAO - 128, 84, 52); ctx.fillStyle = "#0A0A0A"; ctx.font = "700 15px 'Space Mono',monospace"; ctx.fillText("ROUTE", 98, CHAO - 104); ctx.font = "700 22px 'Space Mono',monospace"; ctx.fillText("666", 108, CHAO - 82);
@@ -100,12 +130,14 @@
   var ult = 0;
   function loop(ts) { var dt = Math.min(0.033, (ts - ult) / 1000 || 0.016); ult = ts; passo(dt); desenha(); requestAnimationFrame(loop); }
   function liga(codigo) { document.addEventListener(codigo, function (e) {
+    if (e.target && (e.target.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName))) return;
+    if (estado !== "jogando") { teclas.esq = teclas.dir = false; return; }
     if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") { teclas.esq = (codigo === "keydown"); e.preventDefault(); }
     if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") { teclas.dir = (codigo === "keydown"); e.preventDefault(); }
-    if ((e.key === "ArrowUp" || e.key === "w" || e.key === "W" || e.key === " ") && codigo === "keydown") { if (j.noChao) j.vy = -1010; e.preventDefault(); }
+    if (e.key === "ArrowUp" || e.key === "w" || e.key === "W" || e.key === " ") { if (codigo === "keydown") { if (!e.repeat) pula(); } else soltaPulo(); e.preventDefault(); }
   }); }
   liga("keydown"); liga("keyup");
-  function toque(id, prop) { var b = document.getElementById(id); if (!b) return; b.addEventListener("pointerdown", function (e) { e.preventDefault(); if (prop === "pulo") { if (j.noChao) j.vy = -1010; } else teclas[prop] = true; }); ["pointerup", "pointerleave"].forEach(function (ev) { b.addEventListener(ev, function () { if (prop !== "pulo") teclas[prop] = false; }); }); }
+  function toque(id, prop) { var b = document.getElementById(id); if (!b) return; b.addEventListener("pointerdown", function (e) { e.preventDefault(); if (prop === "pulo") pula(); else teclas[prop] = true; }); ["pointerup", "pointerleave", "pointercancel"].forEach(function (ev) { b.addEventListener(ev, function () { if (prop === "pulo") soltaPulo(); else teclas[prop] = false; }); }); }
   toque("sl-esq", "esq"); toque("sl-dir", "dir"); toque("sl-pulo", "pulo");
   var bd = document.getElementById("sl-de-novo"); if (bd) bd.onclick = comeca;
   var br = document.getElementById("sl-roleta"); if (br) br.onclick = function () { if (window.RoletaBonus) RoletaBonus.abrir(); };

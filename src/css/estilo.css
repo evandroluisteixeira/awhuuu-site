@@ -517,7 +517,7 @@ a.patch:focus-visible{outline-color:var(--sangue)}
 .grade-jogos li{min-width:0}
 .grade-jogos .destaque{grid-column:span 2;grid-row:span 2}
 .card-jogo{display:flex;flex-direction:column;height:100%;text-decoration:none;color:var(--osso);background:#141313;border:1px solid #2a2828;transition:transform .18s ease,border-color .18s ease}
-.card-jogo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-bottom:3px solid var(--sangue)}
+.card-jogo img{width:100%;aspect-ratio:3/2;object-fit:cover;border-bottom:3px solid var(--sangue)}
 .card-jogo .tag{align-self:flex-start;margin:14px 16px 0;font-size:.72rem;letter-spacing:.06em;color:var(--sangue);font-weight:700}
 .card-jogo strong{font:400 1.55rem/1.02 var(--titulo);margin:4px 16px 6px}
 .card-jogo .desc{font-size:.86rem;line-height:1.45;color:var(--cinza);margin:0 16px 18px}

@@ -1,0 +1,50 @@
+/* Máquina do Tempo v2 (15/12/2026, Claude): datas nas telas da arte, painel curto, destinos compactos. Vai junto com maquina.css. */
+.mq2-maquina { position: relative; container-type: inline-size; margin: 1rem 0 0; border-radius: 16px; overflow: hidden; border: 2px solid #3A3128; box-shadow: 0 10px 30px rgba(0,0,0,.45); }
+.mq2-maquina.treme { animation: mqTreme .5s ease-in-out; }
+.mq2-arte { display: block; width: 100%; height: auto; }
+/* Posição das três telas da arte maquina-home.webp (1920×1280), em % da imagem. Arte nova = medir de novo. */
+.mq2-tela { position: absolute; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .2em; background: #080605; border: 1px solid #2A211A; border-radius: 1.2cqw; box-shadow: inset 0 0 2.4cqw rgba(0,0,0,.95); text-align: center; }
+.mq2-t-destino { left: 8.8%; top: 21.5%; width: 17.4%; height: 23%; --cor: #FF4B55; --brilho: rgba(255,40,60,.85); }
+.mq2-t-hoje    { left: 59.8%; top: 29%; width: 13.7%; height: 17.8%; --cor: #59FF8F; --brilho: rgba(40,255,120,.75); }
+.mq2-t-ultima  { left: 81.2%; top: 27.2%; width: 12.8%; height: 18.6%; --cor: #FFC44D; --brilho: rgba(255,180,40,.75); }
+.mq2-tela small { font-family: "Space Mono", monospace; font-size: 1.15cqw; letter-spacing: .14em; text-transform: uppercase; color: #B9A888; line-height: 1; }
+.mq2-tela b { font-family: "Space Mono", monospace; font-weight: 700; font-size: 3.6cqw; line-height: 1; letter-spacing: .04em; color: var(--cor); text-shadow: 0 0 1.2cqw var(--brilho), 0 0 .2cqw var(--brilho); white-space: nowrap; }
+.mq2-t-destino b { font-size: 4.4cqw; }
+@media (max-width: 560px) { .mq2-tela small { font-size: 1.9cqw; letter-spacing: .06em; } }
+
+.mq2-controles { display: flex; flex-wrap: wrap; gap: .6rem; align-items: end; background: linear-gradient(180deg, #1B1712, #0D0B09); border: 2px solid #3A3128; border-top: 0; border-radius: 0 0 16px 16px; padding: .9rem 1rem 1rem; margin: -10px 0 1.4rem; position: relative; }
+.mq2-controles label { font-family: "Space Mono", monospace; font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: #B9A888; display: flex; flex-direction: column; gap: .3rem; }
+.mq2-controles input, .mq2-controles select { background: #000; color: #FF4B55; border: 1px solid #4A3B2A; border-radius: 8px; font-family: "Space Mono", monospace; font-size: 1.15rem; padding: .4rem .5rem; min-height: 46px; box-shadow: inset 0 2px 10px rgba(0,0,0,.9); }
+.mq2-controles input { width: 4.6rem; text-align: center; }
+.mq2-controles select { min-width: 9.5rem; text-transform: capitalize; }
+.mq2-controles .mq-viajar, .mq2-controles .mq-surpresa { min-height: 46px; }
+.mq2-aviso { flex-basis: 100%; margin: 0; min-height: 0; color: #FF8A8F; font-size: .9rem; }
+.mq2-aviso:empty { display: none; }
+@media (max-width: 560px) {
+  .mq2-controles .mq-viajar { flex: 1; }
+  .mq2-controles .mq-surpresa { flex: 1 1 40%; }
+}
+
+.mq2-resumo { margin: -.6rem 0 1rem; color: #B9A888; font-size: .9rem; }
+.mq2-resumo:empty { display: none; }
+/* Destinos: sem capa, o cartão vira uma linha (selo do ano à esquerda); com capa, segue o cartão alto. */
+.mq2-destinos { grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.mq2-destino:not(.mq2-com-capa) { flex-direction: row; align-items: stretch; }
+.mq2-com-capa { grid-column: 1 / -1; }
+.mq2-com-capa .mq-destino-img { height: 180px; }
+.mq2-selo { flex: none; width: 84px; display: flex; align-items: center; justify-content: center; background: radial-gradient(circle, #0D0B09 0 30%, #211A14 31% 33%, #171310 34% 56%, #262019 57% 59%, #100D0A 60%); border-right: 1px solid rgba(217,158,98,.3); }
+.mq2-selo span { font-family: "Space Mono", monospace; font-weight: 700; font-size: .95rem; color: #F4D49A; }
+.mq-nasce .mq2-selo { box-shadow: inset 4px 0 0 #59FF8F; }
+.mq-morre .mq2-selo { box-shadow: inset 4px 0 0 #8B7FA8; }
+.mq-disco .mq2-selo { box-shadow: inset 4px 0 0 #D5060C; }
+.mq-banda .mq2-selo { box-shadow: inset 4px 0 0 #FFC44D; }
+.mq2-destino .mq-destino-corpo { flex: 1; min-width: 0; }
+.mq2-destino .mq-destino-corpo p { margin: .2rem 0; }
+.mq2-destino .mq-acoes { margin-top: .4rem; }
+.mq-br .mq-tipo { color: #59FF8F; }
+
+@media (prefers-reduced-motion: reduce) {
+  .mq-flash, .mq-flash.vai { animation: none; display: none; }
+  .mq-viajar { animation: none; }
+  .mq2-maquina.treme, .mq-painel.treme { animation: none; }
+}

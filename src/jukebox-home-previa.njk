@@ -1,0 +1,17 @@
+---
+layout: base.njk
+title: Jukebox da Matilha (prévia)
+permalink: /jukebox-da-matilha/previa/
+noindex: true
+eleventyExcludeFromCollections: true
+descricao: Prévia do novo desenho da Jukebox da Matilha da página inicial.
+---
+{#- PRÉVIA da Jukebox da Matilha v2 (15/12/2026, Claude). Virada: na home (index.njk), o bloco da jukebox passa a ser {% raw %}{% include "jukebox-home-v2.njk" %}{% endraw %} e a linha da Sexta de Lua Cheia sai de dentro do gabinete. -#}
+<section class="secao" style="border-top:0" aria-labelledby="titulo-jukebox">
+  <div class="faixa">
+    <p class="rotulo">Jukebox</p>
+    <h2 id="titulo-jukebox">Jukebox da Matilha</h2>
+    <p>Escolhe o disco na vitrine e dá o play — sem sair da página. A ficha é por nossa conta.</p>
+    {% include "jukebox-home-v2.njk" %}
+  </div>
+</section>

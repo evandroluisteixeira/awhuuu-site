@@ -18,16 +18,20 @@
     [10, 150, 10, 600], [10, 600, 140, 676], [470, 150, 470, 740], [440, 232, 440, 726],
     [440, 600, 340, 676], [440, 726, 470, 726],
     [96, 520, 150, 592], [354, 520, 300, 592],
-    [150, 592, 190, 650], [260, 650, 300, 592]
+    [150, 592, 190, 650], [260, 650, 300, 592],
+    // Refino 15/12: emenda da guia de baixo até o eixo de cada palheta. Sem ela a bola parava no vão
+    // entre a guia e o eixo e ficava presa até alguém apertar a palheta.
+    [140, 676, 157, 684], [340, 676, 323, 684]
   ];
   (function () { var cx = 240, cy = 150, r = 230, i, a0, a1; for (i = 0; i < 16; i++) { a0 = Math.PI + (i / 16) * Math.PI; a1 = Math.PI + ((i + 1) / 16) * Math.PI; SEGS.push([cx + r * Math.cos(a0), cy + r * Math.sin(a0) * 0.60, cx + r * Math.cos(a1), cy + r * Math.sin(a1) * 0.60]); } })();
   var BUMP = [ { x: 140, y: 250, r: 30, f: 0 }, { x: 316, y: 232, r: 30, f: 0 }, { x: 228, y: 366, r: 30, f: 0 } ];
   var DISC = [ { x: 100, y: 428, r: 16, cd: 0 }, { x: 360, y: 420, r: 16, cd: 0 } ];
   var FL = [
-    { px: 157, py: 684, len: 82, ang: 0.55, ativo: false },
-    { px: 323, py: 684, len: 82, ang: Math.PI - 0.55, ativo: false }
+    { px: 157, py: 684, len: 82, ang: 0.55, prev: 0.55, cd: 0, ativo: false },
+    { px: 323, py: 684, len: 82, ang: Math.PI - 0.55, prev: Math.PI - 0.55, cd: 0, ativo: false }
   ];
   var bola, pontos, bolas, estado, potencia, carregando, recorde = +(localStorage.getItem("awhuuu-pinball-recorde") || 0);
+  var salvaT = 0, salvou = false; // Refino 15/12: bola salva nos primeiros 6 s de cada bola (uma vez por bola)
   var AC = null, musicaOn = true, passoNota = 0, proxNota = 0, interagiu = false;
   var RIFF = [110, 0, 110, 110, 0, 131.85, 0, 110, 0, 98, 0, 110, 0, 164.81, 146.83, 131.85, 123.47];
   function ac() { if (!AC) AC = new (window.AudioContext || window.webkitAudioContext)(); if (AC.state === "suspended") AC.resume(); return AC; }
@@ -38,17 +42,20 @@
   function ronco() { try { var a = ac(), o = a.createOscillator(), g = a.createGain(); o.type = "sawtooth"; o.frequency.setValueAtTime(52, a.currentTime); o.frequency.exponentialRampToValueAtTime(260, a.currentTime + 0.55); g.gain.setValueAtTime(0.13, a.currentTime); g.gain.exponentialRampToValueAtTime(0.001, a.currentTime + 0.6); o.connect(g); g.connect(a.destination); o.start(); o.stop(a.currentTime + 0.65); } catch (e) {} }
   function descida() { try { var a = ac(), o = a.createOscillator(), g = a.createGain(); o.type = "triangle"; o.frequency.setValueAtTime(420, a.currentTime); o.frequency.exponentialRampToValueAtTime(70, a.currentTime + 0.5); g.gain.setValueAtTime(0.1, a.currentTime); g.gain.exponentialRampToValueAtTime(0.001, a.currentTime + 0.55); o.connect(g); g.connect(a.destination); o.start(); o.stop(a.currentTime + 0.6); } catch (e) {} }
   function musica(t) {
-    if (!musicaOn || !interagiu || !AC) return;
+    if (!musicaOn || !interagiu || !AC || estado === "fim") return;
     if (t >= proxNota) { var n = RIFF[passoNota % RIFF.length]; if (n) nota(n, 0.15, "sawtooth", 0.075); if (passoNota % 4 === 0) nota(55, 0.22, "triangle", 0.13); if (passoNota % 2 === 1) nota(6200, 0.03, "square", 0.012); if (passoNota % 16 === 12) nota(329.63, 0.2, "square", 0.03); passoNota++; proxNota = t + 60 / 132 / 2; }
   }
-  function novaBola() { bola = { x: 455, y: 715, vx: 0, vy: 0, r: 11 }; estado = "lancador"; potencia = 0; carregando = false; elMsg.textContent = "Segure ↓ ou ESPAÇO pra carregar e solte pra lançar."; }
-  function comeca() { pontos = 0; bolas = 3; elFim.style.display = "none"; novaBola(); atualiza(); }
+  function novaBola(nova) { if (nova) { salvou = false; salvaT = 0; } bola = { x: 455, y: 715, vx: 0, vy: 0, r: 11 }; estado = "lancador"; potencia = 0; carregando = false; elMsg.textContent = "Segure ↓ ou ESPAÇO pra carregar e solte pra lançar."; }
+  function comeca() { pontos = 0; bolas = 3; elFim.style.display = "none"; novaBola(true); atualiza(); }
   function atualiza() { elPts.textContent = pontos; elBolas.textContent = "●".repeat(Math.max(0, bolas)) + "○".repeat(Math.max(0, 3 - bolas)); }
   function fim() {
-    estado = "fim";
+    estado = "fim"; FL[0].ativo = FL[1].ativo = false;
     var novoRec = pontos > recorde; if (novoRec) { recorde = pontos; localStorage.setItem("awhuuu-pinball-recorde", String(recorde)); }
-    if (window.Palhetas && pontos >= 800) Palhetas.ganha("pinball-partida", { pontos: pontos });
-    elFimTxt.innerHTML = "Você fez <b>" + pontos + " pontos</b>." + (novoRec ? " Novo recorde da mesa!" : " Recorde: " + recorde + ".") + (pontos >= 800 ? " As palhetas da partida caíram na carteira." : " Com 800+ pontos, a partida paga palhetas.");
+    var P = window.Palhetas;
+    var g = P && pontos >= 800 ? P.ganha("pinball-partida", { pontos: pontos, silencio: true }) : null;
+    var b = P && pontos >= 200 ? P.partida("pinball-lobo", { silencio: true }) : []; // 200+ pontos: a bola rodou de verdade
+    if (P) P.resumo([g].concat(b));
+    elFimTxt.innerHTML = "Você fez <b>" + pontos + " pontos</b>." + (novoRec ? " Novo recorde da mesa!" : " Recorde: " + recorde + ".") + (pontos >= 800 ? (g && g.pago > 0 ? " " + g.pago + " palhetas da partida caíram na carteira." : (g ? " As palhetas de pinball de hoje já foram; amanhã tem mais." : "")) : " Com 800+ pontos, a partida paga palhetas.") + (P && P.bonusTexto ? P.bonusTexto(b) : "");
     elFim.style.display = "block";
   }
   function segCol(s) {
@@ -62,11 +69,25 @@
       if (vn < 0) { bola.vx -= (1 + REST) * vn * nx; bola.vy -= (1 + REST) * vn * ny; if (Math.abs(vn) > 200) clique(); }
     }
   }
-  function flipCol(f) {
+  // Refino 15/12 (Claude): palheta de verdade. Antes, qualquer bola num círculo em volta do pivô saía a
+  // -960 em linha reta, mesmo sem encostar na palheta. Agora só bate se a bola tocar a barra enquanto ela
+  // sobe (a folga entre as pontas continua deixando a bola passar pelo meio), sai na direção em que a barra aponta naquele instante e mais
+  // forte perto da ponta. Dá para mirar pelo tempo do toque e segurar a bola com a palheta levantada.
+  function flipCol(f, i, sdt) {
     var tx = f.px + Math.cos(f.ang) * f.len, ty = f.py + Math.sin(f.ang) * f.len;
-    segCol([f.px, f.py, tx, ty]);
-    var dx = bola.x - f.px, dy = bola.y - f.py, d = Math.hypot(dx, dy);
-    if (d < f.len + bola.r + 4 && f.ativo && bola.vy > -260) { bola.vy = -960; bola.vx += (bola.x < 240 ? 160 : -160); }
+    var dx = tx - f.px, dy = ty - f.py, L2 = dx * dx + dy * dy;
+    var t = Math.max(0, Math.min(1, ((bola.x - f.px) * dx + (bola.y - f.py) * dy) / L2));
+    var px = f.px + t * dx, py = f.py + t * dy, ox = bola.x - px, oy = bola.y - py, d = Math.hypot(ox, oy), R = bola.r + 1.5;
+    if (d >= R || d < 0.001) return;
+    var nx = ox / d, ny = oy / d;
+    bola.x = px + nx * R; bola.y = py + ny * R;
+    var w = (f.ang - f.prev) / sdt, subindo = i === 0 ? w < -4 : w > 4; // rad/s
+    var vn = bola.vx * nx + bola.vy * ny;
+    if (subindo && ny < 0 && f.cd <= 0) {
+      var forca = Math.min(1, Math.abs(w) / 18), v = 820 + 760 * t * forca + 180 * forca;
+      bola.vx = nx * v + (bola.vx - vn * nx) * 0.25; bola.vy = ny * v + (bola.vy - vn * ny) * 0.25;
+      f.cd = 0.12; clique();
+    } else if (vn < 0) { bola.vx -= (1 + REST) * vn * nx; bola.vy -= (1 + REST) * vn * ny; }
   }
   function fisica(dt) {
     bola.vy += GRAV * dt; bola.x += bola.vx * dt; bola.y += bola.vy * dt;
@@ -76,14 +97,16 @@
       if (d < b.r + bola.r && d > 0.01) { var nx = dx / d, ny = dy / d; bola.x = b.x + nx * (b.r + bola.r); bola.y = b.y + ny * (b.r + bola.r); bola.vx = nx * 600; bola.vy = ny * 600; if (b.f <= 0) { pontos += 100; sino(); flutua(b.x, b.y - 40, "+100"); atualiza(); } b.f = 1; } if (b.f > 0) b.f = Math.max(0, b.f - dt * 5); }
     for (i = 0; i < DISC.length; i++) { var q = DISC[i]; if (q.cd > 0) q.cd -= dt;
       if (q.cd <= 0 && Math.hypot(bola.x - q.x, bola.y - q.y) < q.r + bola.r) { pontos += 50; q.cd = 1.2; sininho(); flutua(q.x, q.y - 24, "+50", "#D99E62"); atualiza(); } }
-    for (i = 0; i < FL.length; i++) { var f = FL[i]; f.ang += ((f.ativo ? (i === 0 ? -0.5 : Math.PI + 0.5) : (i === 0 ? 0.55 : Math.PI - 0.55)) - f.ang) * Math.min(1, dt * 30); flipCol(f); }
+    for (i = 0; i < FL.length; i++) { var f = FL[i]; if (f.cd > 0) f.cd -= dt; f.prev = f.ang; f.ang += ((f.ativo ? (i === 0 ? -0.5 : Math.PI + 0.5) : (i === 0 ? 0.55 : Math.PI - 0.55)) - f.ang) * Math.min(1, dt * 30); flipCol(f, i, dt); }
   }
   function passo(dt) {
     if (estado === "lancador") { if (carregando) potencia = Math.min(100, potencia + dt * 90); bola.x = 455; bola.y = 715; return; }
     if (estado !== "jogando") return;
     var SUB = 5, sdt = dt / SUB, i; for (i = 0; i < SUB; i++) fisica(sdt);
+    if (salvaT > 0) salvaT -= dt;
     if (bola.x > 442 && bola.y > 640 && Math.abs(bola.vy) < 130 && Math.abs(bola.vx) < 60) { estado = "lancador"; potencia = 0; carregando = false; elMsg.textContent = "Fraco demais — a bola voltou pro lançador. Carrega mais!"; return; }
-    if (bola.y > H + 24) { bolas--; atualiza(); descida(); flash = 0.5; if (bolas > 0) { diz(bolas === 1 ? "ÚLTIMA BOLA!" : "BOLA PERDIDA", "#ff5147"); elMsg.textContent = "A bola foi embora pela estrada... Bola " + (4 - bolas) + " de 3."; novaBola(); } else { diz("FIM DA VIAGEM", "#ff5147"); fim(); } }
+    if (bola.y > H + 24 && salvaT > 0 && !salvou) { salvou = true; diz("BOLA SALVA!", "#7da05c"); flash = 0.3; novaBola(); elMsg.textContent = "Bola salva: a estrada devolveu essa. Carrega e lança de novo."; return; }
+    if (bola.y > H + 24) { bolas--; atualiza(); descida(); flash = 0.5; if (bolas > 0) { diz(bolas === 1 ? "ÚLTIMA BOLA!" : "BOLA PERDIDA", "#ff5147"); elMsg.textContent = "A bola foi embora pela estrada... Bola " + (4 - bolas) + " de 3."; novaBola(true); } else { diz("FIM DA VIAGEM", "#ff5147"); fim(); } }
   }
   function placa(x, y) { // escudo ROUTE 666
     ctx.save(); ctx.translate(x, y);
@@ -113,27 +136,31 @@
     DISC.forEach(function (q) { ctx.fillStyle = q.cd > 0 ? "rgba(58,44,24,.85)" : "#F4D49A"; ctx.beginPath(); ctx.arc(q.x, q.y, q.r, 0, 7); ctx.fill(); ctx.fillStyle = "#0A0A0A"; ctx.font = "700 11px 'Space Mono',monospace"; ctx.textAlign = "center"; ctx.fillText("50", q.x, q.y + 4); ctx.textAlign = "left"; });
     ctx.strokeStyle = "#F4D49A"; ctx.lineWidth = 13;
     FL.forEach(function (f) { ctx.beginPath(); ctx.moveTo(f.px, f.py); ctx.lineTo(f.px + Math.cos(f.ang) * f.len, f.py + Math.sin(f.ang) * f.len); ctx.stroke(); });
+    if (salvaT > 0 && !salvou && estado === "jogando") { ctx.fillStyle = "rgba(125,160,92," + (0.55 + 0.45 * Math.sin(performance.now() / 120)) + ")"; ctx.font = "700 13px 'Space Mono',monospace"; ctx.textAlign = "center"; ctx.fillText("BOLA SALVA ACESA", 240, 708); ctx.textAlign = "left"; }
     if (estado === "lancador") { ctx.fillStyle = "#D5060C"; ctx.fillRect(449, 715 - potencia * 1.9, 13, potencia * 1.9); ctx.fillStyle = "#F4D49A"; ctx.fillRect(446, 717, 19, 10); }
     var bg = ctx.createRadialGradient(bola.x - 4, bola.y - 4, 1, bola.x, bola.y, bola.r + 2);
     bg.addColorStop(0, "#ffffff"); bg.addColorStop(0.6, "#c9c9c9"); bg.addColorStop(1, "#555");
     ctx.fillStyle = bg; ctx.beginPath(); ctx.arc(bola.x, bola.y, bola.r, 0, 7); ctx.fill();
     // textos flutuantes de ponto
     flutuantes = flutuantes.filter(function (f) { return f.t > 0; });
-    flutuantes.forEach(function (f) { f.t -= 0.016; f.y -= 0.7; ctx.globalAlpha = Math.max(0, Math.min(1, f.t)); ctx.fillStyle = f.cor; ctx.font = "700 21px 'Space Mono',monospace"; ctx.textAlign = "center"; ctx.fillText(f.txt, f.x, f.y); ctx.globalAlpha = 1; ctx.textAlign = "left"; });
+    flutuantes.forEach(function (f) { f.t -= ultDt; f.y -= 42 * ultDt; ctx.globalAlpha = Math.max(0, Math.min(1, f.t)); ctx.fillStyle = f.cor; ctx.font = "700 21px 'Space Mono',monospace"; ctx.textAlign = "center"; ctx.fillText(f.txt, f.x, f.y); ctx.globalAlpha = 1; ctx.textAlign = "left"; });
     // anúncio central (perdeu bola, última bola, fim)
-    if (anuncio) { anuncio.t -= 0.016; if (anuncio.t <= 0) anuncio = null; else { ctx.globalAlpha = Math.min(1, anuncio.t); ctx.fillStyle = "rgba(5,5,5,.45)"; ctx.fillRect(0, H / 2 - 44, W, 74); ctx.fillStyle = anuncio.cor; ctx.font = "700 34px 'Space Mono',monospace"; ctx.textAlign = "center"; ctx.fillText(anuncio.txt, W / 2, H / 2 + 8); ctx.globalAlpha = 1; ctx.textAlign = "left"; } }
-    if (flash > 0) { flash -= 0.016; ctx.fillStyle = "rgba(" + flashCor + "," + Math.max(0, flash * 0.5) + ")"; ctx.fillRect(0, 0, W, H); }
+    if (anuncio) { anuncio.t -= ultDt; if (anuncio.t <= 0) anuncio = null; else { ctx.globalAlpha = Math.min(1, anuncio.t); ctx.fillStyle = "rgba(5,5,5,.45)"; ctx.fillRect(0, H / 2 - 44, W, 74); ctx.fillStyle = anuncio.cor; ctx.font = "700 34px 'Space Mono',monospace"; ctx.textAlign = "center"; ctx.fillText(anuncio.txt, W / 2, H / 2 + 8); ctx.globalAlpha = 1; ctx.textAlign = "left"; } }
+    if (flash > 0) { flash -= ultDt; ctx.fillStyle = "rgba(" + flashCor + "," + Math.max(0, flash * 0.5) + ")"; ctx.fillRect(0, 0, W, H); }
   }
-  var ult = 0;
-  function loop(ts) { var dt = Math.min(0.033, (ts - ult) / 1000 || 0.016); ult = ts; passo(dt); desenha(); if (AC) musica(AC.currentTime); requestAnimationFrame(loop); }
+  var ult = 0, ultDt = 0.016;
+  function loop(ts) { var dt = Math.min(0.033, (ts - ult) / 1000 || 0.016); ult = ts; ultDt = dt; passo(dt); desenha(); if (AC) musica(AC.currentTime); requestAnimationFrame(loop); }
   function marca() { if (!interagiu) { interagiu = true; ac(); } }
-  function lanca() { if (estado !== "lancador") return; bola.vy = -(880 + potencia * 7); bola.vx = 0; estado = "jogando"; ronco(); elMsg.textContent = "Palhetas: ←/→ ou Z/M. Que a estrada te leve."; }
-  function tecla(down) { return function (e) { var k = e.key; marca();
+  function lanca() { if (estado !== "lancador") return; bola.vy = -(880 + potencia * 7); bola.vx = 0; estado = "jogando"; if (!salvou && salvaT <= 0) salvaT = 6; ronco(); elMsg.textContent = "Palhetas: ←/→ ou Z/M. Que a estrada te leve."; }
+  function tecla(down) { return function (e) { var k = e.key;
+      if (e.target && (e.target.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName))) return;
+      if (estado === "fim") { FL[0].ativo = FL[1].ativo = false; return; }
+      marca();
       if (k === "ArrowLeft" || k === "z" || k === "Z") { FL[0].ativo = down; e.preventDefault(); }
       if (k === "ArrowRight" || k === "m" || k === "M") { FL[1].ativo = down; e.preventDefault(); }
       if (k === " " || k === "ArrowDown") { if (down) { if (estado === "lancador") carregando = true; } else if (carregando) { carregando = false; lanca(); } e.preventDefault(); } }; }
   document.addEventListener("keydown", tecla(true)); document.addEventListener("keyup", tecla(false));
-  function toque(id, on, off) { var b = document.getElementById(id); if (!b) return; b.addEventListener("pointerdown", function (e) { e.preventDefault(); marca(); on(); }); b.addEventListener("pointerup", off); b.addEventListener("pointerleave", off); }
+  function toque(id, on, off) { var b = document.getElementById(id); if (!b) return; b.addEventListener("pointerdown", function (e) { e.preventDefault(); marca(); on(); }); b.addEventListener("pointerup", off); b.addEventListener("pointerleave", off); b.addEventListener("pointercancel", off); }
   toque("pb-esq", function () { FL[0].ativo = true; }, function () { FL[0].ativo = false; });
   toque("pb-dir", function () { FL[1].ativo = true; }, function () { FL[1].ativo = false; });
   toque("pb-lanca", function () { if (estado === "lancador") carregando = true; }, function () { if (carregando) { carregando = false; lanca(); } });

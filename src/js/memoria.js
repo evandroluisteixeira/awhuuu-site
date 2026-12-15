@@ -25,27 +25,33 @@
   function partida(n) {
     var sel = embaralha(DISCOS.slice()).slice(0, n);
     var cartas = embaralha(sel.concat(sel).map(function (d, i) { return { d: d, k: i }; }));
-    estado = { n: n, abertas: [], pares: 0, jogadas: 0, seg: 0, trava: false, fim: false };
-    clearInterval(timer);
-    timer = setInterval(function () { estado.seg++; var t = document.getElementById("mem-tempo"); if (t) t.textContent = fmt(estado.seg); }, 1000);
+    estado = { n: n, abertas: [], pares: 0, jogadas: 0, seg: 0, trava: false, fim: false, comecou: false };
+    clearInterval(timer); // Refino 15/12: o relógio só anda a partir da primeira carta virada (antes contava desde a distribuição)
     box.innerHTML = '<div class="mem-topo"><p class="rotulo">Memória da Matilha · ' + n + ' pares</p>' +
       '<p class="mem-stats"><span id="mem-pares">0/' + n + ' pares</span> · <span id="mem-jog">0 viradas</span> · <span id="mem-tempo">0:00</span></p></div>' +
       '<div class="mem-grade n' + n + '">' + cartas.map(function (c, i) {
-        return '<button type="button" class="mem-carta" data-i="' + i + '" data-slug="' + c.d.slug + '" aria-label="Carta virada">' +
+        return '<button type="button" class="mem-carta" data-i="' + i + '" data-slug="' + c.d.slug + '" aria-label="Carta ' + (i + 1) + ', virada para baixo">' +
           '<span class="mem-face mem-verso"></span>' +
-          '<span class="mem-face mem-frente"><img src="/img/jogos/memoria/' + c.d.slug + '.jpg" alt="' + c.d.disco + ' — ' + c.d.banda + '"></span></button>';
+          '<span class="mem-face mem-frente"><img src="/img/jogos/memoria/' + c.d.slug + '.jpg" alt="" aria-hidden="true"></span></button>'; // sem alt: o nome do disco não pode vazar antes de virar
       }).join("") + "</div>" +
-      '<div class="mem-desc" role="status"></div>' +
+      '<div class="mem-desc" role="status"></div><div class="mem-aviso" aria-hidden="true"></div>' +
       '<p><button type="button" class="botao contorno" id="mem-re">Recomeçar</button></p>';
     document.getElementById("mem-re").onclick = inicio;
     box.querySelectorAll(".mem-carta").forEach(function (b) { b.onclick = function () { vira(b); }; });
     estado.cartas = cartas;
   }
 
+  function nome(b) { var d = DISCOS.filter(function (x) { return x.slug === b.dataset.slug; })[0]; return d ? d.disco + " — " + d.banda : ""; }
+  function fecha(x) { x.classList.remove("aberta"); x.setAttribute("aria-label", "Carta " + (+x.dataset.i + 1) + ", virada para baixo"); }
+  var avisoT = null;
+  function aviso(html) { var el = document.querySelector(".mem-aviso"); if (!el) return; el.innerHTML = html; el.classList.add("on"); clearTimeout(avisoT); avisoT = setTimeout(function () { el.classList.remove("on"); }, 2600); }
   function vira(b) {
-    if (!estado || estado.trava || estado.fim) return;
+    if (!estado || estado.fim) return;
     if (b.classList.contains("aberta") || b.classList.contains("par")) return;
-    b.classList.add("aberta");
+    // Refino 15/12: tocar numa terceira carta durante a pausa do erro fecha as duas na hora e segue o jogo
+    if (estado.trava) { clearTimeout(estado.travaT); estado.erradas.forEach(fecha); estado.trava = false; }
+    if (!estado.comecou) { estado.comecou = true; timer = setInterval(function () { estado.seg++; var t = document.getElementById("mem-tempo"); if (t) t.textContent = fmt(estado.seg); }, 1000); }
+    b.classList.add("aberta"); b.setAttribute("aria-label", nome(b));
     estado.abertas.push(b);
     if (estado.abertas.length < 2) return;
     estado.jogadas++;
@@ -58,11 +64,12 @@
       document.getElementById("mem-pares").textContent = estado.pares + "/" + estado.n + " pares";
       var d = DISCOS.filter(function (x) { return x.slug === a.dataset.slug; })[0];
       document.querySelector(".mem-desc").innerHTML = "<strong>" + d.banda + " — " + d.disco + " (" + d.ano + ")</strong><br>" + d.linha;
+      aviso("<strong>Par!</strong> " + d.disco + " — " + d.banda + " (" + d.ano + ")");
       if (P) P.ganha("memoria-par", { silencio: true });
       if (estado.pares === estado.n) fim();
     } else {
-      estado.trava = true;
-      setTimeout(function () { a.classList.remove("aberta"); c.classList.remove("aberta"); estado.trava = false; }, 850);
+      estado.trava = true; estado.erradas = [a, c];
+      estado.travaT = setTimeout(function () { fecha(a); fecha(c); estado.trava = false; }, 850);
     }
   }
 

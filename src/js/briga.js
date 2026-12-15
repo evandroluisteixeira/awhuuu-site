@@ -9,15 +9,22 @@
   var elMsg = document.getElementById("bg-msg"), elFim = document.getElementById("bg-fim"), elFimTxt = document.getElementById("bg-fim-txt"),
       elTempo = document.getElementById("bg-tempo");
   function lutador(x, nome, cores, cpu) { return { x: x, hp: 100, st: "idle", t: 0, dir: cpu ? -1 : 1, nome: nome, cores: cores, cpu: cpu, jaBateu: false }; }
-  var L, M, tempo, estado, teclas = {}, iaT = 0, pausaT = 0, tremor = 0, buffer = null, bufferT = 0, danos = [];
+  var L, M, tempo, estado, teclas = {}, iaT = 0, pausaT = 0, tremor = 0, buffer = null, bufferT = 0, danos = [], lutaT = 0;
   var FUNDO = new Image(); FUNDO.src = "/img/jogos/briga-fundo.webp";
   var CORES_LOBO = { corpo: "#151312", pele: "#0A0A0A", detalhe: "#D5060C" };
   var CORES_MORTO = { corpo: "#23291f", pele: "#b9c4a5", detalhe: "#5d6b4c" };
-  function comeca() {
+  // Refino 15/12 (Claude): a luta não começa sozinha ao abrir a página. Fica em "pronto" até o
+  // jogador apertar J, K, espaço, Enter ou tocar na tela; aí a tela rola até o beco e conta 3, 2, 1.
+  function prepara() {
     L = lutador(240, "LOBO", CORES_LOBO, false); M = lutador(690, "MORTO-VIVO", CORES_MORTO, true);
-    tempo = 60; estado = "intro"; iaT = 0; elFim.style.display = "none";
+    tempo = 60; iaT = 0; lutaT = 0; danos = []; buffer = null; elFim.style.display = "none"; elTempo.textContent = "60";
+  }
+  function pronto() { prepara(); estado = "pronto"; elMsg.textContent = "Toque na tela ou aperte J para começar a briga."; }
+  function comeca() {
+    prepara(); estado = "intro";
+    try { var r = cv.getBoundingClientRect(); if (r.top < 0 || r.bottom > window.innerHeight) cv.scrollIntoView({ block: "center", behavior: "smooth" }); } catch (e) {}
     elMsg.textContent = "Preparar...";
-    setTimeout(function () { if (estado === "intro") { estado = "lutando"; elMsg.textContent = "LUTEM! A/D anda, J soco, K chute, S defende."; } }, 900);
+    setTimeout(function () { if (estado === "intro") { estado = "lutando"; elMsg.textContent = "LUTEM! A/D anda, J soco, K chute, S defende."; } }, 1300);
   }
   function tocar(fr, dur) { try { var a = tocar.ctx || (tocar.ctx = new (window.AudioContext || window.webkitAudioContext)()); var o = a.createOscillator(), g = a.createGain(); o.type = "square"; o.frequency.value = fr; g.gain.setValueAtTime(0.06, a.currentTime); g.gain.exponentialRampToValueAtTime(0.001, a.currentTime + dur); o.connect(g); g.connect(a.destination); o.start(); o.stop(a.currentTime + dur); } catch (e) {} }
   function golpe(at, df, tipo) {
@@ -45,9 +52,14 @@
       L.st = teclas.def ? "defesa" : (teclas.esq || teclas.dir ? "anda" : "idle");
       if (teclas.esq) L.x -= 252 * dt; if (teclas.dir) L.x += 252 * dt;
     }
+    lutaT += dt;
     iaT -= dt;
-    if (iaT <= 0) { iaT = 0.22 + Math.random() * 0.2;
-      if (M.st === "idle" || M.st === "anda" || M.st === "defesa") {
+    // Refino 15/12: o Morto-Vivo só chega perto nos primeiros 4 s e pensa um pouco mais devagar até os 8 s,
+    // para o jogador ter tempo de entender os botões antes de apanhar.
+    if (iaT <= 0) { iaT = (lutaT < 8 ? 0.34 : 0.24) + Math.random() * 0.2;
+      var livre = M.st === "idle" || M.st === "anda" || M.st === "defesa";
+      if (livre && lutaT < 4) M.st = Math.abs(L.x - M.x) < 120 ? "idle" : "anda";
+      else if (livre) {
         var dist = L.x - M.x, perto = Math.abs(dist) < 108;
         if ((L.st === "soco" || L.st === "chute") && perto && Math.random() < 0.45) M.st = "defesa";
         else if (perto) { M.st = "idle"; ataca(M, Math.random() < 0.6 ? "soco" : "chute"); }
@@ -61,15 +73,22 @@
   }
   function fim(venceu) {
     if (estado === "fim") return; estado = "fim"; elTempo.textContent = Math.ceil(tempo);
-    if (venceu && window.Palhetas) Palhetas.ganha("briga-vitoria", {});
-    elFimTxt.innerHTML = venceu
-      ? "O <b>Lobo venceu</b>! O Morto-Vivo voltou pra tumba descansar — e as palhetas da vitória caíram na sua carteira."
-      : "O <b>Morto-Vivo levou essa</b>. Ele já morreu uma vez; perder uma briga não é nada pra ele. O Lobo pede revanche.";
+    if (venceu) { try { localStorage.setItem("awhuuu-briga-venceu", "1"); } catch (e) {} }
+    var P = window.Palhetas;
+    var g = venceu && P ? P.ganha("briga-vitoria", { silencio: true }) : null;
+    var b = P ? P.partida("briga-matilha", { silencio: true }) : [];
+    if (P) P.resumo([g].concat(b));
+    elFimTxt.innerHTML = (venceu
+      ? "O <b>Lobo venceu</b>! O Morto-Vivo voltou pra tumba descansar" + (g && g.pago > 0 ? " — e " + g.pago + " palhetas da vitória caíram na sua carteira." : (g ? ". As palhetas de vitória de hoje já foram todas; amanhã tem mais." : "."))
+      : "O <b>Morto-Vivo levou essa</b>. Ele já morreu uma vez; perder uma briga não é nada pra ele. O Lobo pede revanche.") + (P && P.bonusTexto ? P.bonusTexto(b) : "");
     elFim.style.display = "block"; elMsg.textContent = "Fim da luta.";
   }
   function figura(f) {
+    ctx.fillStyle = "rgba(0,0,0,.45)"; ctx.beginPath(); ctx.ellipse(f.x + 33, CHAO + 4, 40, 8, 0, 0, 7); ctx.fill();
     var S = 1.5, x = f.x, y = CHAO, c = f.cores, balanco = Math.sin(performance.now() / 280 + (f.cpu ? 2 : 0)) * 2;
     ctx.save(); ctx.translate(x, y); ctx.scale(S, S); if (f.dir < 0) { ctx.scale(-1, 1); ctx.translate(-44, 0); }
+    // Refino 15/12: luz de contorno para o Lobo (preto) e o Morto-Vivo não sumirem no beco escuro.
+    ctx.shadowColor = f.cpu ? "rgba(185,196,165,.55)" : "rgba(244,212,154,.8)"; ctx.shadowBlur = 9;
     if (f.st === "ko") { ctx.rotate(-Math.PI / 2.2); ctx.translate(-46, 10); }
     ctx.fillStyle = c.corpo; ctx.fillRect(12, -78 + balanco, 22, 46);
     ctx.fillRect(13, -32, 8, 32); ctx.fillRect(27, -32, 8, 32);
@@ -83,6 +102,7 @@
     if (f.st === "soco") ctx.fillRect(32, -74 + balanco, 34, 8);
     else if (f.st === "defesa") ctx.fillRect(30, -84 + balanco, 8, 26);
     else ctx.fillRect(31, -72 + balanco, 8, 22);
+    ctx.shadowBlur = 0;
     if (f.st === "dano") { ctx.fillStyle = "rgba(213,6,12,.35)"; ctx.fillRect(6, -108, 36, 112); }
     if (f.flashT > 0) { ctx.fillStyle = "rgba(255,255,255,.75)"; ctx.fillRect(4, -116, 40, 120); }
     ctx.restore();
@@ -103,31 +123,44 @@
       ctx.fillStyle = "rgba(8,5,3,.18)"; ctx.fillRect(-6, -6, W + 12, H + 12);
     } else { var g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#120d09"); g.addColorStop(1, "#38220f"); ctx.fillStyle = g; ctx.fillRect(-6, -6, W + 12, H + 12); }
     ctx.fillStyle = "rgba(0,0,0,.8)"; for (var i = 0; i < 9; i++) { var px = 30 + i * 108; ctx.beginPath(); ctx.arc(px, H - 26, 13, 0, 7); ctx.fill(); ctx.fillRect(px - 15, H - 14, 30, 16); }
-    ctx.fillStyle = "#F4D49A"; ctx.font = "700 15px 'Space Mono',monospace"; ctx.fillText("BECO DO BAR · BRIGA DA MATILHA", 330, 34);
+    ctx.fillStyle = "#F4D49A"; ctx.font = "700 15px 'Space Mono',monospace"; ctx.textAlign = "center"; ctx.fillText("BECO DO BAR · BRIGA DA MATILHA", W / 2, 88); ctx.textAlign = "left";
     figura(L); figura(M);
     danos = danos.filter(function (d) { return d.t > 0; });
-    danos.forEach(function (d) { d.t -= 0.016; d.y -= 0.9; ctx.globalAlpha = Math.max(0, Math.min(1, d.t * 1.6)); ctx.fillStyle = "#ff5147"; ctx.font = "700 22px 'Space Mono',monospace"; ctx.fillText(d.txt, d.x, d.y); ctx.globalAlpha = 1; });
+    danos.forEach(function (d) { d.t -= ultDt; d.y -= 54 * ultDt; ctx.globalAlpha = Math.max(0, Math.min(1, d.t * 1.6)); ctx.fillStyle = "#ff5147"; ctx.font = "700 22px 'Space Mono',monospace"; ctx.fillText(d.txt, d.x, d.y); ctx.globalAlpha = 1; });
     ctx.restore();
   }
-  var ult = 0;
-  function loop(ts) { var dt = Math.min(0.033, (ts - ult) / 1000 || 0.016); ult = ts; passo(dt); desenha(); requestAnimationFrame(loop); }
+  var ult = 0, ultDt = 0.016;
+  function tela() { // aviso de início desenhado por cima do beco
+    if (estado !== "pronto" && estado !== "intro") return;
+    ctx.fillStyle = "rgba(5,5,5,.55)"; ctx.fillRect(0, H / 2 - 60, W, 104);
+    ctx.fillStyle = "#F4D49A"; ctx.textAlign = "center"; ctx.font = "700 34px 'Space Mono',monospace";
+    ctx.fillText(estado === "pronto" ? "TOQUE PRA BRIGAR" : "PREPARAR...", W / 2, H / 2 - 6);
+    ctx.font = "700 16px 'Space Mono',monospace"; ctx.fillStyle = "#D99E62";
+    ctx.fillText(estado === "pronto" ? "Teclado: A/D anda · J soco · K chute · S defende" : "Defenda com S (ou DEFESA) quando ele armar o golpe", W / 2, H / 2 + 26);
+    ctx.textAlign = "left";
+  }
+  function loop(ts) { var dt = Math.min(0.033, (ts - ult) / 1000 || 0.016); ult = ts; ultDt = dt; passo(dt); desenha(); tela(); requestAnimationFrame(loop); }
+  function digitando(e) { var t = e.target; return t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)); }
   document.addEventListener("keydown", function (e) {
+    if (digitando(e)) return;
+    if (estado === "pronto" && ["j", "J", "k", "K", " ", "Enter"].indexOf(e.key) >= 0) { e.preventDefault(); return comeca(); }
     if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") teclas.esq = true;
     if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") teclas.dir = true;
     if (e.key === "s" || e.key === "S" || e.key === "ArrowDown") teclas.def = true;
     if ((e.key === "j" || e.key === "J") && estado === "lutando") ataca(L, "soco");
     if ((e.key === "k" || e.key === "K") && estado === "lutando") ataca(L, "chute");
-    if (["ArrowLeft", "ArrowRight", "ArrowDown", " "].indexOf(e.key) >= 0) e.preventDefault();
+    if ((estado === "lutando" || estado === "intro") && ["ArrowLeft", "ArrowRight", "ArrowDown", " "].indexOf(e.key) >= 0) e.preventDefault();
   });
   document.addEventListener("keyup", function (e) {
     if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") teclas.esq = false;
     if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") teclas.dir = false;
     if (e.key === "s" || e.key === "S" || e.key === "ArrowDown") teclas.def = false;
   });
-  function toque(id, fn) { var b = document.getElementById(id); if (!b) return; b.addEventListener("pointerdown", function (e) { e.preventDefault(); fn(true); }); ["pointerup", "pointerleave"].forEach(function (ev) { b.addEventListener(ev, function () { fn(false); }); }); }
+  function toque(id, fn) { var b = document.getElementById(id); if (!b) return; b.addEventListener("pointerdown", function (e) { e.preventDefault(); if (estado === "pronto") return comeca(); fn(true); }); ["pointerup", "pointerleave", "pointercancel"].forEach(function (ev) { b.addEventListener(ev, function () { fn(false); }); }); }
   toque("bg-esq", function (v) { teclas.esq = v; }); toque("bg-dir", function (v) { teclas.dir = v; }); toque("bg-def", function (v) { teclas.def = v; });
   toque("bg-soco", function (v) { if (v && estado === "lutando") ataca(L, "soco"); }); toque("bg-chute", function (v) { if (v && estado === "lutando") ataca(L, "chute"); });
+  cv.addEventListener("pointerdown", function () { if (estado === "pronto") comeca(); });
   var bd = document.getElementById("bg-de-novo"); if (bd) bd.onclick = comeca;
   var br = document.getElementById("bg-roleta"); if (br) br.onclick = function () { if (window.RoletaBonus) RoletaBonus.abrir(); };
-  comeca(); requestAnimationFrame(loop);
+  pronto(); requestAnimationFrame(loop);
 })();
