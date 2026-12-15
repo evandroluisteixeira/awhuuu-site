@@ -19,6 +19,8 @@
     { nome: "CURUPIRA", tipo: "curupira", cores: { corpo: "#1d4023", pele: "#b06a3b", detalhe: "#ff7a1a" } }
   ];
   var escolhido = 0, fimInfo = null, introInicio = 0, faiscas = [];
+  var escada = [], degrau = 0;
+  function novaEscada() { escada = ELENCO.map(function (_, i) { return i; }).filter(function (i) { return i !== escolhido; }); for (var i = escada.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = escada[i]; escada[i] = escada[j]; escada[j] = t; } }
   function treme(pat) { try { if (navigator.vibrate) navigator.vibrate(pat); } catch (e) {} }
   function lutador(x, ficha, cpu) { return { x: x, hp: 100, st: "idle", t: 0, dir: cpu ? -1 : 1, nome: ficha.nome, tipo: ficha.tipo, cores: ficha.cores, cpu: cpu, jaBateu: false }; }
   var L, M, tempo, estado, teclas = {}, iaT = 0, pausaT = 0, tremor = 0, buffer = null, bufferT = 0, danos = [], lutaT = 0;
@@ -26,21 +28,22 @@
   // Refino 15/12 (Claude): a luta não começa sozinha ao abrir a página. Fica em "pronto" até o
   // jogador apertar J, K, espaço, Enter ou tocar na tela; aí a tela rola até o beco e conta 3, 2, 1.
   function prepara() {
-    var cpuI = escolhido; while (cpuI === escolhido) cpuI = Math.floor(Math.random() * ELENCO.length);
+    if (!escada.length) novaEscada();
+    var cpuI = escada[Math.min(degrau, escada.length - 1)];
     L = lutador(240, ELENCO[escolhido], false); M = lutador(690, ELENCO[cpuI], true); fimInfo = null; faiscas = [];
     tempo = 60; iaT = 0; lutaT = 0; danos = []; buffer = null; elFim.style.display = "none"; elTempo.textContent = "60";
   }
-  function pronto() { prepara(); estado = "escolha"; elMsg.textContent = "Escolha seu lutador: toque num retrato (ou setas + Enter)."; }
+  function pronto() { degrau = 0; novaEscada(); prepara(); estado = "escolha"; var bp = document.getElementById("bg-proximo"); if (bp) bp.style.display = "none"; elMsg.textContent = "Escolha seu lutador: toque num retrato (ou setas + Enter)."; }
   function comeca() {
     prepara(); estado = "intro"; introInicio = performance.now();
     try { var r = cv.getBoundingClientRect(); if (r.top < 0 || r.bottom > window.innerHeight) cv.scrollIntoView({ block: "center", behavior: "smooth" }); } catch (e) {}
-    elMsg.textContent = "ROUND 1 — " + L.nome + " × " + M.nome;
+    elMsg.textContent = "LUTA " + (degrau + 1) + " DE 5 — " + L.nome + " × " + M.nome;
     tocar(880, 0.18); setTimeout(function () { tocar(880, 0.18); }, 650);
     setTimeout(function () { if (estado === "intro") { estado = "lutando"; elMsg.textContent = "LUTEM! A/D anda, J soco, K chute, S defende."; treme(40); } }, 1300);
   }
   function tocar(fr, dur) { try { var a = tocar.ctx || (tocar.ctx = new (window.AudioContext || window.webkitAudioContext)()); var o = a.createOscillator(), g = a.createGain(); o.type = "square"; o.frequency.value = fr; g.gain.setValueAtTime(0.06, a.currentTime); g.gain.exponentialRampToValueAtTime(0.001, a.currentTime + dur); o.connect(g); g.connect(a.destination); o.start(); o.stop(a.currentTime + dur); } catch (e) {} }
   function golpe(at, df, tipo) {
-    var alcance = tipo === "soco" ? 104 : 124, dano = tipo === "soco" ? 6 : 10;
+    var alcance = tipo === "soco" ? 104 : 124, dano = tipo === "soco" ? 6 : 10; if (at.cpu) dano = Math.round(dano * (1 + degrau * 0.18));
     if (Math.abs(at.x - df.x) <= alcance && !at.jaBateu) {
       at.jaBateu = true;
       if (df.st === "defesa") { df.hp -= 1; df.x += at.dir * 8; tocar(160, 0.05); }
@@ -70,7 +73,7 @@
     iaT -= dt;
     // Refino 15/12: o Morto-Vivo só chega perto nos primeiros 4 s e pensa um pouco mais devagar até os 8 s,
     // para o jogador ter tempo de entender os botões antes de apanhar.
-    if (iaT <= 0) { iaT = (lutaT < 8 ? 0.34 : 0.24) + Math.random() * 0.2;
+    if (iaT <= 0) { iaT = ((lutaT < 8 ? 0.34 : 0.24) + Math.random() * 0.2) * (1 - degrau * 0.07);
       var livre = M.st === "idle" || M.st === "anda" || M.st === "defesa";
       if (livre && lutaT < 4) M.st = Math.abs(L.x - M.x) < 120 ? "idle" : "anda";
       else if (livre) {
@@ -93,10 +96,15 @@
     var g = venceu && P ? P.ganha("briga-vitoria", { silencio: true }) : null;
     var b = P ? P.partida("briga-matilha", { silencio: true }) : [];
     if (P) P.resumo([g].concat(b));
-    elFimTxt.innerHTML = (venceu
-      ? "<b>" + L.nome + " venceu</b>" + (ko ? " por nocaute" : " na decisão") + "! " + M.nome + " pede revanche" + (g && g.pago > 0 ? " — e " + g.pago + " palhetas da vitória caíram na sua carteira." : (g ? ". As palhetas de vitória de hoje já foram todas; amanhã tem mais." : "."))
-      : "<b>" + M.nome + " levou essa</b>" + (ko ? " por nocaute" : " na decisão") + ". " + L.nome + " pede revanche — troca de lutador ou vai de novo?") + (P && P.bonusTexto ? P.bonusTexto(b) : "");
-    elFim.style.display = "block"; elMsg.textContent = (venceu ? L.nome : M.nome) + " venceu a luta.";
+    var bp = document.getElementById("bg-proximo"), campeao = venceu && degrau >= 4;
+    if (campeao) { try { localStorage.setItem("awhuuu-briga-campeao", "1"); } catch (e) {} }
+    if (bp) bp.style.display = (venceu && !campeao) ? "" : "none";
+    elFimTxt.innerHTML = (campeao
+      ? "<b>👑 " + L.nome + " É O CAMPEÃO DO BECO!</b> Venceu os 5 lutadores da escada. O beco inteiro ouviu o uivo." + (g && g.pago > 0 ? " E " + g.pago + " palhetas da vitória caíram na sua carteira." : "")
+      : venceu
+      ? "<b>" + L.nome + " venceu</b>" + (ko ? " por nocaute" : " na decisão") + "! Luta " + (degrau + 1) + " de 5 — próximo oponente: <b>" + ELENCO[escada[degrau + 1]].nome + "</b>, mais rápido e mais forte." + (g && g.pago > 0 ? " " + g.pago + " palhetas da vitória na carteira." : (g ? " As palhetas de vitória de hoje já foram todas; amanhã tem mais." : ""))
+      : "<b>" + M.nome + " levou essa</b>" + (ko ? " por nocaute" : " na decisão") + " na luta " + (degrau + 1) + " de 5. A escada recomeça: troca de lutador ou vai de novo?") + (P && P.bonusTexto ? P.bonusTexto(b) : "");
+    elFim.style.display = "block"; elMsg.textContent = campeao ? L.nome + " campeão do beco!" : (venceu ? L.nome : M.nome) + " venceu a luta.";
   }
   function figura(f) {
     ctx.fillStyle = "rgba(0,0,0,.45)"; ctx.beginPath(); ctx.ellipse(f.x + 33, CHAO + 4, 40, 8, 0, 0, 7); ctx.fill();
@@ -178,7 +186,7 @@
       ctx.fillStyle = "#F4D49A"; ctx.textAlign = "center"; ctx.font = "700 38px 'Space Mono',monospace";
       ctx.fillText("ESCOLHA SEU LUTADOR", W / 2, 78);
       ctx.font = "700 16px 'Space Mono',monospace"; ctx.fillStyle = "#D99E62";
-      ctx.fillText("Toque num retrato pra entrar no beco · o adversário é sorteado", W / 2, 108); ctx.textAlign = "left";
+      ctx.fillText("Toque num retrato pra entrar no beco · vença os 5 pra ser campeão", W / 2, 108); ctx.textAlign = "left";
       ELENCO.forEach(function (ficha, i) { retrato(ficha, 90 + (i % 3) * 270, 140 + Math.floor(i / 3) * 175, i === escolhido); });
       return;
     }
@@ -187,7 +195,7 @@
       ctx.fillStyle = "rgba(5,5,5,.5)"; ctx.fillRect(0, H / 2 - 70, W, 124);
       ctx.fillStyle = lutem ? "#D5060C" : "#F4D49A"; ctx.textAlign = "center";
       ctx.font = "700 " + (lutem ? 64 : 46) + "px 'Space Mono',monospace";
-      ctx.fillText(lutem ? "LUTEM!" : "ROUND 1", W / 2, H / 2 + 6);
+      ctx.fillText(lutem ? "LUTEM!" : "LUTA " + (degrau + 1) + " DE 5", W / 2, H / 2 + 6);
       ctx.font = "700 18px 'Space Mono',monospace"; ctx.fillStyle = "#D99E62";
       ctx.fillText(L.nome + " × " + M.nome, W / 2, H / 2 + 40); ctx.textAlign = "left";
       return;
@@ -240,5 +248,7 @@
   });
   var bd = document.getElementById("bg-de-novo"); if (bd) { bd.textContent = "Revanche / trocar de lutador"; bd.onclick = pronto; }
   var br = document.getElementById("bg-roleta"); if (br) br.onclick = function () { if (window.RoletaBonus) RoletaBonus.abrir(); };
+  var bpx = document.getElementById("bg-proximo"); if (bpx) bpx.onclick = function () { degrau++; elFim.style.display = "none"; comeca(); };
+  var palco = cv.closest ? cv.closest(".cls-jogo") : null; if (palco) palco.addEventListener("touchmove", function (e) { e.preventDefault(); }, { passive: false });
   pronto(); requestAnimationFrame(loop);
 })();

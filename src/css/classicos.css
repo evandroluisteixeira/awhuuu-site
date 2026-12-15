@@ -36,3 +36,6 @@
 #sl-esq:active, #sl-dir:active, #sl-pulo:active { background: #D5060C; color: #F4D49A; transform: scale(.94); }
 .cls-toque button { transition: transform .08s ease, background .08s ease; }
 .cls-toque button:active { transform: scale(.95); }
+
+.cls-jogo{touch-action:none;overscroll-behavior:none}
+.cls-tela{touch-action:none}

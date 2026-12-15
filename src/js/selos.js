@@ -19,6 +19,7 @@
     { id: 'profeta', jogo: 'copa-do-rock', ic: '🔮', nome: 'Profeta', texto: 'Cravou um campeão na Copa do Rock.', ok: function () { return chaves('awhuuu-copa-palpite-').length > 0; } },
     { id: 'pe-na-estrada', jogo: 'estrada-666', ic: '🏍️', nome: 'Pé na estrada', texto: '500 pontos na Estrada 666.', ok: function () { return +(LS.getItem('awhuuu-e6-recorde') || 0) >= 500; } },
     { id: 'memoria-de-lobo', jogo: 'memoria-matilha', ic: '🧠', nome: 'Memória de lobo', texto: 'Completou a Memória da Matilha com os 12 pares.', ok: function () { return !!LS.getItem('awhuuu-memoria-dificil'); } },
+        { id: 'campeao-do-beco', jogo: 'briga-da-matilha', ic: '👑', nome: 'Campeão do beco', texto: 'Venceu os 5 lutadores da escada na Briga da Matilha.', ok: function () { return !!LS.getItem('awhuuu-briga-campeao'); } },
     { id: 'rei-do-beco', jogo: 'briga-da-matilha', ic: '🥊', nome: 'Rei do beco', texto: 'Venceu o Morto-Vivo na Briga da Matilha.', ok: function () { return !!LS.getItem('awhuuu-briga-venceu'); } },
     { id: 'travessia', jogo: 'salto-do-lobo', ic: '🌕', nome: 'Travessia do deserto', texto: 'Cruzou o deserto e chegou à placa da Lua Cheia no Salto do Lobo.', ok: function () { return !!LS.getItem('awhuuu-salto-cruzou'); } },
     { id: 'mao-quente', jogo: 'pinball-do-lobo', ic: '🔔', nome: 'Mão quente', texto: '2.000 pontos no Pinball do Lobo.', ok: function () { return +(LS.getItem('awhuuu-pinball-recorde') || 0) >= 2000; } }
