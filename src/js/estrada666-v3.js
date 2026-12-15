@@ -921,11 +921,12 @@
     var bv = document.getElementById('e6-video'); if (bv && podeGravar()) { bv.hidden = false; bv.disabled = false; bv.textContent = 'Gerar vídeo de 6 s'; bv.onclick = function () { gravaVideo(bv); }; }
     var box = document.getElementById('e6-fim');
     if (box && window.jogoFim) {
-      box.innerHTML = '<p class="botoes e6-ponte"><a class="botao" href="/jogos/banda-do-dia/">Jogar a Banda do Dia de hoje</a> <a class="botao contorno" href="/cena/grande-florianopolis/">Conhecer os lugares de verdade, na Cena</a> <a class="botao contorno" href="' + (window.JOGO_PREVIA ? '/jogos/jukebox/previa/' : '/jogos/jukebox/') + '">Ouvir a trilha no Jukebox</a></p><div id="e6-social"></div>';
+      box.innerHTML = '<p class="botoes"><button type="button" class="botao" id="e6-roleta">🎡 Girar a Roleta bônus</button></p><p class="botoes e6-ponte"><a class="botao" href="/jogos/">Ver os outros jogos</a> <a class="botao contorno" href="/cena/grande-florianopolis/">Conhecer os lugares de verdade, na Cena</a> <a class="botao contorno" href="' + (window.JOGO_PREVIA ? '/jogos/jukebox/previa/' : '/jogos/jukebox/') + '">Ouvir a trilha no Jukebox</a></p><div id="e6-social"></div>';
       if (window.AwKit && p > 0) {
         var rk = document.createElement('div'); box.insertBefore(rk, box.firstChild);
         window.AwKit.painelRanking(rk, { jogo: 'estrada-666', edicao: window.AwKit.semana(), titulo: 'Ranking da semana', unidade: 'pts', pontos: p, resultado: TRECHOS[est.tr].nome }).then(recordeMatilha);
       }
+      var br = document.getElementById('e6-roleta'); if (br) br.onclick = function () { if (window.RoletaBonus) RoletaBonus.abrir(); };
       jogoFim(document.getElementById('e6-social'), { slug: 'estrada-666', texto: 'Fiz ' + p + ' pontos na Estrada 666 do Awhuuu!. Bate?', convite: 'Bateu o recorde? Deixa teu e-mail que eu te mando o cartão do recorde em tamanho cheio. De quebra, toda quinta tem o Bilhete do Lobo, grátis.' });
     }
   }
