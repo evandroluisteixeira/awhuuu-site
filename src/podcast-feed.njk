@@ -28,6 +28,7 @@ eleventyExcludeFromCollections: true
     <description>{{ ep.descricao }}</description>
     <itunes:episode>{{ ep.numero }}</itunes:episode>
     <itunes:duration>{{ ep.duracao_segundos }}</itunes:duration>
+    {% if ep.capa %}<itunes:image href="{{ site.url }}{{ ep.capa }}"/>{% endif %}
     <pubDate>{{ ep.data }}</pubDate>
     <enclosure url="{{ site.url }}{{ ep.audio }}" length="{{ ep.tamanho_bytes }}" type="audio/mpeg"/>
   </item>

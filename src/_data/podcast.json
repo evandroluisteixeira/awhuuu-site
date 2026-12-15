@@ -12,7 +12,8 @@
       "materia": "/rota-666/cbgb/",
       "numero": 1,
       "tamanho_bytes": 2126109,
-      "titulo": "CBGB: o bar de country que virou berço do punk"
+      "titulo": "CBGB: o bar de country que virou berço do punk",
+      "capa": "/img/podcast/ep01.jpg"
     },
     {
       "audio": "/audio/podcast/ep02-keith-moon.mp3",
@@ -22,7 +23,19 @@
       "materia": "/mondo-bizarro/keith-moon-piscina/",
       "numero": 2,
       "tamanho_bytes": 1794802,
-      "titulo": "Keith Moon e o carro na piscina"
+      "titulo": "Keith Moon e o carro na piscina",
+      "capa": "/img/podcast/ep02.jpg"
+    },
+    {
+      "audio": "/audio/podcast/ep03-number-of-the-beast.mp3",
+      "capa": "/img/podcast/ep03.jpg",
+      "data": "Tue, 15 Dec 2026 20:00:00 -0300",
+      "descricao": "Londres, 1982. Cinco semanas de estúdio, um vocalista novo e um número que a Inglaterra inteira fingiu temer. O Morto-Vivo conta como o primeiro disco do Iron Maiden com Bruce Dickinson virou nº 1, foi queimado em praça pública nos EUA por quem não entendeu a letra — e por que o diabo, coitado, não escreveu uma nota sequer. Episódio parceiro da Pedrada nº 2.",
+      "duracao_segundos": 336,
+      "materia": "/pedrada-do-dia/the-number-of-the-beast/",
+      "numero": 3,
+      "tamanho_bytes": 6715081,
+      "titulo": "The Number of the Beast: o disco que o diabo não escreveu"
     }
   ],
   "idioma": "pt-BR",

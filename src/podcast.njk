@@ -15,6 +15,7 @@ descricao: "O Morto-Vivo conta as histórias das matérias do Awhuuu!: bares, di
     <h2 class="sub-pag">Episódios</h2>
     {% for ep in podcast.episodios | reverse %}
     <article class="pacote">
+      {% if ep.capa %}<img src="{{ ep.capa }}" alt="Capa do episódio {{ ep.numero }}" width="140" height="140" loading="lazy">{% endif %}
       <h3>Ep. {{ ep.numero }} — {{ ep.titulo }}</h3>
       <p>{{ ep.descricao }}</p>
       <audio controls preload="none" src="{{ ep.audio }}"></audio>
