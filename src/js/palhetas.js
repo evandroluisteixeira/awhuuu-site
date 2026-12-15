@@ -30,6 +30,7 @@
     "pinball-partida":  { base: 6, rotulo: "Partida no Pinball do Lobo", teto_dia: 2, bonus: function (c) { return Math.min(6, Math.floor((c.pontos | 0) / 1000)); } },
     "salto-partida":    { base: 8, rotulo: "Travessia no Salto do Lobo", teto_dia: 2, bonus: function (c) { return Math.min(6, c.discos | 0); } },
     "briga-vitoria":    { base: 10, rotulo: "Vitória na Briga da Matilha", teto_dia: 2 },
+    "veste-acerto":     { base: 5, rotulo: "Look certo no Veste a Matilha", teto_dia: 3 },
     "memoria-par":      { base: 1, rotulo: "Par na Memória da Matilha", teto_dia: 16 },
     "memoria-partida":  { base: 5, rotulo: "Partida completa na Memória da Matilha", teto_dia: 2 },
     "copa-voto":        { base: 1, rotulo: "Voto na Copa do Rock", teto_dia: 4, unica: true },

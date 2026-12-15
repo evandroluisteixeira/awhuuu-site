@@ -1,0 +1,10 @@
+.vm-palco{max-width:520px;margin:0 auto;text-align:center}
+.vm-foto{position:relative;border:2px solid #D99E62;border-radius:14px;overflow:hidden;background:#0A0A0A}
+.vm-foto img{width:100%;height:auto;display:block}
+.vm-seta{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:1px solid #D99E62;background:rgba(10,10,10,.78);color:#F4D49A;font-size:22px;cursor:pointer}
+.vm-seta.esq{left:10px}.vm-seta.dir{right:10px}
+.vm-minis{display:flex;gap:8px;justify-content:center;margin:12px 0 4px;flex-wrap:wrap}
+.vm-mini{border:2px solid #3a3128;border-radius:10px;background:#14100c;color:#F4D49A;padding:6px 10px;cursor:pointer;font:700 13px 'Space Mono',monospace}
+.vm-mini.on{border-color:#D5060C;background:#241016}
+.vm-missao{background:#171310;border:1px solid #3a3128;border-radius:12px;padding:12px 14px;margin:14px auto;max-width:520px}
+.vm-bloq{opacity:.45}

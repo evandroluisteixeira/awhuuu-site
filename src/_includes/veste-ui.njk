@@ -1,0 +1,34 @@
+<link rel="stylesheet" href="/css/jogo-kit.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/palhetas.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/veste.css?v={{ versao }}">
+<p class="kit-linha"><a class="plt-selo" data-palhetas href="/jogos/palhetas/" title="Suas palhetas: ver a carteira"></a></p>
+<div class="vm-missao" id="vm-missao">Carregando o guarda-roupa...</div>
+<div class="vm-palco" id="vm-palco">
+  <div class="vm-foto">
+    <img id="vm-img" src="/img/veste/lobo-palco.webp" alt="Lobo com o look Palco">
+    <button type="button" class="vm-seta esq" id="vm-ant" aria-label="Look anterior">◀</button>
+    <button type="button" class="vm-seta dir" id="vm-prox" aria-label="Próximo look">▶</button>
+  </div>
+  <h3 style="margin:12px 0 2px">Look <span id="vm-look-nome">Palco</span></h3>
+  <p class="miudo" id="vm-look-desc" style="margin:0"></p>
+  <div class="vm-minis">
+    <button type="button" class="vm-mini on">Palco</button>
+    <button type="button" class="vm-mini">Rua</button>
+    <button type="button" class="vm-mini">Entrevista</button>
+    <button type="button" class="vm-mini">Verão</button>
+  </div>
+  <p id="vm-msg" class="miudo"></p>
+  <p class="botoes">
+    <button type="button" class="botao" id="vm-confirma">É esse o look!</button>
+    <button type="button" class="botao contorno" id="vm-cartao">Salvar cartão do look</button>
+    <button type="button" class="botao contorno" id="vm-livre">Montar livre</button>
+  </p>
+  <div class="cls-fim" id="vm-fim" style="display:none"><p id="vm-fim-txt"></p>
+    <p class="botoes"><button type="button" class="botao" id="vm-de-novo">Nova rodada</button> <button type="button" class="botao contorno" id="vm-roleta">Roleta bônus</button></p></div>
+  <p class="miudo vm-bloq">Em breve no guarda-roupa: Vampira e Criatura. O figurino que nasce aqui veste a HQ da Matilha.</p>
+</div>
+<script src="/js/jogo-kit.js?v={{ versao }}"></script>
+<script>window.PALHETA_ICONE="/img/palheta.svg";</script>
+<script src="/js/palhetas.js?v={{ versao }}"></script>
+<script src="/js/roleta-bonus.js?v={{ versao }}"></script>
+<script src="/js/veste.js?v={{ versao }}"></script>
