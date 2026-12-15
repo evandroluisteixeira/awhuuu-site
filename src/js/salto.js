@@ -20,6 +20,7 @@
     .map(function (c) { return { x: c.x, y: CHAO - 36, min: c.min, max: c.max, dir: c.dir, vivo: true }; });
   var META = 4587, MUNDO = 4800;
   var j, vidas, discos, pontos, cam, estado, teclas = {}, tempo = 0;
+  var FUNDO = new Image(); FUNDO.src = "/img/jogos/salto-fundo.webp";
   function comeca() {
     j = { x: 50, y: CHAO - 56, vx: 0, vy: 0, w: 40, h: 56, noChao: false, dir: 1 };
     vidas = 3; discos = 0; pontos = 0; cam = 0; estado = "jogando";
@@ -75,24 +76,21 @@
   }
   function cacto(x, y, s) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.fillStyle = "#1d4023"; ctx.fillRect(-6, -52, 12, 52); ctx.fillRect(-22, -38, 9, 22); ctx.fillRect(-22, -24, 16, 7); ctx.fillRect(13, -44, 9, 26); ctx.fillRect(6, -25, 16, 7); ctx.restore(); }
   function desenha() {
-    var g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#2e1a0c"); g.addColorStop(0.62, "#7a4a20"); g.addColorStop(1, "#bd8438");
-    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-    ctx.fillStyle = "#F4D49A"; ctx.beginPath(); ctx.arc(850 - cam * 0.08, 74, 40, 0, 7); ctx.fill(); // lua
-    // mesas ao fundo (parallax)
-    ctx.fillStyle = "#4a2a10";
-    for (var i = 0; i < 6; i++) { var mx = i * 620 - (cam * 0.35) % 620; ctx.fillRect(mx, 300, 300, 164); ctx.fillRect(mx + 30, 272, 240, 28); }
-    ctx.fillStyle = "#5d3514"; for (i = 0; i < 8; i++) { var hx = i * 480 - (cam * 0.6) % 480; ctx.fillRect(hx, 380, 200, 84); }
+    if (FUNDO.complete && FUNDO.naturalWidth) {
+      var ih = 540, iw = FUNDO.naturalWidth * (ih / FUNDO.naturalHeight);
+      var off = -(cam * 0.22) % iw; if (off > 0) off -= iw;
+      for (var bx = off; bx < W; bx += iw) ctx.drawImage(FUNDO, bx, 0, iw, ih);
+      ctx.fillStyle = "rgba(10,6,3,.16)"; ctx.fillRect(0, 0, W, H);
+    } else { var g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#2e1a0c"); g.addColorStop(1, "#bd8438"); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); }
     ctx.save(); ctx.translate(-cam, 0);
-    SOLO.forEach(function (s) { ctx.fillStyle = "#191008"; ctx.fillRect(s[0], CHAO, s[1] - s[0], H - CHAO); ctx.fillStyle = "#D99E62"; ctx.fillRect(s[0], CHAO, s[1] - s[0], 5); });
+    SOLO.forEach(function (s) { ctx.fillStyle = "rgba(16,9,4,.92)"; ctx.fillRect(s[0], CHAO, s[1] - s[0], H - CHAO); ctx.fillStyle = "#D99E62"; ctx.fillRect(s[0], CHAO, s[1] - s[0], 5); });
     cacto(300, CHAO, 1); cacto(1500, CHAO, 1.3); cacto(2400, CHAO, 0.9); cacto(3300, CHAO, 1.2); cacto(4300, CHAO, 1);
-    // placa ROUTE 666 no início
     ctx.fillStyle = "#0A0A0A"; ctx.fillRect(120, CHAO - 120, 7, 120);
     ctx.fillStyle = "#F4D49A"; ctx.fillRect(84, CHAO - 128, 84, 52); ctx.fillStyle = "#0A0A0A"; ctx.font = "700 15px 'Space Mono',monospace"; ctx.fillText("ROUTE", 98, CHAO - 104); ctx.font = "700 22px 'Space Mono',monospace"; ctx.fillText("666", 108, CHAO - 82);
-    // poeira rolante
     var tx = ((tempo * 90) % (MUNDO + 400)) - 200;
     ctx.strokeStyle = "rgba(244,212,154,.6)"; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(tx, CHAO - 16, 15, tempo * 4, tempo * 4 + 4.4); ctx.stroke();
     ctx.fillStyle = "#4a2c14"; PLAT.forEach(function (p) { ctx.fillRect(p.x, p.y, p.w, 13); ctx.fillStyle = "#D99E62"; ctx.fillRect(p.x, p.y, p.w, 4); ctx.fillStyle = "#4a2c14"; });
-    DISCOS.forEach(function (d) { if (d.pego) return; ctx.fillStyle = "#F4D49A"; ctx.beginPath(); ctx.arc(d.x, d.y, 15, 0, 7); ctx.fill(); ctx.fillStyle = "#0A0A0A"; ctx.beginPath(); ctx.arc(d.x, d.y, 5, 0, 7); ctx.fill(); });
+    DISCOS.forEach(function (d) { if (d.pego) return; var pul = 1 + Math.sin(tempo * 5 + d.x) * 0.12; ctx.fillStyle = "#F4D49A"; ctx.beginPath(); ctx.arc(d.x, d.y, 15 * pul, 0, 7); ctx.fill(); ctx.fillStyle = "#0A0A0A"; ctx.beginPath(); ctx.arc(d.x, d.y, 5, 0, 7); ctx.fill(); });
     CORVOS.forEach(function (c) { if (!c.vivo) return; ctx.fillStyle = "#0A0A0A"; ctx.beginPath(); ctx.ellipse(c.x, c.y + 18, 23, 13, 0, 0, 7); ctx.fill(); ctx.beginPath(); ctx.moveTo(c.x + 19 * c.dir, c.y + 14); ctx.lineTo(c.x + 32 * c.dir, c.y + 18); ctx.lineTo(c.x + 19 * c.dir, c.y + 22); ctx.fill(); ctx.fillStyle = "#D5060C"; ctx.fillRect(c.x + 8 * c.dir, c.y + 8, 4, 4); });
     ctx.fillStyle = "#0A0A0A"; ctx.fillRect(META, CHAO - 160, 10, 160);
     ctx.fillStyle = "#F4D49A"; ctx.beginPath(); ctx.arc(META + 36, CHAO - 144, 27, 0, 7); ctx.fill(); ctx.fillStyle = "#0A0A0A"; ctx.font = "700 13px 'Space Mono',monospace"; ctx.fillText("LUA", META + 22, CHAO - 140);

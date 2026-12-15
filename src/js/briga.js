@@ -9,7 +9,8 @@
   var elMsg = document.getElementById("bg-msg"), elFim = document.getElementById("bg-fim"), elFimTxt = document.getElementById("bg-fim-txt"),
       elTempo = document.getElementById("bg-tempo");
   function lutador(x, nome, cores, cpu) { return { x: x, hp: 100, st: "idle", t: 0, dir: cpu ? -1 : 1, nome: nome, cores: cores, cpu: cpu, jaBateu: false }; }
-  var L, M, tempo, estado, teclas = {}, iaT = 0;
+  var L, M, tempo, estado, teclas = {}, iaT = 0, pausaT = 0, tremor = 0, buffer = null, bufferT = 0, danos = [];
+  var FUNDO = new Image(); FUNDO.src = "/img/jogos/briga-fundo.webp";
   var CORES_LOBO = { corpo: "#151312", pele: "#0A0A0A", detalhe: "#D5060C" };
   var CORES_MORTO = { corpo: "#23291f", pele: "#b9c4a5", detalhe: "#5d6b4c" };
   function comeca() {
@@ -24,15 +25,18 @@
     if (Math.abs(at.x - df.x) <= alcance && !at.jaBateu) {
       at.jaBateu = true;
       if (df.st === "defesa") { df.hp -= 1; df.x += at.dir * 8; tocar(160, 0.05); }
-      else { df.hp -= dano; df.st = "dano"; df.t = 0.28; df.x += at.dir * 16; tocar(tipo === "soco" ? 220 : 150, 0.08); }
+      else { df.hp -= dano; df.st = "dano"; df.t = 0.28; df.x += at.dir * 16; df.flashT = 0.09; pausaT = 0.055; if (tipo === "chute") tremor = 0.09; danos.push({ x: df.x + 22, y: CHAO - 190, txt: "-" + dano, t: 0.7 }); tocar(tipo === "soco" ? 220 : 150, 0.08); }
       if (df.hp <= 0) { df.hp = 0; df.st = "ko"; fim(at === L); }
     }
   }
-  function ataca(f, tipo) { if (f.st === "idle" || f.st === "anda") { f.st = tipo; f.t = tipo === "soco" ? 0.32 : 0.46; f.jaBateu = false; } }
+  function ataca(f, tipo) { if (f.st === "idle" || f.st === "anda" || f.st === "defesa") { f.st = tipo; f.t = tipo === "soco" ? 0.30 : 0.44; f.jaBateu = false; f.x += f.dir * 14; } else if (f === L) { buffer = tipo; bufferT = 0.28; } }
   function passo(dt) {
-    [L, M].forEach(function (f) {
+    if (pausaT > 0) { pausaT -= dt; return; }
+    if (bufferT > 0) { bufferT -= dt; if (buffer && (L.st === "idle" || L.st === "anda")) { var b = buffer; buffer = null; ataca(L, b); } }
+    if (tremor > 0) tremor -= dt;
+    [L, M].forEach(function (f) { if (f.flashT > 0) f.flashT -= dt;
       if (f.t > 0) { f.t -= dt; if (f.t <= 0 && (f.st === "soco" || f.st === "chute" || f.st === "dano")) f.st = "idle"; }
-      if ((f.st === "soco" || f.st === "chute") && !f.jaBateu && f.t < (f.st === "soco" ? 0.2 : 0.28)) golpe(f, f === L ? M : L, f.st);
+      if ((f.st === "soco" || f.st === "chute") && !f.jaBateu && f.t < (f.st === "soco" ? 0.22 : 0.32)) golpe(f, f === L ? M : L, f.st);
     });
     if (estado !== "lutando") return;
     tempo -= dt; if (tempo <= 0) { tempo = 0; return fim(L.hp >= M.hp); }
@@ -80,6 +84,7 @@
     else if (f.st === "defesa") ctx.fillRect(30, -84 + balanco, 8, 26);
     else ctx.fillRect(31, -72 + balanco, 8, 22);
     if (f.st === "dano") { ctx.fillStyle = "rgba(213,6,12,.35)"; ctx.fillRect(6, -108, 36, 112); }
+    if (f.flashT > 0) { ctx.fillStyle = "rgba(255,255,255,.75)"; ctx.fillRect(4, -116, 40, 120); }
     ctx.restore();
     ctx.fillStyle = "#0A0A0A"; ctx.fillRect(f.cpu ? W - 330 : 40, 24, 290, 18);
     ctx.fillStyle = f.hp > 30 ? "#7da05c" : "#D5060C"; ctx.fillRect(f.cpu ? W - 327 : 43, 27, 284 * Math.max(0, f.hp) / 100, 12);
@@ -90,33 +95,19 @@
     ctx.beginPath(); ctx.moveTo(-30, 0); ctx.lineTo(-6, -26); ctx.lineTo(22, -24); ctx.lineTo(38, 0); ctx.moveTo(-6, -26); ctx.lineTo(0, 0); ctx.stroke();
     ctx.fillRect(-24, -34, 26, 7); ctx.restore(); }
   function desenha() {
-    var g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#120d09"); g.addColorStop(1, "#38220f");
-    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-    ctx.fillStyle = "#F4D49A"; ctx.beginPath(); ctx.arc(880, 58, 28, 0, 7); ctx.fill(); // lua
-    // fachada do bar
-    ctx.fillStyle = "#1c1108"; ctx.fillRect(90, 120, 400, CHAO - 120);
-    ctx.fillStyle = "#0d0803"; ctx.fillRect(120, 210, 90, 130); ctx.fillRect(250, 210, 90, 130); ctx.fillRect(370, 210, 80, CHAO - 210);
-    ctx.fillStyle = "rgba(232,163,79,.75)"; ctx.fillRect(126, 216, 78, 118); ctx.fillRect(256, 216, 78, 118);
-    var pisca = (Math.sin(performance.now() / 900) > -0.85);
-    ctx.fillStyle = pisca ? "#ff2a2a" : "#571114"; ctx.font = "700 44px 'Space Mono',monospace"; ctx.fillText("BAR", 205, 180);
-    ctx.fillStyle = "#D99E62"; ctx.font = "700 14px 'Space Mono',monospace"; ctx.fillText("· ABERTO A NOITE TODA ·", 150, 204);
-    // prédio da frente (lado do Morto)
-    ctx.fillStyle = "#160f08"; ctx.fillRect(600, 150, 300, CHAO - 150);
-    ctx.fillStyle = "rgba(232,163,79,.35)"; ctx.fillRect(640, 200, 50, 60); ctx.fillRect(730, 200, 50, 60); ctx.fillRect(640, 300, 50, 60);
-    // cordão de luzes
-    ctx.strokeStyle = "rgba(244,212,154,.35)"; ctx.beginPath(); ctx.moveTo(40, 96); ctx.quadraticCurveTo(480, 150, 920, 96); ctx.stroke();
-    ctx.fillStyle = "#F4D49A"; for (var i = 0; i <= 10; i++) { var lx = 40 + i * 88, ly = 96 + Math.sin(i / 10 * Math.PI) * 26; ctx.beginPath(); ctx.arc(lx, ly + 6, 4, 0, 7); ctx.fill(); }
-    moto(120, CHAO - 4);
-    // latas e caixotes
-    ctx.fillStyle = "#241708"; ctx.fillRect(520, CHAO - 44, 34, 44); ctx.fillRect(830, CHAO - 36, 44, 36); ctx.fillRect(790, CHAO - 62, 36, 26);
-    // chão do beco
-    ctx.fillStyle = "#0d0a06"; ctx.fillRect(0, CHAO, W, H - CHAO);
-    ctx.fillStyle = "#D99E62"; ctx.fillRect(0, CHAO, W, 3);
-    ctx.fillStyle = "rgba(244,212,154,.14)"; for (i = 0; i < 12; i++) ctx.fillRect(30 + i * 80, CHAO + 26 + (i % 3) * 22, 46, 6);
-    // plateia na sombra
-    ctx.fillStyle = "rgba(0,0,0,.8)"; for (i = 0; i < 9; i++) { var px = 30 + i * 108; ctx.beginPath(); ctx.arc(px, H - 26, 13, 0, 7); ctx.fill(); ctx.fillRect(px - 15, H - 14, 30, 16); }
+    ctx.save();
+    if (tremor > 0) ctx.translate((Math.random() - 0.5) * 5, (Math.random() - 0.5) * 4);
+    if (FUNDO.complete && FUNDO.naturalWidth) {
+      var esc = Math.max(W / FUNDO.naturalWidth, H / FUNDO.naturalHeight), iw = FUNDO.naturalWidth * esc, ih = FUNDO.naturalHeight * esc;
+      ctx.drawImage(FUNDO, -(iw - W) * 0.32, -(ih - H), iw, ih);
+      ctx.fillStyle = "rgba(8,5,3,.18)"; ctx.fillRect(-6, -6, W + 12, H + 12);
+    } else { var g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#120d09"); g.addColorStop(1, "#38220f"); ctx.fillStyle = g; ctx.fillRect(-6, -6, W + 12, H + 12); }
+    ctx.fillStyle = "rgba(0,0,0,.8)"; for (var i = 0; i < 9; i++) { var px = 30 + i * 108; ctx.beginPath(); ctx.arc(px, H - 26, 13, 0, 7); ctx.fill(); ctx.fillRect(px - 15, H - 14, 30, 16); }
     ctx.fillStyle = "#F4D49A"; ctx.font = "700 15px 'Space Mono',monospace"; ctx.fillText("BECO DO BAR · BRIGA DA MATILHA", 330, 34);
     figura(L); figura(M);
+    danos = danos.filter(function (d) { return d.t > 0; });
+    danos.forEach(function (d) { d.t -= 0.016; d.y -= 0.9; ctx.globalAlpha = Math.max(0, Math.min(1, d.t * 1.6)); ctx.fillStyle = "#ff5147"; ctx.font = "700 22px 'Space Mono',monospace"; ctx.fillText(d.txt, d.x, d.y); ctx.globalAlpha = 1; });
+    ctx.restore();
   }
   var ult = 0;
   function loop(ts) { var dt = Math.min(0.033, (ts - ult) / 1000 || 0.016); ult = ts; passo(dt); desenha(); requestAnimationFrame(loop); }
