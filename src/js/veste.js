@@ -122,7 +122,14 @@
     b.onclick = function () {
       pers = +b.getAttribute("data-pers"); atual = 0; livre = false;
       document.querySelectorAll(".vm-pers").forEach(function (x) { x.classList.toggle("on", x === b); });
-      montaMinis(); mostra(); novaRodada();
+      // Trilha aprovada pelo Evandro (15/12): groove funk-rock em loop, começa no 1º toque.
+  var trilha = new Audio("/audio/veste-trilha.mp3");
+  trilha.loop = true; trilha.volume = 0.42;
+  var somBtn = document.getElementById("vm-som");
+  function ligaSom() { trilha.play().catch(function () {}); if (somBtn) somBtn.textContent = "🔊 Trilha on"; document.removeEventListener("pointerdown", ligaSom); }
+  document.addEventListener("pointerdown", ligaSom);
+  if (somBtn) somBtn.onclick = function () { if (trilha.paused) { trilha.play().catch(function () {}); somBtn.textContent = "🔊 Trilha on"; } else { trilha.pause(); somBtn.textContent = "🔇 Trilha off"; } };
+  montaMinis(); mostra(); novaRodada();
     };
   });
   document.getElementById("vm-ant").onclick = function () { atual = (atual + P().looks.length - 1) % P().looks.length; mostra(); };
