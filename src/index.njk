@@ -74,25 +74,36 @@ layout: base.njk
 {% endif %}
 
 
-{% if site.trilha and site.trilha.mostrar and site.trilha.spotify_playlist %}
-<section class="secao" aria-labelledby="titulo-trilha">
+<section class="secao" aria-labelledby="titulo-jukebox">
   <div class="faixa">
-    <p class="rotulo">Fita Gasta</p>
-    <h2 id="titulo-trilha">{{ site.trilha.titulo }}</h2>
-    {% if site.trilha.texto %}<p>{{ site.trilha.texto }}</p>{% endif %}
-    <div class="embed-spotify"><iframe src="https://open.spotify.com/embed/playlist/{{ site.trilha.spotify_playlist }}?theme=0" title="Playlist no Spotify" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></div>
+    <p class="rotulo">Jukebox</p>
+    <h2 id="titulo-jukebox">Jukebox da Matilha</h2>
+    <p>Escolhe o disco na vitrine e dá o play — sem sair da página. A ficha é por nossa conta.</p>
+    <style>
+      .jb-fichas{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+      .jb-ficha{font-family:'Space Mono',monospace;font-size:.82rem;background:#171310;color:#F4D49A;border:1px solid #D99E62;border-radius:999px;padding:7px 13px;cursor:pointer}
+      .jb-ficha small{color:#D99E62}
+      .jb-ficha.ativa{background:#D5060C;border-color:#D5060C;color:#fff}
+      .jb-ficha.ativa small{color:#F4D49A}
+    </style>
+    <div class="jb-fichas" role="group" aria-label="Escolher o disco">
+      {% for a in jukeboxHome %}<button type="button" class="jb-ficha{{ ' ativa' if loop.first }}" data-spotify="{{ a.spotify }}"><strong>{{ a.disco }}</strong> <small>· {{ a.artista }}</small></button>{% endfor %}
+    </div>
+    <div class="embed-spotify"><iframe id="jb-home-player" src="https://open.spotify.com/embed/album/{{ jukeboxHome[0].spotify }}?theme=0" title="Jukebox da Matilha no Spotify" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></div>
+    <script>
+    (function(){ var p=document.getElementById('jb-home-player'); document.querySelectorAll('.jb-ficha').forEach(function(b){ b.addEventListener('click', function(){ document.querySelectorAll('.jb-ficha').forEach(function(x){x.classList.remove('ativa');}); b.classList.add('ativa'); p.src='https://open.spotify.com/embed/album/'+b.getAttribute('data-spotify')+'?theme=0'; }); }); })();
+    </script>
     <p class="lua-linha"><span class="lua-mini" aria-hidden="true"></span><span>Próxima <a href="/editoria/sexta-de-lua-cheia/">Sexta de Lua Cheia</a>: <strong id="sexta-lua">—</strong>. <span id="detalhe-lua"></span></span></p>
     {% if site.youtube and site.youtube.mostrar %}<p class="botoes"><a class="botao contorno" href="https://www.youtube.com/@awhuuurock/playlists" target="_blank" rel="noopener">Playlists no YouTube</a></p>{% endif %}
   </div>
 </section>
-{% endif %}
 
 <section class="secao" id="hoje-no-rock">
   <div class="faixa">
-    <p class="rotulo">Neste dia no rock</p>
+    <p class="rotulo">Máquina do Tempo</p>
     <h2 id="hr-titulo">Hoje no rock</h2>
     <ol class="nd-lista curta" id="hr-lista"></ol>
-    <p><a class="botao contorno" href="/neste-dia/">Ver o dia inteiro e outros dias</a></p>
+    <p class="botoes"><a class="botao" href="/maquina-do-tempo/">Abrir a Máquina do Tempo</a> <a class="botao contorno" href="/neste-dia/">Ver o dia inteiro</a></p>
   </div>
 </section>
 <script>
