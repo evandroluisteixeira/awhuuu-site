@@ -4,6 +4,7 @@
 <link rel="stylesheet" href="/css/classicos.css?v={{ versao }}">
 <p class="kit-linha"><a class="plt-selo" data-palhetas href="/jogos/palhetas/" title="Suas palhetas: ver a carteira"></a></p>
 <div class="cls-jogo">
+  <p class="cls-vire">Vire o telefone: em paisagem a tela fica bem maior. <button type="button" class="botao contorno" id="bg-full">Tela cheia</button></p>
   <div class="cls-hud"><span>Tempo: <b id="bg-tempo">60</b>s</span></div>
   <canvas id="bg-tela" width="960" height="540"></canvas>
   <p id="bg-msg" class="miudo">Entrando no beco...</p>
@@ -16,3 +17,5 @@
 <script src="/js/palhetas.js?v={{ versao }}"></script>
 <script src="/js/roleta-bonus.js?v={{ versao }}"></script>
 <script src="/js/briga.js?v={{ versao }}"></script>
+
+<script>document.getElementById("bg-full").addEventListener("click",function(){var el=document.querySelector(".cls-jogo");try{if(el.requestFullscreen)el.requestFullscreen();if(screen.orientation&&screen.orientation.lock)screen.orientation.lock("landscape").catch(function(){});}catch(e){}});</script>
