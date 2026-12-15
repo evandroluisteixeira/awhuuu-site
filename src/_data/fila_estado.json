@@ -688,6 +688,11 @@
    "situacao": "no_buffer",
    "buffer": "6b2170af1629a3ea57d54de0",
    "em": "2026-12-15T13:54-03:00"
+  },
+  "achado:kiss-love-gun:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b219dd19f30ec2de90a0697",
+   "em": "2026-12-15T17:06-03:00"
   }
  }
 }
