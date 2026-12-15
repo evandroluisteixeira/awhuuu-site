@@ -6,7 +6,7 @@ Gera substack/carta-AAAA-MM.md com:
     (Sombra, Pesada, Clássica/tributo, Alternativa) e o link do ingresso;
   - Achados do lobo do mês (src/_data/achadosDoLobo.json), com o endereço fixo /p/<id>/;
   - Seções a completar no chat ou à mão: indicações do mês, playlist exclusiva, cupons, notícias por linha.
-Roda no GitHub Actions todo dia 25 (.github/workflows/carta.yml), sem créditos do Claude, para o mês seguinte.
+Roda no GitHub Actions no dia da lua cheia (.github/workflows/carta.yml + guarda em scripts/lua_cheia.py), sem créditos do Claude, para o mês seguinte.
 O Substack não tem API de publicação: o Evandro copia o texto para um rascunho só para assinantes pagos.
 
 Uso: python3 scripts/carta_mensal.py [AAAA-MM]   (sem argumento: o mês que vem)
