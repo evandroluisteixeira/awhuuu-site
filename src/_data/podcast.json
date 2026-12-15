@@ -5,7 +5,7 @@
   "descricao": "O Morto-Vivo conta as histórias das matérias do Awhuuu!: os bares, os discos e as noites que fizeram o rock, narrados por quem já viu de tudo e continua vendo. Um podcast só, uma voz só, toda semana uma história.",
   "episodios": [
     {
-      "audio": "/audio/podcast/ep01-cbgb.mp3",
+      "audio": "/audio/podcast/ep01-cbgb-v2.mp3",
       "data": "Mon, 14 Dec 2026 18:30:00 -0300",
       "descricao": "315 Bowery, Nova York. O dono queria country, bluegrass e blues. Recebeu Ramones, Blondie, Television, Talking Heads e Patti Smith. O Morto-Vivo conta como um barzinho falido virou o berço do punk.",
       "duracao_segundos": 275,
@@ -16,7 +16,7 @@
       "capa": "/img/podcast/ep01.jpg"
     },
     {
-      "audio": "/audio/podcast/ep02-keith-moon.mp3",
+      "audio": "/audio/podcast/ep02-keith-moon-v2.mp3",
       "data": "Mon, 14 Dec 2026 18:35:00 -0300",
       "descricao": "Flint, Michigan, 1967. O baterista do The Who faz 21 anos, a festa acaba em guerra de bolo, polícia e dentista. E um Lincoln Continental vai parar no fundo da piscina. Ou não. Com a ligação da Dona Cleusa, de Palhoça.",
       "duracao_segundos": 222,
@@ -27,14 +27,14 @@
       "capa": "/img/podcast/ep02.jpg"
     },
     {
-      "audio": "/audio/podcast/ep03-number-of-the-beast.mp3",
+      "audio": "/audio/podcast/ep03-number-of-the-beast-v2.mp3",
       "capa": "/img/podcast/ep03.jpg",
       "data": "Tue, 15 Dec 2026 20:00:00 -0300",
       "descricao": "Londres, 1982. Cinco semanas de estúdio, um vocalista novo e um número que a Inglaterra inteira fingiu temer. O Morto-Vivo conta como o primeiro disco do Iron Maiden com Bruce Dickinson virou nº 1, foi queimado em praça pública nos EUA por quem não entendeu a letra — e por que o diabo, coitado, não escreveu uma nota sequer. Episódio parceiro da Pedrada nº 2.",
-      "duracao_segundos": 336,
+      "duracao_segundos": 337,
       "materia": "/pedrada-do-dia/the-number-of-the-beast/",
       "numero": 3,
-      "tamanho_bytes": 6715081,
+      "tamanho_bytes": 6732845,
       "titulo": "The Number of the Beast: o disco que o diabo não escreveu"
     }
   ],
