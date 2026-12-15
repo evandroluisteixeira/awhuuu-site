@@ -8,23 +8,35 @@
   var W = 960, H = 540, CHAO = 448;
   var elMsg = document.getElementById("bg-msg"), elFim = document.getElementById("bg-fim"), elFimTxt = document.getElementById("bg-fim-txt"),
       elTempo = document.getElementById("bg-tempo");
-  function lutador(x, nome, cores, cpu) { return { x: x, hp: 100, st: "idle", t: 0, dir: cpu ? -1 : 1, nome: nome, cores: cores, cpu: cpu, jaBateu: false }; }
+  // Playtest 15/12 (Evandro): seleção de personagens estilo Street Fighter. Cada um no seu território
+  // visual — costuras e moicano são EXCLUSIVOS da Criatura; cartola é do Morto-Vivo.
+  var ELENCO = [
+    { nome: "LOBO", tipo: "lobo", cores: { corpo: "#151312", pele: "#0A0A0A", detalhe: "#D5060C" } },
+    { nome: "MORTO-VIVO", tipo: "morto", cores: { corpo: "#23291f", pele: "#b9c4a5", detalhe: "#5d6b4c" } },
+    { nome: "VAMPIRA", tipo: "vampira", cores: { corpo: "#1a0f14", pele: "#e8d8c8", detalhe: "#D5060C" } },
+    { nome: "CRIATURA", tipo: "criatura", cores: { corpo: "#24301e", pele: "#9db38a", detalhe: "#D5060C" } },
+    { nome: "BRUXA", tipo: "bruxa", cores: { corpo: "#2a1a33", pele: "#c9a37e", detalhe: "#7da05c" } },
+    { nome: "CURUPIRA", tipo: "curupira", cores: { corpo: "#1d4023", pele: "#b06a3b", detalhe: "#ff7a1a" } }
+  ];
+  var escolhido = 0, fimInfo = null, introInicio = 0, faiscas = [];
+  function treme(pat) { try { if (navigator.vibrate) navigator.vibrate(pat); } catch (e) {} }
+  function lutador(x, ficha, cpu) { return { x: x, hp: 100, st: "idle", t: 0, dir: cpu ? -1 : 1, nome: ficha.nome, tipo: ficha.tipo, cores: ficha.cores, cpu: cpu, jaBateu: false }; }
   var L, M, tempo, estado, teclas = {}, iaT = 0, pausaT = 0, tremor = 0, buffer = null, bufferT = 0, danos = [], lutaT = 0;
   var FUNDO = new Image(); FUNDO.src = "/img/jogos/briga-fundo.webp";
-  var CORES_LOBO = { corpo: "#151312", pele: "#0A0A0A", detalhe: "#D5060C" };
-  var CORES_MORTO = { corpo: "#23291f", pele: "#b9c4a5", detalhe: "#5d6b4c" };
   // Refino 15/12 (Claude): a luta não começa sozinha ao abrir a página. Fica em "pronto" até o
   // jogador apertar J, K, espaço, Enter ou tocar na tela; aí a tela rola até o beco e conta 3, 2, 1.
   function prepara() {
-    L = lutador(240, "LOBO", CORES_LOBO, false); M = lutador(690, "MORTO-VIVO", CORES_MORTO, true);
+    var cpuI = escolhido; while (cpuI === escolhido) cpuI = Math.floor(Math.random() * ELENCO.length);
+    L = lutador(240, ELENCO[escolhido], false); M = lutador(690, ELENCO[cpuI], true); fimInfo = null; faiscas = [];
     tempo = 60; iaT = 0; lutaT = 0; danos = []; buffer = null; elFim.style.display = "none"; elTempo.textContent = "60";
   }
-  function pronto() { prepara(); estado = "pronto"; elMsg.textContent = "Toque na tela ou aperte J para começar a briga."; }
+  function pronto() { prepara(); estado = "escolha"; elMsg.textContent = "Escolha seu lutador: toque num retrato (ou setas + Enter)."; }
   function comeca() {
-    prepara(); estado = "intro";
+    prepara(); estado = "intro"; introInicio = performance.now();
     try { var r = cv.getBoundingClientRect(); if (r.top < 0 || r.bottom > window.innerHeight) cv.scrollIntoView({ block: "center", behavior: "smooth" }); } catch (e) {}
-    elMsg.textContent = "Preparar...";
-    setTimeout(function () { if (estado === "intro") { estado = "lutando"; elMsg.textContent = "LUTEM! A/D anda, J soco, K chute, S defende."; } }, 1300);
+    elMsg.textContent = "ROUND 1 — " + L.nome + " × " + M.nome;
+    tocar(880, 0.18); setTimeout(function () { tocar(880, 0.18); }, 650);
+    setTimeout(function () { if (estado === "intro") { estado = "lutando"; elMsg.textContent = "LUTEM! A/D anda, J soco, K chute, S defende."; treme(40); } }, 1300);
   }
   function tocar(fr, dur) { try { var a = tocar.ctx || (tocar.ctx = new (window.AudioContext || window.webkitAudioContext)()); var o = a.createOscillator(), g = a.createGain(); o.type = "square"; o.frequency.value = fr; g.gain.setValueAtTime(0.06, a.currentTime); g.gain.exponentialRampToValueAtTime(0.001, a.currentTime + dur); o.connect(g); g.connect(a.destination); o.start(); o.stop(a.currentTime + dur); } catch (e) {} }
   function golpe(at, df, tipo) {
@@ -32,8 +44,10 @@
     if (Math.abs(at.x - df.x) <= alcance && !at.jaBateu) {
       at.jaBateu = true;
       if (df.st === "defesa") { df.hp -= 1; df.x += at.dir * 8; tocar(160, 0.05); }
-      else { df.hp -= dano; df.st = "dano"; df.t = 0.28; df.x += at.dir * 16; df.flashT = 0.09; pausaT = 0.055; if (tipo === "chute") tremor = 0.09; danos.push({ x: df.x + 22, y: CHAO - 190, txt: "-" + dano, t: 0.7 }); tocar(tipo === "soco" ? 220 : 150, 0.08); }
-      if (df.hp <= 0) { df.hp = 0; df.st = "ko"; fim(at === L); }
+      else { df.hp -= dano; df.st = "dano"; df.t = 0.28; df.x += at.dir * 16; df.flashT = 0.09; pausaT = 0.055; if (tipo === "chute") tremor = 0.09; danos.push({ x: df.x + 22, y: CHAO - 190, txt: "-" + dano, t: 0.7 }); tocar(tipo === "soco" ? 220 : 150, 0.08);
+        for (var fi = 0; fi < 10; fi++) faiscas.push({ x: df.x + 33, y: CHAO - 150, vx: (Math.random() - 0.5) * 420, vy: -Math.random() * 320, t: 0.45 });
+        treme(df === L ? 70 : 25); }
+      if (df.hp <= 0) { df.hp = 0; df.st = "ko"; fim(at === L, true); }
     }
   }
   function ataca(f, tipo) { if (f.st === "idle" || f.st === "anda" || f.st === "defesa") { f.st = tipo; f.t = tipo === "soco" ? 0.30 : 0.44; f.jaBateu = false; f.x += f.dir * 14; } else if (f === L) { buffer = tipo; bufferT = 0.28; } }
@@ -46,7 +60,7 @@
       if ((f.st === "soco" || f.st === "chute") && !f.jaBateu && f.t < (f.st === "soco" ? 0.22 : 0.32)) golpe(f, f === L ? M : L, f.st);
     });
     if (estado !== "lutando") return;
-    tempo -= dt; if (tempo <= 0) { tempo = 0; return fim(L.hp >= M.hp); }
+    tempo -= dt; if (tempo <= 0) { tempo = 0; return fim(L.hp >= M.hp, false); }
     elTempo.textContent = Math.ceil(tempo);
     if (L.st === "idle" || L.st === "anda" || L.st === "defesa") {
       L.st = teclas.def ? "defesa" : (teclas.esq || teclas.dir ? "anda" : "idle");
@@ -71,17 +85,18 @@
     if (Math.abs(L.x - M.x) < 60) { var meio = (L.x + M.x) / 2; L.x = meio - 30; M.x = meio + 30; }
     L.dir = M.x >= L.x ? 1 : -1; M.dir = -L.dir;
   }
-  function fim(venceu) {
-    if (estado === "fim") return; estado = "fim"; elTempo.textContent = Math.ceil(tempo);
+  function fim(venceu, ko) {
+    if (estado === "fim") return; estado = "fim"; fimInfo = { venceu: venceu, ko: !!ko, t: 0 }; elTempo.textContent = Math.ceil(tempo);
+    treme(venceu ? [60, 60, 120] : 160); tocar(ko ? 98 : 523, 0.4); if (venceu) setTimeout(function () { tocar(784, 0.35); }, 220);
     if (venceu) { try { localStorage.setItem("awhuuu-briga-venceu", "1"); } catch (e) {} }
     var P = window.Palhetas;
     var g = venceu && P ? P.ganha("briga-vitoria", { silencio: true }) : null;
     var b = P ? P.partida("briga-matilha", { silencio: true }) : [];
     if (P) P.resumo([g].concat(b));
     elFimTxt.innerHTML = (venceu
-      ? "O <b>Lobo venceu</b>! O Morto-Vivo voltou pra tumba descansar" + (g && g.pago > 0 ? " — e " + g.pago + " palhetas da vitória caíram na sua carteira." : (g ? ". As palhetas de vitória de hoje já foram todas; amanhã tem mais." : "."))
-      : "O <b>Morto-Vivo levou essa</b>. Ele já morreu uma vez; perder uma briga não é nada pra ele. O Lobo pede revanche.") + (P && P.bonusTexto ? P.bonusTexto(b) : "");
-    elFim.style.display = "block"; elMsg.textContent = "Fim da luta.";
+      ? "<b>" + L.nome + " venceu</b>" + (ko ? " por nocaute" : " na decisão") + "! " + M.nome + " pede revanche" + (g && g.pago > 0 ? " — e " + g.pago + " palhetas da vitória caíram na sua carteira." : (g ? ". As palhetas de vitória de hoje já foram todas; amanhã tem mais." : "."))
+      : "<b>" + M.nome + " levou essa</b>" + (ko ? " por nocaute" : " na decisão") + ". " + L.nome + " pede revanche — troca de lutador ou vai de novo?") + (P && P.bonusTexto ? P.bonusTexto(b) : "");
+    elFim.style.display = "block"; elMsg.textContent = (venceu ? L.nome : M.nome) + " venceu a luta.";
   }
   function figura(f) {
     ctx.fillStyle = "rgba(0,0,0,.45)"; ctx.beginPath(); ctx.ellipse(f.x + 33, CHAO + 4, 40, 8, 0, 0, 7); ctx.fill();
@@ -94,8 +109,17 @@
     ctx.fillRect(13, -32, 8, 32); ctx.fillRect(27, -32, 8, 32);
     if (f.st === "chute") ctx.fillRect(30, -34, 34, 8);
     ctx.fillStyle = c.pele; ctx.fillRect(10, -104 + balanco, 26, 26);
-    if (!f.cpu) { ctx.beginPath(); ctx.moveTo(12, -102 + balanco); ctx.lineTo(15, -114 + balanco); ctx.lineTo(20, -103 + balanco); ctx.moveTo(27, -103 + balanco); ctx.lineTo(32, -114 + balanco); ctx.lineTo(35, -102 + balanco); ctx.fill(); }
-    if (f.cpu) { ctx.fillStyle = "#0A0A0A"; ctx.fillRect(8, -112 + balanco, 30, 8); ctx.fillRect(14, -104 + balanco, 18, 4); } // cartola do apresentador
+    if (f.tipo === "lobo") { ctx.beginPath(); ctx.moveTo(12, -102 + balanco); ctx.lineTo(15, -114 + balanco); ctx.lineTo(20, -103 + balanco); ctx.moveTo(27, -103 + balanco); ctx.lineTo(32, -114 + balanco); ctx.lineTo(35, -102 + balanco); ctx.fill();
+      ctx.fillStyle = c.corpo; ctx.fillRect(-6, -70 + balanco, 14, 6); } // orelhas e rabo
+    if (f.tipo === "morto") { ctx.fillStyle = "#0A0A0A"; ctx.fillRect(8, -112 + balanco, 30, 8); ctx.fillRect(14, -104 + balanco, 18, 4); } // cartola do apresentador
+    if (f.tipo === "vampira") { ctx.fillStyle = "#0A0A0A"; ctx.fillRect(8, -106 + balanco, 30, 10); ctx.fillRect(8, -98 + balanco, 6, 18); ctx.fillRect(32, -98 + balanco, 6, 18);
+      ctx.fillStyle = "#D5060C"; ctx.fillRect(28, -86 + balanco, 7, 3); } // cabelo curto preto e batom
+    if (f.tipo === "criatura") { ctx.fillStyle = "#D5060C"; ctx.fillRect(19, -122 + balanco, 8, 20); ctx.fillStyle = "#0A0A0A"; ctx.fillRect(23, -122 + balanco, 4, 20);
+      ctx.strokeStyle = "#0A0A0A"; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.moveTo(12, -96 + balanco); ctx.lineTo(34, -90 + balanco); ctx.moveTo(18, -99 + balanco); ctx.lineTo(19, -92 + balanco); ctx.moveTo(26, -97 + balanco); ctx.lineTo(27, -90 + balanco); ctx.stroke(); } // moicano e costuras: só dela
+    if (f.tipo === "bruxa") { ctx.fillStyle = "#2a1a33"; ctx.beginPath(); ctx.moveTo(4, -102 + balanco); ctx.lineTo(23, -134 + balanco); ctx.lineTo(42, -102 + balanco); ctx.closePath(); ctx.fill();
+      ctx.fillRect(2, -104 + balanco, 42, 5); ctx.fillStyle = "#cfcfcf"; ctx.fillRect(8, -100 + balanco, 5, 22); ctx.fillRect(33, -100 + balanco, 5, 22); } // chapéu pontudo e cabelo grisalho
+    if (f.tipo === "curupira") { ctx.fillStyle = "#ff7a1a"; ctx.beginPath(); ctx.moveTo(10, -104 + balanco); ctx.lineTo(16, -120 + balanco); ctx.lineTo(22, -106 + balanco); ctx.lineTo(28, -122 + balanco); ctx.lineTo(36, -104 + balanco); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = c.pele; ctx.fillRect(4, -4, 12, 4); ctx.fillRect(20, -4, 12, 4); } // cabelo de fogo e pés virados pra trás
     ctx.fillStyle = c.detalhe; ctx.fillRect(30, -92 + balanco, 9, 4);
     ctx.fillStyle = "#F4D49A"; ctx.fillRect(26, -97 + balanco, 4, 4);
     ctx.fillStyle = c.corpo;
@@ -125,25 +149,74 @@
     ctx.fillStyle = "rgba(0,0,0,.8)"; for (var i = 0; i < 9; i++) { var px = 30 + i * 108; ctx.beginPath(); ctx.arc(px, H - 26, 13, 0, 7); ctx.fill(); ctx.fillRect(px - 15, H - 14, 30, 16); }
     ctx.fillStyle = "#F4D49A"; ctx.font = "700 15px 'Space Mono',monospace"; ctx.textAlign = "center"; ctx.fillText("BECO DO BAR · BRIGA DA MATILHA", W / 2, 88); ctx.textAlign = "left";
     figura(L); figura(M);
+    faiscas = faiscas.filter(function (s) { return s.t > 0; });
+    faiscas.forEach(function (s) { s.t -= ultDt; s.x += s.vx * ultDt; s.y += s.vy * ultDt; s.vy += 900 * ultDt; ctx.fillStyle = "#F4D49A"; ctx.fillRect(s.x, s.y, 4, 4); });
     danos = danos.filter(function (d) { return d.t > 0; });
     danos.forEach(function (d) { d.t -= ultDt; d.y -= 54 * ultDt; ctx.globalAlpha = Math.max(0, Math.min(1, d.t * 1.6)); ctx.fillStyle = "#ff5147"; ctx.font = "700 22px 'Space Mono',monospace"; ctx.fillText(d.txt, d.x, d.y); ctx.globalAlpha = 1; });
     ctx.restore();
   }
   var ult = 0, ultDt = 0.016;
-  function tela() { // aviso de início desenhado por cima do beco
-    if (estado !== "pronto" && estado !== "intro") return;
-    ctx.fillStyle = "rgba(5,5,5,.55)"; ctx.fillRect(0, H / 2 - 60, W, 104);
-    ctx.fillStyle = "#F4D49A"; ctx.textAlign = "center"; ctx.font = "700 34px 'Space Mono',monospace";
-    ctx.fillText(estado === "pronto" ? "TOQUE PRA BRIGAR" : "PREPARAR...", W / 2, H / 2 - 6);
-    ctx.font = "700 16px 'Space Mono',monospace"; ctx.fillStyle = "#D99E62";
-    ctx.fillText(estado === "pronto" ? "Teclado: A/D anda · J soco · K chute · S defende" : "Defenda com S (ou DEFESA) quando ele armar o golpe", W / 2, H / 2 + 26);
-    ctx.textAlign = "left";
+  function retrato(ficha, x, y, sel) {
+    ctx.fillStyle = sel ? "rgba(213,6,12,.85)" : "rgba(10,10,10,.82)"; ctx.fillRect(x, y, 240, 140);
+    ctx.strokeStyle = sel ? "#F4D49A" : "#D99E62"; ctx.lineWidth = sel ? 4 : 2; ctx.strokeRect(x, y, 240, 140);
+    var c = ficha.cores, cx = x + 120;
+    ctx.fillStyle = c.corpo; ctx.fillRect(cx - 26, y + 62, 52, 52);
+    ctx.fillStyle = c.pele; ctx.fillRect(cx - 20, y + 24, 40, 40);
+    ctx.fillStyle = c.detalhe; ctx.fillRect(cx + 6, y + 40, 10, 5);
+    if (ficha.tipo === "lobo") { ctx.fillStyle = c.pele; ctx.beginPath(); ctx.moveTo(cx - 18, y + 26); ctx.lineTo(cx - 12, y + 8); ctx.lineTo(cx - 4, y + 26); ctx.moveTo(cx + 6, y + 26); ctx.lineTo(cx + 14, y + 8); ctx.lineTo(cx + 20, y + 26); ctx.fill(); }
+    if (ficha.tipo === "morto") { ctx.fillStyle = "#0A0A0A"; ctx.fillRect(cx - 22, y + 10, 44, 12); ctx.fillRect(cx - 14, y + 22, 28, 6); }
+    if (ficha.tipo === "vampira") { ctx.fillStyle = "#0A0A0A"; ctx.fillRect(cx - 22, y + 18, 44, 14); ctx.fillRect(cx - 22, y + 30, 8, 30); ctx.fillRect(cx + 14, y + 30, 8, 30); }
+    if (ficha.tipo === "criatura") { ctx.fillStyle = "#D5060C"; ctx.fillRect(cx - 6, y + 2, 12, 24); ctx.strokeStyle = "#0A0A0A"; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(cx - 16, y + 38); ctx.lineTo(cx + 16, y + 46); ctx.stroke(); }
+    if (ficha.tipo === "bruxa") { ctx.fillStyle = "#2a1a33"; ctx.beginPath(); ctx.moveTo(cx - 28, y + 26); ctx.lineTo(cx, y - 6); ctx.lineTo(cx + 28, y + 26); ctx.closePath(); ctx.fill(); }
+    if (ficha.tipo === "curupira") { ctx.fillStyle = "#ff7a1a"; ctx.beginPath(); ctx.moveTo(cx - 20, y + 26); ctx.lineTo(cx - 8, y + 4); ctx.lineTo(cx, y + 24); ctx.lineTo(cx + 10, y + 2); ctx.lineTo(cx + 20, y + 26); ctx.closePath(); ctx.fill(); }
+    ctx.fillStyle = "#F4D49A"; ctx.textAlign = "center"; ctx.font = "700 19px 'Space Mono',monospace";
+    ctx.fillText(ficha.nome, cx, y + 132); ctx.textAlign = "left";
+  }
+  function tela() { // escolha, ROUND 1 / LUTEM e anúncio do vencedor, por cima do beco
+    if (estado === "escolha") {
+      ctx.fillStyle = "rgba(5,5,5,.72)"; ctx.fillRect(0, 0, W, H);
+      ctx.fillStyle = "#F4D49A"; ctx.textAlign = "center"; ctx.font = "700 38px 'Space Mono',monospace";
+      ctx.fillText("ESCOLHA SEU LUTADOR", W / 2, 78);
+      ctx.font = "700 16px 'Space Mono',monospace"; ctx.fillStyle = "#D99E62";
+      ctx.fillText("Toque num retrato pra entrar no beco · o adversário é sorteado", W / 2, 108); ctx.textAlign = "left";
+      ELENCO.forEach(function (ficha, i) { retrato(ficha, 90 + (i % 3) * 270, 140 + Math.floor(i / 3) * 175, i === escolhido); });
+      return;
+    }
+    if (estado === "intro") {
+      var ms = performance.now() - introInicio, lutem = ms > 900;
+      ctx.fillStyle = "rgba(5,5,5,.5)"; ctx.fillRect(0, H / 2 - 70, W, 124);
+      ctx.fillStyle = lutem ? "#D5060C" : "#F4D49A"; ctx.textAlign = "center";
+      ctx.font = "700 " + (lutem ? 64 : 46) + "px 'Space Mono',monospace";
+      ctx.fillText(lutem ? "LUTEM!" : "ROUND 1", W / 2, H / 2 + 6);
+      ctx.font = "700 18px 'Space Mono',monospace"; ctx.fillStyle = "#D99E62";
+      ctx.fillText(L.nome + " × " + M.nome, W / 2, H / 2 + 40); ctx.textAlign = "left";
+      return;
+    }
+    if (estado === "fim" && fimInfo) {
+      fimInfo.t += ultDt;
+      var pisca = Math.floor(fimInfo.t * 3) % 2 === 0;
+      ctx.fillStyle = "rgba(5,5,5,.62)"; ctx.fillRect(0, H / 2 - 104, W, 190);
+      ctx.strokeStyle = pisca ? "#D5060C" : "#F4D49A"; ctx.lineWidth = 4; ctx.strokeRect(14, H / 2 - 104, W - 28, 190);
+      ctx.textAlign = "center";
+      ctx.fillStyle = "#ff5147"; ctx.font = "700 30px 'Space Mono',monospace";
+      ctx.fillText(fimInfo.ko ? "K.O.!" : "FIM DO TEMPO", W / 2, H / 2 - 52);
+      ctx.fillStyle = "#F4D49A"; ctx.font = "700 52px 'Space Mono',monospace";
+      ctx.fillText((fimInfo.venceu ? L.nome : M.nome) + " VENCEU!", W / 2, H / 2 + 8);
+      ctx.fillStyle = "#D99E62"; ctx.font = "700 20px 'Space Mono',monospace";
+      ctx.fillText("GAME OVER · revanche logo abaixo", W / 2, H / 2 + 52);
+      ctx.textAlign = "left";
+    }
   }
   function loop(ts) { var dt = Math.min(0.033, (ts - ult) / 1000 || 0.016); ult = ts; ultDt = dt; passo(dt); desenha(); tela(); requestAnimationFrame(loop); }
   function digitando(e) { var t = e.target; return t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)); }
   document.addEventListener("keydown", function (e) {
     if (digitando(e)) return;
-    if (estado === "pronto" && ["j", "J", "k", "K", " ", "Enter"].indexOf(e.key) >= 0) { e.preventDefault(); return comeca(); }
+    if (estado === "escolha") {
+      if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") { escolhido = (escolhido + ELENCO.length - 1) % ELENCO.length; prepara(); e.preventDefault(); return; }
+      if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") { escolhido = (escolhido + 1) % ELENCO.length; prepara(); e.preventDefault(); return; }
+      if (["j", "J", "k", "K", " ", "Enter"].indexOf(e.key) >= 0) { e.preventDefault(); return comeca(); }
+      return;
+    }
     if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") teclas.esq = true;
     if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") teclas.dir = true;
     if (e.key === "s" || e.key === "S" || e.key === "ArrowDown") teclas.def = true;
@@ -156,11 +229,16 @@
     if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") teclas.dir = false;
     if (e.key === "s" || e.key === "S" || e.key === "ArrowDown") teclas.def = false;
   });
-  function toque(id, fn) { var b = document.getElementById(id); if (!b) return; b.addEventListener("pointerdown", function (e) { e.preventDefault(); if (estado === "pronto") return comeca(); fn(true); }); ["pointerup", "pointerleave", "pointercancel"].forEach(function (ev) { b.addEventListener(ev, function () { fn(false); }); }); }
+  function toque(id, fn) { var b = document.getElementById(id); if (!b) return; b.addEventListener("pointerdown", function (e) { e.preventDefault(); if (estado === "escolha") return; fn(true); }); ["pointerup", "pointerleave", "pointercancel"].forEach(function (ev) { b.addEventListener(ev, function () { fn(false); }); }); }
   toque("bg-esq", function (v) { teclas.esq = v; }); toque("bg-dir", function (v) { teclas.dir = v; }); toque("bg-def", function (v) { teclas.def = v; });
   toque("bg-soco", function (v) { if (v && estado === "lutando") ataca(L, "soco"); }); toque("bg-chute", function (v) { if (v && estado === "lutando") ataca(L, "chute"); });
-  cv.addEventListener("pointerdown", function () { if (estado === "pronto") comeca(); });
-  var bd = document.getElementById("bg-de-novo"); if (bd) bd.onclick = comeca;
+  cv.addEventListener("pointerdown", function (e) {
+    if (estado !== "escolha") return;
+    var r = cv.getBoundingClientRect(), x = (e.clientX - r.left) * W / r.width, y = (e.clientY - r.top) * H / r.height;
+    for (var i = 0; i < ELENCO.length; i++) { var bx = 90 + (i % 3) * 270, by = 140 + Math.floor(i / 3) * 175;
+      if (x >= bx && x <= bx + 240 && y >= by && y <= by + 140) { escolhido = i; treme(30); return comeca(); } }
+  });
+  var bd = document.getElementById("bg-de-novo"); if (bd) { bd.textContent = "Revanche / trocar de lutador"; bd.onclick = pronto; }
   var br = document.getElementById("bg-roleta"); if (br) br.onclick = function () { if (window.RoletaBonus) RoletaBonus.abrir(); };
   pronto(); requestAnimationFrame(loop);
 })();

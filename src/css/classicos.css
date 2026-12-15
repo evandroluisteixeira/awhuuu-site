@@ -25,3 +25,14 @@
 #pb-tela { width: auto; max-width: 100%; max-height: calc(100svh - 170px); margin: 0 auto; }
 @media (orientation: landscape) and (max-height: 540px) { .cls-tela { max-height: calc(100svh - 24px); } }
 .cls-tela { -webkit-user-select: none; user-select: none; }
+
+/* Playtest do Evandro (15/12/2026): frase de instrução fora do palco (os botões cobriam as letras),
+   controles do Salto como discos de osso dentro da cena e botões que acendem ao tocar. */
+.cls-jogo .miudo { margin: .55rem 0 0; }
+#sl-esq, #sl-dir, #sl-pulo { border-radius: 999px; min-width: 64px; min-height: 64px; font-size: 20px;
+  background: radial-gradient(circle at 35% 30%, rgba(244,212,154,.95), rgba(217,158,98,.88) 70%);
+  color: #0A0A0A; border: 2px solid #0A0A0A; box-shadow: 0 0 0 2px rgba(244,212,154,.55), 0 6px 14px rgba(0,0,0,.45); }
+#sl-pulo { font-size: 13px; letter-spacing: .04em; }
+#sl-esq:active, #sl-dir:active, #sl-pulo:active { background: #D5060C; color: #F4D49A; transform: scale(.94); }
+.cls-toque button { transition: transform .08s ease, background .08s ease; }
+.cls-toque button:active { transform: scale(.95); }

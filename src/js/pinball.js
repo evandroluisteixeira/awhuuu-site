@@ -12,6 +12,8 @@
   var GRAV = 1500, REST = 0.42, VMAX = 1700;
   var FUNDO = new Image(); FUNDO.src = "/img/jogos/pinball-fundo.webp";
   var flutuantes = [], anuncio = null, flash = 0, flashCor = "213,6,12";
+  var vigia = { x: 0, y: 0, t: 0 }; // destrave: bola rebatendo no mesmo canto (quase-tilt do playtest)
+  function treme(p) { try { if (navigator.vibrate) navigator.vibrate(p); } catch (e) {} }
   function diz(txt, cor) { anuncio = { txt: txt, cor: cor || "#F4D49A", t: 1.25 }; }
   function flutua(x, y, txt, cor) { flutuantes.push({ x: x, y: y, txt: txt, cor: cor || "#F4D49A", t: 0.9 }); }
   var SEGS = [
@@ -24,7 +26,9 @@
     [140, 676, 157, 684], [340, 676, 323, 684]
   ];
   (function () { var cx = 240, cy = 150, r = 230, i, a0, a1; for (i = 0; i < 16; i++) { a0 = Math.PI + (i / 16) * Math.PI; a1 = Math.PI + ((i + 1) / 16) * Math.PI; SEGS.push([cx + r * Math.cos(a0), cy + r * Math.sin(a0) * 0.60, cx + r * Math.cos(a1), cy + r * Math.sin(a1) * 0.60]); } })();
-  var BUMP = [ { x: 140, y: 250, r: 30, f: 0 }, { x: 316, y: 232, r: 30, f: 0 }, { x: 228, y: 366, r: 30, f: 0 } ];
+  // Playtest 15/12: mais sinos (5) pra bola correr mais pela mesa.
+  var BUMP = [ { x: 140, y: 250, r: 30, f: 0 }, { x: 316, y: 232, r: 30, f: 0 }, { x: 228, y: 366, r: 30, f: 0 },
+               { x: 82, y: 348, r: 20, f: 0 }, { x: 372, y: 340, r: 20, f: 0 } ];
   var DISC = [ { x: 100, y: 428, r: 16, cd: 0 }, { x: 360, y: 420, r: 16, cd: 0 } ];
   var FL = [
     { px: 157, py: 684, len: 82, ang: 0.55, prev: 0.55, cd: 0, ativo: false },
@@ -94,7 +98,7 @@
     var sp = Math.hypot(bola.vx, bola.vy); if (sp > VMAX) { bola.vx *= VMAX / sp; bola.vy *= VMAX / sp; }
     var i; for (i = 0; i < SEGS.length; i++) segCol(SEGS[i]);
     for (i = 0; i < BUMP.length; i++) { var b = BUMP[i], dx = bola.x - b.x, dy = bola.y - b.y, d = Math.hypot(dx, dy);
-      if (d < b.r + bola.r && d > 0.01) { var nx = dx / d, ny = dy / d; bola.x = b.x + nx * (b.r + bola.r); bola.y = b.y + ny * (b.r + bola.r); bola.vx = nx * 600; bola.vy = ny * 600; if (b.f <= 0) { pontos += 100; sino(); flutua(b.x, b.y - 40, "+100"); atualiza(); } b.f = 1; } if (b.f > 0) b.f = Math.max(0, b.f - dt * 5); }
+      if (d < b.r + bola.r && d > 0.01) { var nx = dx / d, ny = dy / d; bola.x = b.x + nx * (b.r + bola.r); bola.y = b.y + ny * (b.r + bola.r); bola.vx = nx * 600; bola.vy = ny * 600; if (b.f <= 0) { pontos += 100; sino(); treme(18); flutua(b.x, b.y - 40, "+100"); atualiza(); } b.f = 1; } if (b.f > 0) b.f = Math.max(0, b.f - dt * 5); }
     for (i = 0; i < DISC.length; i++) { var q = DISC[i]; if (q.cd > 0) q.cd -= dt;
       if (q.cd <= 0 && Math.hypot(bola.x - q.x, bola.y - q.y) < q.r + bola.r) { pontos += 50; q.cd = 1.2; sininho(); flutua(q.x, q.y - 24, "+50", "#D99E62"); atualiza(); } }
     for (i = 0; i < FL.length; i++) { var f = FL[i]; if (f.cd > 0) f.cd -= dt; f.prev = f.ang; f.ang += ((f.ativo ? (i === 0 ? -0.5 : Math.PI + 0.5) : (i === 0 ? 0.55 : Math.PI - 0.55)) - f.ang) * Math.min(1, dt * 30); flipCol(f, i, dt); }
@@ -104,9 +108,13 @@
     if (estado !== "jogando") return;
     var SUB = 5, sdt = dt / SUB, i; for (i = 0; i < SUB; i++) fisica(sdt);
     if (salvaT > 0) salvaT -= dt;
+    vigia.t += dt;
+    if (vigia.t >= 2.6) { if (Math.hypot(bola.x - vigia.x, bola.y - vigia.y) < 70 && bola.y < 640) {
+        bola.vx += (bola.x < 240 ? 1 : -1) * 340; bola.vy = -520; diz("DESTRAVE!", "#D99E62"); treme([30, 40, 30]); }
+      vigia.x = bola.x; vigia.y = bola.y; vigia.t = 0; }
     if (bola.x > 442 && bola.y > 640 && Math.abs(bola.vy) < 130 && Math.abs(bola.vx) < 60) { estado = "lancador"; potencia = 0; carregando = false; elMsg.textContent = "Fraco demais — a bola voltou pro lançador. Carrega mais!"; return; }
     if (bola.y > H + 24 && salvaT > 0 && !salvou) { salvou = true; diz("BOLA SALVA!", "#7da05c"); flash = 0.3; novaBola(); elMsg.textContent = "Bola salva: a estrada devolveu essa. Carrega e lança de novo."; return; }
-    if (bola.y > H + 24) { bolas--; atualiza(); descida(); flash = 0.5; if (bolas > 0) { diz(bolas === 1 ? "ÚLTIMA BOLA!" : "BOLA PERDIDA", "#ff5147"); elMsg.textContent = "A bola foi embora pela estrada... Bola " + (4 - bolas) + " de 3."; novaBola(true); } else { diz("FIM DA VIAGEM", "#ff5147"); fim(); } }
+    if (bola.y > H + 24) { bolas--; atualiza(); descida(); flash = 0.5; treme(90); if (bolas > 0) { diz(bolas === 1 ? "ÚLTIMA BOLA!" : "BOLA PERDIDA", "#ff5147"); elMsg.textContent = "A bola foi embora pela estrada... Bola " + (4 - bolas) + " de 3."; novaBola(true); } else { diz("FIM DA VIAGEM", "#ff5147"); fim(); } }
   }
   function placa(x, y) { // escudo ROUTE 666
     ctx.save(); ctx.translate(x, y);
@@ -145,7 +153,7 @@
     flutuantes = flutuantes.filter(function (f) { return f.t > 0; });
     flutuantes.forEach(function (f) { f.t -= ultDt; f.y -= 42 * ultDt; ctx.globalAlpha = Math.max(0, Math.min(1, f.t)); ctx.fillStyle = f.cor; ctx.font = "700 21px 'Space Mono',monospace"; ctx.textAlign = "center"; ctx.fillText(f.txt, f.x, f.y); ctx.globalAlpha = 1; ctx.textAlign = "left"; });
     // anúncio central (perdeu bola, última bola, fim)
-    if (anuncio) { anuncio.t -= ultDt; if (anuncio.t <= 0) anuncio = null; else { ctx.globalAlpha = Math.min(1, anuncio.t); ctx.fillStyle = "rgba(5,5,5,.45)"; ctx.fillRect(0, H / 2 - 44, W, 74); ctx.fillStyle = anuncio.cor; ctx.font = "700 34px 'Space Mono',monospace"; ctx.textAlign = "center"; ctx.fillText(anuncio.txt, W / 2, H / 2 + 8); ctx.globalAlpha = 1; ctx.textAlign = "left"; } }
+    if (anuncio) { anuncio.t -= ultDt; if (anuncio.t <= 0) anuncio = null; else { ctx.globalAlpha = Math.min(1, anuncio.t); ctx.fillStyle = "rgba(5,5,5,.45)"; ctx.fillRect(0, H / 2 - 44, W, 74); ctx.fillStyle = anuncio.cor; var escA = 1 + Math.max(0, anuncio.t - 0.95) * 1.6; ctx.font = "700 " + Math.round(34 * escA) + "px 'Space Mono',monospace"; ctx.textAlign = "center"; ctx.fillText(anuncio.txt, W / 2, H / 2 + 8); ctx.globalAlpha = 1; ctx.textAlign = "left"; } }
     if (flash > 0) { flash -= ultDt; ctx.fillStyle = "rgba(" + flashCor + "," + Math.max(0, flash * 0.5) + ")"; ctx.fillRect(0, 0, W, H); }
   }
   var ult = 0, ultDt = 0.016;
