@@ -37,6 +37,7 @@
   var bola, pontos, bolas, estado, potencia, carregando, recorde = +(localStorage.getItem("awhuuu-pinball-recorde") || 0);
   var salvaT = 0, salvou = false; // Refino 15/12: bola salva nos primeiros 6 s de cada bola (uma vez por bola)
   var AC = null, musicaOn = true, passoNota = 0, proxNota = 0, interagiu = false;
+  var trilhaPb = new Audio("/audio/pinball-trilha.mp3"); trilhaPb.loop = true; trilhaPb.volume = 0.34;
   var RIFF = [110, 0, 110, 110, 0, 131.85, 0, 110, 0, 98, 0, 110, 0, 164.81, 146.83, 131.85, 123.47];
   function ac() { if (!AC) AC = new (window.AudioContext || window.webkitAudioContext)(); if (AC.state === "suspended") AC.resume(); return AC; }
   function nota(fr, dur, tipo, vol, quando) { try { var a = ac(), t = a.currentTime + (quando || 0), o = a.createOscillator(), g = a.createGain(); o.type = tipo || "square"; o.frequency.value = fr; g.gain.setValueAtTime(vol || 0.07, t); g.gain.exponentialRampToValueAtTime(0.001, t + dur); o.connect(g); g.connect(a.destination); o.start(t); o.stop(t + dur); } catch (e) {} }
@@ -46,8 +47,10 @@
   function ronco() { try { var a = ac(), o = a.createOscillator(), g = a.createGain(); o.type = "sawtooth"; o.frequency.setValueAtTime(52, a.currentTime); o.frequency.exponentialRampToValueAtTime(260, a.currentTime + 0.55); g.gain.setValueAtTime(0.13, a.currentTime); g.gain.exponentialRampToValueAtTime(0.001, a.currentTime + 0.6); o.connect(g); g.connect(a.destination); o.start(); o.stop(a.currentTime + 0.65); } catch (e) {} }
   function descida() { try { var a = ac(), o = a.createOscillator(), g = a.createGain(); o.type = "triangle"; o.frequency.setValueAtTime(420, a.currentTime); o.frequency.exponentialRampToValueAtTime(70, a.currentTime + 0.5); g.gain.setValueAtTime(0.1, a.currentTime); g.gain.exponentialRampToValueAtTime(0.001, a.currentTime + 0.55); o.connect(g); g.connect(a.destination); o.start(); o.stop(a.currentTime + 0.6); } catch (e) {} }
   function musica(t) {
-    if (!musicaOn || !interagiu || !AC || estado === "fim") return;
-    if (t >= proxNota) { var n = RIFF[passoNota % RIFF.length]; if (n) nota(n, 0.15, "sawtooth", 0.075); if (passoNota % 4 === 0) nota(55, 0.22, "triangle", 0.13); if (passoNota % 2 === 1) nota(6200, 0.03, "square", 0.012); if (passoNota % 16 === 12) nota(329.63, 0.2, "square", 0.03); passoNota++; proxNota = t + 60 / 132 / 2; }
+    // Trilha aprovada pelo Evandro (15/12): mp3 em loop no lugar do riff sintetizado antigo.
+    var quer = musicaOn && interagiu && estado !== "fim";
+    if (quer && trilhaPb.paused) trilhaPb.play().catch(function () {});
+    if (!quer && !trilhaPb.paused) trilhaPb.pause();
   }
   function novaBola(nova) { if (nova) { salvou = false; salvaT = 0; } bola = { x: 455, y: 715, vx: 0, vy: 0, r: 11 }; estado = "lancador"; potencia = 0; carregando = false; elMsg.textContent = "Segure ↓ ou ESPAÇO pra carregar e solte pra lançar."; }
   function comeca() { pontos = 0; bolas = 3; elFim.style.display = "none"; novaBola(true); atualiza(); }
@@ -177,3 +180,4 @@
   var br = document.getElementById("pb-roleta"); if (br) br.onclick = function () { if (window.RoletaBonus) RoletaBonus.abrir(); };
   comeca(); requestAnimationFrame(loop);
 })();
+
