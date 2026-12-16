@@ -693,6 +693,26 @@
    "situacao": "no_buffer",
    "buffer": "6b219dd19f30ec2de90a0697",
    "em": "2026-12-15T17:06-03:00"
+  },
+  "materia:kiss-gibi-sangue:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b223957ed04bf00877d4c0f",
+   "em": "2026-12-16T04:10-03:00"
+  },
+  "materia:kiss-gibi-sangue:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b223957ba118a6a74443701",
+   "em": "2026-12-16T04:10-03:00"
+  },
+  "avulso:20261219T1900:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b22395820481c5fa7764c1b",
+   "em": "2026-12-16T04:10-03:00"
+  },
+  "achado:choker-spikes:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b22395920481c5fa7764c82",
+   "em": "2026-12-16T04:10-03:00"
   }
  }
 }
