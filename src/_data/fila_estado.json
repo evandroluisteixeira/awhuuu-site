@@ -728,6 +728,16 @@
    "situacao": "no_buffer",
    "buffer": "6b228ddf9fca6025d09acc41",
    "em": "2026-12-16T10:10-03:00"
+  },
+  "achado:toca-discos-at-lp60x:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b22ba8502c5bea5ba0f2ea4",
+   "em": "2026-12-16T13:21-03:00"
+  },
+  "materia:eutha:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b22ba86035811b39f951b3d",
+   "em": "2026-12-16T13:21-03:00"
   }
  }
 }
