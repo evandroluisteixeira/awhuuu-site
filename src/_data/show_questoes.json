@@ -1,1 +1,859 @@
-{"jogo": "Show do Morto-Vivo", "versao_banco": "v2.1 — 14/12/2026 (revisada pelo Evandro: fora as perguntas de cordas de violão/baixo — banco 100% mundo da música) (Muse, direção do Evandro: mundo da música e do rock, sem perguntas sobre o site, palhetas ou cena local específica)", "total": 60, "regras_de_uso": {"explicacao": "mostrar após a resposta, na voz do Morto-Vivo — é o momento de ensinar, não só de pontuar", "palhetas": "2 por acerto + 10/20/40 ao vencer cada fase (teto global de 60/dia do sistema de Palhetas)", "partida": "15 perguntas em 3 fases de 5: fase 1 sorteia dificuldades 1-2, fase 2 dificuldade 3, fase final dificuldades 4-5", "sorteio": "sem repetir pergunta na mesma partida; embaralhar a ordem das alternativas a cada exibição (o campo 'correta' é o índice na lista original)", "tempo_segundos_por_fase": [30, 25, 20], "relacao_com_v1": "v2 SUBSTITUI a v1 no motor (o Evandro pediu perguntas melhores); a v1 fica arquivada no cérebro"}, "questoes": [{"id": "q101", "dificuldade": 1, "categoria": "rock-mundial", "pergunta": "Qual banda gravou o álbum 'The Dark Side of the Moon' (1973)?", "alternativas": ["Led Zeppelin", "Pink Floyd", "The Who", "Deep Purple"], "correta": 1, "explicacao": "Pink Floyd. O prisma da capa virou relógio de parede em metade das casas do mundo — na minha, também."}, {"id": "q102", "dificuldade": 1, "categoria": "rock-mundial", "pergunta": "Quem era o vocalista do Queen?", "alternativas": ["Freddie Mercury", "Robert Plant", "Mick Jagger", "David Bowie"], "correta": 0, "explicacao": "Freddie Mercury, o homem que transformava estádio em coral. Morreu em 1991 e continua enchendo estádio."}, {"id": "q103", "dificuldade": 1, "categoria": "rock-brasil", "pergunta": "Que banda de Brasília lançou 'Dois' (1986), com 'Tempo Perdido' e 'Eduardo e Mônica'?", "alternativas": ["Titãs", "Legião Urbana", "Paralamas do Sucesso", "Capital Inicial"], "correta": 1, "explicacao": "Legião Urbana. Renato Russo escrevia cartas e o Brasil inteiro achava que eram pra ele."}, {"id": "q104", "dificuldade": 1, "categoria": "rock-mundial", "pergunta": "'Satisfaction' é o maior clássico de qual banda?", "alternativas": ["The Beatles", "The Rolling Stones", "The Kinks", "The Animals"], "correta": 1, "explicacao": "Rolling Stones, 1965. Keith Richards sonhou com o riff e acordou com ele gravado — sorte a nossa."}, {"id": "q105", "dificuldade": 1, "categoria": "rock-mundial", "pergunta": "Qual instrumento Jimi Hendrix tocava?", "alternativas": ["Baixo", "Bateria", "Guitarra", "Teclado"], "correta": 2, "explicacao": "Guitarra — e ele a tocava como quem conversa com um espírito. Às vezes, com os dentes."}, {"id": "q106", "dificuldade": 1, "categoria": "rock-mundial", "pergunta": "'Hey Jude' e 'Let It Be' são de qual banda?", "alternativas": ["The Rolling Stones", "The Beatles", "The Who", "The Kinks"], "correta": 1, "explicacao": "The Beatles. Duas despedidas perfeitas de uma banda que durou menos de uma década e vale por um século."}, {"id": "q107", "dificuldade": 1, "categoria": "rock-mundial", "pergunta": "Que banda tem Angus Young de guitarrista, famoso pelo uniforme de escolar?", "alternativas": ["AC/DC", "Black Sabbath", "Iron Maiden", "Motörhead"], "correta": 0, "explicacao": "AC/DC. O uniforme envelheceu; o riff, não."}, {"id": "q108", "dificuldade": 1, "categoria": "rock-brasil", "pergunta": "'Como Nossos Pais', famosa na voz de Elis Regina, é de qual compositor?", "alternativas": ["Chico Buarque", "Belchior", "Caetano Veloso", "Milton Nascimento"], "correta": 1, "explicacao": "Belchior. Elis gravou em 1976 e a música virou espelho de uma geração inteira."}, {"id": "q109", "dificuldade": 1, "categoria": "rock-mundial", "pergunta": "O álbum 'Nevermind' (1991) é de qual banda?", "alternativas": ["Pearl Jam", "Nirvana", "Soundgarden", "Alice in Chains"], "correta": 1, "explicacao": "Nirvana. Um bebê nadando atrás de um dólar mudou o rock dos anos 90."}, {"id": "q110", "dificuldade": 1, "categoria": "rock-mundial", "pergunta": "Quem é conhecido como o 'Rei do Rock'?", "alternativas": ["Chuck Berry", "Little Richard", "Elvis Presley", "Buddy Holly"], "correta": 2, "explicacao": "Elvis Presley. O trono é dele no imaginário popular — os outros três são a corte que inventou o reino."}, {"id": "q111", "dificuldade": 1, "categoria": "musica-geral", "pergunta": "Qual destes é um instrumento de sopro?", "alternativas": ["Violino", "Saxofone", "Violão", "Pandeiro"], "correta": 1, "explicacao": "Saxofone. O violino chora, o sax geme — cada um com seu talento."}, {"id": "q112", "dificuldade": 1, "categoria": "rock-brasil", "pergunta": "Raul Seixas nasceu em qual cidade?", "alternativas": ["Rio de Janeiro", "São Paulo", "Salvador", "Recife"], "correta": 2, "explicacao": "Salvador, 1945. O baiano que ensinou o Brasil a gritar 'toca Raul'."}, {"id": "q113", "dificuldade": 2, "categoria": "rock-mundial", "pergunta": "Qual é o nome do baterista dos Beatles?", "alternativas": ["Ringo Starr", "Charlie Watts", "Keith Moon", "John Bonham"], "correta": 0, "explicacao": "Ringo Starr. Subestimado por décadas — e sem ele, a banda não andava daquele jeito torto e perfeito."}, {"id": "q114", "dificuldade": 2, "categoria": "rock-mundial", "pergunta": "'Stairway to Heaven' é de qual banda?", "alternativas": ["Pink Floyd", "Led Zeppelin", "Queen", "Rush"], "correta": 1, "explicacao": "Led Zeppelin. Oito minutos de subida — e a escada continua lá, firme."}, {"id": "q115", "dificuldade": 2, "categoria": "rock-brasil", "pergunta": "Os Mutantes tiveram como vocalista, nos anos 70, uma cantora que viria a ser a maior estrela do rock brasileiro. Quem?", "alternativas": ["Gal Costa", "Rita Lee", "Elis Regina", "Marina Lima"], "correta": 1, "explicacao": "Rita Lee, a ovelha negra que virou rainha. Aproveita: tem um caso dela no Detetive Musical desta casa."}, {"id": "q116", "dificuldade": 2, "categoria": "rock-mundial", "pergunta": "Em que ano morreu Elvis Presley?", "alternativas": ["1969", "1977", "1980", "1985"], "correta": 1, "explicacao": "1977, em Graceland. O Rei saiu do palco cedo demais — como quase todos os bons."}, {"id": "q117", "dificuldade": 2, "categoria": "rock-mundial", "pergunta": "Qual banda é dona do riff de 'Smoke on the Water'?", "alternativas": ["Black Sabbath", "Deep Purple", "Uriah Heep", "Rainbow"], "correta": 1, "explicacao": "Deep Purple. Quatro notas que todo guitarrista aprende antes de aprender a afinar."}, {"id": "q118", "dificuldade": 2, "categoria": "musica-geral", "pergunta": "O que significa a sigla 'LP'?", "alternativas": ["Long Play", "Live Performance", "Low Pressure", "Limited Pressing"], "correta": 0, "explicacao": "Long Play — o disco de longa duração que girava a 33 rotações e cabia um mundo em cada lado."}, {"id": "q119", "dificuldade": 2, "categoria": "rock-mundial", "pergunta": "David Bowie criou um personagem espacial famoso nos anos 70. Qual?", "alternativas": ["Aladdin Sane", "Ziggy Stardust", "The Thin White Duke", "Major Tom é o álbum"], "correta": 1, "explicacao": "Ziggy Stardust, o alienígena de guitarra que caiu na Terra em 1972 e ficou pra sempre."}, {"id": "q120", "dificuldade": 2, "categoria": "rock-brasil", "pergunta": "Qual artista mineiro lançou o álbum 'Clube da Esquina' (1972) ao lado de Lô Borges?", "alternativas": ["Milton Nascimento", "Skank", "Pato Fu", "Sepultura"], "correta": 0, "explicacao": "Milton Nascimento — a esquina mais famosa da música brasileira fica em Belo Horizonte."}, {"id": "q121", "dificuldade": 2, "categoria": "rock-mundial", "pergunta": "'Bohemian Rhapsody' mistura ópera, balada e rock. De qual banda é?", "alternativas": ["Queen", "ELO", "Supertramp", "10cc"], "correta": 0, "explicacao": "Queen. Seis minutos que nenhuma gravadora queria lançar — e que nunca mais saíram do ar."}, {"id": "q122", "dificuldade": 2, "categoria": "rock-mundial", "pergunta": "Qual cidade americana é considerada o berço do grunge?", "alternativas": ["Los Angeles", "Nova York", "Seattle", "Chicago"], "correta": 2, "explicacao": "Seattle: chuva, flanela e guitarras desafinadas mudaram o mundo no começo dos anos 90."}, {"id": "q123", "dificuldade": 2, "categoria": "rock-brasil", "pergunta": "Cazuza foi vocalista de qual banda antes da carreira solo?", "alternativas": ["Barão Vermelho", "Kid Abelha", "Blitz", "Lobão e os Ronaldos"], "correta": 0, "explicacao": "Barão Vermelho. Depois voou solo e virou poeta oficial dos exageros."}, {"id": "q124", "dificuldade": 2, "categoria": "musica-geral", "pergunta": "Quantos tempos tem um compasso de valsa?", "alternativas": ["Dois", "Três", "Quatro", "Seis"], "correta": 1, "explicacao": "Três: um-dois-três, um-dois-três. A valsa é a matemática dançando."}, {"id": "q125", "dificuldade": 3, "categoria": "rock-mundial", "pergunta": "Qual álbum dos Beatles traz a faixa 'A Day in the Life'?", "alternativas": ["Revolver", "Abbey Road", "Sgt. Pepper's Lonely Hearts Club Band", "The White Album"], "correta": 2, "explicacao": "Sgt. Pepper's, 1967 — o disco que ensinou o rock a ser álbum, não coleção de singles."}, {"id": "q126", "dificuldade": 3, "categoria": "rock-mundial", "pergunta": "Quem compôs 'Hallelujah', depois regravada por Jeff Buckley e meio mundo?", "alternativas": ["Bob Dylan", "Leonard Cohen", "Nick Cave", "Tom Waits"], "correta": 1, "explicacao": "Leonard Cohen. Buckley fez a versão definitiva de uma música que nem o autor terminava de entender."}, {"id": "q127", "dificuldade": 3, "categoria": "rock-brasil", "pergunta": "O álbum 'Acabou Chorare' (1972) é de qual grupo?", "alternativas": ["Novos Baianos", "Secos & Molhados", "A Cor do Som", "Doces Bárbaros"], "correta": 0, "explicacao": "Novos Baianos — e se você jogou o Detetive Musical, já sabia: foi o caso nº 1 desta casa."}, {"id": "q128", "dificuldade": 3, "categoria": "rock-mundial", "pergunta": "Qual é o nome verdadeiro de Slash, guitarrista do Guns N' Roses?", "alternativas": ["Saul Hudson", "Steven Adler", "Duff McKagan", "Izzy Stradlin"], "correta": 0, "explicacao": "Saul Hudson. A cartola é mais famosa que o nome — e ele não parece se importar."}, {"id": "q129", "dificuldade": 3, "categoria": "rock-mundial", "pergunta": "O Black Sabbath nasceu em qual cidade inglesa industrial?", "alternativas": ["Londres", "Manchester", "Birmingham", "Sheffield"], "correta": 2, "explicacao": "Birmingham. O heavy metal nasceu entre fábricas — o som é o da cidade, só que mais alto."}, {"id": "q130", "dificuldade": 3, "categoria": "musica-geral", "pergunta": "Qual destes compositores clássicos ficou surdo e mesmo assim compôs a Nona Sinfonia?", "alternativas": ["Mozart", "Bach", "Beethoven", "Chopin"], "correta": 2, "explicacao": "Beethoven. Compôs a 'Ode à Alegria' sem ouvir uma nota. Eu, morto, aplaudo de pé."}, {"id": "q131", "dificuldade": 3, "categoria": "rock-mundial", "pergunta": "'The Wall' (1979) conta a história de um astro de rock que se isola. De qual banda?", "alternativas": ["Pink Floyd", "The Who", "Genesis", "Jethro Tull"], "correta": 0, "explicacao": "Pink Floyd, com Roger Waters construindo o muro tijolo por tijolo — todos nós ajudamos um pouco."}, {"id": "q132", "dificuldade": 3, "categoria": "rock-brasil", "pergunta": "Qual banda brasileira de metal, de Belo Horizonte, estourou no mundo com 'Roots' (1996)?", "alternativas": ["Angra", "Sepultura", "Krisiun", "Ratos de Porão"], "correta": 1, "explicacao": "Sepultura. 'Roots Bloody Roots' levou o Brasil pro mapa do metal mundial de uma vez."}, {"id": "q133", "dificuldade": 3, "categoria": "rock-mundial", "pergunta": "Janis Joplin morreu em 1970, aos 27 anos. Ela era vocalista de qual banda no começo da carreira?", "alternativas": ["Jefferson Airplane", "Big Brother and the Holding Company", "The Doors", "Fleetwood Mac"], "correta": 1, "explicacao": "Big Brother and the Holding Company. A voz dela era um incêndio que ninguém quis apagar."}, {"id": "q134", "dificuldade": 3, "categoria": "rock-mundial", "pergunta": "'Thriller' (1982), o disco mais vendido da história, é de qual artista?", "alternativas": ["Prince", "Madonna", "Michael Jackson", "George Michael"], "correta": 2, "explicacao": "Michael Jackson. Quarenta minutos que mudaram o videoclipe, a dança e as vendas — tudo de uma vez."}, {"id": "q135", "dificuldade": 3, "categoria": "rock-brasil", "pergunta": "Quem escreveu 'Construção' (1971), com versos de proparoxítonas encadeadas?", "alternativas": ["Tom Jobim", "Vinicius de Moraes", "Chico Buarque", "Paulinho da Viola"], "correta": 2, "explicacao": "Chico Buarque. Um operário cai do andaime em versos que caem na métrica certa — engenharia e poesia."}, {"id": "q136", "dificuldade": 3, "categoria": "rock-mundial", "pergunta": "O vocalista do Iron Maiden também é piloto de avião comercial. Quem é?", "alternativas": ["Rob Halford", "Bruce Dickinson", "Ozzy Osbourne", "Ronnie James Dio"], "correta": 1, "explicacao": "Bruce Dickinson: canta sobre batalhas aéreas e depois pilota o avião da própria turnê."}, {"id": "q137", "dificuldade": 4, "categoria": "rock-mundial", "pergunta": "Qual foi o primeiro álbum do Led Zeppelin, de 1969, gravado em cerca de 36 horas?", "alternativas": ["Led Zeppelin II", "Led Zeppelin (I)", "Houses of the Holy", "Physical Graffiti"], "correta": 1, "explicacao": "O primeiro, sem nem título além do nome da banda. Trinta e seis horas — pressa de quem sabia o que tinha."}, {"id": "q138", "dificuldade": 4, "categoria": "rock-mundial", "pergunta": "Quem produziu 'Nevermind', do Nirvana, e depois 'In Utero' foi produzido por Steve Albini?", "alternativas": ["Rick Rubin", "Butch Vig", "Brendan O'Brien", "Nigel Godrich"], "correta": 1, "explicacao": "Butch Vig. O polimento dele fez o grunge caber no rádio — e o mundo coube junto."}, {"id": "q139", "dificuldade": 4, "categoria": "rock-brasil", "pergunta": "O disco 'Transa' (1972) foi gravado por Caetano Veloso em qual cidade, durante o exílio?", "alternativas": ["Paris", "Nova York", "Londres", "Lisboa"], "correta": 2, "explicacao": "Londres. 'Transa' é o exílio com sotaque: inglês e português se estranhando com beleza."}, {"id": "q140", "dificuldade": 4, "categoria": "rock-mundial", "pergunta": "Qual baixista do The Who era apelidado de 'The Ox' (o Boi)?", "alternativas": ["John Paul Jones", "John Entwistle", "Roger Glover", "Geezer Butler"], "correta": 1, "explicacao": "John Entwistle — imóvel no palco, com os dedos mais rápidos da Inglaterra."}, {"id": "q141", "dificuldade": 4, "categoria": "musica-geral", "pergunta": "O blues tradicional de 12 compassos usa principalmente quais graus de acordes?", "alternativas": ["I, II e III", "I, IV e V", "II, V e I", "I, III e VI"], "correta": 1, "explicacao": "I, IV e V: três acordes e a verdade inteira, como dizia o velho ditado do rock."}, {"id": "q142", "dificuldade": 4, "categoria": "rock-mundial", "pergunta": "Qual música do Pink Floyd foi banida na África do Sul do apartheid por virar hino estudantil?", "alternativas": ["Money", "Another Brick in the Wall (Part 2)", "Comfortably Numb", "Time"], "correta": 1, "explicacao": "'Another Brick in the Wall (Part 2)'. Um coral de crianças cantando contra a escola assustou um regime inteiro."}, {"id": "q143", "dificuldade": 4, "categoria": "rock-brasil", "pergunta": "A banda Secos & Molhados lançou João Ricardo, Ney Matogrosso e qual terceiro integrante original?", "alternativas": ["Gerson Conrad", "Belchior", "Moraes Moreira", "Pepeu Gomes"], "correta": 0, "explicacao": "Gerson Conrad. O trio durou pouco e brilhou como cometa."}, {"id": "q144", "dificuldade": 4, "categoria": "rock-mundial", "pergunta": "Qual era o nome da guitarra mais famosa de B.B. King?", "alternativas": ["Lucille", "Blackie", "Red Special", "Greeny"], "correta": 0, "explicacao": "Lucille. Ele correu pra dentro de um bar em chamas pra salvá-la — e deu a todas as suas guitarras o nome da mulher da briga."}, {"id": "q145", "dificuldade": 4, "categoria": "rock-mundial", "pergunta": "O álbum 'OK Computer' (1997) é de qual banda?", "alternativas": ["Blur", "Oasis", "Radiohead", "The Verve"], "correta": 2, "explicacao": "Radiohead. A paranoia dos anos 90 gravada em fita — e ainda parece o futuro."}, {"id": "q146", "dificuldade": 4, "categoria": "rock-brasil", "pergunta": "Qual cantora brasileira gravou 'Índia' (1973), disco com capa polêmica de sereia?", "alternativas": ["Gal Costa", "Maria Bethânia", "Clara Nunes", "Elza Soares"], "correta": 0, "explicacao": "Gal Costa. 'Índia' é Gal selvagem e livre — a capa virou lenda junto com o disco."}, {"id": "q147", "dificuldade": 4, "categoria": "rock-mundial", "pergunta": "Em 'Hotel California', dos Eagles, o solo final é tocado por quais dois guitarristas em dueto?", "alternativas": ["Don Felder e Joe Walsh", "Glenn Frey e Bernie Leadon", "Joe Walsh e Timothy B. Schmit", "Don Felder e Glenn Frey"], "correta": 0, "explicacao": "Don Felder e Joe Walsh, trocando frases como quem conversa numa varanda infinita."}, {"id": "q148", "dificuldade": 4, "categoria": "rock-mundial", "pergunta": "Quem produziu quase todos os discos dos Beatles e é chamado de 'o quinto Beatle'?", "alternativas": ["Phil Spector", "Brian Epstein", "George Martin", "Alan Parsons"], "correta": 2, "explicacao": "George Martin — o homem de terno que traduzia as loucuras dos quatro para a orquestra."}, {"id": "q149", "dificuldade": 5, "categoria": "rock-mundial", "pergunta": "Qual música encerra o medley do lado B de 'Abbey Road', antes da faixa escondida?", "alternativas": ["Golden Slumbers", "Carry That Weight", "The End", "Her Majesty"], "correta": 2, "explicacao": "'The End' — tem o único solo de bateria do Ringo num disco dos Beatles e o duelo de guitarras entre Paul, George e John."}, {"id": "q150", "dificuldade": 5, "categoria": "rock-mundial", "pergunta": "Quem tocou a guitarra solo convidada em 'While My Guitar Gently Weeps', dos Beatles?", "alternativas": ["Jimmy Page", "Eric Clapton", "Jeff Beck", "Peter Green"], "correta": 1, "explicacao": "Eric Clapton, presente de George Harrison pra si mesmo: um amigo pra fazer a guitarra chorar direito."}, {"id": "q151", "dificuldade": 5, "categoria": "rock-brasil", "pergunta": "O álbum 'Krig-ha, Bandolo!' (1973) foi o disco de estreia solo de qual artista?", "alternativas": ["Raul Seixas", "Erasmo Carlos", "Tim Maia", "Jorge Ben"], "correta": 0, "explicacao": "Raul Seixas. O grito de guerra do Flash Gordon virou estreia — e o Brasil nunca mais desgritou."}, {"id": "q152", "dificuldade": 5, "categoria": "rock-mundial", "pergunta": "Qual engenheiro de som dos Beatles virou produtor e fundou um projeto com 'Eye in the Sky'?", "alternativas": ["George Martin", "Alan Parsons", "Phil Spector", "Brian Eno"], "correta": 1, "explicacao": "Alan Parsons: engenheiro de 'Abbey Road' e 'Dark Side', depois dono do próprio olho no céu."}, {"id": "q153", "dificuldade": 5, "categoria": "rock-mundial", "pergunta": "O riff de 'Smoke on the Water' foi proibido em lojas de guitarra pelo mundo. Em que tonalidade ele é tocado, no arranjo clássico?", "alternativas": ["Mi menor", "Sol menor", "Lá menor", "Ré menor"], "correta": 1, "explicacao": "Sol menor. Quatro notas em sol menor que já venderam mais guitarra que qualquer vendedor."}, {"id": "q154", "dificuldade": 5, "categoria": "musica-geral", "pergunta": "Qual escala de cinco notas é a base de quase todo solo de blues e rock?", "alternativas": ["Escala maior", "Escala pentatônica menor", "Escala cromática", "Escala dórica"], "correta": 1, "explicacao": "A pentatônica menor: cinco notas onde mora o rock inteiro, do porão ao estádio."}, {"id": "q155", "dificuldade": 5, "categoria": "rock-brasil", "pergunta": "Jorge Ben lançou 'A Tábua de Esmeralda' em que ano?", "alternativas": ["1972", "1974", "1976", "1978"], "correta": 1, "explicacao": "1974 — alquimia, futebol e balanço no mesmo caldeirão. Outro que já passou pela grade do nosso Detetive."}, {"id": "q156", "dificuldade": 5, "categoria": "rock-mundial", "pergunta": "Qual foi o nome do festival de 1969 que reuniu meio milhão de pessoas numa fazenda em Nova York?", "alternativas": ["Monterey Pop", "Isle of Wight", "Woodstock", "Altamont"], "correta": 2, "explicacao": "Woodstock. Altamont, meses depois, foi o velório da mesma era — eu teria coisas a dizer sobre ambos."}, {"id": "q157", "dificuldade": 5, "categoria": "rock-mundial", "pergunta": "Quem é o baterista do Rush, famoso pelas letras e pelo kit gigante?", "alternativas": ["Neil Peart", "Alex Lifeson", "Geddy Lee", "Bill Bruford"], "correta": 0, "explicacao": "Neil Peart: professor de bateria e de literatura ao mesmo tempo. Partiu em 2020 e o silêncio foi ensurdecedor."}, {"id": "q158", "dificuldade": 5, "categoria": "rock-brasil", "pergunta": "O Clube da Esquina reunia Milton e Lô. Qual outro músico é coautor de várias faixas e nome central do movimento?", "alternativas": ["Beto Guedes", "Márcio Borges", "Toninho Horta", "Flávio Venturini"], "correta": 1, "explicacao": "Márcio Borges, o letrista da esquina — as palavras que o Milton transformou em paisagem."}, {"id": "q159", "dificuldade": 5, "categoria": "rock-mundial", "pergunta": "Qual álbum do The Who (1969) é uma ópera rock sobre um garoto surdo, mudo e cego que vira mestre do fliperama?", "alternativas": ["Quadrophenia", "Tommy", "Who's Next", "The Who Sell Out"], "correta": 1, "explicacao": "'Tommy'. O garoto do fliperama virou até filme — o rock aprendendo a contar história longa."}, {"id": "q160", "dificuldade": 5, "categoria": "musica-geral", "pergunta": "O que é um 'ostinato'?", "alternativas": ["Um tipo de microfone", "Um padrão musical que se repete sem parar", "Uma técnica de canto lírico", "Um andamento muito lento"], "correta": 1, "explicacao": "Um padrão que se repete e te hipnotiza — o riff é o ostinato com jaqueta de couro."}]}
+{
+  "jogo": "Show do Morto-Vivo",
+  "versao_banco": "v2.1 — 14/12/2026 (revisada pelo Evandro: fora as perguntas de cordas de violão/baixo — banco 100% mundo da música) (Muse, direção do Evandro: mundo da música e do rock, sem perguntas sobre o site, palhetas ou cena local específica)",
+  "total": 60,
+  "regras_de_uso": {
+    "explicacao": "mostrar após a resposta, na voz do Morto-Vivo — é o momento de ensinar, não só de pontuar",
+    "palhetas": "2 por acerto + 10/20/40 ao vencer cada fase (teto global de 60/dia do sistema de Palhetas)",
+    "partida": "15 perguntas em 3 fases de 5: fase 1 sorteia dificuldades 1-2, fase 2 dificuldade 3, fase final dificuldades 4-5",
+    "sorteio": "sem repetir pergunta na mesma partida; embaralhar a ordem das alternativas a cada exibição (o campo 'correta' é o índice na lista original)",
+    "tempo_segundos_por_fase": [
+      30,
+      25,
+      20
+    ],
+    "relacao_com_v1": "v2 SUBSTITUI a v1 no motor (o Evandro pediu perguntas melhores); a v1 fica arquivada no cérebro"
+  },
+  "questoes": [
+    {
+      "id": "q101",
+      "dificuldade": 1,
+      "categoria": "rock-mundial",
+      "pergunta": "Qual banda gravou o álbum 'The Dark Side of the Moon' (1973)?",
+      "alternativas": [
+        "Led Zeppelin",
+        "Pink Floyd",
+        "The Who",
+        "Deep Purple"
+      ],
+      "correta": 1,
+      "explicacao": "Pink Floyd. O prisma da capa virou relógio de parede em metade das casas do mundo — na minha, também."
+    },
+    {
+      "id": "q102",
+      "dificuldade": 1,
+      "categoria": "rock-mundial",
+      "pergunta": "Quem era o vocalista do Queen?",
+      "alternativas": [
+        "Freddie Mercury",
+        "Robert Plant",
+        "Mick Jagger",
+        "David Bowie"
+      ],
+      "correta": 0,
+      "explicacao": "Freddie Mercury, o homem que transformava estádio em coral. Morreu em 1991 e continua enchendo estádio."
+    },
+    {
+      "id": "q103",
+      "dificuldade": 1,
+      "categoria": "rock-brasil",
+      "pergunta": "Que banda de Brasília lançou 'Dois' (1986), com 'Tempo Perdido' e 'Eduardo e Mônica'?",
+      "alternativas": [
+        "Titãs",
+        "Legião Urbana",
+        "Paralamas do Sucesso",
+        "Capital Inicial"
+      ],
+      "correta": 1,
+      "explicacao": "Legião Urbana. Renato Russo escrevia cartas e o Brasil inteiro achava que eram pra ele."
+    },
+    {
+      "id": "q104",
+      "dificuldade": 1,
+      "categoria": "rock-mundial",
+      "pergunta": "'Satisfaction' é o maior clássico de qual banda?",
+      "alternativas": [
+        "The Beatles",
+        "The Rolling Stones",
+        "The Kinks",
+        "The Animals"
+      ],
+      "correta": 1,
+      "explicacao": "Rolling Stones, 1965. Keith Richards sonhou com o riff e acordou com ele gravado — sorte a nossa."
+    },
+    {
+      "id": "q105",
+      "dificuldade": 1,
+      "categoria": "rock-mundial",
+      "pergunta": "Qual instrumento Jimi Hendrix tocava?",
+      "alternativas": [
+        "Baixo",
+        "Bateria",
+        "Guitarra",
+        "Teclado"
+      ],
+      "correta": 2,
+      "explicacao": "Guitarra — e ele a tocava como quem conversa com um espírito. Às vezes, com os dentes."
+    },
+    {
+      "id": "q106",
+      "dificuldade": 1,
+      "categoria": "rock-mundial",
+      "pergunta": "'Hey Jude' e 'Let It Be' são de qual banda?",
+      "alternativas": [
+        "The Rolling Stones",
+        "The Beatles",
+        "The Who",
+        "The Kinks"
+      ],
+      "correta": 1,
+      "explicacao": "The Beatles. Duas despedidas perfeitas de uma banda que durou menos de uma década e vale por um século."
+    },
+    {
+      "id": "q107",
+      "dificuldade": 1,
+      "categoria": "rock-mundial",
+      "pergunta": "Que banda tem Angus Young de guitarrista, famoso pelo uniforme de escolar?",
+      "alternativas": [
+        "AC/DC",
+        "Black Sabbath",
+        "Iron Maiden",
+        "Motörhead"
+      ],
+      "correta": 0,
+      "explicacao": "AC/DC. O uniforme envelheceu; o riff, não."
+    },
+    {
+      "id": "q108",
+      "dificuldade": 1,
+      "categoria": "rock-brasil",
+      "pergunta": "'Como Nossos Pais', famosa na voz de Elis Regina, é de qual compositor?",
+      "alternativas": [
+        "Chico Buarque",
+        "Belchior",
+        "Caetano Veloso",
+        "Milton Nascimento"
+      ],
+      "correta": 1,
+      "explicacao": "Belchior. Elis gravou em 1976 e a música virou espelho de uma geração inteira."
+    },
+    {
+      "id": "q109",
+      "dificuldade": 1,
+      "categoria": "rock-mundial",
+      "pergunta": "O álbum 'Nevermind' (1991) é de qual banda?",
+      "alternativas": [
+        "Pearl Jam",
+        "Nirvana",
+        "Soundgarden",
+        "Alice in Chains"
+      ],
+      "correta": 1,
+      "explicacao": "Nirvana. Um bebê nadando atrás de um dólar mudou o rock dos anos 90."
+    },
+    {
+      "id": "q110",
+      "dificuldade": 1,
+      "categoria": "rock-mundial",
+      "pergunta": "Quem é conhecido como o 'Rei do Rock'?",
+      "alternativas": [
+        "Chuck Berry",
+        "Little Richard",
+        "Elvis Presley",
+        "Buddy Holly"
+      ],
+      "correta": 2,
+      "explicacao": "Elvis Presley. O trono é dele no imaginário popular — os outros três são a corte que inventou o reino."
+    },
+    {
+      "id": "q111",
+      "dificuldade": 1,
+      "categoria": "musica-geral",
+      "pergunta": "Qual destes é um instrumento de sopro?",
+      "alternativas": [
+        "Violino",
+        "Saxofone",
+        "Violão",
+        "Pandeiro"
+      ],
+      "correta": 1,
+      "explicacao": "Saxofone. O violino chora, o sax geme — cada um com seu talento."
+    },
+    {
+      "id": "q112",
+      "dificuldade": 1,
+      "categoria": "rock-brasil",
+      "pergunta": "Raul Seixas nasceu em qual cidade?",
+      "alternativas": [
+        "Rio de Janeiro",
+        "São Paulo",
+        "Salvador",
+        "Recife"
+      ],
+      "correta": 2,
+      "explicacao": "Salvador, 1945. O baiano que ensinou o Brasil a gritar 'toca Raul'."
+    },
+    {
+      "id": "q113",
+      "dificuldade": 2,
+      "categoria": "rock-mundial",
+      "pergunta": "Qual é o nome do baterista dos Beatles?",
+      "alternativas": [
+        "Ringo Starr",
+        "Charlie Watts",
+        "Keith Moon",
+        "John Bonham"
+      ],
+      "correta": 0,
+      "explicacao": "Ringo Starr. Subestimado por décadas — e sem ele, a banda não andava daquele jeito torto e perfeito."
+    },
+    {
+      "id": "q114",
+      "dificuldade": 2,
+      "categoria": "rock-mundial",
+      "pergunta": "'Stairway to Heaven' é de qual banda?",
+      "alternativas": [
+        "Pink Floyd",
+        "Led Zeppelin",
+        "Queen",
+        "Rush"
+      ],
+      "correta": 1,
+      "explicacao": "Led Zeppelin. Oito minutos de subida — e a escada continua lá, firme."
+    },
+    {
+      "id": "q115",
+      "dificuldade": 2,
+      "categoria": "rock-brasil",
+      "pergunta": "Os Mutantes tiveram como vocalista, nos anos 70, uma cantora que viria a ser a maior estrela do rock brasileiro. Quem?",
+      "alternativas": [
+        "Gal Costa",
+        "Rita Lee",
+        "Elis Regina",
+        "Marina Lima"
+      ],
+      "correta": 1,
+      "explicacao": "Rita Lee, a ovelha negra que virou rainha. Aproveita: tem um caso dela no Detetive Musical desta casa."
+    },
+    {
+      "id": "q116",
+      "dificuldade": 2,
+      "categoria": "rock-mundial",
+      "pergunta": "Em que ano morreu Elvis Presley?",
+      "alternativas": [
+        "1969",
+        "1977",
+        "1980",
+        "1985"
+      ],
+      "correta": 1,
+      "explicacao": "1977, em Graceland. O Rei saiu do palco cedo demais — como quase todos os bons."
+    },
+    {
+      "id": "q117",
+      "dificuldade": 2,
+      "categoria": "rock-mundial",
+      "pergunta": "Qual banda é dona do riff de 'Smoke on the Water'?",
+      "alternativas": [
+        "Black Sabbath",
+        "Deep Purple",
+        "Uriah Heep",
+        "Rainbow"
+      ],
+      "correta": 1,
+      "explicacao": "Deep Purple. Quatro notas que todo guitarrista aprende antes de aprender a afinar."
+    },
+    {
+      "id": "q118",
+      "dificuldade": 2,
+      "categoria": "musica-geral",
+      "pergunta": "O que significa a sigla 'LP'?",
+      "alternativas": [
+        "Long Play",
+        "Live Performance",
+        "Low Pressure",
+        "Limited Pressing"
+      ],
+      "correta": 0,
+      "explicacao": "Long Play — o disco de longa duração que girava a 33 rotações e cabia um mundo em cada lado."
+    },
+    {
+      "id": "q119",
+      "dificuldade": 2,
+      "categoria": "rock-mundial",
+      "pergunta": "David Bowie criou um personagem espacial famoso nos anos 70. Qual?",
+      "alternativas": [
+        "Aladdin Sane",
+        "Ziggy Stardust",
+        "The Thin White Duke",
+        "Major Tom é o álbum"
+      ],
+      "correta": 1,
+      "explicacao": "Ziggy Stardust, o alienígena de guitarra que caiu na Terra em 1972 e ficou pra sempre."
+    },
+    {
+      "id": "q120",
+      "dificuldade": 2,
+      "categoria": "rock-brasil",
+      "pergunta": "Qual artista mineiro lançou o álbum 'Clube da Esquina' (1972) ao lado de Lô Borges?",
+      "alternativas": [
+        "Milton Nascimento",
+        "Skank",
+        "Pato Fu",
+        "Sepultura"
+      ],
+      "correta": 0,
+      "explicacao": "Milton Nascimento — a esquina mais famosa da música brasileira fica em Belo Horizonte."
+    },
+    {
+      "id": "q121",
+      "dificuldade": 2,
+      "categoria": "rock-mundial",
+      "pergunta": "'Bohemian Rhapsody' mistura ópera, balada e rock. De qual banda é?",
+      "alternativas": [
+        "Queen",
+        "ELO",
+        "Supertramp",
+        "10cc"
+      ],
+      "correta": 0,
+      "explicacao": "Queen. Seis minutos que nenhuma gravadora queria lançar — e que nunca mais saíram do ar."
+    },
+    {
+      "id": "q122",
+      "dificuldade": 2,
+      "categoria": "rock-mundial",
+      "pergunta": "Qual cidade americana é considerada o berço do grunge?",
+      "alternativas": [
+        "Los Angeles",
+        "Nova York",
+        "Seattle",
+        "Chicago"
+      ],
+      "correta": 2,
+      "explicacao": "Seattle: chuva, flanela e guitarras desafinadas mudaram o mundo no começo dos anos 90."
+    },
+    {
+      "id": "q123",
+      "dificuldade": 2,
+      "categoria": "rock-brasil",
+      "pergunta": "Cazuza foi vocalista de qual banda antes da carreira solo?",
+      "alternativas": [
+        "Barão Vermelho",
+        "Kid Abelha",
+        "Blitz",
+        "Lobão e os Ronaldos"
+      ],
+      "correta": 0,
+      "explicacao": "Barão Vermelho. Depois voou solo e virou poeta oficial dos exageros."
+    },
+    {
+      "id": "q124",
+      "dificuldade": 2,
+      "categoria": "musica-geral",
+      "pergunta": "Quantos tempos tem um compasso de valsa?",
+      "alternativas": [
+        "Dois",
+        "Três",
+        "Quatro",
+        "Seis"
+      ],
+      "correta": 1,
+      "explicacao": "Três: um-dois-três, um-dois-três. A valsa é a matemática dançando."
+    },
+    {
+      "id": "q125",
+      "dificuldade": 3,
+      "categoria": "rock-mundial",
+      "pergunta": "Qual álbum dos Beatles traz a faixa 'A Day in the Life'?",
+      "alternativas": [
+        "Revolver",
+        "Abbey Road",
+        "Sgt. Pepper's Lonely Hearts Club Band",
+        "The White Album"
+      ],
+      "correta": 2,
+      "explicacao": "Sgt. Pepper's, 1967 — o disco que ensinou o rock a ser álbum, não coleção de singles."
+    },
+    {
+      "id": "q126",
+      "dificuldade": 3,
+      "categoria": "rock-mundial",
+      "pergunta": "Quem compôs 'Hallelujah', depois regravada por Jeff Buckley e meio mundo?",
+      "alternativas": [
+        "Bob Dylan",
+        "Leonard Cohen",
+        "Nick Cave",
+        "Tom Waits"
+      ],
+      "correta": 1,
+      "explicacao": "Leonard Cohen. Buckley fez a versão definitiva de uma música que nem o autor terminava de entender."
+    },
+    {
+      "id": "q127",
+      "dificuldade": 3,
+      "categoria": "rock-brasil",
+      "pergunta": "O álbum 'Acabou Chorare' (1972) é de qual grupo?",
+      "alternativas": [
+        "Novos Baianos",
+        "Secos & Molhados",
+        "A Cor do Som",
+        "Doces Bárbaros"
+      ],
+      "correta": 0,
+      "explicacao": "Novos Baianos — e se você jogou o Detetive Musical, já sabia: foi o caso nº 1 desta casa."
+    },
+    {
+      "id": "q128",
+      "dificuldade": 3,
+      "categoria": "rock-mundial",
+      "pergunta": "Qual é o nome verdadeiro de Slash, guitarrista do Guns N' Roses?",
+      "alternativas": [
+        "Saul Hudson",
+        "Steven Adler",
+        "Duff McKagan",
+        "Izzy Stradlin"
+      ],
+      "correta": 0,
+      "explicacao": "Saul Hudson. A cartola é mais famosa que o nome — e ele não parece se importar."
+    },
+    {
+      "id": "q129",
+      "dificuldade": 3,
+      "categoria": "rock-mundial",
+      "pergunta": "O Black Sabbath nasceu em qual cidade inglesa industrial?",
+      "alternativas": [
+        "Londres",
+        "Manchester",
+        "Birmingham",
+        "Sheffield"
+      ],
+      "correta": 2,
+      "explicacao": "Birmingham. O heavy metal nasceu entre fábricas — o som é o da cidade, só que mais alto."
+    },
+    {
+      "id": "q130",
+      "dificuldade": 3,
+      "categoria": "musica-geral",
+      "pergunta": "Qual destes compositores clássicos ficou surdo e mesmo assim compôs a Nona Sinfonia?",
+      "alternativas": [
+        "Mozart",
+        "Bach",
+        "Beethoven",
+        "Chopin"
+      ],
+      "correta": 2,
+      "explicacao": "Beethoven. Compôs a 'Ode à Alegria' sem ouvir uma nota. Eu, morto, aplaudo de pé."
+    },
+    {
+      "id": "q131",
+      "dificuldade": 3,
+      "categoria": "rock-mundial",
+      "pergunta": "'The Wall' (1979) conta a história de um astro de rock que se isola. De qual banda?",
+      "alternativas": [
+        "Pink Floyd",
+        "The Who",
+        "Genesis",
+        "Jethro Tull"
+      ],
+      "correta": 0,
+      "explicacao": "Pink Floyd, com Roger Waters construindo o muro tijolo por tijolo — todos nós ajudamos um pouco."
+    },
+    {
+      "id": "q132",
+      "dificuldade": 3,
+      "categoria": "rock-brasil",
+      "pergunta": "Qual banda brasileira de metal, de Belo Horizonte, estourou no mundo com 'Roots' (1996)?",
+      "alternativas": [
+        "Angra",
+        "Sepultura",
+        "Krisiun",
+        "Ratos de Porão"
+      ],
+      "correta": 1,
+      "explicacao": "Sepultura. 'Roots Bloody Roots' levou o Brasil pro mapa do metal mundial de uma vez."
+    },
+    {
+      "id": "q133",
+      "dificuldade": 3,
+      "categoria": "rock-mundial",
+      "pergunta": "Janis Joplin morreu em 1970, aos 27 anos. Ela era vocalista de qual banda no começo da carreira?",
+      "alternativas": [
+        "Jefferson Airplane",
+        "Big Brother and the Holding Company",
+        "The Doors",
+        "Fleetwood Mac"
+      ],
+      "correta": 1,
+      "explicacao": "Big Brother and the Holding Company. A voz dela era um incêndio que ninguém quis apagar."
+    },
+    {
+      "id": "q134",
+      "dificuldade": 3,
+      "categoria": "rock-mundial",
+      "pergunta": "'Thriller' (1982), o disco mais vendido da história, é de qual artista?",
+      "alternativas": [
+        "Prince",
+        "Madonna",
+        "Michael Jackson",
+        "George Michael"
+      ],
+      "correta": 2,
+      "explicacao": "Michael Jackson. Quarenta minutos que mudaram o videoclipe, a dança e as vendas — tudo de uma vez."
+    },
+    {
+      "id": "q135",
+      "dificuldade": 3,
+      "categoria": "rock-brasil",
+      "pergunta": "Quem escreveu 'Construção' (1971), com versos de proparoxítonas encadeadas?",
+      "alternativas": [
+        "Tom Jobim",
+        "Vinicius de Moraes",
+        "Chico Buarque",
+        "Paulinho da Viola"
+      ],
+      "correta": 2,
+      "explicacao": "Chico Buarque. Um operário cai do andaime em versos que caem na métrica certa — engenharia e poesia."
+    },
+    {
+      "id": "q136",
+      "dificuldade": 3,
+      "categoria": "rock-mundial",
+      "pergunta": "O vocalista do Iron Maiden também é piloto de avião comercial. Quem é?",
+      "alternativas": [
+        "Rob Halford",
+        "Bruce Dickinson",
+        "Ozzy Osbourne",
+        "Ronnie James Dio"
+      ],
+      "correta": 1,
+      "explicacao": "Bruce Dickinson: canta sobre batalhas aéreas e depois pilota o avião da própria turnê."
+    },
+    {
+      "id": "q137",
+      "dificuldade": 4,
+      "categoria": "rock-mundial",
+      "pergunta": "Qual foi o primeiro álbum do Led Zeppelin, de 1969, gravado em cerca de 36 horas?",
+      "alternativas": [
+        "Led Zeppelin II",
+        "Led Zeppelin (I)",
+        "Houses of the Holy",
+        "Physical Graffiti"
+      ],
+      "correta": 1,
+      "explicacao": "O primeiro, sem nem título além do nome da banda. Trinta e seis horas — pressa de quem sabia o que tinha."
+    },
+    {
+      "id": "q138",
+      "dificuldade": 4,
+      "categoria": "rock-mundial",
+      "pergunta": "Quem produziu 'Nevermind', do Nirvana, e depois 'In Utero' foi produzido por Steve Albini?",
+      "alternativas": [
+        "Rick Rubin",
+        "Butch Vig",
+        "Brendan O'Brien",
+        "Nigel Godrich"
+      ],
+      "correta": 1,
+      "explicacao": "Butch Vig. O polimento dele fez o grunge caber no rádio — e o mundo coube junto."
+    },
+    {
+      "id": "q139",
+      "dificuldade": 4,
+      "categoria": "rock-brasil",
+      "pergunta": "O disco 'Transa' (1972) foi gravado por Caetano Veloso em qual cidade, durante o exílio?",
+      "alternativas": [
+        "Paris",
+        "Nova York",
+        "Londres",
+        "Lisboa"
+      ],
+      "correta": 2,
+      "explicacao": "Londres. 'Transa' é o exílio com sotaque: inglês e português se estranhando com beleza."
+    },
+    {
+      "id": "q140",
+      "dificuldade": 4,
+      "categoria": "rock-mundial",
+      "pergunta": "Qual baixista do The Who era apelidado de 'The Ox' (o Boi)?",
+      "alternativas": [
+        "John Paul Jones",
+        "John Entwistle",
+        "Roger Glover",
+        "Geezer Butler"
+      ],
+      "correta": 1,
+      "explicacao": "John Entwistle — imóvel no palco, com os dedos mais rápidos da Inglaterra."
+    },
+    {
+      "id": "q141",
+      "dificuldade": 4,
+      "categoria": "musica-geral",
+      "pergunta": "O blues tradicional de 12 compassos usa principalmente quais graus de acordes?",
+      "alternativas": [
+        "I, II e III",
+        "I, IV e V",
+        "II, V e I",
+        "I, III e VI"
+      ],
+      "correta": 1,
+      "explicacao": "I, IV e V: três acordes e a verdade inteira, como dizia o velho ditado do rock."
+    },
+    {
+      "id": "q142",
+      "dificuldade": 4,
+      "categoria": "rock-mundial",
+      "pergunta": "Qual música do Pink Floyd foi banida na África do Sul do apartheid por virar hino estudantil?",
+      "alternativas": [
+        "Money",
+        "Another Brick in the Wall (Part 2)",
+        "Comfortably Numb",
+        "Time"
+      ],
+      "correta": 1,
+      "explicacao": "'Another Brick in the Wall (Part 2)'. Um coral de crianças cantando contra a escola assustou um regime inteiro."
+    },
+    {
+      "id": "q143",
+      "dificuldade": 4,
+      "categoria": "rock-brasil",
+      "pergunta": "A banda Secos & Molhados lançou João Ricardo, Ney Matogrosso e qual terceiro integrante original?",
+      "alternativas": [
+        "Gerson Conrad",
+        "Belchior",
+        "Moraes Moreira",
+        "Pepeu Gomes"
+      ],
+      "correta": 0,
+      "explicacao": "Gerson Conrad. O trio durou pouco e brilhou como cometa."
+    },
+    {
+      "id": "q144",
+      "dificuldade": 4,
+      "categoria": "rock-mundial",
+      "pergunta": "Qual era o nome da guitarra mais famosa de B.B. King?",
+      "alternativas": [
+        "Lucille",
+        "Blackie",
+        "Red Special",
+        "Greeny"
+      ],
+      "correta": 0,
+      "explicacao": "Lucille. Ele correu pra dentro de um bar em chamas pra salvá-la — e deu a todas as suas guitarras o nome da mulher da briga."
+    },
+    {
+      "id": "q145",
+      "dificuldade": 4,
+      "categoria": "rock-mundial",
+      "pergunta": "O álbum 'OK Computer' (1997) é de qual banda?",
+      "alternativas": [
+        "Blur",
+        "Oasis",
+        "Radiohead",
+        "The Verve"
+      ],
+      "correta": 2,
+      "explicacao": "Radiohead. A paranoia dos anos 90 gravada em fita — e ainda parece o futuro."
+    },
+    {
+      "id": "q146",
+      "dificuldade": 4,
+      "categoria": "rock-brasil",
+      "pergunta": "Qual cantora brasileira gravou 'Índia' (1973), disco com capa polêmica de sereia?",
+      "alternativas": [
+        "Gal Costa",
+        "Maria Bethânia",
+        "Clara Nunes",
+        "Elza Soares"
+      ],
+      "correta": 0,
+      "explicacao": "Gal Costa. 'Índia' é Gal selvagem e livre — a capa virou lenda junto com o disco."
+    },
+    {
+      "id": "q147",
+      "dificuldade": 4,
+      "categoria": "rock-mundial",
+      "pergunta": "Em 'Hotel California', dos Eagles, o solo final é tocado por quais dois guitarristas em dueto?",
+      "alternativas": [
+        "Don Felder e Joe Walsh",
+        "Glenn Frey e Bernie Leadon",
+        "Joe Walsh e Timothy B. Schmit",
+        "Don Felder e Glenn Frey"
+      ],
+      "correta": 0,
+      "explicacao": "Don Felder e Joe Walsh, trocando frases como quem conversa numa varanda infinita."
+    },
+    {
+      "id": "q148",
+      "dificuldade": 4,
+      "categoria": "rock-mundial",
+      "pergunta": "Quem produziu quase todos os discos dos Beatles e é chamado de 'o quinto Beatle'?",
+      "alternativas": [
+        "Phil Spector",
+        "Brian Epstein",
+        "George Martin",
+        "Alan Parsons"
+      ],
+      "correta": 2,
+      "explicacao": "George Martin — o homem de terno que traduzia as loucuras dos quatro para a orquestra."
+    },
+    {
+      "id": "q149",
+      "dificuldade": 5,
+      "categoria": "rock-mundial",
+      "pergunta": "Qual música encerra o medley do lado B de 'Abbey Road', antes da faixa escondida?",
+      "alternativas": [
+        "Golden Slumbers",
+        "Carry That Weight",
+        "The End",
+        "Her Majesty"
+      ],
+      "correta": 2,
+      "explicacao": "'The End' — tem o único solo de bateria do Ringo num disco dos Beatles e o duelo de guitarras entre Paul, George e John."
+    },
+    {
+      "id": "q150",
+      "dificuldade": 5,
+      "categoria": "rock-mundial",
+      "pergunta": "Quem tocou a guitarra solo convidada em 'While My Guitar Gently Weeps', dos Beatles?",
+      "alternativas": [
+        "Jimmy Page",
+        "Eric Clapton",
+        "Jeff Beck",
+        "Peter Green"
+      ],
+      "correta": 1,
+      "explicacao": "Eric Clapton, presente de George Harrison pra si mesmo: um amigo pra fazer a guitarra chorar direito."
+    },
+    {
+      "id": "q151",
+      "dificuldade": 5,
+      "categoria": "rock-brasil",
+      "pergunta": "O álbum 'Krig-ha, Bandolo!' (1973) foi o disco de estreia solo de qual artista?",
+      "alternativas": [
+        "Raul Seixas",
+        "Erasmo Carlos",
+        "Tim Maia",
+        "Jorge Ben"
+      ],
+      "correta": 0,
+      "explicacao": "Raul Seixas. O grito de guerra do Flash Gordon virou estreia — e o Brasil nunca mais desgritou."
+    },
+    {
+      "id": "q152",
+      "dificuldade": 5,
+      "categoria": "rock-mundial",
+      "pergunta": "Qual engenheiro de som dos Beatles virou produtor e fundou um projeto com 'Eye in the Sky'?",
+      "alternativas": [
+        "George Martin",
+        "Alan Parsons",
+        "Phil Spector",
+        "Brian Eno"
+      ],
+      "correta": 1,
+      "explicacao": "Alan Parsons: engenheiro de 'Abbey Road' e 'Dark Side', depois dono do próprio olho no céu."
+    },
+    {
+      "id": "q153",
+      "dificuldade": 5,
+      "categoria": "rock-mundial",
+      "pergunta": "O riff de 'Smoke on the Water' foi proibido em lojas de guitarra pelo mundo. Em que tonalidade ele é tocado, no arranjo clássico?",
+      "alternativas": [
+        "Mi menor",
+        "Sol menor",
+        "Lá menor",
+        "Ré menor"
+      ],
+      "correta": 1,
+      "explicacao": "Sol menor. Quatro notas em sol menor que já venderam mais guitarra que qualquer vendedor."
+    },
+    {
+      "id": "q154",
+      "dificuldade": 5,
+      "categoria": "musica-geral",
+      "pergunta": "Qual escala de cinco notas é a base de quase todo solo de blues e rock?",
+      "alternativas": [
+        "Escala maior",
+        "Escala pentatônica menor",
+        "Escala cromática",
+        "Escala dórica"
+      ],
+      "correta": 1,
+      "explicacao": "A pentatônica menor: cinco notas onde mora o rock inteiro, do porão ao estádio."
+    },
+    {
+      "id": "q155",
+      "dificuldade": 5,
+      "categoria": "rock-brasil",
+      "pergunta": "Jorge Ben lançou 'A Tábua de Esmeralda' em que ano?",
+      "alternativas": [
+        "1972",
+        "1974",
+        "1976",
+        "1978"
+      ],
+      "correta": 1,
+      "explicacao": "1974 — alquimia, futebol e balanço no mesmo caldeirão. Outro que já passou pela grade do nosso Detetive."
+    },
+    {
+      "id": "q156",
+      "dificuldade": 5,
+      "categoria": "rock-mundial",
+      "pergunta": "Qual foi o nome do festival de 1969 que reuniu meio milhão de pessoas numa fazenda em Nova York?",
+      "alternativas": [
+        "Monterey Pop",
+        "Isle of Wight",
+        "Woodstock",
+        "Altamont"
+      ],
+      "correta": 2,
+      "explicacao": "Woodstock. Altamont, meses depois, foi o velório da mesma era — eu teria coisas a dizer sobre ambos."
+    },
+    {
+      "id": "q157",
+      "dificuldade": 5,
+      "categoria": "rock-mundial",
+      "pergunta": "Quem é o baterista do Rush, famoso pelas letras e pelo kit gigante?",
+      "alternativas": [
+        "Neil Peart",
+        "Alex Lifeson",
+        "Geddy Lee",
+        "Bill Bruford"
+      ],
+      "correta": 0,
+      "explicacao": "Neil Peart: professor de bateria e de literatura ao mesmo tempo. Partiu em 2020 e o silêncio foi ensurdecedor."
+    },
+    {
+      "id": "q158",
+      "dificuldade": 5,
+      "categoria": "rock-brasil",
+      "pergunta": "O Clube da Esquina reunia Milton e Lô. Qual outro músico é coautor de várias faixas e nome central do movimento?",
+      "alternativas": [
+        "Beto Guedes",
+        "Márcio Borges",
+        "Toninho Horta",
+        "Flávio Venturini"
+      ],
+      "correta": 1,
+      "explicacao": "Márcio Borges, o letrista da esquina — as palavras que o Milton transformou em paisagem."
+    },
+    {
+      "id": "q159",
+      "dificuldade": 5,
+      "categoria": "rock-mundial",
+      "pergunta": "Qual álbum do The Who (1969) é uma ópera rock sobre um garoto surdo, mudo e cego que vira mestre do fliperama?",
+      "alternativas": [
+        "Quadrophenia",
+        "Tommy",
+        "Who's Next",
+        "The Who Sell Out"
+      ],
+      "correta": 1,
+      "explicacao": "'Tommy'. O garoto do fliperama virou até filme — o rock aprendendo a contar história longa."
+    },
+    {
+      "id": "q160",
+      "dificuldade": 5,
+      "categoria": "musica-geral",
+      "pergunta": "O que é um 'ostinato'?",
+      "alternativas": [
+        "Um tipo de microfone",
+        "Um padrão musical que se repete sem parar",
+        "Uma técnica de canto lírico",
+        "Um andamento muito lento"
+      ],
+      "correta": 1,
+      "explicacao": "Um padrão que se repete e te hipnotiza — o riff é o ostinato com jaqueta de couro."
+    }
+  ]
+}
