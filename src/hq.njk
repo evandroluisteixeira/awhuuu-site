@@ -1,0 +1,89 @@
+---
+layout: base.njk
+permalink: /hq/
+title: "O quadrinho do Awhuuu! — em breve"
+descricao: "O rock morreu e a equipe de criaturas da Doutora viaja no tempo para garantir que a história aconteça como aconteceu. Estreia em 2027, um capítulo por mês."
+equipe:
+  - id: doutora
+    nome: "A Doutora"
+    papel: "Fica na base"
+    img: /img/personagens/doutora.webp
+    foco: "50% 15%"
+    alt: "A Doutora, cientista negra de black power, jaleco rasgado e óculos de proteção na testa, segurando um disco de vinil diante de um osciloscópio"
+    texto: "Cientista do som, construiu a máquina que viaja no tempo. É a única humana da operação, porque humano não aguenta a viagem: ela opera o console e manda a equipe para cada missão."
+  - id: lobo
+    nome: "O Lobo"
+    papel: "Viaja"
+    img: /img/personagens/lobo-guitarra-quarto.webp
+    foco: "50% 40%"
+    alt: "O Lobo, lobisomem de jaqueta de couro com tachas, tocando guitarra num quarto com a lua cheia na janela"
+    texto: "Lobisomem de jaqueta de couro com tachas, que fala curto e vive com fome de disco, de show e de história. Fareja o momento certo em qualquer década."
+  - id: vampira
+    nome: "A Vampira"
+    papel: "Viaja"
+    img: /img/personagens/vampira-loja-de-discos.webp
+    foco: "50% 30%"
+    alt: "A Vampira, de cabelo preto repicado, gargantilha e jaqueta de couro sobre renda preta, abraçada a um disco numa loja de discos"
+    texto: "Fria, elegante e cortante. Fala pouco, e cada frase é uma estaca."
+  - id: criatura
+    nome: "A Criatura"
+    papel: "Viaja"
+    img: /img/personagens/criatura-costurando.webp
+    foco: "50% 30%"
+    alt: "A Criatura, punk de moicano vermelho e preto e costuras pelo corpo, costurando um patch numa bancada cheia de fitas"
+    texto: "Costuras e remendos pelo corpo inteiro, moicano vermelho e preto: um punk feito de peças dos outros, com orgulho de cada ponto. Conserta amplificador com arame quando tudo desmonta."
+  - id: morto-vivo
+    nome: "O Morto-Vivo"
+    papel: "Viaja e conta"
+    img: /img/personagens/morto-vivo.webp
+    foco: "50% 30%"
+    alt: "O Morto-Vivo, zumbi de terno rasgado sujo de terra, segurando um disco ao lado de um microfone antigo"
+    texto: "O crooner que a indústria enterrou e esqueceu de avisar. Fora do quadrinho, é ele quem conta a história real no podcast."
+    link: /podcast/
+    link_texto: "Ouvir o Morto-Vivo Conta"
+  - id: bruxa
+    nome: "A Bruxa"
+    papel: "Viaja"
+    img: /img/personagens/bruxa.webp
+    foco: "50% 54%"
+    alt: "A Bruxa, velha açoriana de cabelo branco e xale preto, tocando violão sentada num píer à noite"
+    texto: "Bruxa açoriana da Ilha, na linhagem das histórias de Franklin Cascaes: velha, sábia e perseguida. Benze e ameaça na mesma frase."
+  - id: curupira
+    nome: "O Curupira"
+    papel: "Viaja"
+    img: /img/personagens/curupira.webp
+    foco: "50% 20%"
+    alt: "O Curupira, menino de cabelo de fogo e fones de ouvido, com um disco na mão, numa mata em brasas"
+    texto: "Guardião da mata, cabelo de fogo e pés virados para trás. Sempre andou ao contrário: é o viajante nato da equipe."
+---
+<link rel="stylesheet" href="/css/hq.css?v={{ versao }}">
+<section class="secao hq" style="border-top:0">
+  <div class="faixa">
+    <p class="rotulo">Quadrinho · em breve</p>
+    <h1 class="titulo-pag">O quadrinho do Awhuuu!</h1>
+    <div class="hq-premissa">
+      <p>O rock morreu. A chefia do além não aceitou e mandou ressuscitar.</p>
+      <p>Numa base escondida, a Doutora construiu uma máquina que viaja no tempo. Só criatura sobrenatural aguenta a viagem.</p>
+      <p>A missão da equipe é garantir que a história do rock aconteça como aconteceu. Inclusive as partes tristes.</p>
+    </div>
+    <p class="hq-estreia">Estreia em 2027. Um capítulo por mês.</p>
+    <p class="chamada-pag">As matérias e o podcast contam a história real. O quadrinho mostra o trabalho escondido por trás dela, e cada missão sai de uma data que já está na <a href="/maquina-do-tempo/">Máquina do Tempo</a>.</p>
+
+    <h2 class="sub-pag">A equipe</h2>
+    <ul class="hq-equipe">
+      {%- for p in equipe %}
+      <li id="{{ p.id }}">
+        <img src="{{ p.img }}" alt="{{ p.alt }}" style="object-position:{{ p.foco }}" loading="lazy" width="600" height="800">
+        <div>
+          <p class="hq-papel">{{ p.papel }}</p>
+          <h3>{{ p.nome }}</h3>
+          <p>{{ p.texto }}</p>
+          {%- if p.link %}<p><a href="{{ p.link }}">{{ p.link_texto }}</a></p>{% endif %}
+        </div>
+      </li>
+      {%- endfor %}
+    </ul>
+
+    <p class="hq-fim">Enquanto o capítulo 1 não chega: <a class="botao" href="/podcast/">Ouvir o podcast</a> <a class="botao contorno" href="/maquina-do-tempo/">Abrir a Máquina do Tempo</a></p>
+  </div>
+</section>
