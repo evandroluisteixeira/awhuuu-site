@@ -2,11 +2,16 @@
 .hq-premissa{max-width:40ch;margin:8px 0 20px;border-left:3px solid var(--sangue);padding-left:18px}
 .hq-premissa p{font-family:var(--leitura);font-size:21px;line-height:1.45;color:var(--osso);margin:0 0 12px}
 .hq-estreia{font-family:var(--stencil);font-size:22px;letter-spacing:.04em;color:var(--sangue);margin:0 0 24px}
-.hq-equipe{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:24px}
-.hq-equipe li{border:1px solid var(--linha);background:#111;display:flex;flex-direction:column;scroll-margin-top:90px}
-.hq-equipe img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
-.hq-equipe li>div{padding:16px 18px 20px}
-.hq-equipe h3{font-family:var(--titulo);font-weight:400;font-size:28px;line-height:1;margin:0 0 10px;color:var(--osso)}
-.hq-equipe p{margin:0 0 10px;color:var(--cinza);line-height:1.5}
+.hq-equipe,.hq-elenco{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:24px}
+.hq-equipe li,.hq-elenco li{border:1px solid var(--linha);background:#111;display:flex;flex-direction:column;scroll-margin-top:90px}
+.hq-equipe img,.hq-elenco img{display:block;width:100%;height:auto;aspect-ratio:1/2;object-fit:cover;background:#0A0A0A}
+.hq-equipe li>div,.hq-elenco li>div{padding:16px 18px 20px}
+.hq-equipe h3,.hq-elenco h3{font-family:var(--titulo);font-weight:400;font-size:28px;line-height:1;margin:0 0 10px;color:var(--osso)}
+.hq-equipe p,.hq-elenco p{margin:0 0 10px;color:var(--cinza);line-height:1.5}
 .hq-papel{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--sepia)!important;margin:0 0 6px!important}
 .hq-fim{margin:40px 0 0;line-height:2.6}
+.hq-equipe{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.hq-elenco{grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}
+.hq-elenco h3{font-size:22px}
+.hq-elenco p{font-size:15px}
+@media (max-width:480px){.hq-equipe,.hq-elenco{grid-template-columns:1fr 1fr;gap:12px}.hq-equipe li>div,.hq-elenco li>div{padding:12px}.hq-equipe h3,.hq-elenco h3{font-size:21px}.hq-equipe p,.hq-elenco p{font-size:14px}}
