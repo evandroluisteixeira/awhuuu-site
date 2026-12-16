@@ -713,6 +713,21 @@
    "situacao": "no_buffer",
    "buffer": "6b22395920481c5fa7764c82",
    "em": "2026-12-16T04:10-03:00"
+  },
+  "achado:toca-discos-at-lp60x:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b228dde44b66d63ec8cb6db",
+   "em": "2026-12-16T10:10-03:00"
+  },
+  "achado:natal-phil-spector:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b228dde6298dfc414b695a6",
+   "em": "2026-12-16T10:10-03:00"
+  },
+  "achado:warren-zevon-excitable-boy:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b228ddf9fca6025d09acc41",
+   "em": "2026-12-16T10:10-03:00"
   }
  }
 }
