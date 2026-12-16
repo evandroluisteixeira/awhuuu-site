@@ -788,6 +788,40 @@
       "titulo": "Tirou um roqueiro no amigo secreto?",
       "capa_ms": 2500,
       "comercial": "afiliado"
+    },
+    {
+      "id": "avulso:20261223T1900:instagram",
+      "quando": "2026-12-23T19:00",
+      "rede": "instagram",
+      "tipo": "post",
+      "texto": "Hoje, às 22h28, a lua fica cheia. É a lua cheia mais perto da Terra em 2026: superlua às vésperas do Natal.\n\nEla nasce no leste quase junto com o pôr do sol. Olha pra cima e uiva.\n\nSexta tem Sexta de Lua Cheia, com fita de Natal. 🐺\n#superlua #luacheia #rock #awhuuu",
+      "midias": [
+        "https://static.metricool.com/planner/202611/8390628-file-2594154305491760457.jpeg",
+        "https://static.metricool.com/planner/202611/8390628-file-13644781003761520036.jpeg"
+      ]
+    },
+    {
+      "id": "avulso:20261223T1900:facebook",
+      "quando": "2026-12-23T19:00",
+      "rede": "facebook",
+      "tipo": "post",
+      "texto": "Hoje, às 22h28, a lua fica cheia. É a lua cheia mais perto da Terra em 2026: superlua às vésperas do Natal.\n\nEla nasce no leste quase junto com o pôr do sol. Olha pra cima e uiva.\n\nSexta tem Sexta de Lua Cheia, com fita de Natal. 🐺\n#superlua #luacheia #rock #awhuuu",
+      "midias": [
+        "https://static.metricool.com/planner/202611/8390628-file-2594154305491760457.jpeg",
+        "https://static.metricool.com/planner/202611/8390628-file-13644781003761520036.jpeg"
+      ]
+    },
+    {
+      "id": "avulso:20261223T1930:tiktok",
+      "quando": "2026-12-23T19:30",
+      "rede": "tiktok",
+      "tipo": "post",
+      "texto": "Hoje, 22h28: a lua cheia mais perto da Terra em 2026, às vésperas do Natal. Olha pra cima e uiva 🐺 Sexta tem fita de Natal. #superlua #luacheia #rock #awhuuu",
+      "midias": [
+        "https://static.metricool.com/planner/202611/8390628-file-6878262024543454805.jpeg",
+        "https://static.metricool.com/planner/202611/8390628-file-7648275688275276582.jpeg"
+      ],
+      "titulo": "Superlua de 23 de dezembro"
     }
   ]
 }
