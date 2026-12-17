@@ -763,6 +763,11 @@
    "situacao": "no_buffer",
    "buffer": "6b232e64b6be098f5944155f",
    "em": "2026-12-16T21:35-03:00"
+  },
+  "achado:paul-is-live:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b23822a9e2b71323a1e16a5",
+   "em": "2026-12-17T03:33-03:00"
   }
  }
 }
