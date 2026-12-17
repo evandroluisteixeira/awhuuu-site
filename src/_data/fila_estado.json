@@ -783,6 +783,16 @@
    "situacao": "no_buffer",
    "buffer": "6b23e7081f313d071a487734",
    "em": "2026-12-17T10:43-03:00"
+  },
+  "bonde:2026-12-18:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b24038143faec031b7af5a6",
+   "em": "2026-12-17T12:44-03:00"
+  },
+  "bonde:2026-12-18:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b2403823cc45767922ccb6e",
+   "em": "2026-12-17T12:44-03:00"
   }
  }
 }
