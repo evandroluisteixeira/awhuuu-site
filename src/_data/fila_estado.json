@@ -743,6 +743,26 @@
    "situacao": "no_buffer",
    "buffer": "6b22c005f082642e832c411b",
    "em": "2026-12-16T13:44-03:00"
+  },
+  "avulso:20261218T1800:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b232e63ee13432a339cb891",
+   "em": "2026-12-16T21:35-03:00"
+  },
+  "achado:paul-is-live:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b232e635124c03760f17b36",
+   "em": "2026-12-16T21:35-03:00"
+  },
+  "achado:choker-spikes:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b232e6455ab2eb5f02eed7b",
+   "em": "2026-12-16T21:35-03:00"
+  },
+  "achado:edifier-r1280t:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b232e64b6be098f5944155f",
+   "em": "2026-12-16T21:35-03:00"
   }
  }
 }
