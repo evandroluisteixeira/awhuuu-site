@@ -54,10 +54,15 @@ import re as _re
 def _limpa(s):
     s = dict(s)
     n = _re.sub(r'^\s*(banda|show)\s*[-–:]\s*', '', s.get('banda', ''), flags=_re.I)
+    n = _re.sub(r'^\s*\[[^\]]*\]\s*', '', n)  # "[Reservas de mesa] Tributo…" → "Tributo…"
     n = _re.sub(r'[,|\-–]?\s*\d{1,2}/\d{1,2}(/\d{2,4})?\s*$', '', n).strip()
     loc = s.get('local', '')
     if loc and len(loc) > 3:
         n = _re.sub(r'\s+(no|na|em|@)\s+' + _re.escape(loc) + r'.*$', '', n, flags=_re.I).strip()
+    # "… no Cafundó" com a casa "Cafundó Bar Cultural": tira o pedaço do nome da casa colado no título
+    m = _re.search(r'\s+(no|na|@)\s+([^,()]+)$', n, flags=_re.I)
+    if m and loc and loc.lower().startswith(m.group(2).strip().lower()):
+        n = n[:m.start()].strip()
     if n.isupper() and len(n) > 4:
         n = n.title()
     s['banda'] = n.strip(' -,') or s.get('banda', '')
@@ -70,9 +75,23 @@ shows = [_limpa(s) for s in shows]
 
 # Cabem 6 shows na página da lista: Santa Catarina primeiro, depois o resto do país, na ordem das datas.
 MAX_SHOWS = 6
+def _rodizio(lista):
+    # Alterna os dias (sex, sáb, dom, sex...) para o fim de semana inteiro caber; antes, 6 shows de sexta
+    # enchiam a lista e o sábado sumia (Bonde de 18/12, corrigido em 17/12 pela operação).
+    por_dia = {}
+    for s in lista:
+        por_dia.setdefault(s['data'], []).append(s)
+    filas = [por_dia[d] for d in sorted(por_dia)]
+    out = []
+    while any(filas):
+        for f in filas:
+            if f:
+                out.append(f.pop(0))
+    return out
 if len(shows) > MAX_SHOWS:
     sc = [s for s in shows if s.get('estado') == 'SC']
-    shows = sorted((sc + [s for s in shows if s.get('estado') != 'SC'])[:MAX_SHOWS], key=lambda s: (s['data'], s.get('hora', '')))
+    resto = [s for s in shows if s.get('estado') != 'SC']
+    shows = sorted((_rodizio(sc) + _rodizio(resto))[:MAX_SHOWS], key=lambda s: (s['data'], s.get('hora', '')))
 if not titulo_lista:
     ufs = {s.get('estado') for s in shows}
     if len({s['cidade'] for s in shows}) <= 3:
