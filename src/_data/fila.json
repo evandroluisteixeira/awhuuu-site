@@ -1720,6 +1720,19 @@
    "titulo": "Achado do lobo: Toca-discos Audio-Technica AT-LP60X"
   },
   {
+   "id": "bonde:2026-12-18:facebook",
+   "quando": "2026-12-18T12:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "O bonde passa uma vez só. Rock ao vivo neste fim de semana, de 18 a 20/12:\n\nSEX 18 · Casa de Orates, Atmos e DJ Rafa Barros, no Cafundó, no Cafundó Bar Cultural, Blumenau, 19h\nSEX 18 · Vintage Cult, no Tribus Bar, Balneário Camboriú, 19h\nSEX 18 · Do Delírio aos Pés | Leo Caipora, no Casa Vermelha, Florianópolis, 20h\nSEX 18 · Sorosoro, Vini Lagos e Elegia quase Ode, no Hawking's Pub, Balneário Camboriú, 21h\nSEX 18 · Blaster Party Fest 2: Monkeypoo + Krokodile Trio + Glória Maria, no Hangar 7, Joinville, 21h30\nSEX 18 · P-115 + Other Plane (especial Red Hot Chili Peppers) no Looping, no LOOPING UNDERGROUND ROOM, Tubarão, 23h\n\nIngressos e a agenda completa, com filtro por cidade: https://awhuuu.com.br/agenda/\nQual desses tem a sua cara? 🐺\n\n#rockaovivo #agendarock #showderock #blumenau #balneariocamboriu #florianopolis #joinville #awhuuu",
+   "pasta": "bonde/2026-12-18",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-18/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-18/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-18/03.jpg"
+   ]
+  },
+  {
    "id": "achado:toca-discos-at-lp60x:instagram",
    "quando": "2026-12-18T12:00:00-03:00",
    "rede": "instagram",
@@ -1729,6 +1742,33 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/toca-discos-at-lp60x.mp4"
    ],
    "capa_ms": 2500
+  },
+  {
+   "id": "bonde:2026-12-18:instagram",
+   "quando": "2026-12-18T12:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "O bonde passa uma vez só. Rock ao vivo neste fim de semana, de 18 a 20/12:\n\nSEX 18 · Casa de Orates, Atmos e DJ Rafa Barros, no Cafundó, no Cafundó Bar Cultural, Blumenau, 19h\nSEX 18 · Vintage Cult, no Tribus Bar, Balneário Camboriú, 19h @tribusbarbc\nSEX 18 · Do Delírio aos Pés | Leo Caipora, no Casa Vermelha, Florianópolis, 20h\nSEX 18 · Sorosoro, Vini Lagos e Elegia quase Ode, no Hawking's Pub, Balneário Camboriú, 21h\nSEX 18 · Blaster Party Fest 2: Monkeypoo + Krokodile Trio + Glória Maria, no Hangar 7, Joinville, 21h30 @hangar7musicbar\nSEX 18 · P-115 + Other Plane (especial Red Hot Chili Peppers) no Looping, no LOOPING UNDERGROUND ROOM, Tubarão, 23h\n\nIngressos e a agenda completa, com filtro por cidade: link na bio.\nQual desses tem a sua cara? 🐺\n\n#rockaovivo #agendarock #showderock #blumenau #balneariocamboriu #florianopolis #joinville #awhuuu",
+   "pasta": "bonde/2026-12-18",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-18/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-18/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-18/03.jpg"
+   ]
+  },
+  {
+   "id": "bonde:2026-12-18:tiktok",
+   "quando": "2026-12-18T12:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Último Bonde: rock ao vivo de 18 a 20/12 🐺 Agenda completa no link da bio. #rockaovivo #agendarock #showderock #blumenau #balneariocamboriu #florianopolis #joinville #awhuuu",
+   "pasta": "bonde/2026-12-18",
+   "titulo": "Último Bonde de 18 a 20/12",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-18/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-18/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-18/03.jpg"
+   ]
   },
   {
    "id": "achado:toca-discos-at-lp60x:tiktok",
