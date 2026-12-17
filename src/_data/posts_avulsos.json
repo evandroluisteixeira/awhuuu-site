@@ -847,6 +847,40 @@
    "ia": true,
    "titulo": "Há 45 anos: Ozzy e o morcego de Des Moines",
    "texto": "Há 45 anos, Ozzy mordeu um morcego que achou que era de borracha 🐺 História completa no link da bio. #ozzyosbourne #heavymetal #awhuuu"
+  },
+  {
+   "id": "avulso:20261221T1900:instagram",
+   "quando": "2026-12-21T19:00",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "Flint, Michigan, 1967. O Keith Moon faz 21 anos e a festa acaba em guerra de bolo, polícia e um dente a menos. E o carro na piscina? O Morto-Vivo conta 🐺\n\nEpisódio inteiro no Spotify e a matéria completa no link da bio.\nFotos: Wikimedia Commons (créditos no vídeo). Ilustrações feitas com IA.\n\n#keithmoon #thewho #podcast #historiasdorock #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep02-keith-moon-corte.mp4"
+   ],
+   "capa_ms": 1500
+  },
+  {
+   "id": "avulso:20261221T1900:facebook",
+   "quando": "2026-12-21T19:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "Flint, Michigan, 1967. O Keith Moon faz 21 anos e a festa acaba em guerra de bolo, polícia e um dente a menos. E o carro na piscina? O Morto-Vivo conta 🐺\n\n🎧 Episódio inteiro: https://open.spotify.com/show/2JeeaSV9sMZ1eLAnBxZ4au\n📖 A matéria: https://awhuuu.com.br/mondo-bizarro/keith-moon-piscina/\nFotos: Wikimedia Commons (créditos no vídeo). Ilustrações feitas com IA.\n\n#keithmoon #thewho #podcast #historiasdorock #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep02-keith-moon-corte.mp4"
+   ],
+   "capa_ms": 1500
+  },
+  {
+   "id": "avulso:20261221T1930:tiktok",
+   "quando": "2026-12-21T19:30",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Flint, Michigan, 1967. O Keith Moon faz 21 anos e a festa acaba em guerra de bolo, polícia e um dente a menos. E o carro na piscina? O Morto-Vivo conta 🐺 Episódio inteiro e a matéria no link do perfil. Fotos: Wikimedia Commons (créditos no vídeo). Ilustrações feitas com IA. #keithmoon #thewho #podcast #historiasdorock #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep02-keith-moon-corte.mp4"
+   ],
+   "titulo": "Keith Moon e o carro na piscina",
+   "capa_ms": 1500
   }
  ]
 }
