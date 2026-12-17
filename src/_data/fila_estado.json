@@ -768,6 +768,21 @@
    "situacao": "no_buffer",
    "buffer": "6b23822a9e2b71323a1e16a5",
    "em": "2026-12-17T03:33-03:00"
+  },
+  "avulso:20261219T1900:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b23e707650b0ae55cce83f7",
+   "em": "2026-12-17T10:43-03:00"
+  },
+  "achado:ramones-brain-drain:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b23e708650b0ae55cce85ba",
+   "em": "2026-12-17T10:43-03:00"
+  },
+  "materia:noite-feliz-lua-cheia:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b23e7081f313d071a487734",
+   "em": "2026-12-17T10:43-03:00"
   }
  }
 }
