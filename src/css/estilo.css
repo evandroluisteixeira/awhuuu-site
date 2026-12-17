@@ -927,3 +927,24 @@ body.com-aviso{padding-bottom:150px}
 .lua-linha strong{color:var(--osso)}
 .lua-mini{width:28px;height:28px;flex-shrink:0;border-radius:50%;background:radial-gradient(circle at 38% 35%,#FBE3B3 0%,var(--osso) 45%,var(--sepia) 100%);box-shadow:0 0 18px rgba(244,212,154,.25)}
 @media (max-width:640px){.lista-home .cartao:nth-child(n+5){display:none}}
+
+/* Carta do Lobo no meio da matéria (17/12) */
+.carta-meio{border:1px solid var(--osso);border-left:4px solid var(--sangue);padding:16px 20px;margin:32px 0;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}
+.carta-meio p{margin:0;flex:1 1 260px;font-size:17px;line-height:1.45}
+.carta-meio .botao{flex:0 0 auto}
+
+/* Neste Dia: páginas fixas por data (17/12) */
+.nd-lista{list-style:none;padding:0;margin:24px 0 32px;max-width:70ch}
+.nd-lista li{display:grid;grid-template-columns:4.2em 1fr;gap:0 12px;align-items:baseline;padding:12px 0;border-bottom:1px solid #2a2522;line-height:1.5}
+.nd-ano{font-family:var(--stencil);color:var(--sangue);margin-right:10px;letter-spacing:.04em}
+.nd-fato{font-size:1.08em}
+.nd-nav{display:flex;justify-content:space-between;gap:16px;margin:28px 0;font-family:var(--mono)}
+.nd-meses details{border-bottom:1px solid #2a2522;padding:10px 0}
+.nd-meses summary{cursor:pointer;font-family:var(--stencil);font-size:20px}
+.nd-meses p{line-height:2.2;font-family:var(--mono)}
+.nd-meses a{display:inline-block;min-width:2.2em;text-align:center}
+
+/* Correções (17/12) */
+.correcoes{list-style:none;padding:0;margin:32px 0}
+.correcoes li{border-left:3px solid var(--sangue);padding:4px 0 4px 18px;margin:0 0 28px}
+.correcoes li p{margin:0 0 6px}

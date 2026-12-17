@@ -28,6 +28,10 @@ eleventyExcludeFromCollections: true
   <url><loc>{{ site.url }}/jogos/jukebox/</loc></url>
   <url><loc>{{ site.url }}/jogos/palhetas/</loc></url>
   <url><loc>{{ site.url }}/neste-dia/</loc></url>
+  {%- for d in diasDoAno %}
+  <url><loc>{{ site.url }}/neste-dia/{{ d }}/</loc></url>
+  {%- endfor %}
+  <url><loc>{{ site.url }}/correcoes/</loc></url>
   {%- for b in bandas | bandasAtivas %}
   <url><loc>{{ site.url }}/bandas/{{ b.slug }}/</loc></url>
   {%- endfor %}

@@ -27,4 +27,4 @@ Racismo, machismo, LGBTfobia, capacitismo, xenofobia e qualquer ódio vestido de
 
 ## Errou? Fala com a gente
 
-Se uma matéria tratou alguém ou alguma comunidade de um jeito errado, ou deixou de fora uma história que precisava estar aqui, manda pelo [direct do Instagram](https://ig.me/m/awhuuu.rock). A gente lê, corrige e agradece.
+Se uma matéria tratou alguém ou alguma comunidade de um jeito errado, ou deixou de fora uma história que precisava estar aqui, manda pelo [direct do Instagram](https://ig.me/m/awhuuu.rock) ou pelo e-mail. A gente lê, corrige, agradece e registra na página de [correções](/correcoes/).

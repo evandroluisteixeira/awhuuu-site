@@ -1,0 +1,40 @@
+{
+  "_leia": "Registro público de correções (página /correcoes/). Uma entrada por correção de fato já publicado, a mais nova primeiro. Erro de digitação não entra; erro de fato, nome, data, número, atribuição ou imagem trocada entra sempre.",
+  "itens": [
+    {
+      "data": "2026-12-16",
+      "onde": "Jogo Show do Morto-Vivo",
+      "url": "/jogos/show-do-morto-vivo/",
+      "errado": "Uma pergunta chamava a Legião Urbana de banda paulistana.",
+      "certo": "A Legião Urbana é de Brasília. A pergunta foi corrigida."
+    },
+    {
+      "data": "2026-12-16",
+      "onde": "Jogo Show do Morto-Vivo",
+      "url": "/jogos/show-do-morto-vivo/",
+      "errado": "Uma pergunta chamava Milton Nascimento de banda mineira.",
+      "certo": "Milton Nascimento é cantor e compositor, não banda. A pergunta passou a dizer \"artista mineiro\"."
+    },
+    {
+      "data": "2026-12-16",
+      "onde": "Jogo Show do Morto-Vivo",
+      "url": "/jogos/show-do-morto-vivo/",
+      "errado": "Uma pergunta dizia que \"The End\" foi a última música gravada pelos quatro Beatles juntos, e a explicação trazia um verso traduzido da canção.",
+      "certo": "\"The End\" encerra o medley do lado B de Abbey Road, antes da faixa escondida, mas as fontes não sustentam que tenha sido a última gravação dos quatro juntos. A pergunta passou a perguntar só qual música fecha o medley, e o verso saiu."
+    },
+    {
+      "data": "2026-12-14",
+      "onde": "Podcast Morto-Vivo Conta: capa do programa",
+      "url": "/podcast/",
+      "errado": "A capa do programa misturava o Morto-Vivo com a Criatura, outro personagem da casa.",
+      "certo": "A capa foi refeita só com o Morto-Vivo."
+    },
+    {
+      "data": "2026-12-14",
+      "onde": "Podcast Morto-Vivo Conta: capa do episódio 3",
+      "url": "/podcast/",
+      "errado": "A capa do episódio 3 saiu com textos errados.",
+      "certo": "A capa foi refeita sem esses textos."
+    }
+  ]
+}

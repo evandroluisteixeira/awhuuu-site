@@ -1,0 +1,44 @@
+---
+layout: base.njk
+pagination:
+  data: diasDoAno
+  size: 1
+  alias: dia
+permalink: "/neste-dia/{{ dia }}/"
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  title: "{{ dia | diaPorExtenso }} no rock · Neste Dia"
+  descricao: "O que aconteceu no rock em {{ dia | diaPorExtenso }}: discos lançados, quem nasceu, quem partiu e as histórias do Awhuuu! nesta data."
+---
+{%- set todos = nestedia | nesteDiaCompleto(nestedia_extra, collections.materias, bandas) %}
+{%- set itens = todos[dia] or [] %}
+{%- set i = pagination.pageNumber %}
+{%- set ant = diasDoAno[i - 1] if i > 0 else diasDoAno[diasDoAno.length - 1] %}
+{%- set prox = diasDoAno[i + 1] if i + 1 < diasDoAno.length else diasDoAno[0] %}
+<section class="secao neste-dia-fixo" style="border-top:0">
+  <div class="faixa">
+    <p class="rotulo">Neste dia no rock</p>
+    <h1 class="titulo-pag">{{ dia | diaPorExtenso | capitalize }}</h1>
+    {%- if itens.length %}
+    <ul class="nd-lista">
+      {%- for e in itens %}
+      <li class="nd-{{ e.tipo }}"><span class="nd-ano">{{ e.ano }}</span><span class="nd-txt">
+        {%- if e.tipo == "fato" %} {{ e.texto }}{% if e.url %} <a href="{{ e.url }}">{{ e.titulo or "Leia a história" }} →</a>{% endif %}
+        {%- elif e.tipo == "disco" %} Sai o disco <em>{{ e.nome }}</em>{% if e.de %}, de {% if e.ficha %}<a href="{{ e.ficha }}">{{ e.de }}</a>{% else %}{{ e.de }}{% endif %}{% endif %}.
+        {%- elif e.tipo == "nasce" %} Nasce {% if e.ficha %}<a href="{{ e.ficha }}">{{ e.nome }}</a>{% else %}{{ e.nome }}{% endif %}.
+        {%- elif e.tipo == "morre" %} Morre {% if e.ficha %}<a href="{{ e.ficha }}">{{ e.nome }}</a>{% else %}{{ e.nome }}{% endif %}.
+        {%- elif e.tipo == "banda" %} Nasce a banda {% if e.ficha %}<a href="{{ e.ficha }}">{{ e.nome }}</a>{% else %}{{ e.nome }}{% endif %}.
+        {%- else %} {{ e.nome or e.texto }}{% endif %}</span></li>
+      {%- endfor %}
+    </ul>
+    {%- else %}
+    <p>O lobo ainda está garimpando esta data. Enquanto isso, a Máquina do Tempo mostra os dias vizinhos.</p>
+    {%- endif %}
+    <p><a class="botao" href="/neste-dia/#{{ dia }}">Abrir na Máquina do Tempo</a></p>
+    <nav class="nd-nav" aria-label="Outros dias">
+      <a href="/neste-dia/{{ ant }}/">← {{ ant | diaPorExtenso }}</a>
+      <a href="/neste-dia/{{ prox }}/">{{ prox | diaPorExtenso }} →</a>
+    </nav>
+    <p class="miudo">Discos, nascimentos e mortes vêm do Wikidata, a base aberta de dados da Wikipédia, e as histórias vêm das matérias do Awhuuu!, com as fontes no fim de cada uma. Viu um erro? <a href="/correcoes/">Veja como corrigimos</a>.</p>
+  </div>
+</section>

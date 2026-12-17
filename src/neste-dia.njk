@@ -5,3 +5,15 @@ permalink: /neste-dia/
 descricao: A Máquina do Tempo do Awhuuu! — programe o dia e o ano e ela projeta o que aconteceu no rock naquela data, como destinos com imagem, som e vídeo.
 ---
 {% include "maquina-pagina-v2.njk" %}
+<section class="secao nd-arquivo" aria-labelledby="nd-arq-tit">
+  <div class="faixa">
+    <h2 id="nd-arq-tit">Todos os dias do ano</h2>
+    <p class="miudo">Uma página para cada data, com o que aconteceu no rock naquele dia.</p>
+    {%- set meses = ["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"] %}
+    <div class="nd-meses">
+    {%- for m in meses %}{% set mm = ("0" + loop.index) | string %}{% set mm = mm.slice(-2) %}
+      <details><summary>{{ m }}</summary><p>{% for d in diasDoAno %}{% if d.slice(0,2) == mm %}<a href="/neste-dia/{{ d }}/">{{ d.slice(3) | int }}</a> {% endif %}{% endfor %}</p></details>
+    {%- endfor %}
+    </div>
+  </div>
+</section>

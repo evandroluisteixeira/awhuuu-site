@@ -1,0 +1,20 @@
+---
+layout: pagina.njk
+permalink: /correcoes/
+title: "Correções"
+rotulo: "Errou, corrige"
+descricao: "O registro público dos erros que o Awhuuu! corrigiu: data, onde estava, o que estava errado e o que mudou."
+---
+<p>O Awhuuu! promete apurar na fonte. Quando erra, corrige e conta aqui. Cada correção tem a data, o lugar do erro, o que estava escrito e o que mudou. A mais nova vem primeiro.</p>
+<p>Entra nesta lista todo erro de fato: nome, data, número, lugar, atribuição, imagem trocada. Erro de digitação a gente só conserta.</p>
+<p><strong>Achou um erro?</strong> Manda pelo <a href="https://ig.me/m/awhuuu.rock" target="_blank" rel="noopener">direct do Instagram</a>{% if site.email %} ou pelo e-mail <a href="mailto:{{ site.email }}?subject=Corre%C3%A7%C3%A3o">{{ site.email }}</a>{% endif %}, dizendo onde está e, se puder, a fonte. A gente confere, corrige e registra aqui.</p>
+
+<ul class="correcoes">
+{%- for c in correcoes.itens %}
+  <li>
+    <p class="miudo"><time datetime="{{ c.data }}">{{ c.data.slice(8,10) }}/{{ c.data.slice(5,7) }}/{{ c.data.slice(0,4) }}</time> · {% if c.url %}<a href="{{ c.url }}">{{ c.onde }}</a>{% else %}{{ c.onde }}{% endif %}</p>
+    <p><strong>Estava:</strong> {{ c.errado }}</p>
+    <p><strong>Ficou:</strong> {{ c.certo }}</p>
+  </li>
+{%- endfor %}
+</ul>

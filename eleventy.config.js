@@ -267,6 +267,32 @@ export default function (eleventyConfig) {
     return `${+dia} de ${MESES[+m - 1]} de ${a}`;
   });
   // Neste dia no rock: junta a base (Wikidata/MusicBrainz) com os fatos das matérias do Awhuuu!
+  // Chamada curta da Carta do Lobo no meio da matéria (17/12, sugestão do Venice aprovada pelo Evandro):
+  // entra antes do 3º intertítulo; matéria com menos de 3 intertítulos fica só com o bloco do fim.
+  eleventyConfig.addFilter("cartaNoMeio", (html, news) => {
+    if (!html || !news || !news.url) return html;
+    let n = 0;
+    return String(html).replace(/<h2[\s>]/g, (m) => {
+      n += 1;
+      if (n !== 3) return m;
+      return `<aside class="carta-meio" aria-label="${news.nome}"><p><strong>${news.nome}.</strong> Duas cartas por mês sobre rock, com as fontes no fim. Uma chega de graça no seu e-mail.</p><a class="botao" href="${news.url}/subscribe?utm_source=awhuuu&utm_medium=materia&utm_campaign=carta-meio" target="_blank" rel="noopener">Quero receber</a></aside>\n` + m;
+    });
+  });
+  // Dias do ano para as páginas fixas do Neste Dia (/neste-dia/MM-DD/), uma por dia, indexáveis.
+  eleventyConfig.addGlobalData("diasDoAno", () => {
+    const dias = [];
+    const d = new Date(Date.UTC(2024, 0, 1));
+    while (d.getUTCFullYear() === 2024) {
+      dias.push(String(d.getUTCMonth() + 1).padStart(2, "0") + "-" + String(d.getUTCDate()).padStart(2, "0"));
+      d.setUTCDate(d.getUTCDate() + 1);
+    }
+    return dias;
+  });
+  eleventyConfig.addFilter("diaPorExtenso", (md) => {
+    const meses = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
+    const [m, d] = String(md).split("-").map(Number);
+    return `${d} de ${meses[m - 1]}`;
+  });
   eleventyConfig.addFilter("nesteDiaCompleto", (base, extra, materias, bandas) => {
     const porSlug = Object.fromEntries((materias || []).map((m) => [m.fileSlug, m]));
     const fichas = Object.fromEntries(((bandas && bandas.bandas) || []).filter((b) => b.ativa !== false).flatMap((b) => [[b.musicbrainz, b.slug], [b.wikidata, b.slug]]).filter(([k]) => k));

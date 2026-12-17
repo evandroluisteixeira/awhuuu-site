@@ -33,7 +33,7 @@ layout: base.njk
     </figure>
     {% endif %}
 
-    {{ content | safe }}
+    {{ content | cartaNoMeio(site.newsletter) | safe }}
 
     {% if faixas %}
     <ol class="faixas">
@@ -95,6 +95,7 @@ layout: base.njk
     <section class="fontes">
       <h2>Fontes</h2>
       <ul>{% for f in fontes %}<li>{% if f.url %}<a href="{{ f.url }}" target="_blank" rel="noopener">{{ f.nome }}</a>{% else %}{{ f.nome }}{% endif %}</li>{% endfor %}</ul>
+      <p class="miudo">Viu um erro? <a href="/correcoes/">Veja como corrigimos</a> e avise.</p>
     </section>
     {% endif %}
 
