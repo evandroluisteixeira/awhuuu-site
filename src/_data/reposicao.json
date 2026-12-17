@@ -1,6 +1,83 @@
 {
  "_leia": "Ofertas de reposição achadas pelo robô scripts/reposicao.py (Actions > Reposição de ofertas). Não editar à mão: o robô reescreve. Para tirar uma oferta, ponha o vendedor, o trecho do link ou o id do produto em garimpo_vetos.json. 'pendentes' lista o que o robô não consegue fazer sozinho: Mercado Livre (link só sai do Gerador, na conta do Evandro) e Amazon (troca à mão).",
- "atualizado": "2026-12-14",
- "produtos": {},
- "pendentes": []
+ "atualizado": "2026-12-17",
+ "produtos": {
+  "queen-live-killers": [
+   {
+    "rotulo": "CD duplo",
+    "preco": "R$ 110,99",
+    "precos_em": "2026-12-17",
+    "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-queen-live-killers-duplo-universal-music/p/ge42hh21g8/li/llit/",
+    "vendedor": "Wdcdsmusic",
+    "anuncio": "Cd Queen Live Killers Duplo - Universal Music",
+    "origem": "reposicao",
+    "loja": "Magalu"
+   }
+  ]
+ },
+ "pendentes": [
+  {
+   "id": "nirvana-cardiga-verde-de-botao",
+   "produto": "Nirvana — Cardigã verde de botão",
+   "formato": "Comprar",
+   "loja": "Mercado Livre",
+   "busca": "Nirvana Cardigã verde de botão Produto",
+   "candidatos": [],
+   "desde": "2026-12-17"
+  },
+  {
+   "id": "kiss-alive-iii",
+   "produto": "Kiss — Alive III (1993)",
+   "formato": "CD",
+   "loja": "Mercado Livre",
+   "busca": "Kiss Alive III CD",
+   "candidatos": [],
+   "desde": "2026-12-17"
+  },
+  {
+   "id": "raul-seixas-krig-ha-bandolo",
+   "produto": "Raul Seixas — Krig-ha, Bandolo! (1973)",
+   "formato": "CD",
+   "loja": "Mercado Livre",
+   "busca": "Raul Seixas Krig-ha CD",
+   "candidatos": [],
+   "desde": "2026-12-17"
+  },
+  {
+   "id": "raul-seixas-documento",
+   "produto": "Raul Seixas — Documento",
+   "formato": "Vinil",
+   "loja": "Mercado Livre",
+   "busca": "Raul Seixas Documento Vinil",
+   "candidatos": [],
+   "desde": "2026-12-17"
+  },
+  {
+   "id": "queen-queen",
+   "produto": "Queen — Queen (1973)",
+   "formato": "Vinil importado",
+   "loja": "Mercado Livre",
+   "busca": "Queen Queen Vinil",
+   "candidatos": [],
+   "desde": "2026-12-17"
+  },
+  {
+   "id": "queen-the-miracle",
+   "produto": "Queen — The Miracle (1989)",
+   "formato": "CD",
+   "loja": "Mercado Livre",
+   "busca": "Queen The Miracle CD",
+   "candidatos": [],
+   "desde": "2026-12-17"
+  },
+  {
+   "id": "queen-live-killers",
+   "produto": "Queen — Live Killers (1979)",
+   "formato": "CD duplo",
+   "loja": "Mercado Livre",
+   "busca": "Queen Live Killers CD",
+   "candidatos": [],
+   "desde": "2026-12-17"
+  }
+ ]
 }
