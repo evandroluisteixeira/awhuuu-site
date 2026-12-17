@@ -4491,11 +4491,11 @@
    }
   },
   "against-me": {
-   "anuncios_vistos": 39,
+   "anuncios_vistos": 40,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "outra banda": 39
+    "outra banda": 40
    }
   },
   "alice-in-chains": {
@@ -4535,14 +4535,14 @@
    }
   },
   "arch-enemy": {
-   "anuncios_vistos": 55,
+   "anuncios_vistos": 54,
    "produtos": 2,
    "ofertas": 2,
    "descartes": {
     "vendedor com nota baixa": 2,
-    "não é CD nem vinil": 3,
     "anúncio suspeito": 9,
-    "outra banda": 37
+    "não é CD nem vinil": 3,
+    "outra banda": 36
    }
   },
   "bad-brains": {
@@ -4719,9 +4719,9 @@
    "ofertas": 1,
    "descartes": {
     "outra banda": 24,
-    "disco fora da discografia": 22,
+    "disco fora da discografia": 21,
     "não é CD nem vinil": 18,
-    "anúncio suspeito": 14,
+    "anúncio suspeito": 15,
     "vendedor com nota baixa": 3
    }
   },
@@ -4804,8 +4804,8 @@
    "descartes": {
     "disco fora da discografia": 17,
     "vendedor com nota baixa": 13,
-    "outra banda": 1,
     "preço fora da faixa": 1,
+    "outra banda": 1,
     "não é CD nem vinil": 18
    }
   },
@@ -4911,17 +4911,17 @@
    "ofertas": 0,
    "descartes": {
     "disco fora da discografia": 12,
-    "outra banda": 34,
-    "anúncio suspeito": 25,
+    "outra banda": 33,
+    "anúncio suspeito": 26,
     "não é CD nem vinil": 17
    }
   },
   "as-mercenarias": {
-   "anuncios_vistos": 240,
+   "anuncios_vistos": 239,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "outra banda": 240
+    "outra banda": 239
    }
   },
   "metallica": {
@@ -4942,12 +4942,12 @@
    "produtos": 9,
    "ofertas": 9,
    "descartes": {
-    "anúncio suspeito": 72,
+    "anúncio suspeito": 73,
     "preço fora da faixa": 9,
-    "disco fora da discografia": 34,
-    "vendedor com nota baixa": 13,
-    "outra banda": 85,
-    "não é CD nem vinil": 29
+    "disco fora da discografia": 32,
+    "vendedor com nota baixa": 14,
+    "outra banda": 86,
+    "não é CD nem vinil": 28
    }
   },
   "os-mutantes": {
@@ -4962,11 +4962,11 @@
    }
   },
   "nacao-zumbi": {
-   "anuncios_vistos": 198,
+   "anuncios_vistos": 200,
    "produtos": 1,
    "ofertas": 1,
    "descartes": {
-    "outra banda": 144,
+    "outra banda": 146,
     "disco fora da discografia": 7,
     "anúncio suspeito": 34,
     "não é CD nem vinil": 5
@@ -4985,7 +4985,7 @@
    }
   },
   "nirvana": {
-   "anuncios_vistos": 130,
+   "anuncios_vistos": 131,
    "produtos": 1,
    "ofertas": 2,
    "descartes": {
@@ -4993,7 +4993,7 @@
     "anúncio suspeito": 51,
     "outra banda": 14,
     "vendedor com nota baixa": 4,
-    "não é CD nem vinil": 48
+    "não é CD nem vinil": 49
    }
   },
   "ozzy-osbourne": {
@@ -5002,10 +5002,10 @@
    "ofertas": 4,
    "descartes": {
     "vendedor com nota baixa": 12,
-    "outra banda": 48,
     "disco fora da discografia": 9,
-    "não é CD nem vinil": 42,
-    "anúncio suspeito": 54,
+    "outra banda": 48,
+    "não é CD nem vinil": 41,
+    "anúncio suspeito": 55,
     "preço fora da faixa": 4
    }
   },
@@ -5018,37 +5018,37 @@
    }
   },
   "os-paralamas-do-sucesso": {
-   "anuncios_vistos": 193,
+   "anuncios_vistos": 194,
    "produtos": 2,
    "ofertas": 2,
    "descartes": {
     "anúncio suspeito": 14,
     "disco fora da discografia": 39,
     "vendedor com nota baixa": 44,
-    "outra banda": 67,
+    "outra banda": 68,
     "não é CD nem vinil": 13
    }
   },
   "patti-smith": {
-   "anuncios_vistos": 219,
+   "anuncios_vistos": 218,
    "produtos": 1,
    "ofertas": 1,
    "descartes": {
-    "outra banda": 179,
+    "outra banda": 178,
     "não é CD nem vinil": 11,
     "anúncio suspeito": 24
    }
   },
   "pearl-jam": {
-   "anuncios_vistos": 311,
+   "anuncios_vistos": 312,
    "produtos": 3,
    "ofertas": 4,
    "descartes": {
-    "não é CD nem vinil": 37,
-    "disco fora da discografia": 19,
-    "outra banda": 31,
+    "não é CD nem vinil": 36,
+    "disco fora da discografia": 18,
+    "outra banda": 30,
     "vendedor com nota baixa": 25,
-    "anúncio suspeito": 163
+    "anúncio suspeito": 167
    }
   },
   "pink-floyd": {
@@ -5065,34 +5065,34 @@
    }
   },
   "pitty": {
-   "anuncios_vistos": 90,
+   "anuncios_vistos": 95,
    "produtos": 1,
    "ofertas": 1,
    "descartes": {
     "anúncio suspeito": 35,
     "disco fora da discografia": 4,
-    "outra banda": 30,
+    "outra banda": 35,
     "preço fora da faixa": 4,
     "vendedor com nota baixa": 3,
     "não é CD nem vinil": 10
    }
   },
   "pixies": {
-   "anuncios_vistos": 326,
+   "anuncios_vistos": 328,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
     "outra banda": 286,
-    "anúncio suspeito": 31,
+    "anúncio suspeito": 33,
     "não é CD nem vinil": 9
    }
   },
   "plebe-rude": {
-   "anuncios_vistos": 185,
+   "anuncios_vistos": 189,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "outra banda": 182,
+    "outra banda": 186,
     "vendedor com nota baixa": 3
    }
   },
@@ -5101,8 +5101,8 @@
    "produtos": 2,
    "ofertas": 2,
    "descartes": {
-    "não é CD nem vinil": 298,
-    "outra banda": 134,
+    "não é CD nem vinil": 301,
+    "outra banda": 131,
     "anúncio suspeito": 18,
     "disco fora da discografia": 38,
     "preço fora da faixa": 2
@@ -5120,14 +5120,14 @@
    }
   },
   "rage-against-the-machine": {
-   "anuncios_vistos": 63,
+   "anuncios_vistos": 64,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
     "não é CD nem vinil": 9,
     "disco fora da discografia": 2,
     "anúncio suspeito": 28,
-    "outra banda": 24
+    "outra banda": 25
    }
   },
   "raimundos": {
@@ -5159,8 +5159,8 @@
    "descartes": {
     "vendedor com nota baixa": 4,
     "anúncio suspeito": 24,
-    "disco fora da discografia": 2,
     "outra banda": 30,
+    "disco fora da discografia": 2,
     "não é CD nem vinil": 1
    }
   },
@@ -5239,8 +5239,8 @@
    "produtos": 1,
    "ofertas": 1,
    "descartes": {
-    "outra banda": 57,
-    "disco fora da discografia": 3,
+    "outra banda": 56,
+    "disco fora da discografia": 4,
     "anúncio suspeito": 1
    }
   },
@@ -5258,8 +5258,8 @@
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "não é CD nem vinil": 2,
     "anúncio suspeito": 16,
+    "não é CD nem vinil": 2,
     "outra banda": 102
    }
   },
