@@ -98,4 +98,4 @@ Para quem pega o disco hoje: a edição remasterizada de 1998 traz "Total Eclips
 
 ## Vira presente
 
-Tem fã de metal na lista de Natal? O lobo separou [presentes de rock por faixa de preço](/presentes/?de=pedrada#kits), do amigo secreto de até R$ 50 ao kit caprichado. Cada item abre na loja onde estava mais barato.
+Tem fã de metal na lista de Natal? O lobo separou [presentes de rock por faixa de preço](/presentes/?de=pedrada#kits), do amigo secreto ao kit caprichado. Cada item abre na loja onde estava mais barato.

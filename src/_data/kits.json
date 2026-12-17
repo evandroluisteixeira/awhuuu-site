@@ -6,14 +6,15 @@
   "kits": [
     {
       "nome": "Amigo secreto",
-      "faixa": "até R$ 50",
+      "faixa": "até R$ 100",
       "texto": "O primeiro disco dos Beatles em CD e um detalhe de couro para o pulso.",
       "itens": [
         {
           "nome": "CD Please Please Me, dos Beatles",
           "loja": "Mercado Livre",
           "rotulo": "CD",
-          "preco": 35,
+          "preco": 77,
+          "precos_em": "17/12/2026",
           "url": "p:the-beatles-please-please-me",
           "imagem": "https://m.media-amazon.com/images/I/81eir5QTKhL._SL500_.jpg"
         },
