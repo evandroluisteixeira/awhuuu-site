@@ -6,7 +6,7 @@ rotulo: "A matilha"
 descricao: "Quem assina as matérias do Awhuuu!: o editor e os personagens da casa."
 ---
 <p>{{ assinaturas.chamada }}</p>
-<p><strong>{{ assinaturas.aviso }}</strong></p>
+<p><strong>{{ assinaturas.aviso | safe }}</strong></p>
 {% for a in assinaturas.pessoas %}
 <section class="quem{% if a.foto %} com-foto{% endif %}" id="{{ a.id }}">
   {% if a.foto %}<img class="quem-foto" src="{{ a.foto }}" alt="{{ a.foto_alt or a.nome }}" width="480" height="640">{% endif %}
