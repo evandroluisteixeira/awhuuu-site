@@ -81,7 +81,7 @@
       setTimeout(function () {
         var s = SEG[idx], res = document.getElementById("rb-resultado");
         if (s.v > 0) {
-          if (window.Palhetas) Palhetas.ganha("roleta-premio", { valor: s.v });
+          if (window.Palhetas) Palhetas.ganha("roleta-premio", { valor: s.v, bonus: true });
           res.textContent = "+" + s.v + " palhetas na carteira!";
         } else {
           res.textContent = "A roda girou em falso... desta vez, nada.";

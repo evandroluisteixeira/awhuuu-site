@@ -202,11 +202,36 @@
   function girar() {
     if (est.girando || !est.alvo || !P) return;
     var item = "roleta-" + est.ficha;
+    var res = document.getElementById("rol-resultado");
+    var CS = window.ContaSync;
+    if (CS && CS.logado()) {
+      // Com conta, quem sorteia e paga é o servidor (girar_roleta, 0006). A roda só anima até a casa sorteada.
+      if (!P.pode(item)) { atualiza(); return; }
+      est.girando = true; atualiza(); if (musica) musica.volume = 0.07;
+      res.textContent = "A roda gira…";
+      CS.girar(est.ficha, est.alvo).then(function (d) {
+        if (!d || !d.ok) {
+          est.girando = false; est.serie = 0; if (musica) musica.volume = 0.22;
+          res.textContent = d && d.motivo === "teto-do-dia" ? "O teto de ganhos de hoje já fechou: a roda descansa até amanhã, e sua ficha ficou com você."
+            : "A roda emperrou e nenhuma palheta saiu. Tenta de novo em um instante.";
+          atualiza(); return;
+        }
+        anima(d.casa, { premio: d.premio, pago: d.pago });
+      }, function () {
+        est.girando = false; est.serie = 0; if (musica) musica.volume = 0.22;
+        res.textContent = "Sem conexão com a sua conta agora: nenhuma palheta saiu. Tenta de novo em um instante.";
+        atualiza();
+      });
+      return;
+    }
     if (!P.gasta(item)) { atualiza(); return; }
     est.girando = true; atualiza(); if (musica) musica.volume = 0.07;
-    var res = document.getElementById("rol-resultado");
     res.textContent = "A roda gira…";
-    var idx = Math.floor(Math.random() * 12), seg = SEG[idx];
+    anima(Math.floor(Math.random() * 12), null);
+  }
+  // servidor: { premio, pago } quando a conta sorteou; null quando o sorteio foi no aparelho.
+  function anima(idx, servidor) {
+    var seg = SEG[idx];
     var centro = idx * 30 + 15;
     var alvoRot = Math.ceil((est.rot + 1) / 360) * 360 + 360 * 5 + (360 - centro);
     var ini = est.rot, delta = alvoRot - ini, t0 = null, DUR = 5200, ultimoSeg = -1;
@@ -223,15 +248,18 @@
         giraEl.classList.toggle("rol-brilha", !!(segAtual && premioDe(est.alvo, segAtual, est.ficha) > 0));
         if (p > 0.86) giraEl.classList.add("rol-quase");
       }
-      if (p < 1) requestAnimationFrame(passo); else fim(idx, seg);
+      if (p < 1) requestAnimationFrame(passo); else fim(idx, seg, servidor);
     }
     requestAnimationFrame(passo);
   }
-  function fim(idx, seg) {
+  function fim(idx, seg, servidor) {
     est.girando = false;
     var res = document.getElementById("rol-resultado");
     var premio = premioDe(est.alvo, seg, est.ficha), pago = 0, teto = false;
-    if (premio > 0) {
+    if (servidor) {
+      premio = servidor.premio; pago = servidor.pago; teto = pago < premio;
+      if (pago > 0) P.aviso("+" + pago, "Prêmio da Roleta da Matilha", teto);
+    } else if (premio > 0) {
       var r = P.ganha("roleta-premio", { valor: premio, rotulo: "Prêmio da Roleta da Matilha" });
       pago = r && r.pago ? r.pago : 0; teto = pago < premio;
     }

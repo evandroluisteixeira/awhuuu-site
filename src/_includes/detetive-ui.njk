@@ -12,5 +12,7 @@
 <script src="/js/jogo-kit.js?v={{ versao }}"></script>
 <script>window.PALHETA_ICONE="/img/palheta.svg";</script>
 <script src="/js/palhetas.js?v={{ versao }}"></script>
+<script>window.AW_SUPABASE=window.AW_SUPABASE||{url:{{ clube.formulario.supabase_url | dump | safe }},chave:{{ clube.formulario.chave_publica | dump | safe }}};</script>
+<script src="/js/conta-sync.js?v={{ versao }}"></script>
 <script src="/js/detetive.js?v={{ versao }}"></script>
 <script src="/js/detetive-guia.js?v={{ versao }}"></script>

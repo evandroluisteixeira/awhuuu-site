@@ -69,6 +69,20 @@
   function anota(e, q, rotulo) { e.extrato.unshift({ q: q, r: rotulo, t: Date.now() }); if (e.extrato.length > 40) e.extrato.length = 40; }
 
   var ouvintes = [];
+  // Fila para a Conta da Matilha (0006, Claude 14/12): com conta ligada neste aparelho, cada ganho e gasto
+  // vira um evento que o conta-sync.js manda ao servidor (ganhar/gastar), que confere as regras e manda no saldo.
+  // Sem conta, nada entra na fila. Na prévia, nunca.
+  var FILA = "awhuuu-fila-conta", ATIVA = "awhuuu-conta-ativa";
+  function enfileira(ev) {
+    if (PREVIA) return;
+    try {
+      if (!localStorage.getItem(ATIVA)) return;
+      var f = JSON.parse(localStorage.getItem(FILA) || "[]");
+      ev.id = Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 8);
+      f.push(ev); if (f.length > 200) f = f.slice(-200);
+      localStorage.setItem(FILA, JSON.stringify(f));
+    } catch (x) {}
+  }
   function avisa(e) { ouvintes.forEach(function (f) { try { f(e.saldo, e); } catch (x) {} }); }
   window.addEventListener("storage", function (ev) { if (ev.key === CHAVE) avisa(le()); });
 
@@ -83,6 +97,11 @@
     var q = r.base + (r.bonus ? r.bonus(ctx) : 0);
     if (acao === "sequencia") q = ctx.valor | 0;
     if (q <= 0) return { pago: 0, motivo: "zero" };
+    // vai para a conta antes do teto local: o teto que vale para a conta é o do servidor.
+    // O prêmio da roleta não entra: com conta, quem gira é o servidor (girar_roleta).
+    // A Roleta Bônus (fim de partida) vai ao servidor como "roleta-bonus"; a Roleta da Matilha logada já sorteia no servidor.
+    if (acao === "roleta-premio" && ctx.bonus) enfileira({ k: "g", acao: "roleta-bonus", ref: null, valor: q });
+    else if (acao !== "roleta-premio" && !ctx.servidor) enfileira({ k: "g", acao: acao, ref: ctx.chave || null, valor: q });
     var resta = TETO_DIA - e.ganhoDia;
     if (resta <= 0) return { pago: 0, motivo: "teto-do-dia" };
     q = Math.min(q, resta);
@@ -133,6 +152,7 @@
     var e = le();
     if (g.tipo === "permanente" && e.destraves[item + ":" + id]) return true; // já é seu
     if (e.saldo < g.preco) return false;
+    if (!/^roleta-/.test(item)) enfileira({ k: "s", item: item, ref: id == null ? null : String(id) });
     e.saldo -= g.preco;
     if (g.tipo === "permanente") e.destraves[item + ":" + id] = hojeBR();
     if (g.preco > 0) anota(e, -g.preco, rotulo || g.rotulo);

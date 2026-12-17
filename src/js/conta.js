@@ -1,15 +1,17 @@
 // Conta da Matilha — fase 1 (14/12/2026, Muse).
-// Login por link mágico (Supabase Auth), migração suave do aparelho, espelho dos
-// movimentos locais via RPC movimenta() e reconciliação com o servidor mandando.
+// Login por link mágico (Supabase Auth) e migração suave do aparelho (migrar_aparelho, 0006).
+// Ganhos, gastos e a cópia do saldo da conta para o aparelho ficam com o conta-sync.js (Claude, 14/12),
+// que roda em todas as páginas de jogo; o servidor confere as regras e manda no saldo.
 // Sem login, nada muda: a carteira local segue como sempre foi.
-// Carrega na página da Carteira (palhetas.njk), depois de palhetas.js.
+// Carrega na página da Carteira (palhetas.njk), depois de palhetas.js e conta-sync.js.
 (function () {
   "use strict";
   var box = document.getElementById("conta-matilha");
   if (!box || !window.AW_SUPABASE || !window.supabase) return;
-  var sb = window.supabase.createClient(window.AW_SUPABASE.url, window.AW_SUPABASE.chave);
+  var CS = window.ContaSync;
+  var sb = (CS && CS._sb && CS._sb()) || window.supabase.createClient(window.AW_SUPABASE.url, window.AW_SUPABASE.chave);
   var P = window.Palhetas;
-  var sessao = null, sincronizando = false, ultimoEspelho = 0;
+  var sessao = null;
   function esc(t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function le(k, pad) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? pad : v; } catch (e) { return pad; } }
 
@@ -51,10 +53,13 @@
       (extrato.length ? '<table class="plt-tabela plt-extrato">' + extrato.map(function (x) { return '<tr class="' + (x.delta < 0 ? "menos" : "") + '"><td>' + esc(x.rotulo) + '</td><td>' + (x.delta > 0 ? "+" : "−") + Math.abs(x.delta) + '</td></tr>'; }).join("") + '</table>' : '<p class="miudo">Nada ainda por aqui.</p>') +
       '<p class="botoes"><button type="button" class="botao contorno" id="conta-sair">Sair da conta</button> <button type="button" class="botao contorno" id="conta-excluir">Apagar minha conta</button></p>' +
       '<p class="miudo">Sair não apaga nada: suas palhetas continuam neste aparelho e na conta. Apagar é pra sempre — some nome, palhetas, selos e destraves.</p>';
-    document.getElementById("conta-sair").onclick = function () { sb.auth.signOut().then(function () { location.reload(); }); };
+    document.getElementById("conta-sair").onclick = function () {
+      var antes = CS ? CS.sincroniza() : Promise.resolve();
+      antes.then(function () { return sb.auth.signOut(); }).then(function () { if (CS) CS._liga(null); location.reload(); });
+    };
     document.getElementById("conta-excluir").onclick = function () {
       if (!confirm("Apagar minha conta apaga nome, e-mail, palhetas, selos e destraves, de verdade e pra sempre. Confirma?")) return;
-      sb.rpc("excluir_conta").then(function () { sb.auth.signOut().then(function () { location.reload(); }); });
+      sb.rpc("excluir_conta").then(function () { sb.auth.signOut().then(function () { if (CS) CS._liga(null); location.reload(); }); });
     };
   }
 
@@ -83,42 +88,18 @@
     if (palpiteCopa) s.push("profeta");
     return s;
   }
+  // Uma vez por conta (o servidor garante): saldo, destraves e selos do aparelho vão para a conta.
+  // O saldo entra com limite de 60 por dia desde 12/12 (o mesmo teto que o aparelho sempre teve).
   function migra(uid) {
     var chaveFlag = "awhuuu-conta-migrado-" + uid;
     if (localStorage.getItem(chaveFlag)) return Promise.resolve(false);
     var est = P ? P.estado() : { saldo: 0, destraves: [] };
-    var passos = [];
-    if (est.saldo > 0) passos.push(sb.rpc("movimenta", { p_delta: est.saldo, p_rotulo: "Migração do aparelho", p_chave: "migracao-local" }));
-    var sl = selosLocais();
-    if (sl.length) passos.push(sb.from("selos_conta").upsert(sl.map(function (x) { return { usuario: uid, selo: x }; }), { onConflict: "usuario,selo", ignoreDuplicates: true }));
-    if (est.destraves && est.destraves.length) passos.push(sb.from("destraves_conta").upsert(est.destraves.map(function (x) { return { usuario: uid, item: x }; }), { onConflict: "usuario,item", ignoreDuplicates: true }));
-    return Promise.all(passos).then(function () { try { localStorage.setItem(chaveFlag, "1"); } catch (e) {} return true; });
-  }
-
-  // ---------- reconciliação: o servidor manda ----------
-  function reconcilia(carteira) {
-    if (!P) return;
-    var bruto = le("awhuuu-palhetas", null); if (!bruto) return;
-    if (bruto.saldo === carteira.saldo && bruto.ganhoDia === carteira.ganho_dia) return;
-    sincronizando = true;
-    bruto.saldo = carteira.saldo; bruto.total = Math.max(bruto.total || 0, carteira.total_ganho);
-    bruto.ganhoDia = carteira.ganho_dia; bruto.dia = carteira.dia;
-    try { localStorage.setItem("awhuuu-palhetas", JSON.stringify(bruto)); } catch (e) {}
-    document.querySelectorAll("[data-palhetas]").forEach(function (el) { if (P.selo) P.selo(el); });
-    var big = document.getElementById("plt-saldo"); if (big) big.textContent = carteira.saldo;
-    sincronizando = false;
-  }
-
-  // ---------- espelho: cada movimento local vira um movimento na conta ----------
-  function ligaEspelho() {
-    if (!P || !P.ouve) return;
-    P.ouve(function (saldo, e) {
-      if (!sessao || sincronizando || !e || !e.extrato || !e.extrato.length) return;
-      var head = e.extrato[0];
-      if (!head || head.t === ultimoEspelho) return;
-      ultimoEspelho = head.t;
-      sb.rpc("movimenta", { p_delta: head.q, p_rotulo: head.r, p_chave: "mov-" + head.t + "-" + head.q }).then(function () {}, function () {});
-    });
+    return sb.rpc("migrar_aparelho", { p_saldo: est.saldo || 0, p_destraves: est.destraves || [], p_selos: selosLocais() })
+      .then(function (r) {
+        if (r.error) throw r.error;
+        try { localStorage.setItem(chaveFlag, "1"); localStorage.removeItem("awhuuu-fila-conta"); } catch (e) {}
+        return r.data;
+      });
   }
 
   // ---------- fluxo principal ----------
@@ -129,6 +110,8 @@
     sb.rpc("entrar", { p_nome: nome || null }).then(function () {
       return migra(uid);
     }).then(function () {
+      if (CS) { CS._liga(sessao); return CS.sincroniza(); }
+    }).then(function () {
       return Promise.all([
         sb.from("perfis").select("*").eq("id", uid).single(),
         sb.from("carteiras").select("*").eq("usuario", uid).single(),
@@ -138,9 +121,7 @@
       ]);
     }).then(function (rs) {
       if (rs[0].data && rs[1].data) {
-        reconcilia(rs[1].data);
         pintaArea(rs[0].data, rs[1].data, (rs[2].data || []), (rs[3].data || []), (rs[4].data || []));
-        ligaEspelho();
       } else pintaConvite("Entrei, mas não achei sua conta. Tenta sair e entrar de novo.");
     }).catch(function () { pintaConvite("Algo tropeçou ao carregar sua conta. Tenta de novo em um instante."); });
   }
