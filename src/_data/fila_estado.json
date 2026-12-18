@@ -818,6 +818,31 @@
    "situacao": "no_buffer",
    "buffer": "6b249d7f4487d8c96918e879",
    "em": "2026-12-17T23:42-03:00"
+  },
+  "materia:eutha:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b255f55a03edf1240c62518",
+   "em": "2026-12-18T13:29-03:00"
+  },
+  "achado:choker-spikes:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b255f55b0080467bdb74dbb",
+   "em": "2026-12-18T13:29-03:00"
+  },
+  "avulso:20261221T1930:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b255f56b0080467bdb75333",
+   "em": "2026-12-18T13:29-03:00"
+  },
+  "avulso:20261222T1900:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b255f57a836adf36fa8f292",
+   "em": "2026-12-18T13:29-03:00"
+  },
+  "achado:warren-zevon-excitable-boy:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b255f58b0080467bdb7536a",
+   "em": "2026-12-18T13:29-03:00"
   }
  }
 }
