@@ -881,6 +881,74 @@
    ],
    "titulo": "Keith Moon e o carro na piscina",
    "capa_ms": 1500
+  },
+  {
+   "id": "avulso:20261222T1900:instagram",
+   "quando": "2026-12-22T19:00",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "Nova York, 15 de outubro de 2006. O CBGB perde a briga do aluguel, a Patti Smith fecha a porta com mais de três horas de show e o endereço vira loja de grife. O rock não morreu: foi despejado. O Morto-Vivo conta 🐺\n\nEpisódio inteiro no Spotify e a matéria completa no link da bio.\nFotos: Wikimedia Commons (créditos no vídeo). Ilustração feita com IA.\n\n#cbgb #punk #ramones #pattismith #podcast #historiasdorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep01-cbgb-corte.mp4"
+   ],
+   "capa_ms": 1500
+  },
+  {
+   "id": "avulso:20261222T1900:facebook",
+   "quando": "2026-12-22T19:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "Nova York, 15 de outubro de 2006. O CBGB perde a briga do aluguel, a Patti Smith fecha a porta com mais de três horas de show e o endereço vira loja de grife. O rock não morreu: foi despejado. O Morto-Vivo conta 🐺\n\n🎧 Episódio inteiro: https://open.spotify.com/show/2JeeaSV9sMZ1eLAnBxZ4au\n📖 A matéria: https://awhuuu.com.br/rota-666/cbgb/\nFotos: Wikimedia Commons (créditos no vídeo). Ilustração feita com IA.\n\n#cbgb #punk #ramones #pattismith #podcast #historiasdorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep01-cbgb-corte.mp4"
+   ],
+   "capa_ms": 1500
+  },
+  {
+   "id": "avulso:20261222T1930:tiktok",
+   "quando": "2026-12-22T19:30",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Nova York, 15 de outubro de 2006. O CBGB perde a briga do aluguel, a Patti Smith fecha a porta com mais de três horas de show e o endereço vira loja de grife. O rock não morreu: foi despejado. O Morto-Vivo conta 🐺 Episódio inteiro e a matéria no link do perfil. Fotos: Wikimedia Commons (créditos no vídeo). Ilustração feita com IA. #cbgb #punk #ramones #pattismith #podcast #historiasdorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep01-cbgb-corte.mp4"
+   ],
+   "titulo": "O CBGB foi despejado",
+   "capa_ms": 1500
+  },
+  {
+   "id": "avulso:20261226T1900:instagram",
+   "quando": "2026-12-26T19:00",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "O céu azul que era erro de impressão, uma van cheia de freiras e um conserto de 666 libras. A capa e a lenda do azar de The Number of the Beast, do Iron Maiden. O Morto-Vivo conta 🐺\n\nEpisódio inteiro no Spotify e a matéria completa no link da bio.\nCapa original de Derek Riggs. Ilustração do Morto-Vivo feita com IA.\n\n#ironmaiden #thenumberofthebeast #heavymetal #podcast #historiasdorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep03-number-of-the-beast-corte.mp4"
+   ],
+   "capa_ms": 1500
+  },
+  {
+   "id": "avulso:20261226T1900:facebook",
+   "quando": "2026-12-26T19:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "O céu azul que era erro de impressão, uma van cheia de freiras e um conserto de 666 libras. A capa e a lenda do azar de The Number of the Beast, do Iron Maiden. O Morto-Vivo conta 🐺\n\n🎧 Episódio inteiro: https://open.spotify.com/show/2JeeaSV9sMZ1eLAnBxZ4au\n📖 A matéria: https://awhuuu.com.br/pedrada-do-dia/the-number-of-the-beast/\nCapa original de Derek Riggs. Ilustração do Morto-Vivo feita com IA.\n\n#ironmaiden #thenumberofthebeast #heavymetal #podcast #historiasdorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep03-number-of-the-beast-corte.mp4"
+   ],
+   "capa_ms": 1500
+  },
+  {
+   "id": "avulso:20261226T1930:tiktok",
+   "quando": "2026-12-26T19:30",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "O céu azul que era erro de impressão, uma van cheia de freiras e um conserto de 666 libras. A capa e a lenda do azar de The Number of the Beast, do Iron Maiden. O Morto-Vivo conta 🐺 Episódio inteiro e a matéria no link do perfil. Capa original de Derek Riggs. Ilustração do Morto-Vivo feita com IA. #ironmaiden #thenumberofthebeast #heavymetal #podcast #historiasdorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep03-number-of-the-beast-corte.mp4"
+   ],
+   "titulo": "A capa e o azar do Number of the Beast",
+   "capa_ms": 1500
   }
  ]
 }

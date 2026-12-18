@@ -36,6 +36,8 @@ FPS = 30
 CORRIGE = {
     'ravem': 'lá vem', 'Roque': 'rock', 'roque': 'rock', "Hermann's": "Herman's", 'continental': 'Continental',
     'Honcos': "Ronko's", 'arrum': 'Awhuuu!', 'Morto Vivo': 'Morto-Vivo', 'morto vivo': 'Morto-Vivo',
+    'Sibidibi': 'CBGB', 'Patty': 'Patti', 'Rabones': 'Ramones', 'Healy Crystal': 'Hilly Kristal', 'Healy': 'Hilly',
+    'Morte vivo': 'Morto-Vivo', 'Morte Vivo': 'Morto-Vivo', 'Ed': 'Eddie', 'Burt': 'Birch', 'concerto': 'conserto', 'Aluguel': 'aluguel',
 }
 
 
