@@ -42,12 +42,17 @@ descricao: A carteira de Palhetas, a moeda dos jogos do Awhuuu!. Ganhe jogando e
       <tr><td>Ficha completa de personagem, para sempre</td><td>30</td></tr>
       <tr><td>Arte da casa para baixar</td><td>20</td></tr>
       <tr><td>Dica extra no Detetive Musical</td><td>8</td></tr>
+      <tr><td>Papel de parede da Matilha (na Loja, com conta)</td><td>100</td></tr>
+      <tr><td>Cor do nome no ranking (na Loja, com conta)</td><td>200</td></tr>
+      <tr><td>Título no perfil (na Loja, com conta)</td><td>300</td></tr>
     </table>
     <p class="miudo">Nada essencial é pago: todo jogo se joga inteiro sem gastar.</p>
 
     <h2 class="rotulo">Vitrine</h2>
     <p class="miudo">O que se destrava aqui fica seu para sempre neste aparelho.</p>
     <div data-vitrine></div>
+
+    <div id="loja-matilha"></div>
 
     <h2 class="rotulo">Extrato</h2>
     <table class="plt-tabela plt-extrato" id="plt-extrato"><tr><td>Nada ainda. Termine uma partida para ganhar as primeiras.</td><td></td></tr></table>
@@ -63,6 +68,7 @@ descricao: A carteira de Palhetas, a moeda dos jogos do Awhuuu!. Ganhe jogando e
 <script>window.AW_SUPABASE={url:{{ clube.formulario.supabase_url | dump | safe }},chave:{{ clube.formulario.chave_publica | dump | safe }}};</script>
 <script src="/js/conta-sync.js?v={{ versao }}"></script>
 <script src="/js/conta.js?v={{ versao }}"></script>
+<script src="/js/loja.js?v={{ versao }}"></script>
 <script>
 (function () {
   var P = window.Palhetas; if (!P) return;

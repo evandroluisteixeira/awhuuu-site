@@ -42,7 +42,7 @@
     var nomesSelos = { "primeiro-uivo": "Primeiro uivo", "pe-na-estrada": "Pé na estrada", "lenda-da-666": "Lenda da 666", "memoria-de-lobo": "Memória de lobo", "rei-do-beco": "Rei do beco", "campeao-do-beco": "Campeão do beco", "estilista": "Estilista da Matilha", "travessia": "Travessia do deserto", "mao-quente": "Mão quente", "eleitor": "Eleitor da Copa", "profeta": "Profeta" };
     box.innerHTML =
       '<h2 class="rotulo">Minha Matilha</h2>' +
-      '<p class="chamada-pag"><b>A casa é sua, ' + esc(perfil.nome_exibicao) + '.</b> Saldo, selos, destraves e o que a lua trouxer — guardados na sua conta.</p>' +
+      '<p class="chamada-pag"><b>A casa é sua, <span id="conta-nome-vitrine">' + esc(perfil.nome_exibicao) + '</span>.</b> Saldo, selos, destraves e o que a lua trouxer — guardados na sua conta.</p>' +
       '<div class="plt-saldo"><b>' + carteira.saldo + '</b><span>' + (carteira.saldo === 1 ? "palheta na conta" : "palhetas na conta") + '</span></div>' +
       '<p class="miudo">Hoje na conta: ' + carteira.ganho_dia + ' de 60 ganhas. Total de todos os tempos: ' + carteira.total_ganho + '.</p>' +
       '<h3 class="rotulo">Selos na conta</h3>' +
@@ -57,6 +57,15 @@
       var antes = CS ? CS.sincroniza() : Promise.resolve();
       antes.then(function () { return sb.auth.signOut(); }).then(function () { if (CS) CS._liga(null); location.reload(); });
     };
+    // Vitrine da Loja: título e cor de quem comprou (rpc vitrine_matilha, sem login pra ler).
+    sb.rpc("vitrine_matilha").then(function (r) {
+      var alvo = document.getElementById("conta-nome-vitrine");
+      if (!alvo || !r.data) return;
+      var meu = r.data.filter(function (x) { return x.nome === perfil.nome_exibicao; })[0];
+      if (!meu) return;
+      if (meu.cor) alvo.style.color = meu.cor;
+      if (meu.titulo) alvo.insertAdjacentHTML("afterend", ' <span class="miudo">· ' + esc(meu.titulo) + "</span>");
+    }).catch(function () {});
     document.getElementById("conta-excluir").onclick = function () {
       if (!confirm("Apagar minha conta apaga nome, e-mail, palhetas, selos e destraves, de verdade e pra sempre. Confirma?")) return;
       sb.rpc("excluir_conta").then(function () { sb.auth.signOut().then(function () { if (CS) CS._liga(null); location.reload(); }); });

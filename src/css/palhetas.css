@@ -42,3 +42,12 @@
 .dtv-sua{font:700 12px var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--sepia)}
 .dtv-confirma{font-size:.9rem;margin:0 0 8px!important}
 .dtv-vazio{border:1px dashed var(--linha);padding:10px 12px}
+
+/* Loja da Matilha (17/12/2026) */
+.lj-linha{margin:10px 0 4px}
+.lj-input{width:100%;max-width:340px;padding:9px 10px;background:#0a0a0a;border:1px solid var(--linha);color:inherit;font:inherit}
+.lj-chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.lj-chip{border:1px solid var(--linha);background:#181818;color:inherit;padding:6px 10px;cursor:pointer;font:inherit;font-size:.85em}
+.lj-chip:hover{border-color:var(--sepia)}
+.lj-cor i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.lj-msg{border:1px solid var(--sepia);padding:8px 10px}

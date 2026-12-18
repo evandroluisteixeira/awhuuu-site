@@ -42,7 +42,11 @@
   // id: { preco, rotulo, tipo: "consumo" (some ao usar) | "permanente" (fica do jogador) }
   var TABELA_GASTO = {
     "jukebox-play":     { preco: 0, rotulo: "Tocar uma faixa no jukebox", tipo: "consumo" },
-    "jukebox-rara":     { preco: 0, rotulo: "Destravar faixa rara", tipo: "permanente" },
+    "jukebox-rara":     { preco: 60, rotulo: "Destravar faixa rara", tipo: "permanente" },
+    "titulo-perfil":    { preco: 300, rotulo: "Título no perfil", tipo: "permanente" },
+    "cor-nome":         { preco: 200, rotulo: "Cor do nome", tipo: "permanente" },
+    "papel-parede":     { preco: 100, rotulo: "Papel de parede da Matilha", tipo: "permanente" },
+    "voto-copa":        { preco: 150, rotulo: "Voto especial da Copa", tipo: "permanente" },
     "estrada-continuar":{ preco: 15, rotulo: "Continuar na Estrada 666", tipo: "consumo" },
     "quadrinho-cap":    { preco: 45, rotulo: "Capítulo do quadrinho", tipo: "permanente" },
     "ficha-completa":   { preco: 30, rotulo: "Ficha completa de personagem", tipo: "permanente" },
