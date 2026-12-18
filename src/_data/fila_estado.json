@@ -853,6 +853,21 @@
    "situacao": "no_buffer",
    "buffer": "6b259be9025ce1998cb6bba9",
    "em": "2026-12-18T17:47-03:00"
+  },
+  "avulso:20261221T1900:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b25c41e9707a66600545f8f",
+   "em": "2026-12-18T20:39-03:00"
+  },
+  "avulso:20261223T1900:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b25c41ef769fff11513e318",
+   "em": "2026-12-18T20:39-03:00"
+  },
+  "avulso:20261226T1930:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b25c41f2b6ec5ec4947aa4f",
+   "em": "2026-12-18T20:39-03:00"
   }
  }
 }
