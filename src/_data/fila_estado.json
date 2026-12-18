@@ -843,6 +843,16 @@
    "situacao": "no_buffer",
    "buffer": "6b255f58b0080467bdb7536a",
    "em": "2026-12-18T13:29-03:00"
+  },
+  "achado:choker-spikes:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b259be854df89886e606695",
+   "em": "2026-12-18T17:47-03:00"
+  },
+  "avulso:20261222T1930:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b259be9025ce1998cb6bba9",
+   "em": "2026-12-18T17:47-03:00"
   }
  }
 }
