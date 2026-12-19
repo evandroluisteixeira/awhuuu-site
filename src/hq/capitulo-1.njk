@@ -1,0 +1,75 @@
+---
+layout: base.njk
+permalink: /hq/capitulo-1/
+publica: "2027-01-19T20:00:00-03:00"
+title: "Capítulo 1: Retalhos — o quadrinho do Awhuuu!"
+descricao: "Capítulo 1 da HQ do Awhuuu!: um enterro que não termina, um show para ninguém num cemitério e uma data que ninguém esperava. 28 quadros para ler no celular."
+capa_social: /img/hq/cap01/social.jpg
+retalhos:
+  - nome: "A terra"
+    quadros:
+      - "Terra caindo sobre o tampo de um caixão; só se veem mãos de trabalho. Legenda: Todo mundo acha que enterro é um fim."
+      - "Escuridão vista de dentro do caixão, fiapos de luz pelas frestas; a terra treme com uma voz que canta lá dentro. Legenda: É um intervalo."
+      - "Noite num cemitério vazio. A terra de uma cova recente se mexe e uma mão sai."
+      - "O Morto-Vivo sentado na beira da própria cova, de costas, terno sujo de terra; ao lado, um microfone antigo de pedestal fincado no chão. Ele diz: Então é assim que se volta."
+  - nome: "O som entre túmulos"
+    quadros:
+      - "Cemitério com lua cheia: a Criatura toca guitarra sentada num túmulo, ligada a um amplificador velho, e o Morto-Vivo canta ao lado dela. Legenda: Cemitério Municipal. Terça-feira, 2h da manhã."
+      - "A Criatura agachada junto ao amplificador, chave de fenda entre os dentes, a mão espalmada no chão sentindo a vibração."
+      - "A Criatura com a guitarra e o Morto-Vivo, que parou de cantar e olha para o nada. Ele diz: Eu ouvi. Já vou."
+      - "Os dois recolhem os cabos e saem entre os túmulos, a guitarra nas costas dela. Legenda: Ninguém aplaudiu. Ninguém precisava."
+  - nome: "O jantar"
+    quadros:
+      - "Salão de jantar elegante; a Vampira ri entre convidados ricos, taças cheias. Legenda: Jantar beneficente. Ela é patrona das artes."
+      - "Close na Vampira sorrindo, os olhos na porta do salão, onde um vulto de terno sujo de terra acaba de entrar."
+      - "O mesmo salão em delírio: taças de líquido escuro, bocas grandes demais e, na parede, um retrato dela com roupa de outro século."
+      - "A Vampira sozinha na varanda, taça na mão, diante da cidade acesa; no vidro da porta, não há reflexo dela. Ela diz: Toda festa acaba. É por isso que eu vou a todas."
+  - nome: "O funerário"
+    quadros:
+      - "Sala de preparação de uma funerária do interior; o agente funerário arruma com cuidado um corpo idoso. Legenda: Funerária Boa Esperança. Faz 22 anos que ele enterra a cidade."
+      - "O agente funerário confere fichas de papel com a testa franzida. Ele diz: Sepultura 114... conferida em março. Conferida."
+      - "Cemitério de dia: ele diante de uma cova aberta, com o caixão aberto e vazio, terra remexida de dentro para fora."
+      - "À noite, na salinha dos fundos, ele sozinho com a ficha e uma bíblia fechada, a mão na tranca da porta. Ele diz baixinho: Defunto não levanta. Levanta não."
+  - nome: "O Lobo"
+    quadros:
+      - "Bar de beira de estrada com luz vermelha; o Lobo toca guitarra num palco de caixotes, alto demais. Legenda: Ele só queria tocar uma música."
+      - "Delírio: o bar vira clareira, a lua enche a janela e o som da guitarra entorta as garrafas."
+      - "Um freguês bêbado põe a mão no ombro do Lobo; a garra dele se abre ao lado do corpo. O Lobo rosna: Tira... a mão..."
+      - "A mão da Criatura pousa firme no braço do Lobo, e ele recua; ao fundo, o Morto-Vivo observa da porta."
+  - nome: "A Doutora"
+    quadros:
+      - "Laboratório de universidade de madrugada: a Doutora, sozinha, diante de folhas com diagramas estranhos e um osciloscópio ligado. Legenda: Universidade. Departamento de Física. 3h47 da manhã."
+      - "Close nas folhas com órbitas e símbolos e num post-it com um ponto de interrogação; a mão dela segura a caneta. Ela diz: Isto não é um erro de impressão. Erro de impressão não se repete em espiral."
+      - "Ela se inclina para a tela do computador, que mostra uma grade de pontos como um céu de datas."
+      - "A Doutora de costas, diante da porta do laboratório, onde alguém bate três vezes. Ela diz: Eu não espero ninguém. Há três anos eu não espero ninguém."
+  - nome: "A primeira coordenada"
+    quadros:
+      - "Escuridão cheia de pontos de luz; um deles pulsa mais forte."
+      - "Uma cidade pequena sob neve, vista de cima, à noite, com fila na porta de um teatro. Legenda: Iowa. Janeiro."
+      - "A silhueta de um morcego passa contra a lua cheia sobre a cidade."
+      - "De volta ao cemitério: o Morto-Vivo levanta a cabeça diante do microfone, e a Criatura para os dedos nas cordas. Ele diz: Achou. Ela achou a primeira. Legenda: Des Moines. 20 de janeiro de 1982."
+---
+<link rel="stylesheet" href="/css/hq.css?v={{ versao }}">
+<section class="secao hq hq-leitor" style="border-top:0">
+  <div class="faixa">
+    <p class="rotulo"><a href="/hq/">O quadrinho do Awhuuu!</a> · capítulo 1</p>
+    <h1 class="titulo-pag">Retalhos</h1>
+    <p class="chamada-pag">Sete retalhos, fora de ordem. Nada é explicado de propósito: os pedaços se costuram aos poucos, neste capítulo e nos próximos.</p>
+  </div>
+  <div class="hq-tira">
+    {%- for r in retalhos %}
+    <p class="hq-retalho">Retalho {{ loop.index }}</p>
+    {%- set r0 = loop.index0 %}
+    {%- for alt in r.quadros %}
+    {%- set n = r0 * 4 + loop.index %}
+    <img src="/img/hq/cap01/q{{ '0' if n < 10 }}{{ n }}.webp" alt="{{ alt }}" width="1080" height="1350" {% if n > 2 %}loading="lazy"{% endif %} decoding="async">
+    {%- endfor %}
+    {%- endfor %}
+    <p class="hq-fim-cap">Fim do capítulo 1.</p>
+  </div>
+  <div class="faixa">
+    <p class="chamada-pag">A data do último quadro é real. O que aconteceu em Des Moines está contado na matéria <a href="/mondo-bizarro/ozzy-e-o-morcego/">Ozzy e o morcego</a>.</p>
+    <p class="hq-credito">Roteiro e arte do Awhuuu!, com ilustrações feitas com IA a partir das nossas fichas de personagem. <a href="/como-usamos-ia/">Como usamos IA</a>.</p>
+    <p class="hq-fim"><a class="botao" href="/hq/">Conheça a equipe</a> <a class="botao contorno" href="/podcast/">Ouvir o podcast</a></p>
+  </div>
+</section>

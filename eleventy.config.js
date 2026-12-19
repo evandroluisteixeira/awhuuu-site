@@ -76,6 +76,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addGlobalData("eleventyComputed", {
     permalink: (data) => {
       const p = data.page && data.page.inputPath;
+      // páginas com "publica" (capítulos da HQ) só existem a partir da data
+      if (data.publica && !MOSTRAR_FUTURO && new Date(data.publica) > new Date()) return false;
       if (!p || !p.includes("/materias/") || !p.endsWith(".md")) return data.permalink;
       if (data.rascunho) return false;
       if (!MOSTRAR_FUTURO && data.page.date > new Date()) return false;

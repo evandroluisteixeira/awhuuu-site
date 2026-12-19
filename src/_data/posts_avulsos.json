@@ -827,7 +827,7 @@
    "rede": "facebook",
    "tipo": "post",
    "pasta": "janeiro/ozzy-45",
-   "texto": "Há 45 anos, em 20 de janeiro de 1982, em Des Moines, um garoto de 17 anos jogou no palco um morcego que tinha guardado duas semanas no freezer. Ozzy achou que era de borracha e mordeu. A história real, com nome, hospital e conta, é melhor que a lenda.\n\nMondo Bizarro. A história completa: https://awhuuu.com.br/mondo-bizarro/ozzy-e-o-morcego/?de=fb\n\n#ozzyosbourne #heavymetal #awhuuu"
+   "texto": "Há 45 anos, em 20 de janeiro de 1982, em Des Moines, um garoto de 17 anos jogou no palco um morcego que tinha guardado duas semanas no freezer. Ozzy achou que era de borracha e mordeu. A história real, com nome, hospital e conta, é melhor que a lenda.\n\nOntem, o capítulo 1 do nosso quadrinho terminou exatamente nesta data: https://awhuuu.com.br/hq/capitulo-1/?de=fb\n\nMondo Bizarro. A história completa: https://awhuuu.com.br/mondo-bizarro/ozzy-e-o-morcego/?de=fb\n\n#ozzyosbourne #heavymetal #awhuuu"
   },
   {
    "id": "avulso:20270120T2000:instagram",
@@ -836,7 +836,7 @@
    "tipo": "post",
    "pasta": "janeiro/ozzy-45",
    "ia": true,
-   "texto": "Há 45 anos, em 20 de janeiro de 1982, em Des Moines, um garoto de 17 anos jogou no palco um morcego que tinha guardado duas semanas no freezer. Ozzy achou que era de borracha e mordeu. A história real, com nome, hospital e conta, é melhor que a lenda.\n\nMondo Bizarro. A história completa no link da bio.\n💬 Comenta LOBO e o link chega no seu direct.\n\n#ozzyosbourne #blacksabbath #heavymetal #mondobizarro #awhuuu"
+   "texto": "Há 45 anos, em 20 de janeiro de 1982, em Des Moines, um garoto de 17 anos jogou no palco um morcego que tinha guardado duas semanas no freezer. Ozzy achou que era de borracha e mordeu. A história real, com nome, hospital e conta, é melhor que a lenda.\n\nOntem, o capítulo 1 do nosso quadrinho terminou exatamente nesta data.\n\nMondo Bizarro. A história completa no link da bio.\n💬 Comenta LOBO e o link chega no seu direct.\n\n#ozzyosbourne #blacksabbath #heavymetal #mondobizarro #awhuuu"
   },
   {
    "id": "avulso:20270120T2030:tiktok",
@@ -949,6 +949,45 @@
    ],
    "titulo": "A capa e o azar do Number of the Beast",
    "capa_ms": 1500
+  },
+  {
+   "id": "avulso:20270119T2010:instagram",
+   "quando": "2027-01-19T20:10",
+   "rede": "instagram",
+   "tipo": "post",
+   "pasta": "janeiro/hq-cap01",
+   "ia": true,
+   "texto": "O quadrinho do Awhuuu! começa hoje. Capítulo 1: Retalhos.\n\nUm enterro que não termina. Um show para ninguém num cemitério. Uma festa que vira delírio. Um agente funerário diante de uma cova vazia. Um lobisomem a um fio. Uma pesquisadora diante de folhas que não fecham. E uma data.\n\nAqui vão 8 dos 28 quadros. O fim você só vê no site: link na bio.\n💬 Comenta LOBO e o link chega no seu direct.\n\nIlustrações feitas com IA a partir das nossas fichas de personagem.\n\n#quadrinhos #hq #rock #terror #awhuuu"
+  },
+  {
+   "id": "avulso:20270119T2010:facebook",
+   "quando": "2027-01-19T20:10",
+   "rede": "facebook",
+   "tipo": "post",
+   "pasta": "janeiro/hq-cap01",
+   "texto": "O quadrinho do Awhuuu! começa hoje. Capítulo 1: Retalhos.\n\nUm enterro que não termina. Um show para ninguém num cemitério. Uma festa que vira delírio. Um agente funerário diante de uma cova vazia. Um lobisomem a um fio. Uma pesquisadora diante de folhas que não fecham. E uma data.\n\nAqui vão 8 dos 28 quadros. O fim você só vê no site: https://awhuuu.com.br/hq/capitulo-1/?de=fb\n\nIlustrações feitas com IA a partir das nossas fichas de personagem.\n\n#quadrinhos #hq #rock #awhuuu"
+  },
+  {
+   "id": "avulso:20270119T2040:tiktok",
+   "quando": "2027-01-19T20:40",
+   "rede": "tiktok",
+   "tipo": "post",
+   "pasta": "janeiro/hq-cap01/tiktok",
+   "ia": true,
+   "titulo": "Capítulo 1 do quadrinho do Awhuuu!: Retalhos",
+   "texto": "O quadrinho do Awhuuu! começou 🐺 Capítulo 1: Retalhos. 8 dos 28 quadros aqui, o fim só no site (link na bio). Ilustrações feitas com IA. #quadrinhos #hq #rock #awhuuu"
+  },
+  {
+   "id": "avulso:20270119T2310:instagram-story",
+   "quando": "2027-01-19T23:10",
+   "rede": "instagram",
+   "tipo": "story",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/hq-cap01/story.jpg"
+   ],
+   "ia": true,
+   "texto": "",
+   "titulo": "Story capítulo 1 da HQ"
   }
  ]
 }

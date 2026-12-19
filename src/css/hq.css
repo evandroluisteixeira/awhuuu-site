@@ -15,3 +15,21 @@
 .hq-elenco h3{font-size:22px}
 .hq-elenco p{font-size:15px}
 @media (max-width:480px){.hq-equipe,.hq-elenco{grid-template-columns:1fr 1fr;gap:12px}.hq-equipe li>div,.hq-elenco li>div{padding:12px}.hq-equipe h3,.hq-elenco h3{font-size:21px}.hq-equipe p,.hq-elenco p{font-size:14px}}
+
+/* capítulos (/hq/) e leitor (/hq/capitulo-N/) */
+.hq-caps{list-style:none;padding:0;margin:0 0 36px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px}
+.hq-caps li{border:1px solid var(--linha);background:#111}
+.hq-caps a{display:block;color:inherit;text-decoration:none}
+.hq-caps img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.hq-caps li div{padding:16px 18px 20px}
+.hq-caps h3{font-family:var(--titulo);font-weight:400;font-size:32px;line-height:1;margin:0 0 10px;color:var(--osso)}
+.hq-caps p{margin:0 0 10px;color:var(--cinza);line-height:1.5}
+.hq-cap-data{font-family:var(--mono);font-size:14px;color:var(--sangue)!important}
+.hq-leitor .rotulo a{color:inherit}
+.hq-tira{max-width:640px;margin:8px auto 32px;padding:0}
+.hq-tira img{display:block;width:100%;height:auto;margin:0 0 10px;background:#0A0A0A}
+.hq-retalho{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sepia);margin:28px 12px 10px}
+.hq-retalho:first-child{margin-top:8px}
+.hq-fim-cap{font-family:var(--stencil);font-size:22px;color:var(--sangue);text-align:center;margin:28px 0 0}
+.hq-credito{color:var(--cinza);font-size:14px}
+@media (max-width:640px){.hq-tira img{margin-bottom:6px}}

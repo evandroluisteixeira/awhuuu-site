@@ -31,6 +31,10 @@ eleventyExcludeFromCollections: true
   {%- for d in diasDoAno %}
   <url><loc>{{ site.url }}/neste-dia/{{ d }}/</loc></url>
   {%- endfor %}
+  <url><loc>{{ site.url }}/hq/</loc></url>
+  {%- for c in hqCapitulos %}{% if c.publicado %}
+  <url><loc>{{ site.url }}{{ c.url }}</loc></url>
+  {%- endif %}{% endfor %}
   <url><loc>{{ site.url }}/correcoes/</loc></url>
   <url><loc>{{ site.url }}/como-usamos-ia/</loc></url>
   {%- for b in bandas | bandasAtivas %}

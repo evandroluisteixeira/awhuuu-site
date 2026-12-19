@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 permalink: /hq/
-title: "O quadrinho do Awhuuu! — em breve"
+title: "O quadrinho do Awhuuu!"
 descricao: "O rock morreu e uma equipe de criaturas viaja no tempo para garantir que a história aconteça como aconteceu. Estreia em 2027, um capítulo por mês."
 equipe:
   - id: doutora
@@ -101,14 +101,36 @@ elenco:
 <link rel="stylesheet" href="/css/hq.css?v={{ versao }}">
 <section class="secao hq" style="border-top:0">
   <div class="faixa">
-    <p class="rotulo">Quadrinho · em breve</p>
+    <p class="rotulo">Quadrinho{% if not hqCapitulos[0].publicado %} · em breve{% endif %}</p>
     <h1 class="titulo-pag">O quadrinho do Awhuuu!</h1>
     <div class="hq-premissa">
       <p>O rock morreu. A chefia do além não aceitou e mandou ressuscitar.</p>
       <p>Um morto que voltou junta quem vive na margem: monstros de cemitério, uma vampira com vida dupla e uma pesquisadora que nem gosta de rock, presa a uns planos que o ET de Varginha esqueceu numa noite de bebedeira.</p>
       <p>A missão da equipe é garantir que a história do rock aconteça como aconteceu. Inclusive as partes tristes.</p>
     </div>
-    <p class="hq-estreia">Estreia em 2027. Um capítulo por mês.</p>
+    {%- set cap1 = hqCapitulos[0] %}
+    {%- if cap1.publicado %}
+    <p class="hq-estreia">Um capítulo por mês. O primeiro já saiu.</p>
+    {%- else %}
+    <p class="hq-estreia">Capítulo 1 em {{ cap1.data_txt }}. Depois, um por mês.</p>
+    {%- endif %}
+
+    <h2 class="sub-pag">Capítulos</h2>
+    <ul class="hq-caps">
+      {%- for c in hqCapitulos %}
+      <li>
+        {%- if c.publicado %}<a href="{{ c.url }}">{% endif %}
+        <img src="{{ c.capa }}" alt="Capa do capítulo {{ c.numero }}, {{ c.titulo }}: a Criatura com a guitarra e o Morto-Vivo num cemitério de lua cheia" loading="lazy" width="1080" height="1350">
+        <div>
+          <p class="hq-papel">Capítulo {{ c.numero }} · {{ c.quadros }} quadros</p>
+          <h3>{{ c.titulo }}</h3>
+          <p>{{ c.resumo }}</p>
+          <p class="hq-cap-data">{% if c.publicado %}Ler o capítulo →{% else %}Sai em {{ c.data_txt }}, às 20h.{% endif %}</p>
+        </div>
+        {%- if c.publicado %}</a>{% endif %}
+      </li>
+      {%- endfor %}
+    </ul>
     <p class="chamada-pag">As matérias e o podcast contam a história real. O quadrinho mostra o trabalho escondido por trás dela, e cada missão sai de uma data que já está na <a href="/maquina-do-tempo/">Máquina do Tempo</a>.</p>
 
     <h2 class="sub-pag">A equipe</h2>
@@ -141,6 +163,6 @@ elenco:
       {%- endfor %}
     </ul>
 
-    <p class="hq-fim">Enquanto o capítulo 1 não chega: <a class="botao" href="/podcast/">Ouvir o podcast</a> <a class="botao contorno" href="/maquina-do-tempo/">Abrir a Máquina do Tempo</a></p>
+    <p class="hq-fim">{% if not hqCapitulos[0].publicado %}Enquanto o capítulo 1 não chega: {% endif %}<a class="botao" href="/podcast/">Ouvir o podcast</a> <a class="botao contorno" href="/maquina-do-tempo/">Abrir a Máquina do Tempo</a></p>
   </div>
 </section>
