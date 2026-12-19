@@ -38,15 +38,18 @@
         });
     };
   }
-  function pintaArea(perfil, carteira, extrato, selos, destraves) {
+  function pintaArea(perfil, carteira, extrato, selos, destraves, pautas) {
     var nomesSelos = { "primeiro-uivo": "Primeiro uivo", "pe-na-estrada": "Pé na estrada", "lenda-da-666": "Lenda da 666", "memoria-de-lobo": "Memória de lobo", "rei-do-beco": "Rei do beco", "campeao-do-beco": "Campeão do beco", "estilista": "Estilista da Matilha", "travessia": "Travessia do deserto", "mao-quente": "Mão quente", "eleitor": "Eleitor da Copa", "profeta": "Profeta" };
+    // selos de pauta (0010, Claude Duet 19/12): "pauta:<id>" vira o nome do selo da pauta
+    var rotPauta = {}; (pautas || []).forEach(function (p) { rotPauta[p.id] = p.selo_rotulo; });
+    function nomeSelo(s) { return s.indexOf("pauta:") === 0 ? "Pauta " + (rotPauta[s.slice(6)] || s.slice(6)) : (nomesSelos[s] || s); }
     box.innerHTML =
       '<h2 class="rotulo">Minha Matilha</h2>' +
       '<p class="chamada-pag"><b>A casa é sua, <span id="conta-nome-vitrine">' + esc(perfil.nome_exibicao) + '</span>.</b> Saldo, selos, destraves e o que a lua trouxer — guardados na sua conta.</p>' +
       '<div class="plt-saldo"><b>' + carteira.saldo + '</b><span>' + (carteira.saldo === 1 ? "palheta na conta" : "palhetas na conta") + '</span></div>' +
       '<p class="miudo">Hoje na conta: ' + carteira.ganho_dia + ' de 60 ganhas. Total de todos os tempos: ' + carteira.total_ganho + '.</p>' +
       '<h3 class="rotulo">Selos na conta</h3>' +
-      (selos.length ? '<p class="miudo">' + selos.map(function (s) { return esc(nomesSelos[s.selo] || s.selo); }).join(" · ") + '</p>' : '<p class="miudo">Sua estante está vazia — por enquanto. Jogue, destrave, uive: os selos aparecem aqui.</p>') +
+      (selos.length ? '<p class="miudo">' + selos.map(function (s) { return esc(nomeSelo(s.selo)); }).join(" · ") + '</p>' : '<p class="miudo">Sua estante está vazia — por enquanto. Jogue, destrave, uive: os selos aparecem aqui.</p>') +
       '<h3 class="rotulo">Destraves na conta</h3>' +
       (destraves.length ? '<p class="miudo">' + destraves.map(function (d) { return esc(d.item); }).join(" · ") + '</p>' : '<p class="miudo">Nada destravado ainda. Suas palhetas abrem fichas, artes e o gibi — a Vitrine te espera.</p>') +
       '<h3 class="rotulo">Extrato da conta</h3>' +
@@ -126,11 +129,12 @@
         sb.from("carteiras").select("*").eq("usuario", uid).single(),
         sb.from("extrato").select("*").eq("usuario", uid).order("id", { ascending: false }).limit(15),
         sb.from("selos_conta").select("*").eq("usuario", uid),
-        sb.from("destraves_conta").select("*").eq("usuario", uid)
+        sb.from("destraves_conta").select("*").eq("usuario", uid),
+        sb.from("pautas").select("id, selo_rotulo") // sem a 0010 no banco volta erro, e os selos seguem com o nome de sempre
       ]);
     }).then(function (rs) {
       if (rs[0].data && rs[1].data) {
-        pintaArea(rs[0].data, rs[1].data, (rs[2].data || []), (rs[3].data || []), (rs[4].data || []));
+        pintaArea(rs[0].data, rs[1].data, (rs[2].data || []), (rs[3].data || []), (rs[4].data || []), (rs[5] && rs[5].data) || []);
       } else pintaConvite("Entrei, mas não achei sua conta. Tenta sair e entrar de novo.");
     }).catch(function () { pintaConvite("Algo tropeçou ao carregar sua conta. Tenta de novo em um instante."); });
   }
