@@ -541,6 +541,244 @@
           "spotify": "2Rwf2nPYZQ9aIe4QXACTC7"
         }
       ]
+    },
+    {
+      "slug": "desafio-anos-70",
+      "titulo": "Anos 70, a década que inventou o álbum",
+      "tema": "Rock dos anos 70",
+      "discos": [
+        {
+          "id": "zeppeliniv",
+          "disco": "Led Zeppelin IV",
+          "banda": "Led Zeppelin",
+          "ano": 1971,
+          "spotify": "5EyIDBAqhnlkAHqvPRwdbX"
+        },
+        {
+          "id": "darkside",
+          "disco": "The Dark Side of the Moon",
+          "banda": "Pink Floyd",
+          "ano": 1973,
+          "spotify": "4LH4d3cOWNNsVw41Gqt2kv"
+        },
+        {
+          "id": "paranoid",
+          "disco": "Paranoid",
+          "banda": "Black Sabbath",
+          "ano": 1970,
+          "spotify": "7LGVdC9fFwgWYaIrZwsSv6"
+        },
+        {
+          "id": "machinehead",
+          "disco": "Machine Head",
+          "banda": "Deep Purple",
+          "ano": 1972,
+          "spotify": "32NQ56VZDTXSH3SMv4XSGN"
+        },
+        {
+          "id": "exile",
+          "disco": "Exile on Main St.",
+          "banda": "The Rolling Stones",
+          "ano": 1972,
+          "spotify": "5U4dnRZsfW8NmwBBkELFPh"
+        },
+        {
+          "id": "ziggy",
+          "disco": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+          "banda": "David Bowie",
+          "ano": 1972,
+          "spotify": "48D1hRORqJq52qsnUYZX56"
+        },
+        {
+          "id": "opera",
+          "disco": "A Night at the Opera",
+          "banda": "Queen",
+          "ano": 1975,
+          "spotify": "1TkbyIkf6GSrO5e7gWS4AM"
+        },
+        {
+          "id": "highway",
+          "disco": "Highway to Hell",
+          "banda": "AC/DC",
+          "ano": 1979,
+          "spotify": "10v912xgTZbjAtYfyKWJCS"
+        },
+        {
+          "id": "toys",
+          "disco": "Toys in the Attic",
+          "banda": "Aerosmith",
+          "ano": 1975,
+          "spotify": "5vfG06N1AdovD6awsDcxM2"
+        },
+        {
+          "id": "whosnext",
+          "disco": "Who's Next",
+          "banda": "The Who",
+          "ano": 1971,
+          "spotify": "7otIoNh7kZgNoiNPauPaHU"
+        },
+        {
+          "id": "rush2112",
+          "disco": "2112",
+          "banda": "Rush",
+          "ano": 1976,
+          "spotify": "3eBrvZnagmIDbdgse7cjI6"
+        },
+        {
+          "id": "stainedclass",
+          "disco": "Stained Class",
+          "banda": "Judas Priest",
+          "ano": 1978,
+          "spotify": "0v6FGuCgvRotTNL1KoX297"
+        },
+        {
+          "id": "overkill",
+          "disco": "Overkill",
+          "banda": "Motörhead",
+          "ano": 1979,
+          "spotify": "4VrnY1OyytbLLQxNxIzAnm"
+        },
+        {
+          "id": "vanhalen78",
+          "disco": "Van Halen",
+          "banda": "Van Halen",
+          "ano": 1978,
+          "spotify": "7DdEbYFPKTZ8KB4z6L4UnQ"
+        },
+        {
+          "id": "boston76",
+          "disco": "Boston",
+          "banda": "Boston",
+          "ano": 1976,
+          "spotify": "2QLp07RO6anZHmtcKTEvSC"
+        },
+        {
+          "id": "destroyer",
+          "disco": "Destroyer",
+          "banda": "Kiss",
+          "ano": 1976,
+          "spotify": "59plsPcJYFlSA5ImekNQJ0"
+        }
+      ]
+    },
+    {
+      "slug": "desafio-nacional-anos-90",
+      "titulo": "discos nacionais dos anos 90",
+      "tema": "Rock nacional dos anos 90",
+      "discos": [
+        {
+          "id": "dalama",
+          "disco": "Da Lama ao Caos",
+          "banda": "Chico Science & Nação Zumbi",
+          "ano": 1994,
+          "spotify": "0W6hOSkA2g1BAXvwHUw7ds"
+        },
+        {
+          "id": "usuario",
+          "disco": "Usuário",
+          "banda": "Planet Hemp",
+          "ano": 1995,
+          "spotify": "6IprXLAWCQtujK6LHFt9bn"
+        },
+        {
+          "id": "forevis",
+          "disco": "Só no Forevis",
+          "banda": "Raimundos",
+          "ano": 1999,
+          "spotify": "2KPL3UpVUBQxgVOCX91xEE"
+        },
+        {
+          "id": "ladob",
+          "disco": "Lado B Lado A",
+          "banda": "O Rappa",
+          "ano": 1999,
+          "spotify": "3I1bOo70cU0y7PprxCGgAs"
+        },
+        {
+          "id": "precocurto",
+          "disco": "Preço Curto... Prazo Longo",
+          "banda": "Charlie Brown Jr.",
+          "ano": 1999,
+          "spotify": "2hLNxoJZ5kZoBEX0XGBRNu"
+        },
+        {
+          "id": "loshermanos",
+          "disco": "Los Hermanos",
+          "banda": "Los Hermanos",
+          "ano": 1999,
+          "spotify": "5cZ2ehOhB8ZQ0yCHJZyhlh"
+        },
+        {
+          "id": "calango",
+          "disco": "Calango",
+          "banda": "Skank",
+          "ano": 1994,
+          "spotify": "5pp3Fjp4h728libl8vxoFn"
+        },
+        {
+          "id": "planeta",
+          "disco": "De Volta ao Planeta",
+          "banda": "Jota Quest",
+          "ano": 1998,
+          "spotify": "0j7IkGGOTpFMLIiLffhEkX"
+        },
+        {
+          "id": "severino",
+          "disco": "Severino",
+          "banda": "Paralamas do Sucesso",
+          "ano": 1994,
+          "spotify": "3Lplaik4DzTgh6WseTFTvx"
+        },
+        {
+          "id": "titanomaquia",
+          "disco": "Titanomaquia",
+          "banda": "Titãs",
+          "ano": 1993,
+          "spotify": "65kibETTtsZE5N1UNvqoCL"
+        },
+        {
+          "id": "legiaov",
+          "disco": "V",
+          "banda": "Legião Urbana",
+          "ano": 1991,
+          "spotify": "1MukPW9kcaydlq29KX2OUk"
+        },
+        {
+          "id": "carnecrua",
+          "disco": "Carne Crua",
+          "banda": "Barão Vermelho",
+          "ano": 1994,
+          "spotify": "0m5ZgcxwJuxW0I7kFmOm5r"
+        },
+        {
+          "id": "chaosad",
+          "disco": "Chaos A.D.",
+          "banda": "Sepultura",
+          "ano": 1993,
+          "spotify": "5r4qa5AIQUVypFRXQzjaiu"
+        },
+        {
+          "id": "anarkophobia",
+          "disco": "Anarkophobia",
+          "banda": "Ratos de Porão",
+          "ano": 1991,
+          "spotify": "2YGDyUNL1PEPTXyBd6ytIG"
+        },
+        {
+          "id": "mamonas",
+          "disco": "Mamonas Assassinas",
+          "banda": "Mamonas Assassinas",
+          "ano": 1995,
+          "spotify": "5Bt5FYi2uicM6ryvNqKUzI"
+        },
+        {
+          "id": "goldequem",
+          "disco": "Gol de Quem?",
+          "banda": "Pato Fu",
+          "ano": 1995,
+          "spotify": "4asdrzl5pRLgM4LCXt00gm"
+        }
+      ]
     }
   ]
 }

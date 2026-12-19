@@ -6,7 +6,7 @@ export default async function () {
   if (process.env.SEM_PREVIA) return {};
   let jogos = {};
   try { jogos = JSON.parse(await readFile(new URL("./jogos.json", import.meta.url), "utf8")); } catch {}
-  const ids = [...new Set((jogos.copas || []).flatMap((c) => (c.discos || []).map((d) => d.spotify)).filter(Boolean))];
+  const ids = [...new Set([...(jogos.copas || []), ...(jogos.desafios || [])].flatMap((c) => (c.discos || []).map((d) => d.spotify)).filter(Boolean))];
   const out = {};
   for (let i = 0; i < ids.length; i += 8) {
     await Promise.all(ids.slice(i, i + 8).map(async (id) => {
