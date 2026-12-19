@@ -1,5 +1,6 @@
 ---
 title: "Cachorros, porcos e ovelhas: a Inglaterra que o Pink Floyd desenhou em 1977"
+carrossel: janeiro/animals
 editoria: rota-666
 linha: classica
 numero: 6

@@ -1,5 +1,6 @@
 ---
 title: "Oitenta anos de David Bowie: nascer, despedir-se e morrer em três dias de janeiro"
+carrossel: janeiro/bowie
 editoria: hora-do-lobo
 linha: alternativa-e-pop
 numero: 6

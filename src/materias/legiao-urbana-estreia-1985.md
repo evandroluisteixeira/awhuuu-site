@@ -1,5 +1,6 @@
 ---
 title: "Janeiro de 1985: a Legião Urbana estreia na sombra do Rock in Rio"
+carrossel: janeiro/legiao
 editoria: rota-666
 numero: 7
 assina: evandro

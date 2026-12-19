@@ -71,69 +71,70 @@ def gerar(OUT, TMP, cards):
             shutil.copy(os.path.join(TMP, 'tiktok', n), os.path.join(OUT, 'tiktok', n))
 
 
-# ---------------- The Doors, 60 anos (Rota 666 #5, 2/1/2027) ----------------
-K = 'ROTA 666 #5'; N = 9
-fd = os.path.join(RAIZ, 'src/img/bandas/the-doors/whisky-a-go-go.webp')
-doors = [
-    card_capa('src/img/capas/the-doors-60-anos.webp', K, [('A PORTA', OSSO), ('ESCURA', OSSO)],
-              'THE DOORS · 1967 · 60 ANOS · ARRASTA →', tam=150, foco_y=0.45),
-    texto(K, N, 'JULHO DE 1965', ['UM ENCONTRO', 'NA PRAIA'],
-          'Em Venice, Ray Manzarek reencontra Jim Morrison, colega do curso de cinema da UCLA. Morrison canta uma música dele, "Moonlight Drive". Dali sai a banda.',
-          'Fonte: Wikipédia (EN)', 2, '65'),
-    texto(K, N, 'O NOME', ['TIRADO DE', 'UM LIVRO'],
-          'The Doors of Perception, de Aldous Huxley, que pegou o título de um verso de William Blake: se as portas da percepção fossem limpas, tudo apareceria como é, infinito.',
-          'Fonte: Wikipédia (EN)', 3, ''),
-    texto(K, N, 'SEM BAIXISTA', ['UMA MÃO PARA', 'CADA FUNÇÃO'],
-          'Ninguém tocava baixo. A mão esquerda de Manzarek fazia as linhas graves num Rhodes Piano Bass; a direita tocava o órgão Vox Continental.',
-          'Fonte: Wikipédia (EN)', 4, '2'),
-    texto(K, N, '21 DE AGOSTO DE 1966', ['DEMITIDOS', 'DO WHISKY'],
-          'No meio de "The End", Morrison canta a história de Édipo. O clube demite a banda naquela noite. Três dias antes, ela tinha assinado com a Elektra.',
-          'Fonte: Wikipédia (EN)', 5, '', foto=fd, credito='Foto: Ken Lund, CC BY-SA 2.0'),
-    texto(K, N, 'FIM DE AGOSTO DE 1966', ['UM DISCO EM', 'QUATRO CANAIS'],
-          'No Sunset Sound, as bases saem em cerca de uma semana, com a banda tocando junta, quase ao vivo. Paul Rothchild produz e Bruce Botnick grava.',
-          'Fontes: Goldmine · Parade', 6, '4'),
-    texto(K, N, '4 DE JANEIRO DE 1967', ['A PORTA ABRE'],
-          'O disco chega às lojas. Abre com "Break On Through" e fecha com os 11:41 de "The End". Na parada, sobe até o nº 2. O nº 1 era Sgt. Pepper\'s.',
-          'Fontes: Wikipédia (EN) · Grammy.com', 7, '67'),
-    texto(K, N, '29 DE JULHO DE 1967', ['O PRIMEIRO Nº 1', 'DA ELEKTRA'],
-          '"Light My Fire", a primeira música que Robby Krieger terminou na vida, chega ao topo na versão de 2:52. No disco, ela tem 7:06.',
-          'Fonte: Wikipédia (EN)', 8, '1'),
-    pergunta(K, N, [('VOCÊ ENTROU NOS DOORS', OSSO), ('POR LIGHT MY FIRE', OSSO), ('OU POR THE END?', SANGUE)], porta),
-]
-gerar(os.path.join(RAIZ, 'img/posts/janeiro/doors'), '/tmp/doors-cards', doors)
+if __name__ == '__main__':
+    # ---------------- The Doors, 60 anos (Rota 666 #5, 2/1/2027) ----------------
+    K = 'ROTA 666 #5'; N = 9
+    fd = os.path.join(RAIZ, 'src/img/bandas/the-doors/whisky-a-go-go.webp')
+    doors = [
+        card_capa('src/img/capas/the-doors-60-anos.webp', K, [('A PORTA', OSSO), ('ESCURA', OSSO)],
+                  'THE DOORS · 1967 · 60 ANOS · ARRASTA →', tam=150, foco_y=0.45),
+        texto(K, N, 'JULHO DE 1965', ['UM ENCONTRO', 'NA PRAIA'],
+              'Em Venice, Ray Manzarek reencontra Jim Morrison, colega do curso de cinema da UCLA. Morrison canta uma música dele, "Moonlight Drive". Dali sai a banda.',
+              'Fonte: Wikipédia (EN)', 2, '65'),
+        texto(K, N, 'O NOME', ['TIRADO DE', 'UM LIVRO'],
+              'The Doors of Perception, de Aldous Huxley, que pegou o título de um verso de William Blake: se as portas da percepção fossem limpas, tudo apareceria como é, infinito.',
+              'Fonte: Wikipédia (EN)', 3, ''),
+        texto(K, N, 'SEM BAIXISTA', ['UMA MÃO PARA', 'CADA FUNÇÃO'],
+              'Ninguém tocava baixo. A mão esquerda de Manzarek fazia as linhas graves num Rhodes Piano Bass; a direita tocava o órgão Vox Continental.',
+              'Fonte: Wikipédia (EN)', 4, '2'),
+        texto(K, N, '21 DE AGOSTO DE 1966', ['DEMITIDOS', 'DO WHISKY'],
+              'No meio de "The End", Morrison canta a história de Édipo. O clube demite a banda naquela noite. Três dias antes, ela tinha assinado com a Elektra.',
+              'Fonte: Wikipédia (EN)', 5, '', foto=fd, credito='Foto: Ken Lund, CC BY-SA 2.0'),
+        texto(K, N, 'FIM DE AGOSTO DE 1966', ['UM DISCO EM', 'QUATRO CANAIS'],
+              'No Sunset Sound, as bases saem em cerca de uma semana, com a banda tocando junta, quase ao vivo. Paul Rothchild produz e Bruce Botnick grava.',
+              'Fontes: Goldmine · Parade', 6, '4'),
+        texto(K, N, '4 DE JANEIRO DE 1967', ['A PORTA ABRE'],
+              'O disco chega às lojas. Abre com "Break On Through" e fecha com os 11:41 de "The End". Na parada, sobe até o nº 2. O nº 1 era Sgt. Pepper\'s.',
+              'Fontes: Wikipédia (EN) · Grammy.com', 7, '67'),
+        texto(K, N, '29 DE JULHO DE 1967', ['O PRIMEIRO Nº 1', 'DA ELEKTRA'],
+              '"Light My Fire", a primeira música que Robby Krieger terminou na vida, chega ao topo na versão de 2:52. No disco, ela tem 7:06.',
+              'Fonte: Wikipédia (EN)', 8, '1'),
+        pergunta(K, N, [('VOCÊ ENTROU NOS DOORS', OSSO), ('POR LIGHT MY FIRE', OSSO), ('OU POR THE END?', SANGUE)], porta),
+    ]
+    gerar(os.path.join(RAIZ, 'img/posts/janeiro/doors'), '/tmp/doors-cards', doors)
 
-# ---------------- Peter Steele, 65 anos (Hora do Lobo #5, 4/1/2027) ----------------
-K = 'HORA DO LOBO #5'; N = 9
-ps = os.path.join(CEREBRO, 'muse/entregas/imagens-peter-steele-65-anos')
-steele = [
-    card_capa('src/img/capas/peter-steele-65-anos.webp', K, [('PETER', OSSO), ('STEELE', OSSO)],
-              'TYPE O NEGATIVE · 65 ANOS · ARRASTA →', tam=150, foco_y=0.4),
-    texto(K, N, '4 DE JANEIRO DE 1962', ['NASCE EM', 'RED HOOK'],
-          'Brooklyn, Nova York, 3h45 da manhã, segundo ele mesmo. Cresceria até 2,03 metros e uma voz que parecia subir do fundo de um poço.',
-          'Fonte: Metal Hammer', 2, '', foto=os.path.join(ps, 'red-hook-van-brunt-street.jpg'),
-          credito='Foto: Bjoertvedt, CC BY-SA 4.0'),
-    texto(K, N, 'DE DIA', ['FUNCIONÁRIO DA', 'PREFEITURA'],
-          'Limpava parques e dirigia limpa-neve e caminhão de lixo para a cidade de Nova York. Mesmo com a banda tocando à noite, ficou anos no emprego.',
-          'Fontes: Metal Hammer · Classic Rock', 3, ''),
-    texto(K, N, '1989', ['O DOADOR', 'UNIVERSAL'],
-          'Nasce o Type O Negative, com Josh Silver, Kenny Hickey e Sal Abruscato. O nome vem do sangue tipo O negativo. As cores, em tudo: verde e preto.',
-          'Fonte: Wikipédia (EN)', 4, '89'),
-    texto(K, N, 'NA FILA DO LIXO', ['BLACK NO. 1'],
-          'A música da garota gótica nasceu com o caminhão parado na fila da estação de transferência. O nome é o de uma tintura de cabelo preta.',
-          'Fonte: Louder', 5, '1'),
-    texto(K, N, 'PYRAMID E LIMELIGHT', ['OS CLUBES', 'DE PRETO'],
-          'Segundo o baterista Sal Abruscato, a letra saiu de observar as frequentadoras dos clubes góticos de Nova York.',
-          'Fonte: Louder', 6, '', foto=os.path.join(ps, 'pyramid-club.jpg'), credito='Foto: Beyond My Ken, CC BY-SA 4.0'),
-    texto(K, N, '17 DE AGOSTO DE 1993', ['BLOODY KISSES'],
-          'Lento, romântico e cheio de órgão de igreja. Em 1995 virou o primeiro disco de ouro da Roadrunner, a gravadora do metal extremo.',
-          'Fonte: Wikipédia (EN)', 7, '93'),
-    texto(K, N, '1996', ['LOVE YOU', 'TO DEATH'],
-          'Em October Rust, a canção de amor sem a armadura da sátira. Steele morreu em 14 de abril de 2010, aos 48 anos, e o Type O acabou com ele.',
-          'Fonte: Wikipédia (EN)', 8, '96'),
-    pergunta(K, N, [('QUAL MÚSICA DO', OSSO), ('TYPE O VOCÊ TOCA', OSSO), ('QUANDO ESCURECE?', SANGUE)],
-             lambda im, d: lua(im, W // 2, 430, 210)),
-]
-gerar(os.path.join(RAIZ, 'img/posts/janeiro/steele'), '/tmp/steele-cards', steele)
-folha(os.path.join(RAIZ, 'img/posts/janeiro/doors'), '/tmp/doors-folha.jpg', 5)
-folha(os.path.join(RAIZ, 'img/posts/janeiro/steele'), '/tmp/steele-folha.jpg', 5)
-print('ok')
+    # ---------------- Peter Steele, 65 anos (Hora do Lobo #5, 4/1/2027) ----------------
+    K = 'HORA DO LOBO #5'; N = 9
+    ps = os.path.join(CEREBRO, 'muse/entregas/imagens-peter-steele-65-anos')
+    steele = [
+        card_capa('src/img/capas/peter-steele-65-anos.webp', K, [('PETER', OSSO), ('STEELE', OSSO)],
+                  'TYPE O NEGATIVE · 65 ANOS · ARRASTA →', tam=150, foco_y=0.4),
+        texto(K, N, '4 DE JANEIRO DE 1962', ['NASCE EM', 'RED HOOK'],
+              'Brooklyn, Nova York, 3h45 da manhã, segundo ele mesmo. Cresceria até 2,03 metros e uma voz que parecia subir do fundo de um poço.',
+              'Fonte: Metal Hammer', 2, '', foto=os.path.join(ps, 'red-hook-van-brunt-street.jpg'),
+              credito='Foto: Bjoertvedt, CC BY-SA 4.0'),
+        texto(K, N, 'DE DIA', ['FUNCIONÁRIO DA', 'PREFEITURA'],
+              'Limpava parques e dirigia limpa-neve e caminhão de lixo para a cidade de Nova York. Mesmo com a banda tocando à noite, ficou anos no emprego.',
+              'Fontes: Metal Hammer · Classic Rock', 3, ''),
+        texto(K, N, '1989', ['O DOADOR', 'UNIVERSAL'],
+              'Nasce o Type O Negative, com Josh Silver, Kenny Hickey e Sal Abruscato. O nome vem do sangue tipo O negativo. As cores, em tudo: verde e preto.',
+              'Fonte: Wikipédia (EN)', 4, '89'),
+        texto(K, N, 'NA FILA DO LIXO', ['BLACK NO. 1'],
+              'A música da garota gótica nasceu com o caminhão parado na fila da estação de transferência. O nome é o de uma tintura de cabelo preta.',
+              'Fonte: Louder', 5, '1'),
+        texto(K, N, 'PYRAMID E LIMELIGHT', ['OS CLUBES', 'DE PRETO'],
+              'Segundo o baterista Sal Abruscato, a letra saiu de observar as frequentadoras dos clubes góticos de Nova York.',
+              'Fonte: Louder', 6, '', foto=os.path.join(ps, 'pyramid-club.jpg'), credito='Foto: Beyond My Ken, CC BY-SA 4.0'),
+        texto(K, N, '17 DE AGOSTO DE 1993', ['BLOODY KISSES'],
+              'Lento, romântico e cheio de órgão de igreja. Em 1995 virou o primeiro disco de ouro da Roadrunner, a gravadora do metal extremo.',
+              'Fonte: Wikipédia (EN)', 7, '93'),
+        texto(K, N, '1996', ['LOVE YOU', 'TO DEATH'],
+              'Em October Rust, a canção de amor sem a armadura da sátira. Steele morreu em 14 de abril de 2010, aos 48 anos, e o Type O acabou com ele.',
+              'Fonte: Wikipédia (EN)', 8, '96'),
+        pergunta(K, N, [('QUAL MÚSICA DO', OSSO), ('TYPE O VOCÊ TOCA', OSSO), ('QUANDO ESCURECE?', SANGUE)],
+                 lambda im, d: lua(im, W // 2, 430, 210)),
+    ]
+    gerar(os.path.join(RAIZ, 'img/posts/janeiro/steele'), '/tmp/steele-cards', steele)
+    folha(os.path.join(RAIZ, 'img/posts/janeiro/doors'), '/tmp/doors-folha.jpg', 5)
+    folha(os.path.join(RAIZ, 'img/posts/janeiro/steele'), '/tmp/steele-folha.jpg', 5)
+    print('ok')
