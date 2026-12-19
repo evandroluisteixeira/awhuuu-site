@@ -1,5 +1,6 @@
-/* Trunfo da Matilha (v1, 18/12/2026) — carta colecionável de verdade: moldura dupla,
-   faixa de nome, selo de versão, verso desenhado. Sem animação piscante nem pulos. */
+/* Trunfo da Matilha (v1, 18/12/2026; v2, 19/12/2026: abas + Coleção) — carta colecionável
+   de verdade: moldura dupla, faixa de nome, selo de versão, verso desenhado.
+   Sem animação piscante nem pulos. */
 .tf-jogo{max-width:600px;margin:0 auto}
 .tf-mesa-feltro{background:radial-gradient(120% 90% at 50% 0%,#1d1409 0%,#120c05 55%,#0a0a0a 100%);border:1px solid #3a2a12;border-radius:18px;padding:14px 12px 18px;box-shadow:inset 0 0 60px rgba(0,0,0,.65)}
 
@@ -68,6 +69,33 @@ button.tf-at:hover,button.tf-at:focus{border-color:#D5060C;background:#2a1a10}
 
 .tf-acao{text-align:center;margin:14px 0}
 .tf-fim{margin-top:16px}
+
+/* ——— abas Partida / Coleção ——— */
+.tf-abas{display:flex;justify-content:center;gap:8px;margin:2px 0 12px}
+.tf-aba{font-family:'Space Mono',monospace;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;background:#161616;color:#D99E62;border:1px solid #3a2c17;border-radius:999px;padding:7px 20px;cursor:pointer;transition:background .2s ease,border-color .2s ease,color .2s ease}
+.tf-aba:hover,.tf-aba:focus{border-color:#D5060C;color:#F4D49A}
+.tf-aba.ativa{background:linear-gradient(90deg,#5d0408,#D5060C);color:#F4D49A;border-color:#F4D49A}
+#tf-visao-jogo,#tf-visao-colecao{animation:tf-entra .25s ease}
+@keyframes tf-entra{from{opacity:0}to{opacity:1}}
+
+/* ——— coleção ——— */
+.tf-col-progresso{text-align:center;min-height:2.6em}
+.tf-col-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(102px,1fr));gap:10px;margin-top:12px}
+.tf-col-item{display:flex;flex-direction:column;align-items:stretch;gap:0;background:linear-gradient(165deg,#20180e,#100d08 60%,#171208);border:1px solid #D99E62;border-radius:10px;padding:5px;cursor:pointer;color:#F4D49A;font-family:'Space Mono',monospace;text-align:center;transition:border-color .2s ease,background .2s ease}
+.tf-col-item:hover,.tf-col-item:focus{border-color:#D5060C}
+.tf-col-foto{display:block;line-height:0;border:1px solid rgba(217,158,98,.5);border-radius:6px;overflow:hidden}
+.tf-col-foto img{width:100%;height:104px;object-fit:cover;object-position:top center}
+.tf-col-item.oculta .tf-col-foto img{filter:brightness(.16) saturate(.25)}
+.tf-col-nome{font-weight:700;font-size:.82rem;letter-spacing:.03em;text-transform:uppercase;margin-top:6px;line-height:1.25}
+.tf-col-versao{font-size:.66rem;letter-spacing:.05em;text-transform:uppercase;color:#D99E62;margin:1px 0 3px;line-height:1.3}
+.tf-col-item.oculta .tf-col-nome{color:#a8834f}
+.tf-col-detalhe{margin:4px auto 6px;max-width:360px}
+.tf-col-detalhe:empty{margin:0}
+.tf-col-aviso{text-align:center;margin-top:10px}
+@media (min-width:820px){
+  .tf-col-grade{grid-template-columns:repeat(auto-fill,minmax(118px,1fr))}
+  .tf-col-foto img{height:122px}
+}
 @media (min-width:820px){
   .tf-mesa{display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;align-items:start}
   .tf-foto img{height:225px}

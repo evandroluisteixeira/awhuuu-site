@@ -1,4 +1,5 @@
-// Trunfo da Matilha — supertrunfo de cartas dos personagens do Awhuuu! (v1, 18/12/2026).
+// Trunfo da Matilha — supertrunfo de cartas dos personagens do Awhuuu! (v1, 18/12/2026;
+// v2, 19/12/2026: retrato próprio pra cada versão + tela de Coleção com progresso).
 // Jogador × máquina: baralho de 22 cartas (11 personagens × 2 versões), 11 pra cada lado.
 // Quem escolhe o atributo é quem venceu a rodada anterior; empate manda as cartas pro pote.
 // Elenco completo por decisão do Evandro (18/12): inclusive Profeta, Mapinguari, Meia-Noite
@@ -15,8 +16,8 @@
     { id: "estrada", nome: "Estrada" },
     { id: "misterio", nome: "Mistério" }
   ];
-  // Retratos oficiais de src/img/personagens/. Versões do mesmo personagem com retrato único
-  // dividem a imagem e se distinguem pelo selo da versão e pela moldura.
+  // Retratos oficiais de src/img/personagens/. Desde a v2 (19/12/2026) cada versão tem
+  // retrato próprio — nenhum personagem divide imagem entre as duas cartas.
   var P = "/img/personagens/";
   var BARALHO = [
     { nome: "Lobo", versao: "Palco", img: P + "lobo-guitarra-quarto.webp", a: { uivo: 96, presenca: 90, assombro: 62, estrada: 60, misterio: 45 } },
@@ -26,19 +27,19 @@
     { nome: "Criatura", versao: "Costura", img: P + "criatura-costurando.webp", a: { uivo: 62, presenca: 86, assombro: 78, estrada: 66, misterio: 60 } },
     { nome: "Criatura", versao: "Fitas", img: P + "criatura-fitas.webp", a: { uivo: 70, presenca: 72, assombro: 80, estrada: 54, misterio: 84 } },
     { nome: "Morto-Vivo", versao: "Palco", img: P + "morto-vivo.webp", a: { uivo: 58, presenca: 94, assombro: 72, estrada: 40, misterio: 88 } },
-    { nome: "Morto-Vivo", versao: "Cemitério", img: P + "morto-vivo.webp", a: { uivo: 66, presenca: 70, assombro: 90, estrada: 35, misterio: 96 } },
+    { nome: "Morto-Vivo", versao: "Cemitério", img: P + "morto-vivo-cemiterio.webp", a: { uivo: 66, presenca: 70, assombro: 90, estrada: 35, misterio: 96 } },
     { nome: "Bruxa", versao: "Píer", img: P + "bruxa.webp", a: { uivo: 72, presenca: 66, assombro: 84, estrada: 58, misterio: 90 } },
-    { nome: "Bruxa", versao: "Gargalhada", img: P + "bruxa.webp", a: { uivo: 84, presenca: 76, assombro: 70, estrada: 50, misterio: 74 } },
+    { nome: "Bruxa", versao: "Gargalhada", img: P + "bruxa-gargalhada.webp", a: { uivo: 84, presenca: 76, assombro: 70, estrada: 50, misterio: 74 } },
     { nome: "Curupira", versao: "Mata", img: P + "curupira.webp", a: { uivo: 64, presenca: 58, assombro: 88, estrada: 88, misterio: 70 } },
-    { nome: "Curupira", versao: "Cidade", img: P + "curupira.webp", a: { uivo: 78, presenca: 82, assombro: 62, estrada: 72, misterio: 56 } },
+    { nome: "Curupira", versao: "Cidade", img: P + "curupira-cidade.webp", a: { uivo: 78, presenca: 82, assombro: 62, estrada: 72, misterio: 56 } },
     { nome: "Doutora", versao: "Laboratório", img: P + "doutora.webp", a: { uivo: 36, presenca: 86, assombro: 80, estrada: 50, misterio: 94 } },
-    { nome: "Doutora", versao: "Máquina do Tempo", img: P + "doutora.webp", a: { uivo: 42, presenca: 72, assombro: 74, estrada: 58, misterio: 98 } },
+    { nome: "Doutora", versao: "Máquina do Tempo", img: P + "doutora-maquina-do-tempo.webp", a: { uivo: 42, presenca: 72, assombro: 74, estrada: 58, misterio: 98 } },
     { nome: "Profeta", versao: "Glitter", img: P + "profeta.webp", a: { uivo: 66, presenca: 86, assombro: 80, estrada: 44, misterio: 88 } },
     { nome: "Profeta", versao: "Palco", img: P + "profeta-musical.webp", a: { uivo: 80, presenca: 92, assombro: 64, estrada: 52, misterio: 70 } },
     { nome: "Mapinguari", versao: "Mata", img: P + "mapinguari.webp", a: { uivo: 90, presenca: 62, assombro: 95, estrada: 60, misterio: 56 } },
-    { nome: "Mapinguari", versao: "Fogo", img: P + "mapinguari.webp", a: { uivo: 84, presenca: 70, assombro: 88, estrada: 76, misterio: 50 } },
+    { nome: "Mapinguari", versao: "Fogo", img: P + "mapinguari-fogo.webp", a: { uivo: 84, presenca: 70, assombro: 88, estrada: 76, misterio: 50 } },
     { nome: "Meia-Noite", versao: "Encruzilhada", img: P + "meia-noite.webp", a: { uivo: 86, presenca: 74, assombro: 56, estrada: 72, misterio: 82 } },
-    { nome: "Meia-Noite", versao: "Lamparina", img: P + "meia-noite.webp", a: { uivo: 76, presenca: 82, assombro: 62, estrada: 60, misterio: 90 } },
+    { nome: "Meia-Noite", versao: "Lamparina", img: P + "meia-noite-lamparina.webp", a: { uivo: 76, presenca: 82, assombro: 62, estrada: 60, misterio: 90 } },
     { nome: "Soucouyant", versao: "Fogo", img: P + "soucouyant.webp", a: { uivo: 54, presenca: 76, assombro: 94, estrada: 60, misterio: 82 } },
     { nome: "Soucouyant", versao: "Palco", img: P + "soucouyant-musical.webp", a: { uivo: 64, presenca: 90, assombro: 84, estrada: 56, misterio: 72 } }
   ];
@@ -51,6 +52,25 @@
       elPote = document.getElementById("tf-pote"),
       elFim = document.getElementById("tf-fim"), elFimTxt = document.getElementById("tf-fim-txt"),
       elAcao = document.getElementById("tf-acao");
+  var elVisaoJogo = document.getElementById("tf-visao-jogo"), elVisaoCol = document.getElementById("tf-visao-colecao"),
+      elColGrade = document.getElementById("tf-col-grade"), elColProg = document.getElementById("tf-col-progresso"),
+      elColDetalhe = document.getElementById("tf-col-detalhe"),
+      elAbaJogo = document.getElementById("tf-aba-jogo"), elAbaCol = document.getElementById("tf-aba-colecao");
+
+  // ——— Coleção: cartas que já apareceram nas partidas do jogador ———
+  // A chave é "Nome|Versão". Marca quando a carta é exibida virada pra cima na mesa:
+  // a do jogador em qualquer rodada, a da máquina quando a rodada é revelada.
+  var CHAVE_VISTAS = "awhuuu-trunfo-colecao";
+  var vistas = {};
+  try { (JSON.parse(localStorage.getItem(CHAVE_VISTAS) || "[]") || []).forEach(function (k) { vistas[k] = true; }); } catch (e) {}
+  function chaveCarta(c) { return c.nome + "|" + c.versao; }
+  function marcarVista(c) {
+    if (!c) return;
+    var k = chaveCarta(c);
+    if (vistas[k]) return;
+    vistas[k] = true;
+    try { localStorage.setItem(CHAVE_VISTAS, JSON.stringify(Object.keys(vistas))); } catch (e) {}
+  }
 
   function embaralha(arr) { for (var i = arr.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = arr[i]; arr[i] = arr[j]; arr[j] = t; } return arr; }
   function esc(t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
@@ -85,6 +105,11 @@
   }
 
   function pinta() {
+    // Coleção: registra as cartas exibidas viradas pra cima nesta pintura da mesa.
+    if (estado !== "inicio") {
+      marcarVista(meu[0]);
+      if (estado === "revelado") marcarVista(maq[0]);
+    }
     elPlacar.innerHTML = '<span class="tf-pl-lado voce">VOCÊ <b>' + meu.length + '</b></span>' +
       '<span class="tf-pl-x">×</span>' +
       '<span class="tf-pl-lado maq"><b>' + maq.length + '</b> MÁQUINA</span>' +
@@ -188,6 +213,46 @@
     elMsg.textContent = venci ? "Partida sua. A matilha reconhece o Rei do Trunfo." : (empate ? "Tudo igual no fim." : "A máquina ficou com o baralho desta vez.");
     return true;
   }
+
+  // ——— Tela de Coleção ———
+  function pintaColecao() {
+    var n = BARALHO.filter(function (c) { return vistas[chaveCarta(c)]; }).length;
+    elColProg.textContent = "Você já viu " + n + " de " + BARALHO.length + " cartas. Jogue partidas pra revelar os retratos que faltam.";
+    elColGrade.innerHTML = BARALHO.map(function (c) {
+      var vista = !!vistas[chaveCarta(c)];
+      return '<button type="button" class="tf-col-item' + (vista ? "" : " oculta") + '" data-chave="' + esc(chaveCarta(c)) + '">' +
+        '<span class="tf-col-foto"><img src="' + c.img + '" alt="' + (vista ? esc(c.nome) : "") + '" loading="lazy"></span>' +
+        '<span class="tf-col-nome">' + esc(c.nome) + '</span>' +
+        '<span class="tf-col-versao">' + esc(c.versao) + '</span></button>';
+    }).join("");
+  }
+  function detalheColecao(chave) {
+    var c = null;
+    BARALHO.forEach(function (x) { if (chaveCarta(x) === chave) c = x; });
+    if (!c) { elColDetalhe.innerHTML = ""; return; }
+    if (vistas[chave]) {
+      elColDetalhe.innerHTML = cartaHTML(c, {});
+    } else {
+      elColDetalhe.innerHTML = cartaHTML(c, { verso: true }) +
+        '<p class="miudo tf-col-aviso"><b>' + esc(c.nome) + " · " + esc(c.versao) + '</b> ainda não apareceu nas suas partidas. Embaralhe e jogue pra revelar o retrato e os atributos.</p>';
+    }
+    elColDetalhe.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }
+  function mostrarColecao(abrir) {
+    elVisaoJogo.hidden = abrir;
+    elVisaoCol.hidden = !abrir;
+    elAbaJogo.classList.toggle("ativa", !abrir);
+    elAbaCol.classList.toggle("ativa", abrir);
+    elAbaJogo.setAttribute("aria-selected", abrir ? "false" : "true");
+    elAbaCol.setAttribute("aria-selected", abrir ? "true" : "false");
+    if (abrir) pintaColecao();
+  }
+  if (elColGrade) elColGrade.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("[data-chave]");
+    if (b) detalheColecao(b.getAttribute("data-chave"));
+  });
+  if (elAbaJogo) elAbaJogo.onclick = function () { mostrarColecao(false); };
+  if (elAbaCol) elAbaCol.onclick = function () { mostrarColecao(true); };
 
   raiz.addEventListener("click", function (e) {
     var btn = e.target.closest && e.target.closest("[data-at]");

@@ -1,9 +1,15 @@
-{#- Trunfo da Matilha (v1, 18/12/2026, Muse): supertrunfo dos personagens, jogador × máquina. -#}
+{#- Trunfo da Matilha (v1, 18/12/2026, Muse): supertrunfo dos personagens, jogador × máquina.
+    v2 (19/12/2026): aba Coleção com as 22 cartas e o progresso de retratos revelados. -#}
 <link rel="stylesheet" href="/css/jogo-kit.css?v={{ versao }}">
 <link rel="stylesheet" href="/css/palhetas.css?v={{ versao }}">
 <link rel="stylesheet" href="/css/trunfo.css?v={{ versao }}">
 <p class="kit-linha"><a class="plt-selo" data-palhetas href="/jogos/palhetas/" title="Suas palhetas: ver a carteira"></a></p>
 <div id="tf-jogo" class="tf-jogo">
+  <div class="tf-abas" role="tablist" aria-label="Trunfo da Matilha">
+    <button type="button" class="tf-aba ativa" id="tf-aba-jogo" role="tab" aria-selected="true">Partida</button>
+    <button type="button" class="tf-aba" id="tf-aba-colecao" role="tab" aria-selected="false">Coleção</button>
+  </div>
+  <div id="tf-visao-jogo">
   <p class="tf-placar" id="tf-placar"></p>
   <p class="miudo tf-msg" id="tf-msg">22 cartas: os 11 personagens da casa em duas versões cada. Quem vence a rodada escolhe o atributo da próxima; empate manda as cartas pro pote.</p>
   <div class="tf-mesa-feltro">
@@ -17,6 +23,12 @@
   <p class="botoes" style="text-align:center"><button type="button" class="botao" id="tf-comecar">Embaralhar e jogar</button></p>
   <div class="cls-fim tf-fim" id="tf-fim" style="display:none"><p id="tf-fim-txt"></p>
     <p class="botoes"><button type="button" class="botao" id="tf-de-novo">Jogar de novo</button> <button type="button" class="botao contorno" id="tf-roleta">Roleta bônus</button></p></div>
+  </div>
+  <div id="tf-visao-colecao" hidden>
+    <p class="miudo tf-col-progresso" id="tf-col-progresso"></p>
+    <div class="tf-col-detalhe" id="tf-col-detalhe"></div>
+    <div class="tf-col-grade" id="tf-col-grade"></div>
+  </div>
 </div>
 <script src="/js/jogo-kit.js?v={{ versao }}"></script>
 <script>window.PALHETA_ICONE="/img/palheta.svg";</script>
