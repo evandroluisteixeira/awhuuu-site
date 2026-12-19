@@ -878,6 +878,11 @@
    "situacao": "no_buffer",
    "buffer": "6b26c45a425e7504c44c8fd0",
    "em": "2026-12-19T14:52-03:00"
+  },
+  "achado:ramones-brain-drain:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b26f9b8cdca2b4c2a3e1184",
+   "em": "2026-12-19T18:40-03:00"
   }
  }
 }
