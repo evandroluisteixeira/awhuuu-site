@@ -1,0 +1,75 @@
+/* Trunfo da Matilha (v1, 18/12/2026) — carta colecionável de verdade: moldura dupla,
+   faixa de nome, selo de versão, verso desenhado. Sem animação piscante nem pulos. */
+.tf-jogo{max-width:600px;margin:0 auto}
+.tf-mesa-feltro{background:radial-gradient(120% 90% at 50% 0%,#1d1409 0%,#120c05 55%,#0a0a0a 100%);border:1px solid #3a2a12;border-radius:18px;padding:14px 12px 18px;box-shadow:inset 0 0 60px rgba(0,0,0,.65)}
+
+/* ——— placar ——— */
+.tf-placar{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;font-family:'Space Mono',monospace;color:#F4D49A;margin:4px 0 10px}
+.tf-pl-lado{background:#161616;border:1px solid #D99E62;border-radius:999px;padding:5px 14px;font-size:.92rem;letter-spacing:.05em}
+.tf-pl-lado b{font-size:1.25rem;color:#fff}
+.tf-pl-lado.voce b{color:#F4D49A}
+.tf-pl-lado.maq b{color:#ff5147}
+.tf-pl-x{color:#D5060C;font-weight:700;font-size:1.1rem}
+.tf-pl-rod{width:100%;text-align:center;color:#D99E62;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+.tf-msg{min-height:3.2em;text-align:center}
+
+/* ——— lados e pilhas ——— */
+.tf-lado-linha{display:flex;align-items:flex-end;justify-content:space-between;max-width:360px;margin:12px auto 6px;padding:0 2px}
+.tf-lado{font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:#D99E62;margin:0}
+.tf-pilha{display:flex;align-items:center;gap:7px;color:#D99E62;font-family:'Space Mono',monospace;font-size:.78rem}
+.tf-pilha-cartas{position:relative;width:26px;height:34px;display:inline-block}
+.tf-pilha-cartas i{position:absolute;inset:0;background:linear-gradient(150deg,#2a1c0c,#17100a);border:1px solid #D99E62;border-radius:4px}
+.tf-pilha-cartas i:nth-child(1){transform:translate(-4px,3px)}
+.tf-pilha-cartas i:nth-child(2){transform:translate(-2px,1px)}
+.tf-pilha-n{font-weight:700;color:#F4D49A;font-size:1rem}
+.tf-pilha-rot{font-size:.7rem;text-transform:uppercase;letter-spacing:.06em}
+
+/* ——— pote ——— */
+.tf-pote-caixa{display:flex;align-items:center;justify-content:center;gap:12px;max-width:360px;margin:12px auto 2px;background:rgba(213,6,12,.1);border:1px dashed #D5060C;border-radius:12px;padding:8px 14px;color:#F4D49A;font-family:'Space Mono',monospace}
+.tf-pote-caixa small{color:#D99E62}
+.tf-pote-cartas{position:relative;width:30px;height:38px;flex:0 0 auto}
+.tf-pote-cartas i{position:absolute;inset:0;background:linear-gradient(150deg,#33200e,#1a1108);border:1px solid #D99E62;border-radius:4px}
+.tf-pote-cartas i:nth-child(1){transform:rotate(-9deg)}
+.tf-pote-cartas i:nth-child(2){transform:rotate(0deg)}
+.tf-pote-cartas i:nth-child(3){transform:rotate(9deg)}
+
+/* ——— a carta ——— */
+.tf-carta{position:relative;background:linear-gradient(165deg,#20180e,#100d08 60%,#171208);border:2px solid #D99E62;border-radius:16px;padding:9px;max-width:360px;margin:0 auto;box-shadow:0 14px 34px rgba(0,0,0,.6),inset 0 0 0 1px #0a0a0a,inset 0 0 0 4px #241a0d,inset 0 0 0 5px rgba(217,158,98,.55)}
+.tf-foto{position:relative;line-height:0;border:1px solid rgba(217,158,98,.6);border-radius:9px;overflow:hidden}
+.tf-foto img{width:100%;height:250px;object-fit:cover;object-position:top center}
+.tf-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 62%,rgba(5,3,1,.55));pointer-events:none}
+.tf-selo-versao{position:absolute;right:8px;top:8px;z-index:2;background:#D5060C;color:#F4D49A;border:2px solid #F4D49A;border-radius:999px;padding:4px 11px;font-family:'Space Mono',monospace;font-size:.7rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;line-height:1.3;box-shadow:0 3px 8px rgba(0,0,0,.5)}
+.tf-faixa-nome{margin:10px -9px 0;background:linear-gradient(90deg,#5d0408,#D5060C 18%,#D5060C 82%,#5d0408);border-top:1px solid #F4D49A;border-bottom:1px solid #F4D49A;padding:7px 10px;text-align:center}
+.tf-faixa-nome span{font-family:'Space Mono',monospace;font-weight:700;font-size:1.3rem;letter-spacing:.06em;color:#F4D49A;text-transform:uppercase;text-shadow:0 2px 0 rgba(0,0,0,.45)}
+.tf-ats{padding:10px 2px 2px;display:flex;flex-direction:column;gap:6px}
+.tf-at{display:flex;align-items:center;gap:9px;width:100%;background:#191410;border:1px solid #3a2c17;border-radius:8px;padding:8px 10px;color:#F4D49A;font-family:'Space Mono',monospace;font-size:.95rem;text-align:left}
+button.tf-at{cursor:pointer}
+button.tf-at:hover,button.tf-at:focus{border-color:#D5060C;background:#2a1a10}
+.tf-at-nome{flex:0 0 88px;letter-spacing:.03em}
+.tf-barra{flex:1;height:9px;background:#000;border:1px solid #2c2110;border-radius:99px;overflow:hidden}
+.tf-barra i{display:block;height:100%;background:linear-gradient(90deg,#D99E62,#D5060C)}
+.tf-num{flex:0 0 44px;background:#0a0a0a;border:1px solid #D99E62;border-radius:6px;color:#fff;font-size:1.08rem;text-align:center;padding:2px 0}
+.tf-at.ganhou{border-color:#7da05c;background:#17230f}
+.tf-at.ganhou .tf-num{border-color:#7da05c}
+.tf-at.perdeu{border-color:#D5060C;background:#2c0d0d}
+.tf-at.empatou{border-color:#D99E62;background:#261d0c}
+.tf-rodape{margin:9px 0 1px;text-align:center;font-family:'Space Mono',monospace;font-size:.62rem;letter-spacing:.28em;color:#8a6a3c}
+
+/* ——— verso ——— */
+.tf-carta.verso{min-height:430px;display:flex;padding:9px}
+.tf-verso-moldura{flex:1;border:1px solid rgba(217,158,98,.65);border-radius:10px;background:
+  radial-gradient(circle at 50% 30%,rgba(244,212,154,.14),transparent 55%),
+  repeating-linear-gradient(45deg,#181008 0 14px,#140d06 14px 28px);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:22px 10px}
+.tf-verso-lua{width:86px;height:86px;border-radius:50%;background:radial-gradient(circle at 38% 34%,#fdf3d0,#F4D49A 55%,#c8a45e);box-shadow:0 0 34px rgba(244,212,154,.4)}
+.tf-verso-lobo{font-size:2.2rem;margin-top:-52px}
+.tf-verso-nome{font-family:'Space Mono',monospace;font-weight:700;font-size:1.45rem;letter-spacing:.1em;color:#F4D49A;line-height:1.35;margin-top:14px}
+.tf-verso-sub{font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.34em;color:#D5060C;font-weight:700}
+
+.tf-acao{text-align:center;margin:14px 0}
+.tf-fim{margin-top:16px}
+@media (min-width:820px){
+  .tf-mesa{display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;align-items:start}
+  .tf-foto img{height:225px}
+  .tf-carta.verso{min-height:405px}
+}

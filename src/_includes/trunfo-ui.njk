@@ -1,0 +1,27 @@
+{#- Trunfo da Matilha (v1, 18/12/2026, Muse): supertrunfo dos personagens, jogador × máquina. -#}
+<link rel="stylesheet" href="/css/jogo-kit.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/palhetas.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/trunfo.css?v={{ versao }}">
+<p class="kit-linha"><a class="plt-selo" data-palhetas href="/jogos/palhetas/" title="Suas palhetas: ver a carteira"></a></p>
+<div id="tf-jogo" class="tf-jogo">
+  <p class="tf-placar" id="tf-placar"></p>
+  <p class="miudo tf-msg" id="tf-msg">22 cartas: os 11 personagens da casa em duas versões cada. Quem vence a rodada escolhe o atributo da próxima; empate manda as cartas pro pote.</p>
+  <div class="tf-mesa-feltro">
+    <div class="tf-mesa">
+      <div id="tf-maq"></div>
+      <div id="tf-minha"></div>
+    </div>
+    <div id="tf-pote"></div>
+  </div>
+  <div class="tf-acao" id="tf-acao"></div>
+  <p class="botoes" style="text-align:center"><button type="button" class="botao" id="tf-comecar">Embaralhar e jogar</button></p>
+  <div class="cls-fim tf-fim" id="tf-fim" style="display:none"><p id="tf-fim-txt"></p>
+    <p class="botoes"><button type="button" class="botao" id="tf-de-novo">Jogar de novo</button> <button type="button" class="botao contorno" id="tf-roleta">Roleta bônus</button></p></div>
+</div>
+<script src="/js/jogo-kit.js?v={{ versao }}"></script>
+<script>window.PALHETA_ICONE="/img/palheta.svg";</script>
+<script src="/js/palhetas.js?v={{ versao }}"></script>
+<script>window.AW_SUPABASE=window.AW_SUPABASE||{url:{{ clube.formulario.supabase_url | dump | safe }},chave:{{ clube.formulario.chave_publica | dump | safe }}};</script>
+<script src="/js/conta-sync.js?v={{ versao }}"></script>
+<script src="/js/roleta-bonus.js?v={{ versao }}"></script>
+<script src="/js/trunfo.js?v={{ versao }}"></script>

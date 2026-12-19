@@ -30,6 +30,7 @@
     "pinball-partida":  { base: 6, rotulo: "Partida no Pinball do Lobo", teto_dia: 2, bonus: function (c) { return Math.min(6, Math.floor((c.pontos | 0) / 1000)); } },
     "salto-partida":    { base: 8, rotulo: "Travessia no Salto do Lobo", teto_dia: 2, bonus: function (c) { return Math.min(6, c.discos | 0); } },
     "briga-vitoria":    { base: 10, rotulo: "Vitória na Briga da Matilha", teto_dia: 2 },
+    "trunfo-vitoria":   { base: 10, rotulo: "Vitória no Trunfo da Matilha", teto_dia: 2 },
     "veste-acerto":     { base: 5, rotulo: "Look certo no Veste a Matilha", teto_dia: 3 },
     "memoria-par":      { base: 1, rotulo: "Par na Memória da Matilha", teto_dia: 16 },
     "memoria-partida":  { base: 5, rotulo: "Partida completa na Memória da Matilha", teto_dia: 2 },
@@ -57,7 +58,7 @@
     "roleta-20":        { preco: 20, rotulo: "Ficha de 20 na Roleta da Matilha", tipo: "consumo" }
   };
   // Nomes dos jogos para "primeira vez" (só estes pagam; jogo novo entra aqui com a linha dele aprovada).
-  var JOGOS = { "estrada-666": "Estrada 666", "show-morto-vivo": "Show do Morto-Vivo", "detetive-musical": "Detetive Musical", "copa-do-rock": "Copa do Rock", "memoria-matilha": "Memória da Matilha", "roleta-matilha": "Roleta da Matilha", "pinball-lobo": "Pinball do Lobo", "salto-lobo": "Salto do Lobo", "briga-matilha": "Briga da Matilha" }; // clássicos entram em 15/12 (escolha deixada ao Claude pelo Evandro; teto do dia igual)
+  var JOGOS = { "estrada-666": "Estrada 666", "show-morto-vivo": "Show do Morto-Vivo", "detetive-musical": "Detetive Musical", "copa-do-rock": "Copa do Rock", "memoria-matilha": "Memória da Matilha", "roleta-matilha": "Roleta da Matilha", "pinball-lobo": "Pinball do Lobo", "salto-lobo": "Salto do Lobo", "briga-matilha": "Briga da Matilha", "trunfo-matilha": "Trunfo da Matilha" }; // clássicos entram em 15/12 (escolha deixada ao Claude pelo Evandro; teto do dia igual)
 
   function hojeBR(t) { return new Date((t || Date.now()) - 3 * 3600e3).toISOString().slice(0, 10); }
   function diasEntre(a, b) { return Math.round((Date.parse(b) - Date.parse(a)) / 864e5); }

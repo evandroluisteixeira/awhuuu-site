@@ -23,7 +23,8 @@
     { id: 'campeao-do-beco', jogo: 'briga-da-matilha', ic: '👑', nome: 'Campeão do beco', texto: 'Venceu os 5 lutadores da escada na Briga da Matilha.', ok: function () { return !!LS.getItem('awhuuu-briga-campeao'); } },
     { id: 'rei-do-beco', jogo: 'briga-da-matilha', ic: '🥊', nome: 'Rei do beco', texto: 'Venceu o Morto-Vivo na Briga da Matilha.', ok: function () { return !!LS.getItem('awhuuu-briga-venceu'); } },
     { id: 'travessia', jogo: 'salto-do-lobo', ic: '🌕', nome: 'Travessia do deserto', texto: 'Cruzou o deserto e chegou à placa da Lua Cheia no Salto do Lobo.', ok: function () { return !!LS.getItem('awhuuu-salto-cruzou'); } },
-    { id: 'mao-quente', jogo: 'pinball-do-lobo', ic: '🔔', nome: 'Mão quente', texto: '2.000 pontos no Pinball do Lobo.', ok: function () { return +(LS.getItem('awhuuu-pinball-recorde') || 0) >= 2000; } }
+    { id: 'mao-quente', jogo: 'pinball-do-lobo', ic: '🔔', nome: 'Mão quente', texto: '2.000 pontos no Pinball do Lobo.', ok: function () { return +(LS.getItem('awhuuu-pinball-recorde') || 0) >= 2000; } },
+    { id: 'rei-do-trunfo', jogo: 'trunfo-da-matilha', ic: '🃏', nome: 'Rei do Trunfo', texto: 'Venceu uma partida completa no Trunfo da Matilha.', ok: function () { return !!LS.getItem('awhuuu-trunfo-rei'); } }
   ].concat([
     { id: 'matilha-completa', jogo: 'todos', ic: '🎖️', nome: 'Matilha completa', texto: 'Ganhou selo em 3 jogos diferentes.', ok: function (ganhos) { var j = {}; ganhos.forEach(function (s) { if (s.jogo !== 'todos') j[s.jogo] = 1; }); return Object.keys(j).length >= 3; } }
   ]);
