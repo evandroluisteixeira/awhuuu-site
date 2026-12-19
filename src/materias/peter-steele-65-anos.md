@@ -1,5 +1,6 @@
 ---
 title: "Dois metros de voz grave: Peter Steele faria 65 anos"
+carrossel: janeiro/steele
 editoria: hora-do-lobo
 linha: sombra
 numero: 5

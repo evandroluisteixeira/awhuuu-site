@@ -1,5 +1,6 @@
 ---
 title: "Sessenta anos de The Doors: a porta escura que se abriu em janeiro de 1967"
+carrossel: janeiro/doors
 editoria: rota-666
 numero: 5
 assina: lobo
