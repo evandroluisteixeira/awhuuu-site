@@ -883,6 +883,21 @@
    "situacao": "no_buffer",
    "buffer": "6b26f9b8cdca2b4c2a3e1184",
    "em": "2026-12-19T18:40-03:00"
+  },
+  "avulso:20261222T1900:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b271a9e544619e160ce1606",
+   "em": "2026-12-19T21:00-03:00"
+  },
+  "achado:edifier-r1280t:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b271aa0ba690c34a109e5a4",
+   "em": "2026-12-19T21:00-03:00"
+  },
+  "avulso:20261227T1900:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b271aa5cdca2b4c2a493972",
+   "em": "2026-12-19T21:00-03:00"
   }
  }
 }
