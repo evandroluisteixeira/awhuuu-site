@@ -4,7 +4,7 @@
   "chamada": "Discos e presentes de rock separados pelo lobo para o Natal, do amigo secreto ao presente caprichado. Cada item tem o link da loja onde estava mais barato.",
   "precos_em": "28/11/2026",
   "discos_topo": {
-    "_leia": "Discos do topo de /presentes/ (Bia, 20/12/2026): os 4 que tiveram clique em loja em 30 dias (Umami) e os 4 achados de CD que mais renderam no Facebook (Metricool, 1 a 19/12). Os kits ficam no fim da página.",
+    "_leia": "Discos do topo de /presentes/ (Bia, 20/12/2026): os 4 que tiveram clique em loja em 30 dias (Umami) e os achados de CD que mais renderam no Facebook (Metricool, 1 a 19/12); Abbey Road no lugar de Paul Is Live, cuja foto está quebrada (20/12). Os kits ficam no fim da página.",
     "titulo": "Disco embaixo da árvore",
     "texto": "Os discos que a matilha mais procurou neste mês. CD custa um terço do vinil, toca no carro e no som da sala, e o encarte continua lá para ler.",
     "ids": [
@@ -14,7 +14,7 @@
       "raul-seixas-krig-ha-bandolo",
       "queen-a-night-at-the-opera",
       "elvis-30-hits",
-      "the-beatles-paul-is-live",
+      "the-beatles-abbey-road",
       "kiss-destroyer"
     ]
   },
