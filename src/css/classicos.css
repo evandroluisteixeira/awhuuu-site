@@ -39,3 +39,10 @@
 
 .cls-jogo{touch-action:none;overscroll-behavior:none}
 .cls-tela{touch-action:none}
+
+/* Rodada do Yuri (20/12/2026): no telefone em pé o botão de som do Pinball descia para uma linha própria, o placar
+   ficava com 120 px e as palhetas, o ralo e os botões de toque saíam da tela. Placar numa linha só e mesa um pouco
+   menor em pé, para caber cabeçalho + placar + mesa + botões numa tela de 390×664. */
+#pb-musica { padding: 6px 10px; font-size: 13px; min-height: 0; margin-left: auto; }
+.cls-jogo:has(#pb-tela) .cls-hud { gap: 12px; flex-wrap: nowrap; margin: 6px 0; }
+@media (orientation: portrait) { #pb-tela { max-height: calc(100svh - 215px); } }

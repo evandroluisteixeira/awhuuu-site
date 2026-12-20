@@ -64,6 +64,7 @@
     if (P) P.resumo([g].concat(b));
     elFimTxt.innerHTML = "Você fez <b>" + pontos + " pontos</b>." + (novoRec ? " Novo recorde da mesa!" : " Recorde: " + recorde + ".") + (pontos >= 800 ? (g && g.pago > 0 ? " " + g.pago + " palhetas da partida caíram na carteira." : (g ? " As palhetas de pinball de hoje já foram; amanhã tem mais." : "")) : " Com 800+ pontos, a partida paga palhetas.") + (P && P.bonusTexto ? P.bonusTexto(b) : "");
     elFim.style.display = "block";
+    try { elFim.scrollIntoView({ block: "nearest", behavior: "smooth" }); } catch (e) {}
   }
   function segCol(s) {
     var x1 = s[0], y1 = s[1], x2 = s[2], y2 = s[3], dx = x2 - x1, dy = y2 - y1, L2 = dx * dx + dy * dy;
@@ -115,7 +116,7 @@
     if (vigia.t >= 2.6) { if (Math.hypot(bola.x - vigia.x, bola.y - vigia.y) < 70 && bola.y < 640) {
         bola.vx += (bola.x < 240 ? 1 : -1) * 340; bola.vy = -520; diz("DESTRAVE!", "#D99E62"); treme([30, 40, 30]); }
       vigia.x = bola.x; vigia.y = bola.y; vigia.t = 0; }
-    if (bola.x > 442 && bola.y > 640 && Math.abs(bola.vy) < 130 && Math.abs(bola.vx) < 60) { estado = "lancador"; potencia = 0; carregando = false; elMsg.textContent = "Fraco demais — a bola voltou pro lançador. Carrega mais!"; return; }
+    if (bola.x > 442 && bola.y > 640 && Math.abs(bola.vy) < 130 && Math.abs(bola.vx) < 60) { estado = "lancador"; potencia = 0; carregando = false; elMsg.textContent = "A bola voltou pro lançador. Lança de novo!"; return; }
     if (bola.y > H + 24 && salvaT > 0 && !salvou) { salvou = true; diz("BOLA SALVA!", "#7da05c"); flash = 0.3; novaBola(); elMsg.textContent = "Bola salva: a estrada devolveu essa. Carrega e lança de novo."; return; }
     if (bola.y > H + 24) { bolas--; atualiza(); descida(); flash = 0.5; treme(90); if (bolas > 0) { diz(bolas === 1 ? "ÚLTIMA BOLA!" : "BOLA PERDIDA", "#ff5147"); elMsg.textContent = "A bola foi embora pela estrada... Bola " + (4 - bolas) + " de 3."; novaBola(true); } else { diz("FIM DA VIAGEM", "#ff5147"); fim(); } }
   }
@@ -161,8 +162,16 @@
   }
   var ult = 0, ultDt = 0.016;
   function loop(ts) { var dt = Math.min(0.033, (ts - ult) / 1000 || 0.016); ult = ts; ultDt = dt; passo(dt); desenha(); if (AC) musica(AC.currentTime); requestAnimationFrame(loop); }
-  function marca() { if (!interagiu) { interagiu = true; ac(); } }
-  function lanca() { if (estado !== "lancador") return; bola.vy = -(880 + potencia * 7); bola.vx = 0; estado = "jogando"; if (!salvou && salvaT <= 0) salvaT = 6; ronco(); elMsg.textContent = "Palhetas: ←/→ ou Z/M. Que a estrada te leve."; }
+  // Rodada do Yuri 20/12: a mesa começa abaixo da dobra (no computador e no celular) e as teclas do jogo não rolam a
+  // página; no celular a área do jogo também não rola com o dedo. Ao jogar, a mesa vem para a tela; no fim, o placar.
+  var palco = document.querySelector(".cls-jogo") || cv;
+  function mostraMesa() { try { var barra = document.querySelector(".barra"), hb = barra ? barra.getBoundingClientRect().height : 0, c = cv.getBoundingClientRect();
+    if (c.top < hb || c.bottom > window.innerHeight) window.scrollTo({ top: window.scrollY + palco.getBoundingClientRect().top - hb - 6, behavior: "smooth" }); } catch (e) {} }
+  function marca() { if (!interagiu) { interagiu = true; ac(); mostraMesa(); } }
+  // Rodada do Yuri 20/12: com o lançamento antigo (880 + 7×potência) a bola só chegava ao topo com 65%+ de carga;
+  // um toque no LANÇAR (ou ESPAÇO solto rápido) devolvia a bola ao lançador quase sempre. Agora o mínimo já passa
+  // pela curva do topo e a carga só muda a força (1400 a 1680, abaixo do VMAX).
+  function lanca() { if (estado !== "lancador") return; mostraMesa(); bola.vy = -(1400 + potencia * 2.8); bola.vx = 0; estado = "jogando"; if (!salvou && salvaT <= 0) salvaT = 6; ronco(); elMsg.textContent = "Palhetas: ←/→ ou Z/M. Que a estrada te leve."; }
   function tecla(down) { return function (e) { var k = e.key;
       if (e.target && (e.target.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName))) return;
       if (estado === "fim") { FL[0].ativo = FL[1].ativo = false; return; }
