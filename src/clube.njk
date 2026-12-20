@@ -15,6 +15,7 @@ descricao: Assinatura de discos do Awhuuu!. A história do rock, a discografia d
       {% for p in clube.passos %}<li><span>{{ loop.index }}</span>{{ p }}</li>{% endfor %}
     </ol>
 
+    {% if clube.assinaturas | selectattr("ativo") | length %}
     <h2 class="sub-pag">Assinaturas</h2>
     <div class="pacotes">
       {% for a in clube.assinaturas %}{% if a.ativo %}
@@ -26,6 +27,7 @@ descricao: Assinatura de discos do Awhuuu!. A história do rock, a discografia d
       </article>
       {% endif %}{% endfor %}
     </div>
+    {% endif %}
 
     <div class="versoes">
       {% for v in clube.versoes %}
@@ -37,6 +39,7 @@ descricao: Assinatura de discos do Awhuuu!. A história do rock, a discografia d
       {% endfor %}
     </div>
 
+    {% if clube.caixas | selectattr("ativo") | length %}
     <h2 class="sub-pag">Caixas para presente</h2>
     <div class="pacotes">
       {% for c in clube.caixas %}{% if c.ativo %}
@@ -49,6 +52,7 @@ descricao: Assinatura de discos do Awhuuu!. A história do rock, a discografia d
       </article>
       {% endif %}{% endfor %}
     </div>
+    {% endif %}
   </div>
 </section>
 
@@ -102,8 +106,8 @@ descricao: Assinatura de discos do Awhuuu!. A história do rock, a discografia d
   </div>
 </section>
 
-<section class="secao">
+{% if clube.rodape %}<section class="secao">
   <div class="faixa">
     <p class="miudo">{{ clube.rodape }}</p>
   </div>
-</section>
+</section>{% endif %}
