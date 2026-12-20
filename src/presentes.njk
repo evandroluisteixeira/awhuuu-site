@@ -15,9 +15,30 @@ descricao: Kits de presente de rock por faixa de preço, de R$ 50 a R$ 200, com 
     </div>
 
     {%- set faixas = produtos.lista | faixasDePresente([{"slug": "ate-50", "nome": "Até R$ 50", "ate": 50}, {"slug": "ate-100", "nome": "De R$ 50 a R$ 100", "de": 50, "ate": 100}, {"slug": "ate-200", "nome": "De R$ 100 a R$ 200", "de": 100, "ate": 200}, {"slug": "acima-200", "nome": "Acima de R$ 200", "de": 200}]) %}
+    {%- set discos = produtos.lista | discosDoTopo(kits.discos_topo.ids) %}
+    {% if discos.length %}
+    <section class="faixa-presente" id="discos" aria-labelledby="t-discos">
+      <h2 id="t-discos" class="sub-pag">{{ kits.discos_topo.titulo }}</h2>
+      <p>{{ kits.discos_topo.texto }}</p>
+      <ul class="loja-grade">
+        {% for i in discos %}
+        <li class="loja-item">
+          <a href="/p/{{ i.id }}/?de=presentes-discos" class="presente-link">
+            <img src="{{ i.imagem }}" alt="{{ i.nome }}" width="300" height="300" loading="lazy" referrerpolicy="no-referrer">
+            <p class="loja-cat">{{ i.formato }}{% if i.banda %} · {{ i.banda }}{% endif %}</p>
+            <h3>{{ i.nome }}</h3>
+            <p class="loja-preco">{% if i.menor %}a partir de R$ {{ i.menor | precoBR }}{% else %}ver preço na loja{% endif %}</p>
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+      <p class="aviso miudo">Preço lido nas lojas parceiras em {{ precos.atualizado | dataBR }}; na loja ele pode ter mudado. A Amazon mostra o preço só na própria Amazon. {{ site.aviso_afiliados }}</p>
+    </section>
+    {% endif %}
+
     <nav class="loja-portas" aria-label="Faixas de preço">
-      {% for f in faixas %}{% if f.itens.length %}<a class="botao{% if not loop.first %} contorno{% endif %}" href="#{{ f.slug }}">{{ f.nome }}</a>{% endif %}{% endfor %}
-      <a class="botao contorno" href="#kits">Kits prontos</a>
+      <a class="botao" href="#discos">Discos</a>
+      {% for f in faixas %}{% if f.itens.length %}<a class="botao contorno" href="#{{ f.slug }}">{{ f.nome }}</a>{% endif %}{% endfor %}
     </nav>
     <div class="loja-filtro" role="group" aria-label="Filtrar por tipo">
       <button type="button" aria-pressed="true" data-cat="">Tudo</button>

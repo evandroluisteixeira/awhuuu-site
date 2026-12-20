@@ -232,6 +232,26 @@ export default function (eleventyConfig) {
       itens: itens.filter((i) => i.menor > (f.de || 0) && i.menor <= (f.ate || Infinity)).sort((a, b) => a.menor - b.menor),
     }));
   });
+  // Presentes: discos escolhidos à mão para o topo (kits.json > discos_topo), na ordem da lista (Bia, 20/12/2026).
+  // Preço = menor oferta em CD fora da Amazon; só Amazon (ou só vinil na Amazon) = "ver preço".
+  eleventyConfig.addFilter("discosDoTopo", (lista, ids) => {
+    const porId = Object.fromEntries((lista || []).map((p) => [p.id, p]));
+    const saida = [];
+    for (const id of ids || []) {
+      const p = porId[id];
+      if (!p || !p.imagem || !(p.ofertas || []).length) continue;
+      const cds = p.ofertas.filter((o) => /^cd/i.test(String(o.rotulo || "")));
+      const base = cds.length ? cds : p.ofertas;
+      const precos = base.filter((o) => !o.amazon && !o.esgotado).map((o) => numero(o.preco_txt || o.preco)).filter((n) => n != null && n > 0);
+      // achado sem rótulo de formato: o formato vem da nota ("CD · ..."); "Artista — Disco" perde o artista, que já vai no rótulo
+      const rot = String((p.ofertas[0] || {}).rotulo || "");
+      const formato = cds.length || /^cd\b/i.test(p.nota || "") ? "CD" : /^achado/i.test(rot) || !rot ? "Disco" : rot;
+      const banda = p.bandaNome || "";
+      const nome = banda && p.nome.startsWith(banda + " — ") ? p.nome.slice(banda.length + 3) : p.nome;
+      saida.push({ id, nome, banda, imagem: p.imagem, formato, menor: precos.length ? Math.min(...precos) : null });
+    }
+    return saida;
+  });
   // Loja: bandas com produto à venda, com a contagem (para o índice "Por banda")
   eleventyConfig.addFilter("bandasComProduto", (lista) => {
     const m = new Map();

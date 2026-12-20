@@ -134,22 +134,28 @@
   },
   "portas": [
     {
-      "nome": "Vinil",
-      "cat": "Vinil",
-      "imagem": "/img/personagens/lobo-vinil-lua.webp",
-      "texto": "LPs dos discos que aparecem nos textos"
-    },
-    {
       "nome": "CD",
       "cat": "CD",
       "imagem": "/img/personagens/vampira-loja-de-discos-2.webp",
       "texto": "Os clássicos e as estreias, em CD"
     },
     {
+      "nome": "Vinil",
+      "cat": "Vinil",
+      "imagem": "/img/personagens/lobo-vinil-lua.webp",
+      "texto": "LPs dos discos que aparecem nos textos"
+    },
+    {
       "nome": "Livros",
       "cat": "Livro",
       "imagem": "/img/personagens/matilha-sofa.webp",
       "texto": "Biografias e histórias do rock"
+    },
+    {
+      "nome": "Presentes",
+      "url": "/presentes/",
+      "imagem": "/img/personagens/lobo-presente.webp",
+      "texto": "Por faixa de preço, de R$ 50 para cima"
     },
     {
       "nome": "Instrumentos e equipamento",
@@ -163,12 +169,6 @@
       "ancora": "#shopee-titulo",
       "imagem": "/img/personagens/criatura-costurando.webp",
       "texto": "Couro, coturno, spikes, camiseta de banda"
-    },
-    {
-      "nome": "Presentes",
-      "url": "/presentes/",
-      "imagem": "/img/personagens/lobo-presente.webp",
-      "texto": "Por faixa de preço, de R$ 50 para cima"
     },
     {
       "nome": "Coisas do Awhuuu!",
