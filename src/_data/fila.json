@@ -2134,6 +2134,68 @@
    "capa_ms": 1500
   },
   {
+   "id": "materia:acabou-chorare:facebook",
+   "quando": "2026-12-22T20:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Acabou Chorare, Novos Baianos, 1972: uma banda de guitarra que aprendeu samba com João Gilberto na sala de casa, gravou todo mundo junto e pegou o título da boca de uma criança. Primeiro lugar na lista da Rolling Stone Brasil. Nota do lobo: lua cheia 🌕 Brasil Pandeiro ou Preta Pretinha: qual toca primeiro?\n\nPedrada do Dia. A história completa: https://awhuuu.com.br/pedrada-do-dia/acabou-chorare/\n\n#rock #historiadorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:acabou-chorare:instagram",
+   "quando": "2026-12-22T20:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Acabou Chorare, Novos Baianos, 1972: uma banda de guitarra que aprendeu samba com João Gilberto na sala de casa, gravou todo mundo junto e pegou o título da boca de uma criança. Primeiro lugar na lista da Rolling Stone Brasil. Nota do lobo: lua cheia 🌕 Brasil Pandeiro ou Preta Pretinha: qual toca primeiro?\n\nPedrada do Dia. A história completa no link da bio. Arrasta →\n💬 Comenta LOBO e o link chega no seu direct.\n\n#rock #historiadorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:acabou-chorare:tiktok",
+   "quando": "2026-12-22T20:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Acabou Chorare: o disco que uma criança batizou 🐺 História completa no link da bio. #rock #historiadorock #awhuuu",
+   "titulo": "Acabou Chorare: o disco que uma criança batizou",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/tiktok/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/tiktok/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/tiktok/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/tiktok/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/tiktok/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/tiktok/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/tiktok/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/tiktok/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:acabou-chorare:story",
+   "quando": "2026-12-22T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada3/story.jpg"
+   ]
+  },
+  {
    "id": "achado:warren-zevon-excitable-boy:facebook",
    "quando": "2026-12-23T12:00:00-03:00",
    "rede": "facebook",
@@ -2404,6 +2466,68 @@
    ],
    "titulo": "A capa e o azar do Number of the Beast",
    "capa_ms": 1500
+  },
+  {
+   "id": "materia:fruto-proibido:facebook",
+   "quando": "2026-12-26T20:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Fruto Proibido, Rita Lee & Tutti Frutti, 1975: a gaita gravada no banheiro do estúdio, a capa recolhida pela censura e o solo de Ovelha Negra que ninguém queria. Passou de 200 mil cópias em ano e meio. Nota do lobo: lua cheia 🌕 Ovelha Negra ou Agora Só Falta Você?\n\nPedrada do Dia. A história completa: https://awhuuu.com.br/pedrada-do-dia/fruto-proibido/\n\n#rock #historiadorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:fruto-proibido:instagram",
+   "quando": "2026-12-26T20:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Fruto Proibido, Rita Lee & Tutti Frutti, 1975: a gaita gravada no banheiro do estúdio, a capa recolhida pela censura e o solo de Ovelha Negra que ninguém queria. Passou de 200 mil cópias em ano e meio. Nota do lobo: lua cheia 🌕 Ovelha Negra ou Agora Só Falta Você?\n\nPedrada do Dia. A história completa no link da bio. Arrasta →\n💬 Comenta LOBO e o link chega no seu direct.\n\n#rock #historiadorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:fruto-proibido:tiktok",
+   "quando": "2026-12-26T20:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Fruto Proibido: a gaita no banheiro e a ovelha que virou rainha 🐺 História completa no link da bio. #rock #historiadorock #awhuuu",
+   "titulo": "Fruto Proibido: a gaita no banheiro e a ovelha que virou rainha",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/tiktok/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/tiktok/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/tiktok/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/tiktok/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/tiktok/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/tiktok/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/tiktok/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/tiktok/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:fruto-proibido:story",
+   "quando": "2026-12-26T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada4/story.jpg"
+   ]
   },
   {
    "id": "achado:david-bowie-ziggy-stardust:facebook",
