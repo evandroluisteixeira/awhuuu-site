@@ -64,6 +64,10 @@
     if (P) P.resumo([g].concat(b));
     elFimTxt.innerHTML = "Você fez <b>" + pontos + " pontos</b>." + (novoRec ? " Novo recorde da mesa!" : " Recorde: " + recorde + ".") + (pontos >= 800 ? (g && g.pago > 0 ? " " + g.pago + " palhetas da partida caíram na carteira." : (g ? " As palhetas de pinball de hoje já foram; amanhã tem mais." : "")) : " Com 800+ pontos, a partida paga palhetas.") + (P && P.bonusTexto ? P.bonusTexto(b) : "");
     elFim.style.display = "block";
+    // Rodada do Yuri 20/12 (infra:compartilhar-todos-jogos): cartão dos Stories e bloco de compartilhar, o mesmo código do Show e da Prova.
+    var txt = "Fiz " + pontos + " pontos no Pinball do Lobo, no Awhuuu!. Bate essa?", url = location.origin + location.pathname;
+    var bc = document.getElementById("pb-cartao"); if (bc) bc.onclick = function () { if (window.cartaoAwhuuu) cartaoAwhuuu({ img: "/img/jogos/pinball-fundo.webp", rotulo: "PINBALL DO LOBO · RECORDE " + recorde, titulo: pontos + " PONTOS", linha: "Três bolas na Route 666. Bate essa em awhuuu.com.br/jogos", arquivo: "awhuuu-pinball.png", texto: txt, url: url }); };
+    if (window.jogoFim) jogoFim(document.getElementById("pb-social"), { slug: "pinball-do-lobo", texto: txt, convite: "Gostou da mesa? O Bilhete do Lobo leva as histórias, os achados e os jogos da casa pro teu e-mail, de graça. Deixa teu e-mail e entra pra matilha." });
     try { elFim.scrollIntoView({ block: "nearest", behavior: "smooth" }); } catch (e) {}
   }
   function segCol(s) {

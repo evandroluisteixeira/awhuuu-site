@@ -209,6 +209,11 @@
       ? "<b>Empate de matilha!</b> " + meu.length + " × " + maq.length + " no fim das " + LIMITE_RODADAS + " rodadas. Ninguém uiva sozinho: revanche?"
       : "<b>A máquina levou o baralho.</b> " + meu.length + " × " + maq.length + ". As cartas se vingam: embaralha e vai de novo.") + (P && P.bonusTexto ? P.bonusTexto(b) : "");
     elFim.style.display = "block";
+    // Rodada do Yuri 20/12 (infra:compartilhar-todos-jogos): cartão dos Stories e bloco de compartilhar, o mesmo código do Show e da Prova.
+    var placar = meu.length + " × " + maq.length, url = location.origin + location.pathname;
+    var txt = venci ? "Virei Rei do Trunfo da Matilha no Awhuuu! (" + placar + "). Encara a máquina?" : "Joguei o Trunfo da Matilha no Awhuuu!: " + placar + " contra a máquina. Encara?";
+    var bc = document.getElementById("tf-cartao"); if (bc) bc.onclick = function () { if (window.cartaoAwhuuu) cartaoAwhuuu({ img: "/img/jogos/trunfo-da-matilha.webp", rotulo: "TRUNFO DA MATILHA · " + placar, titulo: venci ? "REI DO TRUNFO" : (empate ? "EMPATE" : "REVANCHE?"), linha: (venci ? "Fiquei com o baralho da matilha." : "A máquina ainda manda no baralho.") + " Encara em awhuuu.com.br/jogos", arquivo: "awhuuu-trunfo.png", texto: txt, url: url }); };
+    if (window.jogoFim) jogoFim(document.getElementById("tf-social"), { slug: "trunfo-matilha", texto: txt, convite: "Gostou do baralho? O Bilhete do Lobo leva as histórias, os achados e os jogos da casa pro teu e-mail, de graça. Deixa teu e-mail e entra pra matilha." });
     elAcao.innerHTML = ""; pinta();
     elMsg.textContent = venci ? "Partida sua. A matilha reconhece o Rei do Trunfo." : (empate ? "Tudo igual no fim." : "A máquina ficou com o baralho desta vez.");
     return true;

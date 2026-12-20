@@ -13,6 +13,7 @@
   function fmt(s) { var m = Math.floor(s / 60), r = s % 60; return m + ":" + (r < 10 ? "0" : "") + r; }
 
   function inicio() {
+    var soc = document.getElementById("mem-social"); if (soc) soc.innerHTML = "";
     box.innerHTML = '<div class="mem-intro"><p class="rotulo">Jogo da memória</p>' +
       "<p>Vire as cartas e ache os pares de capas. Cada par aberto conta a história do disco — a partida é também uma aula de repertório.</p>" +
       '<p class="botoes"><button type="button" class="botao" id="mem-8">8 pares · aquecimento</button> ' +
@@ -81,7 +82,16 @@
     if (estado.n === 12) try { localStorage.setItem("awhuuu-memoria-dificil", "1"); } catch (e) {}
     var lista = [];
     if (P) { lista.push(P.ganha("memoria-partida", { silencio: true })); lista = lista.concat(P.partida(JOGO, { silencio: true })); P.resumo(lista); }
-    document.querySelector(".mem-desc").innerHTML = "<strong>Partida completa!</strong> " + estado.n + " pares em " + fmt(estado.seg) + ", com " + estado.jogadas + " viradas." + (recorde ? " Novo recorde neste aparelho!" : "");
+    document.querySelector(".mem-desc").innerHTML = "<strong>Partida completa!</strong> " + estado.n + " pares em " + fmt(estado.seg) + ", com " + estado.jogadas + " viradas." + (recorde ? " Novo recorde neste aparelho!" : "") +
+      '<p class="botoes"><button type="button" class="botao" id="mem-de-novo">Jogar de novo</button> <button type="button" class="botao contorno" id="mem-cartao">Cartão pros Stories</button></p>';
+    // Rodada do Yuri 20/12 (infra:compartilhar-todos-jogos): cartão dos Stories e bloco de compartilhar, o mesmo código do Show e da Prova.
+    var n = estado.n, seg = estado.seg, jog = estado.jogadas, url = location.origin + location.pathname;
+    var txt = "Achei os " + n + " pares de capas em " + fmt(seg) + " na Memória da Matilha, no Awhuuu!. Faz melhor?";
+    document.getElementById("mem-de-novo").onclick = inicio;
+    document.getElementById("mem-cartao").onclick = function () { if (window.cartaoAwhuuu) cartaoAwhuuu({ img: "/img/jogos/memoria-verso.webp", rotulo: "MEMÓRIA DA MATILHA · " + n + " PARES", titulo: fmt(seg), linha: jog + " viradas para achar todas as capas. Faz melhor em awhuuu.com.br/jogos", arquivo: "awhuuu-memoria.png", texto: txt, url: url }); };
+    var soc = document.getElementById("mem-social"); if (!soc) { soc = document.createElement("div"); soc.id = "mem-social"; box.parentNode.insertBefore(soc, box.nextSibling); }
+    if (window.jogoFim) jogoFim(soc, { slug: "memoria-matilha", texto: txt, convite: "Gostou das capas? O Bilhete do Lobo leva as histórias, os achados e os jogos da casa pro teu e-mail, de graça. Deixa teu e-mail e entra pra matilha." });
+    setTimeout(function () { try { document.getElementById("mem-de-novo").scrollIntoView({ block: "center", behavior: "smooth" }); } catch (e) {} }, 700); // o fim fica embaixo da grade
   }
 
   inicio();
