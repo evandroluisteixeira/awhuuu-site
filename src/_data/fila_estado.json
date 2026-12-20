@@ -898,6 +898,46 @@
    "situacao": "no_buffer",
    "buffer": "6b271aa5cdca2b4c2a493972",
    "em": "2026-12-19T21:00-03:00"
+  },
+  "materia:acabou-chorare:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b27f71fcdca2b4c2a94b274",
+   "em": "2026-12-20T12:41-03:00"
+  },
+  "materia:acabou-chorare:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b27f71fc7a6e541bd469d50",
+   "em": "2026-12-20T12:41-03:00"
+  },
+  "materia:acabou-chorare:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b27f7211ade8fa540a570de",
+   "em": "2026-12-20T12:41-03:00"
+  },
+  "materia:acabou-chorare:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b27f721cdca2b4c2a94b2fa",
+   "em": "2026-12-20T12:41-03:00"
+  },
+  "achado:warren-zevon-excitable-boy:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b27f722cdca2b4c2a94b2fc",
+   "em": "2026-12-20T12:41-03:00"
+  },
+  "materia:noite-feliz-lua-cheia:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b27f722544619e1601ae43e",
+   "em": "2026-12-20T12:41-03:00"
+  },
+  "achado:legiao-urbana-que-pais-e-este:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b27f723ba690c34a156e579",
+   "em": "2026-12-20T12:41-03:00"
+  },
+  "materia:fruto-proibido:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b27f7240a2e7b2b427a11b2",
+   "em": "2026-12-20T12:41-03:00"
   }
  }
 }
