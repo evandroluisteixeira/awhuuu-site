@@ -1,23 +1,5 @@
 {
   "titulo": "Clube da Lua Cheia",
-  "chamada": "Uma degustação de discos. Toda semana a Pedrada do Dia abre um disco no site, de graça. Quem assina vai mais fundo: todo mês, na lua cheia, um disco dissecado faixa a faixa, com a playlist e o link para comprá-lo na loja mais barata, se quiser tê-lo na estante.",
-  "passos": [
-    "Prove de graça: a Pedrada do Dia, toda semana no site",
-    "Assine a Carta do Lobo no Substack",
-    "Na lua cheia, chega o disco do mês dissecado, com a playlist e onde comprar"
-  ],
-  "versoes": [
-    {
-      "nome": "Assinante",
-      "preco": "R$ 15 por mês ou R$ 150 por ano",
-      "texto": "O disco do mês faixa a faixa, a playlist e o link para o disco na loja mais barata. Comprar o disco é opcional."
-    },
-    {
-      "nome": "Primeira Fila",
-      "preco": "Valor no Substack",
-      "texto": "Tudo do assinante, mais uma camiseta do Awhuuu!. Quem senta na primeira fila ajuda a financiar a HQ do lobo."
-    }
-  ],
   "assinaturas": [
     {
       "nome": "História do Rock",
@@ -91,13 +73,6 @@
       "ativo": false
     }
   ],
-  "espera": {
-    "titulo": "Entre para o clube",
-    "texto": "A assinatura é feita no Substack, pela Carta do Lobo. Quem só quiser provar pode assinar de graça e receber os textos abertos.",
-    "botao": "Assinar a Carta do Lobo",
-    "link": "https://awhuuu.substack.com/subscribe"
-  },
-  "rodape": "",
   "formulario": {
     "ativo": false,
     "titulo": "Entre na lista do clube",
@@ -107,5 +82,105 @@
     "supabase_url": "https://hbkckbmzgxlbrfqcyscd.supabase.co",
     "chave_publica": "sb_publishable_0XtZRos6GghxuiOa_vXZMA_Lyhidwi4"
   },
-  "_leia": "Clube = degustação de discos dentro da assinatura paga do Substack (decisão do Diretor, 20/12/2026). Os caminhos de envio de disco (assinaturas) e as caixas ficam guardados com ativo false; o formulário de lista de espera foi desligado (dados no Supabase continuam)."
+  "_leia": "Clube = degustação de discos dentro da assinatura paga do Substack (Diretor 20/12/2026, 18h36: preços R$ 24,90/mês, R$ 249/ano, Primeira Fila R$ 490/ano, e as cinco promessas). Cada promessa tem dono no equipe/pecas.json do cérebro: não prometer aqui o que não tiver peça. Caminhos de envio de disco (assinaturas), caixas e formulário de espera ficam guardados e desligados.",
+  "hero": {
+    "selo": "Clube da Lua Cheia",
+    "titulo": "O rock vai fundo uma vez por mês.",
+    "texto": "Toda semana a Pedrada do Dia abre um disco no site, de graça. No clube você vai além: o disco do mês dissecado faixa a faixa, a HQ e o podcast antes de todo mundo, o pôster do mês e os shows que vêm por aí. Tudo chega no seu e-mail, na noite de lua cheia.",
+    "imagem": "/img/personagens/lobo-guitarra-quarto.webp",
+    "imagem_alt": "O lobo com a guitarra no quarto, de madrugada",
+    "botao": "Entrar no clube",
+    "link": "https://awhuuu.substack.com/subscribe",
+    "primeira": "A primeira lua cheia do clube é 22 de janeiro de 2027."
+  },
+  "promessas": [
+    {
+      "titulo": "O disco do mês, faixa a faixa",
+      "texto": "Um disco aberto até o osso: quem gravou, onde, o que estava em jogo e o que ouvir com atenção em cada faixa. Com a playlist pronta e, se você quiser o disco na estante, o link da loja mais barata.",
+      "imagem": "/img/personagens/lobo-vinil-lua.webp",
+      "alt": "O lobo com um disco de vinil e a lua cheia"
+    },
+    {
+      "titulo": "A HQ antes de todo mundo",
+      "texto": "Cada capítulo do quadrinho do Awhuuu! chega para o clube uma semana antes do site, com o making of: esboços, quadros refeitos e o que mudou no caminho.",
+      "imagem": "/img/hq/doutora.webp",
+      "alt": "A Doutora, personagem da HQ do Awhuuu!"
+    },
+    {
+      "titulo": "O podcast antes, com os bastidores",
+      "texto": "O Morto-Vivo Conta chega primeiro para o clube, com o bloco de bastidores inteiro: o que ficou de fora, o que deu errado e quem passou pelo estúdio.",
+      "imagem": "/img/personagens/matilha-sofa.webp",
+      "alt": "A matilha reunida no sofá ouvindo um disco"
+    },
+    {
+      "titulo": "O pôster do mês",
+      "texto": "Uma arte do Awhuuu! em alta resolução, para imprimir na parede ou usar de fundo de tela. Só o clube recebe.",
+      "imagem": "/img/personagens/lobo-uivo-telhado.webp",
+      "alt": "O lobo uiva no telhado sob a lua vermelha"
+    },
+    {
+      "titulo": "Os shows do mês",
+      "texto": "Os shows de rock que vêm por aí, separados por região, tirados da agenda do Awhuuu!. Para você não descobrir no dia seguinte.",
+      "imagem": "/img/personagens/lobo-lapa-circo.webp",
+      "alt": "O lobo chega a uma noite de show"
+    }
+  ],
+  "niveis": [
+    {
+      "nome": "Matilha",
+      "preco": "Grátis",
+      "detalhe": "",
+      "itens": [
+        "O Bilhete do Lobo toda sexta",
+        "A Pedrada do Dia e as matérias no site",
+        "Jogos, agenda e mapa"
+      ],
+      "botao": "Assinar de graça",
+      "link": "https://awhuuu.substack.com/subscribe",
+      "destaque": false
+    },
+    {
+      "nome": "Clube da Lua Cheia",
+      "preco": "R$ 24,90 por mês",
+      "detalhe": "ou R$ 249 por ano (2 meses de graça)",
+      "itens": [
+        "O disco do mês, faixa a faixa, com a playlist",
+        "A HQ uma semana antes, com o making of",
+        "O podcast antes, com os bastidores",
+        "O pôster do mês em alta resolução",
+        "Os shows do mês, por região"
+      ],
+      "botao": "Entrar no clube",
+      "link": "https://awhuuu.substack.com/subscribe",
+      "destaque": true
+    },
+    {
+      "nome": "Primeira Fila",
+      "preco": "R$ 490 por ano",
+      "detalhe": "o sócio fundador",
+      "itens": [
+        "Tudo do Clube da Lua Cheia",
+        "Uma camiseta do Awhuuu! na sua casa",
+        "Seu nome nos créditos da HQ",
+        "Seu voto no disco do mês seguinte"
+      ],
+      "botao": "Sentar na primeira fila",
+      "link": "https://awhuuu.substack.com/subscribe",
+      "destaque": false
+    }
+  ],
+  "perguntas": [
+    {
+      "p": "Preciso comprar o disco do mês?",
+      "r": "Não. O texto e a playlist chegam do mesmo jeito. O link da loja é para quem quiser o disco na estante."
+    },
+    {
+      "p": "Onde eu pago e como cancelo?",
+      "r": "A assinatura é feita no Substack, pela Carta do Lobo, com cartão. Você cancela quando quiser, na própria conta do Substack."
+    },
+    {
+      "p": "Quando chega?",
+      "r": "O disco do mês e o pôster chegam na noite de lua cheia. A HQ e o podcast chegam no seu e-mail antes de sair no site."
+    }
+  ]
 }

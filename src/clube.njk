@@ -3,111 +3,114 @@ layout: base.njk
 permalink: /clube/
 eleventyComputed:
   title: "{{ clube.titulo }}"
-descricao: Assinatura de discos do Awhuuu!. A história do rock, a discografia de uma banda ou um estilo, um disco por mês. Versão digital com playlist.
+descricao: "O disco do mês faixa a faixa, a HQ e o podcast antes de todo mundo, o pôster do mês e os shows que vêm por aí. Na noite de lua cheia, no seu e-mail."
 ---
-<section class="secao" style="border-top:0">
+{%- set h = clube.hero %}
+<style>
+.cl-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:72px 0 88px}
+.cl-hero h1{font-family:var(--titulo);font-weight:400;font-size:clamp(48px,7vw,92px);line-height:.95;margin:0 0 24px}
+.cl-hero p.texto{font-family:var(--leitura);font-size:20px;line-height:1.55;color:var(--osso);margin:0 0 32px;max-width:560px}
+.cl-hero .botao{margin:0 10px 10px 0}
+.cl-hero .primeira{font-size:14px;letter-spacing:.08em;color:var(--sepia);margin:20px 0 0}
+.cl-hero figure{margin:0;position:relative}
+.cl-hero figure img{width:100%;border:1px solid var(--linha);box-shadow:0 0 80px rgba(213,6,12,.25)}
+.cl-promessas{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:28px;list-style:none;margin:0;padding:0}
+.cl-promessa{background:#111;border:1px solid var(--linha);display:flex;flex-direction:column}
+.cl-promessa img{aspect-ratio:4/3;object-fit:cover;width:100%;border-bottom:1px solid var(--linha)}
+.cl-promessa div{padding:24px}
+.cl-promessa h3{font-family:var(--titulo);font-weight:400;font-size:30px;line-height:1.05;margin:0 0 10px}
+.cl-promessa p{margin:0;color:var(--cinza);font-size:15px}
+.cl-promessa:nth-child(1){grid-column:span 2}
+.cl-promessa:nth-child(1) img{aspect-ratio:16/9}
+.cl-niveis{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
+.cl-nivel{border:1px solid var(--linha);background:#111;padding:32px 28px;display:flex;flex-direction:column}
+.cl-nivel.destaque{border:2px solid var(--sangue);background:#170707;transform:translateY(-12px)}
+.cl-nivel .tag{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--sangue);font-weight:700;margin:0 0 10px;min-height:18px}
+.cl-nivel h3{font-family:var(--titulo);font-weight:400;font-size:34px;line-height:1;margin:0 0 14px}
+.cl-nivel .preco{font-family:var(--stencil);font-size:32px;color:var(--osso);margin:0}
+.cl-nivel.destaque .preco{color:var(--sangue)}
+.cl-nivel .detalhe{color:var(--sepia);font-size:14px;margin:4px 0 20px;min-height:22px}
+.cl-nivel ul{list-style:none;margin:0 0 28px;padding:0}
+.cl-nivel li{padding:8px 0 8px 26px;border-top:1px solid var(--linha);position:relative;font-size:15px}
+.cl-nivel li::before{content:"☾";position:absolute;left:0;color:var(--sangue)}
+.cl-nivel .botao{margin-top:auto;text-align:center}
+.cl-perguntas{max-width:760px}
+.cl-perguntas details{border-top:1px solid var(--linha);padding:18px 0}
+.cl-perguntas summary{cursor:pointer;font-family:var(--titulo);font-size:24px;list-style:none}
+.cl-perguntas summary::-webkit-details-marker{display:none}
+.cl-perguntas summary::before{content:"+ ";color:var(--sangue)}
+.cl-perguntas details[open] summary::before{content:"– "}
+.cl-perguntas p{color:var(--cinza);margin:12px 0 0;font-family:var(--leitura);font-size:17px}
+.cl-final{text-align:center}
+.cl-final p{font-family:var(--leitura);font-size:20px;margin:0 auto 28px;max-width:600px}
+@media (max-width:900px){
+ .cl-hero{grid-template-columns:1fr;padding:40px 0 56px}
+ .cl-hero figure{order:-1;max-width:420px}
+ .cl-niveis{grid-template-columns:1fr}
+ .cl-nivel.destaque{transform:none;order:-1}
+ .cl-promessa:nth-child(1){grid-column:auto}
+}
+</style>
+
+<section class="faixa cl-hero">
+  <div>
+    <p class="rotulo">{{ h.selo }}</p>
+    <h1>{{ h.titulo }}</h1>
+    <p class="texto">{{ h.texto }}</p>
+    <a class="botao" href="{{ h.link }}" target="_blank" rel="noopener">{{ h.botao }}</a>
+    <a class="botao contorno" href="#niveis">Ver os planos</a>
+    {% if h.primeira %}<p class="primeira">{{ h.primeira }}</p>{% endif %}
+  </div>
+  <figure><img src="{{ h.imagem }}" alt="{{ h.imagem_alt }}" width="733" height="1100" fetchpriority="high"></figure>
+</section>
+
+<section class="secao">
   <div class="faixa">
-    <p class="rotulo">Clube</p>
-    <h1 class="titulo-pag">{{ clube.titulo }}</h1>
-    <p class="chamada-pag">{{ clube.chamada }}</p>
+    <p class="rotulo">O que chega todo mês</p>
+    <h2>Cinco coisas que só o clube recebe</h2>
+    <ul class="cl-promessas">
+      {% for p in clube.promessas %}
+      <li class="cl-promessa">
+        <img src="{{ p.imagem }}" alt="{{ p.alt }}" loading="lazy">
+        <div><h3>{{ p.titulo }}</h3><p>{{ p.texto }}</p></div>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
 
-    <ol class="passos">
-      {% for p in clube.passos %}<li><span>{{ loop.index }}</span>{{ p }}</li>{% endfor %}
-    </ol>
-
-    {% if clube.assinaturas | selectattr("ativo") | length %}
-    <h2 class="sub-pag">Assinaturas</h2>
-    <div class="pacotes">
-      {% for a in clube.assinaturas %}{% if a.ativo %}
-      <article class="pacote">
-        <h2>{{ a.nome }}</h2>
-        <p>{{ a.resumo }}</p>
-        {% if a.sugestoes.length %}<h3>{{ a.sugestoes_titulo or "Por exemplo" }}</h3><ul class="etiquetas">{% for s in a.sugestoes %}<li>{{ s }}</li>{% endfor %}</ul>{% endif %}
-        {% if a.link_pagamento %}<a class="botao" href="{{ a.link_pagamento }}" target="_blank" rel="noopener">Assinar</a>{% else %}<a class="botao contorno" href="#espera">{{ clube.espera.botao }}</a>{% endif %}
+<section class="secao" id="niveis">
+  <div class="faixa">
+    <p class="rotulo">Escolha o seu lugar</p>
+    <h2>Da calçada à primeira fila</h2>
+    <div class="cl-niveis">
+      {% for n in clube.niveis %}
+      <article class="cl-nivel{% if n.destaque %} destaque{% endif %}">
+        <p class="tag">{% if n.destaque %}O clube{% endif %}</p>
+        <h3>{{ n.nome }}</h3>
+        <p class="preco">{{ n.preco }}</p>
+        <p class="detalhe">{{ n.detalhe }}</p>
+        <ul>{% for i in n.itens %}<li>{{ i }}</li>{% endfor %}</ul>
+        <a class="botao{% if not n.destaque %} contorno{% endif %}" href="{{ n.link }}" target="_blank" rel="noopener">{{ n.botao }}</a>
       </article>
-      {% endif %}{% endfor %}
-    </div>
-    {% endif %}
-
-    <div class="versoes">
-      {% for v in clube.versoes %}
-      <div class="versao">
-        <h3>{{ v.nome }}</h3>
-        <p class="preco">{{ v.preco or "Preço em breve" }}</p>
-        <p>{{ v.texto }}</p>
-      </div>
       {% endfor %}
     </div>
-
-    {% if clube.caixas | selectattr("ativo") | length %}
-    <h2 class="sub-pag">Caixas para presente</h2>
-    <div class="pacotes">
-      {% for c in clube.caixas %}{% if c.ativo %}
-      <article class="pacote">
-        <h2>{{ c.nome }}</h2>
-        <p class="preco">{{ c.preco or "Preço em breve" }}</p>
-        <p>{{ c.resumo }}</p>
-        {% if c.inclui.length %}<h3>Vem na caixa</h3><ul>{% for i in c.inclui %}<li>{{ i }}</li>{% endfor %}</ul>{% endif %}
-        {% if c.link_pagamento %}<a class="botao" href="{{ c.link_pagamento }}" target="_blank" rel="noopener">Comprar</a>{% else %}<a class="botao contorno" href="#espera">{{ clube.espera.botao }}</a>{% endif %}
-      </article>
-      {% endif %}{% endfor %}
-    </div>
-    {% endif %}
   </div>
 </section>
 
-{%- set f = clube.formulario %}
-<section class="secao apoio" id="espera">
-  <div class="faixa">
-    {% if f and f.ativo and f.supabase_url and f.chave_publica %}
-    <h2>{{ f.titulo }}</h2>
-    <p class="chamada-pag">{{ f.texto }}</p>
-    <form class="form-clube" id="form-clube" data-url="{{ f.supabase_url }}" data-chave="{{ f.chave_publica }}">
-      <label>Nome<input name="nome" required maxlength="120" autocomplete="name"></label>
-      <label>E-mail<input name="email" type="email" required maxlength="200" autocomplete="email"></label>
-      <label>Qual caminho?<input name="caminho" list="lista-caminhos" maxlength="120" placeholder="História do Rock, Complete a coleção, uma caixa..."></label>
-      <datalist id="lista-caminhos">{% for a in clube.assinaturas %}<option value="{{ a.nome }}">{% endfor %}{% for c in clube.caixas %}<option value="{{ c.nome }}">{% endfor %}</datalist>
-      <label>Banda ou estilo<input name="escolha" list="lista-escolhas" maxlength="200" placeholder="Iron Maiden, punk, rock nacional..."></label>
-      <datalist id="lista-escolhas">{% for t in trilhas.trilhas %}<option value="{{ t.nome }}">{% endfor %}</datalist>
-      <label>Versão<input name="versao" list="lista-versoes" maxlength="60" placeholder="Digital, disco em casa, ainda não sei"></label>
-      <datalist id="lista-versoes">{% for v in clube.versoes %}<option value="{{ v.nome }}">{% endfor %}<option value="Ainda não sei"></datalist>
-      <label>Formato do disco<input name="formato" list="lista-formatos" maxlength="60" placeholder="CD, vinil, tanto faz"></label>
-      <datalist id="lista-formatos"><option value="CD"><option value="Vinil"><option value="Tanto faz"></datalist>
-      <label>Quanto topa gastar por mês? (R$)<input name="teto_mensal" type="number" min="0" step="1" inputmode="numeric" placeholder="Ex.: 120"></label>
-      <label>Cidade<input name="cidade" maxlength="120" autocomplete="address-level2" placeholder="Para calcular o frete"></label>
-      <label class="largo">Discos que você já tem (para o clube pular)<textarea name="ja_tenho" rows="3" maxlength="2000"></textarea></label>
-      <label class="largo">Mais alguma coisa?<textarea name="observacoes" rows="2" maxlength="2000"></textarea></label>
-      <label class="largo marca"><input type="checkbox" name="consentimento" required> <span>{{ f.privacidade }} <a href="/privacidade/">Ler a política</a>.</span></label>
-      <button class="botao" type="submit">{{ clube.espera.botao }}</button>
-      <p class="retorno" role="status" aria-live="polite"></p>
-    </form>
-    <script>
-    (function(){
-      var form=document.getElementById('form-clube'), ret=form.querySelector('.retorno');
-      form.addEventListener('submit',function(e){
-        e.preventDefault(); var b=form.querySelector('button'); b.disabled=true; ret.textContent='Enviando...';
-        var d=Object.fromEntries(new FormData(form)); d.consentimento=!!form.consentimento.checked;
-        d.teto_mensal=d.teto_mensal?Number(d.teto_mensal):null; d.origem=location.pathname+(location.search||'');
-        Object.keys(d).forEach(function(k){ if(d[k]==='') d[k]=null; });
-        fetch(form.dataset.url.replace(/\/$/,'')+'/rest/v1/interessados',{method:'POST',headers:Object.assign({'apikey':form.dataset.chave,'Content-Type':'application/json','Prefer':'return=minimal'},/^sb_/.test(form.dataset.chave)?{}:{'Authorization':'Bearer '+form.dataset.chave}),body:JSON.stringify(d)})
-        .then(function(r){
-          if(r.ok){ form.reset(); ret.textContent={{ f.sucesso | dump | safe }}; return; }
-          return r.json().then(function(j){ ret.textContent=(j&&j.code==='23505')?'Esse e-mail já está na lista.':'Não deu certo agora. Tente de novo em instantes.'; });
-        }).catch(function(){ ret.textContent='Sem conexão. Tente de novo em instantes.'; })
-        .finally(function(){ b.disabled=false; });
-      });
-    })();
-    </script>
-    {% else %}
-    <h2>{{ clube.espera.titulo }}</h2>
-    <p class="chamada-pag">{{ clube.espera.texto }}</p>
-    {% if clube.espera.link %}<a class="botao" href="{{ clube.espera.link }}" target="_blank" rel="noopener">{{ clube.espera.botao }}</a>{% endif %}
-    {% endif %}
+<section class="secao">
+  <div class="faixa cl-perguntas">
+    <p class="rotulo">Perguntas</p>
+    {% for q in clube.perguntas %}
+    <details><summary>{{ q.p }}</summary><p>{{ q.r }}</p></details>
+    {% endfor %}
   </div>
 </section>
 
-{% if clube.rodape %}<section class="secao">
+<section class="secao cl-final">
   <div class="faixa">
-    <p class="miudo">{{ clube.rodape }}</p>
+    <h2>A próxima lua cheia não espera.</h2>
+    <p>{{ h.primeira }} Entre antes e receba desde o primeiro disco.</p>
+    <a class="botao" href="{{ h.link }}" target="_blank" rel="noopener">{{ h.botao }}</a>
   </div>
-</section>{% endif %}
+</section>
