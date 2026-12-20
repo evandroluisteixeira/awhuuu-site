@@ -16,11 +16,11 @@
       "texto": "Bar da Cervejaria Balbúrdia no Centro de Florianópolis, perto da ponte. A programação mistura estilos, e o rock aparece na série Balbúrdia Rock Classics, com noites de tributo a Queen, Metallica, Guns N' Roses e Charlie Brown Jr., e em shows como os do Snake Sun e da Supersonora.",
       "instagram": "",
       "site": "",
-      "foto": "",
+      "foto": "/img/casas/balburdia-floripa.webp",
       "foto_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLexFkPROn90kl5wk6VuTUOBovPgbotV0BajA3xup1CCwAdncNeR3g3z3L8DXzRAsuyIciHp8OrNtgP8O7J9ACQrly9xZRR82THyGMkVvhsKZm8JqBSmEq0DStYHPYFA9urc7otyiEm5vgs=w1000-k-no",
       "pagina_foto": "",
       "foto_inteira": false,
-      "foto_alt": "Foto de Balbúrdia Floripa",
+      "foto_alt": "Salão da Balbúrdia Floripa com mesas e luzes penduradas no teto",
       "credito": "Foto: Balbúrdia Cervejeira / Google Maps",
       "nomes_na_agenda": [
         "Balbúrdia Floripa",
@@ -29,7 +29,8 @@
         "Balbúrdia Cervejaria Florianópolis"
       ],
       "ativa": true,
-      "videos": []
+      "videos": [],
+      "foto_fonte": "https://www.google.com/maps/search/?api=1&query=Balb%C3%BArdia+Floripa+Rua+Almirante+Lamego%2C+425"
     },
     {
       "nome": "Bar DeRaiz",
@@ -46,18 +47,19 @@
       "texto": "Bar na Lagoa da Conceição com programação variada. Entre os shows de rock, recebeu o Boogarins no lançamento do disco Bacuri, em outubro de 2025.",
       "instagram": "",
       "site": "",
-      "foto": "",
+      "foto": "/img/casas/bar-deraiz.webp",
       "foto_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeYeaKLCS1x-4o4goO8GLTx4ceyCyTO7c1lR5sLro6VNrELNK8Sp1S3lUIZy8GwgKEKklDMxqSrWoHETRlV7K6tN9OOr7Gxg7qf_4yOeVP2jTVpdc0eDULz_aVDhNQjYE8SIY0aBA=w1000-k-no",
       "pagina_foto": "",
       "foto_inteira": false,
-      "foto_alt": "Foto de Bar DeRaiz",
+      "foto_alt": "Fachada de madeira do Bar DeRaiz com mural colorido na entrada",
       "credito": "Foto: Bar DeRaiz / Google Maps",
       "nomes_na_agenda": [
         "Bar DeRaiz",
         "DeRaiz"
       ],
       "ativa": true,
-      "videos": []
+      "videos": [],
+      "foto_fonte": "https://www.google.com/maps/search/?api=1&query=Bar+DeRaiz+Av.+Prefeito+Ac%C3%A1cio+Garibaldi+S%C3%A3o+Thiago%2C+1777"
     },
     {
       "nome": "Bro Cave Pub",
@@ -74,7 +76,7 @@
       "texto": "Pub no calçadão da João Pinto, no Centro, que recebe noites de indie e rock alternativo com bandas da cena brasileira.",
       "instagram": "https://www.instagram.com/brocavepub/",
       "site": "",
-      "foto": "",
+      "foto": "/img/casas/bro-cave-pub.webp",
       "foto_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLefttOH6F8o4AtXd3tLS9wd4BaL4fFzFg0c16mnpS_i8Go83_-sfRsj6v6vLeZys9QSblWStcBhZCrSh9iCqWHlDGdZm3CboyKYVZ5WBtULR4f9Ex9yalU6lgdSlmzh7MbRKYr8Zg=w900-h1200-k-no",
       "pagina_foto": "",
       "foto_inteira": false,
@@ -85,7 +87,8 @@
         "Brocave"
       ],
       "ativa": true,
-      "videos": []
+      "videos": [],
+      "foto_fonte": "https://www.google.com/maps/search/?api=1&query=Bro+Cave+Pub+Cal%C3%A7ad%C3%A3o+Jo%C3%A3o+Pinto%2C+231"
     },
     {
       "nome": "Chopp do Gus",
@@ -129,7 +132,7 @@
       "texto": "Casa do bairro João Paulo tocada pela Célula Cultural. A programação vai de tributos a noites de metal extremo, como a turnê Verão do Caos, e de festivais de bandas locais a showcases autorais.",
       "instagram": "https://www.instagram.com/celulashowcase/",
       "site": "",
-      "foto": "",
+      "foto": "/img/casas/celula-showcase.webp",
       "foto_url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TNAbBeCdTnrnyZ4S6gVS46yhTyEc9wnQY-P7z0TVTJhfWzCwAvlnMo0cpehNAhx0sZHnVw4AX7GaM3rcPlkOdDfsv4zCskQRzpenPln0JIyBZoNkoZuepBN_khO6nu4qTdvLc=w1200-h900-k-no",
       "pagina_foto": "",
       "foto_inteira": false,
@@ -142,7 +145,8 @@
       "ativa": true,
       "videos": [],
       "contato": "(48) 99857-8183",
-      "subgenero": "Autoral/Metal/Psicodélico/Stoner/Covers"
+      "subgenero": "Autoral/Metal/Psicodélico/Stoner/Covers",
+      "foto_fonte": "https://www.google.com/maps/search/?api=1&query=C%C3%A9lula+Showcase+Rodovia+Jo%C3%A3o+Paulo%2C+75"
     },
     {
       "nome": "Desgosto",
@@ -159,7 +163,7 @@
       "texto": "Palco no Centro de Florianópolis onde passam bandas independentes e as noites de coletivos da cena, como as da Birra.",
       "instagram": "https://www.instagram.com/desgostobar/",
       "site": "",
-      "foto": "",
+      "foto": "/img/casas/desgosto.webp",
       "foto_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeeoG9NrGwRFgwahmrFuVQir_fD67MmLo4uskVfjpLTrVdChbTbZ7mbuJdGGlBzl_ISiUaMxiieGd1M7D4zmKdg72OeUpkELEttxVMDByGIrgdPzZdwmYXsJe7Lk2YwUp7KIZpuVA=w900-h1200-k-no",
       "pagina_foto": "",
       "foto_inteira": false,
@@ -169,7 +173,8 @@
         "Desgosto"
       ],
       "ativa": true,
-      "videos": []
+      "videos": [],
+      "foto_fonte": "https://www.google.com/maps/search/?api=1&query=Desgosto+Rua+Padre+Roma%2C+174"
     },
     {
       "nome": "General Lee Redneck Pub",
@@ -280,7 +285,7 @@
       "texto": "Pub no Centro de Florianópolis com noites de bandas autorais da cena local e de fora.",
       "instagram": "https://www.instagram.com/the_frostbier_pub/",
       "site": "",
-      "foto": "",
+      "foto": "/img/casas/frostbier-pub.webp",
       "foto_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdUIxFPydt1OxZFTFuZjtF3jI1o6UWfaf529DQtUQ4rN8rawKAOZowaUZjkWgB4th2poy_39aQqAKRhmXJd98NUiQzKCT8bc0hv9B_E_OUByfVRDUl2BoW5DCO0m-TP4I7zHXv18J908Jem=w750-h1281-k-no",
       "pagina_foto": "",
       "foto_inteira": false,
@@ -291,7 +296,8 @@
         "The Frostbier Pub"
       ],
       "ativa": true,
-      "videos": []
+      "videos": [],
+      "foto_fonte": "https://www.google.com/maps/search/?api=1&query=The+Frostbier+Pub+Rua+Nunes+Machado%2C+104"
     },
     {
       "nome": "Jardim Elétrico",
@@ -445,11 +451,11 @@
       "texto": "Casa de rock da Itoupava Seca, em Blumenau, com palco para turnês nacionais (já passaram Dead Fish, Supercombo, Blind Pigs, Rancore e Molho Negro), festas e noites de blues.",
       "instagram": "https://www.instagram.com/ahoyblumenau/",
       "site": "https://ahoyblumenau.com.br/",
-      "foto": "",
+      "foto": "/img/casas/ahoy-tavern-club.webp",
       "foto_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcS6jRDgIGaq5_Sf2-3eK8CBvePVN8j_uf6EXQnPnCWEjQx7uSAB7qjkWpc4g3pL5lr8dunTYJhWseZJd2Hozww7q8bkQeZbqN0OHZ2eMh2NdgQd-aE26DHBrxh50WhfWDNzNevybCBKDbQ=w1000-k-no",
       "pagina_foto": "",
       "foto_inteira": false,
-      "foto_alt": "Foto de Ahoy! Tavern Club",
+      "foto_alt": "DJ tocando sob luzes coloridas no Ahoy! Tavern Club",
       "credito": "Foto: Ahoy! Tavern Club / Google Maps",
       "nomes_na_agenda": [
         "Ahoy! Tavern Club",
@@ -460,7 +466,8 @@
       "ativa": true,
       "videos": [],
       "contato": "(47) 3209-0970 | contato@ahoyblumenau.com.br",
-      "subgenero": "Alternativo/Nu Metal/Indie/Tributos"
+      "subgenero": "Alternativo/Nu Metal/Indie/Tributos",
+      "foto_fonte": "https://www.google.com/maps/search/?api=1&query=Ahoy%21+Tavern+Club+Rua+S%C3%A3o+Paulo%2C+2083"
     },
     {
       "nome": "Balbúrdia Blumenau",
@@ -477,18 +484,19 @@
       "texto": "Bar da Cervejaria Balbúrdia na Rua Antônio da Veiga, que faz noites de tributo com bandas ao vivo, como os especiais de Nirvana e de Metallica.",
       "instagram": "",
       "site": "",
-      "foto": "",
+      "foto": "/img/casas/balburdia-blumenau.webp",
       "foto_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXYcvwPcoif1WK3YnG_Ht__-6mKxbWdZWODX3OxNUv_IWB2aCKzkiCdTtK8wzbQxFHBneWMSLXLJnaZd8LxmoJD7c5zqd4t5IdJrrS9Gt0pOh5lmKwR1ULelzQp0HYf-R7uSjK4GfjJpPo=w1000-k-no",
       "pagina_foto": "",
       "foto_inteira": false,
-      "foto_alt": "Foto de Balbúrdia Blumenau",
+      "foto_alt": "Salão da Balbúrdia Blumenau com grafite colorido na parede",
       "credito": "Foto: Balbúrdia Blumenau / Google Maps",
       "nomes_na_agenda": [
         "Balbúrdia Blumenau",
         "Balbúrdia Cervejeira Blumenau"
       ],
       "ativa": true,
-      "videos": []
+      "videos": [],
+      "foto_fonte": "https://www.google.com/maps/search/?api=1&query=Balb%C3%BArdia+Blumenau+Rua+Ant%C3%B4nio+da+Veiga%2C+464"
     },
     {
       "nome": "49 Pub",
@@ -654,18 +662,19 @@
       "texto": "Unidade da Cervejaria Balbúrdia em Itajaí, com shows de rock no palco. Supla tocou lá em abril de 2025.",
       "instagram": "",
       "site": "",
-      "foto": "",
+      "foto": "/img/casas/balburdia-itajai.webp",
       "foto_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc2vw_2jtYoM-CgYkrfj1FtN2TrdQcAM5gzI4lXPmXK4ASz6Qt4a0QiZAFye2TfY-lV2I9U5JYJdDoyO0cD3n-c5Hra7XZFfFzTpeZi1MppjTw85t63zMAqbCQOPsYcZQOUGIVJcfaOIWkn=w1000-k-no",
       "pagina_foto": "",
       "foto_inteira": false,
-      "foto_alt": "Foto de Balbúrdia Itajaí",
+      "foto_alt": "Terraço da Balbúrdia Itajaí com mesas e o logo aceso na parede",
       "credito": "Foto: Balbúrdia Cervejeira Itajaí / Google Maps",
       "nomes_na_agenda": [
         "Balbúrdia Itajaí",
         "Balbúrdia Cervejeira Itajaí"
       ],
       "ativa": true,
-      "videos": []
+      "videos": [],
+      "foto_fonte": "https://www.google.com/maps/search/?api=1&query=Balb%C3%BArdia+Itaja%C3%AD+Rua+Lauro+M%C3%BCller%2C+1267"
     },
     {
       "nome": "Confraria Rock N Roll",
@@ -696,11 +705,11 @@
       "texto": "Pub no Centro de Jaraguá do Sul que se apresenta como palco do underground e da música autoral. Já recebeu Budang, Nervochaos e a turnê do Skeletal Remains, além de noites de rock clássico com bandas da cidade.",
       "instagram": "https://www.instagram.com/sinnersjaragua/",
       "site": "",
-      "foto": "",
+      "foto": "/img/casas/sinners-pub.webp",
       "foto_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfkdqTo6uWWVRn63m_J2TFHrxWzhtxtaUaY3Y0TeTMJelJY_iB_qFSdnl1xiPmme2QnGnmgz3KI3TjEYCSyv4ri_xsQrMisRYUJPcOtujSyluXg71o2LeuDgApwBY-abmj08wj85agf65f7=w1000-k-no",
       "pagina_foto": "",
       "foto_inteira": false,
-      "foto_alt": "Foto de Sinners Pub",
+      "foto_alt": "Fachada preta do Sinners Pub com o logo laranja",
       "credito": "Foto: Sinners Pub / Google Maps",
       "nomes_na_agenda": [
         "Sinners Pub",
@@ -708,7 +717,8 @@
         "Sinner's Club"
       ],
       "ativa": true,
-      "videos": []
+      "videos": [],
+      "foto_fonte": "https://www.google.com/maps/search/?api=1&query=Sinners+Pub+Rua+Leopoldo+Mahnke%2C+76"
     },
     {
       "nome": "Garage Rock Bar",
@@ -865,19 +875,20 @@
       "texto": "Ponto de encontro do rock em Curitiba, com palco, lojas e estúdio de tatuagem. Já recebeu nomes como Amon Amarth, Sebastian Bach e Lacuna Coil.",
       "instagram": "https://www.instagram.com/torkandroll/",
       "site": "https://torkandroll.com.br/",
-      "foto": "",
+      "foto": "/img/casas/tork-n-roll.webp",
       "foto_url": "",
       "pagina_foto": "https://torkandroll.com.br/",
-      "foto_inteira": true,
-      "foto_alt": "",
-      "credito": "",
+      "foto_inteira": false,
+      "foto_alt": "Salão do Tork n' Roll, em Curitiba, com o palco ao fundo e mesas na praça de alimentação",
+      "credito": "Divulgação / Tork n' Roll",
       "nomes_na_agenda": [
         "Tork n Roll",
         "Tork n' Roll",
         "Tork 'n' Roll"
       ],
       "ativa": true,
-      "videos": []
+      "videos": [],
+      "foto_fonte": "https://torkandroll.com.br/"
     },
     {
       "nome": "Bar Opinião",
@@ -912,17 +923,18 @@
       "texto": "Casa de rock da Cidade Baixa, em Porto Alegre, com bandas autorais gaúchas, festas de hard rock e noites de stoner e psicodelia.",
       "instagram": "",
       "site": "",
-      "foto": "",
+      "foto": "/img/casas/divina-comedia.webp",
       "foto_url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfXpDZxmp4P-fiA1MxTyFU5xB1RDDwetxe0Xbhh64n88NaiGxCNyMjLVE_rDOK-8WcjJ_3PGDHo4YMVH4JkU2Pav5sNX50dcigzbY_xXFmul_J2an-qwlf5NyvpHM7ztOG-3hL9KQ=w1000-k-no",
       "pagina_foto": "",
       "foto_inteira": false,
-      "foto_alt": "Foto de Divina Comédia",
+      "foto_alt": "Plateia cheia diante do palco do Divina Comédia, sob luz rosa e azul",
       "credito": "Foto: Divina Comédia / Google Maps",
       "nomes_na_agenda": [
         "Divina Comédia"
       ],
       "ativa": true,
-      "videos": []
+      "videos": [],
+      "foto_fonte": "https://www.google.com/maps/search/?api=1&query=Divina+Com%C3%A9dia+Rua+da+Rep%C3%BAblica%2C+649"
     },
     {
       "nome": "Experience Music",
