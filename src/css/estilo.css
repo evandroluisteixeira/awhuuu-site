@@ -948,3 +948,10 @@ body.com-aviso{padding-bottom:150px}
 .correcoes{list-style:none;padding:0;margin:32px 0}
 .correcoes li{border-left:3px solid var(--sangue);padding:4px 0 4px 18px;margin:0 0 28px}
 .correcoes li p{margin:0 0 6px}
+
+/* Chamada do Clube da Lua Cheia no fim das matérias (Bia, 20/12) */
+.clube-chamada{border:2px solid var(--sangue);background:#170707;padding:28px 26px;margin:48px 0}
+.clube-chamada .rotulo{color:var(--sangue);margin:0 0 8px}
+.clube-chamada h2{font-family:var(--titulo);font-weight:400;font-size:clamp(28px,4vw,42px);line-height:1.02;margin:0 0 14px}
+.clube-chamada p{margin:0 0 14px;color:var(--osso);max-width:60ch}
+.clube-chamada .cc-preco{font-size:14px;color:var(--sepia);margin:0 0 20px}

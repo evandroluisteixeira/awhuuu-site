@@ -182,5 +182,20 @@
       "p": "Quando chega?",
       "r": "O disco do mês e o pôster chegam na noite de lua cheia. A HQ e o podcast chegam no seu e-mail antes de sair no site."
     }
-  ]
+  ],
+  "campanha": {
+    "_leia": "Campanha do clube (Bia, comercial:campanha-clube). ativa=true liga a chamada no fim das matérias, do podcast e da página, a linha nas legendas das matérias e os convites do bilhete e da carta. Desfazer: ativa=false. Só ligar depois que o Substack mostrar os preços novos (peça estudio:substack-precos-clube) e com o sim do Diretor.",
+    "ativa": true,
+    "lua": "2027-01-22",
+    "link": "/clube/",
+    "rotulo": "Clube da Lua Cheia",
+    "materia": "Gostou da história? No clube o lobo vai mais fundo: uma vez por mês, na lua cheia, um disco aberto faixa a faixa, com a playlist pronta, mais a HQ e o podcast antes de todo mundo.",
+    "pedrada": "A Pedrada abre um disco por semana, de graça, aqui no site. No clube, na noite de lua cheia, o disco do mês vai faixa a faixa, com a playlist pronta, a HQ e o podcast antes de todo mundo.",
+    "podcast": "Quem é do Clube da Lua Cheia ouve o Morto-Vivo antes de todo mundo, com o bloco de bastidores inteiro.",
+    "preco": "A partir de R$ 24,90 por mês",
+    "botao": "Conhecer o clube",
+    "legenda_facebook": "☾ Clube da Lua Cheia: o disco do mês faixa a faixa, a HQ e o podcast antes de todo mundo. awhuuu.com.br/clube",
+    "legenda_instagram": "☾ Clube da Lua Cheia: o disco do mês faixa a faixa, na noite de lua cheia. Link na bio.",
+    "fim_legendas": "2027-01-22"
+  }
 }

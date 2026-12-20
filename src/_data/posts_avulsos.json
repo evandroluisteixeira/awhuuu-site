@@ -988,6 +988,263 @@
    "ia": true,
    "texto": "",
    "titulo": "Story capítulo 1 da HQ"
+  },
+  {
+   "quando": "2026-12-23T10:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/05.jpg"
+   ],
+   "id": "avulso:20261223T1000:facebook",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Hoje é lua cheia. A próxima é a primeira do Clube da Lua Cheia. ☾\n\nToda semana a Pedrada do Dia abre um disco no site, de graça. No clube, uma vez por mês, na noite de lua cheia, o lobo vai fundo: o disco do mês aberto faixa a faixa, com a playlist pronta, a HQ e o podcast antes de todo mundo, o pôster do mês e os shows por região.\n\nR$ 24,90 por mês ou R$ 249 por ano. Na Primeira Fila (R$ 490 por ano), ainda vão a camiseta do lobo, seu nome nos créditos da HQ e seu voto no disco do mês seguinte.\n\nA primeira lua cheia do clube é 22 de janeiro. Quem entra antes recebe desde o primeiro disco: awhuuu.com.br/clube 🐺\n\n#rock #discos #clubedodisco #rocknroll #awhuuu",
+   "campanha": "clube",
+   "ia": true
+  },
+  {
+   "quando": "2026-12-23T10:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/05.jpg"
+   ],
+   "id": "avulso:20261223T1000:instagram",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Hoje é lua cheia. A próxima é a primeira do Clube da Lua Cheia. ☾ Arrasta →\n\nToda semana a Pedrada do Dia abre um disco no site, de graça. No clube, uma vez por mês, na noite de lua cheia, o lobo vai fundo: o disco do mês aberto faixa a faixa, com a playlist pronta, a HQ e o podcast antes de todo mundo, o pôster do mês e os shows por região.\n\nR$ 24,90 por mês ou R$ 249 por ano. Na Primeira Fila (R$ 490 por ano), ainda vão a camiseta do lobo, seu nome nos créditos da HQ e seu voto no disco do mês seguinte.\n\nA primeira lua cheia do clube é 22 de janeiro. Quem entra antes recebe desde o primeiro disco. Link na bio. 🐺\n\n#rock #discos #clubedodisco #rocknroll #awhuuu",
+   "campanha": "clube",
+   "ia": true
+  },
+  {
+   "quando": "2026-12-23T21:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/contagem/tiktok/30.jpg"
+   ],
+   "id": "avulso:20261223T2100:instagram-story",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "campanha": "clube"
+  },
+  {
+   "quando": "2026-12-27T10:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/02.jpg"
+   ],
+   "id": "avulso:20261227T1000:facebook",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Para quem quer sentar na primeira fila. ☾\n\nA Primeira Fila é o sócio fundador do Clube da Lua Cheia: tudo o que o clube recebe na lua cheia, mais a camiseta do Awhuuu! na sua casa, seu nome nos créditos da HQ e seu voto no disco do mês seguinte.\n\nR$ 490 por ano, no Substack: awhuuu.com.br/clube 🐺\n\n#rock #discos #clubedodisco #rocknroll #awhuuu",
+   "campanha": "clube",
+   "ia": true
+  },
+  {
+   "quando": "2026-12-27T10:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/02.jpg"
+   ],
+   "id": "avulso:20261227T1000:instagram",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Para quem quer sentar na primeira fila. ☾ Arrasta →\n\nA Primeira Fila é o sócio fundador do Clube da Lua Cheia: tudo o que o clube recebe na lua cheia, mais a camiseta do Awhuuu! na sua casa, seu nome nos créditos da HQ e seu voto no disco do mês seguinte.\n\nR$ 490 por ano, no Substack. Link na bio. 🐺\n\n#rock #discos #clubedodisco #rocknroll #awhuuu",
+   "campanha": "clube",
+   "ia": true
+  },
+  {
+   "quando": "2026-12-31T21:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/contagem/tiktok/22.jpg"
+   ],
+   "id": "avulso:20261231T2100:instagram-story",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "campanha": "clube"
+  },
+  {
+   "quando": "2027-01-03T10:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/05.jpg"
+   ],
+   "id": "avulso:20270103T1000:facebook",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "A primeira lua cheia de 2027 é a primeira do clube: 22 de janeiro. ☾\n\nComo funciona: a Pedrada segue aberta no site, toda semana. No clube, uma vez por mês, na noite de lua cheia, o lobo vai fundo: o disco do mês aberto faixa a faixa, com a playlist pronta, a HQ e o podcast antes de todo mundo, o pôster do mês e os shows por região. Comprar o disco é opcional: o texto e a playlist chegam do mesmo jeito.\n\nR$ 24,90 por mês ou R$ 249 por ano. Na Primeira Fila (R$ 490 por ano), ainda vão a camiseta do lobo, seu nome nos créditos da HQ e seu voto no disco do mês seguinte.\n\nawhuuu.com.br/clube 🐺\n\n#rock #discos #clubedodisco #rocknroll #awhuuu",
+   "campanha": "clube",
+   "ia": true
+  },
+  {
+   "quando": "2027-01-03T10:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/05.jpg"
+   ],
+   "id": "avulso:20270103T1000:instagram",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "A primeira lua cheia de 2027 é a primeira do clube: 22 de janeiro. ☾ Arrasta →\n\nComo funciona: a Pedrada segue aberta no site, toda semana. No clube, uma vez por mês, na noite de lua cheia, o lobo vai fundo: o disco do mês aberto faixa a faixa, com a playlist pronta, a HQ e o podcast antes de todo mundo, o pôster do mês e os shows por região. Comprar o disco é opcional: o texto e a playlist chegam do mesmo jeito.\n\nR$ 24,90 por mês ou R$ 249 por ano. Na Primeira Fila (R$ 490 por ano), ainda vão a camiseta do lobo, seu nome nos créditos da HQ e seu voto no disco do mês seguinte.\n\nLink na bio. 🐺\n\n#rock #discos #clubedodisco #rocknroll #awhuuu",
+   "campanha": "clube",
+   "ia": true
+  },
+  {
+   "quando": "2027-01-07T21:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/contagem/tiktok/15.jpg"
+   ],
+   "id": "avulso:20270107T2100:instagram-story",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "campanha": "clube"
+  },
+  {
+   "quando": "2027-01-12T10:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/hq-antes/01.jpg"
+   ],
+   "id": "avulso:20270112T1000:facebook",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "O capítulo 1 da HQ do Awhuuu!, Retalhos, chegou hoje para o Clube da Lua Cheia, com o making of: esboços e os quadros refeitos. No site, ele sai no dia 19. ☾\n\nO clube lê a HQ uma semana antes, ouve o podcast antes e recebe na lua cheia o disco do mês faixa a faixa. A partir de R$ 24,90 por mês: awhuuu.com.br/clube 🐺\n\n#hq #quadrinhos #rock #awhuuu",
+   "campanha": "clube",
+   "ia": true
+  },
+  {
+   "quando": "2027-01-12T10:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/hq-antes/01.jpg"
+   ],
+   "id": "avulso:20270112T1000:instagram",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "O capítulo 1 da HQ do Awhuuu!, Retalhos, chegou hoje para o Clube da Lua Cheia, com o making of: esboços e os quadros refeitos. No site, ele sai no dia 19. ☾\n\nO clube lê a HQ uma semana antes, ouve o podcast antes e recebe na lua cheia o disco do mês faixa a faixa. A partir de R$ 24,90 por mês. Link na bio. 🐺\n\n#hq #quadrinhos #rock #awhuuu",
+   "campanha": "clube",
+   "ia": true
+  },
+  {
+   "quando": "2027-01-15T10:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/contagem/07.jpg"
+   ],
+   "id": "avulso:20270115T1000:facebook",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Faltam 7 noites para a primeira lua cheia do clube. ☾\n\nNo dia 22, à noite, o primeiro disco do mês chega aberto faixa a faixa no e-mail de quem é do Clube da Lua Cheia, com a playlist pronta e o pôster do mês. Quem entrar até lá recebe desde o primeiro.\n\nA partir de R$ 24,90 por mês: awhuuu.com.br/clube 🐺\n\n#rock #discos #clubedodisco #rocknroll #awhuuu",
+   "campanha": "clube"
+  },
+  {
+   "quando": "2027-01-15T10:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/contagem/07.jpg"
+   ],
+   "id": "avulso:20270115T1000:instagram",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Faltam 7 noites para a primeira lua cheia do clube. ☾\n\nNo dia 22, à noite, o primeiro disco do mês chega aberto faixa a faixa no e-mail de quem é do Clube da Lua Cheia, com a playlist pronta e o pôster do mês. Quem entrar até lá recebe desde o primeiro.\n\nA partir de R$ 24,90 por mês. Link na bio. 🐺\n\n#rock #discos #clubedodisco #rocknroll #awhuuu",
+   "campanha": "clube"
+  },
+  {
+   "quando": "2027-01-15T21:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/contagem/tiktok/07.jpg"
+   ],
+   "id": "avulso:20270115T2100:instagram-story",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "campanha": "clube"
+  },
+  {
+   "quando": "2027-01-19T21:30",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/contagem/tiktok/03.jpg"
+   ],
+   "id": "avulso:20270119T2130:instagram-story",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "campanha": "clube"
+  },
+  {
+   "quando": "2027-01-21T10:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/contagem/01.jpg"
+   ],
+   "id": "avulso:20270121T1000:facebook",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Amanhã é lua cheia, a primeira do Clube da Lua Cheia. ☾\n\nO disco do mês faixa a faixa, a playlist e o pôster chegam amanhã à noite no e-mail de quem é do clube.\n\nawhuuu.com.br/clube 🐺\n\n#rock #discos #clubedodisco #rocknroll #awhuuu",
+   "campanha": "clube"
+  },
+  {
+   "quando": "2027-01-21T10:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/contagem/01.jpg"
+   ],
+   "id": "avulso:20270121T1000:instagram",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Amanhã é lua cheia, a primeira do Clube da Lua Cheia. ☾\n\nO disco do mês faixa a faixa, a playlist e o pôster chegam amanhã à noite no e-mail de quem é do clube. Link na bio. 🐺\n\n#rock #discos #clubedodisco #rocknroll #awhuuu",
+   "campanha": "clube"
+  },
+  {
+   "quando": "2027-01-21T21:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/contagem/tiktok/01.jpg"
+   ],
+   "id": "avulso:20270121T2100:instagram-story",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "campanha": "clube"
+  },
+  {
+   "quando": "2027-01-22T10:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/contagem/00.jpg"
+   ],
+   "id": "avulso:20270122T1000:facebook",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Hoje é lua cheia. ☾ À noite, o primeiro disco do Clube da Lua Cheia chega aberto faixa a faixa, com a playlist pronta e o pôster do mês.\n\nQuem entrar hoje recebe esta carta: awhuuu.com.br/clube 🐺\n\n#rock #discos #clubedodisco #rocknroll #awhuuu",
+   "campanha": "clube"
+  },
+  {
+   "quando": "2027-01-22T10:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/contagem/00.jpg"
+   ],
+   "id": "avulso:20270122T1000:instagram",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Hoje é lua cheia. ☾ À noite, o primeiro disco do Clube da Lua Cheia chega aberto faixa a faixa, com a playlist pronta e o pôster do mês. Link na bio. 🐺\n\n#rock #discos #clubedodisco #rocknroll #awhuuu",
+   "campanha": "clube"
+  },
+  {
+   "quando": "2027-01-22T18:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/contagem/tiktok/00.jpg"
+   ],
+   "id": "avulso:20270122T1800:instagram-story",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "campanha": "clube"
   }
  ]
 }

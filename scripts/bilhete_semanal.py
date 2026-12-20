@@ -35,6 +35,23 @@ ABERTURAS = [
 ]
 
 
+def convite_clube(sexta):
+    """Convite do fim do bilhete, com as promessas do /clube/ (Bia, comercial:campanha-clube, 20/12/2026).
+    O texto antigo prometia a matéria antes do site, que o clube não promete. Contagem só com campanha.ativa."""
+    texto = ("Uma vez por mês, na noite de lua cheia, o clube recebe o disco do mês aberto faixa a faixa, com a playlist pronta, "
+             "a HQ e o podcast antes de todo mundo, o pôster do mês e os shows por região. A partir de R$ 24,90 por mês. "
+             "A Primeira Fila ainda leva a camiseta do lobo, o nome nos créditos da HQ e o voto no disco do mês seguinte.")
+    try:
+        c = json.load(open(os.path.join(DADOS, "clube.json"), encoding="utf-8")).get("campanha") or {}
+        lua = dt.date.fromisoformat(c.get("lua", ""))
+    except Exception:
+        c, lua = {}, None
+    if c.get("ativa") and lua and sexta < lua:
+        n = (lua - sexta).days
+        return (f"Faltam {n} noites para a primeira lua cheia do clube.", texto + " Quem entra antes de 22 de janeiro recebe desde o primeiro disco.")
+    return ("Quer mais do que o bilhete?", texto)
+
+
 def frontmatter(caminho):
     txt = open(caminho, encoding="utf-8").read()
     m = re.match(r"---\n(.*?)\n---", txt, re.S)
@@ -110,7 +127,7 @@ def main():
             M += [f"**[{m['title']}]({m['url']}?de=substack)**", "", m.get("resumo", ""), ""]
     if vem:
         M += ["## Vem aí no site", ""] + [f"- **{DIAS[m['quando'].weekday()]} {m['quando'].day}/{m['quando'].month}** · {m['title']}" for m in vem]
-        M += ["", f"_Quem assina o Awhuuu! lê a matéria da semana antes de ela sair no site._", ""]
+        M += [""]
 
     def onde(s):
         partes = [x for x in (s.get("local", ""), s.get("cidade", "")) if x and not re.match(r"(rua|r\.|av)", x, re.I)]
@@ -140,10 +157,10 @@ def main():
     if peca:
         M += ["## Da loja do lobo", "", f"**[{peca['nome']}]({peca['link']})** · {peca.get('texto', '')} Feita sob demanda pela Uma Penca, entrega para todo o Brasil.", ""]
 
+    conv_titulo, conv_texto = convite_clube(sexta)
     M += ["---", "",
-          "**Quer mais do que o bilhete?** A assinatura do Awhuuu! leva a matéria da semana antes do site, "
-          "a Carta da Lua Cheia todo mês, com a agenda inteira e os achados do mês, e o texto longo só para assinantes. "
-          "A Primeira Fila ainda manda a camiseta do lobo para a sua casa.", "",
+          f"**{conv_titulo}** {conv_texto}", "",
+          f"[Conhecer o Clube da Lua Cheia]({SITE}/clube/?de=bilhete)", "",
           f"Responda este e-mail com o show que você vai ver. O lobo lê tudo. 🐺", ""]
 
     # ---------- html (para colar no Substack) ----------
@@ -161,7 +178,7 @@ def main():
     if vem:
         H.append("<h2>Vem aí no site</h2><ul>")
         H += [f"<li><strong>{DIAS[m['quando'].weekday()]} {m['quando'].day}/{m['quando'].month}</strong> · {e(m['title'])}</li>" for m in vem]
-        H.append("</ul><p><em>Quem assina o Awhuuu! lê a matéria da semana antes de ela sair no site.</em></p>")
+        H.append("</ul>")
     H.append("<h2>Rock ao vivo neste fim de semana</h2>")
     if unicos:
         H.append("<ul>")
@@ -193,10 +210,8 @@ def main():
             H.append(f"<a href='{e(peca['link'])}'><img src='{e(img)}' alt='{e(peca.get('imagem_alt', peca['nome']))}'></a>")
         H.append(f"<p>{e(peca.get('texto', ''))} Feita sob demanda pela Uma Penca, entrega para todo o Brasil.</p>")
     H += ["<hr>",
-          "<p><strong>Quer mais do que o bilhete?</strong> A assinatura do Awhuuu! leva a matéria da semana antes do site, "
-          "a Carta da Lua Cheia todo mês, com a agenda inteira e os achados do mês, e o texto longo só para assinantes. "
-          "A Primeira Fila ainda manda a camiseta do lobo para a sua casa.</p>",
-          f"<p><a href='{SUBSTACK}/subscribe'>Assinar o Awhuuu!</a></p>",
+          f"<p><strong>{e(conv_titulo)}</strong> {e(conv_texto)}</p>",
+          f"<p><a href='{SITE}/clube/?de=bilhete'>Conhecer o Clube da Lua Cheia</a></p>",
           "<p>Responda este e-mail com o show que você vai ver. O lobo lê tudo. 🐺</p></body></html>"]
 
     pasta = os.path.join(RAIZ, "substack")

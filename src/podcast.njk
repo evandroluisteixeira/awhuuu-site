@@ -22,5 +22,7 @@ descricao: "O Morto-Vivo conta as histórias das matérias do Awhuuu!: bares, di
       <p><a href="{{ ep.materia }}">Ler a matéria completa</a></p>
     </article>
     {% endfor %}
+    {%- set clubeOrigem = "podcast" %}{%- set clubeTexto = clube.campanha.podcast %}
+    {% include "clube-chamada.njk" %}
   </div>
 </section>

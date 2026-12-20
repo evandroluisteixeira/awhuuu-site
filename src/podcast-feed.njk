@@ -25,7 +25,7 @@ eleventyExcludeFromCollections: true
     <title>{{ ep.titulo }}</title>
     <link>{{ site.url }}{{ ep.materia }}</link>
     <guid isPermaLink="false">awhuuu-podcast-ep{{ ep.numero }}</guid>
-    <description>{{ ep.descricao }}</description>
+    <description>{{ ep.descricao }}{% if clube.campanha and clube.campanha.ativa %} ☾ {{ clube.campanha.podcast }} {{ site.url }}/clube/?de=podcast{% endif %}</description>
     <itunes:episode>{{ ep.numero }}</itunes:episode>
     <itunes:duration>{{ ep.duracao_segundos }}</itunes:duration>
     {% if ep.capa %}<itunes:image href="{{ site.url }}{{ ep.capa }}"/>{% endif %}

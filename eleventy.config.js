@@ -310,6 +310,14 @@ export default function (eleventyConfig) {
     }
     return dias;
   });
+  // Contagem regressiva do clube (Bia, 20/12/2026): noites que faltam até uma data, no horário de Brasília,
+  // na hora do build (o site é refeito de hora em hora). 0 = hoje; negativo = já passou.
+  eleventyConfig.addFilter("noitesAte", (iso) => {
+    const brt = new Date(Date.now() - 3 * 3600 * 1000);
+    const hoje = Date.UTC(brt.getUTCFullYear(), brt.getUTCMonth(), brt.getUTCDate());
+    const [a, m, d] = String(iso).split("-").map(Number);
+    return Math.round((Date.UTC(a, m - 1, d) - hoje) / 86400000);
+  });
   eleventyConfig.addFilter("diaPorExtenso", (md) => {
     const meses = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
     const [m, d] = String(md).split("-").map(Number);

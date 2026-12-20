@@ -113,7 +113,7 @@ def main():
           "## A playlist do mês, só para assinantes", "", "_(completar: link do Spotify e, se houver, do Apple Music)_", "",
           "## Cupons e vantagens", "", "_(completar: cupons que as lojas liberarem; desconto da Uma Penca para assinantes, se houver)_", "",
           "## O que rolou nas tribos", "", "_(completar: notícias curtas por linha: Clássica, Pesada, Sombra, Porão, Alternativa)_", "",
-          "---", f"Assinantes pagos leem a matéria da semana antes do site. Dúvidas e sugestões: responda este e-mail. 🐺", ""]
+          "---", "Conhece alguém que ia gostar do clube? Encaminhe esta carta ou mande o endereço awhuuu.com.br/clube. Na Primeira Fila você leva a camiseta do lobo, o nome nos créditos da HQ e o voto no disco do mês seguinte. Dúvidas e sugestões: responda este e-mail. 🐺", ""]
 
     pasta = os.path.join(RAIZ, "substack")
     os.makedirs(pasta, exist_ok=True)

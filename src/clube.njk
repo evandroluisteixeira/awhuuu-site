@@ -59,7 +59,7 @@ descricao: "O disco do mês faixa a faixa, a HQ e o podcast antes de todo mundo,
     <p class="texto">{{ h.texto }}</p>
     <a class="botao" href="{{ h.link }}" target="_blank" rel="noopener">{{ h.botao }}</a>
     <a class="botao contorno" href="#niveis">Ver os planos</a>
-    {% if h.primeira %}<p class="primeira">{{ h.primeira }}</p>{% endif %}
+    {% if h.primeira %}<p class="primeira">{{ h.primeira }}{% set noites = clube.campanha.lua | noitesAte %}{% if clube.campanha.ativa and noites > 1 %} Faltam {{ noites }} noites.{% elif clube.campanha.ativa and noites == 1 %} É amanhã.{% elif clube.campanha.ativa and noites == 0 %} É hoje.{% endif %}</p>{% endif %}
   </div>
   <figure><img src="{{ h.imagem }}" alt="{{ h.imagem_alt }}" width="733" height="1100" fetchpriority="high"></figure>
 </section>

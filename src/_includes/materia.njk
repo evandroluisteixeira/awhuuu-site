@@ -99,6 +99,10 @@ layout: base.njk
     </section>
     {% endif %}
 
+    {%- set clubeOrigem = "pedrada" if editoria == "pedrada-do-dia" else "materia" %}
+    {%- set clubeTexto = clube.campanha.pedrada if editoria == "pedrada-do-dia" else clube.campanha.materia %}
+    {% include "clube-chamada.njk" %}
+
     {% include "newsletter.njk" %}
 
     {%- set url = page.url | absoluta(site.url) %}{%- set textoComp = title %}

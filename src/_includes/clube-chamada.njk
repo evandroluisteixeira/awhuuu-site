@@ -1,0 +1,13 @@
+{#- Chamada do Clube da Lua Cheia no fim das matérias e do podcast (Bia, comercial:campanha-clube, 20/12/2026).
+    Liga e desliga em src/_data/clube.json > campanha.ativa. Variáveis opcionais: clubeTexto, clubeOrigem. -#}
+{%- set cc = clube.campanha %}
+{%- if cc and cc.ativa %}
+{%- set noites = cc.lua | noitesAte %}
+<aside class="clube-chamada" aria-labelledby="cc-tit-{{ clubeOrigem or 'x' }}">
+  <p class="rotulo">☾ {{ cc.rotulo }}</p>
+  <h2 id="cc-tit-{{ clubeOrigem or 'x' }}">{% if noites > 1 %}Faltam {{ noites }} noites para a primeira lua cheia do clube{% elif noites == 1 %}Amanhã é a primeira lua cheia do clube{% elif noites == 0 %}Hoje é a primeira lua cheia do clube{% else %}O rock vai fundo uma vez por mês{% endif %}</h2>
+  <p>{{ clubeTexto or cc.materia }}</p>
+  <p class="cc-preco">{{ cc.preco }}, no Substack.{% if noites >= 0 %} A primeira lua cheia é 22 de janeiro: quem entra antes recebe desde o primeiro disco.{% endif %}</p>
+  <a class="botao" href="{{ cc.link }}?de={{ clubeOrigem or 'site' }}">{{ cc.botao }}</a>
+</aside>
+{%- endif %}
