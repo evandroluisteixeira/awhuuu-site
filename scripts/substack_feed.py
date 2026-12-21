@@ -49,6 +49,27 @@ def limpar(art, link):
         b.replace_with(p)
     for b in art.find_all("button"):
         b.decompose()
+    for s in art.find_all("svg"):
+        s.decompose()
+    # iframes (YouTube e Spotify) -> link sozinho num parágrafo; o Substack
+    # transforma link de YouTube e de Spotify em player
+    for fr in art.find_all("iframe"):
+        src = fr.get("src", "")
+        m = re.search(r"youtube(?:-nocookie)?\.com/embed/([\w-]+)", src)
+        n = re.search(r"open\.spotify\.com/embed/(\w+)/(\w+)", src)
+        if m:
+            u = f"https://www.youtube.com/watch?v={m.group(1)}"
+        elif n:
+            u = f"https://open.spotify.com/{n.group(1)}/{n.group(2)}"
+        else:
+            u = src
+        p = art.new_tag("p")
+        if u:
+            a = art.new_tag("a", href=u)
+            a.string = u
+            p.append(a)
+        alvo = fr.parent if fr.parent and fr.parent.name == "div" and len(fr.parent.find_all(True)) == 1 else fr
+        alvo.replace_with(p)
     for el in art.find_all(True):
         for at in ("href", "src", "poster"):
             if el.has_attr(at):
