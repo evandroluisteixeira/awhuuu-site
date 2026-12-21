@@ -1678,28 +1678,6 @@
     ]
    },
    {
-    "id": "judas-priest-firepower",
-    "banda": "judas-priest",
-    "disco": "Firepower",
-    "ano": "2018",
-    "nome": "Firepower (2018)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-judas-priest-firepower-sony-music/maiadiscdistribuidoracdsdvs/136461/80ce28ceb11282c4c88229383966dd03.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 78,90",
-      "preco_pix": "",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-judas-priest-firepower-sony-music/p/hj77423961/li/ldar/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "DOIS AMIGOS CDS",
-      "nota_vendedor": 5,
-      "anuncio": "CD Judas Priest  Firepower"
-     }
-    ]
-   },
-   {
     "id": "judas-priest-invincible-shield",
     "banda": "judas-priest",
     "disco": "Invincible Shield",
@@ -1718,6 +1696,28 @@
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
       "anuncio": "Cd Judas Priest  Invincible Shield (acrilico) Importado"
+     }
+    ]
+   },
+   {
+    "id": "judas-priest-firepower",
+    "banda": "judas-priest",
+    "disco": "Firepower",
+    "ano": "2018",
+    "nome": "Firepower (2018)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-judas-priest-firepower-sony-music/maiadiscdistribuidoracdsdvs/136461/80ce28ceb11282c4c88229383966dd03.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 78,90",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-judas-priest-firepower-sony-music/p/hj77423961/li/ldar/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-21",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "CD Judas Priest  Firepower"
      }
     ]
    },
@@ -3614,8 +3614,8 @@
     "ofertas": [
      {
       "rotulo": "Vinil",
-      "preco": "R$ 420,25",
-      "preco_pix": "R$ 391,68",
+      "preco": "R$ 545,18",
+      "preco_pix": "R$ 535,68",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-de-vinil-hemispheres-de-rush-island-records/p/fb8hh1gb66/li/ldar/",
       "loja": "Magalu",
       "precos_em": "2026-12-21",
@@ -4332,8 +4332,8 @@
    "produtos": 10,
    "ofertas": 10,
    "descartes": {
-    "outra banda": 28,
-    "disco fora da discografia": 5,
+    "outra banda": 29,
+    "disco fora da discografia": 4,
     "anúncio suspeito": 6,
     "vendedor com nota baixa": 14,
     "não é CD nem vinil": 9
@@ -4420,12 +4420,12 @@
    "produtos": 10,
    "ofertas": 10,
    "descartes": {
-    "disco fora da discografia": 25,
+    "disco fora da discografia": 26,
     "outra banda": 13,
     "vendedor com nota baixa": 16,
     "não é CD nem vinil": 6,
-    "anúncio suspeito": 4,
-    "preço fora da faixa": 3
+    "preço fora da faixa": 3,
+    "anúncio suspeito": 3
    }
   },
   "big-mama-thornton": {
@@ -4487,12 +4487,12 @@
    }
   },
   "the-clash": {
-   "anuncios_vistos": 67,
+   "anuncios_vistos": 66,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "anúncio suspeito": 24,
-    "não é CD nem vinil": 12,
+    "anúncio suspeito": 25,
+    "não é CD nem vinil": 10,
     "disco fora da discografia": 3,
     "outra banda": 26,
     "vendedor com nota baixa": 2
@@ -4570,8 +4570,8 @@
    "descartes": {
     "outra banda": 25,
     "disco fora da discografia": 16,
-    "anúncio suspeito": 14,
     "não é CD nem vinil": 18,
+    "anúncio suspeito": 14,
     "vendedor com nota baixa": 4
    }
   },
@@ -4635,14 +4635,14 @@
    }
   },
   "ira": {
-   "anuncios_vistos": 119,
+   "anuncios_vistos": 120,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "outra banda": 108,
-    "anúncio suspeito": 3,
+    "outra banda": 109,
+    "anúncio suspeito": 4,
     "não é CD nem vinil": 2,
-    "disco fora da discografia": 6
+    "disco fora da discografia": 5
    }
   },
   "iron-maiden": {
@@ -4694,7 +4694,7 @@
    "descartes": {
     "disco fora da discografia": 7,
     "não é CD nem vinil": 3,
-    "vendedor com nota baixa": 8,
+    "vendedor com nota baixa": 9,
     "anúncio suspeito": 7,
     "outra banda": 2
    }
@@ -4823,8 +4823,8 @@
    "ofertas": 1,
    "descartes": {
     "outra banda": 93,
-    "vendedor com nota baixa": 2,
-    "disco fora da discografia": 2
+    "disco fora da discografia": 2,
+    "vendedor com nota baixa": 2
    }
   },
   "nirvana": {
@@ -4939,8 +4939,8 @@
    "ofertas": 2,
    "descartes": {
     "não é CD nem vinil": 48,
-    "anúncio suspeito": 6,
     "outra banda": 33,
+    "anúncio suspeito": 6,
     "disco fora da discografia": 33
    }
   },
@@ -4956,13 +4956,13 @@
    }
   },
   "rage-against-the-machine": {
-   "anuncios_vistos": 204,
+   "anuncios_vistos": 205,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
     "não é CD nem vinil": 24,
     "disco fora da discografia": 5,
-    "anúncio suspeito": 116,
+    "anúncio suspeito": 117,
     "outra banda": 59
    }
   },
@@ -4990,13 +4990,13 @@
    }
   },
   "ratos-de-porao": {
-   "anuncios_vistos": 474,
+   "anuncios_vistos": 479,
    "produtos": 4,
    "ofertas": 4,
    "descartes": {
     "anúncio suspeito": 153,
-    "outra banda": 248,
-    "vendedor com nota baixa": 20,
+    "outra banda": 246,
+    "vendedor com nota baixa": 27,
     "disco fora da discografia": 7,
     "não é CD nem vinil": 6
    }
@@ -5006,8 +5006,8 @@
    "produtos": 4,
    "ofertas": 4,
    "descartes": {
-    "outra banda": 86,
-    "disco fora da discografia": 36,
+    "outra banda": 84,
+    "disco fora da discografia": 38,
     "vendedor com nota baixa": 12,
     "não é CD nem vinil": 16,
     "anúncio suspeito": 60
@@ -5018,11 +5018,11 @@
    "produtos": 5,
    "ofertas": 5,
    "descartes": {
-    "outra banda": 285,
+    "outra banda": 284,
     "disco fora da discografia": 7,
     "vendedor com nota baixa": 16,
     "preço fora da faixa": 4,
-    "não é CD nem vinil": 47,
+    "não é CD nem vinil": 48,
     "anúncio suspeito": 20
    }
   },
@@ -5031,11 +5031,11 @@
    "produtos": 3,
    "ofertas": 3,
    "descartes": {
-    "outra banda": 155,
-    "anúncio suspeito": 135,
-    "disco fora da discografia": 65,
+    "outra banda": 156,
+    "anúncio suspeito": 133,
+    "disco fora da discografia": 66,
     "vendedor com nota baixa": 15,
-    "não é CD nem vinil": 58
+    "não é CD nem vinil": 57
    }
   },
   "the-runaways": {
@@ -5060,13 +5060,13 @@
    }
   },
   "secos-molhados": {
-   "anuncios_vistos": 625,
+   "anuncios_vistos": 626,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
     "disco fora da discografia": 6,
     "outra banda": 580,
-    "não é CD nem vinil": 35,
+    "não é CD nem vinil": 36,
     "anúncio suspeito": 4
    }
   },
@@ -5086,8 +5086,8 @@
    "produtos": 1,
    "ofertas": 1,
    "descartes": {
-    "outra banda": 55,
-    "disco fora da discografia": 5,
+    "outra banda": 56,
+    "disco fora da discografia": 4,
     "anúncio suspeito": 2
    }
   },
@@ -5103,13 +5103,13 @@
    }
   },
   "siouxsie-and-the-banshees": {
-   "anuncios_vistos": 373,
+   "anuncios_vistos": 371,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "anúncio suspeito": 96,
     "não é CD nem vinil": 12,
-    "outra banda": 265
+    "anúncio suspeito": 96,
+    "outra banda": 263
    }
   },
   "sister-rosetta-tharpe": {
@@ -5122,13 +5122,13 @@
    }
   },
   "slash": {
-   "anuncios_vistos": 136,
+   "anuncios_vistos": 138,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "outra banda": 49,
+    "outra banda": 48,
     "disco fora da discografia": 14,
-    "não é CD nem vinil": 55,
+    "não é CD nem vinil": 58,
     "anúncio suspeito": 18
    }
   },
@@ -5162,19 +5162,19 @@
    "produtos": 2,
    "ofertas": 2,
    "descartes": {
-    "outra banda": 692,
+    "outra banda": 691,
     "vendedor com nota baixa": 5,
-    "anúncio suspeito": 5,
-    "disco fora da discografia": 11,
-    "não é CD nem vinil": 23
+    "anúncio suspeito": 4,
+    "disco fora da discografia": 12,
+    "não é CD nem vinil": 24
    }
   },
   "tom-ze": {
-   "anuncios_vistos": 554,
+   "anuncios_vistos": 555,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "outra banda": 490,
+    "outra banda": 491,
     "não é CD nem vinil": 33,
     "vendedor com nota baixa": 10,
     "anúncio suspeito": 19,
