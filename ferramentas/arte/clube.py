@@ -13,7 +13,7 @@ from arte import *
 R = os.path.join(RAIZ, 'img', 'posts', 'clube')
 K = 'CLUBE DA LUA CHEIA'
 PROMESSAS = ['O disco do mês aberto faixa a faixa, com a playlist pronta.',
-             'A HQ uma semana antes do site, com o making of.',
+             'A HQ uma semana antes do site.',
              'O podcast antes, com o bloco de bastidores inteiro.',
              'O pôster do mês em alta, para a parede ou a tela.',
              'Os shows do mês, separados por região.']
