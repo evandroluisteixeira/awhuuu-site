@@ -414,18 +414,6 @@
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
       "anuncio": "CD Kiss / Creatures Of The Night 40th Anniv. 2022 Remaster / ESTOJO ACRÍLICO / Imp. / LACRADO"
-     },
-     {
-      "rotulo": "Vinil",
-      "preco": "R$ 427,19",
-      "preco_pix": "R$ 387,93",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-de-vinil-kiss-creatures-of-the-night-edicao-do-40o-aniversario-universal-music-group/p/jfb8ga6eej/ms/haro/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "nocnocestadosunidos",
-      "nota_vendedor": 4.4,
-      "anuncio": "LP de vinil KISS Creatures Of The Night, edição do 40º aniversário"
      }
     ]
    }
@@ -608,8 +596,8 @@
     "ofertas": [
      {
       "rotulo": "Vinil",
-      "preco": "R$ 385,73",
-      "preco_pix": "R$ 358,98",
+      "preco": "R$ 383,73",
+      "preco_pix": "R$ 357,12",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-the-beatles-beatles-for-sale-novo/p/dea04fcej5/ms/comu/",
       "loja": "Magalu",
       "precos_em": "2026-12-21",
@@ -652,8 +640,8 @@
     "ofertas": [
      {
       "rotulo": "Vinil",
-      "preco": "R$ 578,83",
-      "preco_pix": "R$ 550,05",
+      "preco": "R$ 575,83",
+      "preco_pix": "R$ 547,20",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-the-beatles-rubber-soul-180g-novo/p/ha40ecafg2/ms/clro/",
       "loja": "Magalu",
       "precos_em": "2026-12-21",
@@ -687,28 +675,6 @@
     ]
    },
    {
-    "id": "the-beatles-abbey-road",
-    "banda": "the-beatles",
-    "disco": "Abbey Road",
-    "ano": "1969",
-    "nome": "Abbey Road (1969)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/vinil-lp-capitol-the-beatles-abbey-road/nocnocestadosunidos/buybox-cpb00kjn9s8i/56c7e53aed82a42317495323519bc292.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "Vinil",
-      "preco": "R$ 476,46",
-      "preco_pix": "R$ 451,62",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-lp-capitol-the-beatles-abbey-road/p/gg947efch5/de/qdec/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "nocnocestadosunidos",
-      "nota_vendedor": 4.4,
-      "anuncio": "Vinil LP Capitol  The Beatles  Abbey Road"
-     }
-    ]
-   },
-   {
     "id": "the-beatles-let-it-be",
     "banda": "the-beatles",
     "disco": "Let It Be",
@@ -727,6 +693,28 @@
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
       "anuncio": "The beatles let it be cd - PARLOPHONE"
+     }
+    ]
+   },
+   {
+    "id": "the-beatles-abbey-road",
+    "banda": "the-beatles",
+    "disco": "Abbey Road",
+    "ano": "1969",
+    "nome": "Abbey Road (1969)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/vinil-lp-capitol-the-beatles-abbey-road/nocnocestadosunidos/buybox-cpb00kjn9s8i/56c7e53aed82a42317495323519bc292.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "Vinil",
+      "preco": "R$ 476,46",
+      "preco_pix": "R$ 451,62",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-lp-capitol-the-beatles-abbey-road/p/gg947efch5/de/qdec/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-21",
+      "origem": "garimpo",
+      "vendedor": "nocnocestadosunidos",
+      "nota_vendedor": 4.4,
+      "anuncio": "Vinil LP Capitol  The Beatles  Abbey Road"
      }
     ]
    },
@@ -832,7 +820,7 @@
     "ofertas": [
      {
       "rotulo": "Vinil",
-      "preco": "R$ 336,11",
+      "preco": "R$ 331,20",
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-de-vinil-black-sabbath-master-of-reality/p/fkfd64jah2/ms/heme/",
       "loja": "Magalu",
@@ -982,19 +970,19 @@
     "disco": "Cross Purposes",
     "ano": "1994",
     "nome": "Cross Purposes (1994)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-black-sabbath-cross-purposes-acrilico-i-r-s-records/maiadiscdistribuidoracdsdvs/32358/ccc93a09ee8fb49d2184cc0ea01a98f5.jpeg",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/black-sabbath-cd-cross-purposes-i-r-s/casacultura/077771322228/196e928a7298d35c4d1ba763cf21eccd.jpeg",
     "ofertas": [
      {
       "rotulo": "CD",
-      "preco": "R$ 69,90",
-      "preco_pix": "",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-cross-purposes-acrilico-i-r-s-records/p/chc53caeb9/ms/comu/",
+      "preco": "R$ 49,90",
+      "preco_pix": "R$ 42,42",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/black-sabbath-cd-cross-purposes-i-r-s/p/chc275k3eg/ms/heme/",
       "loja": "Magalu",
       "precos_em": "2026-12-21",
       "origem": "garimpo",
-      "vendedor": "DOIS AMIGOS CDS",
+      "vendedor": "Casa & Cultura",
       "nota_vendedor": 5,
-      "anuncio": "CD Black Sabbath  Cross Purposes (ACRILICO)"
+      "anuncio": "Black Sabbath CD Cross Purposes"
      }
     ]
    },
@@ -1460,6 +1448,28 @@
   ],
   "gilberto-gil": [
    {
+    "id": "gilberto-gil-gil-milton",
+    "banda": "gilberto-gil",
+    "disco": "Gil & Milton",
+    "ano": "2000",
+    "nome": "Gil & Milton (2000)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/gilberto-gil-milton-nascimento-cd-gil-milton-warner-music/casacultura/857382810-2/eddfb6478298ff22a7525333b9c2df47.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 39,90",
+      "preco_pix": "R$ 33,92",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/gilberto-gil-milton-nascimento-cd-gil-milton-warner-music/p/kecgj2ghk2/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-21",
+      "origem": "garimpo",
+      "vendedor": "Casa & Cultura",
+      "nota_vendedor": 5,
+      "anuncio": "Gilberto Gil & Milton Nascimento CD Gil & Milton"
+     }
+    ]
+   },
+   {
     "id": "gilberto-gil-kaya-ngan-daya",
     "banda": "gilberto-gil",
     "disco": "Kaya N'Gan Daya",
@@ -1668,6 +1678,28 @@
     ]
    },
    {
+    "id": "judas-priest-firepower",
+    "banda": "judas-priest",
+    "disco": "Firepower",
+    "ano": "2018",
+    "nome": "Firepower (2018)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-judas-priest-firepower-sony-music/maiadiscdistribuidoracdsdvs/136461/80ce28ceb11282c4c88229383966dd03.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 78,90",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-judas-priest-firepower-sony-music/p/hj77423961/li/ldar/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-21",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "CD Judas Priest  Firepower"
+     }
+    ]
+   },
+   {
     "id": "judas-priest-invincible-shield",
     "banda": "judas-priest",
     "disco": "Invincible Shield",
@@ -1708,28 +1740,6 @@
       "vendedor": "Wdcdsmusic",
       "nota_vendedor": 5,
       "anuncio": "Cd Judas Priest*/ Rocka Rolla (gull Records Fx Bonus)"
-     }
-    ]
-   },
-   {
-    "id": "judas-priest-firepower",
-    "banda": "judas-priest",
-    "disco": "Firepower",
-    "ano": "2018",
-    "nome": "Firepower (2018)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-judas-priest-firepower-sony-music/maiadiscdistribuidoracdsdvs/136461/80ce28ceb11282c4c88229383966dd03.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 78,90",
-      "preco_pix": "",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-judas-priest-firepower-sony-music/p/hj77423961/li/ldar/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-17",
-      "origem": "garimpo",
-      "vendedor": "DOIS AMIGOS CDS",
-      "nota_vendedor": 4.6,
-      "anuncio": "CD Judas Priest  Firepower"
      }
     ]
    }
@@ -1779,8 +1789,8 @@
      },
      {
       "rotulo": "Vinil",
-      "preco": "R$ 633,95",
-      "preco_pix": "R$ 619,53",
+      "preco": "R$ 627,26",
+      "preco_pix": "R$ 593,28",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/album-de-vinil-led-zeppelin-iii-edicao-deluxe-remasterizacao-de-2014-rhino/p/fkdgc00775/sa/suom/",
       "loja": "Magalu",
       "precos_em": "2026-12-21",
@@ -1835,8 +1845,8 @@
      },
      {
       "rotulo": "Vinil",
-      "preco": "R$ 466,27",
-      "preco_pix": "R$ 440,04",
+      "preco": "R$ 463,85",
+      "preco_pix": "R$ 437,76",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/album-de-vinil-led-zeppelin-physical-graffiti-remasterizacao-de-2015/p/ac0ed99df4/ms/sorb/",
       "loja": "Magalu",
       "precos_em": "2026-12-21",
@@ -1940,6 +1950,18 @@
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
       "anuncio": "Cd metallica - master of puppets (acrílico)"
+     },
+     {
+      "rotulo": "Vinil",
+      "preco": "R$ 318,87",
+      "preco_pix": "R$ 293,76",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-lp-blackened-recordings-master-of-puppets-metallica/p/jdh4djfd6j/md/cfma/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-21",
+      "origem": "garimpo",
+      "vendedor": "nocnocestadosunidos",
+      "nota_vendedor": 4.4,
+      "anuncio": "Vinil LP Blackened Recordings Master of Puppets Metallica"
      }
     ]
    },
@@ -1962,18 +1984,6 @@
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
       "anuncio": "Metallica - and justice for all - cd"
-     },
-     {
-      "rotulo": "Vinil",
-      "preco": "R$ 403,16",
-      "preco_pix": "",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-lp-warner-music-metallica-and-justice-for-all-warner-music-international/p/afa4k06cjj/ud/canc/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "nocnocestadosunidos",
-      "nota_vendedor": 4.4,
-      "anuncio": "Vinil LP Warner Music Metallica ...And Justice For All"
      }
     ]
    },
@@ -2462,8 +2472,8 @@
     "ofertas": [
      {
       "rotulo": "Vinil",
-      "preco": "R$ 314,05",
-      "preco_pix": "R$ 283,71",
+      "preco": "R$ 312,42",
+      "preco_pix": "R$ 282,24",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-legacy-recordings-horses-patti-smith/p/bk96ba6dcd/ms/msja/",
       "loja": "Magalu",
       "precos_em": "2026-12-21",
@@ -2498,8 +2508,8 @@
      },
      {
       "rotulo": "Vinil",
-      "preco": "R$ 311,21",
-      "preco_pix": "R$ 269,52",
+      "preco": "R$ 309,60",
+      "preco_pix": "R$ 268,13",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-de-vinil-legacy-ten-pearl-jam-novo/p/fcj53a77f9/ms/otms/",
       "loja": "Magalu",
       "precos_em": "2026-12-21",
@@ -2520,8 +2530,8 @@
     "ofertas": [
      {
       "rotulo": "Vinil",
-      "preco": "R$ 401,83",
-      "preco_pix": "R$ 376,35",
+      "preco": "R$ 399,74",
+      "preco_pix": "R$ 374,40",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/album-de-vinil-emi-gigaton-2-lp-pearl-jam/p/bd002744ah/ms/rnri/",
       "loja": "Magalu",
       "precos_em": "2026-12-21",
@@ -2600,8 +2610,8 @@
      },
      {
       "rotulo": "Vinil",
-      "preco": "R$ 373,45",
-      "preco_pix": "R$ 341,61",
+      "preco": "R$ 371,52",
+      "preco_pix": "R$ 339,84",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-pink-floyd-wish-you-were-here-album-de-rock/p/jd48cg2hb6/de/qdec/",
       "loja": "Magalu",
       "precos_em": "2026-12-21",
@@ -2996,28 +3006,6 @@
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
       "anuncio": "Cd ramones - rocket to russia (expanded remaster)"
-     }
-    ]
-   },
-   {
-    "id": "ramones-leave-home",
-    "banda": "ramones",
-    "disco": "Leave Home",
-    "ano": "1977",
-    "nome": "Leave Home (1977)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/vinil-rhino-ramones-leave-home-remasterizado/nocnocestadosunidos/buybox-cpb078ddzbxw/58b7a97a199eb716236f27b72b6ef381.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "Vinil",
-      "preco": "R$ 311,21",
-      "preco_pix": "R$ 306,87",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-rhino-ramones-leave-home-remasterizado/p/hb788a8b3j/ms/roal/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "nocnocestadosunidos",
-      "nota_vendedor": 4.4,
-      "anuncio": "Vinil Rhino  Ramones  Leave Home (Remasterizado)"
      }
     ]
    },
@@ -3577,13 +3565,13 @@
       "precos_em": "2026-12-21",
       "origem": "garimpo",
       "vendedor": "Campinas Comércio",
-      "nota_vendedor": 4.7,
+      "nota_vendedor": 4.4,
       "anuncio": "CD Rush - Live Fly By Night Original"
      },
      {
       "rotulo": "Vinil",
-      "preco": "R$ 312,25",
-      "preco_pix": "R$ 283,71",
+      "preco": "R$ 310,64",
+      "preco_pix": "R$ 282,24",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/disco-de-vinil-lp-island-fly-by-night-do-rush/p/bjh6349e4d/ms/rnri/",
       "loja": "Magalu",
       "precos_em": "2026-12-21",
@@ -3626,8 +3614,8 @@
     "ofertas": [
      {
       "rotulo": "Vinil",
-      "preco": "R$ 422,44",
-      "preco_pix": "R$ 393,72",
+      "preco": "R$ 420,25",
+      "preco_pix": "R$ 391,68",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-de-vinil-hemispheres-de-rush-island-records/p/fb8hh1gb66/li/ldar/",
       "loja": "Magalu",
       "precos_em": "2026-12-21",
@@ -3929,6 +3917,28 @@
   ],
   "system-of-a-down": [],
   "titas": [
+   {
+    "id": "titas-cabeca-dinossauro",
+    "banda": "titas",
+    "disco": "Cabeça Dinossauro",
+    "ano": "1986",
+    "nome": "Cabeça Dinossauro (1986)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/lp-titas-cabeca-dinossauro-vinil-branco-polysom/maiadiscdistribuidoracdsdvs/47681/fe485ca3a7e753a641c250b675be5a7a.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "Vinil",
+      "preco": "R$ 290,00",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-titas-cabeca-dinossauro-vinil-branco-polysom/p/ch717c7kbc/ms/mspp/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-21",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "Lp Titãs Cabeça Dinossauro (vinil Branco)"
+     }
+    ]
+   },
    {
     "id": "titas-nheengatu",
     "banda": "titas",
@@ -4322,11 +4332,11 @@
    "produtos": 10,
    "ofertas": 10,
    "descartes": {
-    "outra banda": 27,
+    "outra banda": 28,
     "disco fora da discografia": 5,
     "anúncio suspeito": 6,
     "vendedor com nota baixa": 14,
-    "não é CD nem vinil": 10
+    "não é CD nem vinil": 9
    }
   },
   "against-me": {
@@ -4338,15 +4348,15 @@
    }
   },
   "alice-in-chains": {
-   "anuncios_vistos": 73,
+   "anuncios_vistos": 72,
    "produtos": 2,
    "ofertas": 2,
    "descartes": {
     "outra banda": 9,
     "disco fora da discografia": 8,
     "vendedor com nota baixa": 4,
-    "não é CD nem vinil": 15,
-    "anúncio suspeito": 35
+    "não é CD nem vinil": 13,
+    "anúncio suspeito": 36
    }
   },
   "alien-weaponry": {
@@ -4412,7 +4422,7 @@
    "descartes": {
     "disco fora da discografia": 25,
     "outra banda": 13,
-    "vendedor com nota baixa": 15,
+    "vendedor com nota baixa": 16,
     "não é CD nem vinil": 6,
     "anúncio suspeito": 4,
     "preço fora da faixa": 3
@@ -4443,8 +4453,7 @@
     "outra banda": 9,
     "disco fora da discografia": 14,
     "não é CD nem vinil": 1,
-    "anúncio suspeito": 6,
-    "vendedor com poucas vendas": 1
+    "anúncio suspeito": 6
    }
   },
   "bo-diddley": {
@@ -4478,14 +4487,14 @@
    }
   },
   "the-clash": {
-   "anuncios_vistos": 68,
+   "anuncios_vistos": 67,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
     "anúncio suspeito": 24,
     "não é CD nem vinil": 12,
     "disco fora da discografia": 3,
-    "outra banda": 27,
+    "outra banda": 26,
     "vendedor com nota baixa": 2
    }
   },
@@ -4499,11 +4508,11 @@
    }
   },
   "the-cure": {
-   "anuncios_vistos": 70,
+   "anuncios_vistos": 69,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "outra banda": 58,
+    "outra banda": 57,
     "não é CD nem vinil": 1,
     "disco fora da discografia": 9,
     "anúncio suspeito": 1,
@@ -4544,26 +4553,26 @@
    }
   },
   "the-doors": {
-   "anuncios_vistos": 58,
+   "anuncios_vistos": 57,
    "produtos": 4,
    "ofertas": 4,
    "descartes": {
-    "outra banda": 34,
+    "outra banda": 33,
     "disco fora da discografia": 14,
     "não é CD nem vinil": 1,
     "anúncio suspeito": 5
    }
   },
   "elvis-presley": {
-   "anuncios_vistos": 80,
+   "anuncios_vistos": 79,
    "produtos": 1,
    "ofertas": 1,
    "descartes": {
     "outra banda": 25,
-    "disco fora da discografia": 17,
+    "disco fora da discografia": 16,
+    "anúncio suspeito": 14,
     "não é CD nem vinil": 18,
-    "anúncio suspeito": 15,
-    "vendedor com nota baixa": 3
+    "vendedor com nota baixa": 4
    }
   },
   "europe": {
@@ -4596,15 +4605,14 @@
   },
   "gilberto-gil": {
    "anuncios_vistos": 70,
-   "produtos": 4,
-   "ofertas": 4,
+   "produtos": 5,
+   "ofertas": 5,
    "descartes": {
-    "outra banda": 60,
+    "outra banda": 59,
     "não é CD nem vinil": 3,
     "anúncio suspeito": 1,
-    "vendedor com poucas vendas": 1,
-    "disco fora da discografia": 3,
-    "vendedor com nota baixa": 1
+    "vendedor com nota baixa": 1,
+    "disco fora da discografia": 4
    }
   },
   "gojira": {
@@ -4627,14 +4635,14 @@
    }
   },
   "ira": {
-   "anuncios_vistos": 120,
+   "anuncios_vistos": 119,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "outra banda": 109,
-    "anúncio suspeito": 4,
-    "disco fora da discografia": 6,
-    "não é CD nem vinil": 1
+    "outra banda": 108,
+    "anúncio suspeito": 3,
+    "não é CD nem vinil": 2,
+    "disco fora da discografia": 6
    }
   },
   "iron-maiden": {
@@ -4680,13 +4688,13 @@
    }
   },
   "judas-priest": {
-   "anuncios_vistos": 34,
+   "anuncios_vistos": 33,
    "produtos": 6,
    "ofertas": 6,
    "descartes": {
     "disco fora da discografia": 7,
     "não é CD nem vinil": 3,
-    "vendedor com nota baixa": 10,
+    "vendedor com nota baixa": 8,
     "anúncio suspeito": 7,
     "outra banda": 2
    }
@@ -4694,9 +4702,9 @@
   "kiss": {
    "anuncios_vistos": 120,
    "produtos": 3,
-   "ofertas": 4,
+   "ofertas": 3,
    "descartes": {
-    "outra banda": 27,
+    "outra banda": 28,
     "disco fora da discografia": 32,
     "não é CD nem vinil": 46,
     "preço fora da faixa": 3,
@@ -4705,7 +4713,7 @@
    }
   },
   "led-zeppelin": {
-   "anuncios_vistos": 55,
+   "anuncios_vistos": 54,
    "produtos": 5,
    "ofertas": 7,
    "descartes": {
@@ -4713,7 +4721,6 @@
     "vendedor com nota baixa": 6,
     "anúncio suspeito": 5,
     "outra banda": 14,
-    "não é CD nem vinil": 1,
     "preço fora da faixa": 1
    }
   },
@@ -4765,7 +4772,7 @@
    }
   },
   "metallica": {
-   "anuncios_vistos": 76,
+   "anuncios_vistos": 77,
    "produtos": 6,
    "ofertas": 7,
    "descartes": {
@@ -4774,11 +4781,11 @@
     "disco fora da discografia": 22,
     "outra banda": 13,
     "anúncio suspeito": 11,
-    "preço fora da faixa": 2
+    "preço fora da faixa": 3
    }
   },
   "motorhead": {
-   "anuncios_vistos": 40,
+   "anuncios_vistos": 38,
    "produtos": 9,
    "ofertas": 9,
    "descartes": {
@@ -4786,16 +4793,16 @@
     "outra banda": 8,
     "anúncio suspeito": 2,
     "preço fora da faixa": 1,
-    "disco fora da discografia": 10,
-    "não é CD nem vinil": 2
+    "disco fora da discografia": 9,
+    "não é CD nem vinil": 1
    }
   },
   "os-mutantes": {
-   "anuncios_vistos": 91,
+   "anuncios_vistos": 89,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "outra banda": 87,
+    "outra banda": 85,
     "disco fora da discografia": 3,
     "vendedor com nota baixa": 1
    }
@@ -4811,11 +4818,11 @@
    }
   },
   "nervosa": {
-   "anuncios_vistos": 98,
+   "anuncios_vistos": 97,
    "produtos": 1,
    "ofertas": 1,
    "descartes": {
-    "outra banda": 94,
+    "outra banda": 93,
     "vendedor com nota baixa": 2,
     "disco fora da discografia": 2
    }
@@ -4838,8 +4845,8 @@
    "ofertas": 4,
    "descartes": {
     "não é CD nem vinil": 9,
-    "vendedor com nota baixa": 8,
-    "disco fora da discografia": 3,
+    "vendedor com nota baixa": 7,
+    "disco fora da discografia": 4,
     "outra banda": 5,
     "anúncio suspeito": 1,
     "preço fora da faixa": 1
@@ -4891,7 +4898,7 @@
    "descartes": {
     "vendedor com nota baixa": 23,
     "disco fora da discografia": 13,
-    "não é CD nem vinil": 9,
+    "não é CD nem vinil": 8,
     "preço fora da faixa": 1,
     "anúncio suspeito": 6,
     "outra banda": 5
@@ -4932,13 +4939,13 @@
    "ofertas": 2,
    "descartes": {
     "não é CD nem vinil": 48,
-    "outra banda": 33,
     "anúncio suspeito": 6,
+    "outra banda": 33,
     "disco fora da discografia": 33
    }
   },
   "radiohead": {
-   "anuncios_vistos": 13,
+   "anuncios_vistos": 12,
    "produtos": 2,
    "ofertas": 2,
    "descartes": {
@@ -4965,20 +4972,20 @@
    "ofertas": 2,
    "descartes": {
     "disco fora da discografia": 26,
-    "outra banda": 256,
-    "anúncio suspeito": 38,
+    "outra banda": 255,
+    "anúncio suspeito": 39,
     "não é CD nem vinil": 4
    }
   },
   "ramones": {
-   "anuncios_vistos": 192,
-   "produtos": 10,
-   "ofertas": 10,
+   "anuncios_vistos": 191,
+   "produtos": 9,
+   "ofertas": 9,
    "descartes": {
     "não é CD nem vinil": 6,
     "vendedor com nota baixa": 19,
     "outra banda": 117,
-    "disco fora da discografia": 9,
+    "disco fora da discografia": 10,
     "anúncio suspeito": 15
    }
   },
@@ -4999,23 +5006,23 @@
    "produtos": 4,
    "ofertas": 4,
    "descartes": {
-    "outra banda": 85,
+    "outra banda": 86,
     "disco fora da discografia": 36,
     "vendedor com nota baixa": 12,
-    "não é CD nem vinil": 17,
+    "não é CD nem vinil": 16,
     "anúncio suspeito": 60
    }
   },
   "rita-lee": {
-   "anuncios_vistos": 391,
+   "anuncios_vistos": 387,
    "produtos": 5,
    "ofertas": 5,
    "descartes": {
-    "outra banda": 288,
+    "outra banda": 285,
     "disco fora da discografia": 7,
     "vendedor com nota baixa": 16,
     "preço fora da faixa": 4,
-    "não é CD nem vinil": 48,
+    "não é CD nem vinil": 47,
     "anúncio suspeito": 20
    }
   },
@@ -5024,11 +5031,11 @@
    "produtos": 3,
    "ofertas": 3,
    "descartes": {
-    "outra banda": 158,
-    "anúncio suspeito": 131,
+    "outra banda": 155,
+    "anúncio suspeito": 135,
     "disco fora da discografia": 65,
-    "vendedor com nota baixa": 16,
-    "não é CD nem vinil": 57
+    "vendedor com nota baixa": 15,
+    "não é CD nem vinil": 58
    }
   },
   "the-runaways": {
@@ -5041,14 +5048,14 @@
    }
   },
   "rush": {
-   "anuncios_vistos": 420,
+   "anuncios_vistos": 418,
    "produtos": 7,
    "ofertas": 8,
    "descartes": {
     "não é CD nem vinil": 135,
     "vendedor com nota baixa": 6,
     "disco fora da discografia": 4,
-    "outra banda": 236,
+    "outra banda": 234,
     "anúncio suspeito": 22
    }
   },
@@ -5058,20 +5065,20 @@
    "ofertas": 0,
    "descartes": {
     "disco fora da discografia": 6,
-    "outra banda": 579,
-    "não é CD nem vinil": 36,
+    "outra banda": 580,
+    "não é CD nem vinil": 35,
     "anúncio suspeito": 4
    }
   },
   "sepultura": {
-   "anuncios_vistos": 409,
+   "anuncios_vistos": 408,
    "produtos": 4,
    "ofertas": 5,
    "descartes": {
     "disco fora da discografia": 6,
     "anúncio suspeito": 13,
-    "outra banda": 374,
-    "não é CD nem vinil": 4
+    "outra banda": 372,
+    "não é CD nem vinil": 5
    }
   },
   "sex-pistols": {
@@ -5079,17 +5086,17 @@
    "produtos": 1,
    "ofertas": 1,
    "descartes": {
-    "outra banda": 56,
-    "disco fora da discografia": 4,
+    "outra banda": 55,
+    "disco fora da discografia": 5,
     "anúncio suspeito": 2
    }
   },
   "simple-plan": {
-   "anuncios_vistos": 247,
+   "anuncios_vistos": 246,
    "produtos": 2,
    "ofertas": 2,
    "descartes": {
-    "outra banda": 235,
+    "outra banda": 234,
     "anúncio suspeito": 7,
     "não é CD nem vinil": 2,
     "disco fora da discografia": 1
@@ -5100,8 +5107,8 @@
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "não é CD nem vinil": 12,
     "anúncio suspeito": 96,
+    "não é CD nem vinil": 12,
     "outra banda": 265
    }
   },
@@ -5138,24 +5145,24 @@
    }
   },
   "system-of-a-down": {
-   "anuncios_vistos": 89,
+   "anuncios_vistos": 93,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
     "vendedor com nota baixa": 6,
-    "outra banda": 15,
-    "anúncio suspeito": 58,
+    "outra banda": 16,
+    "anúncio suspeito": 60,
     "preço fora da faixa": 2,
-    "não é CD nem vinil": 7,
+    "não é CD nem vinil": 8,
     "disco fora da discografia": 1
    }
   },
   "titas": {
-   "anuncios_vistos": 739,
-   "produtos": 1,
-   "ofertas": 1,
+   "anuncios_vistos": 738,
+   "produtos": 2,
+   "ofertas": 2,
    "descartes": {
-    "outra banda": 694,
+    "outra banda": 692,
     "vendedor com nota baixa": 5,
     "anúncio suspeito": 5,
     "disco fora da discografia": 11,
@@ -5163,11 +5170,11 @@
    }
   },
   "tom-ze": {
-   "anuncios_vistos": 552,
+   "anuncios_vistos": 554,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "outra banda": 488,
+    "outra banda": 490,
     "não é CD nem vinil": 33,
     "vendedor com nota baixa": 10,
     "anúncio suspeito": 19,
@@ -5175,12 +5182,12 @@
    }
   },
   "the-warning": {
-   "anuncios_vistos": 6,
+   "anuncios_vistos": 64,
    "produtos": 1,
    "ofertas": 1,
    "descartes": {
-    "outra banda": 4,
-    "não é CD nem vinil": 1
+    "outra banda": 61,
+    "disco fora da discografia": 3
    }
   },
   "the-who": {
@@ -5189,8 +5196,8 @@
    "ofertas": 0,
    "descartes": {
     "outra banda": 66,
-    "não é CD nem vinil": 3,
-    "disco fora da discografia": 1
+    "disco fora da discografia": 1,
+    "não é CD nem vinil": 3
    }
   },
   "type-o-negative": {
