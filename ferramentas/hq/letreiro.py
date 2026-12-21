@@ -38,7 +38,7 @@ CAPITULO = {
     14: {"balao": "Sepultura 114... conferida em março. Conferida.", "rabo": (0.50, 0.23), "lado": "centro"},
     16: {"balao": "Defunto não levanta. Levanta não.", "rabo": (0.47, 0.36), "lado": "esq", "baixo": True},
     17: {"legenda": "Ele só queria tocar uma música."},
-    19: {"balao": "Tira... a mão...", "rabo": (0.74, 0.27), "lado": "esq", "tremido": True},
+    19: {"balao": "Tira... a mão...", "rabo": (0.77, 0.35), "lado": "esq", "tremido": True},
     21: {"legenda": "Universidade. Departamento de Física. 3h47 da manhã."},
     22: {"balao": "Isto não é um erro de impressão. Erro de impressão não se repete em espiral.", "rabo": (0.80, 0.13), "lado": "esq"},
     24: {"balao": "Eu não espero ninguém. Há três anos eu não espero ninguém.", "rabo": (0.33, 0.34), "lado": "esq"},

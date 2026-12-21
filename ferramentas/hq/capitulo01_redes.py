@@ -20,7 +20,7 @@ ORIG = sys.argv[1]
 CAP = os.path.join(RAIZ, 'src/img/hq/cap01')
 REDES = os.path.join(RAIZ, 'img/posts/janeiro/hq-cap01')
 # quadros do carrossel: um ou dois por retalho, sem mostrar o fim (Q25 a Q28 ficam para quem ler)
-CARROSSEL = [1, 4, 6, 12, 15, 17, 22, 24]
+CARROSSEL = [1, 4, 6, 12, 15, 19, 22, 24]
 
 
 def escurecer_base(im, frac=0.45):
