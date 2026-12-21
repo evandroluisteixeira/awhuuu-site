@@ -2757,5 +2757,202 @@
         ]
       }
     ]
+  },
+  "the-doors": {
+    "titulo": "Leve os Doors pra casa",
+    "chamada": "Os seis discos com Jim Morrison, em CD, mais os compactos, a fita ao vivo de antes do Whisky, o filme de L.A. Woman e o livro de fotos de Henry Diltz. Para cada um, o lobo procurou no Magalu e no Mercado Livre e deixou as lojas com vendedor confiável.",
+    "precos_em": "21/12/2026",
+    "secoes": [
+      {
+        "nome": "Discos de estúdio",
+        "itens": [
+          {
+            "id": "the-doors-the-doors",
+            "nome": "The Doors (1967)",
+            "nota": "A estreia de 4 de janeiro de 1967: Break On Through, Light My Fire e os onze minutos de The End.",
+            "imagem": "https://a-static.mlcdn.com.br/280x210/cd-the-doors-edicao-remasterizada-50-anos-estojo-acrilico-lacrado-warner/xandymusic/609d9bde3ff611f08b0f42010a480899/ac2d32ff23e1762ca77be3191b2712d4.jpeg",
+            "ofertas": [
+              {
+                "rotulo": "CD, edição de 50 anos",
+                "preco": "R$ 84,99",
+                "preco_pix": "R$ 72,24",
+                "precos_em": "21/12/2026",
+                "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-doors-edicao-remasterizada-50-anos-estojo-acrilico-lacrado-warner/p/kjk19c2675/ms/clro/"
+              },
+              {
+                "rotulo": "CD",
+                "preco": "R$ 148",
+                "precos_em": "14/12/2026",
+                "url": "https://meli.la/1MNHhpW"
+              },
+              {
+                "rotulo": "Vinil · importado",
+                "preco": "R$ 500",
+                "precos_em": "14/12/2026",
+                "aviso": "Compra internacional: vem de fora do Brasil, com prazo maior; impostos podem ser cobrados à parte.",
+                "url": "https://meli.la/1XkUvcB"
+              }
+            ]
+          },
+          {
+            "id": "the-doors-strange-days",
+            "nome": "Strange Days (1967)",
+            "nota": "Saiu nove meses depois da estreia, com People Are Strange, Love Me Two Times e When the Music's Over.",
+            "imagem": "https://a-static.mlcdn.com.br/500x500/cd-the-doors-strange-days-2-cds-comemorativa-50-anos-warner-music/xandymusic/f75fc44e3ff511f091df42010a480899/b693a3664c24761b7e7d620df6fdbccf.jpeg",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo, edição de 50 anos",
+                "preco": "R$ 69,99",
+                "preco_pix": "R$ 59,49",
+                "precos_em": "21/12/2026",
+                "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-doors-strange-days-2-cds-comemorativa-50-anos-warner-music/p/gee65ae77a/ms/clro/"
+              }
+            ]
+          },
+          {
+            "id": "the-doors-waiting-for-the-sun",
+            "nome": "Waiting for the Sun (1968)",
+            "nota": "O terceiro disco, o de Hello, I Love You, o segundo nº 1 da banda nos Estados Unidos.",
+            "imagem": "",
+            "ofertas": [
+              {
+                "rotulo": "CD importado, edição de 40 anos",
+                "preco": "R$ 64,35",
+                "precos_em": "21/12/2026",
+                "aviso": "Compra internacional: vem de fora do Brasil, com prazo maior; impostos podem ser cobrados à parte.",
+                "url": "https://meli.la/25FkBtG"
+              }
+            ]
+          },
+          {
+            "id": "the-doors-the-soft-parade",
+            "nome": "The Soft Parade (1969)",
+            "nota": "O disco dos metais e das cordas, com Touch Me.",
+            "imagem": "https://a-static.mlcdn.com.br/500x500/cd-the-doors-the-soft-parade-warner-music/xandymusic/4037e99e3ff611f097ee42010a480899/b4621b8a4eb7cb31870e84937f7dd4e8.jpeg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 59,99",
+                "preco_pix": "R$ 50,99",
+                "precos_em": "21/12/2026",
+                "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-doors-the-soft-parade-warner-music/p/gda3c7e393/ms/clro/"
+              }
+            ]
+          },
+          {
+            "id": "the-doors-morrison-hotel",
+            "nome": "Morrison Hotel (1970)",
+            "nota": "A volta ao blues, com Roadhouse Blues; a foto da capa é de Henry Diltz.",
+            "imagem": "https://a-static.mlcdn.com.br/500x500/cd-the-doors-morrison-hotel-40th-anniversary-estojo-acrilico-importado-lacrado-warner-music/xandymusic/8ac5b642877311f1b76a42010a480d1f/67dbb6773f44d2c32b505797c0334e6a.jpeg",
+            "ofertas": [
+              {
+                "rotulo": "CD, edição de 40 anos",
+                "preco": "R$ 149,99",
+                "preco_pix": "R$ 134,99",
+                "precos_em": "17/12/2026",
+                "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-doors-morrison-hotel-40th-anniversary-estojo-acrilico-importado-lacrado-warner-music/p/fc11dkhh5c/ms/clro/"
+              }
+            ]
+          },
+          {
+            "id": "the-doors-la-woman",
+            "nome": "L.A. Woman (1971)",
+            "nota": "O último disco com Jim Morrison, com Riders on the Storm e a faixa-título.",
+            "imagem": "",
+            "ofertas": [
+              {
+                "rotulo": "CD importado",
+                "preco": "R$ 127,73",
+                "precos_em": "21/12/2026",
+                "aviso": "Compra internacional: vem de fora do Brasil, com prazo maior; impostos podem ser cobrados à parte.",
+                "url": "https://meli.la/2Q5w4G4"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Ao vivo e coletâneas",
+        "itens": [
+          {
+            "id": "the-doors-the-singles",
+            "nome": "The Singles",
+            "nota": "Os compactos da banda em ordem, em dois CDs.",
+            "imagem": "https://a-static.mlcdn.com.br/280x210/cd-the-doors-the-singles-2-cds-warner-music-brasil-ltda/xandymusic/b7f172943ff511f0927a42010a480899/0093d98656dd0f6d01c788d877768cfd.jpeg",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 69,99",
+                "preco_pix": "R$ 59,49",
+                "precos_em": "21/12/2026",
+                "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-doors-the-singles-2-cds-warner-music-brasil-ltda/p/ak3b0f2b97/ms/clro/"
+              }
+            ]
+          },
+          {
+            "id": "the-doors-london-fog-1966",
+            "nome": "London Fog 1966",
+            "nota": "A banda ao vivo no London Fog, a casa da Sunset Strip onde tocava antes da residência no Whisky a Go Go.",
+            "imagem": "https://a-static.mlcdn.com.br/280x210/the-doors-london-fog-1966-ao-vivo-cd-warner-music/xandymusic/d5ad68d83ff511f0a89042010a480899/36af525faa11d3407d45b1abff1d6cf6.jpeg",
+            "ofertas": [
+              {
+                "rotulo": "CD",
+                "preco": "R$ 59,99",
+                "preco_pix": "R$ 50,99",
+                "precos_em": "21/12/2026",
+                "url": "https://www.magazinevoce.com.br/magazineawhuuu/the-doors-london-fog-1966-ao-vivo-cd-warner-music/p/de7fb8ah45/ms/clro/"
+              }
+            ]
+          },
+          {
+            "id": "the-doors-other-voices",
+            "nome": "Other Voices e Full Circle (1971 e 1972)",
+            "nota": "Os dois discos que o trio gravou depois da morte de Morrison, num CD duplo.",
+            "imagem": "https://a-static.mlcdn.com.br/500x500/cd-the-doors-other-voices-full-circle-cd-duplo-warner-music/maiadiscdistribuidoracdsdvs/14867861750/d1504caabde9957c5b229d4088fecd87.jpeg",
+            "ofertas": [
+              {
+                "rotulo": "CD duplo",
+                "preco": "R$ 78,90",
+                "precos_em": "17/12/2026",
+                "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-doors-other-voices-full-circle-cd-duplo-warner-music/p/caea8faha7/ms/comu/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "nome": "Filme e livro",
+        "itens": [
+          {
+            "id": "the-doors-mr-mojo-risin",
+            "nome": "Mr. Mojo Risin': The Story of L.A. Woman",
+            "nota": "O documentário sobre a gravação do último disco com Morrison.",
+            "imagem": "https://a-static.mlcdn.com.br/280x210/doors-mr-mojo-risin-the-story-of-l-a-woman-blu-ray-universal-music/maiadiscdistribuidoracdsdvs/310055/2f918e7e9840d65c5ddcc7f5163ff9e3.jpeg",
+            "ofertas": [
+              {
+                "rotulo": "Blu-ray",
+                "preco": "R$ 69,90",
+                "precos_em": "21/12/2026",
+                "url": "https://www.magazinevoce.com.br/magazineawhuuu/doors-mr-mojo-risin-the-story-of-l-a-woman-blu-ray-universal-music/p/ed1f1b3hhk/li/ldar/"
+              }
+            ]
+          },
+          {
+            "id": "livro-jim-morrison-e-the-doors-henry-diltz",
+            "nome": "Jim Morrison e The Doors: textos e fotos de Henry Diltz",
+            "nota": "As fotos de Henry Diltz, o fotógrafo que fez a capa de Morrison Hotel.",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_972115-MLU77230618834_072024-O.webp",
+            "ofertas": [
+              {
+                "rotulo": "Livro",
+                "preco": "R$ 60,72",
+                "precos_em": "21/12/2026",
+                "url": "https://meli.la/1ETt5RN"
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 }
