@@ -99,38 +99,11 @@
    "desde": "2026-12-21"
   },
   {
-   "id": "ozzy-osbourne-blizzard-of-ozz",
-   "produto": "Ozzy Osbourne — Blizzard of Ozz (1980)",
-   "formato": "CD",
-   "loja": "Mercado Livre",
-   "busca": "Ozzy Osbourne Blizzard of Ozz CD",
-   "candidatos": [],
-   "desde": "2026-12-21"
-  },
-  {
    "id": "queen-queen",
    "produto": "Queen — Queen (1973)",
    "formato": "Vinil importado",
    "loja": "Mercado Livre",
    "busca": "Queen Queen Vinil",
-   "candidatos": [],
-   "desde": "2026-12-21"
-  },
-  {
-   "id": "the-beatles-help",
-   "produto": "The Beatles — Help! (1965)",
-   "formato": "CD",
-   "loja": "Mercado Livre",
-   "busca": "The Beatles Help! CD",
-   "candidatos": [],
-   "desde": "2026-12-21"
-  },
-  {
-   "id": "led-zeppelin-led-zeppelin-iii",
-   "produto": "Led Zeppelin — Led Zeppelin III (1970)",
-   "formato": "Vinil importado",
-   "loja": "Mercado Livre",
-   "busca": "Led Zeppelin Led Zeppelin III Vinil",
    "candidatos": [],
    "desde": "2026-12-21"
   }
