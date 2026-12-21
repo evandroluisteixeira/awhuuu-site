@@ -2304,6 +2304,38 @@
    "campanha": "clube"
   },
   {
+   "id": "achado:led-zeppelin-led-zeppelin-ii-cd:facebook",
+   "quando": "2026-12-24T12:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "Achado do lobo: Led Zeppelin — Led Zeppelin II.\n\nCD · o primeiro disco, de 1969\n\n🛒 Link direto: https://awhuuu.com.br/p/led-zeppelin-led-zeppelin-ii/\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#ledzeppelin #achadinhos #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/led-zeppelin-led-zeppelin-ii-cd.mp4"
+   ],
+   "titulo": "Achado do lobo: Led Zeppelin — Led Zeppelin II"
+  },
+  {
+   "id": "achado:led-zeppelin-led-zeppelin-ii-cd:instagram",
+   "quando": "2026-12-24T12:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "Achado do lobo: Led Zeppelin — Led Zeppelin II.\n\nCD · o primeiro disco, de 1969\n\n💬 Comenta LOBO e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#ledzeppelin #achadinhos #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/led-zeppelin-led-zeppelin-ii-cd.mp4"
+   ],
+   "capa_ms": 2500
+  },
+  {
+   "id": "achado:led-zeppelin-led-zeppelin-ii-cd:story",
+   "quando": "2026-12-24T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/led-zeppelin-led-zeppelin-ii-cd.mp4"
+   ]
+  },
+  {
    "id": "achado:nirvana-unplugged-natal:facebook",
    "quando": "2026-12-25T12:00:00-03:00",
    "rede": "facebook",
