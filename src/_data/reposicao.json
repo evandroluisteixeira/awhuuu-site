@@ -1,6 +1,6 @@
 {
  "_leia": "Ofertas de reposição achadas pelo robô scripts/reposicao.py (Actions > Reposição de ofertas). Não editar à mão: o robô reescreve. Para tirar uma oferta, ponha o vendedor, o trecho do link ou o id do produto em garimpo_vetos.json. 'pendentes' lista o que o robô não consegue fazer sozinho: Mercado Livre (link só sai do Gerador, na conta do Evandro) e Amazon (troca à mão).",
- "atualizado": "2026-12-17",
+ "atualizado": "2026-12-21",
  "produtos": {
   "queen-live-killers": [
    {
@@ -13,6 +13,43 @@
     "origem": "reposicao",
     "loja": "Magalu"
    }
+  ],
+  "ozzy-osbourne-blizzard-of-ozz": [
+   {
+    "rotulo": "CD",
+    "preco": "R$ 78,90",
+    "precos_em": "2026-12-21",
+    "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ozzy-osbourne-blizzard-of-ozz-importado-epic/p/edgaj7k53b/li/ldar/",
+    "vendedor": "DOIS AMIGOS CDS",
+    "anuncio": "Cd Ozzy Osbourne  Blizzard Of Ozz (Importado)",
+    "origem": "reposicao",
+    "loja": "Magalu"
+   }
+  ],
+  "the-beatles-help": [
+   {
+    "rotulo": "CD",
+    "preco": "R$ 110,00",
+    "precos_em": "2026-12-21",
+    "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-beatles-help-digipack-universal-music/p/ge79g8h5a2/ms/comu/",
+    "vendedor": "DOIS AMIGOS CDS",
+    "anuncio": "Cd The Beatles  Help! (Digipack)",
+    "origem": "reposicao",
+    "loja": "Magalu"
+   }
+  ],
+  "led-zeppelin-led-zeppelin-iii": [
+   {
+    "rotulo": "Vinil importado",
+    "preco": "R$ 630,66",
+    "precos_em": "2026-12-21",
+    "url": "https://www.magazinevoce.com.br/magazineawhuuu/album-de-vinil-led-zeppelin-iii-edicao-deluxe-remasterizacao-de-2014-rhino/p/fkdgc00775/sa/suom/",
+    "vendedor": "nocnocestadosunidos",
+    "anuncio": "Álbum de vinil Led Zeppelin III (Edição Deluxe) Remasterização de 2014",
+    "origem": "reposicao",
+    "aviso": "Compra internacional: entrega da Nocnoc, vinda do Uruguai, com prazo maior; impostos podem ser cobrados à parte.",
+    "loja": "Magalu"
+   }
   ]
  },
  "pendentes": [
@@ -23,7 +60,16 @@
    "loja": "Mercado Livre",
    "busca": "Nirvana Cardigã verde de botão Produto",
    "candidatos": [],
-   "desde": "2026-12-17"
+   "desde": "2026-12-21"
+  },
+  {
+   "id": "kiss-animalize",
+   "produto": "Kiss — Animalize (1984)",
+   "formato": "Vinil importado",
+   "loja": "Mercado Livre",
+   "busca": "Kiss Animalize Vinil",
+   "candidatos": [],
+   "desde": "2026-12-21"
   },
   {
    "id": "kiss-alive-iii",
@@ -32,7 +78,7 @@
    "loja": "Mercado Livre",
    "busca": "Kiss Alive III CD",
    "candidatos": [],
-   "desde": "2026-12-17"
+   "desde": "2026-12-21"
   },
   {
    "id": "raul-seixas-krig-ha-bandolo",
@@ -41,7 +87,7 @@
    "loja": "Mercado Livre",
    "busca": "Raul Seixas Krig-ha CD",
    "candidatos": [],
-   "desde": "2026-12-17"
+   "desde": "2026-12-21"
   },
   {
    "id": "raul-seixas-documento",
@@ -50,7 +96,16 @@
    "loja": "Mercado Livre",
    "busca": "Raul Seixas Documento Vinil",
    "candidatos": [],
-   "desde": "2026-12-17"
+   "desde": "2026-12-21"
+  },
+  {
+   "id": "ozzy-osbourne-blizzard-of-ozz",
+   "produto": "Ozzy Osbourne — Blizzard of Ozz (1980)",
+   "formato": "CD",
+   "loja": "Mercado Livre",
+   "busca": "Ozzy Osbourne Blizzard of Ozz CD",
+   "candidatos": [],
+   "desde": "2026-12-21"
   },
   {
    "id": "queen-queen",
@@ -59,16 +114,25 @@
    "loja": "Mercado Livre",
    "busca": "Queen Queen Vinil",
    "candidatos": [],
-   "desde": "2026-12-17"
+   "desde": "2026-12-21"
   },
   {
-   "id": "queen-the-miracle",
-   "produto": "Queen — The Miracle (1989)",
+   "id": "the-beatles-help",
+   "produto": "The Beatles — Help! (1965)",
    "formato": "CD",
    "loja": "Mercado Livre",
-   "busca": "Queen The Miracle CD",
+   "busca": "The Beatles Help! CD",
    "candidatos": [],
-   "desde": "2026-12-17"
+   "desde": "2026-12-21"
+  },
+  {
+   "id": "led-zeppelin-led-zeppelin-iii",
+   "produto": "Led Zeppelin — Led Zeppelin III (1970)",
+   "formato": "Vinil importado",
+   "loja": "Mercado Livre",
+   "busca": "Led Zeppelin Led Zeppelin III Vinil",
+   "candidatos": [],
+   "desde": "2026-12-21"
   }
  ]
 }
