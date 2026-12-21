@@ -457,7 +457,8 @@
    "loja_video": "na loja Magalu do Awhuuu! · preço do dia no link",
    "auto": true,
    "crf": 30,
-   "foto_video": "img/posts/achados/fotos/the-doors-strange-days-cd.jpg"
+   "foto_video": "img/posts/achados/fotos/the-doors-strange-days-cd.jpg",
+   "hora_instagram": "10:00"
   },
   {
    "id": "abbey-road",
@@ -475,7 +476,8 @@
    "trilha_inicio": 0,
    "palavra": "BEATLES",
    "banda": "the-beatles",
-   "produto": "the-beatles-abbey-road"
+   "produto": "the-beatles-abbey-road",
+   "hora_instagram": "10:00"
   },
   {
    "id": "livro-memorias-de-um-legionario",

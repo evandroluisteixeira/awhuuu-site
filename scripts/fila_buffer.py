@@ -153,7 +153,12 @@ def montar_fila(com_video=True):
         video = RAW + f"img/posts/achados/{a['id']}.mp4"
         pid = a.get("produto") or a["id"]
         base = f"Achado do lobo: {a['nome']}.\n\n{a.get('detalhe', '')}\n\n"
-        fila.append({"id": f"achado:{a['id']}:instagram", "quando": quando(a["data"]).isoformat(), "rede": "instagram", "tipo": "reel",
+        # hora_instagram (21/12/2026, teste do Marcão, pedido:redes-fb-ig-dezembro): o Reel do Instagram sai noutro horário
+        # (ex.: "10:00", pico do Instagram); Facebook, TikTok e story seguem a hora do achado.
+        q_ig = quando(a["data"])
+        if re.match(r"^\d{2}:\d{2}$", a.get("hora_instagram") or ""):
+            q_ig = q_ig.replace(hour=int(a["hora_instagram"][:2]), minute=int(a["hora_instagram"][3:]))
+        fila.append({"id": f"achado:{a['id']}:instagram", "quando": q_ig.isoformat(), "rede": "instagram", "tipo": "reel",
                      "texto": base + f"💬 Comenta {a.get('palavra') or 'LOBO'} e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links{aviso}\n\n{tag} #achadinhos #rock #awhuuu",
                      "midias": [video], "capa_ms": CAPA_ACHADO_MS})
         fila.append({"id": f"achado:{a['id']}:facebook", "quando": quando(a["data"]).isoformat(), "rede": "facebook", "tipo": "reel",
