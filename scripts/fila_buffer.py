@@ -85,7 +85,20 @@ def campanha_clube():
     return c
 
 
-def montar_fila():
+# Carrosséis do TikTok saem como vídeo (21/12/2026, infra:tiktok-fotos-em-video): o Buffer falha com fotos no
+# TikTok desde ~19/12. scripts/tiktok_video.py monta o vídeo (img/posts/tiktok-video/) e aqui as fotos são
+# trocadas por ele. Desligar: False (as fotos voltam a ir como foto; decidir pelos números se o Buffer consertar).
+TIKTOK_FOTOS_EM_VIDEO = True
+
+
+def nome_video_tiktok(item_id):
+    """materia:acabou-chorare:tiktok -> acabou-chorare.mp4; avulso:20261223T1930:tiktok -> avulso-20261223T1930.mp4"""
+    nome = item_id[len("materia:"):] if item_id.startswith("materia:") else item_id
+    nome = nome[:-len(":tiktok")] if nome.endswith(":tiktok") else nome
+    return nome.replace(":", "-") + ".mp4"
+
+
+def montar_fila(com_video=True):
     fila = []
     clube = campanha_clube()
 
@@ -168,6 +181,14 @@ def montar_fila():
         for p in json.load(open(av, encoding="utf-8"))["posts"]:
             midias = p.get("midias") or imagens(p.get("pasta", ""))
             fila.append({**p, "quando": quando(p["quando"]).isoformat(), "midias": midias})
+
+    if com_video and TIKTOK_FOTOS_EM_VIDEO:
+        for i in fila:
+            m = i.get("midias") or []
+            if i["rede"] == "tiktok" and m and not any(u.lower().endswith(".mp4") for u in m):
+                nome = nome_video_tiktok(i["id"])
+                if os.path.exists(os.path.join(RAIZ, "img", "posts", "tiktok-video", nome)):
+                    i["midias"] = [RAW + f"img/posts/tiktok-video/{nome}"]
 
     fila.sort(key=lambda x: (x["quando"], x["rede"]))
     return fila
