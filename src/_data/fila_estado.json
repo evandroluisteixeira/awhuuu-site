@@ -958,6 +958,11 @@
    "situacao": "no_buffer",
    "buffer": "6b28668f0a2e7b2b42a614e9",
    "em": "2026-12-20T20:36-03:00"
+  },
+  "avulso:20261223T1000:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b289dcd0a2e7b2b42b7e9ea",
+   "em": "2026-12-21T00:32-03:00"
   }
  }
 }
