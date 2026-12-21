@@ -23,7 +23,12 @@
   }
   function logado() { return !!(CS && CS.logado()); }
 
-  var PRECOS = { "titulo-perfil": 300, "cor-nome": 200, "papel-parede": 100, "voto-copa": 150, "jukebox-rara": 60 };
+  var PRECOS = { "titulo-perfil": 300, "cor-nome": 200, "papel-parede": 100, "voto-copa": 150, "jukebox-rara": 60, "moldura-lua": 80, "carteirinha": 100 };
+  // Moldura e carteirinha (21/12/2026, infra:premios-codigo) só aparecem quando o banco as tem ativas em regras_gasto.
+  var ATIVOS = {};
+  function hojeBR() { return new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10); }
+  function mais30(d) { var t = new Date(d + "T12:00:00Z"); t.setUTCDate(t.getUTCDate() + 30); return t.toISOString().slice(0, 10); }
+  function ddmm(d) { return d.slice(8, 10) + "/" + d.slice(5, 7); }
   var CORES = [
     { nome: "Sangue", hex: "#D5060C" }, { nome: "Osso", hex: "#F4D49A" }, { nome: "Sépia", hex: "#D99E62" },
     { nome: "Uva", hex: "#8A5FBF" }, { nome: "Musgo", hex: "#6E8B5E" }, { nome: "Meia-noite", hex: "#4A6FA5" }
@@ -67,6 +72,71 @@
     }
     return '<li class="dtv-item"><div class="dtv-texto"><p class="dtv-tit">Papel de parede <span class="miudo">' + preco("papel-parede") + ' palhetas</span></p>' + corpo + "</div></li>";
   }
+  function molduraAte() {
+    var r = meuRef("moldura-lua");
+    if (!r || !/^\d{4}-\d{2}-\d{2}$/.test(r)) return null;
+    var ate = mais30(r);
+    return ate > hojeBR() ? ate : null;
+  }
+  function cartaoMoldura() {
+    if (!ATIVOS["moldura-lua"]) return "";
+    var ate = molduraAte();
+    var corpo = '<p class="miudo">Seu nome na Matilha ganha a moldura de lua cheia por 30 dias. Depois ela some sozinha, e você pode pôr de novo.</p>' +
+      '<p class="miudo">Fica assim: <span class="nome-moldura-lua">Seu nome</span></p>';
+    corpo += ate ? '<p class="dtv-acao"><span class="dtv-sua">Sua moldura vale até ' + ddmm(ate) + "</span></p>"
+      : '<div class="lj-zona" data-zona="moldura-lua">' + botaoComprar("moldura-lua", "Pôr a moldura") + "</div>";
+    return '<li class="dtv-item"><div class="dtv-texto"><p class="dtv-tit">Moldura de lua cheia <span class="miudo">' + preco("moldura-lua") + ' palhetas · 30 dias</span></p>' + corpo + "</div></li>";
+  }
+  function cartaoCarteirinha() {
+    if (!ATIVOS["carteirinha"]) return "";
+    var tem = !!meuRef("carteirinha") || P.tem("carteirinha", "matilha");
+    var corpo = '<p class="miudo">Seu cartão da Matilha com o seu nome, o seu número de entrada e a data, pra baixar e postar.</p>';
+    corpo += tem ? '<div class="lj-zona" data-zona="carteirinha"><p class="dtv-acao"><button type="button" class="botao" data-lj="carteirinha">Baixar minha carteirinha</button></p></div>'
+      : '<div class="lj-zona" data-zona="carteirinha">' + botaoComprar("carteirinha", "Tirar a carteirinha") + "</div>";
+    return '<li class="dtv-item"><div class="dtv-texto"><p class="dtv-tit">Carteirinha da Matilha <span class="miudo">' + preco("carteirinha") + ' palhetas</span></p>' + corpo + "</div></li>";
+  }
+
+  // Desenha a carteirinha num canvas (1080x1350) e baixa como PNG. Dados vêm do rpc minha_carteirinha.
+  function desenhaCarteirinha(d) {
+    var css = getComputedStyle(document.documentElement);
+    var fTit = (css.getPropertyValue("--titulo") || "Anton, sans-serif").trim();
+    var fSt = (css.getPropertyValue("--stencil") || "sans-serif").trim();
+    var fMono = (css.getPropertyValue("--mono") || "monospace").trim();
+    var W = 1080, H = 1350, cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+    var g = cv.getContext("2d");
+    return Promise.all([document.fonts ? document.fonts.ready : Promise.resolve(), new Promise(function (ok) {
+      var im = new Image(); im.onload = function () { ok(im); }; im.onerror = function () { ok(null); }; im.src = "/img/awhuuu-emblema.webp";
+    })]).then(function (r) {
+      var emb = r[1];
+      g.fillStyle = "#0b0b0b"; g.fillRect(0, 0, W, H);
+      var gr = g.createRadialGradient(W / 2, 360, 40, W / 2, 360, 620); gr.addColorStop(0, "rgba(213,6,12,.35)"); gr.addColorStop(1, "rgba(213,6,12,0)");
+      g.fillStyle = gr; g.fillRect(0, 0, W, H);
+      g.beginPath(); g.arc(W / 2, 360, 230, 0, Math.PI * 2); g.fillStyle = "rgba(244,212,154,.14)"; g.fill();
+      g.lineWidth = 6; g.strokeStyle = "#F4D49A"; g.strokeRect(40, 40, W - 80, H - 80);
+      g.lineWidth = 2; g.strokeStyle = "rgba(244,212,154,.45)"; g.strokeRect(62, 62, W - 124, H - 124);
+      if (emb) { var ew = 420, eh = emb.height * ew / emb.width; g.drawImage(emb, (W - ew) / 2, 360 - eh / 2, ew, eh); }
+      g.textAlign = "center"; g.fillStyle = "#D5060C"; g.font = "44px " + fSt;
+      g.fillText("CARTEIRINHA DA MATILHA", W / 2, 690);
+      var nome = String(d.nome || "Lobo da Matilha"), tam = 120;
+      g.fillStyle = "#F4D49A";
+      do { g.font = tam + "px " + fTit; tam -= 4; } while (g.measureText(nome).width > W - 200 && tam > 40);
+      g.fillText(nome, W / 2, 840);
+      g.font = "150px " + fSt; g.fillStyle = "#F4D49A";
+      g.fillText("Nº " + String(d.numero || 0).padStart(4, "0"), W / 2, 1030);
+      var meses = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
+      var ds = String(d.desde || ""), desde = ds.length >= 10 ? (+ds.slice(8, 10)) + " de " + meses[+ds.slice(5, 7) - 1] + " de " + ds.slice(0, 4) : "";
+      g.font = "38px " + fMono; g.fillStyle = "#D99E62";
+      if (desde) g.fillText("Na matilha desde " + desde, W / 2, 1120);
+      g.font = "34px " + fMono; g.fillStyle = "rgba(244,212,154,.7)";
+      g.fillText("awhuuu.com.br", W / 2, 1230);
+      return new Promise(function (ok) { cv.toBlob(function (b) { ok(b); }, "image/png"); });
+    }).then(function (blob) {
+      var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "carteirinha-da-matilha.png";
+      document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 2000);
+    });
+  }
+  window.AwCarteirinha = { desenha: desenhaCarteirinha }; // usado no teste da página
+
   function cartaoBreve(titulo, precoItem, texto) {
     return '<li class="dtv-item"><div class="dtv-texto"><p class="dtv-tit">' + esc(titulo) + ' <span class="miudo">' + preco(precoItem) + ' palhetas</span></p><p class="miudo">' + esc(texto) + '</p><p class="dtv-acao"><span class="dtv-sua">Em breve</span></p></div></li>';
   }
@@ -84,9 +154,9 @@
     if (corEl) escolha.cor = corEl.value;
     box.innerHTML =
       '<h2 class="rotulo">Loja da Matilha</h2>' +
-      '<p class="chamada-pag">O que as palhetas da <b>conta</b> abrem: assinatura no ranking, cor no nome e os prêmios da casa. Destrave é pra sempre; prêmio, o Evandro confirma o resgate.</p>' +
+      '<p class="chamada-pag">O que as palhetas da <b>conta</b> abrem: assinatura no ranking, cor no nome e os prêmios da casa. Destrave é na hora; prêmio, a equipe confirma o resgate.</p>' +
       (msgLoja ? '<p class="miudo lj-msg">' + esc(msgLoja) + "</p>" : "") +
-      '<ul class="dtv-lista">' + cartaoTitulo() + cartaoCor() + cartaoPapel() +
+      '<ul class="dtv-lista">' + cartaoTitulo() + cartaoCor() + cartaoMoldura() + cartaoCarteirinha() + cartaoPapel() +
       cartaoBreve("Voto especial da Copa", "voto-copa", "Um voto com peso na Copa do Rock, um por rodada. A regra do voto especial está sendo fechada no placar — entra na loja assim que valer de verdade.") +
       cartaoBreve("Faixa rara do Jukebox", "jukebox-rara", "A faixa escondida da máquina. O Jukebox está guardado no depósito; a faixa entra na loja quando ele voltar a tocar.") +
       "</ul>" +
@@ -97,7 +167,7 @@
   }
 
   function confirma(zona, item, ref, rotuloCompra) {
-    zona.innerHTML = '<p class="dtv-confirma">Gastar ' + preco(item) + " palhetas em <b>" + esc(rotuloCompra) + "</b>? Fica seu para sempre.</p>" +
+    zona.innerHTML = '<p class="dtv-confirma">Gastar ' + preco(item) + " palhetas em <b>" + esc(rotuloCompra) + "</b>? " + (item === "moldura-lua" ? "Vale 30 dias." : "Fica seu para sempre.") + "</p>" +
       '<p class="dtv-acao"><button type="button" class="botao" data-lj="sim" data-item="' + item + '" data-ref="' + esc(ref) + '" data-rotulo="' + esc(rotuloCompra) + '">Sim, comprar</button> <button type="button" class="botao contorno" data-lj="nao">Agora não</button></p>';
   }
 
@@ -119,6 +189,8 @@
         if (!/^#[0-9a-fA-F]{6}$/.test(cv)) { msgLoja = "Escolhe uma cor da casa ou escreve uma no formato #rrggbb (ex.: #D5060C)."; pinta(); return; }
         ref = cv.toLowerCase(); rotulo = "Cor do nome: " + cv;
       } else if (item === "papel-parede") { ref = "matilha"; rotulo = "Papéis de parede da Matilha"; }
+      else if (item === "moldura-lua") { ref = hojeBR(); rotulo = "Moldura de lua cheia (30 dias)"; }
+      else if (item === "carteirinha") { ref = "matilha"; rotulo = "Carteirinha da Matilha"; }
       msgLoja = ""; confirma(zona, item, ref, rotulo);
       return;
     }
@@ -127,6 +199,17 @@
       if (P.gasta(it, rf, rt)) { msgLoja = "Comprado: " + rt + ". Já é seu — e sobe pra conta na próxima sincronia."; if (window.AwKit) AwKit.som("vitoria"); }
       else msgLoja = "Não deu: confere o saldo da conta e tenta de novo.";
       pinta();
+      return;
+    }
+    if (a === "carteirinha") {
+      var zc = b.closest(".lj-zona");
+      if (!sb) return;
+      zc.innerHTML = '<p class="miudo">Fazendo a sua carteirinha…</p>';
+      (CS && CS.sincroniza ? CS.sincroniza() : Promise.resolve()).then(function () { return sb.rpc("minha_carteirinha"); }).then(function (r) {
+        var d = r && r.data;
+        if (!d || !d.ok) { msgLoja = d && d.motivo === "nao-destravada" ? "A carteirinha ainda está subindo pra conta. Tenta de novo em um minuto." : "Não deu pra fazer a carteirinha agora. Tenta de novo daqui a pouco."; pinta(); return; }
+        return desenhaCarteirinha(d).then(function () { msgLoja = "Carteirinha baixada. Posta e marca @awhuuu.rock!"; pinta(); });
+      }).catch(function () { msgLoja = "Não deu pra fazer a carteirinha agora. Tenta de novo daqui a pouco."; pinta(); });
       return;
     }
     if (a === "resgata") {
@@ -138,7 +221,9 @@
       sb.rpc("resgatar", { p_premio: id }).then(function (r) {
         if (r.error) { msgLoja = "O resgate não entrou: " + (r.error.message || "tenta de novo daqui a pouco."); }
         else {
-          msgLoja = "Resgate pedido: " + p.nome + ". O Evandro confirma o resgate e te chama — as palhetas saem da conta na confirmação.";
+          msgLoja = id === "dedicatoria-bilhete"
+            ? "Pedido feito: o Bilhete do Lobo de uma das próximas sextas vai dedicado a você, na ordem dos pedidos."
+            : "Resgate pedido: " + p.nome + ". A equipe confirma o resgate e te chama.";
           if (CS && CS.sincroniza) CS.sincroniza();
           carregaPremios();
         }
@@ -153,7 +238,7 @@
     sb.from("premios").select("id, nome, descricao, preco, estoque, ativo").eq("ativo", true).order("preco")
       .then(function (r) { if (r.data) premios = r.data; pinta(); });
     sb.from("regras_gasto").select("item, preco").eq("ativo", true)
-      .then(function (r) { if (r.data) r.data.forEach(function (g) { if (PRECOS[g.item] != null) PRECOS[g.item] = g.preco; }); pinta(); });
+      .then(function (r) { if (r.data) r.data.forEach(function (g) { ATIVOS[g.item] = true; if (PRECOS[g.item] != null) PRECOS[g.item] = g.preco; }); pinta(); });
   }
 
   P.ouve(function () { pinta(); });

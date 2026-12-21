@@ -19,6 +19,7 @@ import json
 import os
 import re
 import sys
+import urllib.request
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DADOS = os.path.join(RAIZ, "src", "_data")
@@ -50,6 +51,27 @@ def convite_clube(sexta):
         n = (lua - sexta).days
         return (f"Faltam {n} noites para a primeira lua cheia do clube.", texto + " Quem entra antes de 22 de janeiro recebe desde o primeiro disco.")
     return ("Quer mais do que o bilhete?", texto)
+
+
+def dedicatoria(sexta):
+    """Prêmio das palhetas 'Bilhete do Lobo dedicado a você' (21/12/2026, infra:premios-codigo).
+    Pede ao banco o nome da sexta (rpc dedicatoria_bilhete: entrega o resgate mais antigo e repõe o estoque).
+    Só roda no GitHub Actions ou com AW_DEDICATORIA=1, para um teste local não gastar a fila. Qualquer erro: sem dedicatória."""
+    if not (os.environ.get("GITHUB_ACTIONS") or os.environ.get("AW_DEDICATORIA") == "1"):
+        return None
+    try:
+        f = json.load(open(os.path.join(DADOS, "clube.json"), encoding="utf-8"))["formulario"]
+        req = urllib.request.Request(f["supabase_url"].rstrip("/") + "/rest/v1/rpc/dedicatoria_bilhete",
+                                     data=json.dumps({"p_sexta": sexta.isoformat()}).encode(),
+                                     headers={"apikey": f["chave_publica"], "Authorization": "Bearer " + f["chave_publica"],
+                                              "Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            nome = json.load(r)
+        nome = re.sub(r"\s+", " ", str(nome or "")).strip()[:60]
+        return nome or None
+    except Exception as e:
+        print(f"Dedicatória: sem resposta do banco ({str(e)[:120]})")
+        return None
 
 
 def frontmatter(caminho):
@@ -121,6 +143,9 @@ def main():
 
     # ---------- markdown ----------
     M = [f"# {titulo}", "", f"_{sub}_", "", ABERTURAS[n % len(ABERTURAS)], ""]
+    dedica = dedicatoria(sexta)
+    if dedica:
+        M += [f"**Este bilhete vai dedicado a {dedica}, da matilha.** Um uivo pra você. 🐺", ""]
     if saiu:
         M += ["## Saiu nesta semana", ""]
         for m in saiu:
@@ -171,6 +196,9 @@ def main():
          ".dica{background:#fff6d9;border:1px solid #e5c76b;padding:10px 14px;font-family:sans-serif;font-size:14px}</style></head><body>",
          "<p class='dica'>Para publicar: Ctrl+A, Ctrl+C aqui e Ctrl+V no editor do Substack (título e subtítulo vão nos campos próprios). Apague este aviso.</p>",
          f"<h1>{e(titulo)}</h1>", f"<p><em>{e(sub)}</em></p>", f"<p>{e(ABERTURAS[n % len(ABERTURAS)])}</p>"]
+    if dedica:
+        H.insert(3, f"<p class='dica'>Dedicatória de um prêmio das palhetas: confira se o nome '{e(dedica)}' pode sair antes de publicar. Apague este aviso.</p>")
+        H.append(f"<p><strong>Este bilhete vai dedicado a {e(dedica)}, da matilha.</strong> Um uivo pra você. 🐺</p>")
     if saiu:
         H.append("<h2>Saiu nesta semana</h2>")
         for m in saiu:

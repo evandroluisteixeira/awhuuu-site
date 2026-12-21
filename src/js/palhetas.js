@@ -52,6 +52,8 @@
     "quadrinho-cap":    { preco: 45, rotulo: "Capítulo do quadrinho", tipo: "permanente" },
     "ficha-completa":   { preco: 30, rotulo: "Ficha completa de personagem", tipo: "permanente" },
     "arte-casa":        { preco: 20, rotulo: "Arte da casa para baixar", tipo: "permanente" },
+    "moldura-lua":      { preco: 80, rotulo: "Moldura de lua cheia (30 dias)", tipo: "permanente" },  // ref = dia da compra (21/12/2026)
+    "carteirinha":      { preco: 100, rotulo: "Carteirinha da Matilha", tipo: "permanente" },
     "detetive-dica":    { preco: 8, rotulo: "Dica extra no Detetive", tipo: "consumo" },
     "roleta-5":         { preco: 5, rotulo: "Ficha de 5 na Roleta da Matilha", tipo: "consumo" },
     "roleta-10":        { preco: 10, rotulo: "Ficha de 10 na Roleta da Matilha", tipo: "consumo" },

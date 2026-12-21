@@ -64,6 +64,7 @@
       var meu = r.data.filter(function (x) { return x.nome === perfil.nome_exibicao; })[0];
       if (!meu) return;
       if (meu.cor) alvo.style.color = meu.cor;
+      if (meu.moldura_ate) { alvo.classList.add("nome-moldura-lua"); alvo.title = "Moldura de lua cheia até " + String(meu.moldura_ate).split("-").reverse().slice(0, 2).join("/"); }
       if (meu.titulo) alvo.insertAdjacentHTML("afterend", ' <span class="miudo">· ' + esc(meu.titulo) + "</span>");
     }).catch(function () {});
     document.getElementById("conta-excluir").onclick = function () {

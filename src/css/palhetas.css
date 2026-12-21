@@ -51,3 +51,7 @@
 .lj-chip:hover{border-color:var(--sepia)}
 .lj-cor i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
 .lj-msg{border:1px solid var(--sepia);padding:8px 10px}
+
+/* Moldura de lua cheia no nome (21/12/2026, infra:premios-codigo): vale 30 dias, comprada na Loja da Matilha. */
+.nome-moldura-lua{display:inline-block;padding:0 .5em;border:2px solid #F4D49A;border-radius:999px;box-shadow:0 0 14px rgba(244,212,154,.55),inset 0 0 8px rgba(244,212,154,.25)}
+.nome-moldura-lua::before{content:"\25CF";color:#F4D49A;margin-right:.35em;text-shadow:0 0 8px rgba(244,212,154,.9)}
