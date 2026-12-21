@@ -57,7 +57,12 @@ def limpar(art, link):
         src = fr.get("src", "")
         m = re.search(r"youtube(?:-nocookie)?\.com/embed/([\w-]+)", src)
         n = re.search(r"open\.spotify\.com/embed/(\w+)/(\w+)", src)
-        if m:
+        if m and m.group(1) == "videoseries":
+            # embed de PLAYLIST (embed/videoseries?list=...): vira o link da
+            # playlist, nunca watch?v=videoseries (link quebrado)
+            lm = re.search(r"[?&]list=([\w-]+)", src)
+            u = f"https://www.youtube.com/playlist?list={lm.group(1)}" if lm else src
+        elif m:
             u = f"https://www.youtube.com/watch?v={m.group(1)}"
         elif n:
             u = f"https://open.spotify.com/{n.group(1)}/{n.group(2)}"
