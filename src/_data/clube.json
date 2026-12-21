@@ -102,13 +102,13 @@
     },
     {
       "titulo": "A HQ antes de todo mundo",
-      "texto": "Cada capítulo do quadrinho do Awhuuu! chega para o clube uma semana antes de sair no site.",
+      "texto": "Cada capítulo do quadrinho do Awhuuu! chega ao clube sete dias antes de sair no site.",
       "imagem": "/img/hq/doutora.webp",
       "alt": "A Doutora, personagem da HQ do Awhuuu!"
     },
     {
       "titulo": "O podcast antes, com os bastidores",
-      "texto": "O Morto-Vivo Conta chega primeiro para o clube, com o bloco de bastidores inteiro: o que ficou de fora, o que deu errado e quem passou pelo estúdio.",
+      "texto": "Cada episódio do Morto-Vivo Conta chega ao clube três dias antes do feed aberto, com o bloco de bastidores inteiro: o que ficou de fora, o que deu errado e quem passou pelo estúdio.",
       "imagem": "/img/personagens/matilha-sofa.webp",
       "alt": "A matilha reunida no sofá ouvindo um disco"
     },
@@ -146,8 +146,8 @@
       "detalhe": "ou R$ 249 por ano (2 meses de graça)",
       "itens": [
         "O disco do mês, faixa a faixa, com a playlist",
-        "A HQ uma semana antes do site",
-        "O podcast antes, com os bastidores",
+        "A HQ sete dias antes do site",
+        "O podcast três dias antes, com os bastidores",
         "O pôster do mês em alta resolução",
         "Os shows do mês, por região"
       ],
@@ -162,8 +162,8 @@
       "itens": [
         "Tudo do Clube da Lua Cheia",
         "Uma camiseta do Awhuuu! na sua casa",
-        "Seu nome nos créditos da HQ",
-        "Seu voto no disco do mês seguinte"
+        "Seu nome nos créditos de cada capítulo da HQ",
+        "Seu voto no disco do mês seguinte (a partir de fevereiro)"
       ],
       "botao": "Sentar na primeira fila",
       "link": "https://awhuuu.substack.com/subscribe",
@@ -183,7 +183,11 @@
     },
     {
       "p": "Quando chega?",
-      "r": "O disco do mês e o pôster chegam na noite de lua cheia. A HQ e o podcast chegam no seu e-mail antes de sair no site."
+      "r": "O disco do mês, o pôster e os shows do mês chegam na carta da noite de lua cheia. A HQ chega sete dias antes do site, e o podcast três dias antes do feed aberto."
+    },
+    {
+      "p": "Como chega a camiseta da Primeira Fila?",
+      "r": "Depois que você assina, pedimos por e-mail o seu endereço e o tamanho. A camiseta é feita sob demanda pela Uma Penca e chega uma vez por ano, com entrega para todo o Brasil."
     }
   ],
   "campanha": {
