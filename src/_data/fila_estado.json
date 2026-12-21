@@ -988,6 +988,21 @@
    "situacao": "no_buffer",
    "buffer": "6b298e20b3e9514a6a5bd756",
    "em": "2026-12-21T17:37-03:00"
+  },
+  "avulso:20261223T2100:instagram-story": {
+   "situacao": "no_buffer",
+   "buffer": "6b29b307d0a54c3fadb68fea",
+   "em": "2026-12-21T20:15-03:00"
+  },
+  "achado:led-zeppelin-led-zeppelin-ii-cd:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b29b3080c4260396de2b1e8",
+   "em": "2026-12-21T20:15-03:00"
+  },
+  "materia:lojas-de-discos-do-centro:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b29b309d0a54c3fadb68fff",
+   "em": "2026-12-21T20:15-03:00"
   }
  }
 }
