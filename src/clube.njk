@@ -26,6 +26,7 @@ descricao: "O disco do mês faixa a faixa, a HQ e o podcast antes de todo mundo,
 .cl-nivel{border:1px solid var(--linha);background:#111;padding:32px 28px;display:flex;flex-direction:column}
 .cl-nivel.destaque{border:2px solid var(--sangue);background:#170707;transform:translateY(-12px)}
 .cl-nivel .tag{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--sangue);font-weight:700;margin:0 0 10px;min-height:18px}
+.cl-nivel-img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 40%;border:1px solid var(--linha);margin:0 0 18px}
 .cl-nivel h3{font-family:var(--titulo);font-weight:400;font-size:34px;line-height:1;margin:0 0 14px}
 .cl-nivel .preco{font-family:var(--stencil);font-size:32px;color:var(--osso);margin:0}
 .cl-nivel.destaque .preco{color:var(--sangue)}
@@ -61,7 +62,7 @@ descricao: "O disco do mês faixa a faixa, a HQ e o podcast antes de todo mundo,
     <a class="botao contorno" href="#niveis">Ver os planos</a>
     {% if h.primeira %}<p class="primeira">{{ h.primeira }}{% set noites = clube.campanha.lua | noitesAte %}{% if clube.campanha.ativa and noites > 1 %} Faltam {{ noites }} noites.{% elif clube.campanha.ativa and noites == 1 %} É amanhã.{% elif clube.campanha.ativa and noites == 0 %} É hoje.{% endif %}</p>{% endif %}
   </div>
-  <figure><img src="{{ h.imagem }}" alt="{{ h.imagem_alt }}" width="733" height="1100" fetchpriority="high"></figure>
+  <figure><img src="{{ h.imagem }}" alt="{{ h.imagem_alt }}" width="800" height="1000" fetchpriority="high"></figure>
 </section>
 
 <section class="secao">
@@ -71,7 +72,7 @@ descricao: "O disco do mês faixa a faixa, a HQ e o podcast antes de todo mundo,
     <ul class="cl-promessas">
       {% for p in clube.promessas %}
       <li class="cl-promessa">
-        <img src="{{ p.imagem }}" alt="{{ p.alt }}" loading="lazy">
+        <img src="{{ p.imagem }}" alt="{{ p.alt }}" loading="lazy"{% if p.imagem_pos %} style="object-position:{{ p.imagem_pos }}"{% endif %}>
         <div><h3>{{ p.titulo }}</h3><p>{{ p.texto }}</p></div>
       </li>
       {% endfor %}
@@ -87,6 +88,7 @@ descricao: "O disco do mês faixa a faixa, a HQ e o podcast antes de todo mundo,
       {% for n in clube.niveis %}
       <article class="cl-nivel{% if n.destaque %} destaque{% endif %}">
         <p class="tag">{% if n.destaque %}O clube{% endif %}</p>
+        {% if n.imagem %}<img class="cl-nivel-img" src="{{ n.imagem }}" alt="{{ n.imagem_alt }}" width="800" height="1000" loading="lazy">{% endif %}
         <h3>{{ n.nome }}</h3>
         <p class="preco">{{ n.preco }}</p>
         <p class="detalhe">{{ n.detalhe }}</p>

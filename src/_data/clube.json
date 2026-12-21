@@ -87,8 +87,8 @@
     "selo": "Clube da Lua Cheia",
     "titulo": "O rock vai fundo uma vez por mês.",
     "texto": "Toda semana a Pedrada do Dia abre um disco no site, de graça. No clube você vai além: o disco do mês dissecado faixa a faixa, a HQ e o podcast antes de todo mundo, o pôster do mês e os shows que vêm por aí. Tudo chega no seu e-mail, na noite de lua cheia.",
-    "imagem": "/img/personagens/lobo-guitarra-quarto.webp",
-    "imagem_alt": "O lobo com a guitarra no quarto, de madrugada",
+    "imagem": "/img/clube/arte-clube.webp",
+    "imagem_alt": "A matilha do Awhuuu! reunida em volta de um toca-discos com um disco de vinil girando, sob uma lua cheia enorme: o Lobo levanta a capa de um disco, o Morto-Vivo apresenta com um microfone antigo, a Vampira segura o baixo, a Criatura sorri de moicano e o Curupira toca bateria, em gravura preto, osso e vermelho.",
     "botao": "Entrar no clube",
     "link": "https://awhuuu.substack.com/subscribe",
     "primeira": "A primeira lua cheia do clube é 22 de janeiro de 2027."
@@ -115,8 +115,9 @@
     {
       "titulo": "O pôster do mês",
       "texto": "Uma arte do Awhuuu! em alta resolução, para imprimir na parede ou usar de fundo de tela. Só o clube recebe.",
-      "imagem": "/img/personagens/lobo-uivo-telhado.webp",
-      "alt": "O lobo uiva no telhado sob a lua vermelha"
+      "imagem": "/img/clube/amostra-poster.webp",
+      "alt": "Prévia do pôster de janeiro: o Lobo de jaqueta de couro uiva para uma lua cheia gigante e vermelha, com a faixa \"Só no clube\" embaixo.",
+      "imagem_pos": "center bottom"
     },
     {
       "titulo": "Os shows do mês",
@@ -166,7 +167,9 @@
       ],
       "botao": "Sentar na primeira fila",
       "link": "https://awhuuu.substack.com/subscribe",
-      "destaque": false
+      "destaque": false,
+      "imagem": "/img/clube/camiseta-primeira-fila.webp",
+      "imagem_alt": "Camiseta preta vista de frente com a estampa do lobisomem tocando guitarra diante da lua cheia e o letreiro Awhuuu! em creme e vermelho, sobre fundo escuro."
     }
   ],
   "perguntas": [
