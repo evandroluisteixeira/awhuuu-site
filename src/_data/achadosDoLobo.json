@@ -367,22 +367,6 @@
    "palavra": "ZEVON"
   },
   {
-   "id": "pogues-if-i-should-fall-from-grace-with-god",
-   "data": "2026-12-24T12:00:00-03:00",
-   "nome": "The Pogues — If I Should Fall from Grace with God",
-   "detalhe": "CD · tem Fairytale of New York",
-   "preco": "R$ 105",
-   "loja": "Amazon",
-   "url": "https://www.amazon.com.br/dp/B000683TSG?tag=awhuuu-20",
-   "foto": "https://m.media-amazon.com/images/I/41gTUHDzYYL._SL1000_.jpg",
-   "personagem": "src/img/personagens/lobo-presente.webp",
-   "trilha": "ferramentas/video/trilhas/punk.mp3",
-   "preco_em": "3/12",
-   "chamada": "COMENTA POGUES",
-   "trilha_inicio": 0,
-   "palavra": "POGUES"
-  },
-  {
    "id": "nirvana-unplugged-natal",
    "data": "2026-12-25T12:00:00-03:00",
    "nome": "Nirvana — MTV Unplugged in New York",
