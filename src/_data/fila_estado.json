@@ -1003,6 +1003,16 @@
    "situacao": "no_buffer",
    "buffer": "6b29b309d0a54c3fadb68fff",
    "em": "2026-12-21T20:15-03:00"
+  },
+  "achado:led-zeppelin-led-zeppelin-ii-cd:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b2ad18b12a5a7357cf3f9ef",
+   "em": "2026-12-22T16:37-03:00"
+  },
+  "avulso:20261226T1900:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b2ad18c8eb991d92973239d",
+   "em": "2026-12-22T16:37-03:00"
   }
  }
 }
