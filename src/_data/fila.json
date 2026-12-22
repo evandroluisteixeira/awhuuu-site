@@ -2833,6 +2833,51 @@
    ]
   },
   {
+   "id": "avulso:20261229T1800:facebook",
+   "quando": "2026-12-29T18:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "O Draugr tem um disco que ninguém mereceu ainda.\n\nTirinha nº 1 do Awhuuu!: o morto que guarda os discos no fundo de um sebo do Centro de Floripa. O sebo da tirinha não existe; as cinco lojas de verdade e as quatro bancas de feira estão na matéria: https://awhuuu.com.br/rota-666/lojas-de-discos-do-centro/\n\nA tirinha inteira: https://awhuuu.com.br/hq/tirinhas/o-tesouro-do-draugr/ 🐺\n\n#quadrinhos #tirinha #vinil #floripa #awhuuu",
+   "pasta": "tirinha-draugr",
+   "ia": true,
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tirinha-draugr/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tirinha-draugr/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tirinha-draugr/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tirinha-draugr/04.jpg"
+   ]
+  },
+  {
+   "id": "avulso:20261229T1800:instagram",
+   "quando": "2026-12-29T18:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "O Draugr tem um disco que ninguém mereceu ainda. Arrasta →\n\nTirinha nº 1 do Awhuuu!: o morto que guarda os discos no fundo de um sebo do Centro de Floripa. O sebo da tirinha não existe; as cinco lojas de verdade e as quatro bancas de feira estão na matéria, link na bio.\n\nDica do Draugr que vale pra vida: em disco usado, tira da capa e olha contra a luz antes de levar. 🐺\n\n#quadrinhos #tirinha #vinil #floripa #awhuuu",
+   "pasta": "tirinha-draugr",
+   "ia": true,
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tirinha-draugr/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tirinha-draugr/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tirinha-draugr/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tirinha-draugr/04.jpg"
+   ]
+  },
+  {
+   "id": "avulso:20261229T1830:tiktok",
+   "quando": "2026-12-29T18:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "O Draugr guarda um disco que ninguém mereceu ainda. Tirinha nº 1 do Awhuuu! As lojas de verdade estão na matéria, link na bio 🐺 #quadrinhos #tirinha #vinil #floripa #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tirinha-draugr/tiktok/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tirinha-draugr/tiktok/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tirinha-draugr/tiktok/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tirinha-draugr/tiktok/04.jpg"
+   ],
+   "titulo": "Tirinha: o tesouro do Draugr",
+   "ia": true
+  },
+  {
    "id": "materia:paul-is-dead:facebook",
    "quando": "2026-12-29T20:00:00-03:00",
    "rede": "facebook",

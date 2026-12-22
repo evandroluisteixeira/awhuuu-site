@@ -1,0 +1,31 @@
+---
+layout: base.njk
+permalink: /hq/tirinhas/o-tesouro-do-draugr/
+publica: "2026-12-29T18:00:00-03:00"
+title: "O tesouro do Draugr — tirinha do Awhuuu!"
+descricao: "Tirinha Bastidor nº 1 do Awhuuu!: o Draugr, o morto que guarda os discos no fundo de um sebo do Centro de Florianópolis. Quatro quadros."
+capa_social: /img/posts/tirinha-draugr/02.jpg
+quadros:
+  - "Calçadão do Centro de Florianópolis à noite, com chuva fina e a vitrine acesa de um sebo; na calçada, um caixote de madeira com runas. Legenda: Centro de Florianópolis, hoje à noite."
+  - "O Draugr, cadáver azulado de cota de malha e jaqueta de couro, sentado num caixote entre pilhas de discos, ergue um LP contra uma lâmpada pendurada. Ele diz: Esse dorme na terceira caixa há trinta anos. Ninguém mereceu ainda."
+  - "Um cliente de costas folheia uma caixa de discos; o Draugr, logo atrás, quase encostado, sussurra: Tira da capa. Olha contra a luz."
+  - "A mão azulada do Draugr cobre, no fundo da caixa, um LP de capa gelada cheia de runas; ao fundo, o cliente sai na chuva com um disco debaixo do braço. Legenda: Cinco portas no Centro, quatro bancas de feira. O mapa do Draugr está na matéria."
+---
+<link rel="stylesheet" href="/css/hq.css?v={{ versao }}">
+<section class="secao hq hq-leitor" style="border-top:0">
+  <div class="faixa">
+    <p class="rotulo"><a href="/hq/">O quadrinho do Awhuuu!</a> · tirinha 1</p>
+    <h1 class="titulo-pag">O tesouro do Draugr</h1>
+    <p class="chamada-pag">No fundo de um sebo do Centro mora um morto que guarda discos. Quatro quadros, de bastidor.</p>
+  </div>
+  <div class="hq-tira">
+    {%- for alt in quadros %}
+    <img src="/img/hq/tirinhas/draugr/q0{{ loop.index }}.webp" alt="{{ alt }}" width="1080" height="1350" {% if loop.index > 2 %}loading="lazy"{% endif %} decoding="async">
+    {%- endfor %}
+  </div>
+  <div class="faixa">
+    <p class="chamada-pag">O sebo da tirinha não existe. As lojas de verdade, com endereço e o que garimpar em cada uma, estão na matéria <a href="/rota-666/lojas-de-discos-do-centro/">O tesouro do Draugr: um roteiro das lojas de discos do Centro de Floripa</a>.</p>
+    <p class="hq-credito">Roteiro e arte do Awhuuu!, com ilustrações feitas com IA a partir das nossas fichas de personagem. <a href="/como-usamos-ia/">Como usamos IA</a>.</p>
+    <p class="hq-fim"><a class="botao" href="/hq/">Conheça a equipe</a> <a class="botao contorno" href="/hq/#draugr">Quem é o Draugr</a></p>
+  </div>
+</section>

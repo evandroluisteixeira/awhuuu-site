@@ -131,6 +131,25 @@ elenco:
       </li>
       {%- endfor %}
     </ul>
+    {%- set tirasNoAr = hqTirinhas | comAttr("publicado", true) %}
+    {%- if tirasNoAr.length %}
+    <h2 class="sub-pag">Tirinhas</h2>
+    <ul class="hq-caps">
+      {%- for t in tirasNoAr | reverse %}
+      <li>
+        <a href="{{ t.url }}">
+        <img src="{{ t.capa }}" alt="{{ t.capa_alt }}" loading="lazy" width="1080" height="1350">
+        <div>
+          <p class="hq-papel">Tirinha {{ t.numero }} · 4 quadros</p>
+          <h3>{{ t.titulo }}</h3>
+          <p>{{ t.resumo }}</p>
+          <p class="hq-cap-data">Ler a tirinha →</p>
+        </div>
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
     <p class="chamada-pag">As matérias e o podcast contam a história real. O quadrinho mostra o trabalho escondido por trás dela, e cada missão sai de uma data que já está na <a href="/maquina-do-tempo/">Máquina do Tempo</a>.</p>
 
     <h2 class="sub-pag">A equipe</h2>
