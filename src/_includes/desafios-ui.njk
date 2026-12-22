@@ -10,6 +10,6 @@
   <div id="df-palco" hidden></div>
 </div>
 <script>window.CAPAS={{ capas | dump | safe }};</script>
-<script>window.DESAFIOS={{ jogos.desafios | dump | safe }};</script>
+<script>window.DESAFIOS={{ jogos.desafios | desafiosNoAr | dump | safe }};</script>
 <script>window.COPA_VOZ={abertura:'/audio/copa-abertura.mp3',duelo:'/audio/copa-duelo.mp3',final:'/audio/copa-final.mp3',campeao:'/audio/copa-campeao.mp3'};</script>
 <script src="/js/desafios.js?v={{ versao }}"></script>

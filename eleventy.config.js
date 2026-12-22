@@ -487,6 +487,10 @@ export default function (eleventyConfig) {
       discos: discos.map((d) => ({ titulo: d.titulo, ano: ano(d.ano), pos: pos(ano(d.ano)) + 50 / total }))
     };
   });
+  // Desafios da Copa com estreia marcada (campo "desde", ISO com fuso): só entram na prateleira a partir dela.
+  // Um desafio novo por semana (redacao:desafio-semanal, 22/12/2026); MOSTRAR_FUTURO=1 mostra todos.
+  eleventyConfig.addFilter("desafiosNoAr", (lista) =>
+    (lista || []).filter((d) => MOSTRAR_FUTURO || !d.desde || new Date(d.desde) <= new Date()));
   // copa em destaque: a que está rolando; senão a próxima; senão a última que acabou
   eleventyConfig.addFilter("copaAtual", (copas) => {
     const hoje = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);

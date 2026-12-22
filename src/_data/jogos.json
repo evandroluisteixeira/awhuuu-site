@@ -305,6 +305,126 @@
   ],
   "desafios": [
     {
+      "slug": "desafio-sc-01",
+      "titulo": "discos de Santa Catarina",
+      "tema": "Bandas da Grande Florianópolis",
+      "desde": "2027-01-05T19:00:00-03:00",
+      "discos": [
+        {
+          "id": "tribo",
+          "disco": "Tribo da Lua",
+          "banda": "Dazaranha",
+          "ano": 1998,
+          "spotify": "0GIcmEzeH8JrpShndIkknL"
+        },
+        {
+          "id": "guardavolumes",
+          "disco": "Guarda Volumes",
+          "banda": "Parafuso Silvestre",
+          "ano": 2025,
+          "spotify": "1pqdFtE06isfsnpSuFfujD"
+        },
+        {
+          "id": "aerocirco",
+          "disco": "Aerocirco",
+          "banda": "Aerocirco",
+          "ano": 2003,
+          "spotify": "5C7AFMg3iaPeXWeIw7KBER"
+        },
+        {
+          "id": "vidadeluxo",
+          "disco": "Vida de Luxo",
+          "banda": "John Bala Jones",
+          "ano": 2006,
+          "spotify": "2yEYrDkzi4GRaphTvTWAnG"
+        },
+        {
+          "id": "bagaeletrica",
+          "disco": "Baga Elétrica",
+          "banda": "Grillo e os Mosquitos",
+          "ano": 2022,
+          "spotify": "4P1BwuEyddnYo4o81OFjfF"
+        },
+        {
+          "id": "estileira",
+          "disco": "Estileira Core Music Tarja Preta (edição de 20 anos)",
+          "banda": "Eutha",
+          "ano": 2022,
+          "spotify": "46JYOZKpDBhh7JSFIDveEo"
+        },
+        {
+          "id": "pelasruas",
+          "disco": "Pelas Ruas das Américas",
+          "banda": "Outros Bárbaros",
+          "ano": 2026,
+          "spotify": "2Rl5oR4X2M60Cj811IEC0R"
+        },
+        {
+          "id": "twins",
+          "disco": "Twins",
+          "banda": "Muñoz",
+          "ano": 2025,
+          "spotify": "6qrzBienw1tvQeC6Ymb8dR"
+        },
+        {
+          "id": "tapecaria",
+          "disco": "Premiada Tapeçaria Borges",
+          "banda": "Tapete Tapete",
+          "ano": 2025,
+          "spotify": "28sCdm2inJ2penZNTpo6Lx"
+        },
+        {
+          "id": "voltadabrisa",
+          "disco": "Volta da Brisa",
+          "banda": "Jeremias Sem Cão",
+          "ano": 2025,
+          "spotify": "3rfMZRgjj0d4j63xY4lbeP"
+        },
+        {
+          "id": "coitados",
+          "disco": "Rua dos Coitados Nº9",
+          "banda": "Demorantes",
+          "ano": 2025,
+          "spotify": "0fiCopB9lM6wDI7YauzDmY"
+        },
+        {
+          "id": "presages",
+          "disco": "Presages",
+          "banda": "Khrophus",
+          "ano": 2009,
+          "spotify": "5OsarZxO2FKJCvEobo1gPS"
+        },
+        {
+          "id": "mudness",
+          "disco": "Mudness",
+          "banda": "Mudness",
+          "ano": 2023,
+          "spotify": "0nUTUDLnhWghpl6N2R1RfA"
+        },
+        {
+          "id": "quedas",
+          "disco": "Entre Quedas e Calmarias",
+          "banda": "Akanoá",
+          "ano": 2025,
+          "spotify": "2dOteTOyu3DEexUAo7syt2"
+        },
+        {
+          "id": "beginning",
+          "disco": "The Beginning",
+          "banda": "Vokhira",
+          "ano": 2026,
+          "spotify": "4H6sXcEGWUWsN1nhdKTHTf"
+        },
+        {
+          "id": "dirtygrills",
+          "disco": "Dirty Grills",
+          "banda": "Dirty Grills",
+          "ano": 2024,
+          "spotify": "4Bo12RkWrc3uZnZDsJfZnI"
+        }
+      ]
+    },
+    {
       "slug": "copa-rock-nacional-80",
       "titulo": "discos nacionais dos anos 80",
       "tema": "Rock nacional dos anos 80",

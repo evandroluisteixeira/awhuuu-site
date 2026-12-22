@@ -3290,6 +3290,58 @@
    ]
   },
   {
+   "id": "avulso:20270105T1900:facebook",
+   "quando": "2027-01-05T19:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Desafio novo na Copa do Awhuuu!: 16 discos de Santa Catarina.\n\nDezesseis bandas da Grande Florianópolis, de 1998 a 2026, num mata-mata de discos: Dazaranha, Aerocirco, John Bala Jones, Khrophus, Eutha, Grillo e os Mosquitos, Mudness, Dirty Grills, Parafuso Silvestre, Muñoz, Tapete Tapete, Jeremias Sem Cão, Demorantes, Akanoá, Outros Bárbaros e Vokhira.\n\nDois discos por duelo, você vota (e pode ouvir cada um antes). No fim sobra o seu favorito.\n\nJoga aqui: https://awhuuu.com.br/jogos/copa-do-rock/?desafio=desafio-sc-01 🐺\n\n#rocksc #floripa #rocknacional #awhuuu",
+   "pasta": "desafio-sc-01",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/04.jpg"
+   ]
+  },
+  {
+   "id": "avulso:20270105T1900:instagram",
+   "quando": "2027-01-05T19:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Desafio novo na Copa: 16 discos de Santa Catarina. Arrasta →\n\nDezesseis bandas da Grande Florianópolis, de 1998 a 2026, num mata-mata de discos. Dois por duelo, você vota, e no fim sobra o seu favorito.\n\nNa chave: @dazaranha, Aerocirco, @johnbalajonesoficial, Khrophus, @euthahardcore, @grilloeosmosquitos, @mudnessofficial, Dirty Grills, @parafusosilvestre, @munozduo, @tapeteduasvezes, @bandajeremiassemcao, @demorantesoficial, @akanoa.banda, @outrosbarbaros e @vokhiraband.\n\nJoga pelo link na bio (Jogos, Desafios da Copa) e conta aqui qual sobrou na sua mão. 🐺\n\n#rocksc #floripa #rocknacional #cenaindependente #awhuuu",
+   "pasta": "desafio-sc-01",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/04.jpg"
+   ]
+  },
+  {
+   "id": "avulso:20270105T1930:tiktok",
+   "quando": "2027-01-05T19:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Desafio novo: 16 discos de bandas de Santa Catarina num mata-mata. Qual sobra na sua mão? Joga pelo link na bio 🐺 #rocksc #floripa #rocknacional #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/tiktok/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/tiktok/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/tiktok/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/tiktok/04.jpg"
+   ],
+   "titulo": "Desafio da Copa: 16 discos de SC"
+  },
+  {
+   "id": "avulso:20270105T2100:instagram-story",
+   "quando": "2027-01-05T21:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/tiktok/01.jpg"
+   ]
+  },
+  {
    "quando": "2027-01-07T21:00:00-03:00",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/contagem/tiktok/15.jpg"
