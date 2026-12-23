@@ -43,6 +43,11 @@ REGRAS = {
 SUSPEITOS = ("usado", "usada", "seminovo", "semi novo", "cd r", "cdr", "replica", "fanmade", "fan made", "autorado",
              "bootleg", "pirata", "karaoke", "tributo", "tribute", "cover", "nao oficial", "lacrado copia", "copia",
              "dvd", "blu ray", "bluray", "k7", "cassete", "fita", "camiseta", "poster", "quadro", "chaveiro", "caneca")
+# 22/12/2026: outro artista tocando o disco da banda ("Cd Train  Train Does Led Zeppelin II" entrou como se fosse
+# o Led Zeppelin II e virou achado de 24/12). Recusa quando a palavra vem ANTES do nome da banda no anúncio.
+OUTRO_ARTISTA = (" does ", " plays ", " play ", " sings ", " performs ", " performed by ", " in the style of ",
+                 " as made famous by ", " salute to ", " revisited ", " reimagined ", " interpreta ", " canta ",
+                 " homenagem ", " tributo ", " tribute ", " covers ", " versoes de ", " songbook ")
 
 
 def norm(t):
@@ -107,6 +112,9 @@ def avaliar(p, banda, discos, vetos, hoje):
         return None, "indisponível"
     if any(norm(s) in tn for s in SUSPEITOS):
         return None, "anúncio suspeito"
+    pos_b = min(i for i in (tn.find(nome_b), tn.find(nome_b_sem_the)) if i >= 0)
+    if any(0 <= tn.find(w) < pos_b for w in OUTRO_ARTISTA):  # "X does <banda>"; "Elvis Sings ..." passa
+        return None, "outro artista tocando a banda"
     fmt = formato(tn)
     if not fmt:
         return None, "não é CD nem vinil"
