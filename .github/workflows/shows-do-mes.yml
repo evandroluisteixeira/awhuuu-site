@@ -1,0 +1,33 @@
+# Shows do mês por estado para a carta do Clube da Lua Cheia: toda segunda, depois da agenda.
+# Sem créditos do Claude. Saída: substack/shows-AAAA-MM-DD.md (o dia é o da próxima lua cheia).
+name: Shows do mês (clube)
+
+on:
+  schedule:
+    - cron: "47 13 * * 1"   # segunda, por volta das 10h47 de Brasília (a agenda roda às 7h23)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dados-do-site
+  cancel-in-progress: false
+
+jobs:
+  shows:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python scripts/shows_do_mes.py
+      - name: Gravar
+        run: |
+          git config user.name "awhuuu-robo"; git config user.email "robo@awhuuu.com.br"
+          git add substack/shows-*
+          git diff --cached --quiet && exit 0
+          git commit -m "Shows do mês para o clube (robô)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

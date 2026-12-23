@@ -1,7 +1,7 @@
 {
  "jogo": "Show do Morto-Vivo",
  "versao_banco": "v2.1 — 14/12/2026 (revisada pelo Evandro: fora as perguntas de cordas de violão/baixo — banco 100% mundo da música) (Muse, direção do Evandro: mundo da música e do rock, sem perguntas sobre o site, palhetas ou cena local específica)",
- "total": 60,
+ "total": 63,
  "regras_de_uso": {
   "explicacao": "mostrar após a resposta, na voz do Morto-Vivo — é o momento de ensinar, não só de pontuar",
   "palhetas": "2 por acerto + 10/20/40 ao vencer cada fase (teto global de 60/dia do sistema de Palhetas)",
@@ -854,6 +854,48 @@
    ],
    "correta": 1,
    "explicacao": "Um padrão que se repete e te hipnotiza — o riff é o ostinato com jaqueta de couro."
+  },
+  {
+   "id": "q161",
+   "dificuldade": 2,
+   "categoria": "rock-mundial",
+   "pergunta": "Em 1977, os quatro do Kiss despejaram frascos do próprio sangue na tinta de um gibi. Qual editor da Marvel estava ao lado deles?",
+   "alternativas": [
+    "Stan Lee",
+    "Steve Gerber",
+    "Todd McFarlane",
+    "Jack Kirby"
+   ],
+   "correta": 0,
+   "explicacao": "Stan Lee, sorrindo do lado do tonel. O Steve Gerber escreveu o gibi; quem foi à gráfica posar com o sangue foi o editor."
+  },
+  {
+   "id": "q162",
+   "dificuldade": 4,
+   "categoria": "rock-mundial",
+   "pergunta": "Segundo um boato nunca confirmado, a tinta com o sangue do Kiss teria ido parar por engano em qual revista?",
+   "alternativas": [
+    "Rock Scene",
+    "Archie",
+    "Sports Illustrated",
+    "Rolling Stone"
+   ],
+   "correta": 2,
+   "explicacao": "Sports Illustrated, uma revista de esporte. Ninguém confirma e ninguém desmente: é assim que boato vive para sempre. Eu que o diga."
+  },
+  {
+   "id": "q163",
+   "dificuldade": 3,
+   "categoria": "rock-mundial",
+   "pergunta": "Qual clipe do Kiss passou no Fantástico antes da primeira turnê da banda no Brasil, em 1983?",
+   "alternativas": [
+    "Rock and Roll All Nite",
+    "Love Gun",
+    "Detroit Rock City",
+    "I Love It Loud"
+   ],
+   "correta": 3,
+   "explicacao": "I Love It Loud, num domingo à noite. Na segunda-feira era o assunto do recreio."
   }
  ]
 }
