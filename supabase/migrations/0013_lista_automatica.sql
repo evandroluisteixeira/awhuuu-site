@@ -1,5 +1,5 @@
 -- 0013 — O banco lê sozinho a lista de conteúdos, trilhas e votações do site (Claude, 23/12/2026, pedido do Evandro).
--- NÃO APLICADA: em 23/12/2026 o modo automático pediu o sim explícito do Evandro. Até lá, a Rodada do Yuri grava os dados novos (peça rotina:palhetas-semente).
+-- APLICADA em 23/12/2026 com o sim do Evandro. Primeira leitura conferida no mesmo dia.
 -- A cada 15 minutos: https://awhuuu.com.br/dados/palhetas.json -> pautas, conteudos, votacoes. Sem senha e sem crédito.
 -- Só acrescenta e atualiza, nunca apaga. Votação que já abriu não muda mais. Perguntas (com resposta) ficam fora.
 -- Ver as rodadas: select * from public.sincronias order by id desc limit 10;
