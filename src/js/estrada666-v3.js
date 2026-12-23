@@ -856,7 +856,7 @@
     }
     h += '</div>';
     if (!est.continuou && !temCarona) h += '<form class="e6-go-carona" hidden novalidate>' +
-      '<p class="miudo">Quem assina o Bilhete do Lobo (grátis, toda quinta) ganha uma carona por corrida: volta de onde bateu, com os discos, e 3 s sem poder se machucar.</p>' +
+      '<p class="miudo">Quem assina o Bilhete do Lobo (grátis, toda sexta) ganha uma carona por corrida: volta de onde bateu, com os discos, e 3 s sem poder se machucar.</p>' +
       '<label for="e6-go-email">Teu e-mail</label><input id="e6-go-email" type="email" autocomplete="email" inputmode="email" placeholder="voce@exemplo.com">' +
       '<p class="e6-go-erro" aria-live="polite"></p>' +
       '<div class="e6-go-botoes"><button type="submit" class="botao" data-go="assina">Assinar o Bilhete e continuar</button><button type="button" class="botao contorno" data-go="ja">Já assino, continuar</button></div>' +
@@ -927,7 +927,7 @@
         window.AwKit.painelRanking(rk, { jogo: 'estrada-666', edicao: window.AwKit.semana(), titulo: 'Ranking da semana', unidade: 'pts', pontos: p, resultado: TRECHOS[est.tr].nome }).then(recordeMatilha);
       }
       var br = document.getElementById('e6-roleta'); if (br) br.onclick = function () { if (window.RoletaBonus) RoletaBonus.abrir(); };
-      jogoFim(document.getElementById('e6-social'), { slug: 'estrada-666', texto: 'Fiz ' + p + ' pontos na Estrada 666 do Awhuuu!. Bate?', convite: 'Bateu o recorde? Deixa teu e-mail que eu te mando o cartão do recorde em tamanho cheio. De quebra, toda quinta tem o Bilhete do Lobo, grátis.' });
+      jogoFim(document.getElementById('e6-social'), { slug: 'estrada-666', texto: 'Fiz ' + p + ' pontos na Estrada 666 do Awhuuu!. Bate?', convite: 'Bateu o recorde? Deixa teu e-mail que eu te mando o cartão do recorde em tamanho cheio. De quebra, toda sexta tem o Bilhete do Lobo, grátis.' });
     }
   }
   function comeca() {

@@ -147,13 +147,13 @@
     var luas = noites(P.h).map(function (n) { return n.ic; }).join('');
     var linkFim = alvo.cena ? '<a class="botao contorno" href="/cena/grande-florianopolis/">Conhecer a Cena da Grande Florianópolis</a>' : '<a class="botao contorno" href="/bandas/' + alvo.slug + '/">Ver a página da banda</a>';
     $('bd-fim').innerHTML = '<div class="resultado so-texto bd-res"><p class="rotulo">' + (v ? 'Acertou em ' + est.chutes.length + '.' : 'Não foi hoje.') + (est.dificil ? ' No difícil!' : '') + (destaque ? ' Sexta da Cena!' : '') + '</p><h2 class="grande">' + e_(alvo.nome) + '</h2>' +
-      '<p class="botoes">' + linkFim + ' <button type="button" class="botao" id="bd-comp">Compartilhar</button></p><p class="miudo">Amanhã tem outra. A resposta comentada da semana sai quinta, no Bilhete do Lobo.</p></div>';
+      '<p class="botoes">' + linkFim + ' <button type="button" class="botao" id="bd-comp">Compartilhar</button></p><p class="miudo">Amanhã tem outra. A resposta comentada da semana sai sexta, no Bilhete do Lobo.</p></div>';
     var t = '🐺 Banda do Dia nº ' + num + (est.dificil ? ' (difícil)' : '') + ': ' + (v ? est.chutes.length : 'X') + '/' + max() + '\n' + grade + '\n' + luas + (s.seq >= 2 ? ' ' + s.seq + ' noites seguidas' : '');
     $('bd-comp').onclick = function () {
       var bt = this, tt = t + '\n' + location.origin + location.pathname;
       if (navigator.share) navigator.share({ text: tt }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(tt).then(function () { bt.textContent = 'Copiado'; });
     };
-    if (window.jogoFim) jogoFim($('bd-social'), { slug: 'banda-do-dia', texto: t.replace(/\n/g, ' '), convite: 'Acertou ou errou, a história completa dessa banda sai comentada no Bilhete do Lobo de quinta — e a prévia da banda de amanhã também. Deixa teu e-mail: o Bilhete é grátis e chega toda quinta.' });
+    if (window.jogoFim) jogoFim($('bd-social'), { slug: 'banda-do-dia', texto: t.replace(/\n/g, ' '), convite: 'Acertou ou errou, a história completa dessa banda sai comentada no Bilhete do Lobo de sexta — e a prévia da banda de amanhã também. Deixa teu e-mail: o Bilhete é grátis e chega toda quinta.' });
   }
 
   $('bd-form').onsubmit = function (ev) {

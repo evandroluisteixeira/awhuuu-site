@@ -297,7 +297,7 @@ export default function (eleventyConfig) {
     return String(html).replace(/<h2[\s>]/g, (m) => {
       n += 1;
       if (n !== 3) return m;
-      return `<aside class="carta-meio" aria-label="${news.nome}"><p><strong>${news.nome}.</strong> Duas cartas por mês sobre rock, com as fontes no fim. Uma chega de graça no seu e-mail.</p><a class="botao" href="${news.url}/subscribe?utm_source=awhuuu&utm_medium=materia&utm_campaign=carta-meio" target="_blank" rel="noopener">Quero receber</a></aside>\n` + m;
+      return `<aside class="carta-meio" aria-label="${news.nome}"><p><strong>${news.nome}.</strong> Um bilhete do lobo toda sexta, de graça, no seu e-mail. A carta da lua cheia, com o disco do mês, é de quem assina o clube.</p><a class="botao" href="${news.url}/subscribe?utm_source=awhuuu&utm_medium=materia&utm_campaign=carta-meio" target="_blank" rel="noopener">Quero receber</a></aside>\n` + m;
     });
   });
   // Dias do ano para as páginas fixas do Neste Dia (/neste-dia/MM-DD/), uma por dia, indexáveis.

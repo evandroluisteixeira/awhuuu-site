@@ -42,7 +42,7 @@
           '<p class="jogo-fim-convite">' + esc(opts.convite || "") + "</p>" +
           '<iframe class="jogo-fim-embed" src="' + SUBSTACK_EMBED + '" title="Assinar o Bilhete do Lobo" ' +
             'width="100%" height="150" frameborder="0" scrolling="no" loading="lazy"></iframe>' +
-          '<p class="jogo-fim-nota">Grátis, toda quinta. Ao assinar, você recebe o Bilhete do Lobo e os avisos do Awhuuu! — ' +
+          '<p class="jogo-fim-nota">Grátis, toda sexta. Ao assinar, você recebe o Bilhete do Lobo e os avisos do Awhuuu! — ' +
             '<a href="' + esc(utm) + '" target="_blank" rel="noopener">ou assine direto no Substack</a>.</p>' +
         "</div>" +
         '<p class="jogo-fim-sociais">Segue a matilha: ' +

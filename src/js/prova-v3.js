@@ -139,7 +139,7 @@
     document.getElementById('pq-comp').onclick = function () {
       cartaoAwhuuu({ img: '/img/capas/hora-do-lobo.webp', rotulo: 'PROVA DO LOBO · ' + certas + ' DE ' + n, titulo: pontos + ' PONTOS', linha: frase + ' ' + selo(certas, n) + (melhorSeq >= 3 ? ' · ' + melhorSeq + ' seguidas' : ''), arquivo: 'awhuuu-prova.png', texto: txt, url: location.origin + location.pathname });
     };
-    if (window.jogoFim) jogoFim(document.getElementById('pq-social'), { slug: 'prova-do-lobo', texto: txt, convite: 'O gabarito comentado completo — e a sua entrada no placar da temporada — chegam no Bilhete do Lobo de quinta. Deixa teu e-mail: é grátis, e a próxima prova cai sobre as matérias da semana.' });
+    if (window.jogoFim) jogoFim(document.getElementById('pq-social'), { slug: 'prova-do-lobo', texto: txt, convite: 'O gabarito comentado completo — e a sua entrada no placar da temporada — chegam no Bilhete do Lobo de sexta. Deixa teu e-mail: é grátis, e a próxima prova cai sobre as matérias da semana.' });
   }
 
   // teclado: 1 a 4 respondem, Enter segue
