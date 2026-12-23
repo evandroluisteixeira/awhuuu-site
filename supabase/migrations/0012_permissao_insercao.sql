@@ -1,4 +1,4 @@
--- 0012 — Devolve a permissão de INSERT ao site (Claude, 23/12/2026). NÃO APLICADA: espera o sim do Evandro.
+-- 0012 — Devolve a permissão de INSERT ao site (Claude, 23/12/2026). APLICADA em 23/12/2026 ~03h00 (Brasília) com o sim do Evandro.
 --
 -- O que estava quebrado: as tabelas têm a política de RLS que deixa o site inserir
 -- ("partida entra", "site vota", "site insere"), mas falta o GRANT INSERT para os papéis anon e authenticated.
