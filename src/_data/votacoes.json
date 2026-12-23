@@ -1,0 +1,21 @@
+{
+  "_leia": "Votação da Pedrada do Dia (página /pauta/votar/). O banco lê esta lista sozinho a cada 15 minutos, pelo /dados/palhetas.json; depois que a votação abre, mudar aqui não muda nada no banco. Abre na sexta 9h e fecha na quinta 12h; a Redação escreve na sexta a Pedrada de domingo. Fechamento sem voto ou empatado: a Redação decide. Placar: scripts/placar_votacao.py.",
+  "votacoes": [
+    { "id": "pedrada-2027-01-10", "titulo": "Qual disco vira a Pedrada de 10 de janeiro?", "abre_em": "2026-12-23T09:00:00-03:00", "fecha_em": "2027-01-07T12:00:00-03:00", "max_votos": 3, "opcoes": [
+      { "id": "cabeca-dinossauro", "titulo": "Cabeça Dinossauro, dos Titãs (1986)", "texto": "O disco de \"Polícia\" e \"Bichos Escrotos\"." },
+      { "id": "horses", "titulo": "Horses, de Patti Smith (1975)", "texto": "A estreia da poeta que ajudou a acender o punk de Nova York." },
+      { "id": "unknown-pleasures", "titulo": "Unknown Pleasures, do Joy Division (1979)", "texto": "A estreia da banda, com a capa que virou camiseta no mundo inteiro." } ] },
+    { "id": "pedrada-2027-01-17", "titulo": "Qual disco vira a Pedrada de 17 de janeiro?", "abre_em": "2027-01-08T09:00:00-03:00", "fecha_em": "2027-01-14T12:00:00-03:00", "max_votos": 3, "opcoes": [
+      { "id": "paranoid", "titulo": "Paranoid, do Black Sabbath (1970)", "texto": "\"War Pigs\", \"Iron Man\" e a faixa-título no mesmo disco." },
+      { "id": "roots", "titulo": "Roots, do Sepultura (1996)", "texto": "O metal de Belo Horizonte encontra os Xavante." },
+      { "id": "ace-of-spades", "titulo": "Ace of Spades, do Motörhead (1980)", "texto": "Lemmy, Fast Eddie e Philthy Animal no volume máximo." } ] },
+    { "id": "pedrada-2027-01-24", "titulo": "Qual disco vira a Pedrada de 24 de janeiro?", "abre_em": "2027-01-15T09:00:00-03:00", "fecha_em": "2027-01-21T12:00:00-03:00", "max_votos": 3, "opcoes": [
+      { "id": "disintegration", "titulo": "Disintegration, do The Cure (1989)", "texto": "\"Lullaby\", \"Pictures of You\" e \"Lovesong\" na mesma noite." },
+      { "id": "juju", "titulo": "Juju, de Siouxsie and the Banshees (1981)", "texto": "O disco que abre com \"Spellbound\"." },
+      { "id": "dois", "titulo": "Dois, da Legião Urbana (1986)", "texto": "\"Tempo Perdido\", \"Eduardo e Mônica\" e \"Índios\"." } ] },
+    { "id": "pedrada-2027-01-31", "titulo": "Qual disco vira a Pedrada de 31 de janeiro?", "abre_em": "2027-01-22T09:00:00-03:00", "fecha_em": "2027-01-28T12:00:00-03:00", "max_votos": 3, "opcoes": [
+      { "id": "are-you-experienced", "titulo": "Are You Experienced, de Jimi Hendrix (1967)", "texto": "A estreia do Jimi Hendrix Experience." },
+      { "id": "secos-e-molhados", "titulo": "Secos & Molhados (1973)", "texto": "As quatro cabeças servidas à mesa e a voz de Ney Matogrosso." },
+      { "id": "ramones", "titulo": "Ramones (1976)", "texto": "Catorze músicas em menos de meia hora." } ] }
+  ]
+}

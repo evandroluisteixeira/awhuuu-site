@@ -42,7 +42,7 @@
     var nomesSelos = { "primeiro-uivo": "Primeiro uivo", "pe-na-estrada": "Pé na estrada", "lenda-da-666": "Lenda da 666", "memoria-de-lobo": "Memória de lobo", "rei-do-beco": "Rei do beco", "campeao-do-beco": "Campeão do beco", "estilista": "Estilista da Matilha", "travessia": "Travessia do deserto", "mao-quente": "Mão quente", "eleitor": "Eleitor da Copa", "profeta": "Profeta" };
     // selos de pauta (0010, Claude Duet 19/12): "pauta:<id>" vira o nome do selo da pauta
     var rotPauta = {}; (pautas || []).forEach(function (p) { rotPauta[p.id] = p.selo_rotulo; });
-    function nomeSelo(s) { return s.indexOf("pauta:") === 0 ? "Pauta " + (rotPauta[s.slice(6)] || s.slice(6)) : (nomesSelos[s] || s); }
+    function nomeSelo(s) { return s.indexOf("pauta:") === 0 ? "Trilha " + (rotPauta[s.slice(6)] || s.slice(6)) : (nomesSelos[s] || s); }
     box.innerHTML =
       '<h2 class="rotulo">Minha Matilha</h2>' +
       '<p class="chamada-pag"><b>A casa é sua, <span id="conta-nome-vitrine">' + esc(perfil.nome_exibicao) + '</span>.</b> Saldo, selos, destraves e o que a lua trouxer — guardados na sua conta.</p>' +

@@ -1,6 +1,8 @@
 ---
 layout: base.njk
 permalink: /hq/tirinhas/o-tesouro-do-draugr/
+tirinha: o-tesouro-do-draugr
+materia: /rota-666/lojas-de-discos-do-centro/
 publica: "2026-12-29T18:00:00-03:00"
 title: "O tesouro do Draugr — tirinha do Awhuuu!"
 descricao: "Tirinha Bastidor nº 1 do Awhuuu!: o Draugr, o morto que guarda os discos no fundo de um sebo do Centro de Florianópolis. Quatro quadros."
@@ -29,3 +31,4 @@ quadros:
     <p class="hq-fim"><a class="botao" href="/hq/">Conheça a equipe</a> <a class="botao contorno" href="/hq/#draugr">Quem é o Draugr</a></p>
   </div>
 </section>
+{% if palhetasConteudo.ligado %}<span data-plt-conteudo="tirinha" data-ref="tirinha:{{ tirinha }}" hidden></span>{% include "palhetas-conteudo.njk" %}{% endif %}

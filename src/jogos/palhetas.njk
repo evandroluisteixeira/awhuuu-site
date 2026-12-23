@@ -23,6 +23,12 @@ descricao: A carteira de Palhetas, a moeda dos jogos do Awhuuu!. Ganhe jogando e
 
     <h2 class="rotulo">Como ganhar</h2>
     <table class="plt-tabela">
+      {% if palhetasConteudo.ligado %}<tr><td>Ler uma <a href="/materias/">matéria</a> até o fim (com conta, uma vez por matéria)</td><td>5</td></tr>
+      <tr><td>Acertar a pergunta da matéria, quando houver (com conta)</td><td>3</td></tr>
+      <tr><td>Ouvir um <a href="/podcast/">episódio do podcast</a> no site (com conta)</td><td>8</td></tr>
+      <tr><td>Ler uma tirinha (com conta)</td><td>2</td></tr>
+      <tr><td>Trilha: matéria e episódio, ou matéria e tirinha, da mesma história (com conta)</td><td>10 e um selo</td></tr>
+      <tr><td>Abrir a <a href="/neste-dia/">Máquina do Tempo</a> (com conta, 1 por dia)</td><td>1</td></tr>{% endif %}
       <tr><td>Primeira partida em cada jogo (uma vez só)</td><td>10</td></tr>
       <tr><td>Estrada 666: corrida que passa do primeiro trecho</td><td>5 + 1 por disco, até 10</td></tr>
       <tr><td>Estrada 666: bater o seu recorde</td><td>10</td></tr>
@@ -37,6 +43,7 @@ descricao: A carteira de Palhetas, a moeda dos jogos do Awhuuu!. Ganhe jogando e
 
     <h2 class="rotulo">Onde gastar</h2>
     <table class="plt-tabela">
+      {% if palhetasConteudo.ligado %}<tr><td><a href="/pauta/votar/">Votar na próxima Pedrada do Dia</a> (com conta, até 3 votos)</td><td>5</td></tr>{% endif %}
       <tr><td>Continuar a corrida na Estrada 666 (uma vez por corrida)</td><td>15</td></tr>
       <tr><td>Capítulo do quadrinho, para sempre</td><td>45</td></tr>
       <tr><td>Ficha completa de personagem, para sempre</td><td>30</td></tr>

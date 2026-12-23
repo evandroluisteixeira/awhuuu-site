@@ -59,8 +59,8 @@
   }
   function avisoTrilha(t) {
     if (!t) return "";
-    if (t.completa) return "Trilha da pauta completa: o selo " + t.selo + " é seu" + (t.pago ? " e mais " + t.pago + " palhetas." : ".");
-    if (t.total >= 2) return "Trilha da pauta: " + t.feitos + " de " + t.total + ". Matéria, episódio e tirinha da mesma semana dão um selo.";
+    if (t.completa) return "Trilha completa: o selo " + t.selo + " é seu" + (t.pago ? " e mais " + t.pago + " palhetas." : ".");
+    if (t.total >= 2) return "Trilha: " + t.feitos + " de " + t.total + ". Complete o resto da mesma história e o selo é seu.";
     return "";
   }
   var MOTIVO = {
@@ -74,6 +74,7 @@
   function materia(box) {
     var ref = box.getAttribute("data-ref");
     var fim = document.querySelector(box.getAttribute("data-fim") || ".fontes") || box;
+    var ep = box.getAttribute("data-ep");
     var estado = { concluido: false, respondeu: false, falta: 0, aberto: Date.now() };
 
     function pinta(c, q, msg) {
@@ -85,6 +86,7 @@
         h += '<ul class="pltc-lista"><li class="' + (estado.concluido ? "feito" : "") + '">Ler até o fim: 5 palhetas' +
              (estado.concluido ? " · feito" : " · desça até as fontes") + '</li>' +
              (q ? '<li class="' + (estado.respondeu ? "feito" : "") + '">Acertar a pergunta: 3 palhetas' + (estado.respondeu ? " · respondida" : "") + '</li>' : "") +
+             (ep ? '<li><a href="/podcast/">Ouvir o ep. ' + esc(ep) + ', da mesma história</a>: 8 palhetas. Os dois juntos dão o selo e mais 10</li>' : "") +
              '</ul>';
       }
       if (q) {
@@ -99,6 +101,7 @@
         h += '</form>';
       }
       if (msg) h += '<p class="miudo">' + esc(msg) + '</p>';
+      h += '<p class="miudo">Onde gastar: <a href="/pauta/votar/">vote no próximo disco da Pedrada</a>.</p>';
       box.innerHTML = h;
       Array.prototype.forEach.call(box.querySelectorAll(".pltc-op"), function (b) {
         b.onclick = function () { responde(c, q, +b.getAttribute("data-i")); };
@@ -161,7 +164,7 @@
       rpc(cli, "concluir_conteudo", { p_ref: ref }).then(function (r) {
         if (r.motivo === "cedo-demais") { pedido = false; return; } // pulou para o fim: o servidor não aceita, tenta de novo mais tarde
         if (r.pago) aviso("+" + r.pago + " palhetas", "Ouviu o episódio");
-        var t = avisoTrilha(r.trilha); if (t) setTimeout(function () { aviso(r.trilha.completa ? "Selo novo" : "Trilha da pauta", t); }, 1500);
+        var t = avisoTrilha(r.trilha); if (t) setTimeout(function () { aviso(r.trilha.completa ? "Selo novo" : "Trilha", t); }, 1500);
       }).catch(function () { pedido = false; });
     });
   }
@@ -176,7 +179,7 @@
         setTimeout(function () {
           rpc(c, "concluir_conteudo", { p_ref: ref }).then(function (r) {
             if (r.pago) aviso("+" + r.pago + " palhetas", "Leu a tirinha da semana");
-            var t = avisoTrilha(r.trilha); if (t) setTimeout(function () { aviso(r.trilha.completa ? "Selo novo" : "Trilha da pauta", t); }, 1500);
+            var t = avisoTrilha(r.trilha); if (t) setTimeout(function () { aviso(r.trilha.completa ? "Selo novo" : "Trilha", t); }, 1500);
           }).catch(function () {});
         }, (a.falta_s + 1) * 1000);
       }).catch(function () {});
