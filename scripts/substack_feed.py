@@ -23,7 +23,7 @@ SITE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
 URL = (sys.argv[2] if len(sys.argv) > 2 else "https://awhuuu.com.br").rstrip("/")
 TIRAR = [
     "form", "script", "style", "noscript",
-    "section.news", "section.clube-chamada", ".compartilhar", ".compartilhe",
+    "link", "section.pltc", "section.news", "section.clube-chamada", ".compartilhar", ".compartilhe",
     "nav.navega", ".pular", ".news-nota", ".comp-copiar", ".comp-nativo",
 ]
 

@@ -1,0 +1,16 @@
+---
+layout: base.njk
+title: "Vote na pauta da semana que vem"
+descricao: "Toda sexta, três histórias disputam a semana seguinte do Awhuuu!. Quem tem palhetas escolhe qual sai."
+---
+{#- Claude Duet, 19/12/2026. RAMO DE TESTE: só é gerada com palhetasConteudo.ligado (ver pauta-voto.11tydata.js). #}
+<section class="secao" style="border-top:0">
+  <div class="faixa">
+    <p class="rotulo">Pauta da semana</p>
+    <h1 class="titulo-pag">Qual história sai na semana que vem?</h1>
+    <p class="chamada-pag">Toda sexta de manhã, três histórias disputam a semana seguinte. A mais votada vira a matéria da semana.</p>
+    <div id="pauta-voto" class="pltc"><p class="miudo">Carregando a votação…</p></div>
+  </div>
+</section>
+{% include "palhetas-conteudo.njk" %}
+<script defer src="/js/pauta-voto.js?v={{ versao }}"></script>

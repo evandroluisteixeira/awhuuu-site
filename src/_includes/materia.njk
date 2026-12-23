@@ -99,6 +99,9 @@ layout: base.njk
     </section>
     {% endif %}
 
+    {% if palhetasConteudo.ligado %}<section class="pltc" data-plt-conteudo="materia" data-ref="materia:{{ page.url }}" aria-label="Palhetas desta matéria"></section>
+    {% include "palhetas-conteudo.njk" %}{% endif %}
+
     {%- set clubeOrigem = "pedrada" if editoria == "pedrada-do-dia" else "materia" %}
     {%- set clubeTexto = clube.campanha.pedrada if editoria == "pedrada-do-dia" else clube.campanha.materia %}
     {% include "clube-chamada.njk" %}

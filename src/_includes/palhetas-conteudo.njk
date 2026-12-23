@@ -1,0 +1,6 @@
+{%- if palhetasConteudo.ligado %}
+<link rel="stylesheet" href="/css/palhetas-conteudo.css?v={{ versao }}">
+<script>window.AW_SUPABASE=window.AW_SUPABASE||{url:{{ clube.formulario.supabase_url | dump | safe }},chave:{{ clube.formulario.chave_publica | dump | safe }}};
+if(/[?&]previa-palhetas=1/.test(location.search))document.write('<script src="/js/palhetas-conteudo-previa.js?v={{ versao }}"><\/script>');</script>
+<script defer src="/js/palhetas-conteudo.js?v={{ versao }}"></script>
+{%- endif %}

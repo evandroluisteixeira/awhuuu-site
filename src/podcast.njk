@@ -18,7 +18,7 @@ descricao: "O Morto-Vivo conta as histórias das matérias do Awhuuu!: bares, di
       {% if ep.capa %}<img src="{{ ep.capa }}" alt="Capa do episódio {{ ep.numero }}" width="140" height="140" loading="lazy">{% endif %}
       <h3>Ep. {{ ep.numero }} — {{ ep.titulo }}</h3>
       <p>{{ ep.descricao }}</p>
-      <audio controls preload="none" src="{{ ep.audio }}"></audio>
+      <audio controls preload="none" src="{{ ep.audio }}"{% if palhetasConteudo.ligado %} data-plt-conteudo="episodio" data-ref="episodio:{{ ep.numero }}"{% endif %}></audio>
       <p><a href="{{ ep.materia }}">Ler a matéria completa</a></p>
     </article>
     {% endfor %}
@@ -26,3 +26,4 @@ descricao: "O Morto-Vivo conta as histórias das matérias do Awhuuu!: bares, di
     {% include "clube-chamada.njk" %}
   </div>
 </section>
+{% include "palhetas-conteudo.njk" %}
