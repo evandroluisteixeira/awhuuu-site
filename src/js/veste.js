@@ -138,8 +138,19 @@
   document.getElementById("vm-de-novo").onclick = function () { livre = false; novaRodada(); };
   document.getElementById("vm-livre").onclick = function () { livre = true; fim.style.display = "none"; btnConf.style.display = "none"; missao(); };
   var br = document.getElementById("vm-roleta"); if (br) br.onclick = function () { if (window.RoletaBonus) RoletaBonus.abrir(); };
+  // 23/12/2026 [Yuri]: o cartão do look usa o mesmo cartão dos outros jogos (cartao.js: Stories 1080x1920,
+  // Compartilhar, Baixar e Copiar texto). Sem o cartao.js, fica o cartão antigo, só para baixar.
   document.getElementById("vm-cartao").onclick = function () {
-    var l = P().looks[atual], im = new Image();
+    var l = P().looks[atual];
+    if (window.cartaoAwhuuu) {
+      var res = (fim.style.display === "block" && !livre) ? " Rodada: " + acertos + " de 3 looks certos." : "";
+      cartaoAwhuuu({ img: l.img, rotulo: "VESTE A MATILHA · LOOK " + l.nome.toUpperCase(), titulo: P().nome,
+        linha: l.desc + res, arquivo: "veste-a-matilha-" + P().id + "-" + l.id + ".png",
+        texto: "Montei o look " + l.nome + " de " + P().nome.charAt(0) + P().nome.slice(1).toLowerCase() + " na Veste a Matilha do Awhuuu!." + res + " Monta o teu:",
+        url: location.origin + location.pathname });
+      return;
+    }
+    var im = new Image();
     im.onload = function () {
       var c = document.createElement("canvas"); c.width = 1080; c.height = 1350;
       var x = c.getContext("2d");
