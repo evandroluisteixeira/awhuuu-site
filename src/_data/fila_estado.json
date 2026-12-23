@@ -1053,6 +1053,11 @@
    "situacao": "no_buffer",
    "buffer": "6b2b624026d3a0dbe56c5908",
    "em": "2026-12-23T02:55-03:00"
+  },
+  "achado:david-bowie-ziggy-stardust:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b2bc7c02ab7af1bfccac669",
+   "em": "2026-12-23T10:08-03:00"
   }
  }
 }
