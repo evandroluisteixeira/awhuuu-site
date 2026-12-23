@@ -265,7 +265,7 @@
     var box = document.getElementById('e6-fim');
     if (box && window.jogoFim) {
       box.innerHTML = '<p class="botoes e6-ponte"><a class="botao" href="/jogos/banda-do-dia/">Jogar a Banda do Dia de hoje</a> <a class="botao contorno" href="/cena/grande-florianopolis/">Conhecer os lugares de verdade, na Cena</a></p><div id="e6-social"></div>';
-      jogoFim(document.getElementById('e6-social'), { slug: 'estrada-666', texto: 'Fiz ' + p + ' pontos na Estrada 666 do Awhuuu!. Bate?', convite: 'Bateu o recorde? Deixa teu e-mail que eu te mando o cartão do recorde em tamanho cheio — e quando abrir a temporada nova da Estrada, com os marcos da Cena de verdade, você é o primeiro a saber. De quebra, toda sexta tem o Bilhete do Lobo, grátis.' });
+      jogoFim(document.getElementById('e6-social'), { slug: 'estrada-666', texto: 'Fiz ' + p + ' pontos na Estrada 666 do Awhuuu!. Bate?', convite: 'Bateu o recorde? O cartão você baixa aqui mesmo. E toda sexta tem o Bilhete do Lobo, grátis, no teu e-mail, com o que saiu no site, os shows do fim de semana e os achados da semana.' });
     }
   }
   function comeca() {

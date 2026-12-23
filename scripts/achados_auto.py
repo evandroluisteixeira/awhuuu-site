@@ -127,9 +127,9 @@ def montar(c, dia, n):
     it, o, b = c["item"], c["oferta"], c["banda"]
     fmt = "CD" if c["fmt"] == "cd" else "Vinil"
     ano = it.get("ano")
-    if c["primeiro"] and ano:
-        detalhe = f"{fmt} · o primeiro disco, de {ano}"
-    elif ano:
+    # nunca dizer "o primeiro disco": o "primeiro" daqui é só o mais antigo do nosso catálogo
+    # (Led Zeppelin II e Strange Days saíram errados assim; corrigido em 23/12/2026)
+    if ano:
         detalhe = f"{fmt} · disco de {ano}"
     else:
         detalhe = fmt

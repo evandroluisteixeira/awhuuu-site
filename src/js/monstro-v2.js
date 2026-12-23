@@ -151,7 +151,7 @@
       if (navigator.share) { navigator.share({ text: textoComp, url: urlDesafio }).catch(function () {}); return; }
       if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { bt.textContent = 'Link copiado'; setTimeout(function () { bt.textContent = TX.botao; }, 2500); }).catch(function () {});
     };
-    if (window.jogoFim) jogoFim(document.getElementById('mq-social'), { slug: 'qual-monstro', texto: textoComp, url: urlDesafio, convite: 'Quer o cartão do seu monstro em tamanho cheio, pra postar nos Stories? E a prévia da Ficha da Criatura dele, quando ela sair no Clube? Deixa teu e-mail no Bilhete do Lobo — grátis, toda quinta.' });
+    if (window.jogoFim) jogoFim(document.getElementById('mq-social'), { slug: 'qual-monstro', texto: textoComp, url: urlDesafio, convite: 'Gostou do seu monstro? O cartão pra postar nos Stories você baixa aqui mesmo. E o Bilhete do Lobo chega toda sexta, de graça, no teu e-mail, com o que saiu no site, os shows do fim de semana e os achados da semana.' });
     var h = box.querySelector('h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus(); }
   }
 

@@ -109,7 +109,7 @@ Antes de dar vinil, pergunte (com jeito) se a pessoa tem onde tocar. Se não tiv
 
 ## O presente que chega por e-mail
 
-Para quem deixou tudo para a véspera: a [assinatura de presente da Carta do Lobo](https://awhuuu.substack.com/subscribe?gift=true). São dois textos longos por mês sobre rock, com as fontes no fim. Custa **R$ 24,90 por mês ou R$ 249 por ano**. Na **Primeira Fila** (R$ 490 por ano), a pessoa presenteada ainda recebe em casa a camiseta do lobo, no tamanho dela: a gente pede o endereço por e-mail depois da assinatura.
+Para quem deixou tudo para a véspera: a [assinatura de presente do Clube da Lua Cheia](https://awhuuu.substack.com/subscribe?gift=true). Todo mês, na noite de lua cheia, chega um disco dissecado faixa a faixa, com a playlist, o pôster do mês e os shows que vêm por aí. A HQ e o podcast chegam antes de sair no site. A primeira lua cheia do clube é 22 de janeiro. Custa **R$ 24,90 por mês ou R$ 249 por ano**. Na **Primeira Fila** (R$ 490 por ano), a pessoa presenteada ainda recebe em casa a camiseta do lobo, no tamanho dela: a gente pede o endereço por e-mail depois da assinatura.
 
 Chega na hora, não tem frete e não tem tamanho errado.
 

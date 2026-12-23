@@ -927,7 +927,7 @@
         window.AwKit.painelRanking(rk, { jogo: 'estrada-666', edicao: window.AwKit.semana(), titulo: 'Ranking da semana', unidade: 'pts', pontos: p, resultado: TRECHOS[est.tr].nome }).then(recordeMatilha);
       }
       var br = document.getElementById('e6-roleta'); if (br) br.onclick = function () { if (window.RoletaBonus) RoletaBonus.abrir(); };
-      jogoFim(document.getElementById('e6-social'), { slug: 'estrada-666', texto: 'Fiz ' + p + ' pontos na Estrada 666 do Awhuuu!. Bate?', convite: 'Bateu o recorde? Deixa teu e-mail que eu te mando o cartão do recorde em tamanho cheio. De quebra, toda sexta tem o Bilhete do Lobo, grátis.' });
+      jogoFim(document.getElementById('e6-social'), { slug: 'estrada-666', texto: 'Fiz ' + p + ' pontos na Estrada 666 do Awhuuu!. Bate?', convite: 'Bateu o recorde? O cartão você baixa aqui mesmo. E toda sexta tem o Bilhete do Lobo, grátis, no teu e-mail, com o que saiu no site, os shows do fim de semana e os achados da semana.' });
     }
   }
   function comeca() {

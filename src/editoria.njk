@@ -27,7 +27,7 @@ eleventyComputed:
     {% if lista.length %}
     <div class="lista">{% for m in lista %}{{ cartao(m, editorias) }}{% endfor %}</div>
     {% else %}
-    <p class="vazio">{% if ed.ativa %}A primeira matéria desta editoria está a caminho.{% else %}Esta editoria abre em breve.{% endif %}</p>
+    <p class="vazio">{% if ed.ativa %}A primeira matéria desta editoria está a caminho.{% else %}Editoria sem data: só abre quando o lobo sair para ver um show e voltar com história.{% endif %}</p>
     {% endif %}
   </div>
 </section>
