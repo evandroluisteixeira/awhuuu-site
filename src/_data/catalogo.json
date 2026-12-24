@@ -379,6 +379,13 @@
     {
      "rotulo": "CD",
      "url": "https://meli.la/1Deee1a"
+    },
+    {
+     "rotulo": "CD",
+     "preco": "R$ 149,90",
+     "precos_em": "24/12/2026",
+     "url": "https://meli.la/1EcDVGF",
+     "vendedor": "HARMONIA VINTAGE"
     }
    ],
    "banda": "ira"
@@ -1187,6 +1194,14 @@
      "precos_em": "24/12/2026",
      "url": "https://s.shopee.com.br/A00LD4dHcW",
      "vendedor": "Infohot"
+    },
+    {
+     "rotulo": "Vinil importado dos EUA, mais imposto",
+     "preco": "R$ 284,44",
+     "precos_em": "24/12/2026",
+     "url": "https://meli.la/27HbnTU",
+     "vendedor": "USPRIME STORE",
+     "aviso": "Compra internacional: vem dos Estados Unidos, com prazo maior. O imposto de importação não está neste preço e é cobrado junto, no pagamento."
     }
    ]
   },
@@ -1200,6 +1215,98 @@
      "precos_em": "24/12/2026",
      "url": "https://s.shopee.com.br/4VfOfO13XN",
      "vendedor": "Majestic Records"
+    },
+    {
+     "rotulo": "Vinil",
+     "preco": "R$ 295",
+     "precos_em": "24/12/2026",
+     "url": "https://meli.la/1BgqPSE",
+     "vendedor": "EDEZIOFELIPEDEBARROSMELO"
+    }
+   ]
+  },
+  {
+   "id": "kiss-alive-iii",
+   "so_ofertas": true,
+   "ofertas": [
+    {
+     "rotulo": "CD, lacrado",
+     "preco": "R$ 255",
+     "precos_em": "24/12/2026",
+     "url": "https://meli.la/2QmMcKr",
+     "vendedor": "PRODUTOSECOMPANHIA"
+    }
+   ]
+  },
+  {
+   "id": "raul-seixas-documento",
+   "so_ofertas": true,
+   "ofertas": [
+    {
+     "rotulo": "CD, lacrado",
+     "preco": "R$ 163",
+     "precos_em": "24/12/2026",
+     "url": "https://meli.la/2rQWNqD",
+     "vendedor": "EUFONIADISCOS"
+    },
+    {
+     "rotulo": "Vinil",
+     "preco": "R$ 376,40",
+     "precos_em": "24/12/2026",
+     "url": "https://meli.la/1se3UYS",
+     "vendedor": "NAGARAGEMDISCOS"
+    }
+   ]
+  },
+  {
+   "id": "nirvana-cardiga-verde-de-botao",
+   "so_ofertas": true,
+   "ofertas": [
+    {
+     "rotulo": "Tricô verde · modelagem feminina, tamanho único 36-44",
+     "preco": "R$ 42,90",
+     "precos_em": "24/12/2026",
+     "url": "https://meli.la/1UHNvYD",
+     "vendedor": "FEITOCOMFIOS"
+    }
+   ]
+  },
+  {
+   "id": "queen-queen",
+   "so_ofertas": true,
+   "ofertas": [
+    {
+     "rotulo": "Vinil remasterizado",
+     "preco": "R$ 299",
+     "precos_em": "24/12/2026",
+     "url": "https://meli.la/2g1DXb4",
+     "vendedor": "ROSSETI DISCOS"
+    }
+   ]
+  },
+  {
+   "id": "led-zeppelin-led-zeppelin-ii",
+   "so_ofertas": true,
+   "ofertas": [
+    {
+     "rotulo": "Vinil 180 g, lacrado",
+     "preco": "R$ 375",
+     "precos_em": "24/12/2026",
+     "url": "https://meli.la/2nVWadB",
+     "vendedor": "bobdiscos"
+    }
+   ]
+  },
+  {
+   "id": "led-zeppelin-led-zeppelin-iii",
+   "so_ofertas": true,
+   "ofertas": [
+    {
+     "rotulo": "Vinil, capa dupla",
+     "preco": "R$ 419",
+     "precos_em": "24/12/2026",
+     "url": "https://meli.la/1V7okMB",
+     "vendedor": "STONESPLANETRECORDS"
     }
    ]
   }
