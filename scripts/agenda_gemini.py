@@ -149,7 +149,9 @@ FORA_DO_ROCK = ("britney", "michael jackson", "mj the show", "tinder", "cringe",
                 # 13/12: entraram na agenda e não eram rock
                 "stand up", "stand-up", "comedy", "comédia", "humor", "só toca pop", "so toca pop", "justin", "coldplay",
                 "adele", "reginaldo rossi", "belchior", "belchian", "jazz", "lô borges", "lo borges", "hip hop", "hip-hop",
-                "rap ", "trap", "r&b", "reggaeton", "pop anos 2000", "eletrônic", "eletronic", "techno", "house music")
+                "rap ", "trap", "r&b", "reggaeton", "pop anos 2000", "eletrônic", "eletronic", "techno", "house music",
+                # 24/12: soprano lírica, noite de DJ, evento sem casa nem gênero confirmado
+                "carmen monarcha", "theuzzo", "bardo e fada", "camp unity")
 ENDERECO = re.compile(r"(rua|r\.|av\.|av|avenida|alameda|rodovia|estrada|travessa|praça|servidão)(\s|$)", re.I)
 
 
