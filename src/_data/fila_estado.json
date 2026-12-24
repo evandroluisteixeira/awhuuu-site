@@ -1103,6 +1103,11 @@
    "situacao": "no_buffer",
    "buffer": "6b2c6b5f19ced2050a8123eb",
    "em": "2026-12-23T21:46-03:00"
+  },
+  "achado:david-bowie-aladdin-sane-cd:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b2cf4bdcf4001168b6eae68",
+   "em": "2026-12-24T07:32-03:00"
   }
  }
 }
