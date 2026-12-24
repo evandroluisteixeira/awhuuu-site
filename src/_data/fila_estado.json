@@ -1083,6 +1083,26 @@
    "situacao": "no_buffer",
    "buffer": "6b2c2ab519ced2050a6b3db1",
    "em": "2026-12-23T17:10-03:00"
+  },
+  "avulso:20261226T1900:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b2c6b5d19ced2050a8123e9",
+   "em": "2026-12-23T21:46-03:00"
+  },
+  "materia:fruto-proibido:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b2c6b5dfd474052d2922498",
+   "em": "2026-12-23T21:46-03:00"
+  },
+  "materia:lojas-de-discos-do-centro:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b2c6b5e2880381f19249ec5",
+   "em": "2026-12-23T21:46-03:00"
+  },
+  "materia:paul-is-dead:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b2c6b5f19ced2050a8123eb",
+   "em": "2026-12-23T21:46-03:00"
   }
  }
 }
