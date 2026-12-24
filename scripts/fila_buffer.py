@@ -40,6 +40,7 @@ ORG = "6b06eba7e9318a348b74c223"
 CANAIS = {"instagram": "6b06ecd68541f09ecb9d8ebf", "facebook": "6b12df298541f09ecb44c72b", "tiktok": "6b06edc68541f09ecb9d9c42"}
 LIMITE_BUFFER = 10          # posts agendados ao mesmo tempo, por rede, no plano grátis
 FOLGA_MIN = 10              # só agenda o que sai daqui a pelo menos 10 minutos
+TROCA_HORAS = 24           # Buffer cheio: pendente que sai em até 24 h troca com o mais distante (que sai 24 h ou mais depois dele)
 BRT = dt.timezone(dt.timedelta(hours=-3))
 EDITORIAS = {"rota-666": "Rota 666", "hora-do-lobo": "Hora do Lobo", "mondo-bizarro": "Mondo Bizarro",
              "as-imortais": "As Imortais", "remendo": "Remendo", "fita-gasta": "Fita Gasta", "pedrada-do-dia": "Pedrada do Dia",
@@ -320,6 +321,36 @@ def criar(chave, item):
     return r["post"]["id"]
 
 
+def trocas(pendentes, feitos, por_id, vagas, ag, t0):
+    """Pares (entra, sai) para as redes sem vaga. Só para pendente das próximas TROCA_HORAS horas, e só tira post
+    que este robô agendou, que ainda está no Buffer com a hora da fila (não mexido à mão) e que sai bem depois."""
+    no_buffer = {p["id"]: p for p in ag}
+    livres, usados, pares = dict(vagas), set(), []
+    for i in pendentes:
+        r, q = i["rede"], dt.datetime.fromisoformat(i["quando"])
+        if q > t0 + dt.timedelta(hours=TROCA_HORAS):
+            break
+        if livres.get(r, 0) > 0:
+            livres[r] -= 1
+            continue
+        cand = []
+        for pid, e in feitos.items():
+            o = por_id.get(pid)
+            if not o or o["rede"] != r or pid in usados or e.get("situacao") != "no_buffer" or e.get("buffer") not in no_buffer:
+                continue
+            qo = dt.datetime.fromisoformat(o["quando"])
+            hb = no_buffer[e["buffer"]].get("dueAt")
+            if not hb or abs((dt.datetime.fromisoformat(hb.replace("Z", "+00:00")) - qo).total_seconds()) > 60:
+                continue
+            if qo > q + dt.timedelta(hours=TROCA_HORAS):
+                cand.append((qo, pid))
+        if cand:
+            sai = max(cand)[1]
+            usados.add(sai)
+            pares.append((i["id"], sai))
+    return pares
+
+
 def resumo(linha):
     print(linha)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
@@ -388,6 +419,21 @@ def main():
             if r:
                 vagas[r] -= 1
         resumo("Buffer, vagas por rede: " + ", ".join(f"{r} {max(0, v)}" for r, v in vagas.items()))
+        # 24/12: Buffer cheio e um pendente que sai logo (Último Bonde, montado na quinta): o post mais distante
+        # da mesma rede, posto pelo próprio robô, cede a vaga e volta sozinho quando abrir outra.
+        for novo, sai in trocas(pendentes, feitos, por_id, vagas, ag, t0):
+            if "--simular" in args:
+                resumo(f"- (simulação) troca de vaga: sai {sai}, entra {novo}")
+                vagas[por_id[novo]["rede"]] += 1
+                continue
+            try:
+                apagar(chave, feitos[sai]["buffer"])
+            except Exception as ex:
+                resumo(f"- ERRO na troca de vaga de {sai}: {str(ex)[:200]}")
+                continue
+            del feitos[sai]
+            vagas[por_id[novo]["rede"]] += 1
+            resumo(f"- troca de vaga: {sai} volta para a fila, entra {novo}")
         escolhidos = []
         for i in pendentes:
             if vagas.get(i["rede"], 0) > 0:
