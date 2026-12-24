@@ -1746,28 +1746,6 @@
   ],
   "led-zeppelin": [
    {
-    "id": "led-zeppelin-led-zeppelin-ii",
-    "banda": "led-zeppelin",
-    "disco": "Led Zeppelin II",
-    "ano": "1969",
-    "nome": "Led Zeppelin II (1969)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-train-train-does-led-zeppelin-ii-warner-music/maiadiscdistribuidoracdsdvs/16029046665/ede52b3bcf92013efc089f0843eb87db.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 68,00",
-      "preco_pix": "",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-train-train-does-led-zeppelin-ii-warner-music/p/gcakc32de7/ms/comu/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "DOIS AMIGOS CDS",
-      "nota_vendedor": 5,
-      "anuncio": "Cd Train  Train Does Led Zeppelin II"
-     }
-    ]
-   },
-   {
     "id": "led-zeppelin-led-zeppelin-iii",
     "banda": "led-zeppelin",
     "disco": "Led Zeppelin III",
