@@ -10532,6 +10532,95 @@
       "foto_fonte": "https://rifferama.com/guarda-volumes-e-o-bau-de-vontades-da-parafuso-silvestre/"
     },
     {
+      "nome": "Primavera nos Dentes",
+      "slug": "primavera-nos-dentes",
+      "tipo": "banda",
+      "cena": "cena local",
+      "pais": "Brasil",
+      "cidade": "Biguaçu (SC)",
+      "inicio": "1989",
+      "fim": "",
+      "estilos": [
+        "rock",
+        "blues rock",
+        "rock brasileiro"
+      ],
+      "texto": "Banda de Biguaçu, na Grande Florianópolis, formada em 1989. O primeiro show foi na praia de Palmas, em Governador Celso Ramos, durante uma etapa do Campeonato Catarinense de motocross. O som mistura rock com blues, samba e baião, com a percussão na frente e a gaita de Nei da Berta em conversa com a voz de Joe Ramos. Nos anos 90 a banda tocou no Skol Garage Band, em São Paulo, teve \"Psicomato\" na coletânea da Sony Music, viu o clipe de \"Capitão do Barco\" passar na MTV e venceu, em 1999, o concurso do programa Ultrasom.\n\nEm 2001 gravou Bola Azul e parou no mesmo ano, sem divulgar o disco. O documentário Vagabundos, de Sidney Kair, juntou os integrantes de novo em 2011, e o EP Olhos da Rua (2013), pago com a ajuda do público, marcou a volta. Depois vieram o show de 30 anos no Teatro Álvaro de Carvalho (2019), o palco dividido com a Camerata Florianópolis (2022), os singles \"Humanos\" e \"Cerveja\" (2022), a gravação ao vivo com a orquestra (2023) e \"Essa Tal Situação\" (2024). Em outubro de 2026 a banda ganhou um episódio do programa Palco SC.",
+      "site": "",
+      "instagram": "https://www.instagram.com/bandaprimaveranosdentes/",
+      "youtube": "",
+      "youtube_canal": "",
+      "spotify": "https://open.spotify.com/artist/0VAsfo2Mnk9vDqfcMzmUni",
+      "bandcamp": "https://primaveranosdentes.bandcamp.com/",
+      "foto": "",
+      "foto_credito": "",
+      "nomes_na_agenda": [
+        "Banda Primavera nos Dentes"
+      ],
+      "musicbrainz": "",
+      "wikidata": "",
+      "ativa": true,
+      "foto_url": "",
+      "integrantes": [
+        {
+          "nome": "Joe Ramos",
+          "funcao": "voz e percussão",
+          "desde": "",
+          "ate": ""
+        },
+        {
+          "nome": "Nei da Berta (Sergio Coelho)",
+          "funcao": "voz e gaita",
+          "desde": "",
+          "ate": ""
+        },
+        {
+          "nome": "Marcio Pacher",
+          "funcao": "guitarra",
+          "desde": "",
+          "ate": ""
+        },
+        {
+          "nome": "Dudu Wagner",
+          "funcao": "baixo",
+          "desde": "",
+          "ate": ""
+        },
+        {
+          "nome": "Richard Bondan",
+          "funcao": "bateria",
+          "desde": "",
+          "ate": ""
+        }
+      ],
+      "discografia": [
+        {
+          "titulo": "O Parto",
+          "ano": "1997"
+        },
+        {
+          "titulo": "Bola Azul",
+          "ano": "2001"
+        },
+        {
+          "titulo": "Olhos da Rua",
+          "ano": "2013"
+        },
+        {
+          "titulo": "Primavera nos Dentes & Camerata Florianópolis ao Vivo",
+          "ano": "2023"
+        }
+      ],
+      "logo": "",
+      "logo_fonte": "",
+      "logo_licenca": "",
+      "logo_fundo": "",
+      "pais_iso": "BR",
+      "escala": "cena local",
+      "selo": "",
+      "foto_fonte": ""
+    },
+    {
       "nome": "Os Paralamas do Sucesso",
       "slug": "os-paralamas-do-sucesso",
       "tipo": "banda",
