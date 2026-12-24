@@ -649,7 +649,9 @@
    "ofertas": [
     {
      "rotulo": "Coturno",
-     "preco": "R$ 79,90", "precos_em": "11/12/2026", "url": "https://s.shopee.com.br/8VAs0lpB4Q"
+     "preco": "R$ 79,90",
+     "precos_em": "11/12/2026",
+     "url": "https://s.shopee.com.br/8VAs0lpB4Q"
     }
    ]
   },
@@ -660,7 +662,9 @@
    "ofertas": [
     {
      "rotulo": "Choker",
-     "preco": "R$ 17,99", "precos_em": "11/12/2026", "url": "https://s.shopee.com.br/9078bgnH3T"
+     "preco": "R$ 17,99",
+     "precos_em": "11/12/2026",
+     "url": "https://s.shopee.com.br/9078bgnH3T"
     }
    ]
   },
@@ -1038,6 +1042,78 @@
     {
      "rotulo": "Choker",
      "url": "https://meli.la/1P2M7Xb"
+    }
+   ]
+  },
+  {
+   "id": "squier-debut-precision-bass",
+   "nome": "Baixo Squier Debut Precision Bass, 4 cordas",
+   "imagem": "https://a-static.mlcdn.com.br/500x500/contrabaixo-fender-squier-debut-precision-bass-lrl-wpg-preto/aserenata/030200400147794/adcdac2d84ff15d9b95b57097c648d10.jpeg",
+   "ofertas": [
+    {
+     "rotulo": "Baixo",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/contrabaixo-fender-squier-debut-precision-bass-lrl-wpg-preto/p/ba47g6edea/im/cobx/",
+     "vendedor": "A Serenata"
+    }
+   ]
+  },
+  {
+   "id": "yamaha-trbx174",
+   "nome": "Baixo Yamaha TRBX174, 4 cordas",
+   "imagem": "https://a-static.mlcdn.com.br/500x500/contrabaixo-de-4-cordas-yamaha-trbx174-preto/aserenata/030200400112255/60b253b2fb5804b2950d72197378822b.jpeg",
+   "ofertas": [
+    {
+     "rotulo": "Baixo",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/contrabaixo-de-4-cordas-yamaha-trbx174-preto/p/jd753g40eg/im/cobx/",
+     "vendedor": "A Serenata"
+    }
+   ]
+  },
+  {
+   "id": "sheldon-bss180",
+   "nome": "Cubo para baixo Sheldon BSS180, 18 W",
+   "imagem": "https://a-static.mlcdn.com.br/500x500/cubo-amplificador-sheldon-bss180-para-contrabaixo-18w-rms/supersonora/7724443998/77935bb807db81d5f6585dd1de6e8a5f.jpeg",
+   "ofertas": [
+    {
+     "rotulo": "Cubo",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/cubo-amplificador-sheldon-bss180-para-contrabaixo-18w-rms/p/jcfbc63abg/im/ampv/",
+     "vendedor": "Super Sonora"
+    }
+   ]
+  },
+  {
+   "id": "cordas-baixo-nig-n740",
+   "nome": "Cordas NIG N740 para baixo de 4 cordas (.045 a .100)",
+   "imagem": "https://a-static.mlcdn.com.br/500x500/encordoamento-nig-contrabaixo-045-100-4-cordas-escala-longa-34-864mm-n740-h-7-25/masterdigitalecommerce/59942-50001/f45401972e27d94819b3b170fd85519b.jpeg",
+   "ofertas": [
+    {
+     "rotulo": "Cordas",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/encordoamento-nig-contrabaixo-045-100-4-cordas-escala-longa-34-864mm-n740-h-7-25/p/geaj35jfka/im/cobc/",
+     "vendedor": "Master Digital"
+    }
+   ]
+  },
+  {
+   "id": "cabo-santo-angelo-ninja-457",
+   "nome": "Cabo Santo Angelo Ninja P10, 4,57 m, ponta em L",
+   "imagem": "https://a-static.mlcdn.com.br/500x500/cabo-santo-angelo-guitarra-p10-mono-p10-mono-020mm-ninja-cable-15ft-457m-em-l/masterdigitalecommerce/58776-49973/04caf53b286adce19f4f4c478065016d.jpeg",
+   "ofertas": [
+    {
+     "rotulo": "Cabo",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/cabo-santo-angelo-guitarra-p10-mono-p10-mono-020mm-ninja-cable-15ft-457m-em-l/p/hhk046j3h6/ea/cbau/",
+     "vendedor": "Master Digital"
+    }
+   ]
+  },
+  {
+   "id": "correia-basso-voltage",
+   "nome": "Correia Basso Voltage, para baixo e guitarra",
+   "imagem": "https://a-static.mlcdn.com.br/500x500/correia-basso-pop-art-voltage-violao-guitarra-contra-baixo-cavaco/grupotk/sf356/73f5492d93debdc4f5106a7e2df86f3b.jpeg",
+   "ofertas": [
+    {
+     "rotulo": "Correia",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/correia-basso-pop-art-voltage-violao-guitarra-contra-baixo-cavaco/p/gg2h85c140/im/crns/",
+     "vendedor": "Grupo TK"
     }
    ]
   }
