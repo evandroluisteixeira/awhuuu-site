@@ -15,7 +15,10 @@ F = pathlib.Path('/tmp/fonts')
 F.mkdir(exist_ok=True)
 import urllib.request
 for f in ['anton/Anton-Regular.ttf', 'sairastencilone/SairaStencilOne-Regular.ttf', 'spacemono/SpaceMono-Regular.ttf', 'spacemono/SpaceMono-Bold.ttf']:
-    if not (F/f.split('/')[1]).exists():
+    local = repo / 'ferramentas/arte/fontes' / f.split('/')[1]  # 24/12: a do repositório primeiro (o GitHub respondeu 429 e o robô caiu)
+    if local.exists():
+        (F/local.name).write_bytes(local.read_bytes())
+    elif not (F/f.split('/')[1]).exists():
         urllib.request.urlretrieve('https://raw.githubusercontent.com/google/fonts/main/ofl/' + f, F/f.split('/')[1])
 
 def b64(p, mime):
