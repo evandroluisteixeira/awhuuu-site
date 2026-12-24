@@ -2756,7 +2756,8 @@
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/the-doors-strange-days-cd.mp4"
    ],
-   "titulo": "Achado do lobo: The Doors — Strange Days"
+   "titulo": "Achado do lobo: The Doors — Strange Days",
+   "controle": "pausar"
   },
   {
    "id": "achado:the-doors-strange-days-cd:tiktok",
@@ -2957,7 +2958,8 @@
    "titulo": "Paul está morto: a maior pegadinha da história do rock",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tiktok-video/paul-is-dead.mp4"
-   ]
+   ],
+   "controle": "pausar"
   },
   {
    "id": "materia:paul-is-dead:story",
