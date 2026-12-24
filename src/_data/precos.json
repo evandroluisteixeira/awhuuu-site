@@ -376,7 +376,7 @@
   "https://meli.la/1WVo7xf": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 3.898",
+   "preco": "R$ 3.717",
    "visto": "24/12",
    "nome": "Toca Discos Audio-Technica Acionamento Direto Analógico e Digital AT-LP120XUSB-BK preto"
   },
@@ -635,7 +635,7 @@
   "https://meli.la/1tob8pD": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 32,62",
+   "preco": "R$ 34,90",
    "visto": "24/12",
    "nome": "Cd Queen Greatest Hits (original E Lacrado)"
   },
@@ -852,9 +852,9 @@
   "https://meli.la/2H8vhnE": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 489,17",
+   "preco": "R$ 495,26",
    "visto": "24/12",
-   "nome": "Antologia 4"
+   "nome": "Conjunto De Rock Para Álbum Em Vinil Capitol Antología 4"
   },
   "https://meli.la/2HdXcxF": {
    "loja": "Mercado Livre",
@@ -971,9 +971,9 @@
   "https://meli.la/2X9q37E": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 366,55",
+   "preco": "R$ 245,92",
    "visto": "24/12",
-   "nome": "Vinil: Vinilo: Patient Number 9  "
+   "nome": "Ozzy Osbourne - Patient Number 9 Vinyl Lp"
   },
   "https://meli.la/2XfKzHo": {
    "loja": "Mercado Livre",
@@ -1097,7 +1097,7 @@
   "https://meli.la/2mvippg": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 2.279",
+   "preco": "R$ 2.278",
    "visto": "24/12",
    "nome": "Guitarra elétrica Sunburst de 2 cores Fender Squier Sonic Mustang 0373652503"
   },
@@ -1132,7 +1132,7 @@
   "https://meli.la/2o1eaF3": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 34,90",
+   "preco": "R$ 49",
    "visto": "24/12",
    "nome": "Kiss - Destroyer (CD) - Polygram"
   },
@@ -1255,13 +1255,6 @@
    "visto": "24/12",
    "nome": ""
   },
-  "https://www.magazinevoce.com.br/magazineawhuuu/album-de-vinil-led-zeppelin-iii-edicao-deluxe-remasterizacao-de-2014-rhino/p/fkdgc00775/sa/suom/": {
-   "loja": "Magalu",
-   "disponivel": false,
-   "preco": "",
-   "visto": "24/12",
-   "nome": ""
-  },
   "https://www.magazinevoce.com.br/magazineawhuuu/album-de-vinil-led-zeppelin-physical-graffiti-remasterizacao-de-2015/p/ac0ed99df4/ms/sorb/": {
    "loja": "Magalu",
    "disponivel": true,
@@ -1271,10 +1264,10 @@
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/amplificador-de-guitarra-fender-frontman-20g-20w-6-garantia-de-2-anos/p/cf7g603927/im/ampg/": {
    "loja": "Magalu",
-   "disponivel": true,
-   "preco": "R$ 1.340,64",
+   "disponivel": false,
+   "preco": "",
    "visto": "24/12",
-   "nome": "Amplificador de Guitarra Fender Frontman 20G 20W - 6\" - Garantia de 2 Anos"
+   "nome": ""
   },
   "https://www.magazinevoce.com.br/magazineawhuuu/black-sabbath-cd-cross-purposes-i-r-s/p/chc275k3eg/ms/heme/": {
    "loja": "Magalu",
