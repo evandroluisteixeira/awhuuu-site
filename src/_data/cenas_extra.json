@@ -87,7 +87,10 @@
       "foto_fonte": "https://osubsolo.com/wp-content/uploads/2025/08/IMG_3895-26.jpg"
     },
     "eutha": {
-      "instagram": "https://www.instagram.com/euthahardcore/"
+      "instagram": "https://www.instagram.com/euthahardcore/",
+      "foto": "/img/cena/bandas/eutha.webp",
+      "foto_credito": "Foto: Johnny Duluti",
+      "foto_fonte": "https://rifferama.com/wp-content/uploads/2016/10/eutha1-730x482.jpg"
     },
     "vokhira": {
       "instagram": "https://www.instagram.com/vokhiraband/"
@@ -113,6 +116,58 @@
     "primavera-nos-dentes": {
       "spotify": "https://open.spotify.com/artist/0VAsfo2Mnk9vDqfcMzmUni",
       "pagina": "primavera-nos-dentes"
+    },
+    "ghost-sc": {
+      "instagram": "https://www.instagram.com/ghostcoversc/",
+      "foto": "/img/cena/bandas/ghost-sc.webp",
+      "foto_credito": "Divulgação / Ghost SC",
+      "foto_fonte": "https://www.instagram.com/p/DM9Cj9HA8Vp/",
+      "logo": "/img/cena/bandas/ghost-sc-logo.webp",
+      "logo_fundo": "escuro"
+    },
+    "khrophus": {
+      "foto": "/img/cena/bandas/khrophus.webp",
+      "foto_credito": "Divulgação / Khrophus",
+      "foto_fonte": "https://heavymetalonline.com.br/wp-content/uploads/2018/07/Krophus-1024x652.jpg"
+    },
+    "seven-days-on-earth": {
+      "foto": "/img/cena/bandas/seven-days-on-earth.webp",
+      "foto_credito": "Divulgação / Seven Days On Earth",
+      "foto_fonte": "https://daletra.site/assets/s/e/v/seven-days-on-earth/_profile-md.webp"
+    },
+    "insalubre": {
+      "logo": "/img/cena/bandas/insalubre-logo.webp",
+      "logo_fundo": "claro"
+    },
+    "skombrus": {
+      "foto": "/img/cena/bandas/skombrus.webp",
+      "foto_credito": "Divulgação / Skombrus",
+      "foto_fonte": "https://lacarnemagazine.com/wp-content/uploads/2018/02/skombrus.jpg"
+    },
+    "akanoa": {
+      "foto": "/img/cena/bandas/akanoa.webp",
+      "foto_credito": "Divulgação / Akanoá",
+      "foto_fonte": "https://guiafloripa.com.br/wp-content/uploads/2025/10/Foto-AKANOA-scaled.png"
+    },
+    "soul-cream": {
+      "foto": "/img/cena/bandas/soul-cream.webp",
+      "foto_credito": "Divulgação / Soul Cream",
+      "foto_fonte": "https://guiafloripa.com.br/wp-content/uploads/2025/10/Foto-Soul-Cream.jpg"
+    },
+    "yaju-e-os-hipertensos": {
+      "foto": "/img/cena/bandas/yaju-e-os-hipertensos.webp",
+      "foto_credito": "Divulgação / Yaju e os Hipertensos",
+      "foto_fonte": "https://guiafloripa.com.br/wp-content/uploads/2025/10/Foto-Yaju-os-Hipertensos-scaled.jpg"
+    },
+    "demorantes": {
+      "foto": "/img/cena/bandas/demorantes.webp",
+      "foto_credito": "Divulgação / Demorantes",
+      "foto_fonte": "https://guiafloripa.com.br/wp-content/uploads/2025/10/Foto-Demorantes-scaled.jpg"
+    },
+    "cambirela": {
+      "foto": "/img/cena/bandas/cambirela.webp",
+      "foto_credito": "Foto: Imperioteca",
+      "foto_fonte": "https://i0.wp.com/groundcast.com.br/wp-content/uploads/2025/09/Cambirela-low.jpg?fit=1200%2C800&ssl=1"
     }
   },
   "casas": {
@@ -182,6 +237,33 @@
       "foto": "/img/cena/casas/teatro-adolpho-mello-theatro-municipal.webp",
       "foto_credito": "Foto: UDESC",
       "foto_fonte": "http://www.ipatrimonio.org/wp-content/uploads/2021/01/ipatrimonio-Sao-Jose-Teatro-Adolpho-Mello-Imagem-UDESC.jpg"
+    },
+    "beira-mar-de-sao-jose-centro-multiuso-arena-multiuso-e-teatro-hermelinda-izabel-merize": {
+      "foto": "/img/cena/casas/beira-mar-centro-multiuso.webp",
+      "foto_credito": "Divulgação / Centro Multiuso de São José (Secom/PMSJ)",
+      "foto_fonte": "https://conectasc.com.br/2024/02/07/sao-jose-recebe-a-elite-do-volei-brasileiro-em-marco/"
+    },
+    "ronko-s-bar-bar-do-sininho": {
+      "logo": "/img/cena/casas/ronkos-bar-logo.webp",
+      "logo_fundo": "claro"
+    },
+    "la-madre-la-madre-guarda": {
+      "foto": "/img/cena/casas/la-madre.webp",
+      "foto_credito": "Divulgação / La Madre",
+      "foto_fonte": "https://www.instagram.com/p/DeVLSUklVyQ/",
+      "logo": "/img/cena/casas/la-madre-logo.webp",
+      "logo_fundo": "escuro",
+      "instagram": "https://www.instagram.com/lamadreguarda/"
+    },
+    "parque-da-praia-da-barra-do-aririu-espaco-publico": {
+      "foto": "/img/cena/casas/parque-praia-barra-do-aririu.webp",
+      "foto_credito": "Divulgação / QLuz",
+      "foto_fonte": "https://semanario-sc.com.br/hf-conteudo/uploads/posts/2022/08/3987_qluz-monumento-pescadores-parque-barra-do-aririu-jpg.jpg"
+    },
+    "the-liffey-brew-pub-unidade-pedra-branca": {
+      "foto": "/img/cena/casas/liffey-brew-pub-pedra-branca.webp",
+      "foto_credito": "Divulgação / The Liffey Brew Pub",
+      "foto_fonte": "https://liffey.com.br/site-novo-hero.jpg"
     }
   },
   "lojas": {
@@ -223,11 +305,19 @@
       "foto_fonte": "http://jornalofatual.ufsc.br/wp-content/uploads/2026/06/DSC_8379-scaled.jpg"
     },
     "verani-antiguidades-gaucho-som-vintage": {
-      "instagram": "https://www.instagram.com/diana.verani/"
+      "instagram": "https://www.instagram.com/diana.verani/",
+      "logo": "/img/cena/lojas/verani-logo.webp",
+      "logo_fundo": "claro"
     },
     "lha-vinil": {
       "instagram": "https://www.instagram.com/ilhavinil/",
-      "nome": "Ilha Vinil"
+      "nome": "Ilha Vinil",
+      "logo": "/img/cena/lojas/ilha-vinil-logo.webp",
+      "logo_fundo": "claro"
+    },
+    "ilha-das-letras": {
+      "logo": "/img/cena/lojas/ilha-das-letras-logo.webp",
+      "logo_fundo": "claro"
     }
   },
   "tatuagem": {}

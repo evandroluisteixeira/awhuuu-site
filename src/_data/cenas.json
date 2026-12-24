@@ -29,8 +29,9 @@
               "programacao": "Casa de shows: rock autoral da ilha, metal, tributos, festas góticas",
               "status": "Ativa",
               "pagina": "celula-showcase",
-              "foto": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TNAbBeCdTnrnyZ4S6gVS46yhTyEc9wnQY-P7z0TVTJhfWzCwAvlnMo0cpehNAhx0sZHnVw4AX7GaM3rcPlkOdDfsv4zCskQRzpenPln0JIyBZoNkoZuepBN_khO6nu4qTdvLc=w1200-h900-k-no",
+              "foto": "/img/casas/celula-showcase.webp",
               "foto_credito": "Foto: Andi Szczerbicki / Google Maps",
+              "foto_fonte": "https://www.google.com/maps/search/?api=1&query=C%C3%A9lula+Showcase+Rodovia+Jo%C3%A3o+Paulo%2C+75",
               "instagram": "https://www.instagram.com/celulashowcase/"
             },
             {
@@ -68,8 +69,9 @@
               "programacao": "Pub de rock/punk",
               "status": "Ativo",
               "pagina": "bro-cave-pub",
-              "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLefttOH6F8o4AtXd3tLS9wd4BaL4fFzFg0c16mnpS_i8Go83_-sfRsj6v6vLeZys9QSblWStcBhZCrSh9iCqWHlDGdZm3CboyKYVZ5WBtULR4f9Ex9yalU6lgdSlmzh7MbRKYr8Zg=w900-h1200-k-no",
-              "foto_credito": "Foto: Bro Cave Pub / Google Maps"
+              "foto": "/img/casas/bro-cave-pub.webp",
+              "foto_credito": "Foto: Bro Cave Pub / Google Maps",
+              "foto_fonte": "https://www.google.com/maps/search/?api=1&query=Bro+Cave+Pub+Cal%C3%A7ad%C3%A3o+Jo%C3%A3o+Pinto%2C+231"
             },
             {
               "nome": "Desgosto",
@@ -77,8 +79,9 @@
               "programacao": "Casa de shows punk/hardcore",
               "status": "Ativa",
               "pagina": "desgosto",
-              "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLeeoG9NrGwRFgwahmrFuVQir_fD67MmLo4uskVfjpLTrVdChbTbZ7mbuJdGGlBzl_ISiUaMxiieGd1M7D4zmKdg72OeUpkELEttxVMDByGIrgdPzZdwmYXsJe7Lk2YwUp7KIZpuVA=w900-h1200-k-no",
+              "foto": "/img/casas/desgosto.webp",
               "foto_credito": "Foto: Desgosto / Google Maps",
+              "foto_fonte": "https://www.google.com/maps/search/?api=1&query=Desgosto+Rua+Padre+Roma%2C+174",
               "instagram": "https://www.instagram.com/desgostobar/"
             },
             {
@@ -97,8 +100,9 @@
               "programacao": "Casa de música ao vivo com programação própria",
               "status": "Ativa",
               "pagina": "bar-deraiz",
-              "foto": "https://lh3.googleusercontent.com/grass-cs/AABkmLeYeaKLCS1x-4o4goO8GLTx4ceyCyTO7c1lR5sLro6VNrELNK8Sp1S3lUIZy8GwgKEKklDMxqSrWoHETRlV7K6tN9OOr7Gxg7qf_4yOeVP2jTVpdc0eDULz_aVDhNQjYE8SIY0aBA=w1000-k-no",
+              "foto": "/img/casas/bar-deraiz.webp",
               "foto_credito": "Foto: Bar DeRaiz / Google Maps",
+              "foto_fonte": "https://www.google.com/maps/search/?api=1&query=Bar+DeRaiz+Av.+Prefeito+Ac%C3%A1cio+Garibaldi+S%C3%A3o+Thiago%2C+1777",
               "instagram": "https://www.instagram.com/barderaiz/"
             },
             {
@@ -726,8 +730,8 @@
               "inicio": "1989",
               "instagram": "https://www.instagram.com/bandaprimaveranosdentes/",
               "site": "",
-              "spotify": "https://open.spotify.com/artist/0VAsfo2Mnk9vDqfcMzmUni",
-              "pagina": "primavera-nos-dentes"
+              "pagina": "primavera-nos-dentes",
+              "spotify": "https://open.spotify.com/artist/0VAsfo2Mnk9vDqfcMzmUni"
             },
             {
               "nome": "Jeremias Sem Cão",
