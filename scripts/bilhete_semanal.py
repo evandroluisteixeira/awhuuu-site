@@ -223,8 +223,13 @@ def main():
             pid = a.get("produto") or a["id"]
             url = f"{SITE}/p/{pid}/?de=substack"
             foto = a.get("foto") or ""
-            if foto and not foto.startswith("http"):
-                foto = SITE + "/" + foto.lstrip("/")
+            # 24/12: a CDN do Magalu recusa o Substack; usa a cópia guardada no repositório
+            if "mlcdn.com.br" in foto and a.get("foto_video"):
+                foto = a["foto_video"]
+            if foto.startswith("src/img/"):  # no site, src/img vira /img (com /src/ a imagem não abre)
+                foto = SITE + "/" + foto[4:]
+            elif foto and not foto.startswith("http"):
+                foto = "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/" + foto.lstrip("/")
             H.append(f"<h3><a href='{e(url)}'>{e(a['nome'])}</a></h3>")
             if foto:
                 H.append(f"<a href='{e(url)}'><img src='{e(foto)}' alt='{e(a['nome'])}'></a>")
