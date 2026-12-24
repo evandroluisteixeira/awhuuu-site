@@ -23,7 +23,7 @@ SITE = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
 URL = (sys.argv[2] if len(sys.argv) > 2 else "https://awhuuu.com.br").rstrip("/")
 TIRAR = [
     "form", "script", "style", "noscript",
-    "link", "section.pltc", "section.news", "section.clube-chamada", ".compartilhar", ".compartilhe",
+    "link", "section.pltc", "section.news", ".clube-chamada", ".carta-meio", ".nota ol.fases", ".compartilhar", ".compartilhe",
     "nav.navega", ".pular", ".news-nota", ".comp-copiar", ".comp-nativo",
 ]
 
@@ -75,6 +75,28 @@ def limpar(art, link):
             p.append(a)
         alvo = fr.parent if fr.parent and fr.parent.name == "div" and len(fr.parent.find_all(True)) == 1 else fr
         alvo.replace_with(p)
+    # 24/12: o link do vídeo sai do <figure> e fica sozinho no parágrafo, com a legenda embaixo. Colado no editor
+    # do Substack como texto, ele vira player (passo a passo: docs/SUBSTACK-COLAR.md, no cérebro)
+    for fig in art.select("figure.video-materia"):
+        cap = fig.find("figcaption")
+        if cap:
+            cap.name = "p"
+        for d in fig.find_all("div"):
+            d.unwrap()
+        fig.unwrap()
+    # ficha técnica: o Substack não tem <dl> e separava rótulo e valor em parágrafos soltos
+    for dl in art.find_all("dl"):
+        ul = art.new_tag("ul")
+        for dt_ in dl.find_all("dt"):
+            dd = dt_.find_next_sibling("dd")
+            li = art.new_tag("li")
+            forte = art.new_tag("strong")
+            forte.string = dt_.get_text(" ", strip=True) + ": "
+            li.append(forte)
+            if dd:
+                li.append(dd.get_text(" ", strip=True))
+            ul.append(li)
+        dl.replace_with(ul)
     for el in art.find_all(True):
         for at in ("href", "src", "poster"):
             if el.has_attr(at):
