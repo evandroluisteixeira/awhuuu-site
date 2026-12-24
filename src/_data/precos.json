@@ -26,7 +26,7 @@
   "https://meli.la/12r8Jsi": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 299,90",
+   "preco": "R$ 280",
    "visto": "24/12",
    "nome": "Vinil Ozzy Osbourne Bark At The Moon Cobalt Blue"
   },
@@ -354,10 +354,10 @@
   },
   "https://meli.la/1SKnwsL": {
    "loja": "Mercado Livre",
-   "disponivel": true,
-   "preco": "R$ 1.499",
+   "disponivel": false,
+   "preco": "",
    "visto": "24/12",
-   "nome": "Guitarra Fender Squier Debut Stratocaster Sunburst"
+   "nome": ""
   },
   "https://meli.la/1T9U36X": {
    "loja": "Mercado Livre",
@@ -1097,7 +1097,7 @@
   "https://meli.la/2mvippg": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 2.278",
+   "preco": "R$ 2.277",
    "visto": "24/12",
    "nome": "Guitarra elétrica Sunburst de 2 cores Fender Squier Sonic Mustang 0373652503"
   },
@@ -1174,9 +1174,9 @@
   "https://meli.la/2uWBg4i": {
    "loja": "Mercado Livre",
    "disponivel": true,
-   "preco": "R$ 299,52",
+   "preco": "R$ 316,48",
    "visto": "24/12",
-   "nome": "The Beatles Please Please Me Vinil Lp 2012"
+   "nome": "Os Beatles Me Agradam"
   },
   "https://meli.la/2uiqrwa": {
    "loja": "Mercado Livre",
