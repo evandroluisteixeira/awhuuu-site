@@ -2347,6 +2347,19 @@
    "titulo": "Achado do lobo: Nirvana — MTV Unplugged in New York"
   },
   {
+   "id": "bonde:2026-12-25:facebook",
+   "quando": "2026-12-25T12:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "O bonde passa uma vez só. Rock ao vivo neste fim de semana, de 25 a 27/12:\n\nSEX 25 · Lapada Floresta Metal, no Floresta Bar, Fortaleza, 18h\nSEX 25 · Lamaçau - Tributo A Chico Science, no Centro Bugio, Florianópolis, 22h\nSÁB 26 · NBLA, no Tribus Bar, Balneário Camboriú, 19h\nSÁB 26 · AC/DC Cover Oficial Dirty Jack (SP), no Blood Rock Bar, Curitiba, 19h\nDOM 27 · MR. GYN 30 anos, no BOLSHOI PUB, Goiânia, 18h\nDOM 27 · Billbird, no Tribus Bar, Balneário Camboriú, 19h\n\nIngressos e a agenda completa, com filtro por cidade: https://awhuuu.com.br/agenda/\nQual desses tem a sua cara? 🐺\n\n#rockaovivo #agendarock #showderock #fortaleza #florianopolis #balneariocamboriu #curitiba #awhuuu",
+   "pasta": "bonde/2026-12-25",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-25/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-25/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-25/03.jpg"
+   ]
+  },
+  {
    "id": "achado:nirvana-unplugged-natal:instagram",
    "quando": "2026-12-25T12:00:00-03:00",
    "rede": "instagram",
@@ -2356,6 +2369,31 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/nirvana-unplugged-natal.mp4"
    ],
    "capa_ms": 2500
+  },
+  {
+   "id": "bonde:2026-12-25:instagram",
+   "quando": "2026-12-25T12:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "O bonde passa uma vez só. Rock ao vivo neste fim de semana, de 25 a 27/12:\n\nSEX 25 · Lapada Floresta Metal, no Floresta Bar, Fortaleza, 18h\nSEX 25 · Lamaçau - Tributo A Chico Science, no Centro Bugio, Florianópolis, 22h\nSÁB 26 · NBLA, no Tribus Bar, Balneário Camboriú, 19h @tribusbarbc\nSÁB 26 · AC/DC Cover Oficial Dirty Jack (SP), no Blood Rock Bar, Curitiba, 19h @bloodrockbar\nDOM 27 · MR. GYN 30 anos, no BOLSHOI PUB, Goiânia, 18h\nDOM 27 · Billbird, no Tribus Bar, Balneário Camboriú, 19h @tribusbarbc\n\nIngressos e a agenda completa, com filtro por cidade: link na bio.\nQual desses tem a sua cara? 🐺\n\n#rockaovivo #agendarock #showderock #fortaleza #florianopolis #balneariocamboriu #curitiba #awhuuu",
+   "pasta": "bonde/2026-12-25",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-25/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-25/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2026-12-25/03.jpg"
+   ]
+  },
+  {
+   "id": "bonde:2026-12-25:tiktok",
+   "quando": "2026-12-25T12:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Último Bonde: rock ao vivo de 25 a 27/12 🐺 Agenda completa no link da bio. #rockaovivo #agendarock #showderock #fortaleza #florianopolis #balneariocamboriu #curitiba #awhuuu",
+   "pasta": "bonde/2026-12-25",
+   "titulo": "Último Bonde de 25 a 27/12",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tiktok-video/bonde-2026-12-25.mp4"
+   ]
   },
   {
    "id": "achado:nirvana-unplugged-natal:tiktok",
