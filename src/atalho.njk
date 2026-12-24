@@ -1,0 +1,31 @@
+---
+# Endereço curto de cada achado do lobo (awhuuu.com.br/<curto>/), escrito na tela dos vídeos (Bia, 24/12/2026).
+# Leva à página do produto do último achado com esse endereço que já foi ao ar (pela hora de quem abre).
+pagination:
+  data: atalhos
+  size: 1
+  alias: at
+permalink: "/{{ at.curto }}/"
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Achado do lobo</title>
+<script>
+(function () {
+  var lista = {{ at.itens | dump | safe }}, agora = Date.now(), escolhido = lista[0];
+  lista.forEach(function (a) { if (new Date(a.data).getTime() <= agora) escolhido = a; });
+  location.replace(escolhido.destino);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url={{ (at.itens | last).destino }}"></noscript>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b0b0b;color:#f4d49a;font:16px/1.4 system-ui,sans-serif;text-align:center}a{color:#f4d49a}</style>
+</head>
+<body>
+<p>Buscando o achado do lobo… 🐺<br><a href="{{ (at.itens | last).destino }}">Abrir o achado</a></p>
+</body>
+</html>

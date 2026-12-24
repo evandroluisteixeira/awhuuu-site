@@ -452,7 +452,8 @@
    "loja_video": "na loja Magalu do Awhuuu! · preço do dia no link",
    "auto": true,
    "crf": 30,
-   "foto_video": "img/posts/achados/fotos/david-bowie-aladdin-sane-cd.jpg"
+   "foto_video": "img/posts/achados/fotos/david-bowie-aladdin-sane-cd.jpg",
+   "curto": "bowie"
   },
   {
    "id": "the-doors-strange-days-cd",
@@ -477,7 +478,8 @@
    "auto": true,
    "crf": 30,
    "foto_video": "img/posts/achados/fotos/the-doors-strange-days-cd.jpg",
-   "hora_instagram": "10:00"
+   "hora_instagram": "10:00",
+   "curto": "doors"
   },
   {
    "id": "abbey-road",
@@ -499,7 +501,8 @@
    "hora_instagram": "10:00",
    "selo": "CD",
    "loja_video": "no Mercado Livre · preço do dia no link",
-   "crf": 30
+   "crf": 30,
+   "curto": "beatles"
   },
   {
    "id": "livro-memorias-de-um-legionario",
@@ -519,7 +522,8 @@
    "banda": "legiao-urbana",
    "selo": "E-BOOK",
    "loja_video": "na Amazon · preço do dia no link",
-   "crf": 30
+   "crf": 30,
+   "curto": "legiao"
   },
   {
    "id": "camiseta-lobo-da-lua-cheia",
@@ -538,7 +542,8 @@
    "palavra": "LOBO",
    "selo": "CAMISETA",
    "loja_video": "na loja do Awhuuu! · preço do dia no link",
-   "crf": 30
+   "crf": 30,
+   "curto": "camiseta"
   },
   {
    "id": "raul-gita",
@@ -559,7 +564,8 @@
    "produto": "raul-seixas-gita",
    "selo": "CD",
    "loja_video": "no Mercado Livre · preço do dia no link",
-   "crf": 30
+   "crf": 30,
+   "curto": "raul"
   },
   {
    "id": "queen-greatest-hits-cd",
@@ -580,7 +586,8 @@
    "produto": "queen-greatest-hits",
    "selo": "CD",
    "loja_video": "no Mercado Livre · preço do dia no link",
-   "crf": 30
+   "crf": 30,
+   "curto": "queen"
   },
   {
    "id": "led-zeppelin-i",
@@ -601,7 +608,8 @@
    "produto": "led-zeppelin-led-zeppelin",
    "selo": "CD",
    "loja_video": "no Mercado Livre · preço do dia no link",
-   "crf": 30
+   "crf": 30,
+   "curto": "zeppelin"
   }
  ]
 }

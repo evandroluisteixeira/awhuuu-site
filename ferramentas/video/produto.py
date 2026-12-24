@@ -99,6 +99,18 @@ def cartao_final(ficha):
     txt = ficha.get('chamada', 'LINK NA BIO')
     d.text(((W - d.textlength(txt, font=fc)) / 2, y), txt, font=fc, fill=SANGUE)
     fu = fonte('mono', 36)
+    if ficha.get('curto') and not ficha.get('linha_cta'):
+        # endereço curto grande + pedido para seguir (plano de vendas, 24/12/2026): o link da legenda
+        # do Reel quase não traz ninguém; quem vê digita o endereço da tela
+        fe = fonte('anton', 78)
+        e = f"awhuuu.com.br/{ficha['curto']}"
+        y += 130
+        d.text(((W - d.textlength(e, font=fe)) / 2, y), e, font=fe, fill=OSSO)
+        y += 130
+        for i, u in enumerate(('Segue a página: amanhã tem outro achado', '@awhuuu.rock')):
+            d.text(((W - d.textlength(u, font=fu)) / 2, y), u, font=fu, fill=OSSO if i == 0 else CINZA)
+            y += 56
+        return im.convert('RGB')
     for i, u in enumerate((ficha['linha_cta'], '@awhuuu.rock') if ficha.get('linha_cta') else ('awhuuu.com.br/links', '@awhuuu.rock')):
         y += 120 if i == 0 else 52
         d.text(((W - d.textlength(u, font=fu)) / 2, y), u, font=fu, fill=OSSO if i == 0 else CINZA)
@@ -230,9 +242,12 @@ class Video:
             d.text(((W - tw) / 2, y), txt, font=fc, fill=OSSO + (int(255 * a),))
             fu = fonte('mono', 30)
             u = f.get('linha_cta') or '@awhuuu.rock · awhuuu.com.br/links'
+            if f.get('curto') and not f.get('linha_cta'):
+                fu = fonte('mono', 42)  # endereço curto, maior e claro, para digitar
+                u = f"ou digita awhuuu.com.br/{f['curto']}"
             uw = d.textlength(u, font=fu)
             if y < 1560:
-                d.text(((W - uw) / 2, y + 96), u, font=fu, fill=CINZA + (int(255 * a),))
+                d.text(((W - uw) / 2, y + 96), u, font=fu, fill=(OSSO if f.get("curto") and not f.get("linha_cta") else CINZA) + (int(255 * a),))
 
         if t >= FIM:
             a = ease((t - FIM) / 0.45)

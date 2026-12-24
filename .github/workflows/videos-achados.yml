@@ -1,0 +1,36 @@
+name: Vídeos de achado (refazer)
+# 24/12 (Bia, plano de vendas): refaz vídeos de achados já cadastrados, por exemplo para pôr o endereço curto
+# (awhuuu.com.br/<curto>) na tela. Roda só à mão. As fotos das lojas só baixam aqui, não na nuvem do Claude.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "ids dos achados separados por espaço"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: dados-do-site
+  cancel-in-progress: false
+jobs:
+  videos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ferramentas do vídeo
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q pillow numpy
+          mkdir -p ferramentas/arte/fontes && cd ferramentas/arte/fontes
+          for f in anton/Anton-Regular.ttf spacemono/SpaceMono-Regular.ttf spacemono/SpaceMono-Bold.ttf blackopsone/BlackOpsOne-Regular.ttf; do
+            curl -sfLO "https://raw.githubusercontent.com/google/fonts/main/ofl/$f"; done
+      - name: Vídeos
+        run: python3 ferramentas/video/produto.py src/_data/achadosDoLobo.json img/posts/achados ${{ github.event.inputs.ids }}
+      - name: Publica
+        run: |
+          git config user.name "awhuuu-robo"; git config user.email "robo@awhuuu.com.br"
+          git add img/posts/achados
+          if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
+          git commit -m "Vídeos de achado refeitos: ${{ github.event.inputs.ids }}"
+          git pull --rebase origin main && git push origin main

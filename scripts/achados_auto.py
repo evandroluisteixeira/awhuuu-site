@@ -255,6 +255,7 @@ def render(achado, pasta, banda, disco):
 
 
 def main():
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     args = sys.argv[1:]
     hoje = dt.datetime.now(BR).date()
     if "--hoje" in args:
@@ -334,6 +335,9 @@ def main():
             a = montar(c, d, d.toordinal())
             if any(x["id"] == a["id"] for x in achados + feitos):
                 a["id"] += f"-{d.strftime('%m%d')}"
+            # endereço curto na tela do vídeo (awhuuu.com.br/<curto>/), plano de vendas de 24/12/2026
+            from atalho import preencher
+            preencher(achados + feitos + [a], d)
             if sem_video or render(a, previa or VIDEOS, c["banda"], c["item"]["disco"]):
                 feitos.append(a)
                 linhas.append(f"- ✅ {a['data'][:10]} {a['nome']} ({a['detalhe']}, {a['preco']} em {a['preco_em']})")

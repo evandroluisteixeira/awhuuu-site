@@ -167,7 +167,8 @@ def montar_fila(com_video=True):
                      "texto": base + f"💬 Comenta {a.get('palavra') or 'LOBO'} e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links{aviso}\n\n{tag} #achadinhos #rock #awhuuu",
                      "midias": [video], "capa_ms": CAPA_ACHADO_MS})
         fila.append({"id": f"achado:{a['id']}:facebook", "quando": quando(a["data"]).isoformat(), "rede": "facebook", "tipo": "reel",
-                     "texto": base + f"🛒 Link direto: {SITE}/p/{pid}/{aviso}\n\n{tag} #achadinhos #rock #awhuuu",
+                     "texto": base + (f"🛒 Digita no navegador: awhuuu.com.br/{a['curto']}" if a.get("curto") else f"🛒 Link direto: {SITE}/p/{pid}/")
+                     + f"{aviso}" + ("\n👉 Segue a página: amanhã tem outro achado." if a.get("curto") else "") + f"\n\n{tag} #achadinhos #rock #awhuuu",
                      "midias": [video], "titulo": f"Achado do lobo: {a['nome']}"[:90]})
         # Story do achado (10/12): às 17h, para o destaque "Achados". Usa a versão story do vídeo
         # (img/posts/achados/story/<id>.mp4: chamada RESPONDE LOBO, sem preço), feita por ferramentas/video/story_achado.py
