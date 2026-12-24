@@ -664,8 +664,8 @@
     "ofertas": [
      {
       "rotulo": "Vinil",
-      "preco": "R$ 575,83",
-      "preco_pix": "R$ 547,20",
+      "preco": "R$ 581,36",
+      "preco_pix": "R$ 552,96",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-the-beatles-rubber-soul-180g-novo/p/ha40ecafg2/ms/clro/",
       "loja": "Magalu",
       "precos_em": "2026-12-24",
@@ -2865,6 +2865,28 @@
   ],
   "radiohead": [
    {
+    "id": "radiohead-in-rainbows",
+    "banda": "radiohead",
+    "disco": "In Rainbows",
+    "ano": "2007",
+    "nome": "In Rainbows (2007)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/gravacoes-de-lp-de-vinil-xl-radiohead-in-rainbows-xl-recordings/nocnocestadosunidos/buybox-cpb000yixbv8/699fdc7b4e4cdc603bf01458c0db24a8.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "Vinil",
+      "preco": "R$ 419,33",
+      "preco_pix": "R$ 374,40",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/gravacoes-de-lp-de-vinil-xl-radiohead-in-rainbows-xl-recordings/p/gf7d6gfe86/ms/otms/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-24",
+      "origem": "garimpo",
+      "vendedor": "nocnocestadosunidos",
+      "nota_vendedor": 4.1,
+      "anuncio": "Gravações de LP de vinil XL Radiohead In Rainbows"
+     }
+    ]
+   },
+   {
     "id": "radiohead-the-bends",
     "banda": "radiohead",
     "disco": "The Bends",
@@ -2883,28 +2905,6 @@
       "vendedor": "nocnocestadosunidos",
       "nota_vendedor": 4.1,
       "anuncio": "Vinil XL Recordings The Bends de Radiohead"
-     }
-    ]
-   },
-   {
-    "id": "radiohead-in-rainbows",
-    "banda": "radiohead",
-    "disco": "In Rainbows",
-    "ano": "2007",
-    "nome": "In Rainbows (2007)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/gravacoes-de-lp-de-vinil-xl-radiohead-in-rainbows-xl-recordings/nocnocestadosunidos/buybox-cpb000yixbv8/699fdc7b4e4cdc603bf01458c0db24a8.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "Vinil",
-      "preco": "R$ 419,33",
-      "preco_pix": "R$ 391,68",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/gravacoes-de-lp-de-vinil-xl-radiohead-in-rainbows-xl-recordings/p/gf7d6gfe86/ms/otms/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-24",
-      "origem": "garimpo",
-      "vendedor": "nocnocestadosunidos",
-      "nota_vendedor": 4.1,
-      "anuncio": "Gravações de LP de vinil XL Radiohead In Rainbows"
      }
     ]
    }
@@ -4309,12 +4309,12 @@
  },
  "relatorio": {
   "ac-dc": {
-   "anuncios_vistos": 78,
+   "anuncios_vistos": 77,
    "produtos": 10,
    "ofertas": 10,
    "descartes": {
     "disco fora da discografia": 4,
-    "outra banda": 30,
+    "outra banda": 29,
     "anúncio suspeito": 6,
     "vendedor com nota baixa": 15,
     "não é CD nem vinil": 8
@@ -4329,7 +4329,7 @@
    }
   },
   "alice-in-chains": {
-   "anuncios_vistos": 73,
+   "anuncios_vistos": 72,
    "produtos": 2,
    "ofertas": 2,
    "descartes": {
@@ -4337,7 +4337,7 @@
     "outra banda": 9,
     "vendedor com nota baixa": 4,
     "não é CD nem vinil": 15,
-    "anúncio suspeito": 35
+    "anúncio suspeito": 34
    }
   },
   "alien-weaponry": {
@@ -4397,15 +4397,15 @@
    }
   },
   "the-beatles": {
-   "anuncios_vistos": 78,
+   "anuncios_vistos": 76,
    "produtos": 10,
    "ofertas": 10,
    "descartes": {
     "disco fora da discografia": 27,
-    "outra banda": 12,
+    "outra banda": 11,
     "vendedor com nota baixa": 17,
     "não é CD nem vinil": 6,
-    "preço fora da faixa": 3,
+    "preço fora da faixa": 2,
     "anúncio suspeito": 2,
     "outro artista tocando a banda": 1
    }
@@ -4431,19 +4431,19 @@
    "produtos": 13,
    "ofertas": 14,
    "descartes": {
-    "vendedor com nota baixa": 23,
-    "outra banda": 9,
+    "vendedor com nota baixa": 22,
+    "outra banda": 10,
     "disco fora da discografia": 14,
     "anúncio suspeito": 6,
     "não é CD nem vinil": 1
    }
   },
   "bo-diddley": {
-   "anuncios_vistos": 64,
+   "anuncios_vistos": 63,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "outra banda": 64
+    "outra banda": 63
    }
   },
   "cazuza": {
@@ -4469,14 +4469,14 @@
    }
   },
   "the-clash": {
-   "anuncios_vistos": 64,
+   "anuncios_vistos": 65,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "anúncio suspeito": 25,
-    "não é CD nem vinil": 12,
+    "anúncio suspeito": 26,
+    "não é CD nem vinil": 11,
+    "outra banda": 25,
     "vendedor com nota baixa": 2,
-    "outra banda": 24,
     "disco fora da discografia": 1
    }
   },
@@ -4494,9 +4494,9 @@
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "outra banda": 62,
+    "outra banda": 63,
     "disco fora da discografia": 10,
-    "não é CD nem vinil": 2,
+    "não é CD nem vinil": 1,
     "anúncio suspeito": 1,
     "vendedor com nota baixa": 1
    }
@@ -4549,11 +4549,11 @@
    "produtos": 1,
    "ofertas": 1,
    "descartes": {
-    "outra banda": 24,
+    "outra banda": 25,
     "disco fora da discografia": 16,
-    "não é CD nem vinil": 18,
     "anúncio suspeito": 15,
-    "vendedor com nota baixa": 4
+    "não é CD nem vinil": 18,
+    "vendedor com nota baixa": 3
    }
   },
   "europe": {
@@ -4574,15 +4574,15 @@
    }
   },
   "foo-fighters": {
-   "anuncios_vistos": 29,
+   "anuncios_vistos": 89,
    "produtos": 2,
    "ofertas": 2,
    "descartes": {
-    "anúncio suspeito": 8,
-    "disco fora da discografia": 6,
+    "anúncio suspeito": 9,
+    "disco fora da discografia": 7,
     "vendedor com nota baixa": 4,
-    "não é CD nem vinil": 4,
-    "outra banda": 4
+    "não é CD nem vinil": 6,
+    "outra banda": 60
    }
   },
   "gilberto-gil": {
@@ -4591,10 +4591,10 @@
    "ofertas": 3,
    "descartes": {
     "outra banda": 59,
+    "não é CD nem vinil": 2,
     "anúncio suspeito": 1,
-    "disco fora da discografia": 5,
     "vendedor com nota baixa": 1,
-    "não é CD nem vinil": 2
+    "disco fora da discografia": 5
    }
   },
   "gojira": {
@@ -4634,8 +4634,8 @@
    "descartes": {
     "disco fora da discografia": 17,
     "vendedor com nota baixa": 19,
-    "outra banda": 1,
     "preço fora da faixa": 1,
+    "outra banda": 1,
     "não é CD nem vinil": 17
    }
   },
@@ -4700,9 +4700,9 @@
    "ofertas": 6,
    "descartes": {
     "vendedor com nota baixa": 8,
-    "outro artista tocando a banda": 1,
     "anúncio suspeito": 5,
     "disco fora da discografia": 19,
+    "outro artista tocando a banda": 1,
     "outra banda": 14,
     "não é CD nem vinil": 2,
     "preço fora da faixa": 1
@@ -4756,11 +4756,11 @@
    }
   },
   "metallica": {
-   "anuncios_vistos": 77,
+   "anuncios_vistos": 76,
    "produtos": 6,
    "ofertas": 8,
    "descartes": {
-    "vendedor com nota baixa": 8,
+    "vendedor com nota baixa": 7,
     "não é CD nem vinil": 10,
     "disco fora da discografia": 22,
     "outra banda": 13,
@@ -4769,15 +4769,15 @@
    }
   },
   "motorhead": {
-   "anuncios_vistos": 45,
+   "anuncios_vistos": 44,
    "produtos": 9,
    "ofertas": 9,
    "descartes": {
     "vendedor com nota baixa": 8,
-    "outra banda": 9,
     "anúncio suspeito": 2,
+    "outra banda": 9,
     "preço fora da faixa": 2,
-    "disco fora da discografia": 12,
+    "disco fora da discografia": 11,
     "não é CD nem vinil": 3
    }
   },
@@ -4807,19 +4807,19 @@
    "ofertas": 1,
    "descartes": {
     "outra banda": 92,
-    "disco fora da discografia": 2,
-    "vendedor com nota baixa": 2
+    "vendedor com nota baixa": 2,
+    "disco fora da discografia": 2
    }
   },
   "nirvana": {
-   "anuncios_vistos": 23,
+   "anuncios_vistos": 22,
    "produtos": 1,
    "ofertas": 1,
    "descartes": {
     "disco fora da discografia": 6,
     "anúncio suspeito": 2,
     "outra banda": 5,
-    "vendedor com nota baixa": 4,
+    "vendedor com nota baixa": 3,
     "não é CD nem vinil": 5
    }
   },
@@ -4830,8 +4830,8 @@
    "descartes": {
     "não é CD nem vinil": 8,
     "vendedor com nota baixa": 7,
-    "outra banda": 5,
     "disco fora da discografia": 5,
+    "outra banda": 5,
     "anúncio suspeito": 1,
     "preço fora da faixa": 1
    }
@@ -4856,13 +4856,13 @@
    }
   },
   "patti-smith": {
-   "anuncios_vistos": 61,
+   "anuncios_vistos": 120,
    "produtos": 1,
    "ofertas": 1,
    "descartes": {
-    "outra banda": 50,
-    "não é CD nem vinil": 3,
-    "anúncio suspeito": 6
+    "outra banda": 102,
+    "não é CD nem vinil": 6,
+    "anúncio suspeito": 12
    }
   },
   "pearl-jam": {
@@ -4927,8 +4927,8 @@
    "ofertas": 2,
    "descartes": {
     "não é CD nem vinil": 47,
-    "outra banda": 31,
     "anúncio suspeito": 6,
+    "outra banda": 31,
     "disco fora da discografia": 34,
     "preço fora da faixa": 1
    }
@@ -4941,7 +4941,8 @@
     "outra banda": 5,
     "anúncio suspeito": 5,
     "disco fora da discografia": 1,
-    "outro artista tocando a banda": 1
+    "outro artista tocando a banda": 1,
+    "preço fora da faixa": 1
    }
   },
   "rage-against-the-machine": {
@@ -4984,8 +4985,8 @@
    "descartes": {
     "anúncio suspeito": 25,
     "vendedor com nota baixa": 6,
-    "outra banda": 28,
     "disco fora da discografia": 2,
+    "outra banda": 28,
     "não é CD nem vinil": 1
    }
   },
@@ -5001,33 +5002,32 @@
    }
   },
   "rita-lee": {
-   "anuncios_vistos": 63,
+   "anuncios_vistos": 64,
    "produtos": 5,
    "ofertas": 5,
    "descartes": {
-    "outra banda": 60,
+    "outra banda": 61,
     "disco fora da discografia": 1,
     "vendedor com nota baixa": 2
    }
   },
   "the-rolling-stones": {
-   "anuncios_vistos": 67,
+   "anuncios_vistos": 68,
    "produtos": 3,
    "ofertas": 3,
    "descartes": {
-    "outra banda": 20,
+    "outra banda": 22,
     "anúncio suspeito": 20,
     "disco fora da discografia": 18,
-    "vendedor com nota baixa": 5,
-    "não é CD nem vinil": 1
+    "vendedor com nota baixa": 5
    }
   },
   "the-runaways": {
-   "anuncios_vistos": 19,
+   "anuncios_vistos": 18,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
-    "outra banda": 19
+    "outra banda": 18
    }
   },
   "rush": {
@@ -5080,13 +5080,13 @@
    }
   },
   "siouxsie-and-the-banshees": {
-   "anuncios_vistos": 119,
+   "anuncios_vistos": 120,
    "produtos": 0,
    "ofertas": 0,
    "descartes": {
     "não é CD nem vinil": 2,
     "anúncio suspeito": 16,
-    "outra banda": 101
+    "outra banda": 102
    }
   },
   "sister-rosetta-tharpe": {
@@ -5138,11 +5138,11 @@
    "produtos": 2,
    "ofertas": 2,
    "descartes": {
-    "outra banda": 103,
+    "outra banda": 104,
     "vendedor com nota baixa": 1,
     "anúncio suspeito": 2,
     "disco fora da discografia": 10,
-    "não é CD nem vinil": 3
+    "não é CD nem vinil": 2
    }
   },
   "tom-ze": {
