@@ -2957,7 +2957,7 @@
   },
   "type-o-negative": {
     "titulo": "Leve o Type O Negative pra casa",
-    "chamada": "Quatro discos que o lobo achou à venda com vendedor confiável, da estreia raivosa à despedida. World Coming Down e Life Is Killing Me ficaram de fora: não apareceram em loja que desse para conferir.",
+    "chamada": "Cinco discos que o lobo achou à venda com vendedor confiável, da estreia raivosa à despedida. World Coming Down ficou de fora: em CD, só apareceu usado.",
     "precos_em": "24/12/2026",
     "secoes": [
       {
@@ -3008,6 +3008,22 @@
                 "preco": "R$ 159,90",
                 "precos_em": "24/12/2026",
                 "url": "https://s.shopee.com.br/2LaXJh0D6o"
+              }
+            ]
+          },
+          {
+            "id": "type-o-negative-life-is-killing-me",
+            "nome": "Life Is Killing Me (2003)",
+            "nota": "O disco de I Don't Wanna Be Me. Edição com dois CDs, que vem dos Estados Unidos.",
+            "imagem": "https://http2.mlstatic.com/D_NQ_NP_834037-CBT121530361061_112026-O-type-o-negative-life-is-killing-me-x-deluxe2cd.webp",
+            "ofertas": [
+              {
+                "rotulo": "2CD importado dos EUA, mais imposto",
+                "preco": "R$ 168,94",
+                "precos_em": "24/12/2026",
+                "url": "https://meli.la/1idFRKx",
+                "vendedor": "STMEDIA GROUP",
+                "aviso": "Compra internacional: vem dos Estados Unidos, com prazo maior. O imposto de importação não está neste preço e é cobrado junto, no pagamento."
               }
             ]
           },
