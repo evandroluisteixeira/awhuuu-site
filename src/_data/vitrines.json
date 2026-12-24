@@ -2957,12 +2957,26 @@
   },
   "type-o-negative": {
     "titulo": "Leve o Type O Negative pra casa",
-    "chamada": "Os três discos que o lobo achou à venda com vendedor confiável, do primeiro ouro da Roadrunner à despedida. World Coming Down e Life Is Killing Me ficaram de fora: não apareceram em loja que desse para conferir.",
+    "chamada": "Quatro discos que o lobo achou à venda com vendedor confiável, da estreia raivosa à despedida. World Coming Down e Life Is Killing Me ficaram de fora: não apareceram em loja que desse para conferir.",
     "precos_em": "24/12/2026",
     "secoes": [
       {
         "nome": "Discos de estúdio",
         "itens": [
+          {
+            "id": "type-o-negative-slow-deep-and-hard",
+            "nome": "Slow, Deep and Hard (1991)",
+            "nota": "A estreia, de doom arrastado e raivoso, logo depois do fim do Carnivore. CD importado.",
+            "imagem": "https://cf.shopee.com.br/file/sg-11134201-824j9-mfbk0gu3xlvu09",
+            "ofertas": [
+              {
+                "rotulo": "CD importado",
+                "preco": "R$ 169,90",
+                "precos_em": "24/12/2026",
+                "url": "https://s.shopee.com.br/60UCRiAVve"
+              }
+            ]
+          },
           {
             "id": "type-o-negative-bloody-kisses",
             "nome": "Bloody Kisses (1993)",
@@ -2974,6 +2988,12 @@
                 "preco": "R$ 279,90",
                 "precos_em": "24/12/2026",
                 "url": "https://s.shopee.com.br/2BH77O0qRl"
+              },
+              {
+                "rotulo": "Vinil duplo importado, 30 anos",
+                "preco": "R$ 615",
+                "precos_em": "24/12/2026",
+                "url": "https://s.shopee.com.br/9KkePmLVU9"
               }
             ]
           },
@@ -3002,6 +3022,12 @@
                 "preco": "R$ 144,86",
                 "precos_em": "24/12/2026",
                 "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-type-o-negative-dead-again-digipack-duplo-shinigami-records/p/efb8a2093k/li/hqlv/"
+              },
+              {
+                "rotulo": "CD duplo, digipack",
+                "preco": "R$ 96",
+                "precos_em": "24/12/2026",
+                "url": "https://s.shopee.com.br/6VQT2YJZCZ"
               }
             ]
           }
