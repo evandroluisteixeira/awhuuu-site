@@ -183,6 +183,22 @@ def avaliar(p, banda, discos, vetos, hoje):
     }, None
 
 
+def velho_ainda_vale(velho, banda, vetos):
+    """24/12/2026: o disco guardado de uma rodada anterior passa de novo pelos vetos e pela regra de outro artista
+    (o CD do Train ficou no ar como Led Zeppelin II porque só a busca nova era filtrada)."""
+    if velho["id"] in vetos:
+        return False
+    nomes = {norm(banda["nome"]), norm(re.sub(r"^the ", "", banda["nome"], flags=re.I))}
+    for o in velho["ofertas"]:
+        if any(v_ and v_ in (o.get("url") or "") for v_ in vetos) or any(norm(v_) in norm(o.get("vendedor") or "") for v_ in vetos):
+            return False
+        tn = norm(o.get("anuncio") or "")
+        pos = [i for i in (tn.find(n) for n in nomes) if i >= 0]
+        if pos and any(0 <= tn.find(w) < min(pos) for w in OUTRO_ARTISTA):
+            return False
+    return True
+
+
 def main():
     hoje = dt.date.today()
     bandas = [b for b in json.load(open(os.path.join(DADOS, "bandas.json"), encoding="utf-8"))["bandas"] if b.get("discografia")]
@@ -229,7 +245,7 @@ def main():
             pr["ofertas"].append(it["oferta"])
         if b["slug"] not in fundo:  # rodada rasa: guarda o que a rodada funda achou antes, se ainda não reapareceu
             for velho in antigo.get("bandas", {}).get(b["slug"], []):
-                if velho["id"] not in prods and (hoje - dt.date.fromisoformat(velho["ofertas"][0]["precos_em"][:10])).days <= 8:
+                if velho["id"] not in prods and velho_ainda_vale(velho, b, vetos) and (hoje - dt.date.fromisoformat(velho["ofertas"][0]["precos_em"][:10])).days <= 8:
                     prods[velho["id"]] = velho
         lista = list(prods.values())[: REGRAS["itens_por_banda_max"]]
         saida["bandas"][b["slug"]] = lista

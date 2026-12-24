@@ -20,6 +20,7 @@ SEMANAIS = {
     "bonde.yml": [(3, 13)],
     "shopee-precos.yml": [(0, 10), (3, 10)],
     "shopee.yml": [(0, 10)],
+    "shows-do-mes.yml": [(0, 13)],  # 24/12: estava fora do vigia
 }
 # grupo de fila de cada robô (concurrency.group no workflow). Cada grupo guarda só uma rodada na espera,
 # então o vigia dispara no máximo um robô por grupo a cada chamada.
