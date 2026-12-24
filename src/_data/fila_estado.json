@@ -1108,6 +1108,20 @@
    "situacao": "no_buffer",
    "buffer": "6b2cf4bdcf4001168b6eae68",
    "em": "2026-12-24T07:32-03:00"
+  },
+  "materia:fruto-proibido:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b2d4063bc1a406ff0a8cc23",
+   "em": "2026-12-24T12:55-03:00",
+   "quando": "2026-12-26T23:00:00-03:00",
+   "sig": "d57fe81dc35e"
+  },
+  "achado:the-doors-strange-days-cd:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b2d40647d6a8c0c22796d8c",
+   "em": "2026-12-24T12:55-03:00",
+   "quando": "2026-12-28T12:00:00-03:00",
+   "sig": "6335f8ed0ea0"
   }
  }
 }
