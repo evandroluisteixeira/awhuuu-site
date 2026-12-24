@@ -1056,6 +1056,13 @@
      "vendedor": "A Serenata",
      "preco": "R$ 1.626,00",
      "precos_em": "24/12/2026"
+    },
+    {
+     "rotulo": "Baixo",
+     "preco": "R$ 1.676,99",
+     "precos_em": "24/12/2026",
+     "url": "https://s.shopee.com.br/1qedTrmxYb",
+     "vendedor": "RCK AUDIO"
     }
    ]
   },
@@ -1084,6 +1091,13 @@
      "vendedor": "Super Sonora",
      "preco": "R$ 709,90",
      "precos_em": "24/12/2026"
+    },
+    {
+     "rotulo": "Cubo · 110 V",
+     "preco": "R$ 565",
+     "precos_em": "24/12/2026",
+     "url": "https://s.shopee.com.br/20y3gCCJsg",
+     "vendedor": "Liverpool Music Shop"
     }
    ]
   },
@@ -1098,20 +1112,34 @@
      "vendedor": "Master Digital",
      "preco": "R$ 143,99",
      "precos_em": "24/12/2026"
+    },
+    {
+     "rotulo": "Cordas",
+     "preco": "R$ 109,89",
+     "precos_em": "24/12/2026",
+     "url": "https://s.shopee.com.br/2qXAfkQLFc",
+     "vendedor": "HGZ Music Store"
     }
    ]
   },
   {
    "id": "cabo-santo-angelo-ninja-457",
-   "nome": "Cabo Santo Angelo Ninja P10, 4,57 m, ponta em L",
+   "nome": "Cabo Santo Angelo Ninja P10, 4,57 m",
    "imagem": "https://a-static.mlcdn.com.br/500x500/cabo-santo-angelo-guitarra-p10-mono-p10-mono-020mm-ninja-cable-15ft-457m-em-l/masterdigitalecommerce/58776-49973/04caf53b286adce19f4f4c478065016d.jpeg",
    "ofertas": [
     {
-     "rotulo": "Cabo",
+     "rotulo": "Cabo · uma ponta em L",
      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cabo-santo-angelo-guitarra-p10-mono-p10-mono-020mm-ninja-cable-15ft-457m-em-l/p/hhk046j3h6/ea/cbau/",
      "vendedor": "Master Digital",
      "preco": "R$ 84,99",
      "precos_em": "24/12/2026"
+    },
+    {
+     "rotulo": "Cabo",
+     "preco": "R$ 58,89",
+     "precos_em": "24/12/2026",
+     "url": "https://s.shopee.com.br/6L72qDgwHt",
+     "vendedor": "HGZ Music Store"
     }
    ]
   },
@@ -1126,6 +1154,52 @@
      "vendedor": "Grupo TK",
      "preco": "R$ 69,00",
      "precos_em": "24/12/2026"
+    }
+   ]
+  },
+  {
+   "id": "raul-seixas-krig-ha-bandolo",
+   "so_ofertas": true,
+   "ofertas": [
+    {
+     "rotulo": "Vinil 180 g, lacrado",
+     "preco": "R$ 301,63",
+     "precos_em": "24/12/2026",
+     "url": "https://s.shopee.com.br/2qXAfxpkcW",
+     "vendedor": "JSL ART. COL. LOJA2"
+    },
+    {
+     "rotulo": "CD",
+     "preco": "R$ 50",
+     "precos_em": "24/12/2026",
+     "url": "https://s.shopee.com.br/W9Fu5JTFh",
+     "vendedor": "JB Musical"
+    }
+   ]
+  },
+  {
+   "id": "kiss-animalize",
+   "so_ofertas": true,
+   "ofertas": [
+    {
+     "rotulo": "CD",
+     "preco": "R$ 40",
+     "precos_em": "24/12/2026",
+     "url": "https://s.shopee.com.br/A00LD4dHcW",
+     "vendedor": "Infohot"
+    }
+   ]
+  },
+  {
+   "id": "queen-sheer-heart-attack",
+   "so_ofertas": true,
+   "ofertas": [
+    {
+     "rotulo": "CD, lacrado",
+     "preco": "R$ 119",
+     "precos_em": "24/12/2026",
+     "url": "https://s.shopee.com.br/4VfOfO13XN",
+     "vendedor": "Majestic Records"
     }
    ]
   }
