@@ -403,10 +403,12 @@
    "trilha": "ferramentas/video/trilhas/lama.mp3",
    "trilha_inicio": 0,
    "selo": "CD",
-   "chamada": "COMENTA NIRVANA",
-   "palavra": "NIRVANA",
+   "chamada": "COMENTA LOBO",
+   "palavra": "LOBO",
    "banda": "nirvana",
-   "produto": "nirvana-mtv-unplugged-in-new-york"
+   "produto": "nirvana-mtv-unplugged-in-new-york",
+   "loja_video": "no Mercado Livre · preço do dia no link",
+   "crf": 30
   },
   {
    "id": "legiao-urbana-que-pais-e-este",
@@ -420,10 +422,13 @@
    "personagem": "src/img/personagens/lobo-guitarra-quarto.webp",
    "trilha": "ferramentas/video/trilhas/lama.mp3",
    "preco_em": "3/12",
-   "chamada": "COMENTA LEGIÃO",
+   "chamada": "COMENTA LOBO",
    "trilha_inicio": 0,
-   "palavra": "LEGIÃO",
-   "banda": "legiao-urbana"
+   "palavra": "LOBO",
+   "banda": "legiao-urbana",
+   "selo": "CD",
+   "loja_video": "no Mercado Livre · preço do dia no link",
+   "crf": 30
   },
   {
    "id": "david-bowie-ziggy-stardust",
@@ -437,10 +442,13 @@
    "personagem": "src/img/personagens/lobo-vinil-lua.webp",
    "trilha": "ferramentas/video/trilhas/estrada.mp3",
    "preco_em": "3/12",
-   "chamada": "COMENTA BOWIE",
+   "chamada": "COMENTA LOBO",
    "trilha_inicio": 0,
-   "palavra": "BOWIE",
-   "banda": "david-bowie"
+   "palavra": "LOBO",
+   "banda": "david-bowie",
+   "selo": "VINIL",
+   "loja_video": "na Amazon · preço do dia no link",
+   "crf": 30
   },
   {
    "id": "the-doors-strange-days-cd",
@@ -479,12 +487,15 @@
    "personagem": "src/img/personagens/vampira-loja-de-discos.webp",
    "trilha": "ferramentas/video/trilhas/estrada.mp3",
    "preco_em": "3/12",
-   "chamada": "COMENTA BEATLES",
+   "chamada": "COMENTA LOBO",
    "trilha_inicio": 0,
-   "palavra": "BEATLES",
+   "palavra": "LOBO",
    "banda": "the-beatles",
    "produto": "the-beatles-abbey-road",
-   "hora_instagram": "10:00"
+   "hora_instagram": "10:00",
+   "selo": "CD",
+   "loja_video": "no Mercado Livre · preço do dia no link",
+   "crf": 30
   },
   {
    "id": "livro-memorias-de-um-legionario",
@@ -498,10 +509,13 @@
    "personagem": "src/img/personagens/lobo-lapa-circo.webp",
    "trilha": "ferramentas/video/trilhas/lama.mp3",
    "preco_em": "3/12",
-   "chamada": "COMENTA DADO",
+   "chamada": "COMENTA LOBO",
    "trilha_inicio": 0,
-   "palavra": "DADO",
-   "banda": "legiao-urbana"
+   "palavra": "LOBO",
+   "banda": "legiao-urbana",
+   "selo": "E-BOOK",
+   "loja_video": "na Amazon · preço do dia no link",
+   "crf": 30
   },
   {
    "id": "camiseta-lobo-da-lua-cheia",
@@ -515,9 +529,12 @@
    "personagem": "src/img/personagens/lobo-uivo-telhado.webp",
    "trilha": "ferramentas/video/trilhas/galope.mp3",
    "preco_em": "3/12",
-   "chamada": "COMENTA CAMISETA",
+   "chamada": "COMENTA LOBO",
    "trilha_inicio": 0,
-   "palavra": "CAMISETA"
+   "palavra": "LOBO",
+   "selo": "CAMISETA",
+   "loja_video": "na loja do Awhuuu! · preço do dia no link",
+   "crf": 30
   },
   {
    "id": "raul-gita",
@@ -531,11 +548,14 @@
    "personagem": "src/img/personagens/lobo-guitarra-quarto.webp",
    "trilha": "ferramentas/video/trilhas/estrada.mp3",
    "preco_em": "3/12",
-   "chamada": "COMENTA RAUL",
+   "chamada": "COMENTA LOBO",
    "trilha_inicio": 0,
-   "palavra": "RAUL",
+   "palavra": "LOBO",
    "banda": "raul-seixas",
-   "produto": "raul-seixas-gita"
+   "produto": "raul-seixas-gita",
+   "selo": "CD",
+   "loja_video": "no Mercado Livre · preço do dia no link",
+   "crf": 30
   },
   {
    "id": "queen-greatest-hits-cd",
@@ -549,11 +569,14 @@
    "personagem": "src/img/personagens/matilha-sofa.webp",
    "trilha": "ferramentas/video/trilhas/galope.mp3",
    "preco_em": "3/12",
-   "chamada": "COMENTA QUEEN",
+   "chamada": "COMENTA LOBO",
    "trilha_inicio": 0,
-   "palavra": "QUEEN",
+   "palavra": "LOBO",
    "banda": "queen",
-   "produto": "queen-greatest-hits"
+   "produto": "queen-greatest-hits",
+   "selo": "CD",
+   "loja_video": "no Mercado Livre · preço do dia no link",
+   "crf": 30
   },
   {
    "id": "led-zeppelin-i",
@@ -567,11 +590,14 @@
    "personagem": "src/img/personagens/vampira-loja-de-discos-2.webp",
    "trilha": "ferramentas/video/trilhas/lama.mp3",
    "preco_em": "3/12",
-   "chamada": "COMENTA ZEPPELIN",
+   "chamada": "COMENTA LOBO",
    "trilha_inicio": 0,
-   "palavra": "ZEPPELIN",
+   "palavra": "LOBO",
    "banda": "led-zeppelin",
-   "produto": "led-zeppelin-led-zeppelin"
+   "produto": "led-zeppelin-led-zeppelin",
+   "selo": "CD",
+   "loja_video": "no Mercado Livre · preço do dia no link",
+   "crf": 30
   }
  ]
 }
