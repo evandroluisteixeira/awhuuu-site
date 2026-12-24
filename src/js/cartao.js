@@ -120,9 +120,14 @@
     function desenha(img) {
       comImagem = !!img;
       g.fillStyle = "#0A0A0A"; g.fillRect(0, 0, W, H);
-      if (img) { var s = Math.max(W / img.width, 1250 / img.height); g.drawImage(img, (W - img.width * s) / 2, 0, img.width * s, img.height * s); }
-      var grad = g.createLinearGradient(0, 700, 0, 1400); grad.addColorStop(0, "rgba(10,10,10,0)"); grad.addColorStop(1, "rgba(10,10,10,1)");
-      g.fillStyle = grad; g.fillRect(0, 700, W, 1220);
+      if (img && o.inteira) {
+        // o.inteira (Veste a Matilha v2, 24/12): a imagem cabe inteira no alto, sem o degradê por cima.
+        var si = Math.min(W / img.width, 1380 / img.height); g.drawImage(img, (W - img.width * si) / 2, 0, img.width * si, img.height * si);
+      } else {
+        if (img) { var s = Math.max(W / img.width, 1250 / img.height); g.drawImage(img, (W - img.width * s) / 2, 0, img.width * s, img.height * s); }
+        var grad = g.createLinearGradient(0, 700, 0, 1400); grad.addColorStop(0, "rgba(10,10,10,0)"); grad.addColorStop(1, "rgba(10,10,10,1)");
+        g.fillStyle = grad; g.fillRect(0, 700, W, 1220);
+      }
       g.fillStyle = "#0A0A0A"; g.fillRect(0, 1400, W, 520);
       g.textAlign = "left";
       g.fillStyle = "#D5060C"; g.font = '700 40px "Space Mono", monospace'; g.fillText(o.rotulo || "", 80, 1330);
@@ -140,11 +145,12 @@
     var pronto = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
     // Não espera as fontes para sempre (em alguns celulares o ready demora): no máximo 1,5 s.
     var limite = new Promise(function (r) { setTimeout(r, 1500); });
-    Promise.race([pronto, limite]).then(function () {
-      if (!o.img) return desenha(null);
+    // o.img pode ser um endereço ou uma promessa de endereço (a Veste a Matilha monta a imagem na hora).
+    Promise.race([pronto, limite]).then(function () { return o.img; }).then(function (src) {
+      if (!src) return desenha(null);
       var im = new Image();
-      if (/^https?:\/\//.test(o.img) && o.img.indexOf(location.origin) !== 0) im.crossOrigin = "anonymous";
-      im.onload = function () { desenha(im); }; im.onerror = function () { desenha(null); }; im.src = o.img;
-    });
+      if (/^https?:\/\//.test(src) && src.indexOf(location.origin) !== 0) im.crossOrigin = "anonymous";
+      im.onload = function () { desenha(im); }; im.onerror = function () { desenha(null); }; im.src = src;
+    }, function () { desenha(null); });
   };
 })();

@@ -1,0 +1,30 @@
+{#- Veste a Matilha v2, por camadas (24/12/2026 [Claude, papel do Yuri]). Peças e imagens: src/js/veste-pecas.js -#}
+<link rel="stylesheet" href="/css/jogo-kit.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/palhetas.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/veste.css?v={{ versao }}">
+<link rel="stylesheet" href="/css/veste-camadas.css?v={{ versao }}">
+<p class="kit-linha"><a class="plt-selo" data-palhetas href="/jogos/palhetas/" title="Suas palhetas: ver a carteira"></a></p>
+<p class="kit-linha"><button type="button" class="botao contorno" id="vc-som">🔊 Trilha on</button></p>
+<div class="vm-minis" id="vc-pers" style="margin-bottom:2px"></div>
+<div class="vc-palco" id="vc-palco">
+  <div class="vc-quadro"><div class="vc-figura" id="vc-figura" role="img"></div></div>
+  <p id="vc-msg" class="miudo vc-msg" aria-live="polite"></p>
+  <div class="vc-abas" id="vc-abas" role="tablist" aria-label="Camadas do look"></div>
+  <div class="vc-opcoes" id="vc-opcoes"></div>
+  <p class="botoes">
+    <button type="button" class="botao" id="vc-fecha">Fechar o look</button>
+    <button type="button" class="botao contorno" id="vc-sorteia">🎲 Sortear</button>
+    <button type="button" class="botao contorno" id="vc-tira">Tirar tudo</button>
+  </p>
+  <div class="cls-fim" id="vc-fim" style="display:none"><p id="vc-fim-txt"></p>
+    <p class="botoes"><button type="button" class="botao" id="vc-cartao">Compartilhar o look</button> <button type="button" class="botao contorno" id="vc-muda">Mudar peças</button> <button type="button" class="botao contorno" id="vc-roleta">Roleta bônus</button></p></div>
+</div>
+<script src="/js/jogo-kit.js?v={{ versao }}"></script>
+<script>window.PALHETA_ICONE="/img/palheta.svg";</script>
+<script src="/js/palhetas.js?v={{ versao }}"></script>
+<script>window.AW_SUPABASE=window.AW_SUPABASE||{url:{{ clube.formulario.supabase_url | dump | safe }},chave:{{ clube.formulario.chave_publica | dump | safe }}};</script>
+<script src="/js/conta-sync.js?v={{ versao }}"></script>
+<script src="/js/roleta-bonus.js?v={{ versao }}"></script>
+<script src="/js/cartao.js?v={{ versao }}"></script>
+<script src="/js/veste-pecas.js?v={{ versao }}"></script>
+<script src="/js/veste-camadas.js?v={{ versao }}"></script>

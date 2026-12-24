@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200">
+  <rect x="200" y="385" width="72" height="300" rx="36" fill="#B9C3C9"/>
+  <rect x="528" y="385" width="72" height="300" rx="36" fill="#B9C3C9"/>
+  <circle cx="236" cy="700" r="36" fill="#B9C3C9"/><circle cx="564" cy="700" r="36" fill="#B9C3C9"/>
+  <rect x="292" y="760" width="96" height="320" rx="30" fill="#B9C3C9"/>
+  <rect x="412" y="760" width="96" height="320" rx="30" fill="#B9C3C9"/>
+  <rect x="368" y="300" width="64" height="80" fill="#B9C3C9"/>
+  <rect x="262" y="360" width="276" height="350" rx="60" fill="#B9C3C9"/>
+  <!-- regata branca -->
+  <path d="M300 372 h40 v40 q60 40 120 0 v-40 h40 v330 h-200z" fill="#F2EFE6" stroke="#c9c3b5" stroke-width="3"/>
+  <!-- samba-canção vermelha de bolinhas -->
+  <path d="M278 690 h244 l6 150 h-108 l-20 -50 l-20 50 h-108z" fill="#C8102E"/>
+  <circle cx="300" cy="725" r="9" fill="#F4D49A"/><circle cx="350" cy="725" r="9" fill="#F4D49A"/><circle cx="400" cy="725" r="9" fill="#F4D49A"/><circle cx="450" cy="725" r="9" fill="#F4D49A"/><circle cx="500" cy="725" r="9" fill="#F4D49A"/><circle cx="320" cy="790" r="9" fill="#F4D49A"/><circle cx="380" cy="790" r="9" fill="#F4D49A"/><circle cx="440" cy="790" r="9" fill="#F4D49A"/><circle cx="490" cy="790" r="9" fill="#F4D49A"/>
+  <rect x="278" y="686" width="244" height="16" fill="#8E0B21"/>
+  <!-- meias listradas -->
+  <rect x="292" y="985" width="96" height="12" fill="#F2EFE6"/><rect x="412" y="985" width="96" height="12" fill="#F2EFE6"/><rect x="292" y="1009" width="96" height="12" fill="#F2EFE6"/><rect x="412" y="1009" width="96" height="12" fill="#F2EFE6"/><rect x="292" y="1033" width="96" height="12" fill="#F2EFE6"/><rect x="412" y="1033" width="96" height="12" fill="#F2EFE6"/><rect x="292" y="1057" width="96" height="12" fill="#F2EFE6"/><rect x="412" y="1057" width="96" height="12" fill="#F2EFE6"/>
+  <ellipse cx="335" cy="1095" rx="68" ry="30" fill="#B9C3C9"/><ellipse cx="465" cy="1095" rx="68" ry="30" fill="#B9C3C9"/>
+  <circle cx="400" cy="230" r="105" fill="#B9C3C9"/>
+  <path d="M300 200 q0 -95 100 -95 q100 0 100 95 q-40 -50 -100 -50 q-60 0 -100 50z" fill="#2b2b2b"/><circle cx="362" cy="228" r="22" fill="#4b5560"/><circle cx="438" cy="228" r="22" fill="#4b5560"/><circle cx="362" cy="228" r="10" fill="#F4D49A"/><circle cx="438" cy="228" r="10" fill="#F4D49A"/><path d="M370 272 q30 22 60 0" stroke="#1a1a1a" stroke-width="6" fill="none" stroke-linecap="round"/><text x="400" y="1180" text-anchor="middle" font-family="monospace" font-size="22" fill="#8A8475" opacity=".8">PROVISÓRIO · a Kauane desenha</text></svg>
