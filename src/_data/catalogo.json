@@ -1053,7 +1053,9 @@
     {
      "rotulo": "Baixo",
      "url": "https://www.magazinevoce.com.br/magazineawhuuu/contrabaixo-fender-squier-debut-precision-bass-lrl-wpg-preto/p/ba47g6edea/im/cobx/",
-     "vendedor": "A Serenata"
+     "vendedor": "A Serenata",
+     "preco": "R$ 1.626,00",
+     "precos_em": "24/12/2026"
     }
    ]
   },
@@ -1065,7 +1067,9 @@
     {
      "rotulo": "Baixo",
      "url": "https://www.magazinevoce.com.br/magazineawhuuu/contrabaixo-de-4-cordas-yamaha-trbx174-preto/p/jd753g40eg/im/cobx/",
-     "vendedor": "A Serenata"
+     "vendedor": "A Serenata",
+     "preco": "R$ 2.078,00",
+     "precos_em": "24/12/2026"
     }
    ]
   },
@@ -1077,7 +1081,9 @@
     {
      "rotulo": "Cubo",
      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cubo-amplificador-sheldon-bss180-para-contrabaixo-18w-rms/p/jcfbc63abg/im/ampv/",
-     "vendedor": "Super Sonora"
+     "vendedor": "Super Sonora",
+     "preco": "R$ 709,90",
+     "precos_em": "24/12/2026"
     }
    ]
   },
@@ -1089,7 +1095,9 @@
     {
      "rotulo": "Cordas",
      "url": "https://www.magazinevoce.com.br/magazineawhuuu/encordoamento-nig-contrabaixo-045-100-4-cordas-escala-longa-34-864mm-n740-h-7-25/p/geaj35jfka/im/cobc/",
-     "vendedor": "Master Digital"
+     "vendedor": "Master Digital",
+     "preco": "R$ 143,99",
+     "precos_em": "24/12/2026"
     }
    ]
   },
@@ -1101,7 +1109,9 @@
     {
      "rotulo": "Cabo",
      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cabo-santo-angelo-guitarra-p10-mono-p10-mono-020mm-ninja-cable-15ft-457m-em-l/p/hhk046j3h6/ea/cbau/",
-     "vendedor": "Master Digital"
+     "vendedor": "Master Digital",
+     "preco": "R$ 84,99",
+     "precos_em": "24/12/2026"
     }
    ]
   },
@@ -1113,7 +1123,9 @@
     {
      "rotulo": "Correia",
      "url": "https://www.magazinevoce.com.br/magazineawhuuu/correia-basso-pop-art-voltage-violao-guitarra-contra-baixo-cavaco/p/gg2h85c140/im/crns/",
-     "vendedor": "Grupo TK"
+     "vendedor": "Grupo TK",
+     "preco": "R$ 69,00",
+     "precos_em": "24/12/2026"
     }
    ]
   }
