@@ -102,6 +102,11 @@ def nome_vitrine(nome, raiz=RAIZ):
     while palavras and palavras[-1].lower().strip(",;:") in _PENDURADOS_FIM:
         palavras.pop()
     t = " ".join(palavras).strip(" ,;:-")
+    # 24/12: resto curto depois da última vírgula num nome comprido ("..., para elétrica") parece título cortado: sai
+    if len(t) >= 75 and "," in t:
+        antes, resto = t.rsplit(",", 1)
+        if len(resto.split()) <= 2 and len(antes) >= 40:
+            t = antes.strip(" ,;:-")
     return t[:1].upper() + t[1:]
 
 
