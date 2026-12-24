@@ -13,7 +13,7 @@ Regras de escolha (REGRAS abaixo):
 - só dias a partir do dia seguinte ao último achado e de amanhã; até HORIZONTE dias à frente;
 - preço do garimpo com no máximo 5 dias; CD entre R$ 25 e R$ 90, vinil até R$ 350; nota do vendedor >= 4,6;
 - o mesmo produto não volta em 180 dias; a mesma banda não volta em 10 dias;
-- sábado é dia de vinil (se houver um bom); nos outros dias, CD;
+- sábado é dia de vinil (se houver um bom); quarta é dia de achado caro (equipamento, ver CARO); nos outros dias, CD;
 - bandas com vitrine (as das matérias) e discos que já estavam na vitrine pesam mais; uma banda brasileira por semana, no mínimo;
 - empate: o mais barato.
 
@@ -72,6 +72,110 @@ def data_preco(txt, hoje):
 
 def dia_do(achado):
     return dt.datetime.fromisoformat(achado["data"]).date()
+
+
+# Achado caro da semana (Bia, 24/12/2026, plano de vendas aprovado pelo Diretor): toda quarta, no lugar do CD,
+# um equipamento (toca-discos, guitarra, amplificador, pedal, caixa de som, fone). A comissão de uma venda dessas
+# vale a de muitos CDs. Sai do cadastro (catalogo.json e vitrines.json), só com oferta do Mercado Livre ou da
+# Magalu disponível e com preço lido há no máximo 5 dias (src/_data/precos.json); Amazon fica de fora (sem preço).
+CARO = {"dia": 2, "min": 300, "repete_dias": 60}
+EQUIPAMENTO = re.compile(r"guitarra|toca.?discos|vitrola|amplificador|pedal|caixa de som|monitor de [aá]udio|fone|headphone|contrabaixo|viol[aã]o", re.I)
+NAO_E = re.compile(r"miniatura|chaveiro|camiseta|vinil|\blp\b|\bcd\b", re.I)
+
+
+def candidatos_caros(hoje):
+    try:
+        lidas = ler("precos.json").get("ofertas", {})
+    except Exception:
+        return []
+    produtos = list(ler("catalogo.json").get("produtos", []))
+    for k, v in ler("vitrines.json").items():
+        if not k.startswith("_"):
+            produtos += [it for s in v["secoes"] for it in s["itens"]]
+    out, vistos = [], set()
+    for pr in produtos:
+        if pr["id"] in vistos or not pr.get("imagem"):
+            continue
+        melhor = None
+        for o in pr.get("ofertas", []):
+            l = lidas.get(o.get("url")) or {}
+            nome = l.get("nome") or pr.get("nome") or ""
+            if l.get("loja") not in ("Mercado Livre", "Magalu") or not l.get("disponivel"):
+                continue
+            if not EQUIPAMENTO.search(nome + " " + (pr.get("nome") or "")) or NAO_E.search(pr.get("nome") or nome):
+                continue
+            v = preco_num(l.get("preco"))
+            try:
+                d, m = (int(x) for x in l.get("visto", "").split("/")[:2])
+                visto = dt.date(hoje.year if m <= hoje.month + 1 else hoje.year - 1, m, d)
+            except Exception:
+                continue
+            if v is None or v < CARO["min"] or (hoje - visto).days > REGRAS["dias_preco"]:
+                continue
+            if not melhor or v < melhor["valor"]:
+                melhor = {"valor": v, "preco": l["preco"], "url": o["url"], "loja": l["loja"], "visto": visto, "rotulo": o.get("rotulo") or ""}
+        if melhor:
+            vistos.add(pr["id"])
+            out.append({"produto": pr, **melhor})
+    return out
+
+
+def escolher_caro(cands, dia, achados, rnd):
+    recentes = {a.get("produto") or a["id"] for a in achados if abs((dia_do(a) - dia).days) < CARO["repete_dias"]}
+    ok = [c for c in cands if c["produto"]["id"] not in recentes]
+    return rnd.choice(ok) if ok else None
+
+
+def montar_caro(c, dia, n):
+    pr = c["produto"]
+    nome = pr.get("nome") or pr["id"]
+    tipo = EQUIPAMENTO.search(nome)
+    selo = (tipo.group(0) if tipo else (c["rotulo"] or "achado")).upper().replace("TOCA DISCOS", "TOCA-DISCOS")
+    loja = "no Mercado Livre" if c["loja"] == "Mercado Livre" else "na loja Magalu do Awhuuu!"
+    return {
+        "id": f"{pr['id']}-caro-{dia.strftime('%m%d')}",
+        "data": f"{dia.isoformat()}T12:00:00-03:00",
+        "nome": nome,
+        "detalhe": (pr.get("nota") or f"{selo.capitalize()} · o achado caro da semana").rstrip("."),
+        "preco": c["preco"],
+        "loja": c["loja"],
+        "url": c["url"],
+        "foto": pr["imagem"],
+        "personagem": PERSONAGENS[n % len(PERSONAGENS)],
+        "trilha": "ferramentas/video/trilhas/" + TRILHAS[n % len(TRILHAS)],
+        "preco_em": f"{c['visto'].day}/{c['visto'].month}",
+        "chamada": "COMENTA LOBO",
+        "trilha_inicio": 0,
+        "palavra": "LOBO",
+        "produto": pr["id"],
+        "selo": selo[:12],
+        "loja_video": f"{loja} · preço do dia no link",
+        "auto": True,
+        "caro": True,
+        "crf": 30,
+    }
+
+
+def render_caro(achado, pasta):
+    """Vídeo do achado caro: a foto do produto vem do cadastro (não da capa do disco)."""
+    os.makedirs(pasta, exist_ok=True)
+    tmp = os.path.join(pasta, "_ficha.json")
+    json.dump([achado], open(tmp, "w", encoding="utf-8"), ensure_ascii=False)
+    try:
+        subprocess.run([sys.executable, os.path.join(RAIZ, "ferramentas", "video", "produto.py"), tmp, pasta], check=True)
+        sys.path.insert(0, os.path.join(RAIZ, "ferramentas", "video"))
+        from story_achado import ficha_story, SAIDA
+        json.dump([ficha_story(achado)], open(tmp, "w", encoding="utf-8"), ensure_ascii=False)
+        subprocess.run([sys.executable, os.path.join(RAIZ, "ferramentas", "video", "produto.py"), tmp, SAIDA], check=True)
+        capa_story = os.path.join(SAIDA, achado["id"] + "-capa.jpg")
+        if os.path.exists(capa_story):
+            os.remove(capa_story)
+        return True
+    except subprocess.CalledProcessError as e:
+        print(f"  vídeo falhou para {achado['id']}: {e}")
+        return False
+    finally:
+        os.remove(tmp)
 
 
 def candidatos(garimpo, bandas, hoje):
@@ -297,8 +401,18 @@ def main():
         if not a.get("auto") or dia_do(a) < hoje:
             manter.append(a)
             continue
-        viva = ofertas_vivas.get(a["url"])
         no_buffer = any(k.startswith(f"achado:{a['id']}:") for k in estado)
+        if a.get("caro"):  # achado caro da semana: não vem do garimpo; fica enquanto a loja dele estiver no ar
+            if esgotou(a["url"]) and not no_buffer and dia_do(a) > hoje + dt.timedelta(days=1):
+                linhas.append(f"- ↩️ {a['data'][:10]} {a['nome']} (achado caro): loja esgotada, sai e outro entra")
+                for ext in (".mp4", "-capa.jpg"):
+                    pth = os.path.join(VIDEOS, a["id"] + ext)
+                    if os.path.exists(pth):
+                        os.remove(pth)
+            else:
+                manter.append(a)
+            continue
+        viva = ofertas_vivas.get(a["url"])
         if viva:
             a["preco"] = viva["preco"]
             pe = viva.get("precos_em", "")
@@ -324,9 +438,21 @@ def main():
         dias = [ultimo + dt.timedelta(days=k) for k in range(1, 4)]
 
     cands = candidatos(garimpo, bandas, hoje)
+    caros = candidatos_caros(hoje)
     feitos = []
     for d in dias:
         rnd = random.Random(d.toordinal())
+        if d.weekday() == CARO["dia"]:
+            cc = escolher_caro(caros, d, achados + feitos, rnd)
+            if cc:
+                a = montar_caro(cc, d, d.toordinal())
+                from atalho import preencher
+                preencher(achados + feitos + [a], d)
+                if sem_video or render_caro(a, previa or VIDEOS):
+                    feitos.append(a)
+                    linhas.append(f"- 💰 {a['data'][:10]} {a['nome']} (achado caro da semana, {a['preco']} em {a['preco_em']})")
+                    continue
+            linhas.append(f"- ⚠️ {d}: sem achado caro com preço lido; vai um CD")
         fora = set()
         for _ in range(6):
             c = escolher([x for x in cands if (x["item"]["id"], x["fmt"]) not in fora], d, achados + feitos, vitrine, curados, rnd)
