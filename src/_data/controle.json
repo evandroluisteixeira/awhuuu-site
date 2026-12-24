@@ -1,5 +1,16 @@
 {
  "_leia": "Comandos do painel de controle (painel/ no awhuuu-cerebro). O robô scripts/fila_buffer.py aplica a cada rodada: pausar, cancelar ou mudar (hora e legenda). Tirar um comando desfaz.",
- "comandos": {},
+ "comandos": {
+  "achado:the-doors-strange-days-cd:facebook": {
+   "acao": "pausar",
+   "por": "Jussara",
+   "em": "2026-12-24T17:05"
+  },
+  "materia:paul-is-dead:tiktok": {
+   "acao": "pausar",
+   "por": "Jussara",
+   "em": "2026-12-24T17:05"
+  }
+ },
  "historico": []
 }
