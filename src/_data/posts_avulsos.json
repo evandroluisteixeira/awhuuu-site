@@ -754,6 +754,106 @@
    "ia": true
   },
   {
+   "id": "avulso:20261221T1900:facebook",
+   "quando": "2026-12-21T19:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "Flint, Michigan, 1967. O Keith Moon faz 21 anos e a festa acaba em guerra de bolo, polícia e um dente a menos. E o carro na piscina? O Morto-Vivo conta 🐺\n\n🎧 Episódio inteiro: https://open.spotify.com/show/2JeeaSV9sMZ1eLAnBxZ4au\n📖 A matéria: https://awhuuu.com.br/mondo-bizarro/keith-moon-piscina/\nFotos: Wikimedia Commons (créditos no vídeo). Ilustrações feitas com IA.\n\n#keithmoon #thewho #podcast #historiasdorock #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep02-keith-moon-corte.mp4"
+   ],
+   "capa_ms": 1500
+  },
+  {
+   "id": "avulso:20261221T1900:instagram",
+   "quando": "2026-12-21T19:00",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "Flint, Michigan, 1967. O Keith Moon faz 21 anos e a festa acaba em guerra de bolo, polícia e um dente a menos. E o carro na piscina? O Morto-Vivo conta 🐺\n\nEpisódio inteiro no Spotify e a matéria completa no link da bio.\nFotos: Wikimedia Commons (créditos no vídeo). Ilustrações feitas com IA.\n\n#keithmoon #thewho #podcast #historiasdorock #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep02-keith-moon-corte.mp4"
+   ],
+   "capa_ms": 1500
+  },
+  {
+   "id": "avulso:20261221T1930:tiktok",
+   "quando": "2026-12-21T19:30",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Flint, Michigan, 1967. O Keith Moon faz 21 anos e a festa acaba em guerra de bolo, polícia e um dente a menos. E o carro na piscina? O Morto-Vivo conta 🐺 Episódio inteiro e a matéria no link do perfil. Fotos: Wikimedia Commons (créditos no vídeo). Ilustrações feitas com IA. #keithmoon #thewho #podcast #historiasdorock #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep02-keith-moon-corte.mp4"
+   ],
+   "titulo": "Keith Moon e o carro na piscina",
+   "capa_ms": 1500
+  },
+  {
+   "id": "avulso:20261222T1900:facebook",
+   "quando": "2026-12-22T19:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "Nova York, 15 de outubro de 2006. O CBGB perde a briga do aluguel, a Patti Smith fecha a porta com mais de três horas de show e o endereço vira loja de grife. O rock não morreu: foi despejado. O Morto-Vivo conta 🐺\n\n🎧 Episódio inteiro: https://open.spotify.com/show/2JeeaSV9sMZ1eLAnBxZ4au\n📖 A matéria: https://awhuuu.com.br/rota-666/cbgb/\n💿 O disco: Ramones, Rocket to Russia (1977), em CD → https://awhuuu.com.br/p/ramones-rocket-to-russia/\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\nFotos: Wikimedia Commons (créditos no vídeo). Ilustração feita com IA.\n\n#cbgb #punk #ramones #pattismith #podcast #historiasdorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep01-cbgb-corte.mp4"
+   ],
+   "capa_ms": 1500
+  },
+  {
+   "id": "avulso:20261222T1900:instagram",
+   "quando": "2026-12-22T19:00",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "Nova York, 15 de outubro de 2006. O CBGB perde a briga do aluguel, a Patti Smith fecha a porta com mais de três horas de show e o endereço vira loja de grife. O rock não morreu: foi despejado. O Morto-Vivo conta 🐺\n\nEpisódio inteiro no Spotify e a matéria completa no link da bio.\n💿 O disco: Ramones, Rocket to Russia (1977), em CD, na loja do lobo (link na bio).\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\nFotos: Wikimedia Commons (créditos no vídeo). Ilustração feita com IA.\n\n#cbgb #punk #ramones #pattismith #podcast #historiasdorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep01-cbgb-corte.mp4"
+   ],
+   "capa_ms": 1500
+  },
+  {
+   "id": "avulso:20261222T1930:tiktok",
+   "quando": "2026-12-22T19:30",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Nova York, 15 de outubro de 2006. O CBGB perde a briga do aluguel, a Patti Smith fecha a porta com mais de três horas de show e o endereço vira loja de grife. O rock não morreu: foi despejado. O Morto-Vivo conta 🐺 Episódio inteiro e a matéria no link do perfil. Fotos: Wikimedia Commons (créditos no vídeo). Ilustração feita com IA. #cbgb #punk #ramones #pattismith #podcast #historiasdorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep01-cbgb-corte.mp4"
+   ],
+   "titulo": "O CBGB foi despejado",
+   "capa_ms": 1500
+  },
+  {
+   "quando": "2026-12-23T10:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/05.jpg"
+   ],
+   "id": "avulso:20261223T1000:facebook",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Hoje é lua cheia. A próxima é a primeira do Clube da Lua Cheia. ☾\n\nToda semana a Pedrada do Dia abre um disco no site, de graça. No clube, uma vez por mês, na noite de lua cheia, o lobo vai fundo: o disco do mês aberto faixa a faixa, com a playlist pronta, a HQ e o podcast antes de todo mundo, o pôster do mês e os shows por região.\n\nR$ 24,90 por mês ou R$ 249 por ano. Na Primeira Fila (R$ 490 por ano), ainda vão a camiseta do lobo, seu nome nos créditos da HQ e seu voto no disco do mês seguinte.\n\nA primeira lua cheia do clube é 22 de janeiro. Quem entra antes recebe desde o primeiro disco: awhuuu.com.br/clube 🐺\n\n#rock #discos #clubedodisco #rocknroll #awhuuu",
+   "campanha": "clube",
+   "ia": true
+  },
+  {
+   "quando": "2026-12-23T10:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/05.jpg"
+   ],
+   "id": "avulso:20261223T1000:instagram",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Hoje é lua cheia. A próxima é a primeira do Clube da Lua Cheia. ☾ Arrasta →\n\nToda semana a Pedrada do Dia abre um disco no site, de graça. No clube, uma vez por mês, na noite de lua cheia, o lobo vai fundo: o disco do mês aberto faixa a faixa, com a playlist pronta, a HQ e o podcast antes de todo mundo, o pôster do mês e os shows por região.\n\nR$ 24,90 por mês ou R$ 249 por ano. Na Primeira Fila (R$ 490 por ano), ainda vão a camiseta do lobo, seu nome nos créditos da HQ e seu voto no disco do mês seguinte.\n\nA primeira lua cheia do clube é 22 de janeiro. Quem entra antes recebe desde o primeiro disco. Link na bio. 🐺\n\n#rock #discos #clubedodisco #rocknroll #awhuuu",
+   "campanha": "clube",
+   "ia": true
+  },
+  {
    "id": "avulso:20261223T1900:facebook",
    "quando": "2026-12-23T19:00",
    "rede": "facebook",
@@ -786,6 +886,102 @@
     "https://static.metricool.com/planner/202611/8390628-file-7648275688275276582.jpeg"
    ],
    "titulo": "Superlua de 23 de dezembro"
+  },
+  {
+   "quando": "2026-12-23T21:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/contagem/tiktok/30.jpg"
+   ],
+   "id": "avulso:20261223T2100:instagram-story",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "campanha": "clube"
+  },
+  {
+   "id": "bonde:2026-12-25:facebook",
+   "quando": "2026-12-25T12:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "O bonde passa uma vez só. Rock ao vivo neste fim de semana, de 25 a 27/12:\n\nSEX 25 · Lapada Floresta Metal, no Floresta Bar, Fortaleza, 18h\nSEX 25 · Lamaçau - Tributo A Chico Science, no Centro Bugio, Florianópolis, 22h\nSÁB 26 · NBLA, no Tribus Bar, Balneário Camboriú, 19h\nSÁB 26 · AC/DC Cover Oficial Dirty Jack (SP), no Blood Rock Bar, Curitiba, 19h\nDOM 27 · MR. GYN 30 anos, no BOLSHOI PUB, Goiânia, 18h\nDOM 27 · Billbird, no Tribus Bar, Balneário Camboriú, 19h\n\nIngressos e a agenda completa, com filtro por cidade: https://awhuuu.com.br/agenda/\nQual desses tem a sua cara? 🐺\n\n#rockaovivo #agendarock #showderock #fortaleza #florianopolis #balneariocamboriu #curitiba #awhuuu",
+   "pasta": "bonde/2026-12-25"
+  },
+  {
+   "id": "bonde:2026-12-25:instagram",
+   "quando": "2026-12-25T12:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "O bonde passa uma vez só. Rock ao vivo neste fim de semana, de 25 a 27/12:\n\nSEX 25 · Lapada Floresta Metal, no Floresta Bar, Fortaleza, 18h\nSEX 25 · Lamaçau - Tributo A Chico Science, no Centro Bugio, Florianópolis, 22h\nSÁB 26 · NBLA, no Tribus Bar, Balneário Camboriú, 19h @tribusbarbc\nSÁB 26 · AC/DC Cover Oficial Dirty Jack (SP), no Blood Rock Bar, Curitiba, 19h @bloodrockbar\nDOM 27 · MR. GYN 30 anos, no BOLSHOI PUB, Goiânia, 18h\nDOM 27 · Billbird, no Tribus Bar, Balneário Camboriú, 19h @tribusbarbc\n\nIngressos e a agenda completa, com filtro por cidade: link na bio.\nQual desses tem a sua cara? 🐺\n\n#rockaovivo #agendarock #showderock #fortaleza #florianopolis #balneariocamboriu #curitiba #awhuuu",
+   "pasta": "bonde/2026-12-25"
+  },
+  {
+   "id": "bonde:2026-12-25:tiktok",
+   "quando": "2026-12-25T12:30",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Último Bonde: rock ao vivo de 25 a 27/12 🐺 Agenda completa no link da bio. #rockaovivo #agendarock #showderock #fortaleza #florianopolis #balneariocamboriu #curitiba #awhuuu",
+   "pasta": "bonde/2026-12-25",
+   "titulo": "Último Bonde de 25 a 27/12"
+  },
+  {
+   "id": "avulso:20261226T1900:facebook",
+   "quando": "2026-12-26T19:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "O céu azul que era erro de impressão, uma van cheia de freiras e um conserto de 666 libras. A capa e a lenda do azar de The Number of the Beast, do Iron Maiden. O Morto-Vivo conta 🐺\n\n🎧 Episódio inteiro: https://open.spotify.com/show/2JeeaSV9sMZ1eLAnBxZ4au\n📖 A matéria: https://awhuuu.com.br/pedrada-do-dia/the-number-of-the-beast/\n💿 O disco: Iron Maiden, The Number of the Beast (1982), em CD → https://awhuuu.com.br/p/iron-maiden-the-number-of-the-beast/\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\nCapa original de Derek Riggs. Ilustração do Morto-Vivo feita com IA.\n\n#ironmaiden #thenumberofthebeast #heavymetal #podcast #historiasdorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep03-number-of-the-beast-corte.mp4"
+   ],
+   "capa_ms": 1500
+  },
+  {
+   "id": "avulso:20261226T1900:instagram",
+   "quando": "2026-12-26T19:00",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "O céu azul que era erro de impressão, uma van cheia de freiras e um conserto de 666 libras. A capa e a lenda do azar de The Number of the Beast, do Iron Maiden. O Morto-Vivo conta 🐺\n\nEpisódio inteiro no Spotify e a matéria completa no link da bio.\n💿 O disco: Iron Maiden, The Number of the Beast (1982), em CD, na loja do lobo (link na bio).\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\nCapa original de Derek Riggs. Ilustração do Morto-Vivo feita com IA.\n\n#ironmaiden #thenumberofthebeast #heavymetal #podcast #historiasdorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep03-number-of-the-beast-corte.mp4"
+   ],
+   "capa_ms": 1500
+  },
+  {
+   "id": "avulso:20261226T1930:tiktok",
+   "quando": "2026-12-26T19:30",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "O céu azul que era erro de impressão, uma van cheia de freiras e um conserto de 666 libras. A capa e a lenda do azar de The Number of the Beast, do Iron Maiden. O Morto-Vivo conta 🐺 Episódio inteiro e a matéria no link do perfil. Capa original de Derek Riggs. Ilustração do Morto-Vivo feita com IA. #ironmaiden #thenumberofthebeast #heavymetal #podcast #historiasdorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep03-number-of-the-beast-corte.mp4"
+   ],
+   "titulo": "A capa e o azar do Number of the Beast",
+   "capa_ms": 1500
+  },
+  {
+   "quando": "2026-12-27T10:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/02.jpg"
+   ],
+   "id": "avulso:20261227T1000:facebook",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Para quem quer sentar na primeira fila. ☾\n\nA Primeira Fila é o sócio fundador do Clube da Lua Cheia: tudo o que o clube recebe na lua cheia, mais a camiseta do Awhuuu! na sua casa, seu nome nos créditos da HQ e seu voto no disco do mês seguinte.\n\nR$ 490 por ano, no Substack: awhuuu.com.br/clube 🐺\n\n#rock #discos #clubedodisco #rocknroll #awhuuu",
+   "campanha": "clube",
+   "ia": true
+  },
+  {
+   "quando": "2026-12-27T10:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/02.jpg"
+   ],
+   "id": "avulso:20261227T1000:instagram",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Para quem quer sentar na primeira fila. ☾ Arrasta →\n\nA Primeira Fila é o sócio fundador do Clube da Lua Cheia: tudo o que o clube recebe na lua cheia, mais a camiseta do Awhuuu! na sua casa, seu nome nos créditos da HQ e seu voto no disco do mês seguinte.\n\nR$ 490 por ano, no Substack. Link na bio. 🐺\n\n#rock #discos #clubedodisco #rocknroll #awhuuu",
+   "campanha": "clube",
+   "ia": true
   },
   {
    "id": "avulso:20261227T1900:facebook",
@@ -822,240 +1018,36 @@
    "ia": true
   },
   {
-   "id": "avulso:20270120T2000:facebook",
-   "quando": "2027-01-20T20:00",
+   "id": "avulso:20261229T1800:facebook",
+   "quando": "2026-12-29T18:00",
    "rede": "facebook",
    "tipo": "post",
-   "pasta": "janeiro/ozzy-45",
-   "texto": "Há 45 anos, em 20 de janeiro de 1982, em Des Moines, um garoto de 17 anos jogou no palco um morcego que tinha guardado duas semanas no freezer. Ozzy achou que era de borracha e mordeu. A história real, com nome, hospital e conta, é melhor que a lenda.\n\nOntem, o capítulo 1 do nosso quadrinho terminou exatamente nesta data: https://awhuuu.com.br/hq/capitulo-1/?de=fb\n\nMondo Bizarro. A história completa: https://awhuuu.com.br/mondo-bizarro/ozzy-e-o-morcego/?de=fb\n\n#ozzyosbourne #heavymetal #awhuuu"
-  },
-  {
-   "id": "avulso:20270120T2000:instagram",
-   "quando": "2027-01-20T20:00",
-   "rede": "instagram",
-   "tipo": "post",
-   "pasta": "janeiro/ozzy-45",
-   "ia": true,
-   "texto": "Há 45 anos, em 20 de janeiro de 1982, em Des Moines, um garoto de 17 anos jogou no palco um morcego que tinha guardado duas semanas no freezer. Ozzy achou que era de borracha e mordeu. A história real, com nome, hospital e conta, é melhor que a lenda.\n\nOntem, o capítulo 1 do nosso quadrinho terminou exatamente nesta data.\n\nMondo Bizarro. A história completa no link da bio.\n💬 Comenta LOBO e o link chega no seu direct.\n\n#ozzyosbourne #blacksabbath #heavymetal #mondobizarro #awhuuu"
-  },
-  {
-   "id": "avulso:20270120T2030:tiktok",
-   "quando": "2027-01-20T20:30",
-   "rede": "tiktok",
-   "tipo": "post",
-   "pasta": "janeiro/ozzy-45/tiktok",
-   "ia": true,
-   "titulo": "Há 45 anos: Ozzy e o morcego de Des Moines",
-   "texto": "Há 45 anos, Ozzy mordeu um morcego que achou que era de borracha 🐺 História completa no link da bio. #ozzyosbourne #heavymetal #awhuuu"
-  },
-  {
-   "id": "avulso:20261221T1900:instagram",
-   "quando": "2026-12-21T19:00",
-   "rede": "instagram",
-   "tipo": "reel",
-   "texto": "Flint, Michigan, 1967. O Keith Moon faz 21 anos e a festa acaba em guerra de bolo, polícia e um dente a menos. E o carro na piscina? O Morto-Vivo conta 🐺\n\nEpisódio inteiro no Spotify e a matéria completa no link da bio.\nFotos: Wikimedia Commons (créditos no vídeo). Ilustrações feitas com IA.\n\n#keithmoon #thewho #podcast #historiasdorock #rock #awhuuu",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep02-keith-moon-corte.mp4"
-   ],
-   "capa_ms": 1500
-  },
-  {
-   "id": "avulso:20261221T1900:facebook",
-   "quando": "2026-12-21T19:00",
-   "rede": "facebook",
-   "tipo": "reel",
-   "texto": "Flint, Michigan, 1967. O Keith Moon faz 21 anos e a festa acaba em guerra de bolo, polícia e um dente a menos. E o carro na piscina? O Morto-Vivo conta 🐺\n\n🎧 Episódio inteiro: https://open.spotify.com/show/2JeeaSV9sMZ1eLAnBxZ4au\n📖 A matéria: https://awhuuu.com.br/mondo-bizarro/keith-moon-piscina/\nFotos: Wikimedia Commons (créditos no vídeo). Ilustrações feitas com IA.\n\n#keithmoon #thewho #podcast #historiasdorock #rock #awhuuu",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep02-keith-moon-corte.mp4"
-   ],
-   "capa_ms": 1500
-  },
-  {
-   "id": "avulso:20261221T1930:tiktok",
-   "quando": "2026-12-21T19:30",
-   "rede": "tiktok",
-   "tipo": "post",
-   "texto": "Flint, Michigan, 1967. O Keith Moon faz 21 anos e a festa acaba em guerra de bolo, polícia e um dente a menos. E o carro na piscina? O Morto-Vivo conta 🐺 Episódio inteiro e a matéria no link do perfil. Fotos: Wikimedia Commons (créditos no vídeo). Ilustrações feitas com IA. #keithmoon #thewho #podcast #historiasdorock #rock #awhuuu",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep02-keith-moon-corte.mp4"
-   ],
-   "titulo": "Keith Moon e o carro na piscina",
-   "capa_ms": 1500
-  },
-  {
-   "id": "avulso:20261222T1900:instagram",
-   "quando": "2026-12-22T19:00",
-   "rede": "instagram",
-   "tipo": "reel",
-   "texto": "Nova York, 15 de outubro de 2006. O CBGB perde a briga do aluguel, a Patti Smith fecha a porta com mais de três horas de show e o endereço vira loja de grife. O rock não morreu: foi despejado. O Morto-Vivo conta 🐺\n\nEpisódio inteiro no Spotify e a matéria completa no link da bio.\n💿 O disco: Ramones, Rocket to Russia (1977), em CD, na loja do lobo (link na bio).\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\nFotos: Wikimedia Commons (créditos no vídeo). Ilustração feita com IA.\n\n#cbgb #punk #ramones #pattismith #podcast #historiasdorock #awhuuu",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep01-cbgb-corte.mp4"
-   ],
-   "capa_ms": 1500
-  },
-  {
-   "id": "avulso:20261222T1900:facebook",
-   "quando": "2026-12-22T19:00",
-   "rede": "facebook",
-   "tipo": "reel",
-   "texto": "Nova York, 15 de outubro de 2006. O CBGB perde a briga do aluguel, a Patti Smith fecha a porta com mais de três horas de show e o endereço vira loja de grife. O rock não morreu: foi despejado. O Morto-Vivo conta 🐺\n\n🎧 Episódio inteiro: https://open.spotify.com/show/2JeeaSV9sMZ1eLAnBxZ4au\n📖 A matéria: https://awhuuu.com.br/rota-666/cbgb/\n💿 O disco: Ramones, Rocket to Russia (1977), em CD → https://awhuuu.com.br/p/ramones-rocket-to-russia/\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\nFotos: Wikimedia Commons (créditos no vídeo). Ilustração feita com IA.\n\n#cbgb #punk #ramones #pattismith #podcast #historiasdorock #awhuuu",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep01-cbgb-corte.mp4"
-   ],
-   "capa_ms": 1500
-  },
-  {
-   "id": "avulso:20261222T1930:tiktok",
-   "quando": "2026-12-22T19:30",
-   "rede": "tiktok",
-   "tipo": "post",
-   "texto": "Nova York, 15 de outubro de 2006. O CBGB perde a briga do aluguel, a Patti Smith fecha a porta com mais de três horas de show e o endereço vira loja de grife. O rock não morreu: foi despejado. O Morto-Vivo conta 🐺 Episódio inteiro e a matéria no link do perfil. Fotos: Wikimedia Commons (créditos no vídeo). Ilustração feita com IA. #cbgb #punk #ramones #pattismith #podcast #historiasdorock #awhuuu",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep01-cbgb-corte.mp4"
-   ],
-   "titulo": "O CBGB foi despejado",
-   "capa_ms": 1500
-  },
-  {
-   "id": "avulso:20261226T1900:instagram",
-   "quando": "2026-12-26T19:00",
-   "rede": "instagram",
-   "tipo": "reel",
-   "texto": "O céu azul que era erro de impressão, uma van cheia de freiras e um conserto de 666 libras. A capa e a lenda do azar de The Number of the Beast, do Iron Maiden. O Morto-Vivo conta 🐺\n\nEpisódio inteiro no Spotify e a matéria completa no link da bio.\n💿 O disco: Iron Maiden, The Number of the Beast (1982), em CD, na loja do lobo (link na bio).\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\nCapa original de Derek Riggs. Ilustração do Morto-Vivo feita com IA.\n\n#ironmaiden #thenumberofthebeast #heavymetal #podcast #historiasdorock #awhuuu",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep03-number-of-the-beast-corte.mp4"
-   ],
-   "capa_ms": 1500
-  },
-  {
-   "id": "avulso:20261226T1900:facebook",
-   "quando": "2026-12-26T19:00",
-   "rede": "facebook",
-   "tipo": "reel",
-   "texto": "O céu azul que era erro de impressão, uma van cheia de freiras e um conserto de 666 libras. A capa e a lenda do azar de The Number of the Beast, do Iron Maiden. O Morto-Vivo conta 🐺\n\n🎧 Episódio inteiro: https://open.spotify.com/show/2JeeaSV9sMZ1eLAnBxZ4au\n📖 A matéria: https://awhuuu.com.br/pedrada-do-dia/the-number-of-the-beast/\n💿 O disco: Iron Maiden, The Number of the Beast (1982), em CD → https://awhuuu.com.br/p/iron-maiden-the-number-of-the-beast/\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\nCapa original de Derek Riggs. Ilustração do Morto-Vivo feita com IA.\n\n#ironmaiden #thenumberofthebeast #heavymetal #podcast #historiasdorock #awhuuu",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep03-number-of-the-beast-corte.mp4"
-   ],
-   "capa_ms": 1500
-  },
-  {
-   "id": "avulso:20261226T1930:tiktok",
-   "quando": "2026-12-26T19:30",
-   "rede": "tiktok",
-   "tipo": "post",
-   "texto": "O céu azul que era erro de impressão, uma van cheia de freiras e um conserto de 666 libras. A capa e a lenda do azar de The Number of the Beast, do Iron Maiden. O Morto-Vivo conta 🐺 Episódio inteiro e a matéria no link do perfil. Capa original de Derek Riggs. Ilustração do Morto-Vivo feita com IA. #ironmaiden #thenumberofthebeast #heavymetal #podcast #historiasdorock #awhuuu",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep03-number-of-the-beast-corte.mp4"
-   ],
-   "titulo": "A capa e o azar do Number of the Beast",
-   "capa_ms": 1500
-  },
-  {
-   "id": "avulso:20270119T2010:instagram",
-   "quando": "2027-01-19T20:10",
-   "rede": "instagram",
-   "tipo": "post",
-   "pasta": "janeiro/hq-cap01",
-   "ia": true,
-   "texto": "O quadrinho do Awhuuu! começa hoje. Capítulo 1: Retalhos.\n\nUm enterro que não termina. Um show para ninguém num cemitério. Uma festa que vira delírio. Um agente funerário diante de uma cova vazia. Um lobisomem a um fio. Uma pesquisadora diante de folhas que não fecham. E uma data.\n\nAqui vão 8 dos 28 quadros. O fim você só vê no site: link na bio.\n💬 Comenta LOBO e o link chega no seu direct.\n\nIlustrações feitas com IA a partir das nossas fichas de personagem.\n\n#quadrinhos #hq #rock #terror #awhuuu"
-  },
-  {
-   "id": "avulso:20270119T2010:facebook",
-   "quando": "2027-01-19T20:10",
-   "rede": "facebook",
-   "tipo": "post",
-   "pasta": "janeiro/hq-cap01",
-   "texto": "O quadrinho do Awhuuu! começa hoje. Capítulo 1: Retalhos.\n\nUm enterro que não termina. Um show para ninguém num cemitério. Uma festa que vira delírio. Um agente funerário diante de uma cova vazia. Um lobisomem a um fio. Uma pesquisadora diante de folhas que não fecham. E uma data.\n\nAqui vão 8 dos 28 quadros. O fim você só vê no site: https://awhuuu.com.br/hq/capitulo-1/?de=fb\n\nIlustrações feitas com IA a partir das nossas fichas de personagem.\n\n#quadrinhos #hq #rock #awhuuu"
-  },
-  {
-   "id": "avulso:20270119T2040:tiktok",
-   "quando": "2027-01-19T20:40",
-   "rede": "tiktok",
-   "tipo": "post",
-   "pasta": "janeiro/hq-cap01/tiktok",
-   "ia": true,
-   "titulo": "Capítulo 1 do quadrinho do Awhuuu!: Retalhos",
-   "texto": "O quadrinho do Awhuuu! começou 🐺 Capítulo 1: Retalhos. 8 dos 28 quadros aqui, o fim só no site (link na bio). Ilustrações feitas com IA. #quadrinhos #hq #rock #awhuuu"
-  },
-  {
-   "id": "avulso:20270119T2310:instagram-story",
-   "quando": "2027-01-19T23:10",
-   "rede": "instagram",
-   "tipo": "story",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/hq-cap01/story.jpg"
-   ],
-   "ia": true,
-   "texto": "",
-   "titulo": "Story capítulo 1 da HQ"
-  },
-  {
-   "quando": "2026-12-23T10:00",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/01.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/02.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/03.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/04.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/05.jpg"
-   ],
-   "id": "avulso:20261223T1000:facebook",
-   "rede": "facebook",
-   "tipo": "post",
-   "texto": "Hoje é lua cheia. A próxima é a primeira do Clube da Lua Cheia. ☾\n\nToda semana a Pedrada do Dia abre um disco no site, de graça. No clube, uma vez por mês, na noite de lua cheia, o lobo vai fundo: o disco do mês aberto faixa a faixa, com a playlist pronta, a HQ e o podcast antes de todo mundo, o pôster do mês e os shows por região.\n\nR$ 24,90 por mês ou R$ 249 por ano. Na Primeira Fila (R$ 490 por ano), ainda vão a camiseta do lobo, seu nome nos créditos da HQ e seu voto no disco do mês seguinte.\n\nA primeira lua cheia do clube é 22 de janeiro. Quem entra antes recebe desde o primeiro disco: awhuuu.com.br/clube 🐺\n\n#rock #discos #clubedodisco #rocknroll #awhuuu",
-   "campanha": "clube",
+   "texto": "O Draugr tem um disco que ninguém mereceu ainda.\n\nTirinha nº 1 do Awhuuu!: o morto que guarda os discos no fundo de um sebo do Centro de Floripa. O sebo da tirinha não existe; as cinco lojas de verdade e as quatro bancas de feira estão na matéria: https://awhuuu.com.br/rota-666/lojas-de-discos-do-centro/\n\nA tirinha inteira: https://awhuuu.com.br/hq/tirinhas/o-tesouro-do-draugr/ 🐺\n\n#quadrinhos #tirinha #vinil #floripa #awhuuu",
+   "pasta": "tirinha-draugr",
    "ia": true
   },
   {
-   "quando": "2026-12-23T10:00",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/01.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/02.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/03.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/04.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/05.jpg"
-   ],
-   "id": "avulso:20261223T1000:instagram",
+   "id": "avulso:20261229T1800:instagram",
+   "quando": "2026-12-29T18:00",
    "rede": "instagram",
    "tipo": "post",
-   "texto": "Hoje é lua cheia. A próxima é a primeira do Clube da Lua Cheia. ☾ Arrasta →\n\nToda semana a Pedrada do Dia abre um disco no site, de graça. No clube, uma vez por mês, na noite de lua cheia, o lobo vai fundo: o disco do mês aberto faixa a faixa, com a playlist pronta, a HQ e o podcast antes de todo mundo, o pôster do mês e os shows por região.\n\nR$ 24,90 por mês ou R$ 249 por ano. Na Primeira Fila (R$ 490 por ano), ainda vão a camiseta do lobo, seu nome nos créditos da HQ e seu voto no disco do mês seguinte.\n\nA primeira lua cheia do clube é 22 de janeiro. Quem entra antes recebe desde o primeiro disco. Link na bio. 🐺\n\n#rock #discos #clubedodisco #rocknroll #awhuuu",
-   "campanha": "clube",
+   "texto": "O Draugr tem um disco que ninguém mereceu ainda. Arrasta →\n\nTirinha nº 1 do Awhuuu!: o morto que guarda os discos no fundo de um sebo do Centro de Floripa. O sebo da tirinha não existe; as cinco lojas de verdade e as quatro bancas de feira estão na matéria, link na bio.\n\nDica do Draugr que vale pra vida: em disco usado, tira da capa e olha contra a luz antes de levar. 🐺\n\n#quadrinhos #tirinha #vinil #floripa #awhuuu",
+   "pasta": "tirinha-draugr",
    "ia": true
   },
   {
-   "quando": "2026-12-23T21:00",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/contagem/tiktok/30.jpg"
-   ],
-   "id": "avulso:20261223T2100:instagram-story",
-   "rede": "instagram",
-   "tipo": "story",
-   "texto": "",
-   "campanha": "clube"
-  },
-  {
-   "quando": "2026-12-27T10:00",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/01.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/02.jpg"
-   ],
-   "id": "avulso:20261227T1000:facebook",
-   "rede": "facebook",
+   "id": "avulso:20261229T1830:tiktok",
+   "quando": "2026-12-29T18:30",
+   "rede": "tiktok",
    "tipo": "post",
-   "texto": "Para quem quer sentar na primeira fila. ☾\n\nA Primeira Fila é o sócio fundador do Clube da Lua Cheia: tudo o que o clube recebe na lua cheia, mais a camiseta do Awhuuu! na sua casa, seu nome nos créditos da HQ e seu voto no disco do mês seguinte.\n\nR$ 490 por ano, no Substack: awhuuu.com.br/clube 🐺\n\n#rock #discos #clubedodisco #rocknroll #awhuuu",
-   "campanha": "clube",
-   "ia": true
-  },
-  {
-   "quando": "2026-12-27T10:00",
+   "texto": "O Draugr guarda um disco que ninguém mereceu ainda. Tirinha nº 1 do Awhuuu! As lojas de verdade estão na matéria, link na bio 🐺 #quadrinhos #tirinha #vinil #floripa #awhuuu",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/01.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/02.jpg"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tirinha-draugr/tiktok/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tirinha-draugr/tiktok/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tirinha-draugr/tiktok/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tirinha-draugr/tiktok/04.jpg"
    ],
-   "id": "avulso:20261227T1000:instagram",
-   "rede": "instagram",
-   "tipo": "post",
-   "texto": "Para quem quer sentar na primeira fila. ☾ Arrasta →\n\nA Primeira Fila é o sócio fundador do Clube da Lua Cheia: tudo o que o clube recebe na lua cheia, mais a camiseta do Awhuuu! na sua casa, seu nome nos créditos da HQ e seu voto no disco do mês seguinte.\n\nR$ 490 por ano, no Substack. Link na bio. 🐺\n\n#rock #discos #clubedodisco #rocknroll #awhuuu",
-   "campanha": "clube",
+   "titulo": "Tirinha: o tesouro do Draugr",
    "ia": true
   },
   {
@@ -1100,6 +1092,46 @@
    "texto": "A primeira lua cheia de 2027 é a primeira do clube: 22 de janeiro. ☾ Arrasta →\n\nComo funciona: a Pedrada segue aberta no site, toda semana. No clube, uma vez por mês, na noite de lua cheia, o lobo vai fundo: o disco do mês aberto faixa a faixa, com a playlist pronta, a HQ e o podcast antes de todo mundo, o pôster do mês e os shows por região. Comprar o disco é opcional: o texto e a playlist chegam do mesmo jeito.\n\nR$ 24,90 por mês ou R$ 249 por ano. Na Primeira Fila (R$ 490 por ano), ainda vão a camiseta do lobo, seu nome nos créditos da HQ e seu voto no disco do mês seguinte.\n\nLink na bio. 🐺\n\n#rock #discos #clubedodisco #rocknroll #awhuuu",
    "campanha": "clube",
    "ia": true
+  },
+  {
+   "id": "avulso:20270105T1900:facebook",
+   "quando": "2027-01-05T19:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Desafio novo na Copa do Awhuuu!: 16 discos de Santa Catarina.\n\nDezesseis bandas da Grande Florianópolis, de 1998 a 2026, num mata-mata de discos: Dazaranha, Aerocirco, John Bala Jones, Khrophus, Eutha, Grillo e os Mosquitos, Mudness, Dirty Grills, Parafuso Silvestre, Muñoz, Tapete Tapete, Jeremias Sem Cão, Demorantes, Akanoá, Outros Bárbaros e Vokhira.\n\nDois discos por duelo, você vota (e pode ouvir cada um antes). No fim sobra o seu favorito.\n\nJoga aqui: https://awhuuu.com.br/jogos/copa-do-rock/?desafio=desafio-sc-01 🐺\n\n#rocksc #floripa #rocknacional #awhuuu",
+   "pasta": "desafio-sc-01"
+  },
+  {
+   "id": "avulso:20270105T1900:instagram",
+   "quando": "2027-01-05T19:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Desafio novo na Copa: 16 discos de Santa Catarina. Arrasta →\n\nDezesseis bandas da Grande Florianópolis, de 1998 a 2026, num mata-mata de discos. Dois por duelo, você vota, e no fim sobra o seu favorito.\n\nNa chave: @dazaranha, Aerocirco, @johnbalajonesoficial, Khrophus, @euthahardcore, @grilloeosmosquitos, @mudnessofficial, Dirty Grills, @parafusosilvestre, @munozduo, @tapeteduasvezes, @bandajeremiassemcao, @demorantesoficial, @akanoa.banda, @outrosbarbaros e @vokhiraband.\n\nJoga pelo link na bio (Jogos, Desafios da Copa) e conta aqui qual sobrou na sua mão. 🐺\n\n#rocksc #floripa #rocknacional #cenaindependente #awhuuu",
+   "pasta": "desafio-sc-01"
+  },
+  {
+   "id": "avulso:20270105T1930:tiktok",
+   "quando": "2027-01-05T19:30",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Desafio novo: 16 discos de bandas de Santa Catarina num mata-mata. Qual sobra na sua mão? Joga pelo link na bio 🐺 #rocksc #floripa #rocknacional #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/tiktok/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/tiktok/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/tiktok/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/tiktok/04.jpg"
+   ],
+   "titulo": "Desafio da Copa: 16 discos de SC"
+  },
+  {
+   "id": "avulso:20270105T2100:instagram-story",
+   "quando": "2027-01-05T21:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/tiktok/01.jpg"
+   ]
   },
   {
    "quando": "2027-01-07T21:00",
@@ -1170,6 +1202,33 @@
    "campanha": "clube"
   },
   {
+   "id": "avulso:20270119T2010:facebook",
+   "quando": "2027-01-19T20:10",
+   "rede": "facebook",
+   "tipo": "post",
+   "pasta": "janeiro/hq-cap01",
+   "texto": "O quadrinho do Awhuuu! começa hoje. Capítulo 1: Retalhos.\n\nUm enterro que não termina. Um show para ninguém num cemitério. Uma festa que vira delírio. Um agente funerário diante de uma cova vazia. Um lobisomem a um fio. Uma pesquisadora diante de folhas que não fecham. E uma data.\n\nAqui vão 8 dos 28 quadros. O fim você só vê no site: https://awhuuu.com.br/hq/capitulo-1/?de=fb\n\nIlustrações feitas com IA a partir das nossas fichas de personagem.\n\n#quadrinhos #hq #rock #awhuuu"
+  },
+  {
+   "id": "avulso:20270119T2010:instagram",
+   "quando": "2027-01-19T20:10",
+   "rede": "instagram",
+   "tipo": "post",
+   "pasta": "janeiro/hq-cap01",
+   "ia": true,
+   "texto": "O quadrinho do Awhuuu! começa hoje. Capítulo 1: Retalhos.\n\nUm enterro que não termina. Um show para ninguém num cemitério. Uma festa que vira delírio. Um agente funerário diante de uma cova vazia. Um lobisomem a um fio. Uma pesquisadora diante de folhas que não fecham. E uma data.\n\nAqui vão 8 dos 28 quadros. O fim você só vê no site: link na bio.\n💬 Comenta LOBO e o link chega no seu direct.\n\nIlustrações feitas com IA a partir das nossas fichas de personagem.\n\n#quadrinhos #hq #rock #terror #awhuuu"
+  },
+  {
+   "id": "avulso:20270119T2040:tiktok",
+   "quando": "2027-01-19T20:40",
+   "rede": "tiktok",
+   "tipo": "post",
+   "pasta": "janeiro/hq-cap01/tiktok",
+   "ia": true,
+   "titulo": "Capítulo 1 do quadrinho do Awhuuu!: Retalhos",
+   "texto": "O quadrinho do Awhuuu! começou 🐺 Capítulo 1: Retalhos. 8 dos 28 quadros aqui, o fim só no site (link na bio). Ilustrações feitas com IA. #quadrinhos #hq #rock #awhuuu"
+  },
+  {
    "quando": "2027-01-19T21:30",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/contagem/tiktok/03.jpg"
@@ -1179,6 +1238,45 @@
    "tipo": "story",
    "texto": "",
    "campanha": "clube"
+  },
+  {
+   "id": "avulso:20270119T2310:instagram-story",
+   "quando": "2027-01-19T23:10",
+   "rede": "instagram",
+   "tipo": "story",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/hq-cap01/story.jpg"
+   ],
+   "ia": true,
+   "texto": "",
+   "titulo": "Story capítulo 1 da HQ"
+  },
+  {
+   "id": "avulso:20270120T2000:facebook",
+   "quando": "2027-01-20T20:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "pasta": "janeiro/ozzy-45",
+   "texto": "Há 45 anos, em 20 de janeiro de 1982, em Des Moines, um garoto de 17 anos jogou no palco um morcego que tinha guardado duas semanas no freezer. Ozzy achou que era de borracha e mordeu. A história real, com nome, hospital e conta, é melhor que a lenda.\n\nOntem, o capítulo 1 do nosso quadrinho terminou exatamente nesta data: https://awhuuu.com.br/hq/capitulo-1/?de=fb\n\nMondo Bizarro. A história completa: https://awhuuu.com.br/mondo-bizarro/ozzy-e-o-morcego/?de=fb\n\n#ozzyosbourne #heavymetal #awhuuu"
+  },
+  {
+   "id": "avulso:20270120T2000:instagram",
+   "quando": "2027-01-20T20:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "pasta": "janeiro/ozzy-45",
+   "ia": true,
+   "texto": "Há 45 anos, em 20 de janeiro de 1982, em Des Moines, um garoto de 17 anos jogou no palco um morcego que tinha guardado duas semanas no freezer. Ozzy achou que era de borracha e mordeu. A história real, com nome, hospital e conta, é melhor que a lenda.\n\nOntem, o capítulo 1 do nosso quadrinho terminou exatamente nesta data.\n\nMondo Bizarro. A história completa no link da bio.\n💬 Comenta LOBO e o link chega no seu direct.\n\n#ozzyosbourne #blacksabbath #heavymetal #mondobizarro #awhuuu"
+  },
+  {
+   "id": "avulso:20270120T2030:tiktok",
+   "quando": "2027-01-20T20:30",
+   "rede": "tiktok",
+   "tipo": "post",
+   "pasta": "janeiro/ozzy-45/tiktok",
+   "ia": true,
+   "titulo": "Há 45 anos: Ozzy e o morcego de Des Moines",
+   "texto": "Há 45 anos, Ozzy mordeu um morcego que achou que era de borracha 🐺 História completa no link da bio. #ozzyosbourne #heavymetal #awhuuu"
   },
   {
    "quando": "2027-01-21T10:00",
@@ -1245,79 +1343,6 @@
    "tipo": "story",
    "texto": "",
    "campanha": "clube"
-  },
-  {
-   "id": "avulso:20270105T1900:instagram",
-   "quando": "2027-01-05T19:00",
-   "rede": "instagram",
-   "tipo": "post",
-   "texto": "Desafio novo na Copa: 16 discos de Santa Catarina. Arrasta →\n\nDezesseis bandas da Grande Florianópolis, de 1998 a 2026, num mata-mata de discos. Dois por duelo, você vota, e no fim sobra o seu favorito.\n\nNa chave: @dazaranha, Aerocirco, @johnbalajonesoficial, Khrophus, @euthahardcore, @grilloeosmosquitos, @mudnessofficial, Dirty Grills, @parafusosilvestre, @munozduo, @tapeteduasvezes, @bandajeremiassemcao, @demorantesoficial, @akanoa.banda, @outrosbarbaros e @vokhiraband.\n\nJoga pelo link na bio (Jogos, Desafios da Copa) e conta aqui qual sobrou na sua mão. 🐺\n\n#rocksc #floripa #rocknacional #cenaindependente #awhuuu",
-   "pasta": "desafio-sc-01"
-  },
-  {
-   "id": "avulso:20270105T1900:facebook",
-   "quando": "2027-01-05T19:00",
-   "rede": "facebook",
-   "tipo": "post",
-   "texto": "Desafio novo na Copa do Awhuuu!: 16 discos de Santa Catarina.\n\nDezesseis bandas da Grande Florianópolis, de 1998 a 2026, num mata-mata de discos: Dazaranha, Aerocirco, John Bala Jones, Khrophus, Eutha, Grillo e os Mosquitos, Mudness, Dirty Grills, Parafuso Silvestre, Muñoz, Tapete Tapete, Jeremias Sem Cão, Demorantes, Akanoá, Outros Bárbaros e Vokhira.\n\nDois discos por duelo, você vota (e pode ouvir cada um antes). No fim sobra o seu favorito.\n\nJoga aqui: https://awhuuu.com.br/jogos/copa-do-rock/?desafio=desafio-sc-01 🐺\n\n#rocksc #floripa #rocknacional #awhuuu",
-   "pasta": "desafio-sc-01"
-  },
-  {
-   "id": "avulso:20270105T1930:tiktok",
-   "quando": "2027-01-05T19:30",
-   "rede": "tiktok",
-   "tipo": "post",
-   "texto": "Desafio novo: 16 discos de bandas de Santa Catarina num mata-mata. Qual sobra na sua mão? Joga pelo link na bio 🐺 #rocksc #floripa #rocknacional #awhuuu",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/tiktok/01.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/tiktok/02.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/tiktok/03.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/tiktok/04.jpg"
-   ],
-   "titulo": "Desafio da Copa: 16 discos de SC"
-  },
-  {
-   "id": "avulso:20270105T2100:instagram-story",
-   "quando": "2027-01-05T21:00",
-   "rede": "instagram",
-   "tipo": "story",
-   "texto": "",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/tiktok/01.jpg"
-   ]
-  },
-  {
-   "id": "avulso:20261229T1800:instagram",
-   "quando": "2026-12-29T18:00",
-   "rede": "instagram",
-   "tipo": "post",
-   "texto": "O Draugr tem um disco que ninguém mereceu ainda. Arrasta →\n\nTirinha nº 1 do Awhuuu!: o morto que guarda os discos no fundo de um sebo do Centro de Floripa. O sebo da tirinha não existe; as cinco lojas de verdade e as quatro bancas de feira estão na matéria, link na bio.\n\nDica do Draugr que vale pra vida: em disco usado, tira da capa e olha contra a luz antes de levar. 🐺\n\n#quadrinhos #tirinha #vinil #floripa #awhuuu",
-   "pasta": "tirinha-draugr",
-   "ia": true
-  },
-  {
-   "id": "avulso:20261229T1800:facebook",
-   "quando": "2026-12-29T18:00",
-   "rede": "facebook",
-   "tipo": "post",
-   "texto": "O Draugr tem um disco que ninguém mereceu ainda.\n\nTirinha nº 1 do Awhuuu!: o morto que guarda os discos no fundo de um sebo do Centro de Floripa. O sebo da tirinha não existe; as cinco lojas de verdade e as quatro bancas de feira estão na matéria: https://awhuuu.com.br/rota-666/lojas-de-discos-do-centro/\n\nA tirinha inteira: https://awhuuu.com.br/hq/tirinhas/o-tesouro-do-draugr/ 🐺\n\n#quadrinhos #tirinha #vinil #floripa #awhuuu",
-   "pasta": "tirinha-draugr",
-   "ia": true
-  },
-  {
-   "id": "avulso:20261229T1830:tiktok",
-   "quando": "2026-12-29T18:30",
-   "rede": "tiktok",
-   "tipo": "post",
-   "texto": "O Draugr guarda um disco que ninguém mereceu ainda. Tirinha nº 1 do Awhuuu! As lojas de verdade estão na matéria, link na bio 🐺 #quadrinhos #tirinha #vinil #floripa #awhuuu",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tirinha-draugr/tiktok/01.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tirinha-draugr/tiktok/02.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tirinha-draugr/tiktok/03.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tirinha-draugr/tiktok/04.jpg"
-   ],
-   "titulo": "Tirinha: o tesouro do Draugr",
-   "ia": true
   }
  ]
 }
