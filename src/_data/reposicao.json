@@ -1,6 +1,6 @@
 {
  "_leia": "Ofertas de reposição achadas pelo robô scripts/reposicao.py (Actions > Reposição de ofertas). Não editar à mão: o robô reescreve. Para tirar uma oferta, ponha o vendedor, o trecho do link ou o id do produto em garimpo_vetos.json. 'pendentes' lista o que o robô não consegue fazer sozinho: Mercado Livre (link só sai do Gerador, na conta do Evandro) e Amazon (troca à mão).",
- "atualizado": "2026-12-21",
+ "atualizado": "2026-12-24",
  "produtos": {
   "queen-live-killers": [
    {
@@ -37,19 +37,6 @@
     "origem": "reposicao",
     "loja": "Magalu"
    }
-  ],
-  "led-zeppelin-led-zeppelin-iii": [
-   {
-    "rotulo": "Vinil importado",
-    "preco": "R$ 630,66",
-    "precos_em": "2026-12-21",
-    "url": "https://www.magazinevoce.com.br/magazineawhuuu/album-de-vinil-led-zeppelin-iii-edicao-deluxe-remasterizacao-de-2014-rhino/p/fkdgc00775/sa/suom/",
-    "vendedor": "nocnocestadosunidos",
-    "anuncio": "Álbum de vinil Led Zeppelin III (Edição Deluxe) Remasterização de 2014",
-    "origem": "reposicao",
-    "aviso": "Compra internacional: entrega da Nocnoc, vinda do Uruguai, com prazo maior; impostos podem ser cobrados à parte.",
-    "loja": "Magalu"
-   }
   ]
  },
  "pendentes": [
@@ -60,7 +47,7 @@
    "loja": "Mercado Livre",
    "busca": "Nirvana Cardigã verde de botão Produto",
    "candidatos": [],
-   "desde": "2026-12-21"
+   "desde": "2026-12-24"
   },
   {
    "id": "kiss-animalize",
@@ -69,7 +56,7 @@
    "loja": "Mercado Livre",
    "busca": "Kiss Animalize Vinil",
    "candidatos": [],
-   "desde": "2026-12-21"
+   "desde": "2026-12-24"
   },
   {
    "id": "kiss-alive-iii",
@@ -78,7 +65,7 @@
    "loja": "Mercado Livre",
    "busca": "Kiss Alive III CD",
    "candidatos": [],
-   "desde": "2026-12-21"
+   "desde": "2026-12-24"
   },
   {
    "id": "raul-seixas-krig-ha-bandolo",
@@ -87,7 +74,7 @@
    "loja": "Mercado Livre",
    "busca": "Raul Seixas Krig-ha CD",
    "candidatos": [],
-   "desde": "2026-12-21"
+   "desde": "2026-12-24"
   },
   {
    "id": "raul-seixas-documento",
@@ -96,7 +83,7 @@
    "loja": "Mercado Livre",
    "busca": "Raul Seixas Documento Vinil",
    "candidatos": [],
-   "desde": "2026-12-21"
+   "desde": "2026-12-24"
   },
   {
    "id": "queen-queen",
@@ -105,7 +92,43 @@
    "loja": "Mercado Livre",
    "busca": "Queen Queen Vinil",
    "candidatos": [],
-   "desde": "2026-12-21"
+   "desde": "2026-12-24"
+  },
+  {
+   "id": "queen-sheer-heart-attack",
+   "produto": "Queen — Sheer Heart Attack (1974)",
+   "formato": "Vinil",
+   "loja": "Mercado Livre",
+   "busca": "Queen Sheer Heart Attack Vinil",
+   "candidatos": [],
+   "desde": "2026-12-24"
+  },
+  {
+   "id": "led-zeppelin-led-zeppelin-ii",
+   "produto": "Led Zeppelin — Led Zeppelin II (1969)",
+   "formato": "Vinil 180 g importado",
+   "loja": "Mercado Livre",
+   "busca": "Led Zeppelin Led Zeppelin II Vinil",
+   "candidatos": [],
+   "desde": "2026-12-24"
+  },
+  {
+   "id": "led-zeppelin-led-zeppelin-iii",
+   "produto": "Led Zeppelin — Led Zeppelin III (1970)",
+   "formato": "Vinil importado",
+   "loja": "Mercado Livre",
+   "busca": "Led Zeppelin Led Zeppelin III Vinil",
+   "candidatos": [],
+   "desde": "2026-12-24"
+  },
+  {
+   "id": "ira-vivendo-e-nao-aprendendo",
+   "produto": "Ira! — Vivendo e Não Aprendendo (1986)",
+   "formato": "CD",
+   "loja": "Mercado Livre",
+   "busca": "Ira! Vivendo e Não Aprendendo CD",
+   "candidatos": [],
+   "desde": "2026-12-24"
   }
  ]
 }
