@@ -16,8 +16,13 @@ Item cuja hora já passou sem ter entrado no Buffer não é publicado atrasado: 
 Precisa do segredo BUFFER_API_KEY (Buffer > Settings > API > Personal key), que o Evandro grava em
 GitHub > Settings > Secrets and variables > Actions. Sem a chave, só monta a fila (útil para conferir).
 
+Painel de controle (14/12, pedido do Evandro): src/_data/controle.json guarda o que ele mandou fazer em cada post
+(pausar, cancelar, mudar hora ou legenda). O robô aplica esses comandos ao montar a fila. Se o post já está no Buffer,
+o robô apaga lá e, quando for o caso, agenda de novo com a hora ou a legenda nova. Desfazer = o painel tira o comando.
+
 Uso local: python3 scripts/fila_buffer.py [--so-fila] [--simular]
 """
+import hashlib
 import datetime as dt
 import glob
 import json
@@ -204,6 +209,66 @@ def montar_fila(com_video=True):
 # O Buffer só aplica capa no Instagram e no TikTok (no Facebook não há esse campo).
 CAPA_ACHADO_MS = 2500
 
+ACOES = ("pausar", "cancelar", "mudar")
+
+
+def ler_controle():
+    """src/_data/controle.json: {"comandos": {"<id do post>": {"acao": "pausar"|"cancelar"|"mudar", "quando", "texto", "por", "em"}}}."""
+    c = os.path.join(DADOS, "controle.json")
+    if not os.path.exists(c):
+        return {}
+    try:
+        cmds = json.load(open(c, encoding="utf-8")).get("comandos") or {}
+    except Exception as e:
+        resumo(f"controle.json ilegível, ignorado: {str(e)[:120]}")
+        return {}
+    return {k: v for k, v in cmds.items() if isinstance(v, dict) and v.get("acao") in ACOES}
+
+
+def aplicar_controle(fila, cmds):
+    """Devolve a fila com os comandos aplicados. Item pausado/cancelado fica na fila (para o painel ver), marcado em "controle"."""
+    for i in fila:
+        c = cmds.get(i["id"])
+        if not c:
+            continue
+        i["controle"] = c["acao"]
+        if c["acao"] == "mudar":
+            orig = {}
+            if c.get("quando"):
+                try:
+                    novo = quando(c["quando"]).isoformat()
+                    if novo != i["quando"]:
+                        orig["quando"] = i["quando"]
+                        i["quando"] = novo
+                except ValueError:
+                    i["controle_aviso"] = "hora nova ilegível, mantive a original"
+            if isinstance(c.get("texto"), str) and c["texto"].strip() and c["texto"] != i.get("texto"):
+                orig["texto"] = i.get("texto", "")
+                i["texto"] = c["texto"]
+            if orig:
+                i["original"] = orig
+    fila.sort(key=lambda x: (x["quando"], x["rede"]))
+    return fila
+
+
+def assinatura(item):
+    """O que importa para o post que está no Buffer: hora e legenda."""
+    return hashlib.sha1((item["quando"][:16] + "\n" + item.get("texto", "")).encode()).hexdigest()[:12]
+
+
+def apagar(chave, bid):
+    """Tira um post do Buffer. Já publicado ou já apagado (NotFound) conta como fora do Buffer."""
+    q = """mutation($input: DeletePostInput!) { deletePost(input: $input) { ... on DeletePostSuccess { id } ... on MutationError { message } } }"""
+    try:
+        d = gql(chave, q, {"input": {"id": bid}})
+    except RuntimeError as e:
+        if "DeletePostInput" not in str(e):  # nome do campo diferente na API: tenta postId
+            raise
+        d = gql(chave, q, {"input": {"postId": bid}})
+    r = d["deletePost"]
+    if "id" not in r and "not found" not in str(r.get("message", "")).lower():
+        raise RuntimeError(r.get("message", "erro desconhecido"))
+
 
 def gql(chave, consulta, variaveis=None):
     req = urllib.request.Request(API, data=json.dumps({"query": consulta, "variables": variaveis or {}}).encode(),
@@ -262,20 +327,54 @@ def resumo(linha):
 
 def main():
     args = sys.argv[1:]
-    fila = montar_fila()
+    base = {i["id"]: i for i in montar_fila()}
+    cmds = ler_controle()
+    fila = aplicar_controle([dict(i) for i in base.values()], cmds)
     json.dump({"_leia": "Gerado por scripts/fila_buffer.py a cada hora. Não editar: mude a matéria, o achado ou src/_data/posts_avulsos.json.",
                "posts": fila}, open(os.path.join(DADOS, "fila.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     caminho_estado = os.path.join(DADOS, "fila_estado.json")
     estado = json.load(open(caminho_estado, encoding="utf-8")) if os.path.exists(caminho_estado) else {"itens": {}}
     feitos = estado.setdefault("itens", {})
     t0 = agora()
-    pendentes = [i for i in fila if i["id"] not in feitos]
+    chave = os.environ.get("BUFFER_API_KEY", "")
+    simular = "--simular" in args or "--so-fila" in args or not chave
+
+    # Painel de controle: post que já está no Buffer e foi pausado, cancelado ou mudado sai do Buffer.
+    # Se foi mudado, volta a ser pendente e entra de novo abaixo, com a hora e a legenda novas.
+    por_id = {i["id"]: i for i in fila}
+    for pid, e in list(feitos.items()):
+        if e.get("situacao") != "no_buffer" or pid not in por_id:
+            continue
+        # Só mexe no que o painel mandou (comando ativo) ou já mexeu antes (desfazer). Mudança feita na fonte
+        # ou à mão no Buffer segue como antes: o robô não apaga nem reagenda (24/12, segurança).
+        if pid not in cmds and not e.get("via_controle"):
+            continue
+        i = por_id[pid]
+        enviado = e.get("sig") or (assinatura(base[pid]) if pid in base else None)
+        if i.get("controle") not in ("pausar", "cancelar") and assinatura(i) == enviado:
+            continue
+        hora_buffer = dt.datetime.fromisoformat((base.get(pid) or i)["quando"]) if not e.get("quando") else dt.datetime.fromisoformat(e["quando"])
+        if hora_buffer < t0 + dt.timedelta(minutes=FOLGA_MIN):
+            i["controle_aviso"] = "chegou tarde: o post já estava saindo pelo Buffer"
+            continue
+        if simular:
+            resumo(f"- (simulação) tirar do Buffer por ordem do painel: {pid} ({i.get('controle')})")
+            continue
+        try:
+            if e.get("buffer"):
+                apagar(chave, e["buffer"])
+            del feitos[pid]
+            resumo(f"- tirado do Buffer por ordem do painel: {pid} ({i.get('controle')})")
+        except Exception as ex:
+            i["controle_aviso"] = f"não consegui tirar do Buffer: {str(ex)[:150]}"
+            resumo(f"- ERRO ao tirar {pid} do Buffer: {str(ex)[:200]}")
+
+    pendentes = [i for i in fila if i["id"] not in feitos and i.get("controle") not in ("pausar", "cancelar")]
     for i in pendentes:  # hora passou sem entrar no Buffer: não publica atrasado
         if dt.datetime.fromisoformat(i["quando"]) < t0 + dt.timedelta(minutes=FOLGA_MIN):
             feitos[i["id"]] = {"situacao": "perdido", "em": t0.isoformat(timespec="minutes")}
     pendentes = [i for i in pendentes if i["id"] not in feitos]
-    resumo(f"## Fila de publicação ({t0:%d/%m %H:%M})\nNa fila: {len(fila)}. A agendar: {len(pendentes)}.")
-    chave = os.environ.get("BUFFER_API_KEY", "")
+    resumo(f"## Fila de publicação ({t0:%d/%m %H:%M})\nNa fila: {len(fila)}. A agendar: {len(pendentes)}. Comandos do painel: {len(cmds)}.")
     if "--so-fila" in args or not chave:
         if not chave:
             resumo("Sem BUFFER_API_KEY: só montei a fila. Grave a chave nos Secrets do GitHub para publicar sozinho.")
@@ -299,7 +398,10 @@ def main():
                 continue
             try:
                 bid = criar(chave, i)
-                feitos[i["id"]] = {"situacao": "no_buffer", "buffer": bid, "em": t0.isoformat(timespec="minutes")}
+                feitos[i["id"]] = {"situacao": "no_buffer", "buffer": bid, "em": t0.isoformat(timespec="minutes"),
+                                   "quando": i["quando"], "sig": assinatura(i)}
+                if i.get("controle") or i["id"] in cmds:
+                    feitos[i["id"]]["via_controle"] = True
                 resumo(f"- agendado: {i['quando'][:16]} {i['rede']} {i['id']}")
             except Exception as e:
                 resumo(f"- ERRO em {i['id']}: {str(e)[:200]}")
@@ -308,6 +410,9 @@ def main():
                     continue
                 break
     json.dump(estado, open(caminho_estado, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if any(i.get("controle_aviso") for i in fila):  # regrava a fila com os avisos do painel
+        json.dump({"_leia": "Gerado por scripts/fila_buffer.py a cada hora. Não editar: mude a matéria, o achado ou src/_data/posts_avulsos.json.",
+                   "posts": fila}, open(os.path.join(DADOS, "fila.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return 0
 
 

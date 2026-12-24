@@ -1,0 +1,5 @@
+{
+ "_leia": "Comandos do painel de controle (painel/ no awhuuu-cerebro). O robô scripts/fila_buffer.py aplica a cada rodada: pausar, cancelar ou mudar (hora e legenda). Tirar um comando desfaz.",
+ "comandos": {},
+ "historico": []
+}
