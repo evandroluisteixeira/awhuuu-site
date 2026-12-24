@@ -1,0 +1,35 @@
+# Busca manual na Shopee pela API de afiliados (scripts/busca_shopee.py). Não grava nada no site:
+# os anúncios aparecem como avisos no resumo da execução, já com o link curto de afiliado. Criado em 24/12/2026.
+name: Buscar na Shopee
+
+on:
+  workflow_dispatch:
+    inputs:
+      termos:
+        description: "Termos separados por ponto e vírgula"
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: shopee
+  cancel-in-progress: false
+
+jobs:
+  busca:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Buscar
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+          TERMOS: ${{ inputs.termos }}
+        run: |
+          IFS=';' read -ra T <<< "$TERMOS"
+          python scripts/busca_shopee.py "${T[@]}"
