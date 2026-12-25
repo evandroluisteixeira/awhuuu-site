@@ -1173,6 +1173,13 @@
    "em": "2026-12-25T13:50-03:00",
    "quando": "2026-12-30T13:30:00-03:00",
    "sig": "bfdb1c59bac0"
+  },
+  "achado:david-bowie-aladdin-sane-cd:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b2ee9f920526577bb85512d",
+   "em": "2026-12-25T19:11-03:00",
+   "quando": "2026-12-27T17:00:00-03:00",
+   "sig": "40dca1b3164b"
   }
  }
 }
