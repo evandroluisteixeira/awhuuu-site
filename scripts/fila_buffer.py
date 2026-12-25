@@ -134,6 +134,8 @@ def montar_fila(com_video=True):
         # @ das casas, bandas e lojas citadas (campo marcar, só @ confirmados pelo Muse): IG e FB; TikTok só quando houver @ de TikTok
         marcar = f"\nNa cena: {c['marcar']}" if c.get("marcar") else ""
         clube_ig = clube_fb = ""
+        # linha a mais só no Facebook (campo extra_facebook da matéria; Ademir, pedido:substack-guia-lojas, 25/12/2026)
+        extra_fb = f"\n\n{c['extra_facebook']}" if c.get("extra_facebook") else ""
         if clube and q.date().isoformat() <= clube.get("fim_legendas", ""):
             clube_ig, clube_fb = f"\n\n{clube['legenda_instagram']}", f"\n\n{clube['legenda_facebook']}"
         if fotos:
@@ -141,7 +143,7 @@ def montar_fila(com_video=True):
                          "texto": f"{resumo}\n\n{cab}A história completa no link da bio. Arrasta →\n💬 Comenta LOBO e o link chega no seu direct.{marcar}{clube_ig}\n\n{tags}",
                          "midias": fotos[:10]})
             fila.append({"id": f"materia:{slug}:facebook", "quando": q.isoformat(), "rede": "facebook", "tipo": "post",
-                         "texto": f"{resumo}\n\n{cab}A história completa: {url}{marcar}{clube_fb}\n\n{tags}", "midias": fotos[:10]})
+                         "texto": f"{resumo}\n\n{cab}A história completa: {url}{marcar}{extra_fb}{clube_fb}\n\n{tags}", "midias": fotos[:10]})
         story = os.path.join(RAIZ, "img", "posts", c["carrossel"], "story.jpg")
         if fotos and os.path.exists(story):  # story para os destaques (10/12): 3 h depois do post
             fila.append({"id": f"materia:{slug}:story", "quando": (q + dt.timedelta(hours=3)).isoformat(), "rede": "instagram",
