@@ -3313,6 +3313,68 @@
    ]
   },
   {
+   "id": "materia:led-zeppelin-i:facebook",
+   "quando": "2027-01-03T20:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Led Zeppelin, 1969: umas 30 horas de estúdio, pagas pelo próprio Jimmy Page, um Hindenburg pegando fogo na capa e uma crítica da Rolling Stone que mandou a banda de volta para o Jeff Beck. Chegou ao 10º lugar nos EUA mesmo assim. Nota do lobo: lua cheia 🌕 Good Times Bad Times ou Dazed and Confused?\n\nPedrada do Dia. A história completa: https://awhuuu.com.br/pedrada-do-dia/led-zeppelin-i/\n\n☾ Clube da Lua Cheia: o disco do mês faixa a faixa, a HQ e o podcast antes de todo mundo. awhuuu.com.br/clube\n\n#rock #historiadorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:led-zeppelin-i:instagram",
+   "quando": "2027-01-03T20:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Led Zeppelin, 1969: umas 30 horas de estúdio, pagas pelo próprio Jimmy Page, um Hindenburg pegando fogo na capa e uma crítica da Rolling Stone que mandou a banda de volta para o Jeff Beck. Chegou ao 10º lugar nos EUA mesmo assim. Nota do lobo: lua cheia 🌕 Good Times Bad Times ou Dazed and Confused?\n\nPedrada do Dia. A história completa no link da bio. Arrasta →\n💬 Comenta LOBO e o link chega no seu direct.\n\n☾ Clube da Lua Cheia: o disco do mês faixa a faixa, na noite de lua cheia. Link na bio.\n\n#rock #historiadorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:led-zeppelin-i:tiktok",
+   "quando": "2027-01-03T20:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Led Zeppelin: o dirigível que Jimmy Page pagou do próprio bolso 🐺 História completa no link da bio. #rock #historiadorock #awhuuu",
+   "titulo": "Led Zeppelin: o dirigível que Jimmy Page pagou do próprio bolso",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/tiktok/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/tiktok/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/tiktok/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/tiktok/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/tiktok/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/tiktok/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/tiktok/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/tiktok/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:led-zeppelin-i:story",
+   "quando": "2027-01-03T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada5/story.jpg"
+   ]
+  },
+  {
    "id": "materia:peter-steele-65-anos:facebook",
    "quando": "2027-01-04T20:00:00-03:00",
    "rede": "facebook",
