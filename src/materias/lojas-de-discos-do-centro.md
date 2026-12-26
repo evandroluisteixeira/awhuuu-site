@@ -9,7 +9,7 @@ assina: draugr
 date: 2026-12-27T20:00:00-03:00
 resumo: "No fundo de um sebo do Centro mora um morto que guarda discos. O Draugr, a criatura nova do Awhuuu!, abre a cripta e leva você pelas lojas onde a cena de Floripa ainda compra vinil, CD e camiseta de banda: cinco portas no Centro e quatro bancas que aparecem nas feiras."
 legenda: "No fundo de um sebo do Centro mora um morto que guarda discos. O Draugr abre a cripta: cinco lojas no Centro de Floripa e quatro bancas de feira onde a cena ainda garimpa vinil. Cena da Semana #3."
-extra_facebook: "🗺️ O mapa do Draugr, com o endereço e o que garimpar em cada loja, vai a partir de janeiro para quem assina o Bilhete do Lobo, de graça: https://awhuuu.substack.com/subscribe?utm_source=facebook&utm_medium=post&utm_campaign=guia-lojas"
+extra_facebook: "🗺️ O mapa do Draugr, com o endereço e o que garimpar em cada loja, chega na hora para quem assina o Bilhete do Lobo, de graça: https://awhuuu.substack.com/subscribe?utm_source=facebook&utm_medium=post&utm_campaign=guia-lojas"
 marcar: "@rootsrecordsfloripa @tumba_do_farao @sebosivete @desterradosartes @seboelemental @moscabrancarecords @ilhavinil @osso.records @blacksheepvinilstore33"
 capa: /img/capas/lojas-de-discos-do-centro.webp
 capa_alt: "O Draugr, um cadáver de pele azulada e rosto pintado de branco e preto, sentado sobre caixotes de vinil no fundo de um sebo, segurando um LP contra o peito"
@@ -126,4 +126,4 @@ As feiras são o outro centro desse circuito, e a cidade tem mais de uma. A do F
 
 O Awhuuu! segue o roteiro do vinil pela Grande Florianópolis nas próximas edições. Se a sua loja de discos ou o seu sebo preferido ficou de fora, diga nos comentários: a lista do Draugr cresce.
 
-**O mapa do Draugr no seu e-mail.** Quem assina o [Bilhete do Lobo](https://awhuuu.substack.com/subscribe?utm_source=awhuuu&utm_medium=materia&utm_campaign=guia-lojas), de graça, recebe a partir de janeiro o guia de bolso destas lojas, numa página: endereço e o que garimpar em cada uma.
+**O mapa do Draugr no seu e-mail.** Quem assina o [Bilhete do Lobo](https://awhuuu.substack.com/subscribe?utm_source=awhuuu&utm_medium=materia&utm_campaign=guia-lojas), de graça, recebe logo no e-mail de boas-vindas o guia de bolso destas lojas, numa página: endereço e o que garimpar em cada uma.
