@@ -1180,6 +1180,34 @@
    "em": "2026-12-25T19:11-03:00",
    "quando": "2026-12-27T17:00:00-03:00",
    "sig": "40dca1b3164b"
+  },
+  "avulso:20261227T1900:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b2f28b13b7750b7eace1464",
+   "em": "2026-12-25T23:38-03:00",
+   "quando": "2026-12-27T19:00:00-03:00",
+   "sig": "0c7da3a01dbe"
+  },
+  "materia:lojas-de-discos-do-centro:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b2f28b29150bd720a805c12",
+   "em": "2026-12-25T23:38-03:00",
+   "quando": "2026-12-27T20:00:00-03:00",
+   "sig": "7bb08120d40a"
+  },
+  "achado:abbey-road:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b2f28b273b72b98a4ee34f1",
+   "em": "2026-12-25T23:38-03:00",
+   "quando": "2026-12-29T12:00:00-03:00",
+   "sig": "20b0a6025af4"
+  },
+  "materia:legiao-mane-garrincha:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b2f28b373b72b98a4ee34f2",
+   "em": "2026-12-25T23:38-03:00",
+   "quando": "2026-12-31T00:28:00-03:00",
+   "sig": "f63490269504"
   }
  }
 }
