@@ -1222,6 +1222,13 @@
    "em": "2026-12-26T12:53-03:00",
    "quando": "2026-12-29T18:00:00-03:00",
    "sig": "2385f11fdc29"
+  },
+  "achado:the-doors-strange-days-cd:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b3022c2b240e18b8719c788",
+   "em": "2026-12-26T17:25-03:00",
+   "quando": "2026-12-28T10:00:00-03:00",
+   "sig": "8dec12d9967d"
   }
  }
 }
