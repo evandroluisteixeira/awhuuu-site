@@ -22,6 +22,8 @@ descricao: Shows de rock no Brasil e no mundo, com foto, data, local e link do i
       <button type="button" class="limpar" id="limpar">Ver tudo</button>
     </form>
 
+    {% set newsCompacta = true %}{% include "newsletter.njk" %}
+
     <ol class="agenda" id="lista-shows">
       {% for s in lista %}
       {%- set foto = s.cartaz or s.cartaz_url or previews[s.link_evento or s.link_ingresso] %}

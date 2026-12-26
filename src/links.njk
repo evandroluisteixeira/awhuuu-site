@@ -8,6 +8,7 @@ descricao: "Todos os caminhos do Awhuuu!: matérias novas, agenda de shows, casa
   <div class="faixa estreita">
     <img class="links-lobo" src="/img/awhuuu-palavra.webp" alt="Awhuuu!" width="900" height="560">
     {% if links.texto %}<p class="linha-fina">{{ links.texto }}</p>{% endif %}
+    {% set newsCompacta = true %}{% include "newsletter.njk" %}
     {% include "achados.njk" %}
     <ul class="lista-links">
       {% for m in collections.materias | limite(links.mostrar_ultimas or 0) %}

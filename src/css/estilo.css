@@ -234,6 +234,10 @@ footer a{color:var(--cinza)}
 .news-form .botao{border:0;cursor:pointer}
 .news .news-nota{font-size:13px;color:var(--apagado);margin:0}
 .news .news-nota a{color:var(--cinza)}
+.news-curta{padding:22px 20px;margin:24px 0;text-align:left}
+.news h2{line-height:1.15}
+.news-curta h2{font-size:clamp(26px,3.4vw,36px)}
+.news-curta p{margin:0 0 14px}
 
 /* Mapa do rock */
 .cab-mapa{padding:72px 24px 32px}
