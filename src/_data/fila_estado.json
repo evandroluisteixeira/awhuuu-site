@@ -1278,6 +1278,20 @@
    "em": "2026-12-27T03:30-03:00",
    "quando": "2026-12-28T23:00:00-03:00",
    "sig": "c0ff61cc6389"
+  },
+  "materia:lojas-de-discos-do-centro:story-video": {
+   "situacao": "no_buffer",
+   "buffer": "6b31190f099bea9d0309d520",
+   "em": "2026-12-27T10:56-03:00",
+   "quando": "2026-12-28T12:00:00-03:00",
+   "sig": "1a3010ec807a"
+  },
+  "materia:lojas-de-discos-do-centro:reel-facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b3119103e18cd5004b3b3fe",
+   "em": "2026-12-27T10:56-03:00",
+   "quando": "2026-12-28T17:00:00-03:00",
+   "sig": "87fb14f24dd5"
   }
  }
 }
