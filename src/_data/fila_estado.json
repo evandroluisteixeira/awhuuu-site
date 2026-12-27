@@ -1251,13 +1251,6 @@
    "quando": "2026-12-29T20:00:00-03:00",
    "sig": "bfd634773ec8"
   },
-  "achado:livro-memorias-de-um-legionario:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b30552d08ffecf39eb04c0a",
-   "em": "2026-12-26T21:00-03:00",
-   "quando": "2026-12-30T12:00:00-03:00",
-   "sig": "52a0bf5f066b"
-  },
   "achado:raul-gita:tiktok": {
    "situacao": "no_buffer",
    "buffer": "6b30552f37f76de5f0af3501",
@@ -1293,19 +1286,26 @@
    "quando": "2026-12-28T17:00:00-03:00",
    "sig": "87fb14f24dd5"
   },
-  "achado:abbey-road:instagram": {
-   "situacao": "no_buffer",
-   "buffer": "6b312cf13e18cd5004bc05e8",
-   "em": "2026-12-27T12:21-03:00",
-   "quando": "2026-12-29T10:00:00-03:00",
-   "sig": "d45d9492ef40"
-  },
   "materia:madame-sata:reel-facebook": {
    "situacao": "no_buffer",
    "buffer": "6b312cf2099bea9d0312199b",
    "em": "2026-12-27T12:21-03:00",
    "quando": "2026-12-29T17:00:00-03:00",
    "sig": "0126a0546f11"
+  },
+  "avulso:20261227T1500:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b312e8b7b4f623d927b7dfa",
+   "em": "2026-12-27T12:28-03:00",
+   "quando": "2026-12-27T15:00:00-03:00",
+   "sig": "4573f31895ec"
+  },
+  "avulso:20261227T1500:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b312e8bbecfa9820181d7ca",
+   "em": "2026-12-27T12:28-03:00",
+   "quando": "2026-12-27T15:00:00-03:00",
+   "sig": "0d541f569b32"
   }
  }
 }

@@ -2638,6 +2638,34 @@
    "capa_ms": 2500
   },
   {
+   "quando": "2026-12-27T15:00:00-03:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/03.jpg"
+   ],
+   "id": "avulso:20261227T1500:facebook",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Para quem quer sentar na primeira fila. ☾\n\nTodo mês, um álbum dissecado faixa a faixa, uma matéria que nunca abre no site e o pôster. Tem ainda a HQ completa e o podcast três dias antes. O primeiro álbum é Animals, do Pink Floyd, na lua cheia de 22 de janeiro.\n\nE só a Primeira Fila leva o kit do lobo (camiseta, caneca e ecobag) e o Almanaque do ano em PDF, em dezembro.\n\nR$ 490 por ano, no Substack: awhuuu.com.br/clube 🐺\n\n#rock #pinkfloyd #discos #rocknroll #awhuuu",
+   "campanha": "clube",
+   "ia": true
+  },
+  {
+   "quando": "2026-12-27T15:00:00-03:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/03.jpg"
+   ],
+   "id": "avulso:20261227T1500:instagram",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Para quem quer sentar na primeira fila. ☾ Arrasta →\n\nTodo mês, um álbum dissecado faixa a faixa, uma matéria que nunca abre no site e o pôster. Tem ainda a HQ completa e o podcast três dias antes. O primeiro álbum é Animals, do Pink Floyd, na lua cheia de 22 de janeiro.\n\nE só a Primeira Fila leva o kit do lobo (camiseta, caneca e ecobag) e o Almanaque do ano em PDF, em dezembro.\n\nR$ 490 por ano, no Substack. Link na bio. 🐺\n\n#rock #pinkfloyd #discos #rocknroll #awhuuu",
+   "campanha": "clube",
+   "ia": true
+  },
+  {
    "id": "achado:david-bowie-aladdin-sane-cd:story",
    "quando": "2026-12-27T17:00:00-03:00",
    "rede": "instagram",
