@@ -1320,6 +1320,48 @@
    "em": "2026-12-27T16:08-03:00",
    "quando": "2026-12-30T12:00:00-03:00",
    "sig": "52a0bf5f066b"
+  },
+  "materia:madame-sata:story-video": {
+   "situacao": "no_buffer",
+   "buffer": "6b319bebcd21efd262c93c69",
+   "em": "2026-12-27T20:14-03:00",
+   "quando": "2026-12-29T12:00:00-03:00",
+   "sig": "89769b663d2d"
+  },
+  "achado:abbey-road:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b319becda623337d257635d",
+   "em": "2026-12-27T20:14-03:00",
+   "quando": "2026-12-29T17:00:00-03:00",
+   "sig": "57e0c785db20"
+  },
+  "avulso:20261229T1800:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b319beccd21efd262c93c6a",
+   "em": "2026-12-27T20:14-03:00",
+   "quando": "2026-12-29T18:00:00-03:00",
+   "sig": "57e9fb58413f"
+  },
+  "materia:paul-is-dead:reel-facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b319bec7b4f623d92a7e609",
+   "em": "2026-12-27T20:14-03:00",
+   "quando": "2026-12-30T17:00:00-03:00",
+   "sig": "736ed19b093a"
+  },
+  "materia:legiao-mane-garrincha:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b319bed463a1e36789b0a62",
+   "em": "2026-12-27T20:14-03:00",
+   "quando": "2026-12-30T23:58:00-03:00",
+   "sig": "f5a7d3b629bd"
+  },
+  "materia:led-zeppelin-i:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b319bee65381f754b6ac65d",
+   "em": "2026-12-27T20:14-03:00",
+   "quando": "2027-01-03T20:30:00-03:00",
+   "sig": "0d20a96a6b6c"
   }
  }
 }
