@@ -97,6 +97,10 @@ def campanha_clube():
 TIKTOK_FOTOS_EM_VIDEO = True
 
 
+VIDEO_DA_MATERIA = True
+CONVITE_BILHETE = "🐺 Assine de graça o Bilhete do Lobo e ganhe o Mapa do Draugr em PDF: awhuuu.com.br/links"
+
+
 def nome_video_tiktok(item_id):
     """materia:acabou-chorare:tiktok -> acabou-chorare.mp4; avulso:20261223T1930:tiktok -> avulso-20261223T1930.mp4"""
     nome = item_id[len("materia:"):] if item_id.startswith("materia:") else item_id
@@ -148,6 +152,17 @@ def montar_fila(com_video=True):
         if fotos and os.path.exists(story):  # story para os destaques (10/12): 3 h depois do post
             fila.append({"id": f"materia:{slug}:story", "quando": (q + dt.timedelta(hours=3)).isoformat(), "rede": "instagram",
                          "tipo": "story", "texto": "", "midias": [RAW + f"img/posts/{c['carrossel']}/story.jpg"]})
+        # Vídeo da matéria (pedido do Diretor, 27/12/2026): o carrossel continua; no dia seguinte o vídeo entra a mais,
+        # como story no Instagram (12h) e Reel no Facebook (17h). Só sai se img/posts/video-materia/<slug>.mp4 existir
+        # (ferramentas/video/materia_video.py). Desligar: VIDEO_DA_MATERIA = False.
+        video = f"img/posts/video-materia/{slug}.mp4"
+        if VIDEO_DA_MATERIA and os.path.exists(os.path.join(RAIZ, video)):
+            dia = q.replace(hour=0, minute=0) + dt.timedelta(days=1)
+            fila.append({"id": f"materia:{slug}:story-video", "quando": (dia + dt.timedelta(hours=12)).isoformat(), "rede": "instagram",
+                         "tipo": "story", "texto": "", "midias": [RAW + video]})
+            fila.append({"id": f"materia:{slug}:reel-facebook", "quando": (dia + dt.timedelta(hours=17)).isoformat(), "rede": "facebook", "tipo": "reel",
+                         "texto": f"{resumo}\n\nA história completa: {url}\n\n{CONVITE_BILHETE}\n\n{tags}",
+                         "titulo": c.get("title", "")[:90], "midias": [RAW + video]})
         if fotos_tt:
             fila.append({"id": f"materia:{slug}:tiktok", "quando": (q + dt.timedelta(minutes=30)).isoformat(), "rede": "tiktok", "tipo": "post",
                          "texto": f"{c.get('title', '')} 🐺 História completa no link da bio. {tags}", "titulo": c.get("title", "")[:90],
