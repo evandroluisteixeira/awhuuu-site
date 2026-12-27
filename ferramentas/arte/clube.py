@@ -57,13 +57,16 @@ def lancamento():
 def primeira_fila():
     P = os.path.join(R, 'primeira-fila')
     im = card_capa('src/img/personagens/lobo-lapa-circo.webp', K, [('SENTE NA', OSSO), ('PRIMEIRA FILA', SANGUE)],
-                   'O SÓCIO FUNDADOR · R$ 490 POR ANO', tam=140, foco_y=0.3)
+                   'O SÓCIO FUNDADOR · R$ 490 POR ANO · ARRASTA →', tam=140, foco_y=0.3)
     salvar(im, P, '01.jpg')
-    im, d, y = card_texto(K, 'O QUE A PRIMEIRA FILA LEVA', [('TUDO DO CLUBE,', OSSO), ('E O KIT DO LOBO', SANGUE)], '2/2', tam=104)
+    im, d, y = card_texto(K, 'TODO MÊS, NO SEU E-MAIL', [('TUDO O QUE', OSSO), ('O CLUBE RECEBE', SANGUE)], '2/3', tam=104)
+    lista(d, PROMESSAS, y + 56, f=fonte('mono', 34), gap=22)
+    salvar(im, P, '02.jpg')
+    im, d, y = card_texto(K, 'O QUE A PRIMEIRA FILA LEVA', [('E MAIS O', OSSO), ('KIT DO LOBO', SANGUE)], '3/3', tam=104)
     y = lista(d, ['Camiseta, caneca e ecobag na sua casa.',
                   'O Almanaque do ano em PDF, em dezembro: os álbuns dissecados e as matérias exclusivas num livro digital.'], y + 60, f=fonte('mono', 36), gap=24)
     bloco(d, 'Assinatura anual no Substack. awhuuu.com.br/clube', fonte('mono', 30), M, y + 40, MAXW, SEPIA, 1.2)
-    salvar(im, P, '02.jpg')
+    salvar(im, P, '03.jpg')
 
 
 def hq_antes():
