@@ -98,6 +98,7 @@ TIKTOK_FOTOS_EM_VIDEO = True
 
 
 VIDEO_DA_MATERIA = True
+FIM_CONVITE_BILHETE = "2027-01-03"
 CONVITE_BILHETE = "🐺 Assine de graça o Bilhete do Lobo e ganhe o Mapa do Draugr em PDF: awhuuu.com.br/links"
 
 
@@ -142,6 +143,11 @@ def montar_fila(com_video=True):
         extra_fb = f"\n\n{c['extra_facebook']}" if c.get("extra_facebook") else ""
         if clube and q.date().isoformat() <= clube.get("fim_legendas", ""):
             clube_ig, clube_fb = f"\n\n{clube['legenda_instagram']}", f"\n\n{clube['legenda_facebook']}"
+        # 27/12/2026, com o sim do Diretor: até esta data a legenda chama para a newsletter grátis, não para o clube.
+        # Se a matéria já tem o convite do mapa em extra_facebook, não repete.
+        if "2026-12-27" <= q.date().isoformat() <= FIM_CONVITE_BILHETE:
+            clube_ig = "\n\n🐺 Assine de graça o Bilhete do Lobo e ganhe o Mapa do Draugr em PDF. Link na bio."
+            clube_fb = "" if "mapa do Draugr" in extra_fb else f"\n\n{CONVITE_BILHETE}"
         if fotos:
             fila.append({"id": f"materia:{slug}:instagram", "quando": q.isoformat(), "rede": "instagram", "tipo": "post",
                          "texto": f"{resumo}\n\n{cab}A história completa no link da bio. Arrasta →\n💬 Comenta LOBO e o link chega no seu direct.{marcar}{clube_ig}\n\n{tags}",
