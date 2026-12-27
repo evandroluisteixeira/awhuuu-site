@@ -1271,6 +1271,13 @@
    "em": "2026-12-26T21:00-03:00",
    "quando": "2027-01-02T20:30:00-03:00",
    "sig": "8b6775d6efd8"
+  },
+  "materia:madame-sata:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b30b08aeecc05c0d3d7358c",
+   "em": "2026-12-27T03:30-03:00",
+   "quando": "2026-12-28T23:00:00-03:00",
+   "sig": "c0ff61cc6389"
   }
  }
 }
