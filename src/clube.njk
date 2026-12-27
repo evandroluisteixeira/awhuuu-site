@@ -3,7 +3,7 @@ layout: base.njk
 permalink: /clube/
 eleventyComputed:
   title: "{{ clube.titulo }}"
-descricao: "O disco do mês faixa a faixa, a HQ e o podcast antes de todo mundo, o pôster do mês e os shows que vêm por aí. Na noite de lua cheia, no seu e-mail."
+descricao: "O álbum do mês faixa a faixa, uma matéria exclusiva, a HQ completa e o pôster do mês. Na noite de lua cheia, no seu e-mail."
 ---
 {%- set h = clube.hero %}
 <style>
@@ -68,7 +68,7 @@ descricao: "O disco do mês faixa a faixa, a HQ e o podcast antes de todo mundo,
 <section class="secao">
   <div class="faixa">
     <p class="rotulo">O que chega todo mês</p>
-    <h2>Cinco coisas que só o clube recebe</h2>
+    <h2>O que o clube recebe</h2>
     <ul class="cl-promessas">
       {% for p in clube.promessas %}
       <li class="cl-promessa">

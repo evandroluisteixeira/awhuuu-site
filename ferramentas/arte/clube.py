@@ -12,11 +12,12 @@ from arte import *
 
 R = os.path.join(RAIZ, 'img', 'posts', 'clube')
 K = 'CLUBE DA LUA CHEIA'
-PROMESSAS = ['O disco do mês aberto faixa a faixa, com a playlist pronta.',
-             'A HQ uma semana antes do site.',
-             'O podcast antes, com o bloco de bastidores inteiro.',
+# Recompensas redefinidas pelo Diretor em 27/12/2026 (docs/CLUBE.md do cérebro).
+PROMESSAS = ['O álbum do mês aberto faixa a faixa, com a playlist pronta.',
+             'Uma matéria exclusiva por mês, que nunca abre no site.',
+             'A HQ completa, uma semana antes do site.',
              'O pôster do mês em alta, para a parede ou a tela.',
-             'Os shows do mês, separados por região.']
+             'O podcast três dias antes.']
 
 
 def lancamento():
@@ -25,7 +26,7 @@ def lancamento():
                    'NA NOITE DE LUA CHEIA · ARRASTA →', tam=120, foco_y=0.3)
     salvar(im, P, '01.jpg')
 
-    im, d, y = card_texto(K, 'NA SUA CAIXA DE E-MAIL', [('O QUE CHEGA', OSSO), ('NA LUA CHEIA', SANGUE)], '2/5', tam=104)
+    im, d, y = card_texto(K, 'NA SUA CAIXA DE E-MAIL', [('O QUE CHEGA', OSSO), ('TODO MÊS', SANGUE)], '2/5', tam=104)
     lista(d, PROMESSAS, y + 56, f=fonte('mono', 34), gap=22)
     salvar(im, P, '02.jpg')
 
@@ -38,8 +39,8 @@ def lancamento():
     im, d, y = card_texto(K, 'ESCOLHA O SEU LUGAR', [('DA CALÇADA À', OSSO), ('PRIMEIRA FILA', SANGUE)], '4/5', tam=104)
     y += 60
     for nome, preco, txt, cor in [('MATILHA', 'GRÁTIS', 'O Bilhete do Lobo toda sexta, a Pedrada e as matérias.', OSSO),
-                                  ('CLUBE', 'R$ 24,90/MÊS', 'Ou R$ 249 por ano. Tudo o que chega na lua cheia.', SANGUE),
-                                  ('PRIMEIRA FILA', 'R$ 490/ANO', 'O clube, mais a camiseta do lobo, seu nome nos créditos da HQ e seu voto no disco do mês seguinte.', OSSO)]:
+                                  ('CLUBE', 'R$ 24,90/MÊS', 'Ou R$ 249 por ano. Álbum faixa a faixa, matéria exclusiva e HQ completa.', SANGUE),
+                                  ('PRIMEIRA FILA', 'R$ 490/ANO', 'O clube, mais o kit do lobo (camiseta, caneca e ecobag) e o Almanaque do ano em PDF.', OSSO)]:
         d.text((M, y), nome, font=fonte('anton', 58), fill=cor)
         tw = d.textlength(preco, font=fonte('anton', 58))
         d.text((W - M - tw, y), preco, font=fonte('anton', 58), fill=cor)
@@ -48,7 +49,7 @@ def lancamento():
 
     im = base(); lua(im, W // 2, 520, 250); cabecalho(im, K, OSSO); d = ImageDraw.Draw(im)
     y = titulo(d, [('A PRIMEIRA LUA CHEIA', OSSO), ('É 22 DE JANEIRO', SANGUE)], 860, 92)
-    bloco(d, 'Quem entra antes recebe desde o primeiro disco.', fonte('mono', 32), M, y + 46, MAXW, SEPIA, 1.2, centro=True)
+    bloco(d, 'Começa com Animals, do Pink Floyd.', fonte('mono', 32), M, y + 46, MAXW, SEPIA, 1.2, centro=True)
     bloco(d, 'awhuuu.com.br/clube', fonte('monob', 40), M, y + 130, MAXW, OSSO, 1.2, centro=True)
     rodape(im, '5/5'); salvar(im, P, '05.jpg')
 
@@ -58,10 +59,9 @@ def primeira_fila():
     im = card_capa('src/img/personagens/lobo-lapa-circo.webp', K, [('SENTE NA', OSSO), ('PRIMEIRA FILA', SANGUE)],
                    'O SÓCIO FUNDADOR · R$ 490 POR ANO', tam=140, foco_y=0.3)
     salvar(im, P, '01.jpg')
-    im, d, y = card_texto(K, 'O QUE A PRIMEIRA FILA LEVA', [('TUDO DO CLUBE,', OSSO), ('E MAIS TRÊS', SANGUE)], '2/2', tam=104)
-    y = lista(d, ['A camiseta do Awhuuu! na sua casa.',
-                  'Seu nome nos créditos da HQ.',
-                  'Seu voto no disco do mês seguinte.'], y + 60, f=fonte('mono', 36), gap=24)
+    im, d, y = card_texto(K, 'O QUE A PRIMEIRA FILA LEVA', [('TUDO DO CLUBE,', OSSO), ('E O KIT DO LOBO', SANGUE)], '2/2', tam=104)
+    y = lista(d, ['Camiseta, caneca e ecobag na sua casa.',
+                  'O Almanaque do ano em PDF, em dezembro: os álbuns dissecados e as matérias exclusivas num livro digital.'], y + 60, f=fonte('mono', 36), gap=24)
     bloco(d, 'Assinatura anual no Substack. awhuuu.com.br/clube', fonte('mono', 30), M, y + 40, MAXW, SEPIA, 1.2)
     salvar(im, P, '02.jpg')
 
@@ -69,7 +69,7 @@ def primeira_fila():
 def hq_antes():
     P = os.path.join(R, 'hq-antes')
     im = card_capa('src/img/hq/doutora.webp', K, [('O CAPÍTULO 1', OSSO), ('CHEGOU AO CLUBE', SANGUE)],
-                   'NO SITE SÓ NO DIA 19 · LINK NA BIO', tam=120, foco_y=0.3)
+                   'INTEIRO, SÓ PARA O CLUBE · LINK NA BIO', tam=120, foco_y=0.3)
     salvar(im, P, '01.jpg')
 
 

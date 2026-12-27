@@ -39,9 +39,9 @@ ABERTURAS = [
 def convite_clube(sexta):
     """Convite do fim do bilhete, com as promessas do /clube/ (Bia, comercial:campanha-clube, 20/12/2026).
     O texto antigo prometia a matéria antes do site, que o clube não promete. Contagem só com campanha.ativa."""
-    texto = ("Uma vez por mês, na noite de lua cheia, o clube recebe o disco do mês aberto faixa a faixa, com a playlist pronta, "
-             "a HQ e o podcast antes de todo mundo, o pôster do mês e os shows por região. A partir de R$ 24,90 por mês. "
-             "A Primeira Fila ainda leva a camiseta do lobo, o nome nos créditos da HQ e o voto no disco do mês seguinte.")
+    texto = ("Uma vez por mês, na noite de lua cheia, o clube recebe o álbum do mês aberto faixa a faixa, com a playlist pronta, "
+             "e o pôster do mês. Tem ainda uma matéria exclusiva por mês, a HQ completa e o podcast três dias antes. A partir de R$ 24,90 por mês. "
+             "A Primeira Fila leva também o kit do lobo (camiseta, caneca e ecobag) e o Almanaque do ano em PDF.")
     try:
         c = json.load(open(os.path.join(DADOS, "clube.json"), encoding="utf-8")).get("campanha") or {}
         lua = dt.date.fromisoformat(c.get("lua", ""))

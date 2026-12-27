@@ -115,3 +115,5 @@ E tem um detalhe que fecha o círculo com um sorriso: em 3 de dezembro de 2026, 
 *Animals* não é o disco mais vendido do Pink Floyd, nem o mais famoso, nem o mais bonito. É o mais atual. Os cachorros viraram executivos de rede social, os porcos continuam ditando a moral dos outros enquanto mandam, e as ovelhas ganharam telas. O que Waters fez em 1977 foi trocar o telescópio pela janela: em vez de cantar o espaço e o tempo, cantou a sala ao lado. Por isso o disco não envelhece: a sala ao lado continua cheia. Quando a edição de 50 anos chegar, ouça na ordem, sem pular faixa, de preferência à noite. E preste atenção nas duas canções curtas das pontas: no meio da raiva toda, era um bilhete de amor. Continua sendo.
 
 {% produto "CD: Animals", "p:pink-floyd-animals", "", "O mesmo disco, em CD: para quem quer a história inteira sem esperar o vinil." %}
+
+**A matéria termina aqui; o disco, não.** *Animals* é o primeiro álbum do mês do [Clube da Lua Cheia](/clube/?de=animals): as cinco faixas abertas uma a uma, com a playlist pronta, na noite de lua cheia de 22 de janeiro de 2027.

@@ -118,8 +118,8 @@ def limpar(art, link):
     rodape = (
         f'<hr><p><em>Publicado também em <a href="{link}">awhuuu.com.br</a>, '
         f'onde estão a agenda de shows, o mapa do rock e os jogos.</em></p>'
-        f'<p><strong>Clube da Lua Cheia:</strong> todo mês, um disco dissecado faixa a faixa, '
-        f'a HQ e o podcast antes de todo mundo e o pôster do mês. '
+        f'<p><strong>Clube da Lua Cheia:</strong> todo mês, um álbum dissecado faixa a faixa, '
+        f'uma matéria exclusiva, a HQ completa e o pôster do mês. '
         f'<a href="{URL}/clube/">Conheça o clube</a>.</p>'
     )
     return linha, corpo + rodape

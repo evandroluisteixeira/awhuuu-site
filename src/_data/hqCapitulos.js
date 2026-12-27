@@ -11,6 +11,8 @@ const capitulos = [
     capa: "/img/hq/cap01/capa.webp",
     resumo: "Um enterro que não termina, um show para ninguém num cemitério, uma festa que vira delírio, um agente funerário diante de uma cova vazia, um lobisomem a um fio, uma pesquisadora diante de folhas que não fecham. E uma data.",
     quadros: 28,
+    // Diretor, 27/12/2026: "O jantar" e "O funerário" (8 quadros) são só do clube.
+    abertos: 20,
   },
 ];
 export default () =>

@@ -2,7 +2,7 @@
 layout: base.njk
 permalink: /hq/
 title: "O quadrinho do Awhuuu!"
-descricao: "O rock morreu e uma equipe de criaturas viaja no tempo para garantir que a história aconteça como aconteceu. Estreia em 2027, um capítulo por mês."
+descricao: "O rock morreu e uma equipe de criaturas viaja no tempo para garantir que a história aconteça como aconteceu. Estreia em janeiro de 2027."
 equipe:
   - id: doutora
     nome: "A Doutora"
@@ -110,9 +110,9 @@ elenco:
     </div>
     {%- set cap1 = hqCapitulos[0] %}
     {%- if cap1.publicado %}
-    <p class="hq-estreia">Um capítulo por mês. O primeiro já saiu.</p>
+    <p class="hq-estreia">O capítulo 1 já saiu. A data do próximo é anunciada quando ele estiver pronto.</p>
     {%- else %}
-    <p class="hq-estreia">Capítulo 1 em {{ cap1.data_txt }}. Depois, um por mês.</p>
+    <p class="hq-estreia">Capítulo 1 em {{ cap1.data_txt }}. Parte dele é aberta aqui; o capítulo inteiro é do <a href="/clube/?de=hq">Clube da Lua Cheia</a>.</p>
     {%- endif %}
 
     <h2 class="sub-pag">Capítulos</h2>
@@ -122,7 +122,7 @@ elenco:
         {%- if c.publicado %}<a href="{{ c.url }}">{% endif %}
         <img src="{{ c.capa }}" alt="Capa do capítulo {{ c.numero }}, {{ c.titulo }}: a Criatura com a guitarra e o Morto-Vivo num cemitério de lua cheia" loading="lazy" width="1080" height="1350">
         <div>
-          <p class="hq-papel">Capítulo {{ c.numero }} · {{ c.quadros }} quadros</p>
+          <p class="hq-papel">Capítulo {{ c.numero }} · {{ c.quadros }} quadros, {{ c.abertos }} abertos aqui</p>
           <h3>{{ c.titulo }}</h3>
           <p>{{ c.resumo }}</p>
           <p class="hq-cap-data">{% if c.publicado %}Ler o capítulo →{% else %}Sai em {{ c.data_txt }}, às 20h.{% endif %}</p>

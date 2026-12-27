@@ -33,3 +33,6 @@
 .hq-fim-cap{font-family:var(--stencil);font-size:22px;color:var(--sangue);text-align:center;margin:28px 0 0}
 .hq-credito{color:var(--cinza);font-size:14px}
 @media (max-width:640px){.hq-tira img{margin-bottom:6px}}
+.hq-so-clube{display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center;text-decoration:none;color:var(--osso);background:#170707;border:2px solid var(--sangue);padding:48px 24px;margin:0 0 12px}
+.hq-so-clube strong{font-family:var(--titulo);font-weight:400;font-size:42px;line-height:1}
+.hq-so-clube-cta{color:var(--sepia);text-decoration:underline}
