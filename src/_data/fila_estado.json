@@ -1362,6 +1362,20 @@
    "em": "2026-12-27T20:14-03:00",
    "quando": "2027-01-03T20:30:00-03:00",
    "sig": "0d20a96a6b6c"
+  },
+  "materia:paul-is-dead:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b31d48eda623337d26c5f10",
+   "em": "2026-12-28T00:16-03:00",
+   "quando": "2026-12-29T20:00:00-03:00",
+   "sig": "6696ef3a6c0e"
+  },
+  "materia:peter-steele-65-anos:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b31d48fcd21efd262de4ad1",
+   "em": "2026-12-28T00:16-03:00",
+   "quando": "2027-01-04T20:30:00-03:00",
+   "sig": "de2a1a1653ec"
   }
  }
 }
