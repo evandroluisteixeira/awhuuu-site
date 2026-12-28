@@ -99,6 +99,8 @@ Aqui está a parte que quase ninguém conta. O solo de guitarra não existia no 
 
 ## A capa que a censura recolheu
 
+{% capadisco "fruto-proibido.webp", "Fruto Proibido (Rita Lee & Tutti Frutti, 1975)", "Camisola de seda, teclado e penteadeira.", "foto de Meca, arte gráfica de Geysa Adnet" %}
+
 A foto da capa é de Meca, com arte gráfica de Geysa Adnet. Rita aparece de camisola de seda e meia, sentada ao teclado diante de uma penteadeira. Segundo a Wikipedia em inglês, a censura da ditadura viu ali um clima de cabaré francês. O disco foi recolhido e a capa, modificada.
 
 Não adiantou segurar. Foram 20 mil cópias até agosto de 1975, 80 mil até janeiro de 1976 e 200 mil no fim daquele ano. Nelson Motta escreveu em O Globo, em 1975, que era o primeiro grande sucesso popular de um artista representativo do rock brasileiro daquela década.

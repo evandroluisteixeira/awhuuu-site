@@ -215,11 +215,12 @@ def card_capa(rel, kicker, linhas, sub, tam=150, foco_y=0.5, cor_kicker=SANGUE):
     d.text((M, 1180), sub, font=fonte('mono', 28), fill=SEPIA)
     return im
 
-def card_disco(K, N, pag, arquivo, corpo, fonte_txt=None):
+def card_disco(K, N, pag, arquivo, corpo, fonte_txt=None, lado=750):
     """Card "A capa de verdade": a capa original do disco, inteira. Padrão da casa em toda peça sobre um disco
     (Evandro, 28/12/2026). `arquivo` mora em src/img/discos/. Capa com foto de artista: só o arquivo que o Evandro mandar."""
     im = base(); cabecalho(im, K)
-    foto_quadro(im, img('src/img/discos/' + arquivo), 165, 175, 750, 750)
+    # lado menor (600) para arquivo pequeno, que ampliado a 750 fica borrado
+    foto_quadro(im, img('src/img/discos/' + arquivo), (W - lado) // 2, 175 + (750 - lado) // 2, lado, lado)
     d = ImageDraw.Draw(im)
     s = 'A CAPA DE VERDADE'; f = fonte('ops', 40)
     d.text(((W - d.textlength(s, font=f)) / 2, 952), s, font=f, fill=SANGUE)

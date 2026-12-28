@@ -73,32 +73,33 @@ def gerar(OUT, TMP, cards):
 
 if __name__ == '__main__':
     # ---------------- The Doors, 60 anos (Rota 666 #5, 2/1/2027) ----------------
-    K = 'ROTA 666 #5'; N = 9
+    K = 'ROTA 666 #5'; N = 10
     fd = os.path.join(RAIZ, 'src/img/bandas/the-doors/whisky-a-go-go.webp')
     doors = [
         card_capa('src/img/capas/the-doors-60-anos.webp', K, [('A PORTA', OSSO), ('ESCURA', OSSO)],
                   'THE DOORS · 1967 · 60 ANOS · ARRASTA →', tam=150, foco_y=0.45),
+        card_disco(K, N, 2, 'the-doors.webp', 'Morrison ocupa metade da capa e os outros três ficam no escuro. Foto de Guy Webster, direção de arte de William S. Harvey. Virou outdoor na Sunset Strip.', None, 600),
         texto(K, N, 'JULHO DE 1965', ['UM ENCONTRO', 'NA PRAIA'],
               'Em Venice, Ray Manzarek reencontra Jim Morrison, colega do curso de cinema da UCLA. Morrison canta uma música dele, "Moonlight Drive". Dali sai a banda.',
-              'Fonte: Wikipédia (EN)', 2, '65'),
+              'Fonte: Wikipédia (EN)', 3, '65'),
         texto(K, N, 'O NOME', ['TIRADO DE', 'UM LIVRO'],
               'The Doors of Perception, de Aldous Huxley, que pegou o título de um verso de William Blake: se as portas da percepção fossem limpas, tudo apareceria como é, infinito.',
-              'Fonte: Wikipédia (EN)', 3, ''),
+              'Fonte: Wikipédia (EN)', 4, ''),
         texto(K, N, 'SEM BAIXISTA', ['UMA MÃO PARA', 'CADA FUNÇÃO'],
               'Ninguém tocava baixo. A mão esquerda de Manzarek fazia as linhas graves num Rhodes Piano Bass; a direita tocava o órgão Vox Continental.',
-              'Fonte: Wikipédia (EN)', 4, '2'),
+              'Fonte: Wikipédia (EN)', 5, '2'),
         texto(K, N, '21 DE AGOSTO DE 1966', ['DEMITIDOS', 'DO WHISKY'],
               'No meio de "The End", Morrison canta a história de Édipo. O clube demite a banda naquela noite. Três dias antes, ela tinha assinado com a Elektra.',
-              'Fonte: Wikipédia (EN)', 5, '', foto=fd, credito='Foto: Ken Lund, CC BY-SA 2.0'),
+              'Fonte: Wikipédia (EN)', 6, '', foto=fd, credito='Foto: Ken Lund, CC BY-SA 2.0'),
         texto(K, N, 'FIM DE AGOSTO DE 1966', ['UM DISCO EM', 'QUATRO CANAIS'],
               'No Sunset Sound, as bases saem em cerca de uma semana, com a banda tocando junta, quase ao vivo. Paul Rothchild produz e Bruce Botnick grava.',
-              'Fontes: Goldmine · Parade', 6, '4'),
+              'Fontes: Goldmine · Parade', 7, '4'),
         texto(K, N, '4 DE JANEIRO DE 1967', ['A PORTA ABRE'],
               'O disco chega às lojas. Abre com "Break On Through" e fecha com os 11:41 de "The End". Na parada, sobe até o nº 2. O nº 1 era Sgt. Pepper\'s.',
-              'Fontes: Wikipédia (EN) · Grammy.com', 7, '67'),
+              'Fontes: Wikipédia (EN) · Grammy.com', 8, '67'),
         texto(K, N, '29 DE JULHO DE 1967', ['O PRIMEIRO Nº 1', 'DA ELEKTRA'],
               '"Light My Fire", a primeira música que Robby Krieger terminou na vida, chega ao topo na versão de 2:52. No disco, ela tem 7:06.',
-              'Fonte: Wikipédia (EN)', 8, '1'),
+              'Fonte: Wikipédia (EN)', 9, '1'),
         pergunta(K, N, [('VOCÊ ENTROU NOS DOORS', OSSO), ('POR LIGHT MY FIRE', OSSO), ('OU POR THE END?', SANGUE)], porta),
     ]
     gerar(os.path.join(RAIZ, 'img/posts/janeiro/doors'), '/tmp/doors-cards', doors)

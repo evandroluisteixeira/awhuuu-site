@@ -105,32 +105,33 @@ animals = [
 gerar(os.path.join(RAIZ, 'img/posts/janeiro/animals'), '/tmp/animals-cards', animals)
 
 # ---------------- Legião Urbana, estreia de 1985 (Rota 666 #7, 30/1/2027) ----------------
-K = 'ROTA 666 #7'; N = 9
+K = 'ROTA 666 #7'; N = 10
 lg = os.path.join(RAIZ, 'src/img/materias/legiao-urbana-estreia-1985')
 legiao = [
     card_capa('src/img/capas/legiao-urbana-estreia-1985.webp', K, [('LEGIÃO', OSSO), ('URBANA', OSSO)],
               '1985 · O PRIMEIRO DISCO · ARRASTA →', tam=150, foco_y=0.4),
+    card_disco(K, N, 2, 'legiao-urbana.webp', 'Fundo branco, nome em vermelho e a banda numa foto pequena, em preto e branco. O selo do vinil diz 1984, mas o disco só chegou às lojas em janeiro de 1985.', None, 600),
     texto(K, N, 'AGOSTO DE 1982', ['DO FIM DO', 'ABORTO ELÉTRICO'],
           'Renato Russo sai da banda punk que tinha com Fê e Flávio Lemos, futuros Capital Inicial, e se junta ao baterista Marcelo Bonfá. Dado Villa-Lobos chega em 1983.',
-          'Fonte: Wikipédia', 2, '82'),
+          'Fonte: Wikipédia', 3, '82'),
     texto(K, N, 'A TURMA DA COLINA', ['BRASÍLIA', 'DE PRETO'],
           'Os blocos de moradia do campus da UnB eram o ponto de encontro de uma geração que fez rock na capital do poder.',
-          'Fonte: Wikipédia', 3, '', foto=os.path.join(lg, 'colina-unb.webp'), credito='Foto: Willemarcel, CC BY-SA 4.0'),
+          'Fonte: Wikipédia', 4, '', foto=os.path.join(lg, 'colina-unb.webp'), credito='Foto: Willemarcel, CC BY-SA 4.0'),
     texto(K, N, 'A FITA', ['OS PARALAMAS', 'LEVAM A DEMO'],
           'Herbert Vianna e Bi Ribeiro, ex-aluno de inglês de Renato, mostram a fita da banda à EMI-Odeon. O contrato sai em 1984.',
-          'Fontes: Portal do Rock · Letras', 4, '84'),
+          'Fontes: Portal do Rock · Letras', 5, '84'),
     texto(K, N, 'NO ESTÚDIO', ['TRÊS', 'PRODUTORES'],
           'A EMI tinha aprovado um Renato de voz e violão. A banda chegou tocando alto, rápido e distorcido, e brigou até o disco soar como ela.',
-          'Fonte: Célula Pop', 5, '3'),
+          'Fonte: Célula Pop', 6, '3'),
     texto(K, N, 'JANEIRO DE 1985', ['NA SOMBRA DO', 'ROCK IN RIO'],
           'O disco sai no começo do mês, com 1984 no selo. No dia 11 começa o Rock in Rio; no dia 15, o Colégio Eleitoral encerra a ditadura.',
-          'Fontes: Célula Pop · Wikipédia', 6, '85'),
+          'Fontes: Célula Pop · Wikipédia', 7, '85'),
     texto(K, N, '10 MIL', ['O QUE A EMI', 'ESPERAVA'],
           'A gravadora não esperava vender mais de 10 mil LPs. Até o fim de 1985 foram cerca de 80 mil, com "Será", "Geração Coca-Cola" e "Ainda é Cedo" nas rádios.',
-          'Fonte: Célula Pop', 7, '80'),
+          'Fonte: Célula Pop', 8, '80'),
     texto(K, N, 'REVISTA BIZZ, 1985', ['A BANDA', 'DO ANO'],
           'Na primeira eleição de melhores do ano da Bizz, a Legião vence como grupo, vocalista e LP. Os leitores elegem "Será" a música do ano.',
-          'Fonte: Célula Pop', 8, '1'),
+          'Fonte: Célula Pop', 9, '1'),
     pergunta(K, N, [('QUAL FOI O PRIMEIRO', OSSO), ('DISCO DE ROCK BR QUE', OSSO), ('VOCÊ OUVIU INTEIRO?', SANGUE)], disco_centro),
 ]
 gerar(os.path.join(RAIZ, 'img/posts/janeiro/legiao'), '/tmp/legiao-cards', legiao)

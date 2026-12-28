@@ -105,6 +105,8 @@ O registro técnico impressiona pela pobreza e pelo resultado: fita de quatro ca
 
 A Elektra apostou também fora do vinil: a gravadora ergueu na Sunset Strip, perto da La Cienega, um outdoor com a foto da capa — feita por Guy Webster, com direção de arte de William S. Harvey — e a frase "Break On Through with an Electrifying Album". A história é contada até hoje como o primeiro outdoor de um disco de rock na Strip: a rua onde a banda tinha sido demitida amanheceu vendendo o disco dela. Holzman tinha planejado lançar em novembro de 1966; adiou para 4 de janeiro de 1967, de olho no consumo depois das festas. A porta abriria com o ano.
 
+{% capadisco "the-doors.webp", "The Doors (1967)", "A capa que foi parar no outdoor da Sunset Strip.", "foto de Guy Webster, direção de arte de William S. Harvey" %}
+
 ## Cena três: o disco, do convite ao apocalipse
 
 O álbum abre em movimento: "Break On Through (To the Other Side)" é um manifesto de dois minutos e meio — atravessar, derrubar a ordem, passar para o outro lado. Foi o primeiro single, lançado em 1º de janeiro de 1967, e parou no nº 126 da parada americana. Também foi a primeira briga da banda com a tesoura: a frase "she gets high" ("ela fica alta", no sentido de chapada) foi cortada do lançamento original por insistência de Rothchild, que temia o veto das rádios; a palavra só voltou ao disco na reedição de 1999, supervisionada pelo próprio Botnick. A estreia mais sombria do rock americano nasceu, ela mesma, com uma palavra censurada.

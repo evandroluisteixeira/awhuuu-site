@@ -93,6 +93,8 @@ No meio do caminho, Renato Rocha entrou no baixo, nas vésperas da gravação, e
 
 ## Onze faixas, dois Brasis
 
+{% capadisco "legiao-urbana.webp", "Legião Urbana (1985)", "Fundo branco, nome em vermelho e a banda numa foto pequena." %}
+
 O disco tem duas metades que se vigiam. De um lado, o bloco rápido e sujo herdado do punk da Aborto Elétrico: "Petróleo do Futuro", "Teorema", "Perdidos no Espaço", "Baader-Meinhof Blues" — cujo título cita o grupo alemão de extrema-esquerda que Renato conheceu via The Clash — e "Geração Coca-Cola", composta ainda nos tempos da Aborto e transformada em hino. É nela que está o verso que virou a certidão da geração: "Quando nascemos fomos programados". Programados a receber o que empurraram — o lixo comercial, a cultura importada, o país pronto dos outros. A música propõe o contrário: cuspir de volta.
 
 Do outro lado, a metade que aponta o futuro da banda: "Ainda é Cedo", sustentada pela linha de baixo, com o pós-punk inglês correndo por baixo da pele; "Soldados", de bateria marcial, música antiguerra e, ao mesmo tempo, uma das primeiras abordagens homoeróticas da obra de Renato — escrita e gravada num país que saía de duas décadas de censura e costume vigiado; "O Reggae", que enfrentou problemas na Censura pelo que dizia das instituições; "A Dança", funk de timbres eletrônicos contra o sexismo e as drogas; e o fecho, "Por Enquanto", balada de teclado feita no estúdio, sem guitarra, que Cássia Eller regravaria anos depois transformando em outra coisa — um adeus antes da hora.

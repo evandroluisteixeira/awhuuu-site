@@ -73,6 +73,8 @@ A tese é esta: *Rumours* costuma ser contado como a novela de cinco pessoas que
 
 {% video "Y3ywicffOj4", "\"Dreams\", de Stevie Nicks, o único 1º lugar do Fleetwood Mac na parada de singles dos EUA.", "Fleetwood Mac (canal oficial)" %}
 
+{% capadisco "rumours.webp", "Rumours (Fleetwood Mac, 1977)", "Mick Fleetwood e Stevie Nicks. Os outros três ficaram de fora da foto." %}
+
 ## Stevie e a cama de veludo
 
 As sessões no Record Plant eram longas, e havia dias em que Stevie Nicks não era chamada para nada. Num deles, ela pegou um piano elétrico e foi para outra sala do prédio, um estúdio que tinha sido montado para Sly Stone, o líder do Sly and the Family Stone. Ela mesma descreveu o lugar como uma sala preta e vermelha, com um fosso no meio, um piano e uma enorme cama de veludo preto com cortinas vitorianas. Sentou na cama, escolheu uma batida de bateria e escreveu "Dreams" em uns dez minutos. Contou depois que a sala não era dela, por isso podia ser fabulosa:

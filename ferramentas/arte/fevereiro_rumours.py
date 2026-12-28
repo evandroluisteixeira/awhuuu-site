@@ -35,7 +35,7 @@ d.text((74, 490), 'Christine McVie e Stevie Nicks', font=fonte('mono', 30), fill
 d.text((74, 532), 'escrevem o fim do amor', font=fonte('mono', 30), fill=SEPIA, anchor='ls')
 cv.save(os.path.join(RAIZ, 'src/img/capas/rumours-50-anos.webp'), 'WEBP', quality=88)
 
-K = 'AS IMORTAIS #3'; N = 9
+K = 'AS IMORTAIS #3'; N = 10
 
 
 def capa_card():
@@ -54,27 +54,28 @@ def capa_card():
 
 cards = [
     capa_card(),
+    card_disco(K, N, 2, 'rumours.webp', 'Mick Fleetwood com o pé no banquinho e Stevie Nicks enrolada no pano preto. Dos cinco que se desentendiam no estúdio, só dois estão na capa.', None, 600),
     texto(K, N, 'SAUSALITO, 1976', ['UMA BANDA', 'SE DESFAZENDO'],
           'Christine e John McVie, casados, se separam. Stevie Nicks e Lindsey Buckingham também. Mick Fleetwood se divorcia. E os cinco entram juntos no estúdio.',
-          'Fonte: Wikipédia (EN)', 2, '76'),
+          'Fonte: Wikipédia (EN)', 3, '76'),
     texto(K, N, 'SETE DE ONZE', ['O DISCO', 'DELAS'],
           'Christine McVie assina sozinha quatro faixas; Stevie Nicks, três. The Chain é dos cinco.',
-          'Fontes: Wikipédia (EN) · Far Out', 3, '7'),
+          'Fontes: Wikipédia (EN) · Far Out', 4, '7'),
     texto(K, N, 'STEVIE NICKS', ['A CAMA DE', 'VELUDO'],
           'Num dia de folga, ela entra no estúdio de Sly Stone, senta numa cama de veludo preto e escreve Dreams em uns dez minutos.',
-          'Fontes: Rolling Stone · Ultimate Classic Rock', 4, ''),
+          'Fontes: Rolling Stone · Ultimate Classic Rock', 5, ''),
     texto(K, N, 'JUNHO DE 1977', ['O ÚNICO', 'Nº 1'],
           'A banda achou Dreams monótona. Stevie insistiu. Virou o único 1º lugar do Fleetwood Mac na parada de singles dos EUA.',
-          'Fontes: American Songwriter · Wikipédia (EN)', 5, '1'),
+          'Fontes: American Songwriter · Wikipédia (EN)', 6, '1'),
     texto(K, N, 'CHRISTINE McVIE', ['A CANÇÃO', 'DO CACHORRO'],
           'Ela escreveu You Make Loving Fun sobre o caso com o diretor de luz da banda. Ao marido, disse que era sobre o cachorro dela.',
-          'Fonte: Wikipédia (EN)', 6, ''),
+          'Fonte: Wikipédia (EN)', 7, ''),
     texto(K, N, '3 DE MARÇO DE 1976', ['SONGBIRD'],
           'Um auditório vazio em Berkeley, um piano de cauda, rosas iluminadas por três holofotes. Christine grava sozinha.',
-          'Fontes: Wikipédia (EN) · Louder', 7, ''),
+          'Fontes: Wikipédia (EN) · Louder', 8, ''),
     texto(K, N, 'O LADO B', ['SILVER', 'SPRINGS'],
           'A canção de Stevie sobre o fim com Lindsey foi cortada do disco e foi parar no verso de Go Your Own Way, a canção de Lindsey sobre o fim com Stevie.',
-          'Fonte: Wikipédia (EN)', 8, ''),
+          'Fonte: Wikipédia (EN)', 9, ''),
     pergunta(K, N, [('A DA CHRISTINE', OSSO), ('OU A DA', OSSO), ('STEVIE?', SANGUE)],
              lambda im, d: (crescente(im, W // 2 - 70, 470, 110, fundo=im.getpixel((W // 2, 470))), passaro(im, W // 2 + 120, 500, 1.1))),
 ]
