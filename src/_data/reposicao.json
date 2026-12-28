@@ -37,7 +37,29 @@
     "origem": "reposicao",
     "loja": "Magalu"
    }
+  ],
+  "led-zeppelin-physical-graffiti": [
+   {
+    "rotulo": "CD duplo",
+    "preco": "R$ 119,90",
+    "precos_em": "2026-12-28",
+    "url": "https://www.magazinevoce.com.br/magazineawhuuu/led-zeppelin-physical-graffiti-2-cds-acrilico-warner/p/cfj11dabe9/ms/comu/",
+    "vendedor": "DOIS AMIGOS CDS",
+    "anuncio": "Led zeppelin - physical graffiti - 2 cds (acrilico)",
+    "origem": "reposicao",
+    "loja": "Magalu"
+   }
   ]
  },
- "pendentes": []
+ "pendentes": [
+  {
+   "id": "led-zeppelin-physical-graffiti",
+   "produto": "Led Zeppelin — Physical Graffiti (1975)",
+   "formato": "CD duplo",
+   "loja": "Mercado Livre",
+   "busca": "Led Zeppelin Physical Graffiti CD",
+   "candidatos": [],
+   "desde": "2026-12-28"
+  }
+ ]
 }
