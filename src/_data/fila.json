@@ -3503,6 +3503,51 @@
    ]
   },
   {
+   "id": "achado:colera-tente-mudar-o-amanha-cd:facebook",
+   "quando": "2027-01-04T12:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "Achado do lobo: Cólera — Tente Mudar o Amanhã.\n\nCD · disco de 1985\n\n🛒 Digita no navegador: awhuuu.com.br/colera\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n👉 Segue a página: amanhã tem outro achado.\n\n#colera #achadinhos #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/colera-tente-mudar-o-amanha-cd.mp4"
+   ],
+   "titulo": "Achado do lobo: Cólera — Tente Mudar o Amanhã"
+  },
+  {
+   "id": "achado:colera-tente-mudar-o-amanha-cd:instagram",
+   "quando": "2027-01-04T12:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "Achado do lobo: Cólera — Tente Mudar o Amanhã.\n\nCD · disco de 1985\n\n💬 Comenta LOBO e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#colera #achadinhos #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/colera-tente-mudar-o-amanha-cd.mp4"
+   ],
+   "capa_ms": 2500
+  },
+  {
+   "id": "achado:colera-tente-mudar-o-amanha-cd:tiktok",
+   "quando": "2027-01-04T13:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Achado do lobo: Cólera — Tente Mudar o Amanhã. CD · disco de 1985. Onde comprar: awhuuu.com.br/links (endereço no perfil). #publi Link de afiliado: o Awhuuu! ganha comissão e você não paga nada a mais. #colera #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/colera-tente-mudar-o-amanha-cd.mp4"
+   ],
+   "titulo": "Achado do lobo: Cólera — Tente Mudar o Amanhã",
+   "capa_ms": 2500,
+   "comercial": "afiliado"
+  },
+  {
+   "id": "achado:colera-tente-mudar-o-amanha-cd:story",
+   "quando": "2027-01-04T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/colera-tente-mudar-o-amanha-cd.mp4"
+   ]
+  },
+  {
    "id": "materia:peter-steele-65-anos:facebook",
    "quando": "2027-01-04T20:00:00-03:00",
    "rede": "facebook",
@@ -3562,6 +3607,38 @@
    ]
   },
   {
+   "id": "achado:ac-dc-high-voltage-cd:facebook",
+   "quando": "2027-01-05T12:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "Achado do lobo: AC/DC — High Voltage.\n\nCD · disco de 1975\n\n🛒 Digita no navegador: awhuuu.com.br/acdc\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n👉 Segue a página: amanhã tem outro achado.\n\n#acdc #achadinhos #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/ac-dc-high-voltage-cd.mp4"
+   ],
+   "titulo": "Achado do lobo: AC/DC — High Voltage"
+  },
+  {
+   "id": "achado:ac-dc-high-voltage-cd:instagram",
+   "quando": "2027-01-05T12:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "Achado do lobo: AC/DC — High Voltage.\n\nCD · disco de 1975\n\n💬 Comenta LOBO e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#acdc #achadinhos #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/ac-dc-high-voltage-cd.mp4"
+   ],
+   "capa_ms": 2500
+  },
+  {
+   "id": "achado:ac-dc-high-voltage-cd:story",
+   "quando": "2027-01-05T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/ac-dc-high-voltage-cd.mp4"
+   ]
+  },
+  {
    "id": "avulso:20270105T1900:facebook",
    "quando": "2027-01-05T19:00:00-03:00",
    "rede": "facebook",
@@ -3608,6 +3685,51 @@
    "texto": "",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/desafio-sc-01/tiktok/01.jpg"
+   ]
+  },
+  {
+   "id": "achado:tagima-tg-530-caro-0106:facebook",
+   "quando": "2027-01-06T12:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "Achado do lobo: Guitarra Tagima TG-530.\n\nGuitarra · o achado caro da semana\n\n🛒 Digita no navegador: awhuuu.com.br/tagima\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n👉 Segue a página: amanhã tem outro achado.\n\n#tagimatg530caro0106 #achadinhos #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/tagima-tg-530-caro-0106.mp4"
+   ],
+   "titulo": "Achado do lobo: Guitarra Tagima TG-530"
+  },
+  {
+   "id": "achado:tagima-tg-530-caro-0106:instagram",
+   "quando": "2027-01-06T12:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "reel",
+   "texto": "Achado do lobo: Guitarra Tagima TG-530.\n\nGuitarra · o achado caro da semana\n\n💬 Comenta LOBO e o link chega no seu direct. Ou pelo link na bio: awhuuu.com.br/links\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais.\n\n#tagimatg530caro0106 #achadinhos #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/tagima-tg-530-caro-0106.mp4"
+   ],
+   "capa_ms": 2500
+  },
+  {
+   "id": "achado:tagima-tg-530-caro-0106:tiktok",
+   "quando": "2027-01-06T13:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Achado do lobo: Guitarra Tagima TG-530. Guitarra · o achado caro da semana. Onde comprar: awhuuu.com.br/links (endereço no perfil). #publi Link de afiliado: o Awhuuu! ganha comissão e você não paga nada a mais. #tagimatg530caro0106 #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/tagima-tg-530-caro-0106.mp4"
+   ],
+   "titulo": "Achado do lobo: Guitarra Tagima TG-530",
+   "capa_ms": 2500,
+   "comercial": "afiliado"
+  },
+  {
+   "id": "achado:tagima-tg-530-caro-0106:story",
+   "quando": "2027-01-06T17:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/story/tagima-tg-530-caro-0106.mp4"
    ]
   },
   {
