@@ -1,6 +1,6 @@
 {
  "_leia": "Gerado por scripts/shopee_vitrine.py. Não editar à mão: mude src/_data/shopeeBuscas.json.",
- "atualizado": "21/12/2026",
+ "atualizado": "28/12/2026",
  "secoes": [
   {
    "nome": "Couro e jaquetas",
@@ -26,21 +26,21 @@
      "nome": "Jaqueta masculina couro courino impermeável motoqueiro inverno frio",
      "preco": "R$ 95",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mujntxt02zgj77",
-     "url": "https://s.shopee.com.br/3LTLobYv5j",
+     "url": "https://s.shopee.com.br/1BP2jCsk3e",
      "loja": "Netmall Magazine",
      "nota": 4.9,
-     "vendas": 298,
+     "vendas": 295,
      "comissao": 18.0
     },
     {
      "id": "22197714045",
      "nome": "Jaqueta de couro plus size feminina G1 G2 G3 linda elegante tendência rock chic",
-     "preco": "R$ 53,90",
+     "preco": "R$ 42,90",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mlf7vry3tddw05",
-     "url": "https://s.shopee.com.br/1LiHQvkrfv",
+     "url": "https://s.shopee.com.br/qmCKayp8Y",
      "loja": "store_rayssa",
      "nota": 4.8,
-     "vendas": 208,
+     "vendas": 221,
      "comissao": 16.0
     },
     {
@@ -48,10 +48,10 @@
      "nome": "Jaqueta de couro feminina com zíper inverno elegante",
      "preco": "R$ 44,99",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztj-mkyn8bg7hszl92",
-     "url": "https://s.shopee.com.br/70MeBLY5jc",
+     "url": "https://s.shopee.com.br/30qguZuYwH",
      "loja": "MODAS  ZURITA",
      "nota": 4.8,
-     "vendas": 1283,
+     "vendas": 1257,
      "comissao": 14.0
     },
     {
@@ -59,10 +59,10 @@
      "nome": "Jaqueta feminina couro sintético biker motoqueira com zíper inverno",
      "preco": "R$ 39,60",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mrsrm77dpvd291",
-     "url": "https://s.shopee.com.br/30qVPzrieC",
+     "url": "https://s.shopee.com.br/60UIU5sQEO",
      "loja": "B&DStore",
      "nota": 4.8,
-     "vendas": 254,
+     "vendas": 277,
      "comissao": 13.0
     },
     {
@@ -70,21 +70,21 @@
      "nome": "Jaqueta de couro com zíper moda inverno",
      "preco": "R$ 60",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lx188txjxvna68",
-     "url": "https://s.shopee.com.br/4VfJCkqPQB",
+     "url": "https://s.shopee.com.br/qmCKbGUVV",
      "loja": "TOP_CHIC",
      "nota": 4.8,
-     "vendas": 78,
+     "vendas": 66,
      "comissao": 13.0
     },
     {
      "id": "22198580753",
      "nome": "Jaqueta feminina de couro sintético, de motoqueira super estilosa, tamanhos p ao GG",
-     "preco": "R$ 52,44",
+     "preco": "R$ 49,68",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-maitcsjmef7zd1",
-     "url": "https://s.shopee.com.br/3Vmm0v2bPq",
+     "url": "https://s.shopee.com.br/7pvwfSydr8",
      "loja": "jhuliana fashion oficial",
      "nota": 4.9,
-     "vendas": 52,
+     "vendas": 39,
      "comissao": 13.0
     }
    ]
@@ -137,10 +137,10 @@
      "nome": "Camiseta Metallica várias estampas t-shirt algodão banda",
      "preco": "R$ 29,35",
      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262o-mktpybrpyvb672",
-     "url": "https://s.shopee.com.br/7VIvKkUtRm",
+     "url": "https://s.shopee.com.br/30qguj8Wdr",
      "loja": "Alpha Style Wear",
      "nota": 4.6,
-     "vendas": 69,
+     "vendas": 90,
      "comissao": 19.0
     },
     {
@@ -148,10 +148,10 @@
      "nome": "Camiseta Metallica and justice for all rock heavy metal preta estampa full print premium",
      "preco": "R$ 40,84",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-moe7lj6pgver8a",
-     "url": "https://s.shopee.com.br/8poIvCUDVj",
+     "url": "https://s.shopee.com.br/5LEbh14WWb",
      "loja": "RRHUNTER STORE",
      "nota": 4.7,
-     "vendas": 36,
+     "vendas": 45,
      "comissao": 19.0
     },
     {
@@ -159,10 +159,10 @@
      "nome": "Camiseta estampada banda rock AC/DC OG 100% algodão",
      "preco": "R$ 35,96",
      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ad-msqvnqvh1ibofc",
-     "url": "https://s.shopee.com.br/8VBRyHO0Tr",
+     "url": "https://s.shopee.com.br/7fcWTJ4RLH",
      "loja": "Ramo Oficial",
      "nota": 4.8,
-     "vendas": 325,
+     "vendas": 338,
      "comissao": 18.8
     }
    ]
@@ -171,36 +171,25 @@
    "nome": "Coturnos e botas",
    "itens": [
     {
-     "id": "20497149341",
-     "nome": "Bota coturno feminino tratorada Chelsea macia confortável Snapshoes",
-     "preco": "R$ 57,95",
-     "imagem": "https://cf.shopee.com.br/file/br-11134211-7r98o-m87sdzrvxfjl46",
-     "url": "https://s.shopee.com.br/W9ARbiiXB",
-     "loja": "SHOESCOM Boots",
-     "nota": 4.8,
-     "vendas": 204,
-     "comissao": 18.0
-    },
-    {
      "id": "19654842099",
      "nome": "Bota coturno masculina 100% couro",
      "preco": "R$ 79,12",
      "imagem": "https://cf.shopee.com.br/file/sg-11134201-22100-6j9sun5p3niv0e",
-     "url": "https://s.shopee.com.br/3g6CDQbCP3",
+     "url": "https://s.shopee.com.br/4VfUhWWnyW",
      "loja": "Mercury Outlet",
      "nota": 4.8,
-     "vendas": 175,
+     "vendas": 168,
      "comissao": 18.0
     },
     {
-     "id": "17890644895",
-     "nome": "Bota coturno feminina cano curto salto baixo tratorado aplicação metal feminino",
-     "preco": "R$ 79,90",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mm7kfraap4avac",
-     "url": "https://s.shopee.com.br/60U6zib7ER",
-     "loja": "Luranto",
-     "nota": 4.7,
-     "vendas": 56,
+     "id": "20497149341",
+     "nome": "Bota coturno feminino tratorada Chelsea macia confortável Snapshoes",
+     "preco": "R$ 57,95",
+     "imagem": "https://cf.shopee.com.br/file/br-11134211-7r98o-m87sdzrvxfjl46",
+     "url": "https://s.shopee.com.br/1gLJKJlzWi",
+     "loja": "SHOESCOM Boots",
+     "nota": 4.8,
+     "vendas": 157,
      "comissao": 18.0
     },
     {
@@ -208,10 +197,10 @@
      "nome": "Bota botinha feminina coturno feminino tratorada estilo militar cano baixo salto grosso",
      "preco": "R$ 59,92",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-maokdsj815a182",
-     "url": "https://s.shopee.com.br/3Vmm17p26p",
+     "url": "https://s.shopee.com.br/6AnigaZk1c",
      "loja": "Lótus Shoes ",
      "nota": 4.8,
-     "vendas": 299,
+     "vendas": 322,
      "comissao": 16.0
     },
     {
@@ -219,10 +208,10 @@
      "nome": "Coturno feminino bota feminina solado tratorado estilo militar com bag bolsinha removível",
      "preco": "R$ 55,74",
      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfgq-m3s8tb8v7pd384",
-     "url": "https://s.shopee.com.br/30qVQCzb97",
+     "url": "https://s.shopee.com.br/50blIRmV5t",
      "loja": "SHOESCOM Boots",
      "nota": 4.9,
-     "vendas": 124,
+     "vendas": 107,
      "comissao": 14.0
     },
     {
@@ -230,10 +219,10 @@
      "nome": "Bota coturno masculino militar trilha couro preto cadarço impermeável sola borracha",
      "preco": "R$ 188,01",
      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259n-mt0cr4a77c3p89",
-     "url": "https://s.shopee.com.br/2qX5Du4Hyy",
+     "url": "https://s.shopee.com.br/1W1t814hq3",
      "loja": "Mv Shoes01",
      "nota": 4.9,
-     "vendas": 144,
+     "vendas": 111,
      "comissao": 13.0
     },
     {
@@ -241,10 +230,10 @@
      "nome": "Bota coturno militar masculina camurça cano curto palmilha confortável",
      "preco": "R$ 97,90",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-muatnlecvima90",
-     "url": "https://s.shopee.com.br/7pvlB5uXCa",
+     "url": "https://s.shopee.com.br/9fNar1iHHJ",
      "loja": "Connor's",
      "nota": 4.8,
-     "vendas": 258,
+     "vendas": 271,
      "comissao": 12.0
     },
     {
@@ -252,11 +241,22 @@
      "nome": "Coturno masculino adventure militar couro areia cano curto palmilha confortável Notorian",
      "preco": "R$ 117,90",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mu9zg6a5e6806b",
-     "url": "https://s.shopee.com.br/4LLt0fCG6D",
+     "url": "https://s.shopee.com.br/1gLJKKHCZZ",
      "loja": "Stella Paris",
      "nota": 4.7,
-     "vendas": 563,
+     "vendas": 503,
      "comissao": 10.0
+    },
+    {
+     "id": "20198028410",
+     "nome": "Bota CAT coturno preto palmilha gel ortopédica couro masculino",
+     "preco": "R$ 88,15",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6a9mz47y83p16",
+     "url": "https://s.shopee.com.br/7pvwfey7pl",
+     "loja": "ELITE SHOES ",
+     "nota": 4.9,
+     "vendas": 1516,
+     "comissao": 8.0
     }
    ]
   },
@@ -268,10 +268,10 @@
      "nome": "Cinto feminino de PU com tachas metálicas e fivela retrô, acessório de moda",
      "preco": "R$ 24,56",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mtum2416i1374e",
-     "url": "https://s.shopee.com.br/3Vmm1A0wVc",
+     "url": "https://s.shopee.com.br/5VY1tSZr6E",
      "loja": "vestimentoyixin",
      "nota": 5.0,
-     "vendas": 481,
+     "vendas": 499,
      "comissao": 13.0
     },
     {
@@ -279,10 +279,10 @@
      "nome": "Cinto com tachas pretas estilo punk rock gótico com rebites com pirâmide de metálicas",
      "preco": "R$ 26,90",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mnelahit7zeq6d",
-     "url": "https://s.shopee.com.br/8AYbZjnzPV",
+     "url": "https://s.shopee.com.br/8VBdSyWkig",
      "loja": "cheng328",
      "nota": 4.9,
-     "vendas": 686,
+     "vendas": 687,
      "comissao": 11.0
     },
     {
@@ -290,66 +290,66 @@
      "nome": "Cinto punk Y2K, corrente gótica ajustável com tachas de metal para rock e roupas casuais",
      "preco": "R$ 28,70",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-motggwdvsd1c8a",
-     "url": "https://s.shopee.com.br/6q3DzI6GSj",
+     "url": "https://s.shopee.com.br/W9LwH61KB",
      "loja": "Canto do Piercing",
      "nota": 4.9,
-     "vendas": 79,
+     "vendas": 84,
      "comissao": 10.0
+    },
+    {
+     "id": "44358233393",
+     "nome": "Pulseira masculina punk rock couro PU multicamadas com spikes rebites corrente gótica",
+     "preco": "R$ 31,99",
+     "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mu8xhx1xboxxf2",
+     "url": "https://s.shopee.com.br/AAJrS2ZcUG",
+     "loja": "Home Delights",
+     "nota": 4.9,
+     "vendas": 47,
+     "comissao": 10.0
+    },
+    {
+     "id": "56617780459",
+     "nome": "Pulseira de couro sintético preto estilo punk com spikes, ajustável com fecho de botão",
+     "preco": "R$ 15,22",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ba-mwzepgf8mo7n95",
+     "url": "https://s.shopee.com.br/W9LwHJDes",
+     "loja": "Choice Oficial",
+     "nota": 5.0,
+     "vendas": 102,
+     "comissao": 9.0
+    },
+    {
+     "id": "28438384199",
+     "nome": "Pulseira bracelete spike prata 3 fileiras pirâmides couro sintético punk rock emo gótico",
+     "preco": "R$ 18,99",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mu9memppg0lfe6",
+     "url": "https://s.shopee.com.br/3qPnuPArQl",
+     "loja": "RD Lótus Bijuterias Oficial",
+     "nota": 4.9,
+     "vendas": 122,
+     "comissao": 7.0
     },
     {
      "id": "28929973359",
      "nome": "Rock punk metal cintura corrente cinto carteira chave gancho Hip Hop joias unisex",
      "preco": "R$ 16,12",
      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823qs-mp4m4orgii2pe4",
-     "url": "https://s.shopee.com.br/9V3zACDiBo",
+     "url": "https://s.shopee.com.br/9V4AeotpFF",
      "loja": "Choice Oficial",
      "nota": 4.9,
-     "vendas": 53,
-     "comissao": 9.0
+     "vendas": 44,
+     "comissao": 7.0
     },
     {
-     "id": "20899703683",
-     "nome": "Cinto com fileiras de tachas metal pirâmide contas prateadas adicionar aos favoritos",
-     "preco": "R$ 16,88",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m94mhugjq9du79",
-     "url": "https://s.shopee.com.br/AKd6i4PfOB",
-     "loja": "MAKY SHOW",
+     "id": "42257454674",
+     "nome": "Kit 2 pulseira bracelete spike prata 3 fileiras pirâmides couro sintético punk rock emo",
+     "preco": "R$ 27",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbtlqv3kfkbr20",
+     "url": "https://s.shopee.com.br/4VfUhdLB6x",
+     "loja": "RD Lótus Bijuterias Oficial",
      "nota": 4.9,
-     "vendas": 531,
-     "comissao": 3.0
-    },
-    {
-     "id": "23594014488",
-     "nome": "Cinto de unissex com tachas preto de punk rock com rebites com piramidr de metal",
-     "preco": "R$ 29,99",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9thy4lxl5oic7",
-     "url": "https://s.shopee.com.br/115Rav7zsd",
-     "loja": "BLINGBLING ACESSORIOS",
-     "nota": 4.9,
-     "vendas": 92,
-     "comissao": 3.0
-    },
-    {
-     "id": "23898890406",
-     "nome": "Cinto unissex de punk com dupla tachas pretas com rebites e ilhós",
-     "preco": "R$ 35,99",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg8c67pvvp4w55",
-     "url": "https://s.shopee.com.br/2VuFNg6ge9",
-     "loja": "CYM.ACESSORIOS",
-     "nota": 4.9,
-     "vendas": 45,
-     "comissao": 3.0
-    },
-    {
-     "id": "58255527505",
-     "nome": "Cinto largo feminino com tachas douradas, ajustável, ideal para vestidos e casacos",
-     "preco": "R$ 28,71",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-msx2rgi18kqtf2",
-     "url": "https://s.shopee.com.br/8fUsj0sUVI",
-     "loja": "Chique Variedades",
-     "nota": 4.9,
-     "vendas": 43,
-     "comissao": 3.0
+     "vendas": 34,
+     "comissao": 7.0
     }
    ]
   },
@@ -361,10 +361,10 @@
      "nome": "Kit 50 palhetas guitarra violão baixo 0.71- 1.50mm",
      "preco": "R$ 12,40",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mssm98yqqupy7f",
-     "url": "https://s.shopee.com.br/8Ks2KVHb55",
+     "url": "https://s.shopee.com.br/70MpgIo3Te",
      "loja": "Slab Studio",
      "nota": 4.9,
-     "vendas": 214,
+     "vendas": 196,
      "comissao": 17.0
     },
     {
@@ -372,21 +372,32 @@
      "nome": "Kit 3 encordoamento SG guitarra 010 níquel triple pack - light",
      "preco": "R$ 52,90",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-liumf99qhnp19a",
-     "url": "https://s.shopee.com.br/LpkFPtrTY",
+     "url": "https://s.shopee.com.br/6fjzHgy7hR",
      "loja": "HGZ Music Store",
      "nota": 4.9,
-     "vendas": 246,
+     "vendas": 243,
+     "comissao": 16.0
+    },
+    {
+     "id": "23004332729",
+     "nome": "Encordoamento NIG N-64 010 046 para guitarra elétrica cordas",
+     "preco": "R$ 35,90",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-7qvd8-lgnuo669l8vjfc",
+     "url": "https://s.shopee.com.br/2VuQK2IJgk",
+     "loja": "HGZ Music Store",
+     "nota": 4.9,
+     "vendas": 32,
      "comissao": 16.0
     },
     {
      "id": "22293631243",
      "nome": "Correia para violão, guitarra, baixo em couro duplo várias cores",
-     "preco": "R$ 39,84",
+     "preco": "R$ 42,24",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4kgahxkoxfld7",
-     "url": "https://s.shopee.com.br/5Av00IfitD",
+     "url": "https://s.shopee.com.br/3BA77GKFQP",
      "loja": "Ibox Home",
      "nota": 4.9,
-     "vendas": 71,
+     "vendas": 89,
      "comissao": 14.0
     },
     {
@@ -394,21 +405,21 @@
      "nome": "Kit palhetas para guitarra violão baixo ukulele cavaco cores sortidas instrumento colorida",
      "preco": "R$ 10,31",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-msyt8xaywjd15a",
-     "url": "https://s.shopee.com.br/7pvljafdWY",
+     "url": "https://s.shopee.com.br/80FMs9AZrZ",
      "loja": "EzilShop",
      "nota": 5.0,
-     "vendas": 724,
+     "vendas": 718,
      "comissao": 13.0
     },
     {
      "id": "22999652477",
-     "nome": "Kit cordas para guitarra elétrica + 2 palhetas, alta durabilidade",
+     "nome": "Kit cordas para guitarra elétrica + 2 palhetas, alta durabilidade, anti oxidação",
      "preco": "R$ 49,80",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mtqw7syx6zure6",
-     "url": "https://s.shopee.com.br/5LEQkztYOa",
+     "url": "https://s.shopee.com.br/3LTXJZWsdw",
      "loja": "LojaRealBrasilOficial",
      "nota": 4.9,
-     "vendas": 76,
+     "vendas": 54,
      "comissao": 13.0
     },
     {
@@ -416,21 +427,10 @@
      "nome": "Kit de palhetas preta para guitarra, violão, ukulele, cavaco e baixo",
      "preco": "R$ 12,57",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mpy7uaht12ip5f",
-     "url": "https://s.shopee.com.br/2qX5mP6zS3",
+     "url": "https://s.shopee.com.br/1LiSvtiPfl",
      "loja": "UaiPrint3Dutilidades",
      "nota": 4.6,
-     "vendas": 54,
-     "comissao": 13.0
-    },
-    {
-     "id": "58266198678",
-     "nome": "Palhetas de guitarra ABS cores sortidas 1.0mm, kit com 10 unidades",
-     "preco": "R$ 15,80",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mrvl67ozugw7fa",
-     "url": "https://s.shopee.com.br/7pvljaxAP5",
-     "loja": "LojaRealBrasilOficial",
-     "nota": 4.8,
-     "vendas": 54,
+     "vendas": 50,
      "comissao": 13.0
     },
     {
@@ -438,10 +438,10 @@
      "nome": "Kit variações acessórios instrumentais capotraste palheta suporte violão guitarra correia",
      "preco": "R$ 12,40",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mttnb7z5zhfm67",
-     "url": "https://s.shopee.com.br/3LTMNKIHkK",
+     "url": "https://s.shopee.com.br/50blIddjbm",
      "loja": "EzilShop",
      "nota": 4.9,
-     "vendas": 40,
+     "vendas": 43,
      "comissao": 13.0
     }
    ]
@@ -452,12 +452,12 @@
     {
      "id": "58265282490",
      "nome": "Toca-discos de vinil com alto-falantes, modelo retrô, acionamento por correia",
-     "preco": "R$ 499",
+     "preco": "R$ 519",
      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ba-mra1apy0pi4hd7",
-     "url": "https://s.shopee.com.br/8VBRyU9TWZ",
+     "url": "https://s.shopee.com.br/70MpgNcp71",
      "loja": "M-VAVE",
      "nota": 5.0,
-     "vendas": 223,
+     "vendas": 278,
      "comissao": 12.0
     },
     {
@@ -465,43 +465,54 @@
      "nome": "Toca-discos com dois alto-falantes estéreo, giradisco com bluetooth",
      "preco": "R$ 599",
      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ak-mr8mc1bssj5u18",
-     "url": "https://s.shopee.com.br/907iZPGiM7",
+     "url": "https://s.shopee.com.br/6VQZ5So0Vq",
      "loja": "M-VAVE",
      "nota": 5.0,
-     "vendas": 63,
+     "vendas": 72,
      "comissao": 12.0
+    },
+    {
+     "id": "58254335362",
+     "nome": "Porta copos disco de vinil com suporte toca-discos, presente decorativo vintage bar rock",
+     "preco": "R$ 42,90",
+     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mvnsydgfb8qq28",
+     "url": "https://s.shopee.com.br/4VfUhmzXX1",
+     "loja": "UNIKA Studio",
+     "nota": 4.9,
+     "vendas": 56,
+     "comissao": 11.0
     },
     {
      "id": "15666538274",
      "nome": "Agulha de toca discos vinil vintage retro para aparelho de som",
      "preco": "R$ 24,50",
      "imagem": "https://cf.shopee.com.br/file/b62cf447d0f233acb004caa8435129ca",
-     "url": "https://s.shopee.com.br/80FBNZOvDO",
+     "url": "https://s.shopee.com.br/3qPnuZ6oys",
      "loja": "evandrosantos22",
      "nota": 4.8,
-     "vendas": 53,
+     "vendas": 52,
      "comissao": 11.0
     },
     {
-     "id": "58254335362",
-     "nome": "Porta copos disco de vinil com suporte toca-discos, presente decorativo vintage bar rock",
-     "preco": "R$ 39,90",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mvnsydgfb8qq28",
-     "url": "https://s.shopee.com.br/4B2SoWmJUm",
-     "loja": "UNIKA Studio",
+     "id": "40150873582",
+     "nome": "Agulha magnética do toca-discos vinil LP de reposição AT3600L plataforma giratória",
+     "preco": "R$ 37,87",
+     "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfhh-m9r5z2ln33ocf2",
+     "url": "https://s.shopee.com.br/6q3PU53r89",
+     "loja": "rodney_ruskin.br",
      "nota": 4.9,
-     "vendas": 42,
-     "comissao": 11.0
+     "vendas": 33,
+     "comissao": 10.0
     },
     {
      "id": "22398106571",
      "nome": "Agulha diamante toca disco vitrola Raveo Sonetto",
      "preco": "R$ 29,99",
      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfhl-m4278zpa7ss4e7",
-     "url": "https://s.shopee.com.br/7KzUaLrvTs",
+     "url": "https://s.shopee.com.br/5AvBV1F58N",
      "loja": "Needle World",
      "nota": 4.9,
-     "vendas": 51,
+     "vendas": 45,
      "comissao": 9.0
     },
     {
@@ -509,10 +520,10 @@
      "nome": "Escova limpeza disco vinil LP toca agulha acessórios anti estática",
      "preco": "R$ 57,89",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mewzlidn9m9taf",
-     "url": "https://s.shopee.com.br/70MeBk23xz",
+     "url": "https://s.shopee.com.br/1LiSvyXwCY",
      "loja": "Mikeli_Maia",
-     "nota": 5.0,
-     "vendas": 127,
+     "nota": 4.9,
+     "vendas": 139,
      "comissao": 3.0
     },
     {
@@ -520,21 +531,10 @@
      "nome": "Agulha SJN68 toca disco vitrola retro",
      "preco": "R$ 25",
      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m646vjvc7z9sfb",
-     "url": "https://s.shopee.com.br/115Rb6Q29V",
+     "url": "https://s.shopee.com.br/2Lb07oczxy",
      "loja": "CMS MUSICAL",
      "nota": 5.0,
-     "vendas": 43,
-     "comissao": 3.0
-    },
-    {
-     "id": "58253035749",
-     "nome": "Tapete acrílico para toca disco vinil anti-skating estática cores variadas",
-     "preco": "R$ 99",
-     "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mvbtwg5t0t1c0e",
-     "url": "https://s.shopee.com.br/9KkZWQ2yFd",
-     "loja": "Crie_Aqui",
-     "nota": 4.9,
-     "vendas": 30,
+     "vendas": 50,
      "comissao": 3.0
     }
    ]
