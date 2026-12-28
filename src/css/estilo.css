@@ -639,6 +639,8 @@ a.patch:focus-visible{outline-color:var(--sangue)}
 .figura-materia figcaption{font-size:.9rem;line-height:1.45;color:var(--cinza);margin-top:10px;padding-left:12px;border-left:3px solid var(--sepia)}
 .figura-materia figcaption span{display:block;font-size:.76rem;color:#8a8475;margin-top:2px}
 .figura-materia figcaption a{color:inherit}
+.capa-disco img{max-width:520px;margin:0 auto}
+.capa-disco figcaption{max-width:520px;margin:10px auto 0}
 
 /* loja do lobo */
 .loja-filtro{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}

@@ -86,6 +86,8 @@ A recepção da época também merece uma linha, porque ela desmente a ideia de 
 
 {% produto "Vinil: Animals, 2018 Remix", "p:pink-floyd-animals-vinil", "", "O disco desta matéria, na mixagem nova de James Guthrie: o mesmo porco, com o som que 1976 não tinha como entregar." %}
 
+{% capadisco "animals.webp", "Animals (Pink Floyd, 1977)", "A usina de Battersea e o porco entre as chaminés: duas fotos coladas numa só.", "Hipgnosis, sobre ideia de Roger Waters" %}
+
 A capa, aliás, quase não existiu como a conhecemos. A Hipgnosis, o estúdio de Storm Thorgerson e Aubrey "Po" Powell que assinava as capas da banda, apresentou ideias que o grupo não aprovou. Desta vez o conceito foi do próprio Waters, que passava de carro pela usina todos os dias, no caminho de casa. Anos depois, ele resumiu o motivo assim:
 
 {% citacao "Acho que eu simplesmente amava aquele prédio.", "Roger Waters", "depoimento reunido pelo site oficial do Pink Floyd e repercutido pela NME, dezembro de 2026 (tradução nossa)", "https://www.nme.com/news/music/pink-floyd-rough-early-version-dogs-50-years-flying-pig-algie-battersea-power-station-3977800" %}

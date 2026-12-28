@@ -76,6 +76,8 @@ A letra nasceu de um pesadelo. Steve Harris viu *A Profecia II* tarde da noite, 
 
 ## A capa do erro azul
 
+{% capadisco "number-of-the-beast.webp", "The Number of the Beast (Iron Maiden, 1982)", "O Eddie puxa os fios do diabo, que puxa os fios de um Eddie menor.", "Derek Riggs" %}
+
 A pintura é de Derek Riggs, o criador do Eddie, o mascote morto-vivo da banda. Nela, o Eddie manipula o diabo como marionete, e o diabo manipula um Eddie menor. A arte foi feita para outro disco, o single "Purgatory", e o empresário guardou para este.
 
 Na prensagem de 1982 o céu saiu azul. Foi erro de impressão. Na remasterização de 1998 o céu voltou a ser preto, como Riggs tinha pintado.

@@ -44,7 +44,7 @@ d.text((74, 545), '1966 – 1997  ·  30 ANOS', font=fonte('ops', 44), fill=SANG
 d.text((74, 600), 'a antena que ficou fincada na lama', font=fonte('mono', 28), fill=SEPIA, anchor='ls')
 cv.save(os.path.join(RAIZ, 'src/img/capas/chico-science-30-anos.webp'), 'WEBP', quality=88)
 
-K = 'ROTA 666 #8'; N = 9
+K = 'ROTA 666 #8'; N = 10
 
 
 def capa_card():
@@ -76,12 +76,13 @@ cards = [
     texto(K, N, 'ABRIL DE 1994', ['DA LAMA', 'AO CAOS'],
           'O disco de estreia demora a pegar. Uma novela ajuda: "Rios, Pontes & Overdrives" entra na trilha de Tropicaliente. Em 1995, vira disco de ouro.',
           'Fontes: Last.fm · Diário do Nordeste', 6, '94'),
+    card_disco(K, N, 7, 'da-lama-ao-caos.webp', 'O caranguejo do manifesto virou capa: colorido, recortado, saindo do preto. É o bicho do mangue com cara de máquina.', None),
     texto(K, N, 'JULHO DE 1995', ['FROM MUD', 'TO CHAOS'],
           'A turnê, montada na raça, leva a banda ao Central Park, em Nova York, ao lado de Gilberto Gil, e aos festivais da Europa.',
-          'Fonte: Folha de Pernambuco', 7, '95'),
+          'Fonte: Folha de Pernambuco', 8, '95'),
     texto(K, N, '2 DE FEVEREIRO DE 1997', ['A NAÇÃO', 'CONTINUA'],
           'Chico morre aos 30 anos, dias antes do Carnaval. Jorge Du Peixe assume o microfone, e em 2026 a Nação lança o primeiro disco de inéditas em 12 anos.',
-          'Fontes: Folha de Pernambuco · cadastro da banda', 8, '30'),
+          'Fontes: Folha de Pernambuco · cadastro da banda', 9, '30'),
     pergunta(K, N, [('QUAL FOI A PRIMEIRA', OSSO), ('MÚSICA DO MANGUE', OSSO), ('QUE VOCÊ OUVIU?', SANGUE)],
              lambda im, d: antena(im, W // 2 + 40, 620, escala=0.8, x0=240, x1=840)),
 ]

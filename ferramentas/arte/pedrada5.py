@@ -21,4 +21,5 @@ montar('pedrada5', 5, ['LED', 'ZEPPELIN'], 'LED ZEPPELIN · 1969 · ARRASTA →'
     ('A CRÍTICA', ['A ROLLING STONE', 'TORCEU O NARIZ'],
      'Em março de 1969, a revista disse que o Jeff Beck Group já tinha feito igual ou melhor. Havia 50 mil pedidos antecipados nos EUA. Hoje são oito platinas.',
      'Fonte: NPR, 2019; Wikipedia (EN)', '8×', 96),
-], ['GOOD TIMES BAD TIMES OU', 'DAZED AND CONFUSED?'], tam_capa=150)
+], ['GOOD TIMES BAD TIMES OU', 'DAZED AND CONFUSED?'], tam_capa=150, disco=('led-zeppelin-i.webp',
+    'O dirigível Hindenburg em chamas, em 6 de maio de 1937. A foto é de Sam Shere, redesenhada por George Hardie. Quem escolheu foi Jimmy Page.', None))

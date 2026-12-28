@@ -96,6 +96,8 @@ Baby Consuelo explicou por que a frase pegou. O Brasil de 1972 vivia a ditadura,
 
 ## A mesa posta
 
+{% capadisco "acabou-chorare.webp", "Acabou Chorare (Novos Baianos, 1972)", "A cozinha do sítio, sem ninguém na foto. Muita reedição troca esta capa pela foto da banda.", "Antônio Luis Martins, o Lula" %}
+
 A capa é uma mesa de madeira que Pepeu construiu, com pratos, xícaras, talheres e panelas espalhados. É a cozinha do sítio, e é o disco: tudo misturado, tudo de todo mundo. A arte é de Antônio Luis Martins, o Lula, protagonista do filme *Meteorango Kid*. Ganhou o prêmio de melhor produção gráfica de 1972.
 
 João Araújo, o dono da Som Livre, apostou alto: segundo Paulinho, ele animava a banda prevendo mais de 100 mil discos vendidos. Errou para menos. Foram cerca de 150 mil cópias, com mais de trinta semanas nas paradas, segundo a Wikipedia em inglês.

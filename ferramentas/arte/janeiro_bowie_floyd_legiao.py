@@ -40,7 +40,7 @@ def disco_centro(im, d):
 
 
 # ---------------- Bowie, 80 anos (Hora do Lobo #6, 8/1/2027, 23h58) ----------------
-K = 'HORA DO LOBO #6'; N = 9
+K = 'HORA DO LOBO #6'; N = 10
 bw = os.path.join(ENT, 'imagens-bowie-80-anos')
 bowie = [
     card_capa('src/img/capas/bowie-80-anos.webp', K, [('DAVID', OSSO), ('BOWIE', OSSO)],
@@ -65,9 +65,10 @@ bowie = [
     texto(K, N, '8 DE JANEIRO DE 2016', ['BLACKSTAR'],
           'Sete faixas, 41 minutos, uma estrela negra na capa e nenhuma foto dele. O disco sai no dia em que ele faz 69 anos.',
           'Fonte: Wikipédia (EN)', 7, '69'),
+    card_disco(K, N, 8, 'blackstar.webp', 'Uma estrela preta, os pedaços dela embaixo e nenhuma foto dele. O homem que passou a vida trocando de rosto saiu de cena sem mostrar nenhum.', None),
     texto(K, N, '10 DE JANEIRO DE 2016', ['A ÚLTIMA', 'OBRA'],
           'Dois dias depois, ele morre em casa, em Nova York. O produtor Tony Visconti conta que o disco foi pensado como despedida. É o único nº 1 de Bowie nos EUA.',
-          'Fontes: Complete Music Update · Wikipédia (EN)', 8, '10'),
+          'Fontes: Complete Music Update · Wikipédia (EN)', 9, '10'),
     pergunta(K, N, [('ONDE VOCÊ ESTAVA', OSSO), ('QUANDO O BOWIE', OSSO), ('SE FOI?', SANGUE)], estrela),
 ]
 gerar(os.path.join(RAIZ, 'img/posts/janeiro/bowie'), '/tmp/bowie-cards', bowie)
@@ -78,23 +79,21 @@ pf = os.path.join(ENT, 'imagens-pink-floyd-animals-50-anos')
 animals = [
     card_capa('src/img/capas/pink-floyd-animals-50-anos.webp', K, [('CACHORROS,', OSSO), ('PORCOS E', OSSO), ('OVELHAS', OSSO)],
               'PINK FLOYD · ANIMALS · 50 ANOS · ARRASTA →', tam=124, foco_y=0.35),
+    card_disco(K, N, 2, 'animals.webp', 'A usina de Battersea, em Londres, e o porco entre as chaminés. É uma colagem: o céu do dia em que ele posou saiu limpo demais, e a banda juntou o porco de um dia com as nuvens de outro.', None),
     texto(K, N, '3 DE DEZEMBRO DE 1976', ['O PORCO', 'FUGIU'],
           'Na sessão de fotos da capa, o vento arranca Algie, um porco inflável de 12 metros. Os voos de Heathrow atrasam e ele pousa num pasto em Kent.',
-          'Fonte: site oficial do Pink Floyd', 2, '', foto=os.path.join(pf, 'battersea-power-station.jpg'),
+          'Fonte: site oficial do Pink Floyd', 3, '', foto=os.path.join(pf, 'battersea-power-station.jpg'),
           credito='Foto: Aurelien Guichard, CC BY-SA 2.0'),
     texto(K, N, 'A IDEIA', ['A REVOLUÇÃO', 'DOS BICHOS'],
           'Roger Waters troca a fazenda de Orwell pela Inglaterra de 1976: cachorros que mordem para subir, porcos que mandam de cima e ovelhas que seguem o rebanho.',
-          'Fonte: Wikipédia (EN)', 3, ''),
+          'Fonte: Wikipédia (EN)', 4, ''),
     texto(K, N, 'BRITANNIA ROW', ['UM ESTÚDIO', 'DA CASA'],
           'O disco é gravado em 1976 no estúdio que a própria banda montou em Islington. "Dogs" e "Sheep" já eram tocadas ao vivo desde 1974.',
-          'Fonte: Wikipédia (EN)', 4, '', foto=os.path.join(pf, 'britannia-row-islington.jpg'),
+          'Fonte: Wikipédia (EN)', 5, '', foto=os.path.join(pf, 'britannia-row-islington.jpg'),
           credito='Foto: Stephen McKay, CC BY-SA 2.0'),
     texto(K, N, '17 MINUTOS', ['DOGS'],
           'A faixa mais longa do disco e a que David Gilmour mais toca. É a única em que ele divide o vocal principal com Waters de igual para igual.',
-          'Fonte: Wikipédia (EN)', 5, '17'),
-    texto(K, N, 'A CAPA', ['UMA', 'COLAGEM'],
-          'O céu do último dia de fotos saiu limpo demais para o clima do disco. A capa final junta o porco de um dia e o céu carregado de outro.',
-          'Fonte: Wikipédia (EN)', 6, ''),
+          'Fonte: Wikipédia (EN)', 6, '17'),
     texto(K, N, '21 DE JANEIRO DE 1977', ['SEM SINGLE,', 'SEM RÁDIO'],
           'Cinco faixas em cerca de 41 minutos, uma delas com 17. Mesmo assim, chega ao 2º lugar no Reino Unido e ao 3º nos Estados Unidos.',
           'Fonte: Wikipédia (EN)', 7, '77'),

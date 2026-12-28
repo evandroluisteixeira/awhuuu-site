@@ -100,6 +100,8 @@ Por trás do caranguejo havia um livro. *Homens e Caranguejos*, de Josué de Cas
 
 ## Da Lama ao Caos
 
+{% capadisco "da-lama-ao-caos.webp", "Da Lama ao Caos (Chico Science & Nação Zumbi, 1994)", "O caranguejo do manifesto na capa da estreia." %}
+
 A banda assinou com o selo Chaos, que a Sony tinha para artistas novos. As gravações começaram no Rio em setembro de 1993 e foram interrompidas logo no início por um motivo nada roqueiro: Lúcio Maia pegou caxumba e teve de voltar para o Recife. O disco foi gravado no estúdio Nas Nuvens, com Liminha na produção. Chico tinha outros nomes na cabeça, entre eles o de Arto Lindsay, e até hoje se discute se Liminha limpou demais o som de uma banda que, ao vivo, soava como uma enchente. O próprio Liminha diz que tem orgulho do disco. A casa registra a briga e deixa você ouvir.
 
 *Da Lama ao Caos* saiu em abril de 1994. O começo foi difícil: público e crítica demoraram a entender. Uma novela ajudou: "Rios, Pontes & Overdrives" entrou na trilha de *Tropicaliente*, da Globo, e o mangue chegou à sala de jantar do Brasil. Em 1995, o disco chegou ao ouro.

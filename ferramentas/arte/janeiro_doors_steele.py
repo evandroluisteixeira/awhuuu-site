@@ -104,7 +104,7 @@ if __name__ == '__main__':
     gerar(os.path.join(RAIZ, 'img/posts/janeiro/doors'), '/tmp/doors-cards', doors)
 
     # ---------------- Peter Steele, 65 anos (Hora do Lobo #5, 4/1/2027) ----------------
-    K = 'HORA DO LOBO #5'; N = 9
+    K = 'HORA DO LOBO #5'; N = 10
     ps = os.path.join(CEREBRO, 'muse/entregas/imagens-peter-steele-65-anos')
     steele = [
         card_capa('src/img/capas/peter-steele-65-anos.webp', K, [('PETER', OSSO), ('STEELE', OSSO)],
@@ -131,6 +131,7 @@ if __name__ == '__main__':
         texto(K, N, '1996', ['LOVE YOU', 'TO DEATH'],
               'Em October Rust, a canção de amor sem a armadura da sátira. Steele morreu em 14 de abril de 2010, aos 48 anos, e o Type O acabou com ele.',
               'Fonte: Wikipédia (EN)', 8, '96'),
+        card_disco(K, N, 9, 'october-rust.webp', 'October Rust, 1996: espinhos verdes no fundo preto, as duas cores que a banda usava em tudo, da roupa à luz do palco.', None),
         pergunta(K, N, [('QUAL MÚSICA DO', OSSO), ('TYPE O VOCÊ TOCA', OSSO), ('QUANDO ESCURECE?', SANGUE)],
                  lambda im, d: lua(im, W // 2, 430, 210)),
     ]

@@ -516,6 +516,12 @@ export default function (eleventyConfig) {
     const cred = credito ? (fonte ? `<a href="${esc(fonte)}" target="_blank" rel="noopener">${esc(credito)}</a>` : esc(credito)) : "";
     return `<figure class="figura-materia"><img src="${esc(src)}" alt="${esc(legenda)}" loading="lazy" referrerpolicy="no-referrer">${legenda || cred ? `<figcaption>${esc(legenda)}${cred ? ` <span>Foto: ${cred}.</span>` : ""}</figcaption>` : ""}</figure>`;
   });
+  // capa original do disco, inteira: {% capadisco "led-zeppelin-i.webp", "Led Zeppelin (1969)", "Legenda", "arte de Fulano" %}
+  // Os arquivos moram em src/img/discos/. Toda matéria sobre um disco leva uma (Evandro, 28/12/2026).
+  eleventyConfig.addShortcode("capadisco", (arquivo, disco, legenda = "", arte = "") => {
+    const esc = (t) => String(t || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+    return `<figure class="figura-materia capa-disco"><img src="/img/discos/${esc(arquivo)}" alt="Capa original do disco ${esc(disco)}" width="1000" height="1000" loading="lazy">${legenda || arte ? `<figcaption>${esc(legenda)}<span>Capa original de ${esc(disco)}${arte ? `. Arte: ${esc(arte)}` : ""}.</span></figcaption>` : ""}</figure>`;
+  });
   // citação em destaque, com quem disse e onde: {% citacao "frase", "quem", "onde e quando", "link" %}
   eleventyConfig.addShortcode("citacao", (texto, quem = "", onde = "", link = "") => {
     const esc = (t) => String(t || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);

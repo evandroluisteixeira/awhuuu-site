@@ -87,6 +87,8 @@ O caminho até lá foi o oposto do das bandas de rádio: dois anos de estrada ab
 
 {% produto "CD duplo: Bloody Kisses, edição de 30 anos", "p:type-o-negative-bloody-kisses", "", "O disco que deu à Roadrunner o primeiro ouro da história dela, na edição dupla de aniversário. Importado da Europa, com envio de São Paulo." %}
 
+{% capadisco "october-rust.webp", "October Rust (Type O Negative, 1996)", "Verde e preto, com espinhos." %}
+
 {% video "xD5No_JRrZw", "\"Love You to Death\", o clipe oficial, de October Rust.", "canal oficial da Roadrunner Records" %}
 
 ## O gigante que posava, e se arrependia

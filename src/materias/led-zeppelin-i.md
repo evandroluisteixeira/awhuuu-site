@@ -105,6 +105,8 @@ O nome, aliás, vem de uma piada. Segundo a Wikipedia em inglês, que cita uma r
 
 ## A capa em chamas e a crítica atravessada
 
+{% capadisco "led-zeppelin-i.webp", "Led Zeppelin (1969)", "O Hindenburg em chamas, a partir da foto de Sam Shere, de 1937.", "George Hardie" %}
+
 A capa é a foto que Sam Shere fez do dirigível Hindenburg pegando fogo, em 6 de maio de 1937, redesenhada por George Hardie. Foi Page quem escolheu. Nas primeiras cópias inglesas, o nome da banda e o logo da Atlantic saíram em turquesa; quando a cor mudou para laranja, a turquesa virou item de colecionador.
 
 A Rolling Stone não gostou. Em março de 1969, John Mendelsohn escreveu que a banda era uma gêmea do Jeff Beck Group e que dizia pouca coisa que o grupo de Beck não tivesse dito igual ou melhor três meses antes. A Melody Maker, com Chris Welch, gostou. O público não esperou a crítica: havia 50 mil pedidos antecipados nos EUA antes do lançamento, o disco chegou ao 10º lugar na Billboard e ao 6º na Inglaterra, e hoje soma oito discos de platina nos Estados Unidos.

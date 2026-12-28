@@ -90,6 +90,8 @@ Aqui as fontes divergem, e a ficha registra como a casa manda: a maior parte dos
 
 É ouvindo "Lazarus" que a ficha técnica vira outra coisa. A música foi gravada com Bowie cantando do outro lado do vidro, enquanto McCaslin tocava o sax de olhos fechados — ele contou, depois, que tentou imaginar o saxofone como "um travesseiro em volta dele". A letra abre com um homem que chama a gente a olhar para cima, porque ele está no céu. Em janeiro de 2015, era uma frase de personagem, escrita também para o musical *Lazarus*, que Bowie preparava para a Broadway. Em janeiro de 2016, virou outra coisa. Ele sabia. A gente é que não.
 
+{% capadisco "blackstar.webp", "Blackstar (David Bowie, 2016)", "Uma estrela preta e os pedaços dela. Nenhuma foto dele." %}
+
 {% produto "CD: Blackstar (David Bowie)", "p:david-bowie-blackstar", "", "O último disco, na capa que é só uma estrela: o objeto mais enxuto e mais carregado da carreira inteira." %}
 
 ## Cena três: a semana em que o mundo entendeu
