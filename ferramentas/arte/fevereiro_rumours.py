@@ -54,7 +54,7 @@ def capa_card():
 
 cards = [
     capa_card(),
-    card_disco(K, N, 2, 'rumours.webp', 'Mick Fleetwood com o pé no banquinho e Stevie Nicks enrolada no pano preto. Dos cinco que se desentendiam no estúdio, só dois estão na capa.', None, 600),
+    card_disco(K, N, 2, 'rumours.webp', 'Mick Fleetwood com o pé no banquinho e Stevie Nicks enrolada no pano preto. Dos cinco que se desentendiam no estúdio, só dois estão na capa.'),
     texto(K, N, 'SAUSALITO, 1976', ['UMA BANDA', 'SE DESFAZENDO'],
           'Christine e John McVie, casados, se separam. Stevie Nicks e Lindsey Buckingham também. Mick Fleetwood se divorcia. E os cinco entram juntos no estúdio.',
           'Fonte: Wikipédia (EN)', 3, '76'),

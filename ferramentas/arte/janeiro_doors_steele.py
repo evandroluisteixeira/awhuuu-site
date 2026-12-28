@@ -78,7 +78,7 @@ if __name__ == '__main__':
     doors = [
         card_capa('src/img/capas/the-doors-60-anos.webp', K, [('A PORTA', OSSO), ('ESCURA', OSSO)],
                   'THE DOORS · 1967 · 60 ANOS · ARRASTA →', tam=150, foco_y=0.45),
-        card_disco(K, N, 2, 'the-doors.webp', 'Morrison ocupa metade da capa e os outros três ficam no escuro. Foto de Guy Webster, direção de arte de William S. Harvey. Virou outdoor na Sunset Strip.', None, 600),
+        card_disco(K, N, 2, 'the-doors.webp', 'Morrison ocupa metade da capa e os outros três ficam no escuro. Foto de Guy Webster, direção de arte de William S. Harvey. Virou outdoor na Sunset Strip.'),
         texto(K, N, 'JULHO DE 1965', ['UM ENCONTRO', 'NA PRAIA'],
               'Em Venice, Ray Manzarek reencontra Jim Morrison, colega do curso de cinema da UCLA. Morrison canta uma música dele, "Moonlight Drive". Dali sai a banda.',
               'Fonte: Wikipédia (EN)', 3, '65'),

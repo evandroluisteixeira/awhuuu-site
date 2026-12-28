@@ -110,7 +110,7 @@ lg = os.path.join(RAIZ, 'src/img/materias/legiao-urbana-estreia-1985')
 legiao = [
     card_capa('src/img/capas/legiao-urbana-estreia-1985.webp', K, [('LEGIÃO', OSSO), ('URBANA', OSSO)],
               '1985 · O PRIMEIRO DISCO · ARRASTA →', tam=150, foco_y=0.4),
-    card_disco(K, N, 2, 'legiao-urbana.webp', 'Fundo branco, nome em vermelho e a banda numa foto pequena, em preto e branco. O selo do vinil diz 1984, mas o disco só chegou às lojas em janeiro de 1985.', None, 600),
+    card_disco(K, N, 2, 'legiao-urbana.webp', 'Fundo branco, nome em vermelho e a banda numa foto pequena, em preto e branco. O selo do vinil diz 1984, mas o disco só chegou às lojas em janeiro de 1985.'),
     texto(K, N, 'AGOSTO DE 1982', ['DO FIM DO', 'ABORTO ELÉTRICO'],
           'Renato Russo sai da banda punk que tinha com Fê e Flávio Lemos, futuros Capital Inicial, e se junta ao baterista Marcelo Bonfá. Dado Villa-Lobos chega em 1983.',
           'Fonte: Wikipédia', 3, '82'),
