@@ -1467,6 +1467,34 @@
    "em": "2026-12-29T16:34-03:00",
    "quando": "2027-01-02T12:00:00-03:00",
    "sig": "70582c888465"
+  },
+  "achado:camiseta-lobo-da-lua-cheia:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b3426b1816c717eb751dca4",
+   "em": "2026-12-29T18:31-03:00",
+   "quando": "2026-12-31T12:00:00-03:00",
+   "sig": "a29e26dd8d52"
+  },
+  "achado:camiseta-lobo-da-lua-cheia:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b3426b2ee76f8b08e285651",
+   "em": "2026-12-29T18:31-03:00",
+   "quando": "2026-12-31T17:00:00-03:00",
+   "sig": "356efbdb7019"
+  },
+  "materia:the-doors-60-anos:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b3426b28c7ad6599ff6120d",
+   "em": "2026-12-29T18:31-03:00",
+   "quando": "2027-01-02T20:00:00-03:00",
+   "sig": "c9ce436ee27f"
+  },
+  "avulso:20270103T1000:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b3426b3929979eff7743479",
+   "em": "2026-12-29T18:31-03:00",
+   "quando": "2027-01-03T10:00:00-03:00",
+   "sig": "bc220dac2223"
   }
  }
 }
