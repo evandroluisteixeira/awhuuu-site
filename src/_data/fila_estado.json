@@ -1418,6 +1418,34 @@
    "em": "2026-12-28T17:31-03:00",
    "quando": "2026-12-31T17:00:00-03:00",
    "sig": "86dceb91c756"
+  },
+  "achado:livro-memorias-de-um-legionario:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b333d59f01cea63a0d4a942",
+   "em": "2026-12-29T01:55-03:00",
+   "quando": "2026-12-30T17:00:00-03:00",
+   "sig": "72bbd131674d"
+  },
+  "materia:legiao-mane-garrincha:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b333d592e0f5d2fa054c951",
+   "em": "2026-12-29T01:55-03:00",
+   "quando": "2026-12-30T23:58:00-03:00",
+   "sig": "1f4195b2975f"
+  },
+  "achado:raul-gita:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b333d592e0f5d2fa054c954",
+   "em": "2026-12-29T01:55-03:00",
+   "quando": "2027-01-01T12:00:00-03:00",
+   "sig": "aa108f758606"
+  },
+  "avulso:20270105T1930:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b333d5a4d86a6890eb989c0",
+   "em": "2026-12-29T01:55-03:00",
+   "quando": "2027-01-05T19:30:00-03:00",
+   "sig": "06834f0ec33e"
   }
  }
 }
