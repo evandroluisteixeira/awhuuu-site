@@ -1453,6 +1453,20 @@
    "em": "2026-12-29T10:56-03:00",
    "quando": "2026-12-31T02:58:00-03:00",
    "sig": "366692d1201c"
+  },
+  "materia:legiao-mane-garrincha:story-video": {
+   "situacao": "no_buffer",
+   "buffer": "6b340b3d2a68e87cc67d089d",
+   "em": "2026-12-29T16:34-03:00",
+   "quando": "2026-12-31T12:00:00-03:00",
+   "sig": "b0ed1ff80af1"
+  },
+  "achado:queen-greatest-hits-cd:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b340b3e929979eff767eea0",
+   "em": "2026-12-29T16:34-03:00",
+   "quando": "2027-01-02T12:00:00-03:00",
+   "sig": "70582c888465"
   }
  }
 }
