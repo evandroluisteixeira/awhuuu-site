@@ -4114,6 +4114,68 @@
    "campanha": "clube"
   },
   {
+   "id": "materia:tainted-love:facebook",
+   "quando": "2027-01-16T20:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Tainted Love tem 62 anos, não 45. Gloria Jones gravou primeiro, num lado B que ninguém ouviu. Remendo da Criatura: quem costurou, quem vestiu e quem pagou.\n\nRemendo. A história completa: https://awhuuu.com.br/remendo/tainted-love/\n\n☾ Clube da Lua Cheia: o álbum do mês faixa a faixa, uma matéria exclusiva e a HQ completa. awhuuu.com.br/clube\n\n#rock #cover #versoes #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:tainted-love:instagram",
+   "quando": "2027-01-16T20:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Tainted Love tem 62 anos, não 45. Gloria Jones gravou primeiro, num lado B que ninguém ouviu. Remendo da Criatura: quem costurou, quem vestiu e quem pagou.\n\nRemendo. A história completa no link da bio. Arrasta →\n💬 Comenta LOBO e o link chega no seu direct.\n\n☾ Clube da Lua Cheia: o álbum do mês faixa a faixa, na noite de lua cheia. Link na bio.\n\n#rock #cover #versoes #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:tainted-love:tiktok",
+   "quando": "2027-01-16T20:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Tainted Love: a mulher que gravou primeiro e o compacto que voltou na mala de um DJ 🐺 História completa no link da bio. #rock #cover #versoes #awhuuu",
+   "titulo": "Tainted Love: a mulher que gravou primeiro e o compacto que voltou na mala de um DJ",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/tiktok/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/tiktok/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/tiktok/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/tiktok/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/tiktok/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/tiktok/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/tiktok/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/tiktok/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:tainted-love:story",
+   "quando": "2027-01-16T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/tainted-love/story.jpg"
+   ]
+  },
+  {
    "id": "avulso:20270119T2010:facebook",
    "quando": "2027-01-19T20:10:00-03:00",
    "rede": "facebook",
