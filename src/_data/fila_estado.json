@@ -1446,6 +1446,13 @@
    "em": "2026-12-29T01:55-03:00",
    "quando": "2027-01-05T19:30:00-03:00",
    "sig": "06834f0ec33e"
+  },
+  "materia:legiao-mane-garrincha:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b33bc11f825697b2241aa1d",
+   "em": "2026-12-29T10:56-03:00",
+   "quando": "2026-12-31T02:58:00-03:00",
+   "sig": "366692d1201c"
   }
  }
 }
