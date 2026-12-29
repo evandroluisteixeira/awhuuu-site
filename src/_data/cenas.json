@@ -752,6 +752,1639 @@
           "tatuagem": []
         }
       ]
+    },
+    {
+      "slug": "curitiba",
+      "nome": "Curitiba",
+      "pais": "Brasil",
+      "pais_iso": "BR",
+      "estado": "PR",
+      "foto": "/img/cena/curitiba.webp",
+      "foto_alt": "Um raio cai sobre Curitiba à noite",
+      "foto_credito": "Foto: Fábio Henrique Jacob Stella, CC BY-SA 3.0, via Wikimedia Commons",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Curitiba_Midnight.jpg",
+      "cidades": [
+        {
+          "slug": "curitiba",
+          "nome": "Curitiba",
+          "resumo": [
+            "Em 2025 uma lei municipal deu a Curitiba o título de “Cidade Mais Rock and Roll do Brasil”. Antes da lei veio o porão: o 92 Graus, aberto em 1991, recebeu o Fugazi e meia geração de bandas da cidade, e continua com bandas autorais no palco da Manoel Ribas.",
+            "No Carnaval a capital vira a casa do psychobilly. O Psycho Carnival fez a 25ª edição em fevereiro de 2026, com mais de 30 bandas de sete países, no Jokers e em bares como o Lado B.",
+            "No garimpo, o Centro concentra tudo: a Savarin, que vende disco desde 1983, a galeria da Comendador Araújo e a feira Curitiba Vinil, de três em três meses."
+          ],
+          "casas": [
+            {
+              "nome": "92 Graus",
+              "bairro": "São Francisco (Av. Manoel Ribas, 108)",
+              "programacao": "Punk, garage e som autoral desde 1991",
+              "status": "Ativa"
+            },
+            {
+              "nome": "Jokers Pub",
+              "bairro": "Centro (Rua São Francisco, 164)",
+              "programacao": "Shows nacionais, internacionais e autorais; sede do Psycho Carnival",
+              "status": "Ativa em 2026"
+            },
+            {
+              "nome": "Lado B",
+              "bairro": "São Francisco (Rua Inácio Lustosa, 517)",
+              "programacao": "Música underground e autoral",
+              "status": "Ativa em 2026"
+            },
+            {
+              "nome": "Tork n' Roll",
+              "bairro": "Rebouças (Av. Mal. Floriano Peixoto, 1695)",
+              "programacao": "Turnês de metal, punk, hard rock e tributos",
+              "status": "Ativa em 2026",
+              "pagina": "tork-n-roll",
+              "foto": "/img/casas/tork-n-roll.webp",
+              "foto_credito": "Divulgação / Tork n' Roll",
+              "foto_fonte": "https://torkandroll.com.br/"
+            },
+            {
+              "nome": "Blood Rock Bar",
+              "bairro": "Curitiba",
+              "programacao": "Grunge, hard rock, punk e stoner",
+              "status": "Ativa em 2026",
+              "pagina": "blood-rock-bar",
+              "foto": "/img/casas/blood-rock-bar.webp",
+              "foto_credito": "Divulgação / Blood Rock Bar",
+              "foto_fonte": "https://www.guiadasemana.com.br/curitiba/bares/estabelecimento/blood-rock-bar"
+            },
+            {
+              "nome": "Basement Cultural",
+              "bairro": "Curitiba",
+              "programacao": "Punk, hardcore e bandas independentes",
+              "status": "Ativa em 2026"
+            },
+            {
+              "nome": "Bardo Tatára",
+              "bairro": "Água Verde (Av. dos Estados, 810)",
+              "programacao": "Segunda Autoral: palco aberto para música própria desde 2009",
+              "status": ""
+            }
+          ],
+          "bandas": [
+            {
+              "nome": "Anacrônica",
+              "estilo": "rock alternativo",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Bad Bebop",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Blindagem",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Charme Chulo",
+              "estilo": "pós-punk com viola caipira",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Chucrobillyman",
+              "estilo": "blues de um homem só",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Cigarras",
+              "estilo": "garage e punk rock",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Dragonheart",
+              "estilo": "power metal",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Electric Heaven",
+              "estilo": "rock alternativo",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Electric Mob",
+              "estilo": "hard rock",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Escambau",
+              "estilo": "rock experimental",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Novo Tentamento (em vinil)",
+              "disco_ano": "2026",
+              "disco_link": ""
+            },
+            {
+              "nome": "Eternal Sorrow",
+              "estilo": "doom metal",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Fortell",
+              "estilo": "metal",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Hillbilly Rawhide",
+              "estilo": "country rock e rockabilly",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Landfall",
+              "estilo": "hard rock",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Lenhadores da Antártida",
+              "estilo": "indie rock e folk",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Low Profile",
+              "estilo": "rock alternativo",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Minatory",
+              "estilo": "thrash e death metal",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Motorocker",
+              "estilo": "hard rock",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "No Milk Today",
+              "estilo": "punk rock",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "OAEOZ",
+              "estilo": "rock alternativo",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Pelebrói Não Sei",
+              "estilo": "punk rock",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Rabo de Galo",
+              "estilo": "hardcore",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Relespública",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Semblant",
+              "estilo": "metal",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "She Is Dead",
+              "estilo": "punk rock e garage",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Sick Sick Sinners",
+              "estilo": "psychobilly",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Sugar Kane",
+              "estilo": "hardcore",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Tela Vazia",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Terminal Guadalupe",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Terra Plana",
+              "estilo": "shoegaze e indie rock",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "This Lonely Crowd",
+              "estilo": "shoegaze e metal",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Tods",
+              "estilo": "rock alternativo",
+              "inicio": "",
+              "instagram": "",
+              "site": ""
+            }
+          ],
+          "lojas": [
+            {
+              "nome": "Savarin Discos",
+              "bairro": "Centro (R. Saldanha Marinho, 336)",
+              "foco": "A mais antiga da cidade, de 1983: vinil, CD e DVD de todos os gêneros",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Sonic Discos",
+              "bairro": "Centro (Rua Comendador Araújo, 143)",
+              "foco": "Vinil, na galeria que virou polo de música",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Magic Bus Records",
+              "bairro": "Centro (Rua Comendador Araújo, 143)",
+              "foco": "Vinil, na mesma galeria",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Let's Rock",
+              "bairro": "Centro (Rua Comendador Araújo, 143)",
+              "foco": "Vinil de rock e metal, na mesma galeria",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Curitiba Vinil & Carpenters Vinil",
+              "bairro": "Centro (Galeria Green Center, R. São Francisco, 232)",
+              "foco": "10 mil discos e a maior feira de vinil do Paraná",
+              "instagram": "",
+              "site": ""
+            },
+            {
+              "nome": "Discolabels",
+              "bairro": "Centro (Ed. Santos Andrade, R. Alfredo Bufren, 37)",
+              "foco": "Três vendedores numa loja: rock, forró, jazz, rap e música brasileira",
+              "instagram": "",
+              "site": ""
+            }
+          ],
+          "tatuagem": []
+        }
+      ]
+    },
+    {
+      "slug": "norte-catarinense",
+      "nome": "Norte Catarinense",
+      "pais": "Brasil",
+      "pais_iso": "BR",
+      "estado": "SC",
+      "foto": "/img/cena/norte-catarinense.webp",
+      "foto_alt": "A cidade de Joinville vista de um morro coberto de mata",
+      "foto_credito": "Foto: Damien Mathews, CC BY 1.0, via Wikimedia Commons",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Downtown_Joinville.jpg",
+      "cidades": [
+        {
+          "slug": "joinville",
+          "nome": "Joinville",
+          "resumo": [
+            "A maior cidade do estado manda banda para fora. A Scumbags, trio de punk rock, lançou o terceiro disco, “Ugly Face”, em 2026 e marcou a primeira turnê fora do país: dez datas na Europa, da Áustria à Croácia. A Cacofonia, trio de hardcore feminista, estreou no palco em agosto de 2025 abrindo para Black Pantera, Eskröta e Surra, com mais de 50 mil seguidores antes de ter disco.",
+            "O resto da lista vai do rock da Somaa, na estrada desde 2011, ao thrash da Destoner. O palco que aparece mais vezes nas turnês é o Hangar 7. E a Discolândia, de 1969, trocou de dono em 2026 e continua aberta."
+          ],
+          "casas": [
+            {
+              "nome": "Hangar 7 Music Bar",
+              "bairro": "Comasa (R. João Ebert, 174)",
+              "programacao": "Rock autoral, metal e turnês do circuito independente",
+              "status": "Ativa em 2026",
+              "pagina": "hangar-7-music-bar",
+              "foto": "/img/casas/hangar-7-music-bar.webp",
+              "foto_credito": "Divulgação / Hangar 7 Music Bar",
+              "foto_fonte": "https://ticketmetal.com/locais/hangar-7-music-bar-joinville-sc"
+            },
+            {
+              "nome": "Hooper's Rock Pub",
+              "bairro": "Atiradores (R. Visc. de Taunay, 440)",
+              "programacao": "Rock dos anos 80 e 90, nacional e tributos",
+              "status": "",
+              "pagina": "hooper-s-rock-pub",
+              "foto": "/img/casas/hooper-s-rock-pub.webp",
+              "foto_credito": "Divulgação / Hooper's Rock Pub",
+              "foto_fonte": "https://www.instagram.com/p/DSgnuGBjNHZ/"
+            },
+            {
+              "nome": "Texas Bar",
+              "bairro": "Bucarein (R. Ricardo Stamm Gomes, 4)",
+              "programacao": "Rock ao vivo",
+              "status": "",
+              "pagina": "texas-bar",
+              "foto": "/img/casas/texas-bar.webp",
+              "foto_credito": "Divulgação / Texas Bar",
+              "foto_fonte": "https://cdn-sites-images.46graus.com/files/photos/b936b8d9/35cd3e94-dcb0-4915-9f78-bf3bf7f12c38/zoe_1989-2560x1706.jpg"
+            },
+            {
+              "nome": "Porão da Liga Pub",
+              "bairro": "Centro (R. Jaguaruna, 100)",
+              "programacao": "Pub com música ao vivo",
+              "status": "",
+              "pagina": "porao-da-liga-pub",
+              "foto": "/img/casas/porao-da-liga-pub.webp",
+              "foto_credito": "Divulgação / Porão da Liga Pub",
+              "foto_fonte": "https://www.visitejoinville.com.br/bares-show-baladas-em-joinville"
+            }
+          ],
+          "bandas": [
+            {
+              "nome": "After Crisis",
+              "estilo": "metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Traitors Falls",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/1MZZRVOb51e99yHP4pCYUh"
+            },
+            {
+              "nome": "Breno Branches",
+              "estilo": "pop/rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Ator global",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/3aggj7nQzF07RqLh6H11R8"
+            },
+            {
+              "nome": "Cacofonia",
+              "estilo": "hardcore punk",
+              "inicio": "2025",
+              "instagram": "",
+              "site": "",
+              "disco": "Eletrodoméstico",
+              "disco_ano": "2025",
+              "disco_link": "https://rifferama.com/a-revolucao-sera-feminista-ou-nao-sera-conheca-a-cacofonia/"
+            },
+            {
+              "nome": "Destoner",
+              "estilo": "thrash metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Rise of the Exiled",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/2r9OM2KVZwGryHauS8nFXe"
+            },
+            {
+              "nome": "Horney",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Anti-raso",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/7EM81z5ydGQq04ZbkIE5aS"
+            },
+            {
+              "nome": "Legista",
+              "estilo": "death metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Sinistra Medicallis",
+              "disco_ano": "2026",
+              "disco_link": "https://www.youtube.com/watch"
+            },
+            {
+              "nome": "Manguezilla",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "PuroMel",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/63IeOFQqCt4s4L1nfVUB4j"
+            },
+            {
+              "nome": "Pesoleve",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Tudo que já foi",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/7KaP3KrqcgwQpStswwffhH"
+            },
+            {
+              "nome": "Planoreal",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Mérito",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/0pJHhR0ZI1XagmqUjpJSNk"
+            },
+            {
+              "nome": "Rodrigo Schwarz",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Queimando o barulho",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/2dRxN0nrBvbnC8AS6KyWap"
+            },
+            {
+              "nome": "Scumbags",
+              "estilo": "punk rock/hardcore",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Ugly Face",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/5Uf3fRGInnVkEqOKIzGlN0"
+            },
+            {
+              "nome": "Solid Grind",
+              "estilo": "hardcore",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "A cidade",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/1Oghme5V0rrBujjG0groh5"
+            },
+            {
+              "nome": "Somaa",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Reino do espelho",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/0wCKkfQz5viip8Lo1QcLkK"
+            },
+            {
+              "nome": "Stammer",
+              "estilo": "hard rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Miracle",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/2wzcmpRBG0i1LTbnVNT6bj"
+            },
+            {
+              "nome": "Terra de Nós Mesmos",
+              "estilo": "pop/rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Castelos em ruínas",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/3HpgKnmki1w429zAQmyyMl"
+            },
+            {
+              "nome": "Velavulto",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Meu final feliz",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/4Lg2DP854pdNdcQdNyVYMM"
+            }
+          ],
+          "lojas": [
+            {
+              "nome": "Discolândia",
+              "bairro": "Centro (Rua XV de Novembro)",
+              "foco": "LP, CD, fita, DVD e Blu-ray; aberta desde 1969",
+              "instagram": "",
+              "site": ""
+            }
+          ],
+          "tatuagem": []
+        },
+        {
+          "slug": "jaragua-do-sul",
+          "nome": "Jaraguá do Sul e arredores",
+          "resumo": [
+            "Na cidade vizinha, Guaramirim, ficava o Curupira Rock Club, o galpão que pôs o norte do estado no mapa do rock independente. O barulho continua: Heriberto Werner, no punk da cidade desde o começo dos anos 90, montou a Rekusa com o filho, e o baterista apareceu pedindo banda no balcão da loja que ele toca, O Limbo Bazar do Rock. A Damn Niuves reúne músicos de Jaraguá e Guaramirim que vieram da Fly-X.",
+            "O Sinners Pub, no Centro, segura hoje o palco do underground, do hardcore ao death metal."
+          ],
+          "casas": [
+            {
+              "nome": "Sinners Pub",
+              "bairro": "Centro (Rua Leopoldo Mahnke, 76)",
+              "programacao": "Metal, hardcore, punk e rock autoral; já recebeu Budang e Nervochaos",
+              "status": "Ativa em 2026",
+              "pagina": "sinners-pub",
+              "foto": "/img/casas/sinners-pub.webp",
+              "foto_credito": "Foto: Sinners Pub / Google Maps",
+              "foto_fonte": "https://www.google.com/maps/search/?api=1&query=Sinners+Pub+Rua+Leopoldo+Mahnke%2C+76"
+            }
+          ],
+          "bandas": [
+            {
+              "nome": "Aldacir Padilha",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Afinal só hoje",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/6F8KU3oxzw72d7FcoUn4ST"
+            },
+            {
+              "nome": "Appaloosa",
+              "estilo": "country/rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Sometimes",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/1e50KzlKiL85fliPmUgA9P"
+            },
+            {
+              "nome": "Atheros",
+              "estilo": "death metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "A verdadeira face",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/3SuJdOo7PdVuspncQL7bMW"
+            },
+            {
+              "nome": "Atlantis",
+              "estilo": "heavy metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Worth Fighting For",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/102YAniJVzERDz7WpU9z73"
+            },
+            {
+              "nome": "Damn Niuves",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Space Invaders",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/03vGyQi2LXH8sZru3ui6dp"
+            },
+            {
+              "nome": "Mordor Truckers",
+              "estilo": "stoner rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Drawning Light",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/0BDtAaZhMBjLzF8dJlSLQH"
+            },
+            {
+              "nome": "Panaceia",
+              "estilo": "metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "A cura do mal",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/4jm0ddlm7Tt0tu19gkUgYF"
+            },
+            {
+              "nome": "Rekusa",
+              "estilo": "punk rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Sistema F.D.P",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/6v7ATRdzsS0mMFJi34UTdQ"
+            },
+            {
+              "nome": "Repulsores",
+              "estilo": "thrash metal",
+              "inicio": "1997",
+              "instagram": "",
+              "site": "",
+              "disco": "Capitalismo terminal",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/6Gj1UJT3Z3o82ti94DYF9J"
+            }
+          ],
+          "lojas": [
+            {
+              "nome": "O Limbo Bazar do Rock",
+              "bairro": "Jaraguá do Sul",
+              "foco": "Loja de rock tocada há mais de dez anos por Heriberto Werner, vocalista da Rekusa",
+              "instagram": "",
+              "site": ""
+            }
+          ],
+          "tatuagem": []
+        },
+        {
+          "slug": "sao-bento-do-sul",
+          "nome": "São Bento do Sul",
+          "resumo": [
+            "No planalto norte, na divisa com o Paraná, são cinco nomes de rock e metal lançando disco ou single em 2026. Ainda não achamos uma casa de rock com agenda que desse para conferir."
+          ],
+          "casas": [],
+          "bandas": [
+            {
+              "nome": "Carlos, o Verdadeiro",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Eles mentiram",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/track/0DuQLyAvpwyykDEGYr11xO"
+            },
+            {
+              "nome": "Cristiano Fendrich",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Aparências",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/6eGvrXtO9JWzW5mVpOgjl9"
+            },
+            {
+              "nome": "Hanysz",
+              "estilo": "metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Ambrosia",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/4pktOWP9Jfm7zDlcZSP39F"
+            },
+            {
+              "nome": "Instunt",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Dummy",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/1jFDNPD9PeCwpS7n2SsSua"
+            },
+            {
+              "nome": "Single Malt",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "BR-381",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/5IDAi69QDXAnpIRo89JFVb"
+            }
+          ],
+          "lojas": [],
+          "tatuagem": []
+        }
+      ]
+    },
+    {
+      "slug": "vale-do-itajai",
+      "nome": "Vale do Itajaí e litoral norte",
+      "pais": "Brasil",
+      "pais_iso": "BR",
+      "estado": "SC",
+      "foto": "/img/cena/vale-do-itajai.webp",
+      "foto_alt": "O Centro de Blumenau visto do rio Itajaí-Açu",
+      "foto_credito": "Foto: Raphael dos Passos Borba, via Wikimedia Commons",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Blumenau_center_from_Itajai-Acu_river.JPG",
+      "cidades": [
+        {
+          "slug": "blumenau",
+          "nome": "Blumenau",
+          "resumo": [
+            "Fora de Florianópolis, é a cidade catarinense com a lista mais comprida deste mapa. A sorosoro lançou o disco de estreia em março de 2026 e saiu em turnê por São Paulo, Joinville e Curitiba. A Válvula 77 estreou em novembro com um hardcore chamado “Santa Catareich”. A Pain of Soul, referência do doom metal no estado, voltou a lançar música depois de dez anos de silêncio.",
+            "A cidade recebeu três edições do Skol Rock, de 1994 a 1996. Hoje o circuito passa pelo Ahoy! Tavern Club."
+          ],
+          "casas": [
+            {
+              "nome": "Ahoy! Tavern Club",
+              "bairro": "Itoupava Seca (Rua São Paulo, 2083)",
+              "programacao": "Punk, hardcore, emo, rock alternativo e blues",
+              "status": "Ativa em 2026",
+              "pagina": "ahoy-tavern-club",
+              "foto": "/img/casas/ahoy-tavern-club.webp",
+              "foto_credito": "Foto: Ahoy! Tavern Club / Google Maps",
+              "foto_fonte": "https://www.google.com/maps/search/?api=1&query=Ahoy%21+Tavern+Club+Rua+S%C3%A3o+Paulo%2C+2083"
+            },
+            {
+              "nome": "Balbúrdia Blumenau",
+              "bairro": "Victor Konder (Rua Antônio da Veiga, 464)",
+              "programacao": "Tributos, rock clássico, grunge e metal",
+              "status": "",
+              "pagina": "balburdia-blumenau",
+              "foto": "/img/casas/balburdia-blumenau.webp",
+              "foto_credito": "Foto: Balbúrdia Blumenau / Google Maps",
+              "foto_fonte": "https://www.google.com/maps/search/?api=1&query=Balb%C3%BArdia+Blumenau+Rua+Ant%C3%B4nio+da+Veiga%2C+464"
+            }
+          ],
+          "bandas": [
+            {
+              "nome": "Banda NOISE",
+              "estilo": "pop/rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Rolê incerto",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/7jQuMl6aqVp3qTJiRU9dfc"
+            },
+            {
+              "nome": "Boletaire",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Last Sausage Before America",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/2b1TBn4UwXyTIvtNd4NmFR"
+            },
+            {
+              "nome": "Caçadores de Mito",
+              "estilo": "punk rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "A dança do abominável boneco inflávio",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/7nwxlKhDPQklq5NGm3dvMJ"
+            },
+            {
+              "nome": "Day Dreams",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Tidal Waves",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/2yPkdEub86rc6b2P1QVtAK"
+            },
+            {
+              "nome": "Hopeless Army",
+              "estilo": "metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "The Gift",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/3yFKFXQ9qyq1eVrmX8LEO6"
+            },
+            {
+              "nome": "Juliana Gatto",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Música de cais",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/5ajiLh0Ajk68Sk7vw19MVa"
+            },
+            {
+              "nome": "Juliano Scharf",
+              "estilo": "metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Everland",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/1aZyjvxgcQm81ZTTgLTcP4"
+            },
+            {
+              "nome": "Laranja de Mercúrio",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Ora-pro-nobis / Suco de fruta",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/5xdTedvD0AEdz52kG0g1Jy"
+            },
+            {
+              "nome": "Minds Away",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Die Deaf",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/75RkMmj29I507Q4vxSwyl1"
+            },
+            {
+              "nome": "Morning Storm",
+              "estilo": "metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Mars and Venus",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/26rYgdNnSPwSAqR3LYMPx0"
+            },
+            {
+              "nome": "Mundo Alto",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Nada mais volta ao normal",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/6G831f4Yk8YT4Psf1FQS54"
+            },
+            {
+              "nome": "Museka",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "A morte de um cão punk",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/3ztcUB5tuIWJuKjstsRBgj"
+            },
+            {
+              "nome": "Nano Henning",
+              "estilo": "metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Eclipsed by Sin",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/39QNi8qbD0y37xdNpiv974"
+            },
+            {
+              "nome": "Noise Knob",
+              "estilo": "metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Noise Knob",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/6b1cQ8Ij10oomUnFzIuKSk"
+            },
+            {
+              "nome": "Pain of Soul",
+              "estilo": "doom metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "You Don’t Deserve My Tears",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/1AhK9RE64cAkclRsXDBBaT"
+            },
+            {
+              "nome": "Personas Non Gratas",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "É gasolina!",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/6HxRMO48SiJbNqzVupMxJC"
+            },
+            {
+              "nome": "Pré-Histórica",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Censura",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/3sC5K5QnqaugZudWVrtFNJ"
+            },
+            {
+              "nome": "Quadra",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Quadra.",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/79iB8V8v2YMEnnmtseQ6Vq"
+            },
+            {
+              "nome": "Reggie",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Brick by Brick",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/4jKzz5a9oxuhei7RF0adKQ"
+            },
+            {
+              "nome": "Rise Behavior",
+              "estilo": "death metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "When Darkness Approaches",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/4mmFX5bjJdogURi4hDHQYQ"
+            },
+            {
+              "nome": "Sorosoro",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Eu e você ou tudo o que eu não quero que você saiba",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/3MIrm2IWtieKTKzvcWej6A"
+            },
+            {
+              "nome": "Sugar Coated",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Desculpa qualquer coisa",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/3naDMftwtsuFYdmu6iOOqN"
+            },
+            {
+              "nome": "Tio Ander",
+              "estilo": "pop/rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Fica",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/2GGTJzME7JxCEd7Sr3RF1c"
+            },
+            {
+              "nome": "Válvula 77",
+              "estilo": "hardcore",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Capacete de nazista é martelo",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/6LQVko9Hk8bzvF05LRZEDf"
+            }
+          ],
+          "lojas": [],
+          "tatuagem": []
+        },
+        {
+          "slug": "balneario-camboriu",
+          "nome": "Balneário Camboriú",
+          "resumo": [
+            "Atrás dos prédios da orla tem banda de thrash, de death metal e de rock torto. A Contestado carrega no nome a guerra que sacudiu o interior do estado; a Darkken faz death metal; a Gafanhoto Rosa soltou uma leva de músicas em 2026.",
+            "Os palcos vão do Tribus, com agenda cheia de rock, ao The Bunker 663, do hardcore e do metal, e ao Music Park, por onde passam as turnês nacionais."
+          ],
+          "casas": [
+            {
+              "nome": "Tribus Bar",
+              "bairro": "Praia dos Amores (Av. Carlos Drummond de Andrade, 458)",
+              "programacao": "Rock, pop rock e bandas cover",
+              "status": "Ativa em 2026",
+              "pagina": "tribus-bar",
+              "foto": "https://www.tribusbar.com.br/wp-content/themes/tribus-uebi/imagens/jpg/twitter-og.jpg",
+              "foto_credito": "Divulgação"
+            },
+            {
+              "nome": "The Bunker 663",
+              "bairro": "Centro (Rua 1822, 663)",
+              "programacao": "Rock alternativo, hardcore, metal e rock nacional",
+              "status": "",
+              "pagina": "bunker-663",
+              "foto": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SsPet2ymIXGZbXX538qw0DQ72yxxyzqClGwBhIVZ6JMV0zLaW_O8QSm4Cp7M8Egl8-UIhLIbJP12MlPQ3_23XMBSlql6HZa_KSkxnR55TfMM5ouDkIPfPyySYPz_z52shvzK8=w1080-h1920-k-no",
+              "foto_credito": "Foto: The Bunker 663 / Google Maps"
+            },
+            {
+              "nome": "Music Park BC",
+              "bairro": "Nova Esperança (Rua José Francisco Correia, 908)",
+              "programacao": "Turnês nacionais de rock e de outros estilos",
+              "status": "Ativa em 2026",
+              "pagina": "music-park-bc"
+            },
+            {
+              "nome": "RockBox",
+              "bairro": "Centro (R. 1500, 315)",
+              "programacao": "Petiscaria e choperia com rock",
+              "status": "",
+              "pagina": "rockbox-petiscaria-e-chopperia"
+            }
+          ],
+          "bandas": [
+            {
+              "nome": "Area Forty Seven",
+              "estilo": "metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Under the Same Sky",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/1JcnRMU2dHUPBv7aYCJHY6"
+            },
+            {
+              "nome": "Brøken",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Recomeçar",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/2YSgl5sZguSmkcOk25Xlqj"
+            },
+            {
+              "nome": "Cas Spiess",
+              "estilo": "blues",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Highway Road",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/3ediP1YWdhG9sxAUYHgOrV"
+            },
+            {
+              "nome": "Comuna Sativa",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Comuna Sativa (Demo)",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/5dhZESS2DIXsCVbEPBqxaJ"
+            },
+            {
+              "nome": "Contestado",
+              "estilo": "thrash metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Blood On the Leaves",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/1h07G09LKTNu4R7pFjeCUZ"
+            },
+            {
+              "nome": "Daniel Siebert",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Enquanto há tempo",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/3UPau4VLUvEIoQw0gC3Rof"
+            },
+            {
+              "nome": "Darkken",
+              "estilo": "death metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Dominion",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/3qhDSrkFJEOoUjl9V0eH0w"
+            },
+            {
+              "nome": "Gafanhoto Rosa",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Tanaru (Índio do buraco)",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/6Ut8nHA4DCjMKTJ5bUJCbo"
+            },
+            {
+              "nome": "Pineapple XPS",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Já tô de boa",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/4mKo6pTAo8iLaWYnIIOlcL"
+            },
+            {
+              "nome": "Stone Wizards",
+              "estilo": "metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Oceans",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/4DFoCbmV5X32j24toOLLtW"
+            }
+          ],
+          "lojas": [],
+          "tatuagem": []
+        },
+        {
+          "slug": "itajai",
+          "nome": "Itajaí",
+          "resumo": [
+            "O nome que chegou mais longe toca blues. A The Headcutters gravou dois discos com o baixista americano Bob Stroger, de 95 anos, e com o segundo virou a primeira banda brasileira indicada ao Living Blues Awards. No rock, a Criva lançou música nova neste ano.",
+            "Para ver ao vivo, a Confraria Rock N Roll e a unidade da Balbúrdia, onde Supla tocou em abril de 2025."
+          ],
+          "casas": [
+            {
+              "nome": "Confraria Rock N Roll",
+              "bairro": "Dom Bosco (R. José Pereira Liberato, 2839)",
+              "programacao": "Rock ao vivo",
+              "status": "",
+              "pagina": "confraria-rock-n-roll"
+            },
+            {
+              "nome": "Balbúrdia Itajaí",
+              "bairro": "Rua Lauro Müller, 1267",
+              "programacao": "Punk, rock nacional e tributos",
+              "status": "",
+              "pagina": "balburdia-itajai",
+              "foto": "/img/casas/balburdia-itajai.webp",
+              "foto_credito": "Foto: Balbúrdia Cervejeira Itajaí / Google Maps",
+              "foto_fonte": "https://www.google.com/maps/search/?api=1&query=Balb%C3%BArdia+Itaja%C3%AD+Rua+Lauro+M%C3%BCller%2C+1267"
+            }
+          ],
+          "bandas": [
+            {
+              "nome": "Criva",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "O tempo vai mudar",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/0IcFCqB3DHROipxHhVmriu"
+            },
+            {
+              "nome": "The Headcutters",
+              "estilo": "blues",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Bob is Back, com Bob Stroger",
+              "disco_ano": "2025",
+              "disco_link": "https://rifferama.com/the-headcutters-indicados-para-a-maior-premiacao-do-blues/"
+            }
+          ],
+          "lojas": [],
+          "tatuagem": []
+        },
+        {
+          "slug": "brusque",
+          "nome": "Brusque",
+          "resumo": [
+            "A terra das fábricas de tecido tem rock autoral de sobra para uma cidade sem casa de rock na nossa lista: a Torvelim tocou no Aracuã Festival em 2025 e lançou “Ópio” em 2026, e a Ovelha Bong veio com “Sabina”. Se você conhece o palco que falta aqui, conta pra gente."
+          ],
+          "casas": [],
+          "bandas": [
+            {
+              "nome": "Ad Astra",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Guardar em si",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/0lyYqB1WCMtsfX1d4nVTZL"
+            },
+            {
+              "nome": "Andrei Freitas",
+              "estilo": "pop/rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Monóculo",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/49wQdZRKIlkGAQbQ33QeVJ"
+            },
+            {
+              "nome": "Chardin",
+              "estilo": "pop/rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Antes do tempo",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/5xWNrZaEQFBWfnKYNwkMi7"
+            },
+            {
+              "nome": "Langnaticos",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "The Wind",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/5SIQWyJ3gryJKFP9X9a7gg"
+            },
+            {
+              "nome": "Marcelo Maurex",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Noites sem dias",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/5xECl4vijGsHRfEmTalyIH"
+            },
+            {
+              "nome": "Ovelha Bong",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Sabina",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/0WNgVkEHS3931dUNAUHpKJ"
+            },
+            {
+              "nome": "Torvelim",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Ópio",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/4KJERYMy8v66ZpLZSWZ0vr"
+            },
+            {
+              "nome": "Truta",
+              "estilo": "pop/rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "2084",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/1EwvLekZyRexbbFcM2D78Z"
+            }
+          ],
+          "lojas": [],
+          "tatuagem": []
+        },
+        {
+          "slug": "dona-emma",
+          "nome": "Dona Emma e Alto Vale",
+          "resumo": [
+            "Dona Emma tem um festival de metal desde 2001. O Bob Rock Festival e a Casa do Bob Rock põem o Alto Vale na rota das turnês do underground. De Rio do Sul, ali perto, vem a Choque, com “Bando de loucos”."
+          ],
+          "casas": [
+            {
+              "nome": "Casa do Bob Rock",
+              "bairro": "Centro (Rua Andreas Kunas, 1695)",
+              "programacao": "Metal e metal extremo; festivais da Bob Rock Produções",
+              "status": "Ativa em 2026",
+              "pagina": "casa-do-bob-rock",
+              "foto": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TRkdB6M4CWNcYOSpK37ivQnJwgBF8te4yhe9J0epT7TilwnQV_XlWRG6I_qGKyGlG_7w7xM6HuSEGr4TUTpJJeeZn_NiBw88fVEQeEPthBGCafljP7_lIbQIPCgK9SzQv1KUwGHg=w1200-h628-k-no",
+              "foto_credito": "Imagem: Casa do Bob Rock / Google Maps"
+            }
+          ],
+          "bandas": [
+            {
+              "nome": "Choque",
+              "estilo": "metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Bando de loucos",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/3ZKACqtEoAKV0jpOpFq1Pn"
+            }
+          ],
+          "lojas": [],
+          "tatuagem": []
+        }
+      ]
+    },
+    {
+      "slug": "oeste-catarinense",
+      "nome": "Oeste Catarinense",
+      "pais": "Brasil",
+      "pais_iso": "BR",
+      "estado": "SC",
+      "foto": "/img/cena/oeste-catarinense.webp",
+      "foto_alt": "O monumento O Desbravador, no Centro de Chapecó",
+      "foto_credito": "Foto: Seiblitz, CC BY-SA 4.0, via Wikimedia Commons",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:O_Desbravador.jpg",
+      "cidades": [
+        {
+          "slug": "chapeco",
+          "nome": "Chapecó",
+          "resumo": [
+            "Chapecó tem uma cena estudada em universidade. A dissertação “Quando a horta invadiu o jardim”, de Mateus Felipe Socha (UFFS, 2021), conta o rock independente da cidade de 1977 a 2001. Dessa época vem a Repolho, que lançou o primeiro disco em 1997.",
+            "A geração de agora tem a Tutu Naná, dividida entre Chapecó e São Paulo, com vários lançamentos só em 2026, e a Diabrera no thrash."
+          ],
+          "casas": [
+            {
+              "nome": "Sebo Bar e Antiguidades",
+              "bairro": "Maria Goretti (R. Barão do Rio Branco, 878 D)",
+              "programacao": "Noite de rock e som autoral no meio das antiguidades",
+              "status": "",
+              "pagina": "sebo-bar-e-antiguidades",
+              "foto": "/img/casas/sebo-bar-e-antiguidades.webp",
+              "foto_credito": "Divulgação / Sebo Bar",
+              "foto_fonte": "https://www.instagram.com/p/Df2Xd9TlTH5/"
+            },
+            {
+              "nome": "The House Pub Bar",
+              "bairro": "Passo dos Fortes (Av. São Pedro, 731 D)",
+              "programacao": "Pop, rock e hard rock",
+              "status": "",
+              "pagina": "the-house-pub-bar",
+              "foto": "/img/casas/the-house-pub-bar.webp",
+              "foto_credito": "Divulgação / The House Pub Bar",
+              "foto_fonte": "https://www.instagram.com/p/BpO-nTJlVEt/"
+            }
+          ],
+          "bandas": [
+            {
+              "nome": "Antes Só",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "O que não foi",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/6uyh1Ta4dNNpsPkDxNwNgh"
+            },
+            {
+              "nome": "Dead Squid",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Killer Wife",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/track/12WacOVrZWJaH76aaj1DHi"
+            },
+            {
+              "nome": "Diabrera",
+              "estilo": "thrash metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Existência sem valor",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/3wqWHBjsFDwfcaa33mqqbr"
+            },
+            {
+              "nome": "Tutu Naná",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Ao vivo no Bar Alto",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/5icNw94UVvcvlOu3BRXLO1"
+            },
+            {
+              "nome": "Veracidade",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Luas de Saturno",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/6P1Q53H7OMhfjdnt2xoppQ"
+            }
+          ],
+          "lojas": [],
+          "tatuagem": []
+        }
+      ]
+    },
+    {
+      "slug": "sul-catarinense",
+      "nome": "Sul Catarinense",
+      "pais": "Brasil",
+      "pais_iso": "BR",
+      "estado": "SC",
+      "cidades": [
+        {
+          "slug": "criciuma",
+          "nome": "Criciúma",
+          "resumo": [
+            "A cidade do carvão é casa de metal. A As the Palaces Burn lançou “Zodiac” em 2025, a Nekrós veio com “Metal Hurts” em 2026 e a Ponto Zero ganhou o concurso de bandas do Mundial Rock."
+          ],
+          "casas": [
+            {
+              "nome": "Maverick Pub",
+              "bairro": "Próspera (R. Padre Estanislau Ciszewski, 220)",
+              "programacao": "Pub de rock e motociclismo",
+              "status": "",
+              "pagina": "maverick-pub-criciuma"
+            }
+          ],
+          "bandas": [
+            {
+              "nome": "As the Palaces Burn",
+              "estilo": "heavy metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Zodiac",
+              "disco_ano": "2025",
+              "disco_link": ""
+            },
+            {
+              "nome": "Fê Smania",
+              "estilo": "pop/rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Refém",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/36KCZHJ5qZ1WhYatLZKIor"
+            },
+            {
+              "nome": "Moral em Conserva",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Quebra!",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/1Foe9YuZjsbp1is7P106Yo"
+            },
+            {
+              "nome": "Nekrós",
+              "estilo": "metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Metal Hurts",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/2BRKpprmftbh8vHq0tGXK6"
+            },
+            {
+              "nome": "Ponto Zero",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Âmago",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/0V1zgW6oqG2vVG4VEUE6TH"
+            },
+            {
+              "nome": "The Mynerz",
+              "estilo": "hardcore",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Dawn",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/4NRfokq0GKs3pHjHWfSZ9m"
+            }
+          ],
+          "lojas": [],
+          "tatuagem": []
+        },
+        {
+          "slug": "tubarao",
+          "nome": "Tubarão",
+          "resumo": [
+            "Hardcore, metal e rock autoral, tudo com lançamento em 2026: Vetor Unitário, Miasma, Code Veronica, Esquadrão Marte. A casa de rock da cidade a gente ainda está procurando."
+          ],
+          "casas": [],
+          "bandas": [
+            {
+              "nome": "Anemoya",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Arte2",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/0Nfsq2TeUZbbjee1Gjb006"
+            },
+            {
+              "nome": "Code Veronica",
+              "estilo": "metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Reféns",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/5TMr1FRPSk06zsfQdRCKxs"
+            },
+            {
+              "nome": "Esquadrão Marte",
+              "estilo": "rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Ela vai voltar",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/43T493m6fJag1ULiWHMXcX"
+            },
+            {
+              "nome": "Fluah",
+              "estilo": "pop/rock",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Fluah ao vivo",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/1Hfey5epDrRDhtK5aIsUgO"
+            },
+            {
+              "nome": "Miasma",
+              "estilo": "hardcore/metal",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Letras de cortesia",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/0WgY8JaPGIIWSatej3DUYa"
+            },
+            {
+              "nome": "Vetor Unitário",
+              "estilo": "hardcore",
+              "inicio": "",
+              "instagram": "",
+              "site": "",
+              "disco": "Ao vivo no Panela Cultural",
+              "disco_ano": "2026",
+              "disco_link": "https://open.spotify.com/intl-pt/album/1ZjFkwlHdmTFrlUj1OAZet"
+            }
+          ],
+          "lojas": [],
+          "tatuagem": []
+        }
+      ]
     }
   ]
 }

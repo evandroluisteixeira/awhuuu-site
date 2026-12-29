@@ -16,7 +16,7 @@ descricao: "O mapa das cenas de rock, lugar por lugar: casas e bares, bandas loc
         <span class="capa-cena"><img src="{{ r.foto or '/img/personagens/lobo-uivo-telhado.webp' }}" alt="" loading="lazy"></span>
         <span class="miudo">{{ r.pais_iso | bandeira }} {{ [r.estado, r.pais] | select | join(", ") }}</span>
         <strong>{{ r.nome }}</strong>
-        <span class="miudo">{{ r.cidades.length }} cidades · {{ nc }} casas e bares · {{ nb }} bandas · {{ nl }} lojas de discos</span>
+        <span class="miudo">{{ r.cidades.length }} {{ "cidade" if r.cidades.length == 1 else "cidades" }} · {{ nc }} {{ "casa" if nc == 1 else "casas e bares" }} · {{ nb }} bandas{% if nl %} · {{ nl }} {{ "loja" if nl == 1 else "lojas" }} de discos{% endif %}</span>
       </a></li>
       {% endfor %}
     </ul>

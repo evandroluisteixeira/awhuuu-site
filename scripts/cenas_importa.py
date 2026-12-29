@@ -40,6 +40,12 @@ def insta(u):
     if u.startswith("@"): return "https://www.instagram.com/" + u[1:].strip("/") + "/"
     return u
 
+def entrega(nome):
+    """A entrega mais nova com esse nome, seja qual for a data na frente (AAAA-MM-DD-<nome>)."""
+    a = sorted(E.glob("????-??-??-" + nome))
+    if not a: raise SystemExit("falta a entrega " + nome)
+    return a[-1]
+
 # Divergências decididas pela operação em 09/12 (painel): a banda fica só na cidade indicada; "" = fora até confirmar a base.
 FORA = {"Primavera nos Dentes": "biguacu", "Akanoá": "palhoca", "Phantom Lord": ""}
 # Regiões mapeadas. Para uma região nova: o Muse entrega cena-<cidade>.md (com "## Resumo da cena" e a tabela de "## Casas"),
@@ -55,6 +61,26 @@ REGIOES = [
      "foto_credito": "Foto: Ricardo Gomes Faraco, CC BY 3.0, via Wikimedia Commons", "foto_fonte": "https://commons.wikimedia.org/wiki/File:Ponte_Herc%C3%ADlio_Luz_a_noite,_Floripa_-_SC._-_panoramio.jpg",
      "lojas": "2026-12-09-lojas-de-discos-grande-florianopolis.csv",
      "cidades": [("florianopolis", "Florianópolis"), ("sao-jose", "São José"), ("palhoca", "Palhoça"), ("biguacu", "Biguaçu")]},
+    {"slug": "norte-catarinense", "nome": "Norte Catarinense", "pais": "Brasil", "pais_iso": "BR", "estado": "SC",
+     "foto": "/img/cena/norte-catarinense.webp", "foto_alt": "A cidade de Joinville vista de um morro coberto de mata",
+     "foto_credito": "Foto: Damien Mathews, CC BY 1.0, via Wikimedia Commons", "foto_fonte": "https://commons.wikimedia.org/wiki/File:Downtown_Joinville.jpg",
+     "lojas": "2026-12-29-lojas-de-discos-norte-catarinense.csv",
+     "cidades": [("joinville", "Joinville"), ("jaragua-do-sul", "Jaraguá do Sul e arredores"), ("sao-bento-do-sul", "São Bento do Sul")]},
+    {"slug": "vale-do-itajai", "nome": "Vale do Itajaí e litoral norte", "pais": "Brasil", "pais_iso": "BR", "estado": "SC",
+     "foto": "/img/cena/vale-do-itajai.webp", "foto_alt": "O Centro de Blumenau visto do rio Itajaí-Açu",
+     "foto_credito": "Foto: Raphael dos Passos Borba, via Wikimedia Commons", "foto_fonte": "https://commons.wikimedia.org/wiki/File:Blumenau_center_from_Itajai-Acu_river.JPG",
+     "cidades": [("blumenau", "Blumenau"), ("balneario-camboriu", "Balneário Camboriú"), ("itajai", "Itajaí"), ("brusque", "Brusque"), ("dona-emma", "Dona Emma e Alto Vale")]},
+    {"slug": "oeste-catarinense", "nome": "Oeste Catarinense", "pais": "Brasil", "pais_iso": "BR", "estado": "SC",
+     "foto": "/img/cena/oeste-catarinense.webp", "foto_alt": "O monumento O Desbravador, no Centro de Chapecó",
+     "foto_credito": "Foto: Seiblitz, CC BY-SA 4.0, via Wikimedia Commons", "foto_fonte": "https://commons.wikimedia.org/wiki/File:O_Desbravador.jpg",
+     "cidades": [("chapeco", "Chapecó")]},
+    {"slug": "sul-catarinense", "nome": "Sul Catarinense", "pais": "Brasil", "pais_iso": "BR", "estado": "SC",
+     "cidades": [("criciuma", "Criciúma"), ("tubarao", "Tubarão")]},
+    {"slug": "curitiba", "nome": "Curitiba", "pais": "Brasil", "pais_iso": "BR", "estado": "PR",
+     "foto": "/img/cena/curitiba.webp", "foto_alt": "Um raio cai sobre Curitiba à noite",
+     "foto_credito": "Foto: Fábio Henrique Jacob Stella, CC BY-SA 3.0, via Wikimedia Commons", "foto_fonte": "https://commons.wikimedia.org/wiki/File:Curitiba_Midnight.jpg",
+     "lojas": "2026-12-29-lojas-de-discos-curitiba.csv",
+     "cidades": [("curitiba", "Curitiba")]},
 ]
 # Fotos, Spotify, links de compra e outros campos que não vêm nas tabelas: src/_data/cenas_extra.json, por tipo e nome
 EXTRA = json.loads((R / "src" / "_data" / "cenas_extra.json").read_text(encoding="utf-8")) if (R / "src" / "_data" / "cenas_extra.json").exists() else {}
@@ -114,7 +140,7 @@ for reg in REGIOES:
     lojas = list(csv.DictReader(open(E / reg["lojas"], encoding="utf-8"), delimiter=";")) if reg.get("lojas") else []
     cidades = []
     for sl, nome in reg["cidades"]:
-        md = (E / f"2026-12-09-cena-{sl}.md").read_text(encoding="utf-8")
+        md = entrega(f"cena-{sl}.md").read_text(encoding="utf-8")
         resumo = []
         for par in secao(md, "Resumo da cena").strip().split("\n\n"):
             if not par.strip() or par.startswith(("|", "#")): continue
@@ -126,11 +152,12 @@ for reg in REGIOES:
             if re.search(r"fechad|não é casa", (prog + " " + status).lower()) or fechada(limpa(c[0])): continue
             casas.append(extra("casas", limpa(c[0]), {"nome": limpa(c[0]), "bairro": limpa(c[1]), "programacao": prog, "status": status.split(" — ")[0]}, sl))
         bandas = []
-        for r in csv.reader(open(E / f"2026-12-09-bandas-{sl}.csv", encoding="utf-8"), delimiter=";"):
+        for r in csv.reader(open(entrega(f"bandas-{sl}.csv"), encoding="utf-8"), delimiter=";"):
             if len(r) < 3 or r[0].lower() == "nome": continue
             if FORA.get(r[0].strip(), sl) != sl: continue
             bandas.append(extra("bandas", r[0].strip(), {"nome": r[0].strip(), "estilo": r[2].strip(), "inicio": (r[3] if len(r) > 3 else "").strip(),
-                           "instagram": insta(r[4] if len(r) > 4 else ""), "site": (r[5] if len(r) > 5 else "").strip()}))
+                           "instagram": insta(r[4] if len(r) > 4 else ""), "site": (r[5] if len(r) > 5 else "").strip()}
+                           | ({"disco": r[7].strip(), "disco_ano": r[8].strip(), "disco_link": r[9].strip()} if len(r) > 9 and r[7].strip() else {})))
         lj = [extra("lojas", l["nome"], {"nome": l["nome"], "bairro": l["bairro"], "foco": l["foco"], "instagram": insta(l["instagram"]), "site": l["site"]})
               for l in lojas if slug(l["cidade"]) == sl]
         cidades.append({"slug": sl, "nome": nome, "resumo": resumo, "casas": casas, "bandas": bandas, "lojas": lj, "tatuagem": EXTRA.get("tatuagem", {}).get(sl, [])})
