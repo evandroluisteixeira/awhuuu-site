@@ -3941,6 +3941,71 @@
    ]
   },
   {
+   "id": "materia:cabeca-dinossauro:facebook",
+   "quando": "2027-01-10T20:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Cabeça Dinossauro, Titãs, 1986: uma demo feita em dois dias, um Pai-Nosso cortado, um reggae que virou Família e um desenho de Leonardo da Vinci na capa porque a banda se recusou a aparecer. Nota do lobo: lua cheia 🌕 Polícia ou O Quê?\n\nPedrada do Dia. A história completa: https://awhuuu.com.br/pedrada-do-dia/cabeca-dinossauro/\n\n☾ Clube da Lua Cheia: o álbum do mês faixa a faixa, uma matéria exclusiva e a HQ completa. awhuuu.com.br/clube\n\n#rock #historiadorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/08.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/09.jpg"
+   ]
+  },
+  {
+   "id": "materia:cabeca-dinossauro:instagram",
+   "quando": "2027-01-10T20:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Cabeça Dinossauro, Titãs, 1986: uma demo feita em dois dias, um Pai-Nosso cortado, um reggae que virou Família e um desenho de Leonardo da Vinci na capa porque a banda se recusou a aparecer. Nota do lobo: lua cheia 🌕 Polícia ou O Quê?\n\nPedrada do Dia. A história completa no link da bio. Arrasta →\n💬 Comenta LOBO e o link chega no seu direct.\n\n☾ Clube da Lua Cheia: o álbum do mês faixa a faixa, na noite de lua cheia. Link na bio.\n\n#rock #historiadorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/08.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/09.jpg"
+   ]
+  },
+  {
+   "id": "materia:cabeca-dinossauro:tiktok",
+   "quando": "2027-01-10T20:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Cabeça Dinossauro: oito rapazes de programa de auditório aprendem a gritar 🐺 História completa no link da bio. #rock #historiadorock #awhuuu",
+   "titulo": "Cabeça Dinossauro: oito rapazes de programa de auditório aprendem a gritar",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/tiktok/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/tiktok/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/tiktok/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/tiktok/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/tiktok/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/tiktok/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/tiktok/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/tiktok/08.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/tiktok/09.jpg"
+   ]
+  },
+  {
+   "id": "materia:cabeca-dinossauro:story",
+   "quando": "2027-01-10T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada6/story.jpg"
+   ]
+  },
+  {
    "quando": "2027-01-12T10:00:00-03:00",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/hq-antes/01.jpg"
