@@ -3860,6 +3860,65 @@
    ]
   },
   {
+   "id": "materia:baixo-para-comecar:facebook",
+   "quando": "2027-01-09T20:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Toda banda de garagem tem dois guitarristas e nenhum baixista. Dois baixos honestos, um cubo para o quarto e o que ninguém conta sobre o dedo, a tomada e o volume.\n\nGaragem. A história completa: https://awhuuu.com.br/garagem/baixo-para-comecar/\n\n☾ Clube da Lua Cheia: o álbum do mês faixa a faixa, uma matéria exclusiva e a HQ completa. awhuuu.com.br/clube\n\n#rock #historiadorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/07.jpg"
+   ]
+  },
+  {
+   "id": "materia:baixo-para-comecar:instagram",
+   "quando": "2027-01-09T20:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Toda banda de garagem tem dois guitarristas e nenhum baixista. Dois baixos honestos, um cubo para o quarto e o que ninguém conta sobre o dedo, a tomada e o volume.\n\nGaragem. A história completa no link da bio. Arrasta →\n💬 Comenta LOBO e o link chega no seu direct.\n\n☾ Clube da Lua Cheia: o álbum do mês faixa a faixa, na noite de lua cheia. Link na bio.\n\n#rock #historiadorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/07.jpg"
+   ]
+  },
+  {
+   "id": "materia:baixo-para-comecar:tiktok",
+   "quando": "2027-01-09T20:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Baixo para começar: o instrumento que ninguém pede e toda banda procura 🐺 História completa no link da bio. #rock #historiadorock #awhuuu",
+   "titulo": "Baixo para começar: o instrumento que ninguém pede e toda banda procura",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/tiktok/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/tiktok/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/tiktok/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/tiktok/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/tiktok/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/tiktok/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/tiktok/07.jpg"
+   ]
+  },
+  {
+   "id": "materia:baixo-para-comecar:story",
+   "quando": "2027-01-09T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/baixo/story.jpg"
+   ]
+  },
+  {
    "quando": "2027-01-12T10:00:00-03:00",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/hq-antes/01.jpg"
