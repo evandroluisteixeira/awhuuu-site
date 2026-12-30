@@ -1170,13 +1170,6 @@
               "site": ""
             },
             {
-              "nome": "Made in Brazil Music Store",
-              "bairro": "Pinheiros (Rua Teodoro Sampaio, 777)",
-              "foco": "Instrumentos e acessórios: guitarras, baixos, baterias, teclados, pedais e áudio",
-              "instagram": "https://www.instagram.com/mademusicstore/",
-              "site": ""
-            },
-            {
               "nome": "Patuá Discos",
               "bairro": "Vila Madalena (Rua Fidalga, 516)",
               "foco": "Vinil: rock, MPB, jazz, soul, funk, reggae, rap e latinidades",
@@ -1195,6 +1188,359 @@
               "bairro": "Centro (Rua Dr. Falcão Filho, 155)",
               "foco": "Discos de rock e heavy metal",
               "instagram": "https://www.instagram.com/woodstockrockstoreofficial/",
+              "site": ""
+            }
+          ],
+          "tatuagem": []
+        }
+      ]
+    },
+    {
+      "slug": "porto-alegre",
+      "nome": "Porto Alegre",
+      "pais": "Brasil",
+      "pais_iso": "BR",
+      "estado": "RS",
+      "foto": "/img/cena/porto-alegre.webp",
+      "foto_alt": "Fachada rosada da Casa de Cultura Mario Quintana, o antigo Hotel Majestic, com as passarelas sobre a travessa no Centro Histórico de Porto Alegre",
+      "foto_credito": "Foto: Silfeb, CC BY-SA 4.0, via Wikimedia Commons",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Casa_de_Cultura_Mario_Quintana_-_Antigo_Hotel_Majestic_01.jpg",
+      "cidades": [
+        {
+          "slug": "porto-alegre",
+          "nome": "Porto Alegre",
+          "resumo": [
+            "O rock gaúcho ganhou sotaque próprio nos bares de Porto Alegre dos anos 80. TNT, Os Cascavelletes e Engenheiros do Hawaii saíram dali para o país. Os Replicantes, punks de 1983, continuam na estrada.",
+            "A noite se divide em dois pedaços da cidade. Na Cidade Baixa ficam o Opinião e a Divina Comédia. No 4º Distrito, entre galpões, o som autoral toca no Agulha, no Gravador Pub e no Fuga Bar.",
+            "Para garimpar, o caminho é o Bom Fim: a Toca do Disco vende vinil na Rua Garibaldi desde 1989, perto do Bar Ocidente."
+          ],
+          "casas": [
+            {
+              "nome": "Bar Opinião",
+              "bairro": "Cidade Baixa (R. José do Patrocínio, 834)",
+              "programacao": "Rock nacional e gaúcho, tributos e shows autorais",
+              "status": "Ativa em 2026",
+              "pagina": "bar-opiniao",
+              "foto": "/img/casas/bar-opiniao.webp",
+              "foto_credito": "Foto: Eugenio Hansen, OFS, CC BY-SA 3.0, via Wikimedia Commons",
+              "foto_fonte": "https://commons.wikimedia.org/wiki/File:Bar_Opini%C3%A3o,_Porto_Alegre,_Brasil.jpg"
+            },
+            {
+              "nome": "Divina Comédia",
+              "bairro": "Cidade Baixa (Rua da República, 649)",
+              "programacao": "Hard rock, stoner, rock autoral e tributos",
+              "status": "Ativa em 2026",
+              "pagina": "divina-comedia",
+              "foto": "/img/casas/divina-comedia.webp",
+              "foto_credito": "Foto: Divina Comédia / Google Maps",
+              "foto_fonte": "https://www.google.com/maps/search/?api=1&query=Divina+Com%C3%A9dia+Rua+da+Rep%C3%BAblica%2C+649"
+            },
+            {
+              "nome": "Bar Ocidente",
+              "bairro": "Bom Fim (Av. Osvaldo Aranha, 960)",
+              "programacao": "Cena alternativa, punk, indie e shows autorais",
+              "status": "Ativa em 2026"
+            },
+            {
+              "nome": "Gravador Pub",
+              "bairro": "São Geraldo (Rua Ernesto da Fontoura, 962)",
+              "programacao": "Rock, blues, metal e autoral local",
+              "status": "Ativa em 2026"
+            },
+            {
+              "nome": "Agulha",
+              "bairro": "São Geraldo (Rua Conselheiro Camargo, 300)",
+              "programacao": "Som autoral, indie e rock alternativo",
+              "status": "Ativa em 2026"
+            },
+            {
+              "nome": "GREZZ",
+              "bairro": "Floresta (Rua Almirante Barroso, 328)",
+              "programacao": "Gastrobar com jazz, blues e rock gaúcho",
+              "status": "Ativa em 2026"
+            },
+            {
+              "nome": "Fuga Bar",
+              "bairro": "Floresta (Rua Álvaro Chaves, 91)",
+              "programacao": "Rock autoral e música ao vivo no 4º Distrito",
+              "status": "Ativa em 2026"
+            },
+            {
+              "nome": "Nove Dois Gastro Pub",
+              "bairro": "Auxiliadora (Rua Silva Jardim, 92)",
+              "programacao": "Pop rock e rock ao vivo",
+              "status": "Ativa em 2026"
+            }
+          ],
+          "bandas": [
+            {
+              "nome": "Os Replicantes",
+              "estilo": "punk rock",
+              "inicio": "1983",
+              "instagram": "https://www.instagram.com/osreplicantes/",
+              "site": ""
+            },
+            {
+              "nome": "TNT",
+              "estilo": "rock",
+              "inicio": "1984",
+              "instagram": "https://www.instagram.com/tntentranessa/",
+              "site": ""
+            },
+            {
+              "nome": "Graforréia Xilarmônica",
+              "estilo": "rock e punk cômico",
+              "inicio": "1987",
+              "instagram": "https://www.instagram.com/graforreia_xilarmonica/",
+              "site": ""
+            },
+            {
+              "nome": "Nenhum de Nós",
+              "estilo": "pop rock",
+              "inicio": "1986",
+              "instagram": "https://www.instagram.com/nenhumdenosoficial/",
+              "site": ""
+            },
+            {
+              "nome": "Ultramen",
+              "estilo": "rock e rap e samba-rock",
+              "inicio": "1991",
+              "instagram": "https://www.instagram.com/bandaultramen/",
+              "site": ""
+            },
+            {
+              "nome": "Papas da Língua",
+              "estilo": "pop rock",
+              "inicio": "1993",
+              "instagram": "https://www.instagram.com/papasdalinguareuniao/",
+              "site": ""
+            },
+            {
+              "nome": "Comunidade Nin-Jitsu",
+              "estilo": "rock e rap e funk",
+              "inicio": "1995",
+              "instagram": "https://www.instagram.com/comunidadeninjitsu/",
+              "site": ""
+            },
+            {
+              "nome": "Cachorro Grande",
+              "estilo": "rock e garage rock",
+              "inicio": "1999",
+              "instagram": "https://www.instagram.com/cachorrograndeoficial/",
+              "site": ""
+            },
+            {
+              "nome": "Fresno",
+              "estilo": "emo e rock alternativo",
+              "inicio": "1999",
+              "instagram": "https://www.instagram.com/fresnorock/",
+              "site": ""
+            },
+            {
+              "nome": "Vera Loca",
+              "estilo": "rock",
+              "inicio": "2002",
+              "instagram": "https://www.instagram.com/veraloca/",
+              "site": ""
+            },
+            {
+              "nome": "Frank Jorge",
+              "estilo": "rock gaúcho (carreira solo)",
+              "inicio": "",
+              "instagram": "https://www.instagram.com/frankjorge2267/",
+              "site": ""
+            },
+            {
+              "nome": "Subproduto",
+              "estilo": "rock alternativo e pop rock",
+              "inicio": "2024",
+              "instagram": "https://www.instagram.com/bandasubproduto/",
+              "site": ""
+            }
+          ],
+          "lojas": [
+            {
+              "nome": "Toca do Disco",
+              "bairro": "Bom Fim (Rua Garibaldi, 1043)",
+              "foco": "Discos de vinil e CDs novos e usados, desde 1989",
+              "instagram": "https://www.instagram.com/tocadodisco/",
+              "site": ""
+            },
+            {
+              "nome": "Loja Beatnik",
+              "bairro": "Centro (Rua Marechal Floriano Peixoto, 705)",
+              "foco": "Loja alternativa: vinis, vintage e cultura pop",
+              "instagram": "https://www.instagram.com/lojabeatnik/",
+              "site": ""
+            }
+          ],
+          "tatuagem": []
+        }
+      ]
+    },
+    {
+      "slug": "belo-horizonte",
+      "nome": "Belo Horizonte",
+      "pais": "Brasil",
+      "pais_iso": "BR",
+      "estado": "MG",
+      "foto": "/img/cena/belo-horizonte.webp",
+      "foto_alt": "Praça da Liberdade, em Belo Horizonte, com a fonte luminosa, as palmeiras imperiais e o Palácio da Liberdade ao fundo",
+      "foto_credito": "Foto: Michelle Tamietti, CC BY 3.0, via Wikimedia Commons",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Pra%C3%A7a_da_Liberdade_-_Belo_Horizonte.jpg",
+      "cidades": [
+        {
+          "slug": "belo-horizonte",
+          "nome": "Belo Horizonte",
+          "resumo": [
+            "Nos anos 80, uma loja de discos do Centro virou gravadora e mudou o metal brasileiro. A Cogumelo lançou Sepultura, Sarcófago, Overdose e Chakal. A linhagem continua com Drowned, Eminence e The Troops of Doom.",
+            "Nos anos 90 a mesma cidade tomou conta do rádio por outro lado, com Skank, Jota Quest e Pato Fu.",
+            "Para ver ao vivo, o som pesado está no Caverna Rock Pub, no Barro Preto, e no Mister Rock, no Prado. A Obra guarda o underground num porão da Savassi. Disco se procura no Centro."
+          ],
+          "casas": [
+            {
+              "nome": "Caverna Rock Pub",
+              "bairro": "Barro Preto (R. Tupis, 1448)",
+              "programacao": "Heavy metal, death, black metal e som autoral",
+              "status": "Ativa em 2026",
+              "pagina": "caverna-rock-pub",
+              "foto": "/img/casas/caverna-rock-pub.webp",
+              "foto_credito": "Foto: Google Maps (autor não identificado)",
+              "foto_fonte": "https://soko.fyi/pt/venues/caverna-rock-pub-e7kndu"
+            },
+            {
+              "nome": "Why American Pub",
+              "bairro": "Prado (Av. Francisco Sá, 66)",
+              "programacao": "Classic rock, hard rock e tributos",
+              "status": "Ativa em 2026",
+              "pagina": "why-american-pub",
+              "foto": "/img/casas/why-american-pub.webp",
+              "foto_credito": "Foto: BH Detalhes",
+              "foto_fonte": "https://bhdetalhes.com/why-american-pub/"
+            },
+            {
+              "nome": "Mister Rock Bar",
+              "bairro": "Prado (Av. Teresa Cristina, 295)",
+              "programacao": "Rock pesado e metal, shows nacionais e internacionais",
+              "status": "Ativa em 2026"
+            },
+            {
+              "nome": "Autêntica",
+              "bairro": "Santa Efigênia (R. Álvares Maciel, 312)",
+              "programacao": "Casa de shows: rock, metal e programação eclética",
+              "status": "Ativa em 2026"
+            },
+            {
+              "nome": "Jack Rock Bar",
+              "bairro": "Funcionários (Av. do Contorno, 5623)",
+              "programacao": "Rock clássico e tributos, desde 2003",
+              "status": "Ativa em 2026"
+            },
+            {
+              "nome": "Underground Black Pub",
+              "bairro": "Jardim São José (Av. Itaú, 540A)",
+              "programacao": "Rock e metal, autoral e covers",
+              "status": "Ativa em 2026"
+            },
+            {
+              "nome": "Mulligan's Pub",
+              "bairro": "Cruzeiro (R. Pium-Í, 229)",
+              "programacao": "Pub britânico com rock ao vivo",
+              "status": "Ativa em 2026"
+            },
+            {
+              "nome": "The Bridge Pub",
+              "bairro": "Funcionários (R. dos Timbiras, 834)",
+              "programacao": "Pub britânico com rock ao vivo",
+              "status": "Ativa em 2026"
+            },
+            {
+              "nome": "XBK",
+              "bairro": "Anchieta (R. Vitório Marçola, 184)",
+              "programacao": "Rock bar e covers, desde 2019",
+              "status": "Ativa em 2026"
+            },
+            {
+              "nome": "Major Lock Pub",
+              "bairro": "Centro (R. dos Guajajaras, 842)",
+              "programacao": "Pub histórico, desde 1992: rock e festas",
+              "status": "Ativa em 2026"
+            },
+            {
+              "nome": "A Obra Bar Dançante",
+              "bairro": "Savassi (R. Rio Grande do Norte, 1168)",
+              "programacao": "Underground e indie: bandas autorais e DJs",
+              "status": ""
+            }
+          ],
+          "bandas": [
+            {
+              "nome": "Sepultura",
+              "estilo": "thrash e death metal",
+              "inicio": "1984",
+              "instagram": "https://www.instagram.com/sepultura/",
+              "site": "",
+              "pagina": "sepultura",
+              "foto": "/img/bandas/sepultura/sepultura.webp",
+              "foto_credito": "Sepultura ao vivo no Rockstadt Extreme Fest (Romênia), em 2025, na turnê de despedida — formação da era Derrick Green, com Greyson Nekrutman na bateria. Foto: Nenea hartia, CC BY-SA 4.0.",
+              "foto_fonte": "https://commons.wikimedia.org/wiki/File:Sepultura_-_Rockstadt_Extreme_Fest_2025_(03.08.2025).01.jpg"
+            },
+            {
+              "nome": "Overdose",
+              "estilo": "thrash e heavy metal",
+              "inicio": "1983",
+              "instagram": "https://www.instagram.com/overdose_banda/",
+              "site": ""
+            },
+            {
+              "nome": "Drowned",
+              "estilo": "death e thrash metal",
+              "inicio": "1994",
+              "instagram": "https://www.instagram.com/drowned_band/",
+              "site": ""
+            },
+            {
+              "nome": "Eminence",
+              "estilo": "groove e death metal",
+              "inicio": "1995",
+              "instagram": "https://www.instagram.com/eminenceband/",
+              "site": ""
+            },
+            {
+              "nome": "Pato Fu",
+              "estilo": "indie e rock alternativo",
+              "inicio": "1992",
+              "instagram": "https://www.instagram.com/patofu/",
+              "site": ""
+            },
+            {
+              "nome": "Jota Quest",
+              "estilo": "pop rock",
+              "inicio": "1993",
+              "instagram": "https://www.instagram.com/jotaquest/",
+              "site": ""
+            },
+            {
+              "nome": "Skank",
+              "estilo": "pop rock e reggae rock",
+              "inicio": "1991",
+              "instagram": "https://www.instagram.com/skankoficial/",
+              "site": ""
+            },
+            {
+              "nome": "The Troops of Doom",
+              "estilo": "death metal",
+              "inicio": "2020",
+              "instagram": "https://www.instagram.com/thetroopsofdoom/",
+              "site": ""
+            }
+          ],
+          "lojas": [
+            {
+              "nome": "Primeira à Esquerda",
+              "bairro": "Centro (R. da Bahia, 1148, sl. 45)",
+              "foco": "Livros e discos de vinil, CDs e DVDs novos e usados",
+              "instagram": "https://www.instagram.com/primeiraaesquerda/",
               "site": ""
             }
           ],
