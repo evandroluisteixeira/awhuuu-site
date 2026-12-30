@@ -1558,6 +1558,20 @@
    "em": "2026-12-30T14:43-03:00",
    "quando": "2027-01-09T00:28:00-03:00",
    "sig": "45917e048f17"
+  },
+  "materia:92-graus:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b358cdb066df54c82c2219d",
+   "em": "2026-12-30T19:59-03:00",
+   "quando": "2027-01-01T20:00:00-03:00",
+   "sig": "b5725d424789"
+  },
+  "materia:92-graus:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b358cdb897ea29066c266eb",
+   "em": "2026-12-30T19:59-03:00",
+   "quando": "2027-01-01T20:00:00-03:00",
+   "sig": "8d742ab036dc"
   }
  }
 }
