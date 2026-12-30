@@ -418,92 +418,7 @@
               "logo_fundo": "claro"
             }
           ],
-          "tatuagem": [
-            {
-              "nome": "Otherside Tattoo Studio",
-              "bairro": "Centro (R. Conselheiro Mafra, 446, sala 102)",
-              "foco": "Tatuagem e piercing",
-              "instagram": "https://www.instagram.com/othersidetattoostudio/",
-              "site": ""
-            },
-            {
-              "nome": "Twins Tattoo",
-              "bairro": "Centro (R. Tenente Silveira, 199)",
-              "foco": "Tatuagem e piercing",
-              "instagram": "https://www.instagram.com/twins.tattoos/",
-              "site": ""
-            },
-            {
-              "nome": "Corvo Tattoo Studio",
-              "bairro": "Centro (R. Nunes Machado, 104)",
-              "foco": "Tatuagem e piercing",
-              "instagram": "https://www.instagram.com/corvostudio.floripa/",
-              "site": ""
-            },
-            {
-              "nome": "Arte Livre Tattoo",
-              "bairro": "Centro (R. Anita Garibaldi, 79, sala 405)",
-              "foco": "Tatuagem tradicional, cover-up, flash e piercing, desde 2002",
-              "instagram": "https://www.instagram.com/artelivreofficial/",
-              "site": ""
-            },
-            {
-              "nome": "Luzart Tattoo",
-              "bairro": "Centro (R. dos Ilhéus, 38)",
-              "foco": "Hiper-realismo e preto e cinza",
-              "instagram": "https://www.instagram.com/luzart_tattoo/",
-              "site": "https://luzarttattoo.com.br/"
-            },
-            {
-              "nome": "Estúdio Bruno Ferrari (Skin & Canvas Atelier)",
-              "bairro": "Centro (R. Crispim Mira, 184)",
-              "foco": "Blackwork e fineline",
-              "instagram": "https://www.instagram.com/ferrarib_/",
-              "site": "https://ferrarib.com/"
-            },
-            {
-              "nome": "Macaco Prego Tattoo",
-              "bairro": "Lagoa da Conceição (R. Henrique Vera do Nascimento, 240, sala 204 — Shopping Via Lagoa)",
-              "foco": "Tatuagem e piercing",
-              "instagram": "https://www.instagram.com/macacopregotattoo/",
-              "site": ""
-            },
-            {
-              "nome": "New Body Art",
-              "bairro": "Lagoa da Conceição (Shopping Via Lagoa)",
-              "foco": "Tatuagem e piercing",
-              "instagram": "https://www.instagram.com/newbodyart_tattoo/",
-              "site": ""
-            },
-            {
-              "nome": "Fenda Tattoo",
-              "bairro": "Canto da Lagoa (R. Hyppólito do Valle Pereira, 36, sala 9)",
-              "foco": "Tatuagem e piercing",
-              "instagram": "https://www.instagram.com/fendatattoo/",
-              "site": ""
-            },
-            {
-              "nome": "Beck Tattoo",
-              "bairro": "Barra da Lagoa",
-              "foco": "Tatuagem, piercing e flash",
-              "instagram": "https://www.instagram.com/becktatuagemepiercing/",
-              "site": ""
-            },
-            {
-              "nome": "Ensider Tattoo",
-              "bairro": "Ingleses",
-              "foco": "Tatuagem",
-              "instagram": "https://www.instagram.com/ensidertattoo/",
-              "site": ""
-            },
-            {
-              "nome": "La Tattoo Nostra",
-              "bairro": "Ingleses (Estr. Ver. Onildo Lemos, 962, salas 05 e 06)",
-              "foco": "Tatuagem e piercing",
-              "instagram": "https://www.instagram.com/latattoonostra.floripa/",
-              "site": ""
-            }
-          ]
+          "tatuagem": []
         },
         {
           "slug": "sao-jose",
@@ -622,29 +537,7 @@
               "logo_fundo": "claro"
             }
           ],
-          "tatuagem": [
-            {
-              "nome": "Ricardo Tattoo",
-              "bairro": "Kobrasol (Av. Lédio João Martins, 1044)",
-              "foco": "Tatuagem e piercing",
-              "instagram": "https://www.instagram.com/ricardotattoosc/",
-              "site": ""
-            },
-            {
-              "nome": "Camaleão Ink Tattoo",
-              "bairro": "Kobrasol (R. Adhemar da Silva, 1096)",
-              "foco": "Blackwork e black and grey",
-              "instagram": "https://www.instagram.com/tatuadorguilhermegomes/",
-              "site": ""
-            },
-            {
-              "nome": "Mano Reis Tattoo",
-              "bairro": "Barreiros (R. José Luís, 131)",
-              "foco": "Tatuagem, estúdio privado",
-              "instagram": "https://www.instagram.com/manoreistattoo/",
-              "site": ""
-            }
-          ]
+          "tatuagem": []
         },
         {
           "slug": "palhoca",
@@ -799,43 +692,7 @@
               "site": "https://oldorc.com.br/"
             }
           ],
-          "tatuagem": [
-            {
-              "nome": "Solaris (Casa de Axé)",
-              "bairro": "Centro (R. Professor Antônio Manoel Martins, 60)",
-              "foco": "Tatuagem, estúdio dentro de loja de artigos religiosos",
-              "instagram": "https://www.instagram.com/solaris.oficial/",
-              "site": ""
-            },
-            {
-              "nome": "Little Sheep Tattoo Piercing",
-              "bairro": "Centro (R. José Maria da Luz)",
-              "foco": "Tatuagem e piercing, estúdio privado",
-              "instagram": "https://www.instagram.com/littlesheeptattoopiercing/",
-              "site": ""
-            },
-            {
-              "nome": "Stúdio Aline Tattoo",
-              "bairro": "Centro (R. Caetano Silveira de Matos, 2668, sala 106)",
-              "foco": "Fineline, traços finos e delicados, e piercing",
-              "instagram": "https://www.instagram.com/aline.tattooink/",
-              "site": ""
-            },
-            {
-              "nome": "Josi Tattoo Art",
-              "bairro": "R. Oriente, 14, sala 402",
-              "foco": "Tatuagem, estúdio privado",
-              "instagram": "https://www.instagram.com/josi.tattooart/",
-              "site": ""
-            },
-            {
-              "nome": "Alien Studio (Alien Creative Collective)",
-              "bairro": "Centro",
-              "foco": "Tatuagem e coletivo criativo",
-              "instagram": "https://www.instagram.com/collectivealien_/",
-              "site": ""
-            }
-          ]
+          "tatuagem": []
         },
         {
           "slug": "biguacu",
@@ -892,22 +749,7 @@
             }
           ],
           "lojas": [],
-          "tatuagem": [
-            {
-              "nome": "Santo Graal Tattoo Studio",
-              "bairro": "Centro (R. Cel. Teixeira de Oliveira, 305)",
-              "foco": "Tatuagem autoral",
-              "instagram": "https://www.instagram.com/santograaltattoo/",
-              "site": ""
-            },
-            {
-              "nome": "UNE Arte e Tattoo",
-              "bairro": "Centro (R. Cônego Rodolfo Machado, 1000, sala 14)",
-              "foco": "Arte e tatuagem autoral",
-              "instagram": "https://www.instagram.com/uneartetattoo/",
-              "site": ""
-            }
-          ]
+          "tatuagem": []
         }
       ]
     },
@@ -1356,50 +1198,7 @@
               "site": ""
             }
           ],
-          "tatuagem": [
-            {
-              "nome": "Black Ball Tattoo",
-              "bairro": "Higienópolis",
-              "foco": "Diversos estilos; estúdio aberto em 1998",
-              "instagram": "https://www.instagram.com/tattooblackball/",
-              "site": ""
-            },
-            {
-              "nome": "Gellys Tattoo",
-              "bairro": "Vila Madalena",
-              "foco": "Fineline, floral, minimalista e pontilhismo",
-              "instagram": "https://www.instagram.com/gellystattoo_vilamadalena/",
-              "site": ""
-            },
-            {
-              "nome": "Scorpions Tattoo",
-              "bairro": "Vila Mariana",
-              "foco": "Diversos estilos; estúdio tradicional, aberto em 1980",
-              "instagram": "https://www.instagram.com/scorpionstattoostudio/",
-              "site": ""
-            },
-            {
-              "nome": "Tattoo You",
-              "bairro": "Vila Olímpia",
-              "foco": "Diversos estilos e piercing; um dos estúdios mais tradicionais da cidade",
-              "instagram": "https://www.instagram.com/tattooyoubrasil/",
-              "site": ""
-            },
-            {
-              "nome": "True Rise Tattoo",
-              "bairro": "Pinheiros",
-              "foco": "Tatuagem autoral e exclusiva, espaço criativo e colaborativo",
-              "instagram": "https://www.instagram.com/truerisetattoo/",
-              "site": ""
-            },
-            {
-              "nome": "Venice Ink Tattoo",
-              "bairro": "Jardins",
-              "foco": "Realismo colorido, black and grey, old school, neo-tradicional e fine line",
-              "instagram": "https://www.instagram.com/veniceinktattoo/",
-              "site": ""
-            }
-          ]
+          "tatuagem": []
         }
       ]
     },
@@ -1747,29 +1546,7 @@
               "site": ""
             }
           ],
-          "tatuagem": [
-            {
-              "nome": "Brotherhood Custom Tattoo",
-              "bairro": "R. Rocha Pombo, 940",
-              "foco": "Tatuagem tradicional e oriental, desde 2011",
-              "instagram": "https://www.instagram.com/brotherhoodtattoo/",
-              "site": ""
-            },
-            {
-              "nome": "Konvick 7 Tattoo",
-              "bairro": "R. Felipe Camarão, 233",
-              "foco": "Tatuagens personalizadas, reformas e cobertura, remoção",
-              "instagram": "https://www.instagram.com/konvick7tattoo/",
-              "site": ""
-            },
-            {
-              "nome": "Canvas Tattoo Art",
-              "bairro": "Centro (R. Dr. Faivre, 63, loja 01)",
-              "foco": "Estúdio de tatuagem",
-              "instagram": "https://www.instagram.com/canvas.tattoo.art/",
-              "site": ""
-            }
-          ]
+          "tatuagem": []
         }
       ]
     },
@@ -2004,22 +1781,7 @@
               "site": ""
             }
           ],
-          "tatuagem": [
-            {
-              "nome": "Estúdio Paranoia",
-              "bairro": "Centro (R. Dona Francisca, 260, sala 1611)",
-              "foco": "Estúdio privado de tatuagem, blackwork",
-              "instagram": "https://www.instagram.com/estudioparanoia/",
-              "site": ""
-            },
-            {
-              "nome": "Júnior Medeiros Tattoo (Arte Final Tattoo)",
-              "bairro": "R. Jaraguá, 910, sala 104",
-              "foco": "Realismo",
-              "instagram": "https://www.instagram.com/juniormedeirosart/",
-              "site": ""
-            }
-          ]
+          "tatuagem": []
         },
         {
           "slug": "jaragua-do-sul",
@@ -2141,22 +1903,7 @@
               "site": ""
             }
           ],
-          "tatuagem": [
-            {
-              "nome": "Kamen Tattoo",
-              "bairro": "Vila Nova (R. 25 de Julho, 594, sala 06)",
-              "foco": "Tatuagem geek e anime",
-              "instagram": "https://www.instagram.com/kamen.tattoo/",
-              "site": ""
-            },
-            {
-              "nome": "Marco Tattoo SC",
-              "bairro": "Centro (Av. Mal. Deodoro da Fonseca, 481, sala 07)",
-              "foco": "Realismo",
-              "instagram": "https://www.instagram.com/marcotattoosc/",
-              "site": ""
-            }
-          ]
+          "tatuagem": []
         },
         {
           "slug": "sao-bento-do-sul",
@@ -2226,22 +1973,7 @@
             }
           ],
           "lojas": [],
-          "tatuagem": [
-            {
-              "nome": "Criart Tattoo e Piercing",
-              "bairro": "Centro (R. Jorge Lacerda, 272)",
-              "foco": "Realismo preto e cinza, biomecânico e dark",
-              "instagram": "https://www.instagram.com/criart_tattoo/",
-              "site": ""
-            },
-            {
-              "nome": "Algiz Tattoo",
-              "bairro": "Centro (Tv. José Zipperer, 90)",
-              "foco": "Estúdio de tatuagem",
-              "instagram": "https://www.instagram.com/algiztattoo/",
-              "site": ""
-            }
-          ]
+          "tatuagem": []
         }
       ]
     },
@@ -2543,36 +2275,7 @@
               "site": ""
             }
           ],
-          "tatuagem": [
-            {
-              "nome": "Solid Tattoo",
-              "bairro": "R. Eng. Rodolfo Ferraz, 76, 1º andar",
-              "foco": "Tatuagem sólida e tradicional, desde 2015",
-              "instagram": "https://www.instagram.com/solidtattoo/",
-              "site": ""
-            },
-            {
-              "nome": "Lado Clássico Tattoo",
-              "bairro": "R. Eduardo Santos, 55, sala 9",
-              "foco": "Estúdio de tatuagem",
-              "instagram": "https://www.instagram.com/ladoclassicotattoo/",
-              "site": ""
-            },
-            {
-              "nome": "Ink Garden",
-              "bairro": "Av. Martin Luther, 111, térreo, sala 111 (Ed. Master Center)",
-              "foco": "Tattoo autoral e piercing",
-              "instagram": "https://www.instagram.com/studioinkgarden/",
-              "site": ""
-            },
-            {
-              "nome": "Blumenau Tattoo Force",
-              "bairro": "R. Pres. Getúlio Vargas, 195",
-              "foco": "Estúdio de tatuagem, desde 1999",
-              "instagram": "https://www.instagram.com/blumenautattooforce/",
-              "site": ""
-            }
-          ]
+          "tatuagem": []
         },
         {
           "slug": "balneario-camboriu",
@@ -2718,22 +2421,7 @@
             }
           ],
           "lojas": [],
-          "tatuagem": [
-            {
-              "nome": "18 Custom Tattoo",
-              "bairro": "Centro (Av. Central, 46, Ed. Imperador, sala 08)",
-              "foco": "Estúdio de tatuagem",
-              "instagram": "https://www.instagram.com/18customtattoo18/",
-              "site": ""
-            },
-            {
-              "nome": "Serginho Tattoo",
-              "bairro": "R. 951, 334, sala térrea",
-              "foco": "Oriental, preto e cinza, realismo, colorido e old school",
-              "instagram": "https://www.instagram.com/serginho_388/",
-              "site": ""
-            }
-          ]
+          "tatuagem": []
         },
         {
           "slug": "itajai",
@@ -2784,22 +2472,7 @@
             }
           ],
           "lojas": [],
-          "tatuagem": [
-            {
-              "nome": "Modarte Studio",
-              "bairro": "Centro (R. Gil Stein Ferreira, 273)",
-              "foco": "Tatuagem e piercing, mais de 20 anos",
-              "instagram": "https://www.instagram.com/modarte_studio/",
-              "site": ""
-            },
-            {
-              "nome": "Mapeano Tattoo",
-              "bairro": "Centro (R. João Bauer, 155)",
-              "foco": "Tatuagens exclusivas, 17 anos de carreira",
-              "instagram": "https://www.instagram.com/mapeano_tattoo/",
-              "site": ""
-            }
-          ]
+          "tatuagem": []
         },
         {
           "slug": "brusque",
@@ -2899,29 +2572,7 @@
             }
           ],
           "lojas": [],
-          "tatuagem": [
-            {
-              "nome": "Ike Tattoo Art",
-              "bairro": "Av. das Comunidades, 160",
-              "foco": "Estúdio de tatuagem",
-              "instagram": "https://www.instagram.com/iketattooart/",
-              "site": ""
-            },
-            {
-              "nome": "Van Halei Tattoo",
-              "bairro": "Dom Joaquim (R. Ludovíco Merico, 139)",
-              "foco": "Estúdio de tatuagem",
-              "instagram": "https://www.instagram.com/vanhalei_tattoo/",
-              "site": ""
-            },
-            {
-              "nome": "Jonas Tattoo Forever",
-              "bairro": "Av. das Comunidades, 160, sala 01",
-              "foco": "Tatuagem e piercing, desde 1994",
-              "instagram": "https://www.instagram.com/jonastattooforever/",
-              "site": ""
-            }
-          ]
+          "tatuagem": []
         },
         {
           "slug": "dona-emma",
@@ -3058,22 +2709,7 @@
               "site": ""
             }
           ],
-          "tatuagem": [
-            {
-              "nome": "Augusta Tatua",
-              "bairro": "R. Alexandria",
-              "foco": "Estúdio de tattoo e arte, ponto de cultura",
-              "instagram": "https://www.instagram.com/augusta_tatua/",
-              "site": ""
-            },
-            {
-              "nome": "Katzen Tattoo",
-              "bairro": "Centro (R. Barão do Rio Branco, 171 D, sala 204)",
-              "foco": "Tatuagem dark, mística e autoral",
-              "instagram": "https://www.instagram.com/katzentattoo/",
-              "site": ""
-            }
-          ]
+          "tatuagem": []
         }
       ]
     },
@@ -3174,22 +2810,7 @@
               "site": ""
             }
           ],
-          "tatuagem": [
-            {
-              "nome": "Clini Art Tattoo",
-              "bairro": "Centro (Av. Getúlio Vargas, 312, sala 03)",
-              "foco": "Estúdio de tatuagem",
-              "instagram": "https://www.instagram.com/cliniart_tattoo/",
-              "site": ""
-            },
-            {
-              "nome": "Gollen Tattoo",
-              "bairro": "Centro (R. Cel. Marcos Rovaris, 54, sala 44)",
-              "foco": "Estúdio de tatuagem",
-              "instagram": "https://www.instagram.com/gollentattoo/",
-              "site": ""
-            }
-          ]
+          "tatuagem": []
         },
         {
           "slug": "tubarao",
@@ -3261,22 +2882,7 @@
             }
           ],
           "lojas": [],
-          "tatuagem": [
-            {
-              "nome": "Pico da Tattoo",
-              "bairro": "Av. Expedicionário José Pedro Coelho, 136, sala 02",
-              "foco": "Tatuagem e piercing, desde 2009",
-              "instagram": "https://www.instagram.com/picodatattoo/",
-              "site": ""
-            },
-            {
-              "nome": "Os Brabos Tattoo",
-              "bairro": "Centro (Av. Marcolino Martins Cabral, 314)",
-              "foco": "Tatuagem e body piercing",
-              "instagram": "https://www.instagram.com/osbrabostattoo/",
-              "site": ""
-            }
-          ]
+          "tatuagem": []
         }
       ]
     }
