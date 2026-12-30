@@ -82,11 +82,11 @@
     "supabase_url": "https://hbkckbmzgxlbrfqcyscd.supabase.co",
     "chave_publica": "sb_publishable_0XtZRos6GghxuiOa_vXZMA_Lyhidwi4"
   },
-  "_leia": "Clube = assinatura paga do Substack. Preços: R$ 24,90/mês, R$ 249/ano, Primeira Fila R$ 490/ano. Recompensas redefinidas pelo Diretor em 27/12/2026, 12h15 (ver docs/CLUBE.md do cérebro). Sem voto, sem crédito na HQ, sem bastidores extras do podcast. Cada promessa tem dono no equipe/pecas.json: não prometer aqui o que não tiver peça. Caminhos de envio de disco (assinaturas), caixas e formulário de espera ficam guardados e desligados.",
+  "_leia": "Clube = assinatura paga do Substack. Preços: R$ 24,90/mês, R$ 249/ano, Primeira Fila R$ 490/ano. Recompensas redefinidas pelo Diretor em 27/12/2026, 12h15 (ver docs/CLUBE.md do cérebro). Sem voto, sem crédito na HQ, sem bastidores extras do podcast. Cada promessa tem dono no equipe/pecas.json: não prometer aqui o que não tiver peça. Caminhos de envio de disco (assinaturas), caixas e formulário de espera ficam guardados e desligados. 30/12/2026: a HQ saiu das promessas por decisão do Diretor (\"vamos tirar por enquanto\").",
   "hero": {
     "selo": "Clube da Lua Cheia",
     "titulo": "O rock vai fundo uma vez por mês.",
-    "texto": "Toda semana a Pedrada do Dia abre um disco no site, de graça. No clube você vai além: o álbum do mês dissecado faixa a faixa, uma matéria que só o clube lê, a HQ completa e o pôster do mês. Tudo chega no seu e-mail.",
+    "texto": "Toda semana a Pedrada do Dia abre um disco no site, de graça. No clube você vai além: o álbum do mês dissecado faixa a faixa, uma matéria que só o clube lê e o pôster do mês. Tudo chega no seu e-mail.",
     "imagem": "/img/clube/arte-clube.webp",
     "imagem_alt": "A matilha do Awhuuu! reunida em volta de um toca-discos com um disco de vinil girando, sob uma lua cheia enorme: o Lobo levanta a capa de um disco, o Morto-Vivo apresenta com um microfone antigo, a Vampira segura o baixo, a Criatura sorri de moicano e o Curupira toca bateria, em gravura preto, osso e vermelho.",
     "botao": "Entrar no clube",
@@ -105,12 +105,6 @@
       "texto": "Uma história longa por mês que nunca abre no site. Em janeiro, o Rush, que volta ao Brasil. E quem entra já lê “Raul, Exu e o rock de encruzilhada”.",
       "imagem": "/img/personagens/lobo-lapa-circo.webp",
       "alt": "O lobo chega a uma noite de show"
-    },
-    {
-      "titulo": "A HQ completa",
-      "texto": "No site, cada capítulo do quadrinho sai com uma parte aberta. O clube lê o capítulo inteiro, com as partes que só ele recebe, uma semana antes. O capítulo 1 chega em 12 de janeiro.",
-      "imagem": "/img/hq/doutora.webp",
-      "alt": "A Doutora, personagem da HQ do Awhuuu!"
     },
     {
       "titulo": "O pôster do mês",
@@ -134,7 +128,6 @@
       "itens": [
         "O Bilhete do Lobo toda sexta",
         "A Pedrada do Dia e as matérias no site",
-        "A parte aberta de cada capítulo da HQ",
         "Jogos, agenda e mapa"
       ],
       "botao": "Assinar de graça",
@@ -148,7 +141,6 @@
       "itens": [
         "O álbum do mês, faixa a faixa, com a playlist",
         "Uma matéria exclusiva por mês",
-        "A HQ completa, uma semana antes",
         "O pôster do mês em alta resolução",
         "O podcast três dias antes"
       ],
@@ -182,12 +174,8 @@
       "r": "A assinatura é feita no Substack, pela Carta do Lobo, com cartão. Você cancela quando quiser, na própria conta do Substack."
     },
     {
-      "p": "A HQ não é de graça?",
-      "r": "Uma parte de cada capítulo é aberta no site e conta uma história com começo, gancho e fim. O capítulo inteiro, com as partes que faltam, é do clube."
-    },
-    {
       "p": "Quando chega?",
-      "r": "O álbum do mês e o pôster chegam na carta da noite de lua cheia. A HQ chega uma semana antes do site, e o podcast três dias antes do feed aberto. A matéria exclusiva chega por e-mail, uma vez por mês."
+      "r": "O álbum do mês e o pôster chegam na carta da noite de lua cheia. O podcast chega três dias antes do feed aberto. A matéria exclusiva chega por e-mail, uma vez por mês."
     },
     {
       "p": "Como chega o kit da Primeira Fila?",
@@ -200,12 +188,12 @@
     "lua": "2027-01-22",
     "link": "/clube/",
     "rotulo": "Clube da Lua Cheia",
-    "materia": "Gostou da história? No clube o lobo vai mais fundo: uma vez por mês, na lua cheia, um álbum aberto faixa a faixa, com a playlist pronta, mais uma matéria exclusiva e a HQ completa.",
-    "pedrada": "A Pedrada abre um disco por semana, de graça, aqui no site. No clube, na noite de lua cheia, o álbum do mês vai faixa a faixa, com a playlist pronta. E ainda tem uma matéria exclusiva por mês e a HQ completa.",
+    "materia": "Gostou da história? No clube o lobo vai mais fundo: uma vez por mês, na lua cheia, um álbum aberto faixa a faixa, com a playlist pronta, mais uma matéria exclusiva e o pôster do mês.",
+    "pedrada": "A Pedrada abre um disco por semana, de graça, aqui no site. No clube, na noite de lua cheia, o álbum do mês vai faixa a faixa, com a playlist pronta. E ainda tem uma matéria exclusiva por mês e o pôster.",
     "podcast": "Quem é do Clube da Lua Cheia ouve o Morto-Vivo três dias antes de todo mundo.",
     "preco": "A partir de R$ 24,90 por mês",
     "botao": "Conhecer o clube",
-    "legenda_facebook": "☾ Clube da Lua Cheia: o álbum do mês faixa a faixa, uma matéria exclusiva e a HQ completa. awhuuu.com.br/clube",
+    "legenda_facebook": "☾ Clube da Lua Cheia: o álbum do mês faixa a faixa, uma matéria exclusiva e o pôster. awhuuu.com.br/clube",
     "legenda_instagram": "☾ Clube da Lua Cheia: o álbum do mês faixa a faixa, na noite de lua cheia. Link na bio.",
     "fim_legendas": "2027-01-22"
   }

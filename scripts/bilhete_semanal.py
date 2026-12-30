@@ -40,7 +40,7 @@ def convite_clube(sexta):
     """Convite do fim do bilhete, com as promessas do /clube/ (Bia, comercial:campanha-clube, 20/12/2026).
     O texto antigo prometia a matéria antes do site, que o clube não promete. Contagem só com campanha.ativa."""
     texto = ("Uma vez por mês, na noite de lua cheia, o clube recebe o álbum do mês aberto faixa a faixa, com a playlist pronta, "
-             "e o pôster do mês. Tem ainda uma matéria exclusiva por mês, a HQ completa e o podcast três dias antes. A partir de R$ 24,90 por mês. "
+             "e o pôster do mês. Tem ainda uma matéria exclusiva por mês e o podcast três dias antes. A partir de R$ 24,90 por mês. "
              "A Primeira Fila leva também o kit do lobo (camiseta, caneca e ecobag) e o Almanaque do ano em PDF.")
     try:
         c = json.load(open(os.path.join(DADOS, "clube.json"), encoding="utf-8")).get("campanha") or {}

@@ -112,9 +112,10 @@ elenco:
     {%- if cap1.publicado %}
     <p class="hq-estreia">O capítulo 1 já saiu. A data do próximo é anunciada quando ele estiver pronto.</p>
     {%- else %}
-    <p class="hq-estreia">Capítulo 1 em {{ cap1.data_txt }}. Parte dele é aberta aqui; o capítulo inteiro é do <a href="/clube/?de=hq">Clube da Lua Cheia</a>.</p>
+    <p class="hq-estreia">Em preparo. A história está sendo reescrita e volta quando estiver boa, sem data marcada.</p>
     {%- endif %}
 
+    {%- if cap1.publicado %}
     <h2 class="sub-pag">Capítulos</h2>
     <ul class="hq-caps">
       {%- for c in hqCapitulos %}
@@ -131,6 +132,7 @@ elenco:
       </li>
       {%- endfor %}
     </ul>
+    {%- endif %}
     {%- set tirasNoAr = hqTirinhas | comAttr("publicado", true) %}
     {%- if tirasNoAr.length %}
     <h2 class="sub-pag">Tirinhas</h2>

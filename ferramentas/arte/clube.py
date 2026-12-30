@@ -15,7 +15,6 @@ K = 'CLUBE DA LUA CHEIA'
 # Recompensas redefinidas pelo Diretor em 27/12/2026 (docs/CLUBE.md do cérebro).
 PROMESSAS = ['O álbum do mês aberto faixa a faixa, com a playlist pronta.',
              'Uma matéria exclusiva por mês, que nunca abre no site.',
-             'A HQ completa, uma semana antes do site.',
              'O pôster do mês em alta, para a parede ou a tela.',
              'O podcast três dias antes.']
 
@@ -39,7 +38,7 @@ def lancamento():
     im, d, y = card_texto(K, 'ESCOLHA O SEU LUGAR', [('DA CALÇADA À', OSSO), ('PRIMEIRA FILA', SANGUE)], '4/5', tam=104)
     y += 60
     for nome, preco, txt, cor in [('MATILHA', 'GRÁTIS', 'O Bilhete do Lobo toda sexta, a Pedrada e as matérias.', OSSO),
-                                  ('CLUBE', 'R$ 24,90/MÊS', 'Ou R$ 249 por ano. Álbum faixa a faixa, matéria exclusiva e HQ completa.', SANGUE),
+                                  ('CLUBE', 'R$ 24,90/MÊS', 'Ou R$ 249 por ano. Álbum faixa a faixa, matéria exclusiva e pôster.', SANGUE),
                                   ('PRIMEIRA FILA', 'R$ 490/ANO', 'O clube, mais o kit do lobo (camiseta, caneca e ecobag) e o Almanaque do ano em PDF.', OSSO)]:
         d.text((M, y), nome, font=fonte('anton', 58), fill=cor)
         tw = d.textlength(preco, font=fonte('anton', 58))

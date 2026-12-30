@@ -6,8 +6,9 @@ const capitulos = [
     numero: 1,
     titulo: "Retalhos",
     url: "/hq/capitulo-1/",
-    publica: "2027-01-19T20:00:00-03:00",
-    data_txt: "19 de janeiro de 2027",
+    // Diretor, 30/12/2026: a HQ sai do calendário por enquanto (era 19/01/2027). Data longe de propósito; trocar quando ela voltar.
+    publica: "2099-01-01T20:00:00-03:00",
+    data_txt: "sem data",
     capa: "/img/hq/cap01/capa.webp",
     resumo: "Um enterro que não termina, um show para ninguém num cemitério, uma festa que vira delírio, um agente funerário diante de uma cova vazia, um lobisomem a um fio, uma pesquisadora diante de folhas que não fecham. E uma data.",
     quadros: 28,
