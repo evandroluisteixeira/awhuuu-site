@@ -1495,6 +1495,41 @@
    "em": "2026-12-29T18:31-03:00",
    "quando": "2027-01-03T10:00:00-03:00",
    "sig": "bc220dac2223"
+  },
+  "avulso:20261231T2100:instagram-story": {
+   "situacao": "no_buffer",
+   "buffer": "6b3468b3f825697b228bade4",
+   "em": "2026-12-29T23:13-03:00",
+   "quando": "2026-12-31T21:00:00-03:00",
+   "sig": "c147cfc23617"
+  },
+  "achado:raul-gita:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b3468b383506ddadd0a638a",
+   "em": "2026-12-29T23:13-03:00",
+   "quando": "2027-01-01T12:00:00-03:00",
+   "sig": "c5cb531870fe"
+  },
+  "achado:led-zeppelin-i:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b3468b457756705bf8c9f71",
+   "em": "2026-12-29T23:13-03:00",
+   "quando": "2027-01-03T12:00:00-03:00",
+   "sig": "58eb29cc172a"
+  },
+  "achado:tagima-tg-530-caro-0106:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b3468b4929979eff78eacbb",
+   "em": "2026-12-29T23:13-03:00",
+   "quando": "2027-01-06T13:30:00-03:00",
+   "sig": "03e3416b850f"
+  },
+  "materia:primavera-nos-dentes:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b3468b5131484acae4854bf",
+   "em": "2026-12-29T23:13-03:00",
+   "quando": "2027-01-06T20:30:00-03:00",
+   "sig": "d8303c1fb139"
   }
  }
 }
