@@ -74,7 +74,14 @@ REGIOES = [
      "foto": "/img/cena/oeste-catarinense.webp", "foto_alt": "O monumento O Desbravador, no Centro de Chapecó",
      "foto_credito": "Foto: Seiblitz, CC BY-SA 4.0, via Wikimedia Commons", "foto_fonte": "https://commons.wikimedia.org/wiki/File:O_Desbravador.jpg",
      "cidades": [("chapeco", "Chapecó")]},
+    {"slug": "sao-paulo", "nome": "São Paulo", "pais": "Brasil", "pais_iso": "BR", "estado": "SP",
+     "foto": "/img/cena/sao-paulo.webp", "foto_alt": "Entrada da Galeria do Rock pela Avenida São João, com as rampas onduladas dos andares de lojas",
+     "foto_credito": "Foto: MariliaKaz, CC BY-SA 4.0, via Wikimedia Commons", "foto_fonte": "https://commons.wikimedia.org/wiki/File:Shopping_Center_Grandes_Galerias_-_Galeria_do_Rock_3.jpg",
+     "lojas": "2026-12-30-lojas-de-discos-sao-paulo.csv",
+     "cidades": [("sao-paulo", "São Paulo")]},
     {"slug": "sul-catarinense", "nome": "Sul Catarinense", "pais": "Brasil", "pais_iso": "BR", "estado": "SC",
+     "foto": "/img/cena/sul-catarinense.webp", "foto_alt": "Vista aérea do centro de Criciúma ao anoitecer, com os prédios iluminados",
+     "foto_credito": "Divulgação / Prefeitura de Criciúma", "foto_fonte": "https://www.criciuma.sc.gov.br/noticia/centenario-de-criciuma-celebracoes-reforcaram-a-identidade-memoria-e-pertencimento-da-comunidade-em-2025/19370",
      "cidades": [("criciuma", "Criciúma"), ("tubarao", "Tubarão")]},
     {"slug": "curitiba", "nome": "Curitiba", "pais": "Brasil", "pais_iso": "BR", "estado": "PR",
      "foto": "/img/cena/curitiba.webp", "foto_alt": "Um raio cai sobre Curitiba à noite",
@@ -160,6 +167,9 @@ for reg in REGIOES:
                            | ({"disco": r[7].strip(), "disco_ano": r[8].strip(), "disco_link": r[9].strip()} if len(r) > 9 and r[7].strip() else {})))
         lj = [extra("lojas", l["nome"], {"nome": l["nome"], "bairro": l["bairro"], "foco": l["foco"], "instagram": insta(l["instagram"]), "site": l["site"]})
               for l in lojas if slug(l["cidade"]) == sl]
+        mais = EXTRA.get("mais", {})
+        casas += [extra("casas", x["nome"], dict(x), sl) for x in mais.get("casas", {}).get(sl, [])]
+        lj += [extra("lojas", x["nome"], dict(x)) for x in mais.get("lojas", {}).get(sl, [])]
         cidades.append({"slug": sl, "nome": nome, "resumo": resumo, "casas": casas, "bandas": bandas, "lojas": lj, "tatuagem": EXTRA.get("tatuagem", {}).get(sl, [])})
     saida["regioes"].append({k: v for k, v in reg.items() if k not in ("lojas", "cidades")} | {"cidades": cidades})
 (R / "src" / "_data" / "cenas.json").write_text(json.dumps(saida, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

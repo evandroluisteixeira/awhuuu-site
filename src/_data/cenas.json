@@ -418,7 +418,92 @@
               "logo_fundo": "claro"
             }
           ],
-          "tatuagem": []
+          "tatuagem": [
+            {
+              "nome": "Otherside Tattoo Studio",
+              "bairro": "Centro (R. Conselheiro Mafra, 446, sala 102)",
+              "foco": "Tatuagem e piercing",
+              "instagram": "https://www.instagram.com/othersidetattoostudio/",
+              "site": ""
+            },
+            {
+              "nome": "Twins Tattoo",
+              "bairro": "Centro (R. Tenente Silveira, 199)",
+              "foco": "Tatuagem e piercing",
+              "instagram": "https://www.instagram.com/twins.tattoos/",
+              "site": ""
+            },
+            {
+              "nome": "Corvo Tattoo Studio",
+              "bairro": "Centro (R. Nunes Machado, 104)",
+              "foco": "Tatuagem e piercing",
+              "instagram": "https://www.instagram.com/corvostudio.floripa/",
+              "site": ""
+            },
+            {
+              "nome": "Arte Livre Tattoo",
+              "bairro": "Centro (R. Anita Garibaldi, 79, sala 405)",
+              "foco": "Tatuagem tradicional, cover-up, flash e piercing, desde 2002",
+              "instagram": "https://www.instagram.com/artelivreofficial/",
+              "site": ""
+            },
+            {
+              "nome": "Luzart Tattoo",
+              "bairro": "Centro (R. dos Ilhéus, 38)",
+              "foco": "Hiper-realismo e preto e cinza",
+              "instagram": "https://www.instagram.com/luzart_tattoo/",
+              "site": "https://luzarttattoo.com.br/"
+            },
+            {
+              "nome": "Estúdio Bruno Ferrari (Skin & Canvas Atelier)",
+              "bairro": "Centro (R. Crispim Mira, 184)",
+              "foco": "Blackwork e fineline",
+              "instagram": "https://www.instagram.com/ferrarib_/",
+              "site": "https://ferrarib.com/"
+            },
+            {
+              "nome": "Macaco Prego Tattoo",
+              "bairro": "Lagoa da Conceição (R. Henrique Vera do Nascimento, 240, sala 204 — Shopping Via Lagoa)",
+              "foco": "Tatuagem e piercing",
+              "instagram": "https://www.instagram.com/macacopregotattoo/",
+              "site": ""
+            },
+            {
+              "nome": "New Body Art",
+              "bairro": "Lagoa da Conceição (Shopping Via Lagoa)",
+              "foco": "Tatuagem e piercing",
+              "instagram": "https://www.instagram.com/newbodyart_tattoo/",
+              "site": ""
+            },
+            {
+              "nome": "Fenda Tattoo",
+              "bairro": "Canto da Lagoa (R. Hyppólito do Valle Pereira, 36, sala 9)",
+              "foco": "Tatuagem e piercing",
+              "instagram": "https://www.instagram.com/fendatattoo/",
+              "site": ""
+            },
+            {
+              "nome": "Beck Tattoo",
+              "bairro": "Barra da Lagoa",
+              "foco": "Tatuagem, piercing e flash",
+              "instagram": "https://www.instagram.com/becktatuagemepiercing/",
+              "site": ""
+            },
+            {
+              "nome": "Ensider Tattoo",
+              "bairro": "Ingleses",
+              "foco": "Tatuagem",
+              "instagram": "https://www.instagram.com/ensidertattoo/",
+              "site": ""
+            },
+            {
+              "nome": "La Tattoo Nostra",
+              "bairro": "Ingleses (Estr. Ver. Onildo Lemos, 962, salas 05 e 06)",
+              "foco": "Tatuagem e piercing",
+              "instagram": "https://www.instagram.com/latattoonostra.floripa/",
+              "site": ""
+            }
+          ]
         },
         {
           "slug": "sao-jose",
@@ -537,7 +622,29 @@
               "logo_fundo": "claro"
             }
           ],
-          "tatuagem": []
+          "tatuagem": [
+            {
+              "nome": "Ricardo Tattoo",
+              "bairro": "Kobrasol (Av. Lédio João Martins, 1044)",
+              "foco": "Tatuagem e piercing",
+              "instagram": "https://www.instagram.com/ricardotattoosc/",
+              "site": ""
+            },
+            {
+              "nome": "Camaleão Ink Tattoo",
+              "bairro": "Kobrasol (R. Adhemar da Silva, 1096)",
+              "foco": "Blackwork e black and grey",
+              "instagram": "https://www.instagram.com/tatuadorguilhermegomes/",
+              "site": ""
+            },
+            {
+              "nome": "Mano Reis Tattoo",
+              "bairro": "Barreiros (R. José Luís, 131)",
+              "foco": "Tatuagem, estúdio privado",
+              "instagram": "https://www.instagram.com/manoreistattoo/",
+              "site": ""
+            }
+          ]
         },
         {
           "slug": "palhoca",
@@ -692,7 +799,43 @@
               "site": "https://oldorc.com.br/"
             }
           ],
-          "tatuagem": []
+          "tatuagem": [
+            {
+              "nome": "Solaris (Casa de Axé)",
+              "bairro": "Centro (R. Professor Antônio Manoel Martins, 60)",
+              "foco": "Tatuagem, estúdio dentro de loja de artigos religiosos",
+              "instagram": "https://www.instagram.com/solaris.oficial/",
+              "site": ""
+            },
+            {
+              "nome": "Little Sheep Tattoo Piercing",
+              "bairro": "Centro (R. José Maria da Luz)",
+              "foco": "Tatuagem e piercing, estúdio privado",
+              "instagram": "https://www.instagram.com/littlesheeptattoopiercing/",
+              "site": ""
+            },
+            {
+              "nome": "Stúdio Aline Tattoo",
+              "bairro": "Centro (R. Caetano Silveira de Matos, 2668, sala 106)",
+              "foco": "Fineline, traços finos e delicados, e piercing",
+              "instagram": "https://www.instagram.com/aline.tattooink/",
+              "site": ""
+            },
+            {
+              "nome": "Josi Tattoo Art",
+              "bairro": "R. Oriente, 14, sala 402",
+              "foco": "Tatuagem, estúdio privado",
+              "instagram": "https://www.instagram.com/josi.tattooart/",
+              "site": ""
+            },
+            {
+              "nome": "Alien Studio (Alien Creative Collective)",
+              "bairro": "Centro",
+              "foco": "Tatuagem e coletivo criativo",
+              "instagram": "https://www.instagram.com/collectivealien_/",
+              "site": ""
+            }
+          ]
         },
         {
           "slug": "biguacu",
@@ -749,7 +892,514 @@
             }
           ],
           "lojas": [],
-          "tatuagem": []
+          "tatuagem": [
+            {
+              "nome": "Santo Graal Tattoo Studio",
+              "bairro": "Centro (R. Cel. Teixeira de Oliveira, 305)",
+              "foco": "Tatuagem autoral",
+              "instagram": "https://www.instagram.com/santograaltattoo/",
+              "site": ""
+            },
+            {
+              "nome": "UNE Arte e Tattoo",
+              "bairro": "Centro (R. Cônego Rodolfo Machado, 1000, sala 14)",
+              "foco": "Arte e tatuagem autoral",
+              "instagram": "https://www.instagram.com/uneartetattoo/",
+              "site": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sao-paulo",
+      "nome": "São Paulo",
+      "pais": "Brasil",
+      "pais_iso": "BR",
+      "estado": "SP",
+      "foto": "/img/cena/sao-paulo.webp",
+      "foto_alt": "Entrada da Galeria do Rock pela Avenida São João, com as rampas onduladas dos andares de lojas",
+      "foto_credito": "Foto: MariliaKaz, CC BY-SA 4.0, via Wikimedia Commons",
+      "foto_fonte": "https://commons.wikimedia.org/wiki/File:Shopping_Center_Grandes_Galerias_-_Galeria_do_Rock_3.jpg",
+      "cidades": [
+        {
+          "slug": "sao-paulo",
+          "nome": "São Paulo",
+          "resumo": [
+            "O punk brasileiro se organizou aqui no fim dos anos 70. Cólera, Inocentes, Olho Seco e Ratos de Porão saíram dessa turma e até hoje dão nome a camiseta de quem nasceu trinta anos depois.",
+            "No Centro, a Galeria do Rock empilha andares de disco, camiseta e colecionável entre a Avenida São João e a Rua 24 de Maio. A Baratos Afins vende vinil ali desde 1978. Para guitarra, o endereço é outro: a Teodoro Sampaio, em Pinheiros.",
+            "O metal da cidade viajou longe com Viper, Angra e Korzus, e segue com Nervosa e Crypta. Para ver ao vivo, o circuito vai do Hangar 110, do punk, no Bom Retiro, ao casarão gótico da Madame, na Bela Vista."
+          ],
+          "casas": [
+            {
+              "nome": "Burning House",
+              "bairro": "Água Branca (Av. Santa Marina, 247)",
+              "programacao": "Punk, hardcore, metal underground e som autoral",
+              "status": "Ativa em 2026",
+              "pagina": "burning-house",
+              "foto": "/img/casas/burning-house.webp",
+              "foto_credito": "Divulgação / Burning House",
+              "foto_fonte": "https://www.instagram.com/p/DICTg-GxeFR/"
+            },
+            {
+              "nome": "Caveira Negra Rock Bar",
+              "bairro": "Tatuapé (R. Mal. Barbacena, 62)",
+              "programacao": "Heavy metal, thrash, hard rock e tributos",
+              "status": "Ativa em 2026",
+              "pagina": "caveira-negra-rock-bar",
+              "foto": "/img/casas/caveira-negra-rock-bar.webp",
+              "foto_credito": "Foto via Google Maps (cliente, autor não identificado)",
+              "foto_fonte": "https://www.google.com/maps/search/?api=1&query=Caveira+Negra+Rock+Bar+Rua+Marechal+Barbacena+62"
+            },
+            {
+              "nome": "FFFront",
+              "bairro": "Vila Madalena (R. Purpurina, 199)",
+              "programacao": "Indie, alternativo, metal e independente",
+              "status": "Ativa em 2026",
+              "pagina": "fffront",
+              "foto": "/img/casas/fffront.webp",
+              "foto_credito": "Foto via Google Maps (autor não identificado)",
+              "foto_fonte": "https://www.google.com/maps/search/?api=1&query=FFFront+Rua+Purpurina+199"
+            },
+            {
+              "nome": "Fenda 315",
+              "bairro": "Perdizes (R. Dr. Cândido Espinheira, 315)",
+              "programacao": "Pub rock, classic rock, blues rock e hard rock",
+              "status": "Ativa em 2026",
+              "pagina": "fenda-315",
+              "foto": "/img/casas/fenda-315.webp",
+              "foto_credito": "Divulgação / Fenda 315",
+              "foto_fonte": "https://www.instagram.com/p/DTirlDiFD8q/"
+            },
+            {
+              "nome": "Hangar 110",
+              "bairro": "Bom Retiro (R. Rodolfo Miranda, 110)",
+              "programacao": "Punk rock, hardcore, ska e underground",
+              "status": "Ativa em 2026",
+              "pagina": "hangar-110",
+              "foto": "/img/casas/hangar-110.webp",
+              "foto_credito": "Divulgação / Hangar 110",
+              "foto_fonte": "https://www.instagram.com/reel/DP6Z4jLgJB_/"
+            },
+            {
+              "nome": "Jai Club",
+              "bairro": "Vila Mariana (R. Vergueiro, 2676)",
+              "programacao": "Punk, grunge, emo, indie e som autoral",
+              "status": "Ativa em 2026",
+              "pagina": "jai-club",
+              "foto": "/img/casas/jai-club.webp",
+              "foto_credito": "Divulgação / Jai Club",
+              "foto_fonte": "https://www.google.com/maps/search/?api=1&query=Jai+Club+Rua+Vergueiro+2676"
+            },
+            {
+              "nome": "La Iglesia Borratxeria",
+              "bairro": "Pinheiros (R. João Moura, 515, Galpão 6)",
+              "programacao": "Heavy metal, thrash, punk, alternativo e j-rock",
+              "status": "Ativa em 2026",
+              "pagina": "la-iglesia-borratxeria",
+              "foto": "/img/casas/la-iglesia-borratxeria.webp",
+              "foto_credito": "Divulgação / La Iglesia",
+              "foto_fonte": "https://www.instagram.com/p/DOKl8UYjMWk/"
+            },
+            {
+              "nome": "Madame Underground Club",
+              "bairro": "Bela Vista (R. Conselheiro Ramalho, 873)",
+              "programacao": "Post-punk, gótico, darkwave, industrial e EBM",
+              "status": "Ativa em 2026",
+              "pagina": "madame-underground-club",
+              "foto": "/img/casas/madame-underground-club.webp",
+              "foto_credito": "Foto: Alex da Silva Rosa e Thifany Fernandes, CC BY-SA 4.0, via Wikimedia Commons",
+              "foto_fonte": "https://commons.wikimedia.org/wiki/File:Entrada_Madame.jpg"
+            },
+            {
+              "nome": "Manifesto Bar",
+              "bairro": "Vila Olímpia (R. Ramos Batista, 207)",
+              "programacao": "Hard rock, heavy metal clássico e tributos",
+              "status": "Ativa em 2026",
+              "pagina": "manifesto-bar",
+              "foto": "/img/casas/manifesto-bar.webp",
+              "foto_credito": "Divulgação / Manifesto Bar",
+              "foto_fonte": "https://manifestobar.com.br/bar/wp-content/uploads/2026/08/ManifestoBar-15.jpeg"
+            }
+          ],
+          "bandas": [
+            {
+              "nome": "Andralls",
+              "estilo": "thrash metal",
+              "inicio": "1998",
+              "instagram": "https://www.instagram.com/andrallsfasthrash/",
+              "site": ""
+            },
+            {
+              "nome": "Angra",
+              "estilo": "power metal progressivo",
+              "inicio": "1991",
+              "instagram": "https://www.instagram.com/angraofficial/",
+              "site": "",
+              "pagina": "angra",
+              "foto": "/img/bandas/angra/angra.webp",
+              "foto_credito": "Angra ao vivo em Colônia, Alemanha, em 11 de outubro de 2016 — Marcelo Barbosa e Rafael Bittencourt em primeiro plano, com Felipe Andreoli e Fabio Lione nas laterais e a bateria de Bruno Valverde ao fundo, na formação da era Fabio Lione.",
+              "foto_fonte": "© Markus Felix \\"
+            },
+            {
+              "nome": "Cólera",
+              "estilo": "punk e hardcore",
+              "inicio": "1979",
+              "instagram": "https://www.instagram.com/colera.banda/",
+              "site": "",
+              "pagina": "colera",
+              "foto": "/img/bandas/colera/colera.webp",
+              "foto_credito": "O Cólera ao vivo em São Paulo, 1985: Redson Pozzi, Pierre Pozzi e Val Pinheiro. Foto: Zani89, CC BY-SA 3.0, via Wikimedia Commons",
+              "foto_fonte": "https://commons.wikimedia.org/wiki/File:C%C3%B3lera.jpg"
+            },
+            {
+              "nome": "Crypta",
+              "estilo": "death metal",
+              "inicio": "2019",
+              "instagram": "https://www.instagram.com/cryptadeath/",
+              "site": "",
+              "pagina": "crypta",
+              "foto": "/img/bandas/crypta/crypta.webp",
+              "foto_credito": "\"Crypta ao vivo no Wacken Open Air 2022 — Fernanda Lira (baixo e voz) ao centro, com Tainá Bergamaschi e Jéssica di Falchi nas guitarras e Luana Dametto na bateria. Foto: Frank Schwichtenberg, CC BY-SA 4.0.\"",
+              "foto_fonte": "https://commons.wikimedia.org/wiki/File:Crypta_-_Wacken_Open_Air_2022_30.jpg"
+            },
+            {
+              "nome": "Dr. Sin",
+              "estilo": "hard rock",
+              "inicio": "1991",
+              "instagram": "https://www.instagram.com/drsinofficial/",
+              "site": ""
+            },
+            {
+              "nome": "Gloria",
+              "estilo": "metalcore e post-hardcore",
+              "inicio": "2002",
+              "instagram": "https://www.instagram.com/gloriarock/",
+              "site": ""
+            },
+            {
+              "nome": "Golpe de Estado",
+              "estilo": "hard rock",
+              "inicio": "1985",
+              "instagram": "https://www.instagram.com/bandagolpedeestado/",
+              "site": ""
+            },
+            {
+              "nome": "Harppia",
+              "estilo": "heavy metal tradicional",
+              "inicio": "1982",
+              "instagram": "https://www.instagram.com/harppiaoficial/",
+              "site": ""
+            },
+            {
+              "nome": "Hateen",
+              "estilo": "hardcore melódico",
+              "inicio": "1994",
+              "instagram": "https://www.instagram.com/hateenoficial/",
+              "site": ""
+            },
+            {
+              "nome": "Inocentes",
+              "estilo": "punk rock",
+              "inicio": "1981",
+              "instagram": "https://www.instagram.com/inocentesoficial/",
+              "site": "",
+              "pagina": "inocentes",
+              "foto": "/img/bandas/inocentes/inocentes.webp",
+              "foto_credito": "Inocentes, formação atual: Ronaldo Passos, Nonô, Clemente Nascimento e Anselmo Monstro. Foto: Caru Leão / Divulgação (via Farol Music Assessoria)",
+              "foto_fonte": "https://heavymetalonline.com.br/inocentes-lanca-versao-expandida-de-antes-do-fim-com-faixas-acusticas-ineditas/"
+            },
+            {
+              "nome": "Ira!",
+              "estilo": "rock",
+              "inicio": "1981",
+              "instagram": "https://www.instagram.com/oficialira/",
+              "site": "",
+              "pagina": "ira",
+              "foto": "/img/bandas/ira/ira.webp",
+              "foto_credito": "O Ira! no formato acústico Ira! Folk, com Edgard Scandurra ao violão e Nasi. Foto: Victor de Andrade Lopes, CC BY-SA 4.0, via Wikimedia Commons",
+              "foto_fonte": "https://commons.wikimedia.org/wiki/File:Ira!_Folk.jpg"
+            },
+            {
+              "nome": "John Wayne",
+              "estilo": "metalcore",
+              "inicio": "2009",
+              "instagram": "https://www.instagram.com/bandajohnwayne/",
+              "site": ""
+            },
+            {
+              "nome": "Korzus",
+              "estilo": "thrash metal",
+              "inicio": "1983",
+              "instagram": "https://www.instagram.com/korzus_official/",
+              "site": ""
+            },
+            {
+              "nome": "Made in Brazil",
+              "estilo": "rock e blues",
+              "inicio": "1967",
+              "instagram": "https://www.instagram.com/bandamadeinbrazil/",
+              "site": ""
+            },
+            {
+              "nome": "Metá Metá",
+              "estilo": "rock experimental e afro-punk",
+              "inicio": "2008",
+              "instagram": "https://www.instagram.com/metametaoficial/",
+              "site": ""
+            },
+            {
+              "nome": "Nervosa",
+              "estilo": "thrash metal",
+              "inicio": "2010",
+              "instagram": "https://www.instagram.com/nervosathrash/",
+              "site": "",
+              "pagina": "nervosa",
+              "foto": "/img/bandas/nervosa/nervosa.webp",
+              "foto_credito": "\"A Nervosa ao vivo no Rock & Metal Day'z 2024, em Oschersleben (Alemanha) — a formação internacional atual, com Prika Amaral (guitarra, à esquerda), Helena Kotina (guitarra), Hel Pyre (baixo e voz) e Gabriela Abud (bateria). Foto: Stefan Bollmann.\"",
+              "foto_fonte": "https://commons.wikimedia.org/wiki/File:Nervosa_Rock_%26_Metal_Day%27z_2024_07.jpg"
+            },
+            {
+              "nome": "O Terno",
+              "estilo": "indie rock",
+              "inicio": "2009",
+              "instagram": "https://www.instagram.com/o_terno/",
+              "site": ""
+            },
+            {
+              "nome": "Olho Seco",
+              "estilo": "punk e hardcore",
+              "inicio": "1980",
+              "instagram": "https://www.instagram.com/olho_seco/",
+              "site": ""
+            },
+            {
+              "nome": "Os Mutantes",
+              "estilo": "rock psicodélico e tropicália",
+              "inicio": "1966",
+              "instagram": "https://www.instagram.com/osmutantesbanda/",
+              "site": "",
+              "pagina": "os-mutantes",
+              "foto": "/img/bandas/os-mutantes/os-mutantes.webp",
+              "foto_credito": "\"Os Mutantes ao vivo na era do retorno, em novembro de 2010 — Sérgio Dias (de veludo roxo, ao centro) lidera a banda ao lado da vocalista Bia Mendes.\"",
+              "foto_fonte": "https://commons.wikimedia.org/wiki/File:Os_mutantes.jpg"
+            },
+            {
+              "nome": "Paura",
+              "estilo": "hardcore",
+              "inicio": "1995",
+              "instagram": "https://www.instagram.com/paurahardcore/",
+              "site": ""
+            },
+            {
+              "nome": "Project46",
+              "estilo": "metalcore",
+              "inicio": "2008",
+              "instagram": "https://www.instagram.com/project46_oficial/",
+              "site": ""
+            },
+            {
+              "nome": "Questions",
+              "estilo": "hardcore",
+              "inicio": "2000",
+              "instagram": "https://www.instagram.com/questionshc/",
+              "site": ""
+            },
+            {
+              "nome": "Rakta",
+              "estilo": "post-punk experimental",
+              "inicio": "2011",
+              "instagram": "https://www.instagram.com/seitarakta/",
+              "site": ""
+            },
+            {
+              "nome": "Ratos de Porão",
+              "estilo": "hardcore punk e crossover",
+              "inicio": "1981",
+              "instagram": "https://www.instagram.com/ratosdeporao/",
+              "site": "",
+              "pagina": "ratos-de-porao",
+              "foto": "/img/bandas/ratos-de-porao/ratos-de-porao.webp",
+              "foto_credito": "O Ratos de Porão no Hellfest 2016, em Clisson, França: Jão, João Gordo, Boka e Juninho. Foto: Llann Wé², CC BY-SA 4.0, via Wikimedia Commons",
+              "foto_fonte": "https://commons.wikimedia.org/wiki/File:W2603_Hellfest2016_RatosDePorao_8151.jpg"
+            },
+            {
+              "nome": "Salário Mínimo",
+              "estilo": "heavy metal e hard rock",
+              "inicio": "1981",
+              "instagram": "https://www.instagram.com/salariominimo/",
+              "site": ""
+            },
+            {
+              "nome": "Shaman",
+              "estilo": "power metal progressivo",
+              "inicio": "2000",
+              "instagram": "https://www.instagram.com/shamanbandofficial/",
+              "site": ""
+            },
+            {
+              "nome": "Test",
+              "estilo": "grindcore",
+              "inicio": "2010",
+              "instagram": "https://www.instagram.com/test_death/",
+              "site": ""
+            },
+            {
+              "nome": "Titãs",
+              "estilo": "rock",
+              "inicio": "1982",
+              "instagram": "https://www.instagram.com/titasoficial/",
+              "site": "",
+              "pagina": "titas",
+              "foto": "/img/bandas/titas/titas.webp",
+              "foto_credito": "\"Titãs ao vivo em 2012: Paulo Miklos, Sérgio Britto, Mário Fabre (bateria, músico de apoio), Branco Mello e Tony Bellotto. Foto: Will Kemet, CC BY 2.0.\"",
+              "foto_fonte": "https://commons.wikimedia.org/wiki/File:Tit%C3%A3s2012.jpg"
+            },
+            {
+              "nome": "Torture Squad",
+              "estilo": "death e thrash metal",
+              "inicio": "1990",
+              "instagram": "https://www.instagram.com/torture_squad/",
+              "site": ""
+            },
+            {
+              "nome": "Ultraje a Rigor",
+              "estilo": "rock",
+              "inicio": "1980",
+              "instagram": "https://www.instagram.com/ultrajearigorbanda/",
+              "site": ""
+            },
+            {
+              "nome": "Violeta de Outono",
+              "estilo": "rock psicodélico e progressivo",
+              "inicio": "1984",
+              "instagram": "https://www.instagram.com/violetadeoutono/",
+              "site": ""
+            },
+            {
+              "nome": "Viper",
+              "estilo": "heavy metal",
+              "inicio": "1985",
+              "instagram": "https://www.instagram.com/viper_brazil/",
+              "site": ""
+            }
+          ],
+          "lojas": [
+            {
+              "nome": "Animal Records",
+              "bairro": "República (Galeria do Rock, Rua 24 de Maio, 62)",
+              "foco": "CDs e vinis de rock e metal, importados e exclusividades",
+              "instagram": "https://www.instagram.com/animalrecords_brasil/",
+              "site": ""
+            },
+            {
+              "nome": "Baratos Afins",
+              "bairro": "República (Galeria do Rock, Av. São João, 439)",
+              "foco": "Discos raros, rock brasileiro e pós-punk; loja e selo desde 1978",
+              "instagram": "https://www.instagram.com/baratosafinsoficial/",
+              "site": ""
+            },
+            {
+              "nome": "Die Hard Records",
+              "bairro": "República (Galeria do Rock, Av. São João, 439)",
+              "foco": "CDs e vinis de rock clássico e heavy metal, colecionáveis",
+              "instagram": "https://www.instagram.com/diehardrecords/",
+              "site": ""
+            },
+            {
+              "nome": "Eric Discos",
+              "bairro": "Pinheiros (Rua Artur de Azevedo, 1874)",
+              "foco": "Vinis raros, discos usados, CDs e livros",
+              "instagram": "https://www.instagram.com/ericdiscosoficial/",
+              "site": ""
+            },
+            {
+              "nome": "Locomotiva Discos",
+              "bairro": "República (Galeria Nova Barão, Rua Barão de Itapetininga, 37)",
+              "foco": "CDs e vinis novos e usados: rock, soul, indie, MPB, metal, punk e jazz",
+              "instagram": "https://www.instagram.com/locomotivadiscos/",
+              "site": ""
+            },
+            {
+              "nome": "London Calling Discos",
+              "bairro": "República (Galeria do Rock, Av. São João, 439)",
+              "foco": "LPs, CDs, raridades e edições limitadas; compra, venda e troca",
+              "instagram": "https://www.instagram.com/londoncallingdiscos/",
+              "site": ""
+            },
+            {
+              "nome": "Made in Brazil Music Store",
+              "bairro": "Pinheiros (Rua Teodoro Sampaio, 777)",
+              "foco": "Instrumentos e acessórios: guitarras, baixos, baterias, teclados, pedais e áudio",
+              "instagram": "https://www.instagram.com/mademusicstore/",
+              "site": ""
+            },
+            {
+              "nome": "Patuá Discos",
+              "bairro": "Vila Madalena (Rua Fidalga, 516)",
+              "foco": "Vinil: rock, MPB, jazz, soul, funk, reggae, rap e latinidades",
+              "instagram": "https://www.instagram.com/patuadiscos/",
+              "site": ""
+            },
+            {
+              "nome": "Sensorial Discos",
+              "bairro": "Consolação (Rua Augusta, 1371, lj. 114, Galeria Ouro Velho)",
+              "foco": "Discos de vinil, com cervejas e cafés",
+              "instagram": "https://www.instagram.com/sensorialdiscos/",
+              "site": ""
+            },
+            {
+              "nome": "Woodstock Rock Store",
+              "bairro": "Centro (Rua Dr. Falcão Filho, 155)",
+              "foco": "Discos de rock e heavy metal",
+              "instagram": "https://www.instagram.com/woodstockrockstoreofficial/",
+              "site": ""
+            }
+          ],
+          "tatuagem": [
+            {
+              "nome": "Black Ball Tattoo",
+              "bairro": "Higienópolis",
+              "foco": "Diversos estilos; estúdio aberto em 1998",
+              "instagram": "https://www.instagram.com/tattooblackball/",
+              "site": ""
+            },
+            {
+              "nome": "Gellys Tattoo",
+              "bairro": "Vila Madalena",
+              "foco": "Fineline, floral, minimalista e pontilhismo",
+              "instagram": "https://www.instagram.com/gellystattoo_vilamadalena/",
+              "site": ""
+            },
+            {
+              "nome": "Scorpions Tattoo",
+              "bairro": "Vila Mariana",
+              "foco": "Diversos estilos; estúdio tradicional, aberto em 1980",
+              "instagram": "https://www.instagram.com/scorpionstattoostudio/",
+              "site": ""
+            },
+            {
+              "nome": "Tattoo You",
+              "bairro": "Vila Olímpia",
+              "foco": "Diversos estilos e piercing; um dos estúdios mais tradicionais da cidade",
+              "instagram": "https://www.instagram.com/tattooyoubrasil/",
+              "site": ""
+            },
+            {
+              "nome": "True Rise Tattoo",
+              "bairro": "Pinheiros",
+              "foco": "Tatuagem autoral e exclusiva, espaço criativo e colaborativo",
+              "instagram": "https://www.instagram.com/truerisetattoo/",
+              "site": ""
+            },
+            {
+              "nome": "Venice Ink Tattoo",
+              "bairro": "Jardins",
+              "foco": "Realismo colorido, black and grey, old school, neo-tradicional e fine line",
+              "instagram": "https://www.instagram.com/veniceinktattoo/",
+              "site": ""
+            }
+          ]
         }
       ]
     },
@@ -1097,7 +1747,29 @@
               "site": ""
             }
           ],
-          "tatuagem": []
+          "tatuagem": [
+            {
+              "nome": "Brotherhood Custom Tattoo",
+              "bairro": "R. Rocha Pombo, 940",
+              "foco": "Tatuagem tradicional e oriental, desde 2011",
+              "instagram": "https://www.instagram.com/brotherhoodtattoo/",
+              "site": ""
+            },
+            {
+              "nome": "Konvick 7 Tattoo",
+              "bairro": "R. Felipe Camarão, 233",
+              "foco": "Tatuagens personalizadas, reformas e cobertura, remoção",
+              "instagram": "https://www.instagram.com/konvick7tattoo/",
+              "site": ""
+            },
+            {
+              "nome": "Canvas Tattoo Art",
+              "bairro": "Centro (R. Dr. Faivre, 63, loja 01)",
+              "foco": "Estúdio de tatuagem",
+              "instagram": "https://www.instagram.com/canvas.tattoo.art/",
+              "site": ""
+            }
+          ]
         }
       ]
     },
@@ -1332,7 +2004,22 @@
               "site": ""
             }
           ],
-          "tatuagem": []
+          "tatuagem": [
+            {
+              "nome": "Estúdio Paranoia",
+              "bairro": "Centro (R. Dona Francisca, 260, sala 1611)",
+              "foco": "Estúdio privado de tatuagem, blackwork",
+              "instagram": "https://www.instagram.com/estudioparanoia/",
+              "site": ""
+            },
+            {
+              "nome": "Júnior Medeiros Tattoo (Arte Final Tattoo)",
+              "bairro": "R. Jaraguá, 910, sala 104",
+              "foco": "Realismo",
+              "instagram": "https://www.instagram.com/juniormedeirosart/",
+              "site": ""
+            }
+          ]
         },
         {
           "slug": "jaragua-do-sul",
@@ -1454,15 +2141,38 @@
               "site": ""
             }
           ],
-          "tatuagem": []
+          "tatuagem": [
+            {
+              "nome": "Kamen Tattoo",
+              "bairro": "Vila Nova (R. 25 de Julho, 594, sala 06)",
+              "foco": "Tatuagem geek e anime",
+              "instagram": "https://www.instagram.com/kamen.tattoo/",
+              "site": ""
+            },
+            {
+              "nome": "Marco Tattoo SC",
+              "bairro": "Centro (Av. Mal. Deodoro da Fonseca, 481, sala 07)",
+              "foco": "Realismo",
+              "instagram": "https://www.instagram.com/marcotattoosc/",
+              "site": ""
+            }
+          ]
         },
         {
           "slug": "sao-bento-do-sul",
           "nome": "São Bento do Sul",
           "resumo": [
-            "No planalto norte, na divisa com o Paraná, são cinco nomes de rock e metal lançando disco ou single em 2026. Ainda não achamos uma casa de rock com agenda que desse para conferir."
+            "No planalto norte, na divisa com o Paraná, são cinco nomes de rock e metal lançando disco ou single em 2026. O bar da turma é o Beco, que se apresenta como o Complexo do Rock."
           ],
-          "casas": [],
+          "casas": [
+            {
+              "nome": "Beco — O Complexo do Rock",
+              "bairro": "Boehmerwald (R. Miguel Gschwendtner, 49)",
+              "programacao": "Bar tradicional de rock'n'roll",
+              "status": "Ativa",
+              "instagram": "https://www.instagram.com/beco_complexodorock/"
+            }
+          ],
           "bandas": [
             {
               "nome": "Carlos, o Verdadeiro",
@@ -1516,7 +2226,22 @@
             }
           ],
           "lojas": [],
-          "tatuagem": []
+          "tatuagem": [
+            {
+              "nome": "Criart Tattoo e Piercing",
+              "bairro": "Centro (R. Jorge Lacerda, 272)",
+              "foco": "Realismo preto e cinza, biomecânico e dark",
+              "instagram": "https://www.instagram.com/criart_tattoo/",
+              "site": ""
+            },
+            {
+              "nome": "Algiz Tattoo",
+              "bairro": "Centro (Tv. José Zipperer, 90)",
+              "foco": "Estúdio de tatuagem",
+              "instagram": "https://www.instagram.com/algiztattoo/",
+              "site": ""
+            }
+          ]
         }
       ]
     },
@@ -1802,8 +2527,52 @@
               "disco_link": "https://open.spotify.com/intl-pt/album/6LQVko9Hk8bzvF05LRZEDf"
             }
           ],
-          "lojas": [],
-          "tatuagem": []
+          "lojas": [
+            {
+              "nome": "Be Bop Discos",
+              "bairro": "Centro (R. 7 de Setembro, 1128)",
+              "foco": "LPs, CDs e DVDs novos e seminovos, camisetas de bandas",
+              "instagram": "https://www.instagram.com/bebopdiscos/",
+              "site": ""
+            },
+            {
+              "nome": "Mercadão do Disco",
+              "bairro": "Centro (R. XV de Novembro, 1336)",
+              "foco": "Discos de vinil, CDs e DVDs",
+              "instagram": "https://www.instagram.com/mercadaododisco/",
+              "site": ""
+            }
+          ],
+          "tatuagem": [
+            {
+              "nome": "Solid Tattoo",
+              "bairro": "R. Eng. Rodolfo Ferraz, 76, 1º andar",
+              "foco": "Tatuagem sólida e tradicional, desde 2015",
+              "instagram": "https://www.instagram.com/solidtattoo/",
+              "site": ""
+            },
+            {
+              "nome": "Lado Clássico Tattoo",
+              "bairro": "R. Eduardo Santos, 55, sala 9",
+              "foco": "Estúdio de tatuagem",
+              "instagram": "https://www.instagram.com/ladoclassicotattoo/",
+              "site": ""
+            },
+            {
+              "nome": "Ink Garden",
+              "bairro": "Av. Martin Luther, 111, térreo, sala 111 (Ed. Master Center)",
+              "foco": "Tattoo autoral e piercing",
+              "instagram": "https://www.instagram.com/studioinkgarden/",
+              "site": ""
+            },
+            {
+              "nome": "Blumenau Tattoo Force",
+              "bairro": "R. Pres. Getúlio Vargas, 195",
+              "foco": "Estúdio de tatuagem, desde 1999",
+              "instagram": "https://www.instagram.com/blumenautattooforce/",
+              "site": ""
+            }
+          ]
         },
         {
           "slug": "balneario-camboriu",
@@ -1949,7 +2718,22 @@
             }
           ],
           "lojas": [],
-          "tatuagem": []
+          "tatuagem": [
+            {
+              "nome": "18 Custom Tattoo",
+              "bairro": "Centro (Av. Central, 46, Ed. Imperador, sala 08)",
+              "foco": "Estúdio de tatuagem",
+              "instagram": "https://www.instagram.com/18customtattoo18/",
+              "site": ""
+            },
+            {
+              "nome": "Serginho Tattoo",
+              "bairro": "R. 951, 334, sala térrea",
+              "foco": "Oriental, preto e cinza, realismo, colorido e old school",
+              "instagram": "https://www.instagram.com/serginho_388/",
+              "site": ""
+            }
+          ]
         },
         {
           "slug": "itajai",
@@ -2000,15 +2784,38 @@
             }
           ],
           "lojas": [],
-          "tatuagem": []
+          "tatuagem": [
+            {
+              "nome": "Modarte Studio",
+              "bairro": "Centro (R. Gil Stein Ferreira, 273)",
+              "foco": "Tatuagem e piercing, mais de 20 anos",
+              "instagram": "https://www.instagram.com/modarte_studio/",
+              "site": ""
+            },
+            {
+              "nome": "Mapeano Tattoo",
+              "bairro": "Centro (R. João Bauer, 155)",
+              "foco": "Tatuagens exclusivas, 17 anos de carreira",
+              "instagram": "https://www.instagram.com/mapeano_tattoo/",
+              "site": ""
+            }
+          ]
         },
         {
           "slug": "brusque",
           "nome": "Brusque",
           "resumo": [
-            "A terra das fábricas de tecido tem rock autoral de sobra para uma cidade sem casa de rock na nossa lista: a Torvelim tocou no Aracuã Festival em 2025 e lançou “Ópio” em 2026, e a Ovelha Bong veio com “Sabina”. Se você conhece o palco que falta aqui, conta pra gente."
+            "A terra das fábricas de tecido tem rock autoral de sobra: a Torvelim tocou no Aracuã Festival em 2025 e lançou “Ópio” em 2026, e a Ovelha Bong veio com “Sabina”. O endereço da noite é o Keep Rocking Pub, no Centro."
           ],
-          "casas": [],
+          "casas": [
+            {
+              "nome": "Keep Rocking Pub",
+              "bairro": "Centro (R. Hercílio Luz, 374)",
+              "programacao": "Pub exclusivamente de rock, o primeiro da cidade, segundo o próprio perfil",
+              "status": "Ativa",
+              "instagram": "https://www.instagram.com/keeprockingpub/"
+            }
+          ],
           "bandas": [
             {
               "nome": "Ad Astra",
@@ -2092,7 +2899,29 @@
             }
           ],
           "lojas": [],
-          "tatuagem": []
+          "tatuagem": [
+            {
+              "nome": "Ike Tattoo Art",
+              "bairro": "Av. das Comunidades, 160",
+              "foco": "Estúdio de tatuagem",
+              "instagram": "https://www.instagram.com/iketattooart/",
+              "site": ""
+            },
+            {
+              "nome": "Van Halei Tattoo",
+              "bairro": "Dom Joaquim (R. Ludovíco Merico, 139)",
+              "foco": "Estúdio de tatuagem",
+              "instagram": "https://www.instagram.com/vanhalei_tattoo/",
+              "site": ""
+            },
+            {
+              "nome": "Jonas Tattoo Forever",
+              "bairro": "Av. das Comunidades, 160, sala 01",
+              "foco": "Tatuagem e piercing, desde 1994",
+              "instagram": "https://www.instagram.com/jonastattooforever/",
+              "site": ""
+            }
+          ]
         },
         {
           "slug": "dona-emma",
@@ -2220,8 +3049,31 @@
               "disco_link": "https://open.spotify.com/intl-pt/album/6P1Q53H7OMhfjdnt2xoppQ"
             }
           ],
-          "lojas": [],
-          "tatuagem": []
+          "lojas": [
+            {
+              "nome": "Sebo Capim Guiné",
+              "bairro": "R. John Kennedy, 162 E",
+              "foco": "Sebo: livros e LPs, brechó, compra, venda e troca",
+              "instagram": "https://www.instagram.com/sebo_capim_guine/",
+              "site": ""
+            }
+          ],
+          "tatuagem": [
+            {
+              "nome": "Augusta Tatua",
+              "bairro": "R. Alexandria",
+              "foco": "Estúdio de tattoo e arte, ponto de cultura",
+              "instagram": "https://www.instagram.com/augusta_tatua/",
+              "site": ""
+            },
+            {
+              "nome": "Katzen Tattoo",
+              "bairro": "Centro (R. Barão do Rio Branco, 171 D, sala 204)",
+              "foco": "Tatuagem dark, mística e autoral",
+              "instagram": "https://www.instagram.com/katzentattoo/",
+              "site": ""
+            }
+          ]
         }
       ]
     },
@@ -2231,6 +3083,10 @@
       "pais": "Brasil",
       "pais_iso": "BR",
       "estado": "SC",
+      "foto": "/img/cena/sul-catarinense.webp",
+      "foto_alt": "Vista aérea do centro de Criciúma ao anoitecer, com os prédios iluminados",
+      "foto_credito": "Divulgação / Prefeitura de Criciúma",
+      "foto_fonte": "https://www.criciuma.sc.gov.br/noticia/centenario-de-criciuma-celebracoes-reforcaram-a-identidade-memoria-e-pertencimento-da-comunidade-em-2025/19370",
       "cidades": [
         {
           "slug": "criciuma",
@@ -2309,8 +3165,31 @@
               "disco_link": "https://open.spotify.com/intl-pt/album/4NRfokq0GKs3pHjHWfSZ9m"
             }
           ],
-          "lojas": [],
-          "tatuagem": []
+          "lojas": [
+            {
+              "nome": "Sebo Alternativo",
+              "bairro": "Centro (R. João Pessoa, 516, sala 2)",
+              "foco": "Sebo: livros e discos de vinil",
+              "instagram": "https://www.instagram.com/seboalternativo/",
+              "site": ""
+            }
+          ],
+          "tatuagem": [
+            {
+              "nome": "Clini Art Tattoo",
+              "bairro": "Centro (Av. Getúlio Vargas, 312, sala 03)",
+              "foco": "Estúdio de tatuagem",
+              "instagram": "https://www.instagram.com/cliniart_tattoo/",
+              "site": ""
+            },
+            {
+              "nome": "Gollen Tattoo",
+              "bairro": "Centro (R. Cel. Marcos Rovaris, 54, sala 44)",
+              "foco": "Estúdio de tatuagem",
+              "instagram": "https://www.instagram.com/gollentattoo/",
+              "site": ""
+            }
+          ]
         },
         {
           "slug": "tubarao",
@@ -2382,7 +3261,22 @@
             }
           ],
           "lojas": [],
-          "tatuagem": []
+          "tatuagem": [
+            {
+              "nome": "Pico da Tattoo",
+              "bairro": "Av. Expedicionário José Pedro Coelho, 136, sala 02",
+              "foco": "Tatuagem e piercing, desde 2009",
+              "instagram": "https://www.instagram.com/picodatattoo/",
+              "site": ""
+            },
+            {
+              "nome": "Os Brabos Tattoo",
+              "bairro": "Centro (Av. Marcolino Martins Cabral, 314)",
+              "foco": "Tatuagem e body piercing",
+              "instagram": "https://www.instagram.com/osbrabostattoo/",
+              "site": ""
+            }
+          ]
         }
       ]
     }
