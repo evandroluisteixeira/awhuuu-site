@@ -632,7 +632,7 @@
       "lng": -49.7099064,
       "aproximado": false,
       "estilos": "metal, metal extremo",
-      "texto": "Reduto do metal no Alto Vale do Itajaí, casa dos festivais da Bob Rock Produções e parada de turnês internacionais do underground, como a Verão do Caos.",
+      "texto": "Reduto do metal no Alto Vale do Itajaí, tocado por Bob Kuter. É a casa dos festivais da Bob Rock Produções, com palco novo desde novembro de 2024, bar, cozinha e área de camping, e entrou no roteiro de turnês do underground, como a Verão do Caos.",
       "instagram": "https://www.instagram.com/bobrockfestival/",
       "site": "",
       "foto": "",
@@ -645,7 +645,10 @@
         "Bob Rock"
       ],
       "ativa": true,
-      "videos": []
+      "videos": [
+        "https://www.youtube.com/watch?v=hSLRPKvaEZ0",
+        "https://www.youtube.com/watch?v=r-LV7vldfZY"
+      ]
     },
     {
       "nome": "Balbúrdia Itajaí",
