@@ -1603,24 +1603,27 @@
   },
   "bonde:2027-01-01:facebook": {
    "situacao": "no_buffer",
-   "buffer": "6b369c6d897ea290663539fa",
-   "em": "2026-12-31T15:18-03:00",
+   "buffer": "6b36b171e2ea5b483678fa14",
+   "em": "2026-12-31T16:48-03:00",
    "quando": "2027-01-01T12:00:00-03:00",
-   "sig": "8470f5adf8e9"
+   "sig": "e5fe871f34dd",
+   "via_controle": true
   },
   "bonde:2027-01-01:instagram": {
    "situacao": "no_buffer",
-   "buffer": "6b369c6d57624d7ef75432b1",
-   "em": "2026-12-31T15:18-03:00",
+   "buffer": "6b36b1725871fb99d50b8ff7",
+   "em": "2026-12-31T16:48-03:00",
    "quando": "2027-01-01T12:00:00-03:00",
-   "sig": "6e8d502184e0"
+   "sig": "9e9aca005f6f",
+   "via_controle": true
   },
   "bonde:2027-01-01:tiktok": {
    "situacao": "no_buffer",
-   "buffer": "6b369c6e1ce30ac4b79d7889",
-   "em": "2026-12-31T15:18-03:00",
+   "buffer": "6b36b173897ea290663f7b2c",
+   "em": "2026-12-31T16:48-03:00",
    "quando": "2027-01-01T12:30:00-03:00",
-   "sig": "748495b81654"
+   "sig": "4545e607ae22",
+   "via_controle": true
   }
  }
 }
