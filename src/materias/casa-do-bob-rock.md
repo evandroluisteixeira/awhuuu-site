@@ -8,7 +8,7 @@ cena: vale-do-itajai
 assina: lobo
 date: 2027-01-13T20:00:00-03:00
 resumo: "Dona Emma tem 4.482 habitantes e uma parada fixa no mapa do metal extremo. O motivo atende a porta, chama você pelo nome e serve churrasco no dia seguinte."
-legenda: "Dona Emma, Alto Vale do Itajaí: 4.482 habitantes, um gramado, uma cozinha com pastel e rollmops e um palco por onde passa metal extremo de Santa Catarina à Noruega. O dono atende a porta."
+legenda: "Dona Emma, Alto Vale do Itajaí: 4.482 habitantes, um gramado, uma cozinha com pastel e rollmops e um palco que entrou no roteiro até de banda norueguesa. O dono atende a porta."
 marcar: "@bobrockfestival"
 capa: /img/capas/casa-do-bob-rock.webp
 capa_alt: "Capa tipográfica: A Casa do Bob, com 4.482 pontos cor de osso, um para cada habitante de Dona Emma, e uma casinha vermelha no meio deles"
