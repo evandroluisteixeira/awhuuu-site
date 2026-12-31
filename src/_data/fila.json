@@ -4203,6 +4203,61 @@
    ]
   },
   {
+   "id": "materia:casa-do-bob-rock:facebook",
+   "quando": "2027-01-13T20:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Dona Emma, Alto Vale do Itajaí: 4.482 habitantes, um gramado, uma cozinha com pastel e rollmops e um palco por onde passa metal extremo de Santa Catarina à Noruega. O dono atende a porta.\n\nCena da Semana. A história completa: https://awhuuu.com.br/rota-666/casa-do-bob-rock/\nNa cena: @bobrockfestival\n\n☾ Clube da Lua Cheia: o álbum do mês faixa a faixa, uma matéria exclusiva e o pôster. awhuuu.com.br/clube\n\n#rock #historiadorock #casasdeshow #awhuuu #underground",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bob-rock/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bob-rock/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bob-rock/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bob-rock/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bob-rock/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bob-rock/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bob-rock/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bob-rock/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:casa-do-bob-rock:instagram",
+   "quando": "2027-01-13T20:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Dona Emma, Alto Vale do Itajaí: 4.482 habitantes, um gramado, uma cozinha com pastel e rollmops e um palco por onde passa metal extremo de Santa Catarina à Noruega. O dono atende a porta.\n\nCena da Semana. A história completa no link da bio. Arrasta →\n💬 Comenta LOBO e o link chega no seu direct.\nNa cena: @bobrockfestival\n\n☾ Clube da Lua Cheia: o álbum do mês faixa a faixa, na noite de lua cheia. Link na bio.\n\n#rock #historiadorock #casasdeshow #awhuuu #underground",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bob-rock/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bob-rock/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bob-rock/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bob-rock/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bob-rock/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bob-rock/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bob-rock/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bob-rock/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:casa-do-bob-rock:tiktok",
+   "quando": "2027-01-13T20:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "A casa do Bob: o quintal de Dona Emma onde cabe o metal do mundo 🐺 História completa no link da bio. #rock #historiadorock #casasdeshow #awhuuu #underground",
+   "titulo": "A casa do Bob: o quintal de Dona Emma onde cabe o metal do mundo",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tiktok-video/casa-do-bob-rock.mp4"
+   ]
+  },
+  {
+   "id": "materia:casa-do-bob-rock:story",
+   "quando": "2027-01-13T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bob-rock/story.jpg"
+   ]
+  },
+  {
    "id": "materia:zakk-wylde-60-anos:facebook",
    "quando": "2027-01-14T23:58:00-03:00",
    "rede": "facebook",
