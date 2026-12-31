@@ -1572,6 +1572,34 @@
    "em": "2026-12-30T19:59-03:00",
    "quando": "2027-01-01T20:00:00-03:00",
    "sig": "8d742ab036dc"
+  },
+  "materia:92-graus:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b360180bb0f54f22dba57cf",
+   "em": "2026-12-31T04:17-03:00",
+   "quando": "2027-01-01T20:30:00-03:00",
+   "sig": "2b5731246be0"
+  },
+  "materia:92-graus:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b3601815871fb99d5ba3fda",
+   "em": "2026-12-31T04:17-03:00",
+   "quando": "2027-01-01T23:00:00-03:00",
+   "sig": "3b004bd30ae3"
+  },
+  "achado:queen-greatest-hits-cd:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b360182066df54c82ef14a9",
+   "em": "2026-12-31T04:17-03:00",
+   "quando": "2027-01-02T17:00:00-03:00",
+   "sig": "8b8b14ad2acb"
+  },
+  "materia:led-zeppelin-i:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b360182066df54c82ef14d8",
+   "em": "2026-12-31T04:17-03:00",
+   "quando": "2027-01-03T20:00:00-03:00",
+   "sig": "4866b2003754"
   }
  }
 }
