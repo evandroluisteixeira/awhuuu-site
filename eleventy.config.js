@@ -270,7 +270,7 @@ export default function (eleventyConfig) {
     /^[A-Za-z]{2}$/.test(iso || "") ? String.fromCodePoint(...iso.toUpperCase().split("").map((c) => 0x1f1a5 + c.charCodeAt(0))) : "");
   // Discografia que vende: cada disco de estúdio com a página do produto, quando ele existe no cadastro
   eleventyConfig.addFilter("discosQueVendem", (banda, lista) => {
-    const norm = (t) => String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    const norm = (t) => String(t || "").replace("★", "Blackstar").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
       .replace(/\(\d{4}\)/g, " ").replace(/\b(cd|vinil|lp|duplo|remaster(izado)?)\b|[^a-z0-9]+/g, " ").replace(/\s+/g, " ").trim();
     const daBanda = (lista || []).filter((p) => p.banda === banda.slug);
     return (banda.discografia || []).map((d) => {

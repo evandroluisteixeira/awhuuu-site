@@ -3066,5 +3066,181 @@
         ]
       }
     ]
-  }
+  },
+ "david-bowie": {
+  "titulo": "Leve o Bowie pra casa",
+  "chamada": "Oito discos de estúdio, um show de 1983 e uma biografia em quadrinhos: o que o lobo achou à venda com vendedor bem avaliado, do começo elétrico à despedida.",
+  "precos_em": "31/12/2026",
+  "secoes": [
+   {
+    "nome": "Discos de estúdio",
+    "itens": [
+     {
+      "id": "david-bowie-the-man-who-sold-the-world",
+      "nome": "The Man Who Sold the World (1970)",
+      "nota": "Tem a música que o Nirvana tocou no acústico da MTV. A edição se chama Metrobolist: é a mixagem de Tony Visconti lançada em 2020, com o nome que Bowie queria no começo.",
+      "imagem": "https://a-static.mlcdn.com.br/500x500/cd-david-bowie-metrobolist-aka-the-man-who-sold-the-warner-music/xandymusic/6baa8b383ff411f0a2ab42010a480899/f967d2751257e8e6a682595f455fa9e4.jpeg",
+      "ofertas": [
+       {
+        "rotulo": "CD",
+        "preco": "R$ 69,99",
+        "precos_em": "31/12/2026",
+        "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-david-bowie-metrobolist-aka-the-man-who-sold-the-warner-music/p/hb2648e0ha/ms/clro/"
+       }
+      ]
+     },
+     {
+      "id": "david-bowie-ziggy-stardust",
+      "nome": "The Rise and Fall of Ziggy Stardust and the Spiders From Mars (1972)",
+      "nota": "O marciano de cabelo vermelho: Starman, Suffragette City, Rock 'n' Roll Suicide.",
+      "imagem": "https://a-static.mlcdn.com.br/500x500/cd-david-bowie-the-rise-and-fall-of-ziggy-stardust-digifile-importado-lacrado-warner-music/xandymusic/5b9d1aa4dba211f0b58f42010a480d47/0d2b666dc36722a3fc32d4792394e929.jpeg",
+      "ofertas": [
+       {
+        "rotulo": "CD importado, digifile",
+        "preco": "R$ 149,99",
+        "precos_em": "31/12/2026",
+        "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-david-bowie-the-rise-and-fall-of-ziggy-stardust-digifile-importado-lacrado-warner-music/p/fke6cb56dk/ms/comu/"
+       },
+       {
+        "rotulo": "Vinil",
+        "url": "https://www.amazon.com.br/dp/B09Z278TXX?tag=awhuuu-20"
+       }
+      ]
+     },
+     {
+      "id": "david-bowie-aladdin-sane",
+      "nome": "Aladdin Sane (1973)",
+      "nota": "O do raio no rosto, com The Jean Genie e o piano torto de Mike Garson na faixa-título.",
+      "imagem": "https://a-static.mlcdn.com.br/500x500/cd-david-bowie-aladdin-sane-1973-953171-warner-music/xandymusic/ca7f2e543bdd11f0beee42010a480899/6732460a216d760710d7ad30d0cd375c.jpeg",
+      "ofertas": [
+       {
+        "rotulo": "CD",
+        "preco": "R$ 59,99",
+        "preco_pix": "R$ 53,99",
+        "precos_em": "31/12/2026",
+        "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-david-bowie-aladdin-sane-1973-953171-warner-music/p/bhgc41j38j/ms/clro/"
+       }
+      ]
+     },
+     {
+      "id": "david-bowie-diamond-dogs",
+      "nome": "Diamond Dogs (1974)",
+      "nota": "Nasceu da ideia de musicar 1984, de George Orwell, e trouxe Rebel Rebel.",
+      "imagem": "https://a-static.mlcdn.com.br/500x500/cd-david-bowie-diamond-dogs-digifile-importado-lacrado-warner-music/xandymusic/f632b84adba111f0aeb142010a480d47/3f114c97d1725a871e30f837398293cf.jpeg",
+      "ofertas": [
+       {
+        "rotulo": "CD importado, digifile",
+        "preco": "R$ 149,99",
+        "preco_pix": "R$ 134,99",
+        "precos_em": "31/12/2026",
+        "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-david-bowie-diamond-dogs-digifile-importado-lacrado-warner-music/p/fhj967j981/ms/comu/"
+       }
+      ]
+     },
+     {
+      "id": "david-bowie-low",
+      "nome": "Low (1977)",
+      "nota": "Sound and Vision de um lado, quase só instrumental do outro, com Brian Eno. O começo da fase de Berlim.",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mox6z0grpc06c9",
+      "ofertas": [
+       {
+        "rotulo": "Vinil novo, importado da Argentina",
+        "preco": "R$ 250",
+        "precos_em": "31/12/2026",
+        "url": "https://s.shopee.com.br/20yEiqxW5o"
+       }
+      ]
+     },
+     {
+      "id": "david-bowie-hours",
+      "nome": "‘hours…’ (1999)",
+      "nota": "O Bowie de cabelo comprido e voz baixa, de Thursday's Child e Seven.",
+      "imagem": "https://a-static.mlcdn.com.br/500x500/cd-david-bowie-hours-warner-music/xandymusic/a4ed78103ff411f0982842010a480899/85d3290d1468e1e2ee736e127b45c0a8.jpeg",
+      "ofertas": [
+       {
+        "rotulo": "CD",
+        "preco": "R$ 59,99",
+        "preco_pix": "R$ 53,99",
+        "precos_em": "31/12/2026",
+        "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-david-bowie-hours-warner-music/p/cd8ad91290/ms/clro/"
+       }
+      ]
+     },
+     {
+      "id": "david-bowie-the-next-day",
+      "nome": "The Next Day (2013)",
+      "nota": "Dez anos sem disco e, no aniversário de 66, uma música nova sem aviso. O disco veio em março.",
+      "imagem": "https://a-static.mlcdn.com.br/500x500/david-bowie-the-next-day-cd-nacional-sony/xandymusic/41619bb03ff311f0b1ca42010a480899/5fffcb2c1c6c34ba49096fe38c3c4b98.jpeg",
+      "ofertas": [
+       {
+        "rotulo": "CD",
+        "preco": "R$ 49,99",
+        "preco_pix": "R$ 44,99",
+        "precos_em": "31/12/2026",
+        "url": "https://www.magazinevoce.com.br/magazineawhuuu/david-bowie-the-next-day-cd-nacional-sony/p/cj4fhf1c9h/ms/clro/"
+       },
+       {
+        "rotulo": "CD novo, lacrado",
+        "preco": "R$ 50",
+        "precos_em": "31/12/2026",
+        "url": "https://s.shopee.com.br/7pw1foI7Ul"
+       }
+      ]
+     },
+     {
+      "id": "david-bowie-blackstar",
+      "nome": "Blackstar (2016)",
+      "nota": "O último disco, lançado no aniversário de 69 anos, dois dias antes da morte de Bowie.",
+      "imagem": "https://a-static.mlcdn.com.br/500x500/cd-david-bowie-blackstar-sony-music/maiadiscdistribuidoracdsdvs/16031330481/1d387dcc34430cf677fac4c8cd169a67.jpeg",
+      "ofertas": [
+       {
+        "rotulo": "CD",
+        "preco": "R$ 78,90",
+        "precos_em": "31/12/2026",
+        "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-david-bowie-blackstar-sony-music/p/fjhaje0gf5/ms/comu/?seller_id=maiadiscdistribuidoracdsdvs"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "nome": "Ao vivo",
+    "itens": [
+     {
+      "id": "david-bowie-serious-moonlight",
+      "nome": "Serious Moonlight (Live '83)",
+      "nota": "Dois CDs da turnê de Let's Dance, gravados em Vancouver, em 1983.",
+      "imagem": "https://a-static.mlcdn.com.br/500x500/david-bowie-serious-moolight-2-cds-warner-music/xandymusic/b5135f6c3ff311f093f242010a480899/4a5e10faa7415e308c38ea40b411698b.jpeg",
+      "ofertas": [
+       {
+        "rotulo": "CD duplo",
+        "preco": "R$ 78,99",
+        "precos_em": "31/12/2026",
+        "url": "https://www.magazinevoce.com.br/magazineawhuuu/david-bowie-serious-moolight-2-cds-warner-music/p/dag8h853j7/ms/clro/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "nome": "Para ler",
+    "itens": [
+     {
+      "id": "david-bowie-livro-uma-biografia",
+      "nome": "Bowie: uma biografia, de María Hesse e Fran Ruiz",
+      "nota": "A vida dele em quadrinhos, contada em primeira pessoa, com os fatos e as lendas misturados. L&PM, 176 páginas.",
+      "imagem": "https://a-static.mlcdn.com.br/500x500/livro-bowie-uma-biografia-lpm-editores/cliquebooks/988524-2/366ff86549308ef80547b5758514d5b7.jpeg",
+      "ofertas": [
+       {
+        "rotulo": "Livro",
+        "preco": "R$ 79,90",
+        "precos_em": "31/12/2026",
+        "url": "https://www.magazinevoce.com.br/magazineawhuuu/livro-bowie-uma-biografia-lpm-editores/p/kf5ja1jff1/li/ldar/"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
 }
