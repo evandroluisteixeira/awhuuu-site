@@ -3238,6 +3238,19 @@
    "titulo": "Achado do lobo: Raul Seixas — Gita"
   },
   {
+   "id": "bonde:2027-01-01:facebook",
+   "quando": "2027-01-01T12:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "O bonde passa uma vez só. Rock ao vivo neste fim de semana, de 1 a 3/1:\n\nSÁB 2 · Rock Brasil, no Floresta Bar, Fortaleza, 18h\nSÁB 2 · Festa Do Branco Mister | 02/01 — Sábado | Bandas: Old Money & Firebird, no MISTER ROCK IN SAMPA, São Paulo, 19h\nSÁB 2 · Rota Do Rock | Chevette Hatch & Putz Grilla | 02/01 | Rota 677 | 19H, Belo Horizonte, 19h\nSÁB 2 · Primeiro Sábado Do Ano, no Café Central espaço de eventos, Santos, 20h\nSÁB 2 · Mario Vitor e banda interpretam Paul McCartney, no Teatro Brigitte Blair, Rio de Janeiro, 20h30\nDOM 3 · Endorfest - Hidio, Boasorte E Lapso, no Mucha Breja Rock Pub, Santos, 18h30\n\nIngressos e a agenda completa, com filtro por cidade: https://awhuuu.com.br/agenda/\nQual desses tem a sua cara? 🐺\n\n#rockaovivo #agendarock #showderock #fortaleza #saopaulo #belohorizonte #santos #awhuuu",
+   "pasta": "bonde/2027-01-01",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2027-01-01/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2027-01-01/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2027-01-01/03.jpg"
+   ]
+  },
+  {
    "id": "achado:raul-gita:instagram",
    "quando": "2027-01-01T12:00:00-03:00",
    "rede": "instagram",
@@ -3247,6 +3260,31 @@
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/achados/raul-gita.mp4"
    ],
    "capa_ms": 2500
+  },
+  {
+   "id": "bonde:2027-01-01:instagram",
+   "quando": "2027-01-01T12:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "O bonde passa uma vez só. Rock ao vivo neste fim de semana, de 1 a 3/1:\n\nSÁB 2 · Rock Brasil, no Floresta Bar, Fortaleza, 18h\nSÁB 2 · Festa Do Branco Mister | 02/01 — Sábado | Bandas: Old Money & Firebird, no MISTER ROCK IN SAMPA, São Paulo, 19h\nSÁB 2 · Rota Do Rock | Chevette Hatch & Putz Grilla | 02/01 | Rota 677 | 19H, Belo Horizonte, 19h\nSÁB 2 · Primeiro Sábado Do Ano, no Café Central espaço de eventos, Santos, 20h\nSÁB 2 · Mario Vitor e banda interpretam Paul McCartney, no Teatro Brigitte Blair, Rio de Janeiro, 20h30\nDOM 3 · Endorfest - Hidio, Boasorte E Lapso, no Mucha Breja Rock Pub, Santos, 18h30\n\nIngressos e a agenda completa, com filtro por cidade: link na bio.\nQual desses tem a sua cara? 🐺\n\n#rockaovivo #agendarock #showderock #fortaleza #saopaulo #belohorizonte #santos #awhuuu",
+   "pasta": "bonde/2027-01-01",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2027-01-01/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2027-01-01/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/bonde/2027-01-01/03.jpg"
+   ]
+  },
+  {
+   "id": "bonde:2027-01-01:tiktok",
+   "quando": "2027-01-01T12:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Último Bonde: rock ao vivo de 1 a 3/1 🐺 Agenda completa no link da bio. #rockaovivo #agendarock #showderock #fortaleza #saopaulo #belohorizonte #santos #awhuuu",
+   "pasta": "bonde/2027-01-01",
+   "titulo": "Último Bonde de 1 a 3/1",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tiktok-video/bonde-2027-01-01.mp4"
+   ]
   },
   {
    "id": "achado:raul-gita:tiktok",
