@@ -1,6 +1,6 @@
 {
  "_leia": "Gravado sozinho por scripts/garimpo.py (GitHub Actions, segunda e quinta). Não editar à mão: para tirar um produto, ponha o id ou um trecho do link em garimpo_vetos.json.",
- "gerado_em": "2026-12-28",
+ "gerado_em": "2026-12-31",
  "regras": {
   "nota_vendedor_min": 4.1,
   "vendas_vendedor_min": 500,
@@ -33,7 +33,7 @@
       "preco_pix": "R$ 71,09",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-1980-remastered-digipack-warner/p/hfjd1c74j1/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -47,19 +47,31 @@
     "disco": "Killers",
     "ano": "1981",
     "nome": "Killers (1981)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-iron-maiden-killers-enhanced-cd-emi-music/xandymusic/eb902bc43b3e11f0bfff42010a480899/a71683f1b36817230bafa9da90c21905.jpeg",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-iron-maiden-killers-acrilico-emi/maiadiscdistribuidoracdsdvs/14867890279/4e4a696f92faa322399bee21cd082e9e.jpeg",
     "ofertas": [
      {
       "rotulo": "CD",
-      "preco": "R$ 78,99",
-      "preco_pix": "R$ 71,09",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-killers-enhanced-cd-emi-music/p/cdck597kjd/ms/clro/",
+      "preco": "R$ 57,86",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-killers-acrilico-emi/p/gb9993753g/li/ldar/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
-      "vendedor": "xandymusic",
+      "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
-      "anuncio": "Cd iron maiden - killers - enhanced cd"
+      "anuncio": "CD Iron Maiden - Killers (ACRILICO)"
+     },
+     {
+      "rotulo": "Vinil",
+      "preco": "R$ 490,00",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-iron-maiden-killers-importado-parlophone/p/gd96k9c930/ms/heme/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "Lp Iron Maiden  Killers (Importado)"
      }
     ]
    },
@@ -77,7 +89,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-the-number-of-the-beast-acrilico-warner-music/p/df100344g9/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -99,7 +111,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-piece-of-mind-acrilico-emi/p/gb785k6b26/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -121,11 +133,23 @@
       "preco_pix": "R$ 71,09",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-powerslave-remastered-digipack-warner/p/jd3fbacbfb/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
       "anuncio": "CD Iron Maiden Powerslave REMASTERED Digipack - WARNER"
+     },
+     {
+      "rotulo": "Vinil",
+      "preco": "R$ 428,14",
+      "preco_pix": "R$ 396,75",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-iron-maiden-bmg-powerslave-180-g-remaster-2015/p/hd60d085f2/ms/heme/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "nocnocestadosunidos",
+      "nota_vendedor": 4.1,
+      "anuncio": "LP Iron Maiden BMG Powerslave 180 g (Remaster 2015)"
      }
     ]
    },
@@ -135,19 +159,19 @@
     "disco": "Somewhere in Time",
     "ano": "1986",
     "nome": "Somewhere in Time (1986)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-iron-maiden-somewhere-in-time-remastered-digipack-warner-warner-music/xandymusic/a79401963b4011f0952542010a480899/9012f099f8b510f06106660b9527692b.jpeg",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-iron-maiden-somewhere-in-time-acrilico-warner/maiadiscdistribuidoracdsdvs/14867938851/3ac1a5b68f3ec014c3caf225fb4bb0bd.jpeg",
     "ofertas": [
      {
       "rotulo": "CD",
-      "preco": "R$ 78,99",
-      "preco_pix": "R$ 71,09",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-somewhere-in-time-remastered-digipack-warner-warner-music/p/fa5fe926b3/ms/clro/",
+      "preco": "R$ 59,90",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-somewhere-in-time-acrilico-warner/p/eg49jj6e27/li/llit/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
-      "vendedor": "xandymusic",
+      "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
-      "anuncio": "CD Iron Maiden Somewhere In Time Remastered Digipack - WARNER"
+      "anuncio": "Cd Iron Maiden - Somewhere In Time (Acrilico)"
      }
     ]
    },
@@ -157,19 +181,19 @@
     "disco": "Seventh Son of a Seventh Son",
     "ano": "1988",
     "nome": "Seventh Son of a Seventh Son (1988)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-iron-maiden-seventh-son-of-a-seventh-son-remastered-2015-digipack-lacrado-warner-music/xandymusic/a41dd9f03b4111f084d842010a480899/e45d97f6a2a10a5b2e63f2c7a7eb3700.jpeg",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-iron-maiden-seventh-son-of-a-seventh-son-acrilico-emi/maiadiscdistribuidoracdsdvs/14867689003/6448cc789ac74fa3537a235294f752f3.jpeg",
     "ofertas": [
      {
       "rotulo": "CD",
-      "preco": "R$ 99,99",
-      "preco_pix": "R$ 76,49",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-seventh-son-of-a-seventh-son-remastered-2015-digipack-lacrado-warner-music/p/bdf8fbh88d/ms/clro/",
+      "preco": "R$ 62,21",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-seventh-son-of-a-seventh-son-acrilico-emi/p/ka20j3dd5c/li/lhgr/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
-      "vendedor": "xandymusic",
+      "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
-      "anuncio": "CD Iron Maiden / Seventh Son Of A Seventh Son Remastered 2015 / DIGIPACK / LACRADO"
+      "anuncio": "CD Iron Maiden - Seventh Son Of A Seventh Son (acrílico)"
      }
     ]
    },
@@ -187,7 +211,7 @@
       "preco_pix": "R$ 76,49",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-no-prayer-for-the-dying-remastered-digipack-warner/p/hh94j81k1d/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -209,7 +233,7 @@
       "preco_pix": "R$ 71,09",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-virtual-xi-remastered-digipack-warner/p/be630k9dbd/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -231,7 +255,7 @@
       "preco_pix": "R$ 76,49",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-brave-new-world-remastered-digipack-warner-warner-music/p/cgbkabbfc2/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -253,7 +277,7 @@
       "preco_pix": "R$ 71,09",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-dance-of-death-remastered-digipack-warner/p/kbkj61f0d5/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -275,7 +299,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-the-final-frontier-acrilico-warner-music/p/hjf7k8cf7d/ms/heme/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -297,7 +321,7 @@
       "preco_pix": "R$ 71,09",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-the-book-of-souls-duplo-remastered-digipack-warner/p/cgd8f4g344/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -319,7 +343,7 @@
       "preco_pix": "R$ 62,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-iron-maiden-senjutsu-cd-duplo-warner-music/p/hjek95h09f/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -343,7 +367,7 @@
       "preco_pix": "R$ 116,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-duplo-kiss-destroyer-45th-anniversary-edicao-deluxe-estojo-digipack-luxo-lacrado-universal-music/p/gggcfdk0d4/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -365,7 +389,7 @@
       "preco_pix": "R$ 134,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-kiss-love-gun-cd-remastered-version-estojo-acrilico-importado-lacrado-universal-music/p/ha77kk24de/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -379,27 +403,27 @@
     "disco": "Creatures of the Night",
     "ano": "1982",
     "nome": "Creatures of the Night (1982)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-kiss-creatures-of-the-night-40th-anniv-2022-remaster-estojo-acrilico-imp-lacrado-universal-music/xandymusic/147e38763af111f0bac042010a480899/6f3fa6795f90ef97f68059fe726d237a.jpeg",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-kiss-creatures-of-the-night-importado-casablanca/maiadiscdistribuidoracdsdvs/299353/2c66e0e7bb8a1411cd8e9093545c5296.jpeg",
     "ofertas": [
      {
       "rotulo": "CD",
-      "preco": "R$ 149,99",
-      "preco_pix": "R$ 134,99",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-kiss-creatures-of-the-night-40th-anniv-2022-remaster-estojo-acrilico-imp-lacrado-universal-music/p/bb8f14373c/ms/clro/",
+      "preco": "R$ 78,90",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-kiss-creatures-of-the-night-importado-casablanca/p/hh9ka3g476/li/ldar/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
-      "vendedor": "xandymusic",
+      "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
-      "anuncio": "CD Kiss / Creatures Of The Night 40th Anniv. 2022 Remaster / ESTOJO ACRÍLICO / Imp. / LACRADO"
+      "anuncio": "CD Kiss  Creatures Of The Night (importado)"
      },
      {
       "rotulo": "Vinil",
-      "preco": "R$ 428,31",
-      "preco_pix": "R$ 385,92",
+      "preco": "R$ 427,57",
+      "preco_pix": "R$ 385,25",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-de-vinil-kiss-creatures-of-the-night-edicao-do-40o-aniversario-universal-music-group/p/jfb8ga6eej/ms/haro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "nocnocestadosunidos",
       "nota_vendedor": 4.1,
@@ -423,7 +447,7 @@
       "preco_pix": "R$ 89,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-duplo-nirvana-nevermind-30th-anniversary-edition-2cd/p/be49k1e30f/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -433,24 +457,571 @@
    }
   ],
   "against-me": [],
-  "alice-in-chains": [],
+  "alice-in-chains": [
+   {
+    "id": "alice-in-chains-dirt",
+    "banda": "alice-in-chains",
+    "disco": "Dirt",
+    "ano": "1992",
+    "nome": "Dirt (1992)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-alice-in-chains-dirt-columbia/maiadiscdistribuidoracdsdvs/312026/f238d07d7a40a0ffed2063595663e4c4.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 78,90",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-alice-in-chains-dirt-columbia/p/bg7g9gcfk3/li/libi/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "CD - Alice In Chains  Dirt"
+     }
+    ]
+   }
+  ],
   "alien-weaponry": [],
-  "angra": [],
+  "angra": [
+   {
+    "id": "angra-cycles-of-pain",
+    "banda": "angra",
+    "disco": "Cycles of Pain",
+    "ano": "2023",
+    "nome": "Cycles of Pain (2023)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/lp-angra-cycles-of-pain-lp-duplo-novo-vinil-voice-music/maiadiscdistribuidoracdsdvs/287846/70ef092f353ba04c27a7f8dae4cd903d.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "Vinil",
+      "preco": "R$ 542,00",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-angra-cycles-of-pain-lp-duplo-novo-vinil-voice-music/p/kfdfjfa097/ms/rnri/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "LP Angra - Cycles Of Pain (Lp Duplo Novo) Vinil"
+     }
+    ]
+   }
+  ],
   "arandu-arakuaa": [],
-  "arch-enemy": [],
+  "arch-enemy": [
+   {
+    "id": "arch-enemy-will-to-power",
+    "banda": "arch-enemy",
+    "disco": "Will to Power",
+    "ano": "2017",
+    "nome": "Will to Power (2017)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-arch-enemy-will-to-power-voice/maiadiscdistribuidoracdsdvs/14867611195/9e75e45a413d4a68221feb4bc5a6caaa.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 78,90",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-arch-enemy-will-to-power-voice/p/ch9cfe0k9c/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "Cd arch enemy - will to power"
+     }
+    ]
+   }
+  ],
   "bad-brains": [],
   "barao-vermelho": [],
-  "the-beatles": [],
+  "the-beatles": [
+   {
+    "id": "the-beatles-with-the-beatles",
+    "banda": "the-beatles",
+    "disco": "With the Beatles",
+    "ano": "1963",
+    "nome": "With the Beatles (1963)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/the-beatles-with-the-beatles-cd-parlophone/xandymusic/1db7efa03eec11f08b3742010a480899/bcd4aa6219692261b5eb2cf164a4c626.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 49,99",
+      "preco_pix": "R$ 44,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/the-beatles-with-the-beatles-cd-parlophone/p/ck315c686g/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 5,
+      "anuncio": "The beatles with the beatles cd - PARLOPHONE"
+     }
+    ]
+   },
+   {
+    "id": "the-beatles-beatles-for-sale",
+    "banda": "the-beatles",
+    "disco": "Beatles for Sale",
+    "ano": "1964",
+    "nome": "Beatles for Sale (1964)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/lp-the-beatles-beatles-for-sale-novo/nocnocestadosunidos/buybox-cpb0041kw076/0ba1872c16c69d55ea4d8cda7ce783c3.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "Vinil",
+      "preco": "R$ 397,10",
+      "preco_pix": "R$ 368,00",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-the-beatles-beatles-for-sale-novo/p/dea04fcej5/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "nocnocestadosunidos",
+      "nota_vendedor": 4.1,
+      "anuncio": "LP The Beatles Beatles For Sale Novo"
+     }
+    ]
+   },
+   {
+    "id": "the-beatles-help",
+    "banda": "the-beatles",
+    "disco": "Help!",
+    "ano": "1965",
+    "nome": "Help! (1965)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-the-beatles-help-digipack-universal-music/maiadiscdistribuidoracdsdvs/15959429922/bd53964080757abd51469e15f64aad01.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 110,00",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-beatles-help-digipack-universal-music/p/ge79g8h5a2/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "Cd The Beatles  Help! (Digipack)"
+     }
+    ]
+   },
+   {
+    "id": "the-beatles-rubber-soul",
+    "banda": "the-beatles",
+    "disco": "Rubber Soul",
+    "ano": "1965",
+    "nome": "Rubber Soul (1965)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/vinil-the-beatles-rubber-soul-180g-novo/nocnocestadosunidos/buybox-cpb07pxrgy6k/b01907666528d9245fb321ab729bab09.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "Vinil",
+      "preco": "R$ 580,35",
+      "preco_pix": "R$ 546,25",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-the-beatles-rubber-soul-180g-novo/p/ha40ecafg2/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "nocnocestadosunidos",
+      "nota_vendedor": 4.1,
+      "anuncio": "Vinil The Beatles Rubber Soul 180g Novo"
+     }
+    ]
+   },
+   {
+    "id": "the-beatles-yellow-submarine",
+    "banda": "the-beatles",
+    "disco": "Yellow Submarine",
+    "ano": "1969",
+    "nome": "Yellow Submarine (1969)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-the-beatles-yellow-submarine-songtrack-digipack-universal-music/maiadiscdistribuidoracdsdvs/15959432593/1b52b6344c505587f9ba2dfcdbd5e986.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 69,90",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-beatles-yellow-submarine-songtrack-digipack-universal-music/p/jgf891ehd2/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "Cd The Beatles  Yellow Submarine Songtrack (Digipack)"
+     }
+    ]
+   },
+   {
+    "id": "the-beatles-abbey-road",
+    "banda": "the-beatles",
+    "disco": "Abbey Road",
+    "ano": "1969",
+    "nome": "Abbey Road (1969)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/vinil-lp-laugit-the-beatles-abbey-road/nocnocestadosunidos/buybox-cpb00b8ww9lm/942acde34db17f31954278052d666a48.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "Vinil",
+      "preco": "R$ 363,11",
+      "preco_pix": "R$ 339,25",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-lp-laugit-the-beatles-abbey-road/p/je8c85jcfb/de/qdec/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "nocnocestadosunidos",
+      "nota_vendedor": 4.1,
+      "anuncio": "Vinil LP LAUGIT The Beatles Abbey Road"
+     }
+    ]
+   },
+   {
+    "id": "the-beatles-let-it-be",
+    "banda": "the-beatles",
+    "disco": "Let It Be",
+    "ano": "1970",
+    "nome": "Let It Be (1970)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/the-beatles-let-it-be-cd-parlophone/xandymusic/395f1a4e3eec11f0949342010a480899/c2d1c4f851f32ac95322a254fdd40792.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 49,99",
+      "preco_pix": "R$ 44,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/the-beatles-let-it-be-cd-parlophone/p/aj79ag947b/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 5,
+      "anuncio": "The beatles let it be cd - PARLOPHONE"
+     }
+    ]
+   }
+  ],
   "big-mama-thornton": [],
   "bikini-kill": [],
-  "black-sabbath": [],
+  "black-sabbath": [
+   {
+    "id": "black-sabbath-black-sabbath",
+    "banda": "black-sabbath",
+    "disco": "Black Sabbath",
+    "ano": "1970",
+    "nome": "Black Sabbath (1970)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-black-sabbath-1970-1-voice-music/xandymusic/ff2218783eef11f089fd42010a480899/26ac8f10083016b929f641860f99c1c9.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 49,99",
+      "preco_pix": "R$ 44,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-1970-1-voice-music/p/ge421k7f63/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 5,
+      "anuncio": "CD Black Sabbath - 1970 - 1"
+     }
+    ]
+   },
+   {
+    "id": "black-sabbath-paranoid",
+    "banda": "black-sabbath",
+    "disco": "Paranoid",
+    "ano": "1970",
+    "nome": "Paranoid (1970)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/lp-de-vinil-black-sabbath-paranoid-hard-rock/nocnocestadosunidos/buybox-cpb01h2rowbg/403da86e8b5d57ee383a9a263f18fdae.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "Vinil",
+      "preco": "R$ 339,71",
+      "preco_pix": "R$ 310,50",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-de-vinil-black-sabbath-paranoid-hard-rock/p/kfa51549fd/ms/heme/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "nocnocestadosunidos",
+      "nota_vendedor": 4.1,
+      "anuncio": "LP de Vinil Black Sabbath Paranoid Hard Rock"
+     }
+    ]
+   },
+   {
+    "id": "black-sabbath-master-of-reality",
+    "banda": "black-sabbath",
+    "disco": "Master of Reality",
+    "ano": "1971",
+    "nome": "Master of Reality (1971)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/lp-de-vinil-black-sabbath-master-of-reality/nocnocestadosunidos/buybox-cpb01h2rowfc/e1c11809d589fcc45f2388cf18cc408c.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "Vinil",
+      "preco": "R$ 337,24",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-de-vinil-black-sabbath-master-of-reality/p/fkfd64jah2/ms/heme/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "nocnocestadosunidos",
+      "nota_vendedor": 4.1,
+      "anuncio": "LP de vinil Black Sabbath Master of Reality"
+     }
+    ]
+   },
+   {
+    "id": "black-sabbath-vol-4",
+    "banda": "black-sabbath",
+    "disco": "Vol. 4",
+    "ano": "1972",
+    "nome": "Vol. 4 (1972)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-black-sabbath-vol-4-1/xandymusic/e6426f2e3eef11f0904842010a480899/616a7f983489caf62889f5ed34c3d923.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 59,99",
+      "preco_pix": "R$ 53,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-vol-4-1/p/ab4c3f3d65/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 5,
+      "anuncio": "CD Black Sabbath - Vol 4 - 1"
+     },
+     {
+      "rotulo": "Vinil",
+      "preco": "R$ 695,52",
+      "preco_pix": "R$ 655,50",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-earmark-black-sabbath-vol-4/p/de7bff367c/ms/heme/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "nocnocestadosunidos",
+      "nota_vendedor": 4.1,
+      "anuncio": "Vinil Earmark Black Sabbath Vol. 4"
+     }
+    ]
+   },
+   {
+    "id": "black-sabbath-sabbath-bloody-sabbath",
+    "banda": "black-sabbath",
+    "disco": "Sabbath Bloody Sabbath",
+    "ano": "1973",
+    "nome": "Sabbath Bloody Sabbath (1973)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-black-sabbath-sabbath-bloody-sabbath-slipcase-voice/maiadiscdistribuidoracdsdvs/14867589983/3796374e29450852fc9c8e20bf4abd66.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 75,00",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-sabbath-bloody-sabbath-slipcase-voice/p/kjjh5d547a/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "Cd - black sabbath - sabbath bloody sabbath (slipcase)"
+     }
+    ]
+   },
+   {
+    "id": "black-sabbath-sabotage",
+    "banda": "black-sabbath",
+    "disco": "Sabotage",
+    "ano": "1975",
+    "nome": "Sabotage (1975)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-black-sabbath-sabotage-voice/maiadiscdistribuidoracdsdvs/14867629803/96103c695729f190e8255bdebcd767e5.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 78,90",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-sabotage-voice/p/bkh7ggg6hj/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "Cd black sabbath - sabotage"
+     }
+    ]
+   },
+   {
+    "id": "black-sabbath-mob-rules",
+    "banda": "black-sabbath",
+    "disco": "Mob Rules",
+    "ano": "1981",
+    "nome": "Mob Rules (1981)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/black-sabbath-mob-rules-cd-acrilico-voice/maiadiscdistribuidoracdsdvs/14867868269/58655510cb22bc392892d2164600ec87.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 94,11",
+      "preco_pix": "R$ 78,90",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/black-sabbath-mob-rules-cd-acrilico-voice/p/ab818ej9c3/ms/heme/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "Black sabbath - mob rules cd acrilico"
+     }
+    ]
+   },
+   {
+    "id": "black-sabbath-headless-cross",
+    "banda": "black-sabbath",
+    "disco": "Headless Cross",
+    "ano": "1989",
+    "nome": "Headless Cross (1989)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-black-sabbath-headless-cross-2024-remaster-importado-bmg-music/xandymusic/2d22f14e3b1111f0a7b042010a480899/08842698e81afde6b50ba1fa629fb8e5.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 149,99",
+      "preco_pix": "R$ 134,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-headless-cross-2024-remaster-importado-bmg-music/p/kjgf07chh3/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 5,
+      "anuncio": "CD Black Sabbath - Headless Cross (2024 remaster) - Importado"
+     }
+    ]
+   },
+   {
+    "id": "black-sabbath-dehumanizer",
+    "banda": "black-sabbath",
+    "disco": "Dehumanizer",
+    "ano": "1992",
+    "nome": "Dehumanizer (1992)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-black-sabbath-dehumanizer-acrilico-universal-music/maiadiscdistribuidoracdsdvs/19483/e4f286ccf06f18a60df7f67d04c16d5e.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 69,90",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-black-sabbath-dehumanizer-acrilico-universal-music/p/bg57f49c4h/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "CD Black Sabbath  Dehumanizer (ACRILICO)"
+     }
+    ]
+   },
+   {
+    "id": "black-sabbath-cross-purposes",
+    "banda": "black-sabbath",
+    "disco": "Cross Purposes",
+    "ano": "1994",
+    "nome": "Cross Purposes (1994)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/black-sabbath-cd-cross-purposes-i-r-s/casacultura/077771322228/196e928a7298d35c4d1ba763cf21eccd.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 49,90",
+      "preco_pix": "R$ 44,91",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/black-sabbath-cd-cross-purposes-i-r-s/p/chc275k3eg/ms/heme/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "Casa & Cultura",
+      "nota_vendedor": 5,
+      "anuncio": "Black Sabbath CD Cross Purposes"
+     }
+    ]
+   }
+  ],
   "bo-diddley": [],
-  "cazuza": [],
+  "cazuza": [
+   {
+    "id": "cazuza-so-se-for-a-dois",
+    "banda": "cazuza",
+    "disco": "Só Se For a Dois",
+    "ano": "1987",
+    "nome": "Só Se For a Dois (1987)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-cazuza-so-se-for-a-dois-fan-box-universal-music/maiadiscdistribuidoracdsdvs/294638/94c58f76ef347c33719311682f7dacaf.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 150,00",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-cazuza-so-se-for-a-dois-fan-box-universal-music/p/jhb2ad7e81/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "CD Cazuza - Só Se For a Dois ( Fan Box )"
+     }
+    ]
+   },
+   {
+    "id": "cazuza-ideologia",
+    "banda": "cazuza",
+    "disco": "Ideologia",
+    "ano": "1988",
+    "nome": "Ideologia (1988)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-cazuza-ideologia-fan-box-universal-music/maiadiscdistribuidoracdsdvs/294634/a522a160140ac4e3795303763d6bec02.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 150,00",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-cazuza-ideologia-fan-box-universal-music/p/ed0j8c9a75/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "CD Cazuza - Ideologia  ( Fan Box )"
+     }
+    ]
+   }
+  ],
   "chuck-berry": [],
   "the-clash": [],
   "crypta": [],
   "the-cure": [],
-  "colera": [],
+  "colera": [
+   {
+    "id": "colera-tente-mudar-o-amanha",
+    "banda": "colera",
+    "disco": "Tente Mudar o Amanhã",
+    "ano": "1985",
+    "nome": "Tente Mudar o Amanhã (1985)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-colera-tente-mudar-o-amanha-voice-music/maiadiscdistribuidoracdsdvs/55402/1e334a7df4c748ac887f5174a5f657ed.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 42,90",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-colera-tente-mudar-o-amanha-voice-music/p/hb2b1e7g9j/ms/trso/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "Cd - Cólera  Tente Mudar O Amanhã"
+     }
+    ]
+   },
+   {
+    "id": "colera-verde-nao-devaste",
+    "banda": "colera",
+    "disco": "Verde, Não Devaste!",
+    "ano": "1989",
+    "nome": "Verde, Não Devaste! (1989)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-colera-verde-nao-devaste-voice-music/maiadiscdistribuidoracdsdvs/79386/175215a4e8319ee42f7ebcf60428bda1.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 42,90",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-colera-verde-nao-devaste-voice-music/p/adg187fccd/ms/trso/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "Cd - Cólera  Verde, Não Devaste!"
+     }
+    ]
+   }
+  ],
   "david-bowie": [
    {
     "id": "david-bowie-aladdin-sane",
@@ -466,7 +1037,7 @@
       "preco_pix": "R$ 53,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-david-bowie-aladdin-sane-1973-953171-warner-music/p/bhgc41j38j/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -488,7 +1059,7 @@
       "preco_pix": "R$ 134,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-david-bowie-diamond-dogs-digifile-importado-lacrado-warner-music/p/fhj967j981/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -510,7 +1081,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-david-bowie-brian-eno-heroes-low-symphonies-duplo-universal-music/p/adadc0g5h0/ms/forr/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -532,7 +1103,7 @@
       "preco_pix": "R$ 53,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-david-bowie-hours-warner-music/p/cd8ad91290/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -554,7 +1125,7 @@
       "preco_pix": "R$ 44,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/david-bowie-the-next-day-cd-nacional-sony/p/cj4fhf1c9h/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -578,7 +1149,7 @@
       "preco_pix": "R$ 76,49",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-deep-purple-fireball-25th-anniversary-edition-estojo-acrilico-com-slipcase-lacrado-wikimetal/p/ag55ak036j/et/brpy/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -600,33 +1171,11 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-deep-purple-machine-head-universal-music/p/ej047ajbh7/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
       "anuncio": "CD Deep Purple  Machine Head"
-     }
-    ]
-   },
-   {
-    "id": "deep-purple-the-book-of-taliesyn",
-    "banda": "deep-purple",
-    "disco": "The Book of Taliesyn",
-    "ano": "1968",
-    "nome": "The Book of Taliesyn (1968)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/lp-deep-purple-the-book-of-taliesyn-importado-capa-dupla-parlophone/maiadiscdistribuidoracdsdvs/319952/46b0300314b2fabe49fa9fc0002b6c53.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "Vinil",
-      "preco": "R$ 490,00",
-      "preco_pix": "",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-deep-purple-the-book-of-taliesyn-importado-capa-dupla-parlophone/p/kkhe6g4738/ms/sorb/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "DOIS AMIGOS CDS",
-      "nota_vendedor": 5,
-      "anuncio": "Lp Deep Purple  The Book Of Taliesyn (Importado) Capa Dupla"
      }
     ]
    }
@@ -646,7 +1195,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-elvis-presley-elvis-sings-digifile-sony-music/p/cbc678gjj1/li/ldar/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -658,6 +1207,28 @@
   "europe": [],
   "fishbone": [],
   "foo-fighters": [
+   {
+    "id": "foo-fighters-the-colour-and-the-shape",
+    "banda": "foo-fighters",
+    "disco": "The Colour and the Shape",
+    "ano": "1997",
+    "nome": "The Colour and the Shape (1997)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/album-em-vinil-foo-fighters-the-colour-and-the-shape-duplo-marca-propria/nocnocestadosunidos/buybox-cpb0d3rmhkpn/15b3d61cd499645a6d8b7488216e5514.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "Vinil",
+      "preco": "R$ 658,78",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/album-em-vinil-foo-fighters-the-colour-and-the-shape-duplo-marca-propria/p/gbkd302hbb/ms/rnri/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "nocnocestadosunidos",
+      "nota_vendedor": 4.1,
+      "anuncio": "Álbum em vinil Foo Fighters The Colour and The Shape duplo"
+     }
+    ]
+   },
    {
     "id": "foo-fighters-concrete-and-gold",
     "banda": "foo-fighters",
@@ -672,7 +1243,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-foo-fighters-concrete-and-gold-digipack-sony/p/ek70k1dd39/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -694,7 +1265,7 @@
       "preco_pix": "R$ 44,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-foo-fighters-medicine-at-midnight-sony-music/p/cakajggfef/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -718,11 +1289,33 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-gilberto-gil-expresso-2222-universal-music/p/da2ha159c6/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
       "anuncio": "CD Gilberto Gil  Expresso 2222"
+     }
+    ]
+   },
+   {
+    "id": "gilberto-gil-um-banda-um",
+    "banda": "gilberto-gil",
+    "disco": "Um Banda Um",
+    "ano": "1982",
+    "nome": "Um Banda Um (1982)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-gilberto-gil-um-banda-um-estojo-acrilico-lacrado-warner-music/xandymusic/5c77089e3f4011f0840142010a480899/ac04b9e2f18d50ef8a635ece0f7c494f.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 59,99",
+      "preco_pix": "R$ 53,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-gilberto-gil-um-banda-um-estojo-acrilico-lacrado-warner-music/p/kd6hj4egaa/ms/mspp/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 5,
+      "anuncio": "Cd gilberto gil / um banda um / estojo acrílico / lacrado"
      }
     ]
    },
@@ -740,7 +1333,7 @@
       "preco_pix": "R$ 35,91",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/gilberto-gil-milton-nascimento-cd-gil-milton-warner-music/p/kecgj2ghk2/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "Casa & Cultura",
       "nota_vendedor": 5,
@@ -762,11 +1355,33 @@
       "preco_pix": "R$ 53,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-gilberto-gil-kaya-n-gan-daya-remasterizad-warner-music/p/ajdj3j35bb/ms/msmp/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
       "anuncio": "Cd Gilberto Gil - Kaya N'gan Daya - Remasterizad - Warner Music"
+     }
+    ]
+   },
+   {
+    "id": "gilberto-gil-ok-ok-ok",
+    "banda": "gilberto-gil",
+    "disco": "OK OK OK",
+    "ano": "2018",
+    "nome": "OK OK OK (2018)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/gilberto-gil-ok-ok-ok-cd-2018-sarapu/maiadiscdistribuidoracdsdvs/14867731674/4e6b52574c659a0440186b338e136835.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 75,00",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/gilberto-gil-ok-ok-ok-cd-2018-sarapu/p/jejedac589/li/lltj/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "Gilberto gil - ok ok ok (cd) 2018"
      }
     ]
    }
@@ -786,7 +1401,7 @@
       "preco_pix": "R$ 76,49",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-gojira-fortitude-estojo-acrilico-lacrado-warner-music/p/beh51jk797/ms/mspp/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -810,7 +1425,7 @@
       "preco_pix": "R$ 44,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-inocentes-panico-em-sp-edicao-35-anos-1986-2021-warner-music/p/ebhc4fb82b/ms/mspp/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -838,7 +1453,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-judas-priest-sad-wings-of-destiny-voice-music/p/dj8g103dc7/li/ldar/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -860,7 +1475,7 @@
       "preco_pix": "R$ 50,00",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-judas-priest-british-steel-sony-music/p/dbd17200ej/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -882,7 +1497,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-judas-priest-defenders-of-the-faith-sony-music/p/jhca9bfkc5/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -904,33 +1519,11 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-judas-priest-invincible-shield-acrilico-importado-sony-music/p/dhkffk328j/li/ldar/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
       "anuncio": "Cd Judas Priest  Invincible Shield (acrilico) Importado"
-     }
-    ]
-   },
-   {
-    "id": "judas-priest-firepower",
-    "banda": "judas-priest",
-    "disco": "Firepower",
-    "ano": "2018",
-    "nome": "Firepower (2018)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-judas-priest-firepower-sony-music/maiadiscdistribuidoracdsdvs/136461/80ce28ceb11282c4c88229383966dd03.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 78,90",
-      "preco_pix": "",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-judas-priest-firepower-sony-music/p/hj77423961/li/ldar/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "DOIS AMIGOS CDS",
-      "nota_vendedor": 5,
-      "anuncio": "CD Judas Priest  Firepower"
      }
     ]
    }
@@ -950,7 +1543,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-led-zeppelin-led-zeppelin-ii-acrilico-warner/p/df08jgdc0b/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -969,26 +1562,14 @@
      {
       "rotulo": "CD",
       "preco": "R$ 49,99",
-      "preco_pix": "",
+      "preco_pix": "R$ 44,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/led-zeppelin-iii-cd-warner-music/p/ajecdfg1f3/li/ldar/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
       "anuncio": "Led zeppelin iii cd - WARNER MUSIC"
-     },
-     {
-      "rotulo": "Vinil",
-      "preco": "R$ 677,61",
-      "preco_pix": "R$ 622,08",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/album-de-vinil-led-zeppelin-iii-edicao-deluxe-remasterizacao-de-2014-rhino/p/fkdgc00775/sa/suom/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-28",
-      "origem": "garimpo",
-      "vendedor": "nocnocestadosunidos",
-      "nota_vendedor": 4.1,
-      "anuncio": "Álbum de vinil Led Zeppelin III (Edição Deluxe) Remasterização de 2014"
      }
     ]
    },
@@ -1006,7 +1587,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-led-zeppelin-led-zeppelin-iv-warner/p/hhf7eedfa3/ms/rnri/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -1028,7 +1609,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/led-zeppelin-physical-graffiti-2-cds-acrilico-warner/p/cfj11dabe9/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -1036,11 +1617,11 @@
      },
      {
       "rotulo": "Vinil",
-      "preco": "R$ 469,96",
-      "preco_pix": "",
+      "preco": "R$ 469,14",
+      "preco_pix": "R$ 442,75",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/album-de-vinil-led-zeppelin-physical-graffiti-remasterizacao-de-2015/p/ac0ed99df4/ms/sorb/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "nocnocestadosunidos",
       "nota_vendedor": 4.1,
@@ -1064,7 +1645,7 @@
       "preco_pix": "R$ 44,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/legiao-urbana-que-pais-e-este-cd-digipack-emi-music/p/ca34536fke/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -1092,23 +1673,11 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-metallica-master-of-puppets-acrilico-univer/p/kcceeac7hf/li/ldar/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
       "anuncio": "Cd metallica - master of puppets (acrílico)"
-     },
-     {
-      "rotulo": "Vinil",
-      "preco": "R$ 323,31",
-      "preco_pix": "R$ 299,52",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-lp-blackened-recordings-master-of-puppets-metallica/p/jdh4djfd6j/md/cfma/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-28",
-      "origem": "garimpo",
-      "vendedor": "nocnocestadosunidos",
-      "nota_vendedor": 4.1,
-      "anuncio": "Vinil LP Blackened Recordings Master of Puppets Metallica"
      }
     ]
    },
@@ -1126,11 +1695,23 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/metallica-and-justice-for-all-cd-univer/p/hbjg552a68/li/ldar/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
       "anuncio": "Metallica - and justice for all - cd"
+     },
+     {
+      "rotulo": "Vinil",
+      "preco": "R$ 404,80",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-lp-warner-music-metallica-and-justice-for-all-warner-music-international/p/afa4k06cjj/ud/canc/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "nocnocestadosunidos",
+      "nota_vendedor": 4.1,
+      "anuncio": "Vinil LP Warner Music Metallica ...And Justice For All"
      }
     ]
    },
@@ -1148,7 +1729,7 @@
       "preco_pix": "R$ 71,09",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-metallica-1991-estojo-acrilico-tiragem-cf-universal-music/p/je97b99e8j/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -1170,7 +1751,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/metallica-reload-lp-duplo-double-vinyl-2lp-importado-universal-music/p/jaefbd66cf/ms/heme/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -1192,7 +1773,7 @@
       "preco_pix": "R$ 44,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-metallica-st-anger-2003-1/p/ga7hadj2b3/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -1216,7 +1797,7 @@
       "preco_pix": "R$ 76,49",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-motorhead-on-parole-estojo-acrilico-com-slipcase-lacrado-bmg-music/p/gb0h43da86/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -1238,7 +1819,7 @@
       "preco_pix": "R$ 134,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-motorhead-ace-of-spades-2cd-estojo-adigipack-com-etiqueta-frontal-importado-bmg-music/p/aecdd6aage/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -1260,7 +1841,7 @@
       "preco_pix": "R$ 69,90",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-motorhead-bastards-hellion-records/p/ggajjdhh5h/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -1282,7 +1863,7 @@
       "preco_pix": "R$ 76,49",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-motorhead-sacrifice-bmg-rights/p/ff7jhf9006/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -1304,7 +1885,7 @@
       "preco_pix": "R$ 76,49",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-motorhead-overnight-sensation-bmg-rights/p/bgeb714j9g/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -1326,7 +1907,7 @@
       "preco_pix": "R$ 80,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-motorhead-snake-bite-love-bmg-rights/p/faj03e3678/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -1348,7 +1929,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-motorhead-hammered-digipack-reprise-records/p/dd531dbecc/li/hqlv/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -1370,7 +1951,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-motorhead-motorizer-hellion-records/p/aa6ag43e07/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -1395,7 +1976,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-chico-science-nacao-zumbi-afrociberdelia-180-gramas-polysom/p/efk6j56k8d/li/libi/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -1420,7 +2001,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ozzy-osbourne-blizzard-of-ozz-importado-epic/p/edgaj7k53b/li/ldar/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -1442,7 +2023,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ozzy-osbourne-ordinary-man-sony-music/p/gff463073j/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -1464,7 +2045,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ozzy-osbourne-patient-number-9-importado-epic/p/khe9498e41/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -1488,7 +2069,7 @@
       "preco_pix": "R$ 44,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-os-paralamas-do-sucesso-hey-na-na-universal-music/p/keebfdbe18/ms/rnri/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -1510,7 +2091,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/os-paralamas-do-sucesso-hoje-cd-slidpac-emi/p/ded1dg7a27/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -1530,11 +2111,11 @@
     "ofertas": [
      {
       "rotulo": "Vinil",
-      "preco": "R$ 312,42",
-      "preco_pix": "R$ 282,24",
+      "preco": "R$ 311,88",
+      "preco_pix": "R$ 281,75",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-legacy-recordings-horses-patti-smith/p/bk96ba6dcd/ms/msja/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "nocnocestadosunidos",
       "nota_vendedor": 4.1,
@@ -1558,7 +2139,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-pearl-jam-ten-universal-music/p/kf3853dfb3/ms/heme/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -1566,11 +2147,11 @@
      },
      {
       "rotulo": "Vinil",
-      "preco": "R$ 313,92",
-      "preco_pix": "R$ 268,13",
+      "preco": "R$ 313,38",
+      "preco_pix": "R$ 267,66",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-de-vinil-legacy-ten-pearl-jam-novo/p/fcj53a77f9/ms/otms/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "nocnocestadosunidos",
       "nota_vendedor": 4.1,
@@ -1588,11 +2169,11 @@
     "ofertas": [
      {
       "rotulo": "Vinil",
-      "preco": "R$ 399,74",
-      "preco_pix": "R$ 374,40",
+      "preco": "R$ 399,05",
+      "preco_pix": "R$ 373,75",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/album-de-vinil-emi-gigaton-2-lp-pearl-jam/p/bd002744ah/ms/rnri/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "nocnocestadosunidos",
       "nota_vendedor": 4.1,
@@ -1614,7 +2195,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-pearl-jam-dark-matter-republic-records/p/gh37ceb5d5/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -1638,7 +2219,7 @@
       "preco_pix": "R$ 44,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-pink-floyd-atom-heart-mother-953093/p/keeaed3cc2/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -1660,7 +2241,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-pink-floyd-wish-you-were-here-digipack-sony-music/p/jhb4h46h74/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -1668,11 +2249,11 @@
      },
      {
       "rotulo": "Vinil",
-      "preco": "R$ 377,22",
-      "preco_pix": "R$ 351,36",
+      "preco": "R$ 376,57",
+      "preco_pix": "R$ 350,75",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-pink-floyd-wish-you-were-here-album-de-rock/p/jd48cg2hb6/de/qdec/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "nocnocestadosunidos",
       "nota_vendedor": 4.1,
@@ -1694,7 +2275,7 @@
       "preco_pix": "R$ 44,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-pink-floyd-animals-953093/p/kgdah784kg/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -1716,7 +2297,7 @@
       "preco_pix": "R$ 44,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-pink-floyd-the-final-cut-953093/p/ef149j2je1/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -1738,7 +2319,7 @@
       "preco_pix": "R$ 44,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-pink-floyd-a-momentary-lapse-of-reason-953093/p/bh1412g18e/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -1760,7 +2341,7 @@
       "preco_pix": "R$ 44,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-pink-floyd-the-division-bell-1/p/kbe8c2gcc8/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -1782,7 +2363,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-pink-floyd-the-endless-river-album-digibook-sony-music/p/ehj48jdgf8/ms/rnri/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -1806,11 +2387,55 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-pitty-varios-artistas-admiravel-chip-novo-re-ativado-polysom/p/ekgdj76b4f/li/ldar/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
       "anuncio": "Lp Pitty + Vários Artistas - Admirável Chip Novo (Re)ativado"
+     }
+    ]
+   },
+   {
+    "id": "pitty-anacronico",
+    "banda": "pitty",
+    "disco": "Anacrônico",
+    "ano": "2005",
+    "nome": "Anacrônico (2005)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-pitty-anacronico-2005-deck/maiadiscdistribuidoracdsdvs/14867635014/45db3d3579e729b93f5cad296bd47c86.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 65,00",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-pitty-anacronico-2005-deck/p/ckdkg1he70/ms/musj/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "Cd pitty anacrônico - 2005"
+     }
+    ]
+   },
+   {
+    "id": "pitty-chiaroscuro",
+    "banda": "pitty",
+    "disco": "Chiaroscuro",
+    "ano": "2009",
+    "nome": "Chiaroscuro (2009)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-pitty-chiaroscuro-deck/maiadiscdistribuidoracdsdvs/14867836221/ecb765043d152e31c59c8bfa13378fe0.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 65,00",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-pitty-chiaroscuro-deck/p/hkbe748ef3/ms/msmp/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "Cd pitty - chiaroscuro"
      }
     ]
    }
@@ -1828,11 +2453,11 @@
     "ofertas": [
      {
       "rotulo": "Vinil",
-      "preco": "R$ 362,88",
-      "preco_pix": "R$ 334,08",
+      "preco": "R$ 355,58",
+      "preco_pix": "R$ 327,75",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/disco-de-vinil-hollywood-queen-ii/p/aa20c69f0f/ms/folk/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "nocnocestadosunidos",
       "nota_vendedor": 4.1,
@@ -1852,15 +2477,37 @@
     "ofertas": [
      {
       "rotulo": "Vinil",
-      "preco": "R$ 463,85",
-      "preco_pix": "R$ 432,00",
+      "preco": "R$ 463,05",
+      "preco_pix": "R$ 431,25",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-xl-recordings-the-bends-de-radiohead/p/ekg6c77j8a/ms/otms/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "nocnocestadosunidos",
       "nota_vendedor": 4.1,
       "anuncio": "Vinil XL Recordings The Bends de Radiohead"
+     }
+    ]
+   },
+   {
+    "id": "radiohead-ok-computer",
+    "banda": "radiohead",
+    "disco": "OK Computer",
+    "ano": "1997",
+    "nome": "OK Computer (1997)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/vinil-2lp-album-ok-computer-da-xl-recordings-radiohead/nocnocestadosunidos/buybox-cpb01f0xptiy/9d6796fdbe22caa3c16ecb358a9b97ed.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "Vinil",
+      "preco": "R$ 539,29",
+      "preco_pix": "R$ 506,00",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-2lp-album-ok-computer-da-xl-recordings-radiohead/p/gef676d88c/ms/otms/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "nocnocestadosunidos",
+      "nota_vendedor": 4.1,
+      "anuncio": "Vinil 2LP Álbum OK Computer da XL Recordings - Radiohead"
      }
     ]
    },
@@ -1874,11 +2521,11 @@
     "ofertas": [
      {
       "rotulo": "Vinil",
-      "preco": "R$ 447,90",
-      "preco_pix": "R$ 397,44",
+      "preco": "R$ 447,12",
+      "preco_pix": "R$ 396,75",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/gravacoes-de-lp-de-vinil-xl-radiohead-in-rainbows-xl-recordings/p/gf7d6gfe86/ms/otms/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "nocnocestadosunidos",
       "nota_vendedor": 4.1,
@@ -1903,7 +2550,7 @@
       "preco_pix": "R$ 62,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-raimundos-lavo-ta-novo-edicao-especial-2026-estojo-acrilico-com-slipcase-lacrado-warner-music/p/hd08gg9d8b/li/ldar/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -1925,7 +2572,7 @@
       "preco_pix": "R$ 44,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-raimundos-so-no-forevis-estojo-acrilico-lacrado-warner-music/p/hkb6fbad98/ms/rnri/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -1949,11 +2596,187 @@
       "preco_pix": "R$ 71,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-rocket-to-russia-expanded-remaster-warner-music/p/khh6bkd7fj/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
       "anuncio": "Cd ramones - rocket to russia (expanded remaster)"
+     }
+    ]
+   },
+   {
+    "id": "ramones-road-to-ruin",
+    "banda": "ramones",
+    "disco": "Road to Ruin",
+    "ano": "1978",
+    "nome": "Road to Ruin (1978)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ramones-road-to-ruin-40th-anniversary-edition-digifile-warner-music/maiadiscdistribuidoracdsdvs/145548/858c3681c667d3dce1bd9cab663ece95.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 54,90",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-road-to-ruin-40th-anniversary-edition-digifile-warner-music/p/ghc6c643bh/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "Cd Ramones - Road To Ruin 40th Anniversary Edition Digifile)"
+     }
+    ]
+   },
+   {
+    "id": "ramones-end-of-the-century",
+    "banda": "ramones",
+    "disco": "End of the Century",
+    "ano": "1980",
+    "nome": "End of the Century (1980)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ramones-end-of-the-century-expanded-2002-remaster-warner-music/xandymusic/ceb92cca398c11f08e3f42010a480899/ad801bdb498a588640de6933c06b4584.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 89,99",
+      "preco_pix": "R$ 80,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-end-of-the-century-expanded-2002-remaster-warner-music/p/gdgd02g8jb/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 5,
+      "anuncio": "Cd Ramones - End Of The Century (Expanded 2002 Remaster) - Warner Music"
+     }
+    ]
+   },
+   {
+    "id": "ramones-pleasant-dreams",
+    "banda": "ramones",
+    "disco": "Pleasant Dreams",
+    "ano": "1981",
+    "nome": "Pleasant Dreams (1981)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ramones-pleasant-dreams-importado-warner-records/maiadiscdistribuidoracdsdvs/295045/aff253549aa9445eaa269757d7f030fc.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 78,90",
+      "preco_pix": "R$ 75,00",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-pleasant-dreams-importado-warner-records/p/gh1akf5882/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "CD Ramones  Pleasant Dreams / Importado"
+     }
+    ]
+   },
+   {
+    "id": "ramones-subterranean-jungle",
+    "banda": "ramones",
+    "disco": "Subterranean Jungle",
+    "ano": "1983",
+    "nome": "Subterranean Jungle (1983)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ramones-subterranean-jungle-remaster-2002-estojo-acrilico-warner-music/xandymusic/d3ed871440d911f0b03442010a480899/b3c366411d9994cdfae694910e240ac7.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 49,99",
+      "preco_pix": "R$ 44,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-subterranean-jungle-remaster-2002-estojo-acrilico-warner-music/p/ea2jgg00g8/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 5,
+      "anuncio": "Cd ramones - subterranean jungle - remaster 2002 - estojo acrílico"
+     }
+    ]
+   },
+   {
+    "id": "ramones-animal-boy",
+    "banda": "ramones",
+    "disco": "Animal Boy",
+    "ano": "1986",
+    "nome": "Animal Boy (1986)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/ramones-animal-boy-cd-slipcase-wiki-metal/xandymusic/56453ad6399111f08a5842010a480899/62ceb89f23710cc044f0c81e8a32f3d7.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 84,99",
+      "preco_pix": "R$ 76,49",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/ramones-animal-boy-cd-slipcase-wiki-metal/p/kj352ja417/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 5,
+      "anuncio": "Ramones - Animal Boy CD (Slipcase) - Wiki Metal"
+     }
+    ]
+   },
+   {
+    "id": "ramones-halfway-to-sanity",
+    "banda": "ramones",
+    "disco": "Halfway to Sanity",
+    "ano": "1987",
+    "nome": "Halfway to Sanity (1987)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ramones-halfway-to-sanity-slipcase-warner-music/xandymusic/d36c6232399111f0bb4542010a480899/611cc85ad12e3eee96587121160c9b18.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 84,99",
+      "preco_pix": "R$ 76,49",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-halfway-to-sanity-slipcase-warner-music/p/dfjk90fh2j/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 5,
+      "anuncio": "Cd ramones - halfway to sanity - slipcase"
+     }
+    ]
+   },
+   {
+    "id": "ramones-brain-drain",
+    "banda": "ramones",
+    "disco": "Brain Drain",
+    "ano": "1989",
+    "nome": "Brain Drain (1989)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ramones-brain-drain-warner-music/xandymusic/9fc5b3403fd411f0964942010a480899/981f1280a11967b22c0e084ce47041f0.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 69,99",
+      "preco_pix": "R$ 62,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-brain-drain-warner-music/p/cae361jhfk/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 5,
+      "anuncio": "Cd Ramones - Brain Drain - Warner Music"
+     }
+    ]
+   },
+   {
+    "id": "ramones-adios-amigos",
+    "banda": "ramones",
+    "disco": "¡Adios Amigos!",
+    "ano": "1995",
+    "nome": "¡Adios Amigos! (1995)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ramones-adios-amigos-radioactive/xandymusic/4f8ad81e40d911f0b71842010a480899/61373bf13c8871a71d60f4eb9a08d8c9.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 49,99",
+      "preco_pix": "R$ 44,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-adios-amigos-radioactive/p/dc719cfgf0/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 5,
+      "anuncio": "Cd ramones - adios amigos !"
      }
     ]
    },
@@ -1978,182 +2801,6 @@
       "anuncio": "Vinil Rhino  Ramones  Leave Home (Remasterizado)"
      }
     ]
-   },
-   {
-    "id": "ramones-road-to-ruin",
-    "banda": "ramones",
-    "disco": "Road to Ruin",
-    "ano": "1978",
-    "nome": "Road to Ruin (1978)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ramones-road-to-ruin-40th-anniversary-edition-digifile-warner-music/maiadiscdistribuidoracdsdvs/145548/858c3681c667d3dce1bd9cab663ece95.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 54,90",
-      "preco_pix": "",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-road-to-ruin-40th-anniversary-edition-digifile-warner-music/p/ghc6c643bh/ms/comu/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-28",
-      "origem": "garimpo",
-      "vendedor": "DOIS AMIGOS CDS",
-      "nota_vendedor": 5,
-      "anuncio": "Cd Ramones - Road To Ruin 40th Anniversary Edition Digifile)"
-     }
-    ]
-   },
-   {
-    "id": "ramones-end-of-the-century",
-    "banda": "ramones",
-    "disco": "End of the Century",
-    "ano": "1980",
-    "nome": "End of the Century (1980)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ramones-end-of-the-century-expanded-2002-remaster-warner-music/xandymusic/ceb92cca398c11f08e3f42010a480899/ad801bdb498a588640de6933c06b4584.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 89,99",
-      "preco_pix": "R$ 80,99",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-end-of-the-century-expanded-2002-remaster-warner-music/p/gdgd02g8jb/ms/clro/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-28",
-      "origem": "garimpo",
-      "vendedor": "xandymusic",
-      "nota_vendedor": 5,
-      "anuncio": "Cd Ramones - End Of The Century (Expanded 2002 Remaster) - Warner Music"
-     }
-    ]
-   },
-   {
-    "id": "ramones-pleasant-dreams",
-    "banda": "ramones",
-    "disco": "Pleasant Dreams",
-    "ano": "1981",
-    "nome": "Pleasant Dreams (1981)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ramones-pleasant-dreams-importado-warner-records/maiadiscdistribuidoracdsdvs/295045/aff253549aa9445eaa269757d7f030fc.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 78,90",
-      "preco_pix": "R$ 75,00",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-pleasant-dreams-importado-warner-records/p/gh1akf5882/ms/comu/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-28",
-      "origem": "garimpo",
-      "vendedor": "DOIS AMIGOS CDS",
-      "nota_vendedor": 5,
-      "anuncio": "CD Ramones  Pleasant Dreams / Importado"
-     }
-    ]
-   },
-   {
-    "id": "ramones-subterranean-jungle",
-    "banda": "ramones",
-    "disco": "Subterranean Jungle",
-    "ano": "1983",
-    "nome": "Subterranean Jungle (1983)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ramones-subterranean-jungle-remaster-2002-estojo-acrilico-warner-music/xandymusic/d3ed871440d911f0b03442010a480899/b3c366411d9994cdfae694910e240ac7.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 49,99",
-      "preco_pix": "R$ 44,99",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-subterranean-jungle-remaster-2002-estojo-acrilico-warner-music/p/ea2jgg00g8/ms/clro/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-28",
-      "origem": "garimpo",
-      "vendedor": "xandymusic",
-      "nota_vendedor": 5,
-      "anuncio": "Cd ramones - subterranean jungle - remaster 2002 - estojo acrílico"
-     }
-    ]
-   },
-   {
-    "id": "ramones-animal-boy",
-    "banda": "ramones",
-    "disco": "Animal Boy",
-    "ano": "1986",
-    "nome": "Animal Boy (1986)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/ramones-animal-boy-cd-slipcase-wiki-metal/xandymusic/56453ad6399111f08a5842010a480899/62ceb89f23710cc044f0c81e8a32f3d7.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 84,99",
-      "preco_pix": "R$ 76,49",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/ramones-animal-boy-cd-slipcase-wiki-metal/p/kj352ja417/ms/clro/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-28",
-      "origem": "garimpo",
-      "vendedor": "xandymusic",
-      "nota_vendedor": 5,
-      "anuncio": "Ramones - Animal Boy CD (Slipcase) - Wiki Metal"
-     }
-    ]
-   },
-   {
-    "id": "ramones-halfway-to-sanity",
-    "banda": "ramones",
-    "disco": "Halfway to Sanity",
-    "ano": "1987",
-    "nome": "Halfway to Sanity (1987)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ramones-halfway-to-sanity-slipcase-warner-music/xandymusic/d36c6232399111f0bb4542010a480899/611cc85ad12e3eee96587121160c9b18.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 84,99",
-      "preco_pix": "R$ 76,49",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-halfway-to-sanity-slipcase-warner-music/p/dfjk90fh2j/ms/clro/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-28",
-      "origem": "garimpo",
-      "vendedor": "xandymusic",
-      "nota_vendedor": 5,
-      "anuncio": "Cd ramones - halfway to sanity - slipcase"
-     }
-    ]
-   },
-   {
-    "id": "ramones-brain-drain",
-    "banda": "ramones",
-    "disco": "Brain Drain",
-    "ano": "1989",
-    "nome": "Brain Drain (1989)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ramones-brain-drain-warner-music/xandymusic/9fc5b3403fd411f0964942010a480899/981f1280a11967b22c0e084ce47041f0.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 69,99",
-      "preco_pix": "R$ 62,99",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-brain-drain-warner-music/p/cae361jhfk/ms/clro/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-28",
-      "origem": "garimpo",
-      "vendedor": "xandymusic",
-      "nota_vendedor": 5,
-      "anuncio": "Cd Ramones - Brain Drain - Warner Music"
-     }
-    ]
-   },
-   {
-    "id": "ramones-adios-amigos",
-    "banda": "ramones",
-    "disco": "¡Adios Amigos!",
-    "ano": "1995",
-    "nome": "¡Adios Amigos! (1995)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ramones-adios-amigos-radioactive/xandymusic/4f8ad81e40d911f0b71842010a480899/61373bf13c8871a71d60f4eb9a08d8c9.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 49,99",
-      "preco_pix": "R$ 44,99",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ramones-adios-amigos-radioactive/p/dc719cfgf0/ms/clro/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-28",
-      "origem": "garimpo",
-      "vendedor": "xandymusic",
-      "nota_vendedor": 5,
-      "anuncio": "Cd ramones - adios amigos !"
-     }
-    ]
    }
   ],
   "ratos-de-porao": [
@@ -2171,7 +2818,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/ratos-de-porao-cada-dia-mais-sujo-e-agressivo-cd-voice/p/aea75c5k36/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -2193,7 +2840,7 @@
       "preco_pix": "R$ 53,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ratos-de-porao-brasil-edicao-2012-golfetti-e-cia-ltda/p/ggk3jjd99j/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -2215,7 +2862,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ratos-de-porao-anarkophobia-voice/p/gg4461eebb/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -2237,7 +2884,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ratos-de-porao-necropolitica-shinigami/p/hb86435b2j/es/pcbc/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -2261,193 +2908,16 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-raul-seixas-a-pedra-do-genesis-1988-fume-translucido-universal-music/p/fb6e99k932/li/lljl/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
       "anuncio": "LP Raul Seixas - A Pedra do Gênesis (1988 Fumê Translúcido"
      }
     ]
-   },
-   {
-    "id": "raul-seixas-mata-virgem",
-    "banda": "raul-seixas",
-    "disco": "Mata Virgem",
-    "ano": "1978",
-    "nome": "Mata Virgem (1978)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-raul-seixas-mata-virgem-warner/xandymusic/d877f1803ce611f09e0e42010a480899/1b5f94352e2ae0366f97d52a5c672361.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 49,99",
-      "preco_pix": "R$ 42,49",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-raul-seixas-mata-virgem-warner/p/bbe7cejahb/ms/rnri/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "xandymusic",
-      "nota_vendedor": 5,
-      "anuncio": "CD Raul Seixas Mata Virgem - WARNER"
-     }
-    ]
-   },
-   {
-    "id": "raul-seixas-por-quem-os-sinos-dobram",
-    "banda": "raul-seixas",
-    "disco": "Por Quem os Sinos Dobram",
-    "ano": "1979",
-    "nome": "Por Quem os Sinos Dobram (1979)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-raul-seixas-por-quem-os-sinos-dobram-warner/xandymusic/802f4d003ce811f0994342010a480899/bfadacf9ae227f8473c31324cadb93c7.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 49,99",
-      "preco_pix": "R$ 42,49",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-raul-seixas-por-quem-os-sinos-dobram-warner/p/db74bbk91e/ms/rnri/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "xandymusic",
-      "nota_vendedor": 5,
-      "anuncio": "Cd Raul Seixas - Por Quem Os Sinos Dobram - WARNER"
-     }
-    ]
-   },
-   {
-    "id": "raul-seixas-a-panela-do-diabo",
-    "banda": "raul-seixas",
-    "disco": "A Panela do Diabo",
-    "ano": "1989",
-    "nome": "A Panela do Diabo (1989)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-raul-seixas-marcelo-nova-a-panela-do-diabo-warner-music/xandymusic/d3ce2b663ce811f0a38b42010a480899/eacc18bd644e0953154012857cc65e6f.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 49,99",
-      "preco_pix": "R$ 42,49",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-raul-seixas-marcelo-nova-a-panela-do-diabo-warner-music/p/ja62aj696c/ms/rnri/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "xandymusic",
-      "nota_vendedor": 5,
-      "anuncio": "Cd raul seixas & marcelo nova - a panela do diabo"
-     }
-    ]
    }
   ],
-  "rita-lee": [
-   {
-    "id": "rita-lee-build-up",
-    "banda": "rita-lee",
-    "disco": "Build Up",
-    "ano": "1970",
-    "nome": "Build Up (1970)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-rita-lee-build-up-1970/xandymusic/b213d53a3d8711f0b1d142010a480899/19ccb5717fefbc2a4e03f27b79c7aed2.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 99,99",
-      "preco_pix": "R$ 84,99",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-rita-lee-build-up-1970/p/fdecd6k817/ms/mspp/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "xandymusic",
-      "nota_vendedor": 5,
-      "anuncio": "CD Rita Lee - Build Up (1970)"
-     }
-    ]
-   },
-   {
-    "id": "rita-lee-saude",
-    "banda": "rita-lee",
-    "disco": "Saúde",
-    "ano": "1981",
-    "nome": "Saúde (1981)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-rita-lee-rita-lee-1981-saude/xandymusic/dab9e9023d8711f0a75342010a480899/1b0b272b7c47fc0547de3073d65ccfe7.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 99,99",
-      "preco_pix": "R$ 84,99",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-rita-lee-rita-lee-1981-saude/p/jea7egfjj7/ms/mspp/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "xandymusic",
-      "nota_vendedor": 5,
-      "anuncio": "CD Rita Lee - Rita Lee (1981 - Saúde)"
-     }
-    ]
-   },
-   {
-    "id": "rita-lee-rita-lee-e-roberto-de-carvalho",
-    "banda": "rita-lee",
-    "disco": "Rita Lee e Roberto de Carvalho",
-    "ano": "1982",
-    "nome": "Rita Lee e Roberto de Carvalho (1982)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-rita-lee-rita-lee-e-roberto-de-carvalho-1982/xandymusic/fc3917603d8711f0b05742010a480899/5ede842fac03c608a594b4ffccf6ec7d.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 129,99",
-      "preco_pix": "R$ 110,49",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-rita-lee-rita-lee-e-roberto-de-carvalho-1982/p/cf6je7bf30/ms/mspp/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "xandymusic",
-      "nota_vendedor": 5,
-      "anuncio": "CD Rita Lee - Rita Lee e Roberto de Carvalho (1982)"
-     }
-    ]
-   },
-   {
-    "id": "rita-lee-bombom",
-    "banda": "rita-lee",
-    "disco": "Bombom",
-    "ano": "1983",
-    "nome": "Bombom (1983)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/vinil-rita-lee-bombom-1983-lp-amarelo-universal-music/maiadiscdistribuidoracdsdvs/301100/62795e7094c746e48485f7179d752e87.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "Vinil",
-      "preco": "R$ 310,00",
-      "preco_pix": "",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-rita-lee-bombom-1983-lp-amarelo-universal-music/p/ahad9646b9/ms/rnri/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "DOIS AMIGOS CDS",
-      "nota_vendedor": 5,
-      "anuncio": "Vinil Rita Lee - Bombom 1983 (LP Amarelo)"
-     }
-    ]
-   },
-   {
-    "id": "rita-lee-zona-zen",
-    "banda": "rita-lee",
-    "disco": "Zona Zen",
-    "ano": "1988",
-    "nome": "Zona Zen (1988)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/vinil-rita-lee-zona-zen-lp-vermelho-universal-music/maiadiscdistribuidoracdsdvs/313364/dfc027b05f8d49355fc6c7602f1f64da.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "Vinil",
-      "preco": "R$ 399,99",
-      "preco_pix": "",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-rita-lee-zona-zen-lp-vermelho-universal-music/p/cdgjhf9595/ms/rnri/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "DOIS AMIGOS CDS",
-      "nota_vendedor": 5,
-      "anuncio": "Vinil Rita Lee - Zona Zen (LP / Vermelho)"
-     }
-    ]
-   }
-  ],
+  "rita-lee": [],
   "the-rolling-stones": [
    {
     "id": "the-rolling-stones-aftermath",
@@ -2463,7 +2933,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-rolling-stones-aftermath-importado-universal-music/p/gka8c79161/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -2485,7 +2955,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-rolling-stones-tattoo-you-40th-anniversary-standard-cd-universal-music/p/gcc6ac3d9j/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -2507,7 +2977,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-rolling-stones-blue-lonesome-standard-jewel-case-universal-music/p/jbej88jfdf/li/best/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -2528,11 +2998,11 @@
     "ofertas": [
      {
       "rotulo": "Vinil",
-      "preco": "R$ 315,01",
-      "preco_pix": "R$ 282,24",
+      "preco": "R$ 314,47",
+      "preco_pix": "R$ 281,75",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/disco-de-vinil-lp-island-fly-by-night-do-rush/p/bjh6349e4d/ms/rnri/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "nocnocestadosunidos",
       "nota_vendedor": 4.1,
@@ -2550,125 +3020,15 @@
     "ofertas": [
      {
       "rotulo": "Vinil",
-      "preco": "R$ 425,09",
-      "preco_pix": "R$ 391,68",
+      "preco": "R$ 424,35",
+      "preco_pix": "R$ 391,00",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-de-vinil-hemispheres-de-rush-island-records/p/fb8hh1gb66/li/ldar/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "nocnocestadosunidos",
       "nota_vendedor": 4.1,
       "anuncio": "LP de vinil Hemispheres de Rush"
-     }
-    ]
-   },
-   {
-    "id": "rush-2112",
-    "banda": "rush",
-    "disco": "2112",
-    "ano": "1976",
-    "nome": "2112 (1976)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-rush-2112-estojo-acrilico-importado-universal-music/xandymusic/8c3cae3a85fd11f1ad3b42010a480d1f/96924ac277e09d1fc48df3f198779725.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 149,99",
-      "preco_pix": "R$ 127,49",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-rush-2112-estojo-acrilico-importado-universal-music/p/ack4h8b4e1/ms/comu/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "xandymusic",
-      "nota_vendedor": 5,
-      "anuncio": "Cd rush - 2112 - estojo acrílico - importado"
-     }
-    ]
-   },
-   {
-    "id": "rush-permanent-waves",
-    "banda": "rush",
-    "disco": "Permanent Waves",
-    "ano": "1980",
-    "nome": "Permanent Waves (1980)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-rush-permanent-waves-estojo-acrilico-importado-lacrado-universal-music/xandymusic/20ec882c868d11f191c542010a480d1f/546f10e33a2845fc5df88fa32bf309e3.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 149,99",
-      "preco_pix": "R$ 127,49",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-rush-permanent-waves-estojo-acrilico-importado-lacrado-universal-music/p/agc18dj3hk/ms/comu/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "xandymusic",
-      "nota_vendedor": 5,
-      "anuncio": "Cd rush - permanent waves - estojo acrílico - importado - lacrado"
-     }
-    ]
-   },
-   {
-    "id": "rush-moving-pictures",
-    "banda": "rush",
-    "disco": "Moving Pictures",
-    "ano": "1981",
-    "nome": "Moving Pictures (1981)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-rush-moving-pictures-estojo-acrilico-importado-lacrado-universal-music/xandymusic/9b26c5ce85fe11f1850e42010a480d1f/d431cf67f40ab4fd7365cbb06db5d372.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 149,99",
-      "preco_pix": "R$ 127,49",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-rush-moving-pictures-estojo-acrilico-importado-lacrado-universal-music/p/efkdk447ac/ms/comu/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "xandymusic",
-      "nota_vendedor": 5,
-      "anuncio": "Cd rush - moving pictures - estojo acrílico - importado - lacrado"
-     }
-    ]
-   },
-   {
-    "id": "rush-presto",
-    "banda": "rush",
-    "disco": "Presto",
-    "ano": "1989",
-    "nome": "Presto (1989)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-rush-presto-warner-music/xandymusic/9df11b4840c111f0a28d42010a480899/8c4909e1451c30877489d70cc8444931.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 59,99",
-      "preco_pix": "R$ 50,99",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-rush-presto-warner-music/p/ke05495bj8/ms/mssp/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "xandymusic",
-      "nota_vendedor": 5,
-      "anuncio": "Cd Rush - Presto - Warner Music"
-     }
-    ]
-   },
-   {
-    "id": "rush-counterparts",
-    "banda": "rush",
-    "disco": "Counterparts",
-    "ano": "1993",
-    "nome": "Counterparts (1993)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-rush-counterparts-2004-remaster-oporto-da-musica/xandymusic/6292d83e398c11f09c3c42010a480899/f57624c06853ad042f5dc88d893f62bd.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 84,99",
-      "preco_pix": "R$ 72,24",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-rush-counterparts-2004-remaster-oporto-da-musica/p/hffh6gb2b4/ms/mspp/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "xandymusic",
-      "nota_vendedor": 5,
-      "anuncio": "Cd Rush - Counterparts (2004 Remaster) - OPORTO DA MUSICA"
      }
     ]
    }
@@ -2689,7 +3049,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-sepultura-morbid-visions-slipcase-voice/p/db23gk878k/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -2711,7 +3071,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/sepultura-schizophrenia-cd-voice-music/p/bca156c5ga/li/ldar/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -2733,7 +3093,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-sepultura-arise-simples-acrilico-importado-roadrunner-records/p/af8deab558/ms/otms/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -2745,7 +3105,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-sepultura-arise-vinyl-2lps-importado-universal-music/p/hch2eb94k4/ms/roal/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -2767,7 +3127,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-sepultura-chaos-a-d-vinyl-2lps-importado-roadrunner-records/p/cc4kbe9j0g/ms/regg/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -2791,7 +3151,7 @@
       "preco_pix": "R$ 53,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-sex-pistols-never-mind-the-bollocks-heres-the-sex-pistols-1/p/adj3468a02/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -2800,52 +3160,7 @@
     ]
    }
   ],
-  "simple-plan": [
-   {
-    "id": "simple-plan-no-pads-no-helmets-just-balls",
-    "banda": "simple-plan",
-    "disco": "No Pads, No Helmets…Just Balls",
-    "ano": "2002",
-    "nome": "No Pads, No Helmets…Just Balls (2002)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-simple-plan-no-pads-no-helmets-just-balls-warner-music/xandymusic/955510023a7711f0a57f42010a480899/86cd861928590de0b07479fc089f71d8.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 79,99",
-      "preco_pix": "R$ 67,99",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-simple-plan-no-pads-no-helmets-just-balls-warner-music/p/kha889f6ce/ms/clro/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "xandymusic",
-      "nota_vendedor": 5,
-      "anuncio": "Cd simple plan - no pads, no helmets...just balls"
-     }
-    ]
-   },
-   {
-    "id": "simple-plan-taking-one-for-the-team",
-    "banda": "simple-plan",
-    "disco": "Taking One for the Team",
-    "ano": "2016",
-    "nome": "Taking One for the Team (2016)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-simple-plan-taking-one-for-the-team-953171/xandymusic/ca6f6c7e3a7711f0b9d542010a480899/f4437f282001326fb5bd82ecd9a73af0.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 79,99",
-      "preco_pix": "R$ 67,99",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-simple-plan-taking-one-for-the-team-953171/p/dgk14a6hg9/ms/clro/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "xandymusic",
-      "nota_vendedor": 5,
-      "anuncio": "CD Simple Plan - Taking One For The Team - 953171"
-     }
-    ]
-   }
-  ],
+  "simple-plan": [],
   "siouxsie-and-the-banshees": [],
   "sister-rosetta-tharpe": [],
   "slash": [],
@@ -2864,7 +3179,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-soundgarden-badmotorfinger-universal-music/p/jdah080cf1/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -2889,33 +3204,11 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-titas-cabeca-dinossauro-vinil-branco-polysom/p/ch717c7kbc/ms/mspp/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
       "anuncio": "Lp Titãs Cabeça Dinossauro (vinil Branco)"
-     }
-    ]
-   },
-   {
-    "id": "titas-nheengatu",
-    "banda": "titas",
-    "disco": "Nheengatu",
-    "ano": "2014",
-    "nome": "Nheengatu (2014)",
-    "imagem": "https://a-static.mlcdn.com.br/500x500/titas-nheengatu-ao-vivo-cd-soml/maiadiscdistribuidoracdsdvs/14867747932/1c000ba908068fe0fa946a5e6d11f2bf.jpeg",
-    "ofertas": [
-     {
-      "rotulo": "CD",
-      "preco": "R$ 55,00",
-      "preco_pix": "R$ 49,90",
-      "url": "https://www.magazinevoce.com.br/magazineawhuuu/titas-nheengatu-ao-vivo-cd-soml/p/cgca9jcch0/li/ldar/",
-      "loja": "Magalu",
-      "precos_em": "2026-12-21",
-      "origem": "garimpo",
-      "vendedor": "DOIS AMIGOS CDS",
-      "nota_vendedor": 5,
-      "anuncio": "Titãs - Nheengatu - Ao Vivo Cd"
      }
     ]
    }
@@ -2932,11 +3225,11 @@
     "ofertas": [
      {
       "rotulo": "Vinil",
-      "preco": "R$ 485,28",
-      "preco_pix": "R$ 455,04",
+      "preco": "R$ 484,44",
+      "preco_pix": "R$ 454,25",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/vinil-lp-republic-records-the-warning-error-colorido-2xlp/p/hkj991e603/ms/roal/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "nocnocestadosunidos",
       "nota_vendedor": 4.1,
@@ -2969,7 +3262,228 @@
     ]
    }
   ],
-  "ac-dc": [],
+  "ac-dc": [
+   {
+    "id": "ac-dc-high-voltage",
+    "banda": "ac-dc",
+    "disco": "High Voltage",
+    "ano": "1975",
+    "nome": "High Voltage (1975)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ac-dc-high-voltage-atco/xandymusic/41bc4fe03cbc11f0960f42010a480899/244537fcb698d38c2af935da7928f706.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 49,99",
+      "preco_pix": "R$ 44,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-high-voltage-atco/p/bjj866e81j/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 5,
+      "anuncio": "Cd Ac/Dc High Voltage - Atco"
+     }
+    ]
+   },
+   {
+    "id": "ac-dc-highway-to-hell",
+    "banda": "ac-dc",
+    "disco": "Highway to Hell",
+    "ano": "1979",
+    "nome": "Highway to Hell (1979)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ac-dc-highway-to-hell-importado-atco-records/maiadiscdistribuidoracdsdvs/16042646891/b786361a57f8020d13579c32d8135c87.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 78,90",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-highway-to-hell-importado-atco-records/p/kbkjf6f637/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "Cd  AC/DC  Highway To Hell (importado)"
+     }
+    ]
+   },
+   {
+    "id": "ac-dc-back-in-black",
+    "banda": "ac-dc",
+    "disco": "Back in Black",
+    "ano": "1980",
+    "nome": "Back in Black (1980)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/ac-dc-back-in-black-digipack-cd-sony/maiadiscdistribuidoracdsdvs/14867939991/0884da326773d09c7f3f6283f7358b11.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 69,90",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/ac-dc-back-in-black-digipack-cd-sony/p/adhh3e91dd/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "Ac/dc - back in black (digipack) - cd"
+     }
+    ]
+   },
+   {
+    "id": "ac-dc-for-those-about-to-rock",
+    "banda": "ac-dc",
+    "disco": "For Those About to Rock (We Salute You)",
+    "ano": "1981",
+    "nome": "For Those About to Rock (We Salute You) (1981)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ac-dc-for-those-about-to-rock-953093/xandymusic/57bca6803cbe11f0b88842010a480899/c1b8af964a444eea298a36fb5765a99c.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 49,99",
+      "preco_pix": "R$ 44,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-for-those-about-to-rock-953093/p/he0k3b1chd/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 5,
+      "anuncio": "CD Ac Dc - For Those About To Rock - 953093"
+     }
+    ]
+   },
+   {
+    "id": "ac-dc-flick-of-the-switch",
+    "banda": "ac-dc",
+    "disco": "Flick of the Switch",
+    "ano": "1983",
+    "nome": "Flick of the Switch (1983)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ac-dc-flick-of-the-switch-digipack-sony-music/maiadiscdistribuidoracdsdvs/15982581309/8ce4cb099815bbb9986e4fc51ea1d3dd.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 72,36",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-flick-of-the-switch-digipack-sony-music/p/fd3f0ghdj0/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "CD AC/DC  Flick Of The Switch (Digipack)"
+     }
+    ]
+   },
+   {
+    "id": "ac-dc-fly-on-the-wall",
+    "banda": "ac-dc",
+    "disco": "Fly on the Wall",
+    "ano": "1985",
+    "nome": "Fly on the Wall (1985)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ac-dc-fly-on-the-wall-953093/xandymusic/7b499ec83cbe11f0909d42010a480899/445ca1bd8ec11f21bb889b4d22be0fcf.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 49,99",
+      "preco_pix": "R$ 44,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-fly-on-the-wall-953093/p/kfg88f7eeg/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 5,
+      "anuncio": "CD Ac Dc - Fly On The Wall - 953093"
+     }
+    ]
+   },
+   {
+    "id": "ac-dc-ballbreaker",
+    "banda": "ac-dc",
+    "disco": "Ballbreaker",
+    "ano": "1995",
+    "nome": "Ballbreaker (1995)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ac-dc-ballbreaker-digipack-sony-music/maiadiscdistribuidoracdsdvs/14867894626/068750b743eed272fd53f67a566b0abf.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 69,90",
+      "preco_pix": "",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-ballbreaker-digipack-sony-music/p/ge807b0g38/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "CD AC/DC  Ballbreaker (Digipack)"
+     }
+    ]
+   },
+   {
+    "id": "ac-dc-black-ice",
+    "banda": "ac-dc",
+    "disco": "Black Ice",
+    "ano": "2008",
+    "nome": "Black Ice (2008)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ac-dc-black-ice-953093/xandymusic/716489743cbc11f09f9942010a480899/4d4adb46b701b28660602d79d33ee441.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 49,99",
+      "preco_pix": "R$ 44,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-black-ice-953093/p/bh5jkk56bk/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 5,
+      "anuncio": "CD Ac Dc - Black Ice - 953093"
+     }
+    ]
+   },
+   {
+    "id": "ac-dc-rock-or-bust",
+    "banda": "ac-dc",
+    "disco": "Rock or Bust",
+    "ano": "2014",
+    "nome": "Rock or Bust (2014)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ac-dc-rock-or-bust-953093/xandymusic/8c51b1a83cbc11f0bb5142010a480899/17a94f872b1ea62d83747f367451cc15.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 49,99",
+      "preco_pix": "R$ 44,99",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-rock-or-bust-953093/p/gde8ek91k5/ms/clro/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "xandymusic",
+      "nota_vendedor": 5,
+      "anuncio": "CD Ac Dc - Rock Or Bust - 953093"
+     }
+    ]
+   },
+   {
+    "id": "ac-dc-power-up",
+    "banda": "ac-dc",
+    "disco": "Power Up",
+    "ano": "2020",
+    "nome": "Power Up (2020)",
+    "imagem": "https://a-static.mlcdn.com.br/500x500/cd-ac-dc-power-up-importado-digipack-sony-music/maiadiscdistribuidoracdsdvs/14867912177/1a3ddd9ccd32f44f34e039c3c8662cae.jpeg",
+    "ofertas": [
+     {
+      "rotulo": "CD",
+      "preco": "R$ 144,86",
+      "preco_pix": "R$ 119,90",
+      "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-ac-dc-power-up-importado-digipack-sony-music/p/ge2f6h0he2/ms/comu/",
+      "loja": "Magalu",
+      "precos_em": "2026-12-31",
+      "origem": "garimpo",
+      "vendedor": "DOIS AMIGOS CDS",
+      "nota_vendedor": 5,
+      "anuncio": "Cd - Ac/dc - Power Up - Importado (Digipack)"
+     }
+    ]
+   }
+  ],
   "type-o-negative": [
    {
     "id": "type-o-negative-dead-again",
@@ -2985,7 +3499,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-type-o-negative-dead-again-digipack-duplo-shinigami-records/p/efb8a2093k/li/hqlv/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -3009,7 +3523,7 @@
       "preco_pix": "R$ 62,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-doors-strange-days-2-cds-comemorativa-50-anos-warner-music/p/gee65ae77a/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -3031,7 +3545,7 @@
       "preco_pix": "R$ 53,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-doors-the-soft-parade-warner-music/p/gda3c7e393/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -3053,7 +3567,7 @@
       "preco_pix": "R$ 134,99",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-doors-morrison-hotel-40th-anniversary-estojo-acrilico-importado-lacrado-warner-music/p/fc11dkhh5c/ms/clro/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "xandymusic",
       "nota_vendedor": 5,
@@ -3075,7 +3589,7 @@
       "preco_pix": "",
       "url": "https://www.magazinevoce.com.br/magazineawhuuu/cd-the-doors-other-voices-full-circle-cd-duplo-warner-music/p/caea8faha7/ms/comu/",
       "loja": "Magalu",
-      "precos_em": "2026-12-28",
+      "precos_em": "2026-12-31",
       "origem": "garimpo",
       "vendedor": "DOIS AMIGOS CDS",
       "nota_vendedor": 5,
@@ -3089,508 +3603,899 @@
  },
  "relatorio": {
   "ac-dc": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "against-me": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "alice-in-chains": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "alien-weaponry": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "angra": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "arandu-arakuaa": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "arch-enemy": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "bad-brains": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "barao-vermelho": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "the-beatles": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "big-mama-thornton": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "bikini-kill": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "black-sabbath": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "bo-diddley": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "cazuza": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "chuck-berry": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "the-clash": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "crypta": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "the-cure": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "colera": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "david-bowie": {
-   "anuncios_vistos": 0,
-   "produtos": 5,
-   "ofertas": 5,
-   "descartes": {}
-  },
-  "deep-purple": {
-   "anuncios_vistos": 0,
-   "produtos": 3,
-   "ofertas": 3,
-   "descartes": {}
-  },
-  "the-doors": {
-   "anuncios_vistos": 0,
-   "produtos": 4,
-   "ofertas": 4,
-   "descartes": {}
-  },
-  "elvis-presley": {
-   "anuncios_vistos": 0,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {}
-  },
-  "europe": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "fishbone": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "foo-fighters": {
-   "anuncios_vistos": 0,
-   "produtos": 2,
-   "ofertas": 2,
-   "descartes": {}
-  },
-  "gilberto-gil": {
-   "anuncios_vistos": 0,
-   "produtos": 3,
-   "ofertas": 3,
-   "descartes": {}
-  },
-  "gojira": {
-   "anuncios_vistos": 0,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {}
-  },
-  "inocentes": {
-   "anuncios_vistos": 0,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {}
-  },
-  "ira": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "iron-maiden": {
-   "anuncios_vistos": 0,
-   "produtos": 14,
-   "ofertas": 14,
-   "descartes": {}
-  },
-  "jimi-hendrix": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "joan-jett": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "joy-division": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "judas-priest": {
-   "anuncios_vistos": 0,
-   "produtos": 5,
-   "ofertas": 5,
-   "descartes": {}
-  },
-  "kiss": {
-   "anuncios_vistos": 0,
-   "produtos": 3,
-   "ofertas": 4,
-   "descartes": {}
-  },
-  "led-zeppelin": {
-   "anuncios_vistos": 0,
-   "produtos": 4,
-   "ofertas": 6,
-   "descartes": {}
-  },
-  "legiao-urbana": {
-   "anuncios_vistos": 0,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {}
-  },
-  "little-richard": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "living-colour": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "mamonas-assassinas": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "as-mercenarias": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "metallica": {
-   "anuncios_vistos": 0,
-   "produtos": 5,
-   "ofertas": 6,
-   "descartes": {}
-  },
-  "motorhead": {
-   "anuncios_vistos": 0,
-   "produtos": 8,
-   "ofertas": 8,
-   "descartes": {}
-  },
-  "os-mutantes": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "nacao-zumbi": {
-   "anuncios_vistos": 0,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {}
-  },
-  "nervosa": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "nirvana": {
-   "anuncios_vistos": 0,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {}
-  },
-  "ozzy-osbourne": {
-   "anuncios_vistos": 0,
-   "produtos": 3,
-   "ofertas": 3,
-   "descartes": {}
-  },
-  "parafuso-silvestre": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "primavera-nos-dentes": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "os-paralamas-do-sucesso": {
-   "anuncios_vistos": 0,
-   "produtos": 2,
-   "ofertas": 2,
-   "descartes": {}
-  },
-  "patti-smith": {
-   "anuncios_vistos": 0,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {}
-  },
-  "pearl-jam": {
-   "anuncios_vistos": 0,
-   "produtos": 3,
-   "ofertas": 4,
-   "descartes": {}
-  },
-  "pink-floyd": {
-   "anuncios_vistos": 0,
-   "produtos": 7,
-   "ofertas": 8,
-   "descartes": {}
-  },
-  "pitty": {
-   "anuncios_vistos": 0,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {}
-  },
-  "pixies": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "plebe-rude": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "queen": {
-   "anuncios_vistos": 0,
-   "produtos": 1,
-   "ofertas": 1,
-   "descartes": {}
-  },
-  "radiohead": {
-   "anuncios_vistos": 0,
-   "produtos": 2,
-   "ofertas": 2,
-   "descartes": {}
-  },
-  "rage-against-the-machine": {
-   "anuncios_vistos": 0,
-   "produtos": 0,
-   "ofertas": 0,
-   "descartes": {}
-  },
-  "raimundos": {
-   "anuncios_vistos": 0,
-   "produtos": 2,
-   "ofertas": 2,
-   "descartes": {}
-  },
-  "ramones": {
-   "anuncios_vistos": 0,
+   "anuncios_vistos": 75,
    "produtos": 10,
    "ofertas": 10,
-   "descartes": {}
+   "descartes": {
+    "anúncio suspeito": 7,
+    "vendedor com nota baixa": 15,
+    "outra banda": 26,
+    "disco fora da discografia": 3,
+    "não é CD nem vinil": 9
+   }
   },
-  "ratos-de-porao": {
-   "anuncios_vistos": 0,
-   "produtos": 4,
-   "ofertas": 4,
-   "descartes": {}
-  },
-  "raul-seixas": {
-   "anuncios_vistos": 0,
-   "produtos": 4,
-   "ofertas": 4,
-   "descartes": {}
-  },
-  "rita-lee": {
-   "anuncios_vistos": 0,
-   "produtos": 5,
-   "ofertas": 5,
-   "descartes": {}
-  },
-  "the-rolling-stones": {
-   "anuncios_vistos": 0,
-   "produtos": 3,
-   "ofertas": 3,
-   "descartes": {}
-  },
-  "the-runaways": {
-   "anuncios_vistos": 0,
+  "against-me": {
+   "anuncios_vistos": 37,
    "produtos": 0,
    "ofertas": 0,
-   "descartes": {}
+   "descartes": {
+    "outra banda": 37
+   }
   },
-  "rush": {
-   "anuncios_vistos": 0,
+  "alice-in-chains": {
+   "anuncios_vistos": 71,
+   "produtos": 1,
+   "ofertas": 1,
+   "descartes": {
+    "outra banda": 10,
+    "disco fora da discografia": 8,
+    "vendedor com nota baixa": 4,
+    "não é CD nem vinil": 14,
+    "anúncio suspeito": 33
+   }
+  },
+  "alien-weaponry": {
+   "anuncios_vistos": 118,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 118
+   }
+  },
+  "angra": {
+   "anuncios_vistos": 7,
+   "produtos": 1,
+   "ofertas": 1,
+   "descartes": {
+    "outra banda": 4,
+    "anúncio suspeito": 2
+   }
+  },
+  "arandu-arakuaa": {
+   "anuncios_vistos": 118,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 118
+   }
+  },
+  "arch-enemy": {
+   "anuncios_vistos": 56,
+   "produtos": 1,
+   "ofertas": 1,
+   "descartes": {
+    "vendedor com nota baixa": 4,
+    "não é CD nem vinil": 3,
+    "anúncio suspeito": 9,
+    "outra banda": 38
+   }
+  },
+  "bad-brains": {
+   "anuncios_vistos": 56,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 54,
+    "anúncio suspeito": 1,
+    "não é CD nem vinil": 1
+   }
+  },
+  "barao-vermelho": {
+   "anuncios_vistos": 10,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "disco fora da discografia": 5,
+    "outra banda": 4,
+    "anúncio suspeito": 1
+   }
+  },
+  "the-beatles": {
+   "anuncios_vistos": 78,
    "produtos": 7,
    "ofertas": 7,
-   "descartes": {}
+   "descartes": {
+    "disco fora da discografia": 26,
+    "vendedor com nota baixa": 15,
+    "outra banda": 12,
+    "não é CD nem vinil": 7,
+    "preço fora da faixa": 3,
+    "anúncio suspeito": 2,
+    "outro artista tocando a banda": 1
+   }
   },
-  "secos-molhados": {
-   "anuncios_vistos": 0,
+  "big-mama-thornton": {
+   "anuncios_vistos": 11,
    "produtos": 0,
    "ofertas": 0,
-   "descartes": {}
+   "descartes": {
+    "outra banda": 11
+   }
   },
-  "sepultura": {
-   "anuncios_vistos": 0,
+  "bikini-kill": {
+   "anuncios_vistos": 117,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 117
+   }
+  },
+  "black-sabbath": {
+   "anuncios_vistos": 65,
+   "produtos": 10,
+   "ofertas": 11,
+   "descartes": {
+    "vendedor com nota baixa": 21,
+    "outra banda": 11,
+    "disco fora da discografia": 14,
+    "anúncio suspeito": 6
+   }
+  },
+  "bo-diddley": {
+   "anuncios_vistos": 6,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 6
+   }
+  },
+  "cazuza": {
+   "anuncios_vistos": 42,
+   "produtos": 2,
+   "ofertas": 2,
+   "descartes": {
+    "outra banda": 29,
+    "disco fora da discografia": 8,
+    "preço fora da faixa": 1,
+    "anúncio suspeito": 1,
+    "vendedor com nota baixa": 1
+   }
+  },
+  "chuck-berry": {
+   "anuncios_vistos": 9,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 6,
+    "anúncio suspeito": 2,
+    "disco fora da discografia": 1
+   }
+  },
+  "the-clash": {
+   "anuncios_vistos": 64,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "anúncio suspeito": 26,
+    "não é CD nem vinil": 11,
+    "outra banda": 26,
+    "disco fora da discografia": 1
+   }
+  },
+  "crypta": {
+   "anuncios_vistos": 5,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 3,
+    "não é CD nem vinil": 2
+   }
+  },
+  "the-cure": {
+   "anuncios_vistos": 80,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 65,
+    "disco fora da discografia": 11,
+    "não é CD nem vinil": 2,
+    "anúncio suspeito": 1,
+    "vendedor com nota baixa": 1
+   }
+  },
+  "colera": {
+   "anuncios_vistos": 120,
+   "produtos": 2,
+   "ofertas": 2,
+   "descartes": {
+    "outra banda": 112,
+    "vendedor com nota baixa": 2,
+    "disco fora da discografia": 4
+   }
+  },
+  "david-bowie": {
+   "anuncios_vistos": 347,
+   "produtos": 5,
+   "ofertas": 5,
+   "descartes": {
+    "outra banda": 133,
+    "disco fora da discografia": 19,
+    "vendedor com nota baixa": 2,
+    "preço fora da faixa": 2,
+    "anúncio suspeito": 121,
+    "não é CD nem vinil": 48
+   }
+  },
+  "deep-purple": {
+   "anuncios_vistos": 394,
+   "produtos": 2,
+   "ofertas": 2,
+   "descartes": {
+    "anúncio suspeito": 121,
+    "outra banda": 211,
+    "disco fora da discografia": 40,
+    "não é CD nem vinil": 8,
+    "vendedor com nota baixa": 6
+   }
+  },
+  "the-doors": {
+   "anuncios_vistos": 235,
+   "produtos": 4,
+   "ofertas": 4,
+   "descartes": {
+    "outra banda": 188,
+    "disco fora da discografia": 19,
+    "não é CD nem vinil": 3,
+    "anúncio suspeito": 14
+   }
+  },
+  "elvis-presley": {
+   "anuncios_vistos": 369,
+   "produtos": 1,
+   "ofertas": 1,
+   "descartes": {
+    "outra banda": 147,
+    "disco fora da discografia": 55,
+    "anúncio suspeito": 89,
+    "não é CD nem vinil": 63,
+    "vendedor com nota baixa": 9,
+    "preço fora da faixa": 3
+   }
+  },
+  "europe": {
+   "anuncios_vistos": 424,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 421,
+    "disco fora da discografia": 1,
+    "não é CD nem vinil": 2
+   }
+  },
+  "fishbone": {
+   "anuncios_vistos": 266,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 266
+   }
+  },
+  "foo-fighters": {
+   "anuncios_vistos": 304,
+   "produtos": 3,
+   "ofertas": 3,
+   "descartes": {
+    "anúncio suspeito": 68,
+    "disco fora da discografia": 12,
+    "vendedor com nota baixa": 11,
+    "não é CD nem vinil": 23,
+    "outra banda": 180
+   }
+  },
+  "gilberto-gil": {
+   "anuncios_vistos": 464,
+   "produtos": 5,
+   "ofertas": 5,
+   "descartes": {
+    "outra banda": 307,
+    "anúncio suspeito": 18,
+    "disco fora da discografia": 70,
+    "vendedor com nota baixa": 13,
+    "não é CD nem vinil": 24,
+    "outro artista tocando a banda": 8
+   }
+  },
+  "gojira": {
+   "anuncios_vistos": 113,
+   "produtos": 1,
+   "ofertas": 1,
+   "descartes": {
+    "anúncio suspeito": 23,
+    "outra banda": 84,
+    "não é CD nem vinil": 2
+   }
+  },
+  "inocentes": {
+   "anuncios_vistos": 305,
+   "produtos": 1,
+   "ofertas": 1,
+   "descartes": {
+    "outra banda": 298,
+    "anúncio suspeito": 3,
+    "não é CD nem vinil": 1
+   }
+  },
+  "ira": {
+   "anuncios_vistos": 574,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 513,
+    "anúncio suspeito": 5,
+    "disco fora da discografia": 12,
+    "não é CD nem vinil": 44
+   }
+  },
+  "iron-maiden": {
+   "anuncios_vistos": 292,
+   "produtos": 14,
+   "ofertas": 16,
+   "descartes": {
+    "disco fora da discografia": 25,
+    "vendedor com nota baixa": 40,
+    "outra banda": 16,
+    "preço fora da faixa": 1,
+    "não é CD nem vinil": 60,
+    "anúncio suspeito": 100
+   }
+  },
+  "jimi-hendrix": {
+   "anuncios_vistos": 361,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "anúncio suspeito": 132,
+    "outra banda": 130,
+    "disco fora da discografia": 31,
+    "não é CD nem vinil": 66,
+    "preço fora da faixa": 2
+   }
+  },
+  "joan-jett": {
+   "anuncios_vistos": 451,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 333,
+    "não é CD nem vinil": 38,
+    "disco fora da discografia": 33,
+    "anúncio suspeito": 47
+   }
+  },
+  "joy-division": {
+   "anuncios_vistos": 39,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "disco fora da discografia": 4,
+    "vendedor com nota baixa": 2,
+    "anúncio suspeito": 27,
+    "não é CD nem vinil": 6
+   }
+  },
+  "judas-priest": {
+   "anuncios_vistos": 213,
+   "produtos": 4,
+   "ofertas": 4,
+   "descartes": {
+    "disco fora da discografia": 15,
+    "vendedor com nota baixa": 26,
+    "não é CD nem vinil": 16,
+    "anúncio suspeito": 135,
+    "preço fora da faixa": 3,
+    "outra banda": 6
+   }
+  },
+  "kiss": {
+   "anuncios_vistos": 523,
+   "produtos": 3,
+   "ofertas": 4,
+   "descartes": {
+    "outra banda": 206,
+    "disco fora da discografia": 40,
+    "preço fora da faixa": 7,
+    "vendedor com nota baixa": 10,
+    "não é CD nem vinil": 234,
+    "anúncio suspeito": 17
+   }
+  },
+  "led-zeppelin": {
+   "anuncios_vistos": 253,
    "produtos": 4,
    "ofertas": 5,
-   "descartes": {}
+   "descartes": {
+    "vendedor com nota baixa": 25,
+    "outro artista tocando a banda": 5,
+    "anúncio suspeito": 68,
+    "disco fora da discografia": 42,
+    "não é CD nem vinil": 26,
+    "outra banda": 60,
+    "preço fora da faixa": 2
+   }
+  },
+  "legiao-urbana": {
+   "anuncios_vistos": 215,
+   "produtos": 1,
+   "ofertas": 1,
+   "descartes": {
+    "disco fora da discografia": 24,
+    "outra banda": 74,
+    "vendedor com nota baixa": 8,
+    "anúncio suspeito": 64,
+    "não é CD nem vinil": 36
+   }
+  },
+  "little-richard": {
+   "anuncios_vistos": 515,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 503,
+    "disco fora da discografia": 12
+   }
+  },
+  "living-colour": {
+   "anuncios_vistos": 61,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 61
+   }
+  },
+  "mamonas-assassinas": {
+   "anuncios_vistos": 28,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "disco fora da discografia": 6,
+    "outra banda": 21,
+    "anúncio suspeito": 1
+   }
+  },
+  "as-mercenarias": {
+   "anuncios_vistos": 120,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 120
+   }
+  },
+  "metallica": {
+   "anuncios_vistos": 75,
+   "produtos": 5,
+   "ofertas": 6,
+   "descartes": {
+    "vendedor com nota baixa": 8,
+    "disco fora da discografia": 22,
+    "não é CD nem vinil": 9,
+    "outra banda": 13,
+    "anúncio suspeito": 11,
+    "preço fora da faixa": 2
+   }
+  },
+  "motorhead": {
+   "anuncios_vistos": 47,
+   "produtos": 8,
+   "ofertas": 8,
+   "descartes": {
+    "vendedor com nota baixa": 8,
+    "outra banda": 9,
+    "preço fora da faixa": 2,
+    "disco fora da discografia": 13,
+    "anúncio suspeito": 2,
+    "não é CD nem vinil": 4
+   }
+  },
+  "os-mutantes": {
+   "anuncios_vistos": 90,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 86,
+    "disco fora da discografia": 3,
+    "não é CD nem vinil": 1
+   }
+  },
+  "nacao-zumbi": {
+   "anuncios_vistos": 8,
+   "produtos": 1,
+   "ofertas": 1,
+   "descartes": {
+    "outra banda": 4,
+    "disco fora da discografia": 1,
+    "anúncio suspeito": 1
+   }
+  },
+  "nervosa": {
+   "anuncios_vistos": 95,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 91,
+    "disco fora da discografia": 2,
+    "vendedor com nota baixa": 2
+   }
+  },
+  "nirvana": {
+   "anuncios_vistos": 23,
+   "produtos": 1,
+   "ofertas": 1,
+   "descartes": {
+    "disco fora da discografia": 7,
+    "anúncio suspeito": 2,
+    "outra banda": 5,
+    "vendedor com nota baixa": 3,
+    "não é CD nem vinil": 5
+   }
+  },
+  "ozzy-osbourne": {
+   "anuncios_vistos": 31,
+   "produtos": 3,
+   "ofertas": 3,
+   "descartes": {
+    "outra banda": 5,
+    "não é CD nem vinil": 8,
+    "vendedor com nota baixa": 7,
+    "disco fora da discografia": 6,
+    "anúncio suspeito": 1,
+    "preço fora da faixa": 1
+   }
+  },
+  "parafuso-silvestre": {
+   "anuncios_vistos": 61,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 61
+   }
+  },
+  "primavera-nos-dentes": {
+   "anuncios_vistos": 120,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "não é CD nem vinil": 4,
+    "outra banda": 116
+   }
+  },
+  "os-paralamas-do-sucesso": {
+   "anuncios_vistos": 24,
+   "produtos": 2,
+   "ofertas": 2,
+   "descartes": {
+    "vendedor com nota baixa": 10,
+    "anúncio suspeito": 3,
+    "disco fora da discografia": 8,
+    "outra banda": 1
+   }
+  },
+  "patti-smith": {
+   "anuncios_vistos": 61,
+   "produtos": 1,
+   "ofertas": 1,
+   "descartes": {
+    "outra banda": 50,
+    "não é CD nem vinil": 3,
+    "anúncio suspeito": 6
+   }
+  },
+  "pearl-jam": {
+   "anuncios_vistos": 26,
+   "produtos": 3,
+   "ofertas": 4,
+   "descartes": {
+    "vendedor com nota baixa": 4,
+    "disco fora da discografia": 5,
+    "não é CD nem vinil": 5,
+    "anúncio suspeito": 3,
+    "preço fora da faixa": 1,
+    "outra banda": 2
+   }
+  },
+  "pink-floyd": {
+   "anuncios_vistos": 75,
+   "produtos": 7,
+   "ofertas": 8,
+   "descartes": {
+    "vendedor com nota baixa": 24,
+    "disco fora da discografia": 13,
+    "não é CD nem vinil": 9,
+    "anúncio suspeito": 7,
+    "outro artista tocando a banda": 1,
+    "outra banda": 8
+   }
+  },
+  "pitty": {
+   "anuncios_vistos": 28,
+   "produtos": 3,
+   "ofertas": 3,
+   "descartes": {
+    "anúncio suspeito": 8,
+    "disco fora da discografia": 2,
+    "outra banda": 11,
+    "preço fora da faixa": 2,
+    "vendedor com nota baixa": 1
+   }
+  },
+  "pixies": {
+   "anuncios_vistos": 62,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 62
+   }
+  },
+  "plebe-rude": {
+   "anuncios_vistos": 4,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 3,
+    "vendedor com nota baixa": 1
+   }
+  },
+  "queen": {
+   "anuncios_vistos": 120,
+   "produtos": 1,
+   "ofertas": 1,
+   "descartes": {
+    "não é CD nem vinil": 48,
+    "outra banda": 29,
+    "anúncio suspeito": 6,
+    "disco fora da discografia": 35,
+    "preço fora da faixa": 1
+   }
+  },
+  "radiohead": {
+   "anuncios_vistos": 16,
+   "produtos": 3,
+   "ofertas": 3,
+   "descartes": {
+    "outra banda": 5,
+    "anúncio suspeito": 5,
+    "disco fora da discografia": 1,
+    "não é CD nem vinil": 1,
+    "outro artista tocando a banda": 1
+   }
+  },
+  "rage-against-the-machine": {
+   "anuncios_vistos": 64,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "não é CD nem vinil": 9,
+    "anúncio suspeito": 28,
+    "outra banda": 27
+   }
+  },
+  "raimundos": {
+   "anuncios_vistos": 37,
+   "produtos": 2,
+   "ofertas": 2,
+   "descartes": {
+    "outra banda": 26,
+    "disco fora da discografia": 7,
+    "anúncio suspeito": 2
+   }
+  },
+  "ramones": {
+   "anuncios_vistos": 50,
+   "produtos": 10,
+   "ofertas": 10,
+   "descartes": {
+    "outra banda": 18,
+    "vendedor com nota baixa": 8,
+    "não é CD nem vinil": 1,
+    "disco fora da discografia": 10,
+    "anúncio suspeito": 2,
+    "preço fora da faixa": 1
+   }
+  },
+  "ratos-de-porao": {
+   "anuncios_vistos": 72,
+   "produtos": 4,
+   "ofertas": 4,
+   "descartes": {
+    "anúncio suspeito": 25,
+    "vendedor com nota baixa": 6,
+    "outra banda": 28,
+    "disco fora da discografia": 2,
+    "não é CD nem vinil": 1
+   }
+  },
+  "raul-seixas": {
+   "anuncios_vistos": 11,
+   "produtos": 1,
+   "ofertas": 1,
+   "descartes": {
+    "outra banda": 3,
+    "disco fora da discografia": 4,
+    "vendedor com nota baixa": 1,
+    "não é CD nem vinil": 2
+   }
+  },
+  "rita-lee": {
+   "anuncios_vistos": 64,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 62,
+    "disco fora da discografia": 1,
+    "vendedor com nota baixa": 1
+   }
+  },
+  "the-rolling-stones": {
+   "anuncios_vistos": 71,
+   "produtos": 3,
+   "ofertas": 3,
+   "descartes": {
+    "outra banda": 23,
+    "anúncio suspeito": 20,
+    "disco fora da discografia": 20,
+    "vendedor com nota baixa": 5
+   }
+  },
+  "the-runaways": {
+   "anuncios_vistos": 19,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 19
+   }
+  },
+  "rush": {
+   "anuncios_vistos": 70,
+   "produtos": 2,
+   "ofertas": 2,
+   "descartes": {
+    "não é CD nem vinil": 62,
+    "vendedor com nota baixa": 1,
+    "disco fora da discografia": 3,
+    "outra banda": 2
+   }
+  },
+  "secos-molhados": {
+   "anuncios_vistos": 95,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "disco fora da discografia": 2,
+    "outra banda": 93
+   }
+  },
+  "sepultura": {
+   "anuncios_vistos": 22,
+   "produtos": 4,
+   "ofertas": 5,
+   "descartes": {
+    "disco fora da discografia": 6,
+    "anúncio suspeito": 6,
+    "outra banda": 3
+   }
   },
   "sex-pistols": {
-   "anuncios_vistos": 0,
+   "anuncios_vistos": 62,
    "produtos": 1,
    "ofertas": 1,
-   "descartes": {}
+   "descartes": {
+    "outra banda": 55,
+    "disco fora da discografia": 5,
+    "anúncio suspeito": 1
+   }
   },
   "simple-plan": {
-   "anuncios_vistos": 0,
-   "produtos": 2,
-   "ofertas": 2,
-   "descartes": {}
+   "anuncios_vistos": 82,
+   "produtos": 0,
+   "ofertas": 0,
+   "descartes": {
+    "outra banda": 76,
+    "anúncio suspeito": 6
+   }
   },
   "siouxsie-and-the-banshees": {
-   "anuncios_vistos": 0,
+   "anuncios_vistos": 118,
    "produtos": 0,
    "ofertas": 0,
-   "descartes": {}
+   "descartes": {
+    "anúncio suspeito": 16,
+    "não é CD nem vinil": 2,
+    "outra banda": 100
+   }
   },
   "sister-rosetta-tharpe": {
-   "anuncios_vistos": 0,
+   "anuncios_vistos": 5,
    "produtos": 0,
    "ofertas": 0,
-   "descartes": {}
+   "descartes": {
+    "não é CD nem vinil": 2,
+    "outra banda": 3
+   }
   },
   "slash": {
-   "anuncios_vistos": 0,
+   "anuncios_vistos": 29,
    "produtos": 0,
    "ofertas": 0,
-   "descartes": {}
+   "descartes": {
+    "outra banda": 12,
+    "disco fora da discografia": 8,
+    "anúncio suspeito": 3,
+    "não é CD nem vinil": 6
+   }
   },
   "soundgarden": {
-   "anuncios_vistos": 0,
+   "anuncios_vistos": 42,
    "produtos": 1,
    "ofertas": 1,
-   "descartes": {}
+   "descartes": {
+    "anúncio suspeito": 1,
+    "vendedor com nota baixa": 1,
+    "disco fora da discografia": 1,
+    "outra banda": 38
+   }
   },
   "system-of-a-down": {
-   "anuncios_vistos": 0,
+   "anuncios_vistos": 9,
    "produtos": 0,
    "ofertas": 0,
-   "descartes": {}
+   "descartes": {
+    "vendedor com nota baixa": 2,
+    "outra banda": 2,
+    "anúncio suspeito": 2,
+    "preço fora da faixa": 1,
+    "não é CD nem vinil": 1,
+    "disco fora da discografia": 1
+   }
   },
   "titas": {
-   "anuncios_vistos": 0,
-   "produtos": 2,
-   "ofertas": 2,
-   "descartes": {}
+   "anuncios_vistos": 120,
+   "produtos": 1,
+   "ofertas": 1,
+   "descartes": {
+    "outra banda": 101,
+    "vendedor com nota baixa": 1,
+    "anúncio suspeito": 2,
+    "disco fora da discografia": 11,
+    "não é CD nem vinil": 4
+   }
   },
   "tom-ze": {
-   "anuncios_vistos": 0,
+   "anuncios_vistos": 65,
    "produtos": 0,
    "ofertas": 0,
-   "descartes": {}
+   "descartes": {
+    "outra banda": 62,
+    "não é CD nem vinil": 1,
+    "disco fora da discografia": 1,
+    "vendedor com nota baixa": 1
+   }
   },
   "the-warning": {
-   "anuncios_vistos": 0,
+   "anuncios_vistos": 5,
    "produtos": 1,
    "ofertas": 1,
-   "descartes": {}
+   "descartes": {
+    "outra banda": 4
+   }
   },
   "the-who": {
-   "anuncios_vistos": 0,
+   "anuncios_vistos": 71,
    "produtos": 1,
    "ofertas": 1,
-   "descartes": {}
+   "descartes": {
+    "outra banda": 66,
+    "disco fora da discografia": 2,
+    "não é CD nem vinil": 3
+   }
   },
   "type-o-negative": {
-   "anuncios_vistos": 0,
+   "anuncios_vistos": 60,
    "produtos": 1,
    "ofertas": 1,
-   "descartes": {}
+   "descartes": {
+    "outra banda": 43,
+    "anúncio suspeito": 12,
+    "não é CD nem vinil": 3
+   }
   }
  }
 }
