@@ -984,6 +984,34 @@
    "ia": true
   },
   {
+   "quando": "2026-12-27T15:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/03.jpg"
+   ],
+   "id": "avulso:20261227T1500:facebook",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Para quem quer sentar na primeira fila. ☾\n\nTodo mês, um álbum dissecado faixa a faixa, uma matéria que nunca abre no site e o pôster. Tem ainda a HQ completa e o podcast três dias antes. O primeiro álbum é Animals, do Pink Floyd, na lua cheia de 22 de janeiro.\n\nE só a Primeira Fila leva o kit do lobo (camiseta, caneca e ecobag) e o Almanaque do ano em PDF, em dezembro.\n\nR$ 490 por ano, no Substack: awhuuu.com.br/clube 🐺\n\n#rock #pinkfloyd #discos #rocknroll #awhuuu",
+   "campanha": "clube",
+   "ia": true
+  },
+  {
+   "quando": "2026-12-27T15:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/03.jpg"
+   ],
+   "id": "avulso:20261227T1500:instagram",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Para quem quer sentar na primeira fila. ☾ Arrasta →\n\nTodo mês, um álbum dissecado faixa a faixa, uma matéria que nunca abre no site e o pôster. Tem ainda a HQ completa e o podcast três dias antes. O primeiro álbum é Animals, do Pink Floyd, na lua cheia de 22 de janeiro.\n\nE só a Primeira Fila leva o kit do lobo (camiseta, caneca e ecobag) e o Almanaque do ano em PDF, em dezembro.\n\nR$ 490 por ano, no Substack. Link na bio. 🐺\n\n#rock #pinkfloyd #discos #rocknroll #awhuuu",
+   "campanha": "clube",
+   "ia": true
+  },
+  {
    "id": "avulso:20261227T1900:facebook",
    "quando": "2026-12-27T19:00",
    "rede": "facebook",
@@ -1062,6 +1090,31 @@
    "campanha": "clube"
   },
   {
+   "id": "bonde:2027-01-01:facebook",
+   "quando": "2027-01-01T12:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "O bonde passa uma vez só. Rock ao vivo neste fim de semana, de 1 a 3/1:\n\nSÁB 2 · Rock Brasil, no Floresta Bar, Fortaleza, 18h\nSÁB 2 · Festa Do Branco Mister | 02/01 — Sábado | Bandas: Old Money & Firebird, no MISTER ROCK IN SAMPA, São Paulo, 19h\nSÁB 2 · Rota Do Rock | Chevette Hatch & Putz Grilla | 02/01 | Rota 677 | 19H, Belo Horizonte, 19h\nSÁB 2 · Primeiro Sábado Do Ano, no Café Central espaço de eventos, Santos, 20h\nSÁB 2 · Mario Vitor e banda interpretam Paul McCartney, no Teatro Brigitte Blair, Rio de Janeiro, 20h30\nDOM 3 · Endorfest - Hidio, Boasorte E Lapso, no Mucha Breja Rock Pub, Santos, 18h30\n\nIngressos e a agenda completa, com filtro por cidade: https://awhuuu.com.br/agenda/\nQual desses tem a sua cara? 🐺\n\n#rockaovivo #agendarock #showderock #fortaleza #saopaulo #belohorizonte #santos #awhuuu",
+   "pasta": "bonde/2027-01-01"
+  },
+  {
+   "id": "bonde:2027-01-01:instagram",
+   "quando": "2027-01-01T12:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "O bonde passa uma vez só. Rock ao vivo neste fim de semana, de 1 a 3/1:\n\nSÁB 2 · Rock Brasil, no Floresta Bar, Fortaleza, 18h\nSÁB 2 · Festa Do Branco Mister | 02/01 — Sábado | Bandas: Old Money & Firebird, no MISTER ROCK IN SAMPA, São Paulo, 19h\nSÁB 2 · Rota Do Rock | Chevette Hatch & Putz Grilla | 02/01 | Rota 677 | 19H, Belo Horizonte, 19h\nSÁB 2 · Primeiro Sábado Do Ano, no Café Central espaço de eventos, Santos, 20h\nSÁB 2 · Mario Vitor e banda interpretam Paul McCartney, no Teatro Brigitte Blair, Rio de Janeiro, 20h30\nDOM 3 · Endorfest - Hidio, Boasorte E Lapso, no Mucha Breja Rock Pub, Santos, 18h30\n\nIngressos e a agenda completa, com filtro por cidade: link na bio.\nQual desses tem a sua cara? 🐺\n\n#rockaovivo #agendarock #showderock #fortaleza #saopaulo #belohorizonte #santos #awhuuu",
+   "pasta": "bonde/2027-01-01"
+  },
+  {
+   "id": "bonde:2027-01-01:tiktok",
+   "quando": "2027-01-01T12:30",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Último Bonde: rock ao vivo de 1 a 3/1 🐺 Agenda completa no link da bio. #rockaovivo #agendarock #showderock #fortaleza #saopaulo #belohorizonte #santos #awhuuu",
+   "pasta": "bonde/2027-01-01",
+   "titulo": "Último Bonde de 1 a 3/1"
+  },
+  {
    "quando": "2027-01-03T10:00",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/lancamento/01.jpg",
@@ -1092,6 +1145,34 @@
    "texto": "A primeira lua cheia de 2027 é a primeira do clube: 22 de janeiro. ☾ Arrasta →\n\nA Pedrada segue aberta no site, toda semana. No clube, na noite de lua cheia, o álbum do mês vai faixa a faixa, com a playlist pronta. O primeiro é Animals, do Pink Floyd, no mesmo dia em que sai a edição de 50 anos. Tem também uma matéria exclusiva por mês, o pôster e o podcast antes. Comprar o disco é opcional: o texto e a playlist chegam do mesmo jeito.\n\nR$ 24,90 por mês ou R$ 249 por ano. Na Primeira Fila (R$ 490 por ano), vão ainda o kit do lobo (camiseta, caneca e ecobag) e o Almanaque do ano em PDF.\n\nLink na bio. 🐺\n\n#rock #pinkfloyd #discos #rocknroll #awhuuu",
    "campanha": "clube",
    "ia": true
+  },
+  {
+   "quando": "2027-01-04T10:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/enquete/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/enquete/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/enquete/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/enquete/04.jpg"
+   ],
+   "id": "avulso:20270104T1000:facebook",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "O que faria você voltar aqui em 2027? O lobo quer saber, e lê todas as respostas. ☾ Arrasta →\n\n1. O que te faz abrir um post do Awhuuu!? A) a história de um disco ou de um show; B) o achado do dia; C) a cena daqui; D) a HQ e as criaturas.\n2. Que banda, disco ou história falta aqui?\n3. Onde você lê a gente? 1) Instagram; 2) Facebook; 3) TikTok; 4) site ou newsletter.\n\nResponde nos comentários, do jeito que quiser. 🐺\n\n#rock #rocknroll #discos #awhuuu",
+   "campanha": "enquete-matilha"
+  },
+  {
+   "quando": "2027-01-04T10:00",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/enquete/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/enquete/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/enquete/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/enquete/04.jpg"
+   ],
+   "id": "avulso:20270104T1000:instagram",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "O que faria você voltar aqui em 2027? O lobo quer saber, e lê todas as respostas. ☾ Arrasta →\n\n1. O que te faz abrir um post do Awhuuu!? A) a história de um disco ou de um show; B) o achado do dia; C) a cena daqui; D) a HQ e as criaturas.\n2. Que banda, disco ou história falta aqui?\n3. Onde você lê a gente? 1) Instagram; 2) Facebook; 3) TikTok; 4) site ou newsletter.\n\nResponde nos comentários, do jeito que quiser. 🐺\n\n#rock #rocknroll #discos #awhuuu",
+   "campanha": "enquete-matilha"
   },
   {
    "id": "avulso:20270105T1900:facebook",
@@ -1280,62 +1361,6 @@
    "tipo": "story",
    "texto": "",
    "campanha": "clube"
-  },
-  {
-   "quando": "2026-12-27T15:00",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/01.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/02.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/03.jpg"
-   ],
-   "id": "avulso:20261227T1500:facebook",
-   "rede": "facebook",
-   "tipo": "post",
-   "texto": "Para quem quer sentar na primeira fila. ☾\n\nTodo mês, um álbum dissecado faixa a faixa, uma matéria que nunca abre no site e o pôster. Tem ainda a HQ completa e o podcast três dias antes. O primeiro álbum é Animals, do Pink Floyd, na lua cheia de 22 de janeiro.\n\nE só a Primeira Fila leva o kit do lobo (camiseta, caneca e ecobag) e o Almanaque do ano em PDF, em dezembro.\n\nR$ 490 por ano, no Substack: awhuuu.com.br/clube 🐺\n\n#rock #pinkfloyd #discos #rocknroll #awhuuu",
-   "campanha": "clube",
-   "ia": true
-  },
-  {
-   "quando": "2026-12-27T15:00",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/01.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/02.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/primeira-fila/03.jpg"
-   ],
-   "id": "avulso:20261227T1500:instagram",
-   "rede": "instagram",
-   "tipo": "post",
-   "texto": "Para quem quer sentar na primeira fila. ☾ Arrasta →\n\nTodo mês, um álbum dissecado faixa a faixa, uma matéria que nunca abre no site e o pôster. Tem ainda a HQ completa e o podcast três dias antes. O primeiro álbum é Animals, do Pink Floyd, na lua cheia de 22 de janeiro.\n\nE só a Primeira Fila leva o kit do lobo (camiseta, caneca e ecobag) e o Almanaque do ano em PDF, em dezembro.\n\nR$ 490 por ano, no Substack. Link na bio. 🐺\n\n#rock #pinkfloyd #discos #rocknroll #awhuuu",
-   "campanha": "clube",
-   "ia": true
-  },
-  {
-   "quando": "2027-01-04T10:00",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/enquete/01.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/enquete/02.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/enquete/03.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/enquete/04.jpg"
-   ],
-   "id": "avulso:20270104T1000:instagram",
-   "rede": "instagram",
-   "tipo": "post",
-   "texto": "O que faria você voltar aqui em 2027? O lobo quer saber, e lê todas as respostas. ☾ Arrasta →\n\n1. O que te faz abrir um post do Awhuuu!? A) a história de um disco ou de um show; B) o achado do dia; C) a cena daqui; D) a HQ e as criaturas.\n2. Que banda, disco ou história falta aqui?\n3. Onde você lê a gente? 1) Instagram; 2) Facebook; 3) TikTok; 4) site ou newsletter.\n\nResponde nos comentários, do jeito que quiser. 🐺\n\n#rock #rocknroll #discos #awhuuu",
-   "campanha": "enquete-matilha"
-  },
-  {
-   "quando": "2027-01-04T10:00",
-   "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/enquete/01.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/enquete/02.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/enquete/03.jpg",
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/enquete/04.jpg"
-   ],
-   "id": "avulso:20270104T1000:facebook",
-   "rede": "facebook",
-   "tipo": "post",
-   "texto": "O que faria você voltar aqui em 2027? O lobo quer saber, e lê todas as respostas. ☾ Arrasta →\n\n1. O que te faz abrir um post do Awhuuu!? A) a história de um disco ou de um show; B) o achado do dia; C) a cena daqui; D) a HQ e as criaturas.\n2. Que banda, disco ou história falta aqui?\n3. Onde você lê a gente? 1) Instagram; 2) Facebook; 3) TikTok; 4) site ou newsletter.\n\nResponde nos comentários, do jeito que quiser. 🐺\n\n#rock #rocknroll #discos #awhuuu",
-   "campanha": "enquete-matilha"
   }
  ]
 }
