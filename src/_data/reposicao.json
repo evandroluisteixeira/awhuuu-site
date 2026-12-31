@@ -1,6 +1,6 @@
 {
  "_leia": "Ofertas de reposição achadas pelo robô scripts/reposicao.py (Actions > Reposição de ofertas). Não editar à mão: o robô reescreve. Para tirar uma oferta, ponha o vendedor, o trecho do link ou o id do produto em garimpo_vetos.json. 'pendentes' lista o que o robô não consegue fazer sozinho: Mercado Livre (link só sai do Gerador, na conta do Evandro) e Amazon (troca à mão).",
- "atualizado": "2026-12-28",
+ "atualizado": "2026-12-31",
  "produtos": {
   "queen-live-killers": [
    {
@@ -53,13 +53,13 @@
  },
  "pendentes": [
   {
-   "id": "led-zeppelin-physical-graffiti",
-   "produto": "Led Zeppelin — Physical Graffiti (1975)",
-   "formato": "CD duplo",
+   "id": "queen-the-game",
+   "produto": "Queen — The Game (1980)",
+   "formato": "Vinil importado",
    "loja": "Mercado Livre",
-   "busca": "Led Zeppelin Physical Graffiti CD",
+   "busca": "Queen The Game Vinil",
    "candidatos": [],
-   "desde": "2026-12-28"
+   "desde": "2026-12-31"
   }
  ]
 }
