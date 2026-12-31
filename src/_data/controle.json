@@ -1,5 +1,24 @@
 {
  "_leia": "Comandos do painel de controle (painel/ no awhuuu-cerebro). O robô scripts/fila_buffer.py aplica a cada rodada: pausar, cancelar ou mudar (hora e legenda). Tirar um comando desfaz.",
- "comandos": {},
+ "comandos": {
+  "bonde:2027-01-01:facebook": {
+   "acao": "mudar",
+   "texto": "O bonde passa uma vez só. Rock ao vivo neste fim de semana, de 1 a 3/1:\n\nSÁB 2 · Rock Brasil, no Floresta Bar, Fortaleza, 18h\nSÁB 2 · Festa do Branco Mister: Old Money & Firebird, no MISTER ROCK IN SAMPA, São Paulo, 19h\nSÁB 2 · Rota do Rock: Chevette Hatch & Putz Grilla, no Rota 677, Belo Horizonte, 19h\nSÁB 2 · Primeiro Sábado do Ano, no Café Central espaço de eventos, Santos, 20h\nSÁB 2 · Mario Vitor e banda interpretam Paul McCartney, no Teatro Brigitte Blair, Rio de Janeiro, 20h30\nDOM 3 · Endorfest - Hidio, Boasorte e Lapso, no Mucha Breja Rock Pub, Santos, 18h30\n\nIngressos e a agenda completa, com filtro por cidade: https://awhuuu.com.br/agenda/\nQual desses tem a sua cara? 🐺\n\n#rockaovivo #agendarock #showderock #fortaleza #saopaulo #belohorizonte #santos #awhuuu",
+   "por": "Jussara (Rodada de quinta)",
+   "em": "2026-12-31T17:30"
+  },
+  "bonde:2027-01-01:instagram": {
+   "acao": "mudar",
+   "texto": "O bonde passa uma vez só. Rock ao vivo neste fim de semana, de 1 a 3/1:\n\nSÁB 2 · Rock Brasil, no Floresta Bar, Fortaleza, 18h\nSÁB 2 · Festa do Branco Mister: Old Money & Firebird, no MISTER ROCK IN SAMPA, São Paulo, 19h\nSÁB 2 · Rota do Rock: Chevette Hatch & Putz Grilla, no Rota 677, Belo Horizonte, 19h\nSÁB 2 · Primeiro Sábado do Ano, no Café Central espaço de eventos, Santos, 20h\nSÁB 2 · Mario Vitor e banda interpretam Paul McCartney, no Teatro Brigitte Blair, Rio de Janeiro, 20h30\nDOM 3 · Endorfest - Hidio, Boasorte e Lapso, no Mucha Breja Rock Pub, Santos, 18h30\n\nIngressos e a agenda completa, com filtro por cidade: link na bio.\nQual desses tem a sua cara? 🐺\n\n#rockaovivo #agendarock #showderock #fortaleza #saopaulo #belohorizonte #santos #awhuuu",
+   "por": "Jussara (Rodada de quinta)",
+   "em": "2026-12-31T17:30"
+  },
+  "bonde:2027-01-01:tiktok": {
+   "acao": "mudar",
+   "texto": "Último Bonde: rock ao vivo de 1 a 3/1 🐺 Pelo Brasil, com a agenda completa no link da bio. #rockaovivo #agendarock #showderock #fortaleza #saopaulo #belohorizonte #santos #awhuuu",
+   "por": "Jussara (Rodada de quinta)",
+   "em": "2026-12-31T17:30"
+  }
+ },
  "historico": []
 }

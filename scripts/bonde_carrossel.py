@@ -50,7 +50,7 @@ body{{width:1080px;height:1350px;background:#151312;color:{CREME};position:relat
 DIAS = ['SEG', 'TER', 'QUA', 'QUI', 'SEX', 'SÁB', 'DOM']
 ag = json.load(open(repo/'src/_data/agenda.json'))
 shows = sorted([s for s in ag['shows'] if ini <= s.get('data', '') <= fim and not s.get('publicidade')],
-               key=lambda s: (s['data'], s.get('hora', '')))
+               key=lambda s: (s['data'], s.get('hora') or '99'))
 
 # Nome limpo: tira "Banda - ", a data repetida e o nome da casa quando vem colado no título; hora como "20h".
 import re as _re
@@ -67,7 +67,7 @@ def _limpa(s):
     if m and loc and loc.lower().startswith(m.group(2).strip().lower()):
         n = n[:m.start()].strip()
     if n.isupper() and len(n) > 4:
-        n = n.title()
+        n = _re.sub(r'(?<=\s)(De|Do|Da|Dos|Das|E|A|O|No|Na|Em|Com)(?=\s)', lambda m: m.group(1).lower(), n.title())
     s['banda'] = n.strip(' -,') or s.get('banda', '')
     h = s.get('hora', '')
     m = _re.match(r'^(\d{1,2}):(\d{2})', h)
@@ -94,7 +94,7 @@ def _rodizio(lista):
 if len(shows) > MAX_SHOWS:
     sc = [s for s in shows if s.get('estado') == 'SC']
     resto = [s for s in shows if s.get('estado') != 'SC']
-    shows = sorted((_rodizio(sc) + _rodizio(resto))[:MAX_SHOWS], key=lambda s: (s['data'], s.get('hora', '')))
+    shows = sorted((_rodizio(sc) + _rodizio(resto))[:MAX_SHOWS], key=lambda s: (s['data'], s.get('hora') or '99'))
 if not titulo_lista:
     ufs = {s.get('estado') for s in shows}
     if len({s['cidade'] for s in shows}) <= 3:
@@ -139,12 +139,13 @@ capa = f"""<html><head><meta charset='utf-8'><style>{base_css}
 
 linhas = ''
 for s in shows:
-    nome = html.escape(s['banda'] if len(s['banda']) <= 34 else s['banda'][:32].rstrip() + '…')
+    nome = html.escape(s['banda'] if len(s['banda']) <= 60 else s['banda'][:58].rstrip() + '…')
+    corpo = 44 if len(s['banda']) <= 38 else 36 if len(s['banda']) <= 48 else 30  # 31/12: nome longo encolhe em vez de sumir
     sub = []
     hora = s.get('hora', '').replace(':00', 'h').replace(':', 'h')
     sub.append(f"{html.escape(s['local'])}, {html.escape(s['cidade'])} ({s['estado']})")
     if hora: sub.append(hora)
-    linhas += f"<div class='l'><div class='d'>{dia(s['data'])}</div><div><div class='n'>{nome}</div><div class='s'>{' · '.join(sub)}</div></div></div>"
+    linhas += f"<div class='l'><div class='d'>{dia(s['data'])}</div><div><div class='n' style='font-size:{corpo}px'>{nome}</div><div class='s'>{' · '.join(sub)}</div></div></div>"
 
 lista = pagina(f"""<div class='cab'><div class='k'>ESTE FIM DE SEMANA</div><h2>{html.escape(titulo_lista or lista_cidades(cidades)).upper()}</h2></div><div class='ls'>{linhas}</div>""", 2,
 f""".cab{{position:absolute;top:210px;left:72px;right:72px}}

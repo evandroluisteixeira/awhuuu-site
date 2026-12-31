@@ -234,6 +234,27 @@ def norm(t):
     return re.sub(r"[^a-z0-9 ]+", " ", t).strip()
 
 
+def nome_limpo(nome, local=""):
+    """Tira do nome do evento o que já está nos outros campos: "[Reservas de mesa]", "(Cópia)", a data, o dia da
+    semana, a hora e a casa entre barras ("ROTA DO ROCK | A & B | 02/01 | ROTA 677 | 19H" -> "ROTA DO ROCK: A & B")."""
+    n = re.sub(r"^\s*\[reservas? de mesas?\]\s*", "", nome or "", flags=re.I)
+    n = re.sub(r"\s*\((cópia|copia)\)\s*$", "", n, flags=re.I)
+    if "|" not in n:
+        return n.strip() or nome
+    fora = re.compile(r"(\d{1,2}[/.]\d{1,2}([/.]\d{2,4})?|\d{1,2}h(\d{2})?|\d{1,2}:\d{2}|segunda|terça|quarta|quinta|sexta|sábado|domingo)", re.I)
+    partes = []
+    for t in n.split("|"):
+        t = re.sub(r"^\s*bandas?\s*:\s*", "", t.strip(), flags=re.I)
+        resto = re.sub(r"[\s\-–—,·]+", "", fora.sub("", t))
+        numero = re.search(r"\b(\d{2,})$", t)  # "ROTA 677" na "R. Vila Rica, 677"
+        casa = local and (norm(t) == norm(local) or (numero and re.search(r"\b%s$" % numero.group(1), local) and len(t.split()) <= 3))
+        if t and resto and not casa:
+            partes.append(t)
+    if not partes:
+        return nome
+    return (partes[0] + ": " + ", ".join(partes[1:])) if len(partes) > 1 else partes[0]
+
+
 def resumo(linha):
     caminho = os.environ.get("GITHUB_STEP_SUMMARY")
     print(linha)
@@ -596,6 +617,7 @@ MATERIAL:
         show = {k: "" for k in CAMPOS}
         show.update({k: str(c.get(k, "") or "").strip() for k in
                      ("banda", "data", "hora", "local", "cidade", "estado", "preco", "link_ingresso", "texto", "cartaz_url", "credito", "genero")})
+        show["banda"] = nome_limpo(show["banda"], show["local"])
         if show["genero"] not in FAMILIAS:
             show["genero"] = familia(show["banda"] + " " + show["texto"])
         show.update({"pais": "Brasil", "destaque": False, "publicidade": False, "link_evento": show["link_ingresso"]})

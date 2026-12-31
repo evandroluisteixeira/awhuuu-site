@@ -2682,7 +2682,7 @@
       "link_evento": "https://www.sympla.com.br/evento/rock-brasil/3677463"
     },
     {
-      "banda": "FESTA DO BRANCO MISTER | 02/01 — SÁBADO | BANDAS: OLD MONEY & FIREBIRD",
+      "banda": "FESTA DO BRANCO MISTER: OLD MONEY & FIREBIRD",
       "data": "2027-01-02",
       "hora": "19h",
       "local": "MISTER ROCK IN SAMPA",
@@ -2701,7 +2701,7 @@
       "link_evento": "https://www.sympla.com.br/evento/festa-do-branco-mister-02-01-sabado-bandas-old-money-firebird/3678831"
     },
     {
-      "banda": "BAILINDIE DE ANO NOVO | 02.01| KATARINA",
+      "banda": "BAILINDIE DE ANO NOVO",
       "data": "2027-01-02",
       "hora": "21h",
       "local": "Katarina Bar",
@@ -2722,7 +2722,7 @@
     {
       "banda": "Especial Rock 2000 - Banda VIBE 021",
       "data": "2027-01-02",
-      "hora": "2h",
+      "hora": "",
       "local": "DRUNKS PUB",
       "cidade": "Rio de Janeiro",
       "estado": "RJ",
@@ -2758,10 +2758,10 @@
       "link_evento": "https://bileto.sympla.com.br/event/113116"
     },
     {
-      "banda": "ROTA DO ROCK | CHEVETTE HATCH & PUTZ GRILLA | 02/01 | ROTA 677 | 19H",
+      "banda": "ROTA DO ROCK: CHEVETTE HATCH & PUTZ GRILLA",
       "data": "2027-01-02",
       "hora": "19h",
-      "local": "R. Vila Rica, 677",
+      "local": "Rota 677",
       "cidade": "Belo Horizonte",
       "estado": "MG",
       "pais": "Brasil",
@@ -2910,10 +2910,10 @@
       "link_evento": "https://www.sympla.com.br/evento/big-brit-a-festa-britanica-do-rj/3652846"
     },
     {
-      "banda": "ROCK FRIDAY | VELOTROL & CASH | 08/01 | ROTA 677 | 19H",
+      "banda": "ROCK FRIDAY: VELOTROL & CASH",
       "data": "2027-01-08",
       "hora": "19h",
-      "local": "R. Vila Rica, 677",
+      "local": "Rota 677",
       "cidade": "Belo Horizonte",
       "estado": "MG",
       "pais": "Brasil",
@@ -3081,10 +3081,10 @@
       "link_evento": "https://www.sympla.com.br/evento/new-metal-vs-grunge-banda-a-grave/3679158"
     },
     {
-      "banda": "ROTA DO ROCK | SINAL VERMELHO & LUREX | 09/01 | ROTA 677 | 19H",
+      "banda": "ROTA DO ROCK: SINAL VERMELHO & LUREX",
       "data": "2027-01-09",
       "hora": "19h",
-      "local": "R. Vila Rica, 677",
+      "local": "Rota 677",
       "cidade": "Belo Horizonte",
       "estado": "MG",
       "pais": "Brasil",
@@ -3176,7 +3176,7 @@
       "link_evento": "https://www.sympla.com.br/evento/ziggy-toca-lou-reed-iggy-pop-david-bowie-ocidente-acustico/3677118"
     },
     {
-      "banda": "Baterista da Los Hermanos em Fortaleza / CE | Rodrigo Barba apresenta 25 Anos do Bloco do Eu Sozinho",
+      "banda": "Baterista da Los Hermanos em Fortaleza / CE: Rodrigo Barba apresenta 25 Anos do Bloco do Eu Sozinho",
       "data": "2027-01-15",
       "hora": "22h",
       "local": "JamRock",
@@ -3271,10 +3271,10 @@
       "link_evento": "https://www.sympla.com.br/evento/taking-sad-apresenta-taking-mad-com-flores-e-cassie/3682357"
     },
     {
-      "banda": "ROCK FRIDAY | OFFICIAL 80 & DONA ODETEH | 15/01 | ROTA 677 | 19H  (Cópia)",
+      "banda": "ROCK FRIDAY: OFFICIAL 80 & DONA ODETEH",
       "data": "2027-01-15",
       "hora": "19h",
-      "local": "R. Vila Rica, 677",
+      "local": "Rota 677",
       "cidade": "Belo Horizonte",
       "estado": "MG",
       "pais": "Brasil",
@@ -3309,7 +3309,7 @@
       "link_evento": ""
     },
     {
-      "banda": "Baterista da Los Hermanos em Salvador / BA |Rodrigo Barba apresenta 25 Anos do Bloco do Eu Sozinho",
+      "banda": "Baterista da Los Hermanos em Salvador / BA: Rodrigo Barba apresenta 25 Anos do Bloco do Eu Sozinho",
       "data": "2027-01-16",
       "hora": "19h",
       "local": "Largo Quincas Berro D'água",
@@ -3366,7 +3366,7 @@
       "link_evento": "https://www.sympla.com.br/evento/hardstock99-ribeirao-preto-1a-edicao/3658799"
     },
     {
-      "banda": "POCKETSHOW | ROCK NORDESTINO | 16/01 18:00 | de RAUL SEIXAS A PITTY",
+      "banda": "POCKETSHOW: ROCK NORDESTINO, de RAUL SEIXAS A PITTY",
       "data": "2027-01-16",
       "hora": "18h",
       "local": "O Acústico",
@@ -3461,10 +3461,10 @@
       "link_evento": "https://www.sympla.com.br/evento/especial-foofighters-silverchair-grunge-banda-freakstomp/3679100"
     },
     {
-      "banda": "ROTA DO ROCK | COFFEE UAI ROCK & BAUXITA | 16/01 | ROTA 677 | 19H",
+      "banda": "ROTA DO ROCK: COFFEE UAI ROCK & BAUXITA",
       "data": "2027-01-16",
       "hora": "19h",
-      "local": "R. Vila Rica, 677",
+      "local": "Rota 677",
       "cidade": "Belo Horizonte",
       "estado": "MG",
       "pais": "Brasil",
@@ -3594,10 +3594,10 @@
       "link_evento": "https://www.sympla.com.br/evento/vinicius-barros-cidadela/3670075"
     },
     {
-      "banda": "ROCK FRIDAY | CHEVETTE HATCH & PUTZ GRILLA | 22/01 | ROTA 677 | 19H",
+      "banda": "ROCK FRIDAY: CHEVETTE HATCH & PUTZ GRILLA",
       "data": "2027-01-22",
       "hora": "19h",
-      "local": "R. Vila Rica, 677",
+      "local": "Rota 677",
       "cidade": "Belo Horizonte",
       "estado": "MG",
       "pais": "Brasil",
@@ -3803,7 +3803,7 @@
       "link_evento": "https://www.sympla.com.br/evento/4o-cerati-day-brasil-tributo-a-soda-stereo-e-gustavo-cerati-edicao-floripa/3657462"
     },
     {
-      "banda": "[RESERVAS DE MESA] NU METAL EXPERIENCE TOUR no Ahoy! Tavern Club",
+      "banda": "NU METAL EXPERIENCE TOUR no Ahoy! Tavern Club",
       "data": "2027-01-30",
       "hora": "22h",
       "local": "Ahoy! Tavern Club",
@@ -3860,7 +3860,7 @@
       "link_evento": "https://www.sympla.com.br/evento/m-i-r-banda-lancamento-da-turne-rio-grandense-2027/3679349"
     },
     {
-      "banda": "[RESERVAS DE MESA] ENCONTRO DE LENDAS no Ahoy! Tavern Club",
+      "banda": "ENCONTRO DE LENDAS no Ahoy! Tavern Club",
       "data": "2027-02-19",
       "hora": "22h",
       "local": "Ahoy! Tavern Club",
