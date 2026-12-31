@@ -38,6 +38,10 @@ fontes:
     url: "https://pt.wikipedia.org/wiki/Cabe%C3%A7a_Dinossauro_(m%C3%BAsica)"
   - nome: "Cabeça Dinossauro (album): lançamento em 25/06/1986, duração de 38:41 — Wikipedia (inglês)"
     url: "https://en.wikipedia.org/wiki/Cabe%C3%A7a_Dinossauro"
+achados:
+  - nome: "Vinil: Cabeça Dinossauro (Titãs)"
+    url: "p:titas-cabeca-dinossauro"
+    imagem: "/img/discos/cabeca-dinossauro.webp"
 pergunta: "Qual música do Cabeça ainda faz você gritar no carro?"
 ---
 
@@ -108,5 +112,7 @@ Eram oito rostos que a TV conhecia. Trocaram todos por um só, sem nome, de boca
 Quarenta anos depois, Sérgio Britto diz que o disco não é contra nada nem contra ninguém. Respeito, e discordo. É contra ficar quieto.
 
 Naquele mesmo ano, a Legião lançou *Dois*, e os Paralamas, *Selvagem?*. São discos que conversam com você. O *Cabeça* não conversa. Ele bate na mesa, treze vezes, em menos de quarenta minutos, e cada pancada está no lugar.
+
+{% produto "Vinil: Cabeça Dinossauro (Titãs)", "p:titas-cabeca-dinossauro", "/img/discos/cabeca-dinossauro.webp", "Em vinil, o homem urrando fica do tamanho que os Titãs queriam." %}
 
 **Nota do lobo: lua cheia.** Comece por "Polícia", para entender a fama. Volte por "O Quê", para entender a banda.
