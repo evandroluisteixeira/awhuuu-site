@@ -4204,6 +4204,68 @@
    ]
   },
   {
+   "id": "materia:curupira-rock-club:facebook",
+   "quando": "2027-01-11T20:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Era para ser baile sertanejo. Não ia ninguém. Aí o dono chamou seis bandas de rock, e o Curupira, em Guaramirim, durou mais de vinte anos. A Cena da Semana vai até o meio do mato.\n\nCena da Semana. A história completa: https://awhuuu.com.br/rota-666/curupira-rock-club/\n\n☾ Clube da Lua Cheia: o álbum do mês faixa a faixa, uma matéria exclusiva e o pôster. awhuuu.com.br/clube\n\n#rock #historiadorock #casasdeshow #awhuuu #underground",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:curupira-rock-club:instagram",
+   "quando": "2027-01-11T20:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Era para ser baile sertanejo. Não ia ninguém. Aí o dono chamou seis bandas de rock, e o Curupira, em Guaramirim, durou mais de vinte anos. A Cena da Semana vai até o meio do mato.\n\nCena da Semana. A história completa no link da bio. Arrasta →\n💬 Comenta LOBO e o link chega no seu direct.\n\n☾ Clube da Lua Cheia: o álbum do mês faixa a faixa, na noite de lua cheia. Link na bio.\n\n#rock #historiadorock #casasdeshow #awhuuu #underground",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:curupira-rock-club:tiktok",
+   "quando": "2027-01-11T20:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Curupira Rock Club: o baile sertanejo que deu errado e virou o templo do rock catarinense 🐺 História completa no link da bio. #rock #historiadorock #casasdeshow #awhuuu #underground",
+   "titulo": "Curupira Rock Club: o baile sertanejo que deu errado e virou o templo do rock catarinense",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/tiktok/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/tiktok/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/tiktok/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/tiktok/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/tiktok/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/tiktok/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/tiktok/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/tiktok/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:curupira-rock-club:story",
+   "quando": "2027-01-11T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/curupira/story.jpg"
+   ]
+  },
+  {
    "id": "materia:casa-do-bob-rock:facebook",
    "quando": "2027-01-13T20:00:00-03:00",
    "rede": "facebook",
@@ -4406,6 +4468,133 @@
    ]
   },
   {
+   "id": "materia:sepultura-roots:facebook",
+   "quando": "2027-01-17T20:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Roots, Sepultura, 1996: o produtor do Korn, os tambores de Carlinhos Brown, duas baterias de carro no meio da aldeia e um canto de cura que os Xavante escolheram mostrar. Quem ficou com o crédito, e com o dinheiro? Nota do lobo: lua cheia 🌕\n\nPedrada do Dia. A história completa: https://awhuuu.com.br/pedrada-do-dia/sepultura-roots/\n\n☾ Clube da Lua Cheia: o álbum do mês faixa a faixa, uma matéria exclusiva e o pôster. awhuuu.com.br/clube\n\n#rock #historiadorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/08.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/09.jpg"
+   ]
+  },
+  {
+   "id": "materia:sepultura-roots:instagram",
+   "quando": "2027-01-17T20:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Roots, Sepultura, 1996: o produtor do Korn, os tambores de Carlinhos Brown, duas baterias de carro no meio da aldeia e um canto de cura que os Xavante escolheram mostrar. Quem ficou com o crédito, e com o dinheiro? Nota do lobo: lua cheia 🌕\n\nPedrada do Dia. A história completa no link da bio. Arrasta →\n💬 Comenta LOBO e o link chega no seu direct.\n\n☾ Clube da Lua Cheia: o álbum do mês faixa a faixa, na noite de lua cheia. Link na bio.\n\n#rock #historiadorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/08.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/09.jpg"
+   ]
+  },
+  {
+   "id": "materia:sepultura-roots:tiktok",
+   "quando": "2027-01-17T20:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Roots: o Sepultura foi buscar uma música e os Xavante deram uma cura 🐺 História completa no link da bio. #rock #historiadorock #awhuuu",
+   "titulo": "Roots: o Sepultura foi buscar uma música e os Xavante deram uma cura",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/tiktok/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/tiktok/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/tiktok/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/tiktok/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/tiktok/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/tiktok/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/tiktok/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/tiktok/08.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/tiktok/09.jpg"
+   ]
+  },
+  {
+   "id": "materia:sepultura-roots:story",
+   "quando": "2027-01-17T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada7/story.jpg"
+   ]
+  },
+  {
+   "id": "materia:banda-repolho:facebook",
+   "quando": "2027-01-18T20:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Chapecó, 1991. Palco de mesa de escola, compensado em cima e uma música só. A Banda Repolho pegou o que era xingamento, colono, e fez disso o seu rock. A Cena da Semana vai ao Oeste.\n\nCena da Semana. A história completa: https://awhuuu.com.br/rota-666/banda-repolho/\nNa cena: @bandarepolho\n\n☾ Clube da Lua Cheia: o álbum do mês faixa a faixa, uma matéria exclusiva e o pôster. awhuuu.com.br/clube\n\n#rock #historiadorock #casasdeshow #awhuuu #underground",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:banda-repolho:instagram",
+   "quando": "2027-01-18T20:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Chapecó, 1991. Palco de mesa de escola, compensado em cima e uma música só. A Banda Repolho pegou o que era xingamento, colono, e fez disso o seu rock. A Cena da Semana vai ao Oeste.\n\nCena da Semana. A história completa no link da bio. Arrasta →\n💬 Comenta LOBO e o link chega no seu direct.\nNa cena: @bandarepolho\n\n☾ Clube da Lua Cheia: o álbum do mês faixa a faixa, na noite de lua cheia. Link na bio.\n\n#rock #historiadorock #casasdeshow #awhuuu #underground",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:banda-repolho:tiktok",
+   "quando": "2027-01-18T20:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Banda Repolho: a horta que invadiu o rock de Chapecó 🐺 História completa no link da bio. #rock #historiadorock #casasdeshow #awhuuu #underground",
+   "titulo": "Banda Repolho: a horta que invadiu o rock de Chapecó",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/tiktok/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/tiktok/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/tiktok/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/tiktok/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/tiktok/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/tiktok/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/tiktok/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/tiktok/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:banda-repolho:story",
+   "quando": "2027-01-18T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/banda-repolho/story.jpg"
+   ]
+  },
+  {
    "quando": "2027-01-19T21:30:00-03:00",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/clube/contagem/tiktok/03.jpg"
@@ -4417,8 +4606,8 @@
    "campanha": "clube"
   },
   {
-   "id": "avulso:20270120T2000:facebook",
-   "quando": "2027-01-20T20:00:00-03:00",
+   "id": "avulso:20270120T1000:facebook",
+   "quando": "2027-01-20T10:00:00-03:00",
    "rede": "facebook",
    "tipo": "post",
    "pasta": "janeiro/ozzy-45",
@@ -4428,8 +4617,8 @@
    ]
   },
   {
-   "id": "avulso:20270120T2000:instagram",
-   "quando": "2027-01-20T20:00:00-03:00",
+   "id": "avulso:20270120T1000:instagram",
+   "quando": "2027-01-20T10:00:00-03:00",
    "rede": "instagram",
    "tipo": "post",
    "pasta": "janeiro/ozzy-45",
@@ -4440,8 +4629,8 @@
    ]
   },
   {
-   "id": "avulso:20270120T2030:tiktok",
-   "quando": "2027-01-20T20:30:00-03:00",
+   "id": "avulso:20270120T1030:tiktok",
+   "quando": "2027-01-20T10:30:00-03:00",
    "rede": "tiktok",
    "tipo": "post",
    "pasta": "janeiro/ozzy-45/tiktok",
@@ -4449,7 +4638,69 @@
    "titulo": "Há 45 anos: Ozzy e o morcego de Des Moines",
    "texto": "Há 45 anos, Ozzy mordeu um morcego que achou que era de borracha 🐺 História completa no link da bio. #ozzyosbourne #heavymetal #awhuuu",
    "midias": [
-    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/tiktok-video/avulso-20270120T2030.mp4"
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/ozzy-45/tiktok/01.jpg"
+   ]
+  },
+  {
+   "id": "materia:munoz:facebook",
+   "quando": "2027-01-20T20:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Uma guitarra, uma bateria e dois irmãos fazendo barulho de seis. O Muñoz parou quando estava dando certo e voltou para curtir.\n\nCena da Semana. A história completa: https://awhuuu.com.br/rota-666/munoz/\nNa cena: @munozduo\n\n☾ Clube da Lua Cheia: o álbum do mês faixa a faixa, uma matéria exclusiva e o pôster. awhuuu.com.br/clube\n\n#rock #historiadorock #casasdeshow #awhuuu #underground #floripa #rocksc",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:munoz:instagram",
+   "quando": "2027-01-20T20:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Uma guitarra, uma bateria e dois irmãos fazendo barulho de seis. O Muñoz parou quando estava dando certo e voltou para curtir.\n\nCena da Semana. A história completa no link da bio. Arrasta →\n💬 Comenta LOBO e o link chega no seu direct.\nNa cena: @munozduo\n\n☾ Clube da Lua Cheia: o álbum do mês faixa a faixa, na noite de lua cheia. Link na bio.\n\n#rock #historiadorock #casasdeshow #awhuuu #underground #floripa #rocksc",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:munoz:tiktok",
+   "quando": "2027-01-20T20:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Muñoz: dois irmãos, uma parede de som e seis anos de silêncio 🐺 História completa no link da bio. #rock #historiadorock #casasdeshow #awhuuu #underground #floripa #rocksc",
+   "titulo": "Muñoz: dois irmãos, uma parede de som e seis anos de silêncio",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/tiktok/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/tiktok/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/tiktok/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/tiktok/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/tiktok/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/tiktok/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/tiktok/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/tiktok/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:munoz:story",
+   "quando": "2027-01-20T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/munoz/story.jpg"
    ]
   },
   {
@@ -4576,6 +4827,257 @@
    "campanha": "clube"
   },
   {
+   "id": "materia:preto-no-calor:facebook",
+   "quando": "2027-01-23T20:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Quarenta graus e você de preto na fila do show. Dá para sobreviver? Dá, e quem ensina é um estudo da Nature sobre os beduínos. O guia de verão do lobo: seis peças, um leque e a jaqueta que fica em casa.\n\nTrapos e Bugigangas. A história completa: https://awhuuu.com.br/trapos-e-bugigangas/preto-no-calor/\n\n#rock #historiadorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:preto-no-calor:instagram",
+   "quando": "2027-01-23T20:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Quarenta graus e você de preto na fila do show. Dá para sobreviver? Dá, e quem ensina é um estudo da Nature sobre os beduínos. O guia de verão do lobo: seis peças, um leque e a jaqueta que fica em casa.\n\nTrapos e Bugigangas. A história completa no link da bio. Arrasta →\n💬 Comenta LOBO e o link chega no seu direct.\n\n#rock #historiadorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:preto-no-calor:tiktok",
+   "quando": "2027-01-23T20:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Preto no calor: como se vestir de rock em janeiro sem derreter 🐺 História completa no link da bio. #rock #historiadorock #awhuuu",
+   "titulo": "Preto no calor: como se vestir de rock em janeiro sem derreter",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/tiktok/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/tiktok/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/tiktok/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/tiktok/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/tiktok/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/tiktok/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/tiktok/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/tiktok/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:preto-no-calor:story",
+   "quando": "2027-01-23T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/preto-no-calor/story.jpg"
+   ]
+  },
+  {
+   "id": "materia:the-cure-disintegration:facebook",
+   "quando": "2027-01-24T20:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Disintegration, The Cure, 1989: um homem com medo de fazer 30 anos, um incêndio na primeira noite, um amigo demitido por carta e a gravadora prevendo desastre. E o tecladista jura que foi divertido. Nota do lobo: lua cheia 🌕\n\nPedrada do Dia. A história completa: https://awhuuu.com.br/pedrada-do-dia/the-cure-disintegration/\n\n#rock #historiadorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/08.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/09.jpg"
+   ]
+  },
+  {
+   "id": "materia:the-cure-disintegration:instagram",
+   "quando": "2027-01-24T20:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Disintegration, The Cure, 1989: um homem com medo de fazer 30 anos, um incêndio na primeira noite, um amigo demitido por carta e a gravadora prevendo desastre. E o tecladista jura que foi divertido. Nota do lobo: lua cheia 🌕\n\nPedrada do Dia. A história completa no link da bio. Arrasta →\n💬 Comenta LOBO e o link chega no seu direct.\n\n#rock #historiadorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/08.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/09.jpg"
+   ]
+  },
+  {
+   "id": "materia:the-cure-disintegration:tiktok",
+   "quando": "2027-01-24T20:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Disintegration: o disco mais triste dos anos 80 foi feito às gargalhadas 🐺 História completa no link da bio. #rock #historiadorock #awhuuu",
+   "titulo": "Disintegration: o disco mais triste dos anos 80 foi feito às gargalhadas",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/tiktok/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/tiktok/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/tiktok/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/tiktok/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/tiktok/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/tiktok/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/tiktok/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/tiktok/08.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/tiktok/09.jpg"
+   ]
+  },
+  {
+   "id": "materia:the-cure-disintegration:story",
+   "quando": "2027-01-24T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada8/story.jpg"
+   ]
+  },
+  {
+   "id": "materia:bar-ocidente-replicantes:facebook",
+   "quando": "2027-01-25T20:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Porto Alegre, 1984. Ovos, cuspe, mesa de luz em curto e Wander Wildner fingindo enfiar a língua no soquete: a estreia dos Replicantes no Bar Ocidente. O sobrado do Bom Fim continua de pé.\n\nCena da Semana. A história completa: https://awhuuu.com.br/rota-666/bar-ocidente-replicantes/\nNa cena: @osreplicantes\n\n#rock #historiadorock #casasdeshow #awhuuu #underground",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:bar-ocidente-replicantes:instagram",
+   "quando": "2027-01-25T20:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Porto Alegre, 1984. Ovos, cuspe, mesa de luz em curto e Wander Wildner fingindo enfiar a língua no soquete: a estreia dos Replicantes no Bar Ocidente. O sobrado do Bom Fim continua de pé.\n\nCena da Semana. A história completa no link da bio. Arrasta →\n💬 Comenta LOBO e o link chega no seu direct.\nNa cena: @osreplicantes\n\n#rock #historiadorock #casasdeshow #awhuuu #underground",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:bar-ocidente-replicantes:tiktok",
+   "quando": "2027-01-25T20:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Bar Ocidente: a noite dos ovos, a lâmpada e a estreia dos Replicantes 🐺 História completa no link da bio. #rock #historiadorock #casasdeshow #awhuuu #underground",
+   "titulo": "Bar Ocidente: a noite dos ovos, a lâmpada e a estreia dos Replicantes",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/tiktok/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/tiktok/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/tiktok/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/tiktok/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/tiktok/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/tiktok/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/tiktok/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/tiktok/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:bar-ocidente-replicantes:story",
+   "quando": "2027-01-25T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/bar-ocidente/story.jpg"
+   ]
+  },
+  {
+   "id": "materia:necrobutcher-florianopolis:facebook",
+   "quando": "2027-01-27T20:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Florianópolis, 1989. Três adolescentes gravam uma demo blasfema num estúdio evangélico, não acham baixista, não fazem um show sequer e mandam fita para o mundo inteiro. A Cena da Semana abre a caixa de correio da Necrobutcher.\n\nCena da Semana. A história completa: https://awhuuu.com.br/rota-666/necrobutcher-florianopolis/\n\n#rock #historiadorock #casasdeshow #awhuuu #underground #floripa #rocksc",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:necrobutcher-florianopolis:instagram",
+   "quando": "2027-01-27T20:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Florianópolis, 1989. Três adolescentes gravam uma demo blasfema num estúdio evangélico, não acham baixista, não fazem um show sequer e mandam fita para o mundo inteiro. A Cena da Semana abre a caixa de correio da Necrobutcher.\n\nCena da Semana. A história completa no link da bio. Arrasta →\n💬 Comenta LOBO e o link chega no seu direct.\n\n#rock #historiadorock #casasdeshow #awhuuu #underground #floripa #rocksc",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:necrobutcher-florianopolis:tiktok",
+   "quando": "2027-01-27T20:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Necrobutcher: a banda de Florianópolis que correu o mundo sem fazer um show 🐺 História completa no link da bio. #rock #historiadorock #casasdeshow #awhuuu #underground #floripa #rocksc",
+   "titulo": "Necrobutcher: a banda de Florianópolis que correu o mundo sem fazer um show",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/tiktok/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/tiktok/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/tiktok/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/tiktok/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/tiktok/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/tiktok/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/tiktok/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/tiktok/08.jpg"
+   ]
+  },
+  {
+   "id": "materia:necrobutcher-florianopolis:story",
+   "quando": "2027-01-27T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/necrobutcher/story.jpg"
+   ]
+  },
+  {
    "id": "materia:jayne-county:facebook",
    "quando": "2027-01-29T20:00:00-03:00",
    "rede": "facebook",
@@ -4689,6 +5191,71 @@
    "texto": "",
    "midias": [
     "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/janeiro/legiao/story.jpg"
+   ]
+  },
+  {
+   "id": "materia:secos-e-molhados-1973:facebook",
+   "quando": "2027-01-31T20:00:00-03:00",
+   "rede": "facebook",
+   "tipo": "post",
+   "texto": "Secos & Molhados, 1973: quinze dias de estúdio, quatro canais, 1.500 cópias que sumiram em dez dias e uma gravadora derretendo os outros discos para dar conta. Um ano depois, tinha acabado. Nota do lobo: lua cheia 🌕\n\nPedrada do Dia. A história completa: https://awhuuu.com.br/pedrada-do-dia/secos-e-molhados-1973/\n\n#rock #historiadorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/08.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/09.jpg"
+   ]
+  },
+  {
+   "id": "materia:secos-e-molhados-1973:instagram",
+   "quando": "2027-01-31T20:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "post",
+   "texto": "Secos & Molhados, 1973: quinze dias de estúdio, quatro canais, 1.500 cópias que sumiram em dez dias e uma gravadora derretendo os outros discos para dar conta. Um ano depois, tinha acabado. Nota do lobo: lua cheia 🌕\n\nPedrada do Dia. A história completa no link da bio. Arrasta →\n💬 Comenta LOBO e o link chega no seu direct.\n\n#rock #historiadorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/08.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/09.jpg"
+   ]
+  },
+  {
+   "id": "materia:secos-e-molhados-1973:tiktok",
+   "quando": "2027-01-31T20:30:00-03:00",
+   "rede": "tiktok",
+   "tipo": "post",
+   "texto": "Secos & Molhados: quatro cabeças na bandeja e um país de boca aberta 🐺 História completa no link da bio. #rock #historiadorock #awhuuu",
+   "titulo": "Secos & Molhados: quatro cabeças na bandeja e um país de boca aberta",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/tiktok/01.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/tiktok/02.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/tiktok/03.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/tiktok/04.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/tiktok/05.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/tiktok/06.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/tiktok/07.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/tiktok/08.jpg",
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/tiktok/09.jpg"
+   ]
+  },
+  {
+   "id": "materia:secos-e-molhados-1973:story",
+   "quando": "2027-01-31T23:00:00-03:00",
+   "rede": "instagram",
+   "tipo": "story",
+   "texto": "",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/pedrada9/story.jpg"
    ]
   },
   {
