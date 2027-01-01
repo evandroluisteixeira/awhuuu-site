@@ -39,7 +39,7 @@ fontes:
   - nome: "Cabeça Dinossauro (album): lançamento em 25/06/1986, duração de 38:41 — Wikipedia (inglês)"
     url: "https://en.wikipedia.org/wiki/Cabe%C3%A7a_Dinossauro"
 achados:
-  - nome: "Vinil: Cabeça Dinossauro (Titãs)"
+  - nome: "Cabeça Dinossauro (Titãs), em vinil ou CD duplo"
     url: "p:titas-cabeca-dinossauro"
     imagem: "/img/discos/cabeca-dinossauro.webp"
 pergunta: "Qual música do Cabeça ainda faz você gritar no carro?"

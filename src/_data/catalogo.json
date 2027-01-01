@@ -1415,7 +1415,7 @@
    "id": "titas-cabeca-dinossauro",
    "nome": "Cabeça Dinossauro (1986)",
    "banda": "titas",
-   "nota": "O terceiro dos Titãs, com o desenho de Leonardo da Vinci na capa. Em vinil, novo.",
+   "nota": "O terceiro dos Titãs, com o desenho de Leonardo da Vinci na capa. Em vinil, novo, e em CD duplo, com as demos.",
    "imagem": "https://a-static.mlcdn.com.br/500x500/lp-titas-cabeca-dinossauro-vinil-branco-polysom/maiadiscdistribuidoracdsdvs/47681/fe485ca3a7e753a641c250b675be5a7a.jpeg",
    "ofertas": [
     {
@@ -1431,6 +1431,13 @@
      "precos_em": "31/12/2026",
      "url": "https://s.shopee.com.br/1qeoWr88x9",
      "vendedor": "HipMusic"
+    },
+    {
+     "rotulo": "CD duplo, edição comemorativa (2012)",
+     "preco": "R$ 199,90",
+     "precos_em": "01/01/2027",
+     "url": "https://meli.la/1Ad2Nku",
+     "vendedor": "HARMONIA VINTAGE"
     }
    ]
   },
@@ -1503,11 +1510,19 @@
    "imagem": "/img/capas/pedrada-do-dia.webp",
    "ofertas": [
     {
-     "rotulo": "Disco",
+     "rotulo": "Disco, vendedor brasileiro",
      "preco": "R$ 100",
      "precos_em": "01/01/2027",
      "url": "https://s.shopee.com.br/AUwoa6Sdwk",
      "vendedor": "DON BACANA RECORDS"
+    },
+    {
+     "rotulo": "CD importado",
+     "preco": "R$ 120,25",
+     "precos_em": "01/01/2027",
+     "aviso": "Compra internacional: vem de fora do Brasil, com prazo maior; impostos podem ser cobrados à parte.",
+     "url": "https://meli.la/1rt196y",
+     "vendedor": "STMEDIA GROUP"
     }
    ]
   },
@@ -1651,6 +1666,22 @@
      "precos_em": "01/01/2027",
      "url": "https://s.shopee.com.br/5VY8dLepM1",
      "vendedor": "LK ACESSÓRIO"
+    }
+   ]
+  },
+  {
+   "id": "soft-cell-non-stop-erotic-cabaret",
+   "nome": "Non-Stop Erotic Cabaret (1981)",
+   "nota": "A estreia do Soft Cell, com a versão de Tainted Love que todo mundo tem na cabeça.",
+   "imagem": "/img/capas/remendo.webp",
+   "ofertas": [
+    {
+     "rotulo": "CD importado",
+     "preco": "R$ 117,97",
+     "precos_em": "01/01/2027",
+     "aviso": "Compra internacional: vem de fora do Brasil, com prazo maior; impostos podem ser cobrados à parte.",
+     "url": "https://meli.la/27t72R8",
+     "vendedor": "STMEDIA GROUP"
     }
    ]
   }

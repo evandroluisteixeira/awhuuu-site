@@ -35,6 +35,8 @@ fontes:
   - nome: "Who Wrote Soft Cell's 1981 Hit Tainted Love? — American Songwriter"
     url: "https://americansongwriter.com/who-wrote-soft-cells-1981-hit-tainted-love/"
 achados:
+  - nome: "CD: Non-Stop Erotic Cabaret (Soft Cell)"
+    url: "p:soft-cell-non-stop-erotic-cabaret"
   - nome: "Electric Warrior (T. Rex)"
     url: "p:t-rex-electric-warrior"
 pergunta: "Qual música você descobriu tarde demais que era regravação?"
@@ -109,6 +111,8 @@ Aqui entra a costura que quase ninguém vê. Almond já disse em entrevista que 
 Gravaram em Londres, com o produtor Mike Thorne, em um dia e meio. A voz que você conhece é a do **primeiro take**. Diminuíram a velocidade e trocaram os metais e a guitarra por sintetizador e bateria eletrônica. Onde Gloria está saindo pela porta, Almond ainda está no quarto, juntando a roupa do chão. A letra é a mesma. A noite é outra.
 
 {% video "XZVpR3Pk-r8", "Soft Cell, 1981: a versão que você ouviu na cabeça.", "canal oficial do Soft Cell" %}
+
+{% produto "CD: Non-Stop Erotic Cabaret (Soft Cell)", "p:soft-cell-non-stop-erotic-cabaret", "", "O disco de estreia, com a Tainted Love deles. Vem de fora: veja o prazo." %}
 
 Vendeu mais de um milhão de cópias só na Inglaterra e só naquele ano. Nos Estados Unidos, chegou a cair para o 100º lugar, ficou duas semanas ali, parecia morta, e voltou a subir até o 8º, no verão de 1982. Foram 43 semanas na parada, um recorde na época. O país que tinha deixado a música de lado levou dezessete anos para prestar atenção.
 
