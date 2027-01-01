@@ -178,7 +178,8 @@ def montar_fila(com_video=True):
     for a in json.load(open(os.path.join(DADOS, "achadosDoLobo.json"), encoding="utf-8"))["achados"]:
         proprio = "umapenca" in a.get("url", "") or "penca" in a.get("loja", "").lower()
         aviso = "" if proprio else "\nLink de afiliado: comprando por ele, o Awhuuu! ganha uma comissão e você não paga nada a mais."
-        tag = "#" + re.sub(r"[^a-z0-9]", "", (a.get("banda") or a["id"]).lower())
+        # Sem banda (guitarra, camiseta), a hashtag vem do endereço curto, e não do id (01/01/2027: saía #tagimatg530caro0106).
+        tag = "#" + re.sub(r"[^a-z0-9]", "", (a.get("banda") or a.get("curto") or a["id"]).lower())
         video = RAW + f"img/posts/achados/{a['id']}.mp4"
         pid = a.get("produto") or a["id"]
         base = f"Achado do lobo: {a['nome']}.\n\n{a.get('detalhe', '')}\n\n"
