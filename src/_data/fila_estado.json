@@ -1632,13 +1632,6 @@
    "quando": "2027-01-02T23:00:00-03:00",
    "sig": "d9d7e9f28e9c"
   },
-  "avulso:20270104T1000:facebook": {
-   "situacao": "no_buffer",
-   "buffer": "6b36b6b0bb0f54f22d103ffd",
-   "em": "2026-12-31T17:10-03:00",
-   "quando": "2027-01-04T10:00:00-03:00",
-   "sig": "34dd383c90e6"
-  },
   "avulso:20270103T1000:instagram": {
    "situacao": "no_buffer",
    "buffer": "6b3719725871fb99d5348201",
@@ -1694,6 +1687,14 @@
    "em": "2027-01-01T17:27-03:00",
    "quando": "2027-01-09T00:28:00-03:00",
    "sig": "45917e048f17"
+  },
+  "avulso:20270104T1000:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b381efd392b2fb2d3ed03f2",
+   "em": "2027-01-01T18:47-03:00",
+   "quando": "2027-01-04T10:00:00-03:00",
+   "sig": "9ed84f8167b0",
+   "via_controle": true
   }
  }
 }
