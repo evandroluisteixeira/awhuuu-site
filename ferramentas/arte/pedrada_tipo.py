@@ -1,13 +1,14 @@
 """Base dos carrosséis da Pedrada do Dia. O card 2 é sempre a capa original do disco.
 Uso: montar(pasta, numero, titulo_capa, sub_capa, cards, pergunta, disco=(arquivo em src/img/discos, texto, fonte))
-Sem `disco`, o script para: Pedrada sem capa não sai (28/12/2026)."""
+Sem `disco`, o script para: Pedrada sem capa não sai (28/12/2026). Capa que é foto do artista não é baixada da web:
+enquanto o Diretor não mandar o arquivo, use sem_foto=(linhas, corpo, fonte), e o card 2 conta a capa em palavras (01/01/2027)."""
 import sys, os, shutil
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from arte import *
 
 
-def montar(pasta, numero, titulo_capa, sub_capa, cards, pergunta, tam_capa=132, disco=None):
-    assert disco, 'Pedrada sem a capa do disco: passe disco=(arquivo, texto, fonte)'
+def montar(pasta, numero, titulo_capa, sub_capa, cards, pergunta, tam_capa=132, disco=None, sem_foto=None):
+    assert disco or sem_foto, 'Pedrada sem a capa do disco: passe disco=(arquivo, texto, fonte)'
     OUT = os.path.join(RAIZ, 'img/posts', pasta)
     TMP = '/tmp/' + pasta
     K = f'PEDRADA DO DIA #{numero}'
@@ -21,8 +22,11 @@ def montar(pasta, numero, titulo_capa, sub_capa, cards, pergunta, tam_capa=132, 
 
     im = card_capa('src/img/capas/pedrada-do-dia.webp', K, [(l, OSSO) for l in titulo_capa], sub_capa, tam=tam_capa, foco_y=0.35)
     salvar(im, TMP, '01.jpg')
-    salvar(card_disco(K, N, 2, *disco), TMP, '02.jpg')
-    for i, (kicker, linhas, corpo, fonte_txt, num, tam) in enumerate(cards, start=3):
+    if disco:
+        salvar(card_disco(K, N, 2, *disco), TMP, '02.jpg')
+    else:
+        cards = [('A CAPA', sem_foto[0], sem_foto[1], sem_foto[2], '12"', 100)] + list(cards)
+    for i, (kicker, linhas, corpo, fonte_txt, num, tam) in enumerate(cards, start=3 if disco else 2):
         im = base(); fundo_num(im, num); cabecalho(im, K)
         d = ImageDraw.Draw(im)
         d.text((M, 226), kicker, font=fonte('ops', 46), fill=SANGUE)
