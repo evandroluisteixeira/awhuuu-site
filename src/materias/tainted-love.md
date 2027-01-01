@@ -34,6 +34,9 @@ fontes:
     url: "https://en.wikipedia.org/wiki/Panic/Tainted_Love"
   - nome: "Who Wrote Soft Cell's 1981 Hit Tainted Love? — American Songwriter"
     url: "https://americansongwriter.com/who-wrote-soft-cells-1981-hit-tainted-love/"
+achados:
+  - nome: "Electric Warrior (T. Rex)"
+    url: "p:t-rex-electric-warrior"
 pergunta: "Qual música você descobriu tarde demais que era regravação?"
 ---
 

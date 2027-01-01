@@ -1433,6 +1433,226 @@
      "vendedor": "HipMusic"
     }
    ]
+  },
+  {
+   "id": "sepultura-roots",
+   "nome": "Roots (1996)",
+   "banda": "sepultura",
+   "nota": "O sexto do Sepultura, com \"Itsári\", gravada na aldeia Xavante de Pimentel Barbosa. CD importado, novo.",
+   "imagem": "/img/discos/roots.webp",
+   "ofertas": [
+    {
+     "rotulo": "CD importado, lacrado",
+     "preco": "R$ 158",
+     "precos_em": "01/01/2027",
+     "url": "https://s.shopee.com.br/4B2l351wKA",
+     "vendedor": "Extreme Sound Store"
+    },
+    {
+     "rotulo": "CD importado, novo",
+     "preco": "R$ 169,90",
+     "precos_em": "01/01/2027",
+     "url": "https://s.shopee.com.br/30qnewF2hl",
+     "vendedor": "Loja Overload"
+    }
+   ]
+  },
+  {
+   "id": "the-cure-disintegration",
+   "nome": "Disintegration (1989)",
+   "banda": "the-cure",
+   "nota": "O oitavo do The Cure, em CD importado dos Estados Unidos.",
+   "imagem": "/img/capas/pedrada-do-dia.webp",
+   "ofertas": [
+    {
+     "rotulo": "CD importado",
+     "preco": "R$ 180",
+     "precos_em": "01/01/2027",
+     "url": "https://s.shopee.com.br/A00Xz4p2eA",
+     "vendedor": "Museu do Cd"
+    }
+   ]
+  },
+  {
+   "id": "secos-e-molhados-1973",
+   "nome": "Secos & Molhados (1973)",
+   "banda": "secos-molhados",
+   "nota": "O primeiro do grupo, em vinil novo de 180 gramas.",
+   "imagem": "/img/capas/pedrada-do-dia.webp",
+   "ofertas": [
+    {
+     "rotulo": "Vinil 180 g",
+     "preco": "R$ 350",
+     "precos_em": "01/01/2027",
+     "url": "https://www.magazinevoce.com.br/magazineawhuuu/lp-secos-molhados-secos-molhados-vinil-180-gramas-polysom/p/bajabhj6dj/ms/otms/",
+     "vendedor": "DOIS AMIGOS CDS"
+    },
+    {
+     "rotulo": "Vinil lacrado",
+     "preco": "R$ 370",
+     "precos_em": "01/01/2027",
+     "url": "https://s.shopee.com.br/Lq2TzmTQo",
+     "vendedor": "StudioSom Discos"
+    }
+   ]
+  },
+  {
+   "id": "t-rex-electric-warrior",
+   "nome": "Electric Warrior (1971)",
+   "nota": "O disco do T. Rex de Marc Bolan, o companheiro de Gloria Jones.",
+   "imagem": "/img/capas/pedrada-do-dia.webp",
+   "ofertas": [
+    {
+     "rotulo": "Disco",
+     "preco": "R$ 100",
+     "precos_em": "01/01/2027",
+     "url": "https://s.shopee.com.br/AUwoa6Sdwk",
+     "vendedor": "DON BACANA RECORDS"
+    }
+   ]
+  },
+  {
+   "id": "os-replicantes-o-futuro-e-vortex",
+   "nome": "O Futuro É Vórtex (1986)",
+   "nota": "O primeiro LP dos Replicantes, em CD.",
+   "imagem": "/img/capas/pedrada-do-dia.webp",
+   "ofertas": [
+    {
+     "rotulo": "CD",
+     "preco": "R$ 69,90",
+     "precos_em": "01/01/2027",
+     "url": "https://s.shopee.com.br/40jKqKDstv",
+     "vendedor": "vinilcdbrasil"
+    }
+   ]
+  },
+  {
+   "id": "livro-ghost-rider",
+   "nome": "Ghost Rider: a estrada da cura, de Neil Peart",
+   "banda": "rush",
+   "nota": "O baterista do Rush, uma moto e 88 mil quilômetros de luto.",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rce3-lqv9zw0m3ear46",
+   "ofertas": [
+    {
+     "rotulo": "Livro",
+     "preco": "R$ 168,90",
+     "precos_em": "01/01/2027",
+     "url": "https://s.shopee.com.br/3Vn4FOXJHX",
+     "vendedor": "JBB COMERCIO"
+    }
+   ]
+  },
+  {
+   "id": "regata-preta-cavada",
+   "nome": "Regata preta cavada, de algodão",
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-22120-x0ulfr7ly2kv48",
+   "ofertas": [
+    {
+     "rotulo": "Regata",
+     "preco": "R$ 19,90",
+     "precos_em": "01/01/2027",
+     "url": "https://s.shopee.com.br/4qIRpuMd9E",
+     "vendedor": "RDK Group"
+    }
+   ]
+  },
+  {
+   "id": "regata-preta-alcinha",
+   "nome": "Regata preta de alcinha",
+   "imagem": "https://cf.shopee.com.br/file/d39012d382c8e671d6b031bfe65cbd0d",
+   "ofertas": [
+    {
+     "rotulo": "Regata",
+     "preco": "R$ 15",
+     "precos_em": "01/01/2027",
+     "url": "https://s.shopee.com.br/2VuX3cDz14",
+     "vendedor": "Loja Kilinda"
+    }
+   ]
+  },
+  {
+   "id": "camisa-viscose-preta-listrada",
+   "nome": "Camisa de viscose preta listrada, manga curta",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m73qh3nluesn82",
+   "ofertas": [
+    {
+     "rotulo": "Camisa",
+     "preco": "R$ 44,99",
+     "precos_em": "01/01/2027",
+     "url": "https://s.shopee.com.br/qmJ585eJS",
+     "vendedor": "Minhabonita"
+    }
+   ]
+  },
+  {
+   "id": "bermuda-cargo-preta",
+   "nome": "Bermuda cargo preta",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg3ti1x4ay9s98",
+   "ofertas": [
+    {
+     "rotulo": "Bermuda",
+     "preco": "R$ 60,42",
+     "precos_em": "01/01/2027",
+     "url": "https://s.shopee.com.br/1qeqGP6pwF",
+     "vendedor": "giao giaoww"
+    }
+   ]
+  },
+  {
+   "id": "tenis-cano-alto-preto",
+   "nome": "Tênis preto de cano alto",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mig517r495hdb7",
+   "ofertas": [
+    {
+     "rotulo": "Tênis",
+     "preco": "R$ 99,90",
+     "precos_em": "01/01/2027",
+     "url": "https://s.shopee.com.br/BWcHTnXzk",
+     "vendedor": "Ross_Store"
+    }
+   ]
+  },
+  {
+   "id": "cinto-ilhos-corrente",
+   "nome": "Cinto de ilhós duplo com corrente",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mguyy1tdc7wg67",
+   "ofertas": [
+    {
+     "rotulo": "Cinto",
+     "preco": "R$ 24",
+     "precos_em": "01/01/2027",
+     "url": "https://s.shopee.com.br/2qXNSs5M8y",
+     "vendedor": "lojatherock"
+    }
+   ]
+  },
+  {
+   "id": "oculos-redondo-uv400",
+   "nome": "Óculos redondo retrô, UV400",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mt5buec491j851",
+   "ofertas": [
+    {
+     "rotulo": "Óculos",
+     "preco": "R$ 29,90",
+     "precos_em": "01/01/2027",
+     "url": "https://s.shopee.com.br/20yGUE3uWH",
+     "vendedor": "Loja_Mood"
+    }
+   ]
+  },
+  {
+   "id": "leque-preto",
+   "nome": "Leque preto com desenho",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mr5xnrupj5l1fd",
+   "ofertas": [
+    {
+     "rotulo": "Leque",
+     "preco": "R$ 11,49",
+     "precos_em": "01/01/2027",
+     "url": "https://s.shopee.com.br/5VY8dLepM1",
+     "vendedor": "LK ACESSÓRIO"
+    }
+   ]
   }
  ]
 }
