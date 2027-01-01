@@ -101,7 +101,7 @@
         h += '</form>';
       }
       if (msg) h += '<p class="miudo">' + esc(msg) + '</p>';
-      h += '<p class="miudo">Onde gastar: <a href="/pauta/votar/">vote no próximo disco da Pedrada</a>.</p>';
+      h += '<p class="miudo">Onde gastar: <a href="/jogos/palhetas/">veja a tabela</a>.</p>';
       box.innerHTML = h;
       Array.prototype.forEach.call(box.querySelectorAll(".pltc-op"), function (b) {
         b.onclick = function () { responde(c, q, +b.getAttribute("data-i")); };

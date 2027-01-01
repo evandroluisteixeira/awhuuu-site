@@ -23,7 +23,7 @@ im, d, y = card_texto(K, 'PERGUNTA 1', [('O QUE TE FAZ', OSSO), ('ABRIR UM POST'
 lista(d, ['A · a história por trás de um disco ou de um show',
           'B · o achado do dia, disco ou camiseta com link',
           'C · a cena daqui: banda, casa, loja, agenda',
-          'D · a HQ e as criaturas'], y + 56, fonte('mono', 32), gap=22)
+          'D · as criaturas da casa'], y + 56, fonte('mono', 32), gap=22)
 salvar(im, TMP, '02.jpg')
 
 # 3. o que falta
