@@ -1270,16 +1270,16 @@
    "campanha": "clube"
   },
   {
-   "id": "avulso:20270120T2000:facebook",
-   "quando": "2027-01-20T20:00",
+   "id": "avulso:20270120T1000:facebook",
+   "quando": "2027-01-20T10:00",
    "rede": "facebook",
    "tipo": "post",
    "pasta": "janeiro/ozzy-45",
    "texto": "Há 45 anos, em 20 de janeiro de 1982, em Des Moines, um garoto de 17 anos jogou no palco um morcego que tinha guardado duas semanas no freezer. Ozzy achou que era de borracha e mordeu. A história real, com nome, hospital e conta, é melhor que a lenda.\n\nMondo Bizarro. A história completa: https://awhuuu.com.br/mondo-bizarro/ozzy-e-o-morcego/?de=fb\n\n#ozzyosbourne #heavymetal #awhuuu"
   },
   {
-   "id": "avulso:20270120T2000:instagram",
-   "quando": "2027-01-20T20:00",
+   "id": "avulso:20270120T1000:instagram",
+   "quando": "2027-01-20T10:00",
    "rede": "instagram",
    "tipo": "post",
    "pasta": "janeiro/ozzy-45",
@@ -1287,8 +1287,8 @@
    "texto": "Há 45 anos, em 20 de janeiro de 1982, em Des Moines, um garoto de 17 anos jogou no palco um morcego que tinha guardado duas semanas no freezer. Ozzy achou que era de borracha e mordeu. A história real, com nome, hospital e conta, é melhor que a lenda.\n\nMondo Bizarro. A história completa no link da bio.\n💬 Comenta LOBO e o link chega no seu direct.\n\n#ozzyosbourne #blacksabbath #heavymetal #mondobizarro #awhuuu"
   },
   {
-   "id": "avulso:20270120T2030:tiktok",
-   "quando": "2027-01-20T20:30",
+   "id": "avulso:20270120T1030:tiktok",
+   "quando": "2027-01-20T10:30",
    "rede": "tiktok",
    "tipo": "post",
    "pasta": "janeiro/ozzy-45/tiktok",
