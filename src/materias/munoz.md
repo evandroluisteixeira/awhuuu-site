@@ -52,9 +52,13 @@ Um músico de Florianópolis, Lucas Math, tentava explicar de onde veio a vontad
 
 Os dois sujeitos eram irmãos. Mauro Fontoura canta e toca guitarra. Samuel toca bateria. Juntos são o Muñoz, e a história deles tem um problema que eu acho mais interessante do que qualquer sucesso: pararam bem na hora em que estava dando certo.
 
+{% figura "/img/cena/bandas/munoz.webp", "Mauro e Samuel Fontoura: uma guitarra, uma bateria, mais ninguém.", "Divulgação / Muñoz", "https://underfloripa.com.br/wp-content/uploads/2025/08/musica-banda-munoz-scaled.jpeg" %}
+
 ## Uma banda que ninguém consegue localizar
 
 Onde o Muñoz nasceu? Os irmãos são de Mineiros, em Goiás. A banda começou em Uberlândia, Minas. E toda a cena de Santa Catarina os trata como prata da casa.
+
+{% figura "/img/materias/munoz/uberlandia.webp", "Uberlândia, em Minas, onde a banda começou.", "Foto: Will7, CC BY-SA 4.0, via Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Centro-Uberlândia-Brasil.JPG" %}
 
 As datas brigam: o Rifferama diz que o duo se formou em 2012 e se fixou em Florianópolis em 2016; o site Urge! fala em 2013 para as duas coisas. Em novembro de 2015, quando tocaram na Célula, ainda eram anunciados como dupla de Uberlândia, que tinha aberto para os alemães do Kadavar.
 

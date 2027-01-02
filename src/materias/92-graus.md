@@ -103,6 +103,8 @@ As bandas acabaram ou encolheram, as casas grandes fecharam, o cover voltou. O 9
 
 Em junho de 2015, quando já se contavam 24 anos e, segundo o jornal, mais de dez mil shows, veio o aperto: queriam pelo imóvel um preço que J.R. não tinha. Ele abriu uma vaquinha na internet. O jornalista Sandro Moser, que tinha crescido ali dentro, escreveu uma crônica pedindo socorro. Os cinemas do Centro onde ele virou fã de filme não existiam mais. O estádio onde virou torcedor, também não. Se o bar fechasse, era apagar a luz e guardar a guitarra.
 
+{% figura "/img/materias/92-graus/sao-francisco.webp", "O São Francisco à noite, o bairro de Curitiba onde o 92 Graus está hoje.", "Foto: Fronteira, CC BY-SA 4.0, via Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Rua_Claudino_dos_Santos,_São_Francisco,_Curitiba,_abril_de_2025_(1).jpg" %}
+
 Não fechou. Está no mesmo número, na Manoel Ribas, desde 2012. Em 2025, a conta era de umas **cinquenta bandas por mês**. Quando a Relespública fez 34 anos, foi comemorar lá, sem precisar se esconder de ninguém. Quem abriu a noite foi o próprio dono, com um repertório de Tom Waits, Bowie e Clash. O nome do show dele era *Músicas de Elevador*.
 
 {% video "uA2bZj2kCd4", "Relespública, \"Nunca Mais\". O clipe foi gravado no 92 Graus.", "canal oficial da Relespública" %}

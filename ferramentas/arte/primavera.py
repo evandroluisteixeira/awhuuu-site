@@ -2,6 +2,7 @@
 import sys, os, shutil
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from arte import *
+from cena_tipo import foto_no_topo
 
 cw, ch = 1200, 660
 cv = Image.new('RGB', (cw, ch), (10, 9, 9)); d = ImageDraw.Draw(cv)
@@ -20,11 +21,14 @@ OUT = os.path.join(RAIZ, 'img/posts/janeiro/primavera'); TMP = '/tmp/primavera-c
 K = 'CENA DA SEMANA #4'; N = 8
 def num(im, txt):
     ImageDraw.Draw(im).text((W - 40, 1180), txt, font=fonte('anton', 560), fill=(24, 22, 20), anchor='rs')
-def texto(kicker, linhas, corpo, fonte_txt, pag, n, tam=104):
-    im = base(); num(im, n); cabecalho(im, K)
+def texto(kicker, linhas, corpo, fonte_txt, pag, n, tam=104, foto=None):
+    im = base()
+    if foto: foto_no_topo(im, foto, 560); tam = min(tam, 96)
+    else: num(im, n)
+    cabecalho(im, K, OSSO if foto else SEPIA); ky = 640 if foto else 226
     d = ImageDraw.Draw(im)
-    d.text((M, 226), kicker, font=fonte('ops', 46), fill=SANGUE)
-    y = titulo(d, [(l, OSSO) for l in linhas], 300, tam, centro=False)
+    d.text((M, ky), kicker, font=fonte('ops', 46), fill=SANGUE)
+    y = titulo(d, [(l, OSSO) for l in linhas], ky + 74, tam, centro=False)
     bloco(d, corpo, fonte('mono', 31), M, y + 34, MAXW - 40, OSSO, 1.25)
     d.text((M, 1168), fonte_txt, font=fonte('mono', 20), fill=CINZA)
     rodape(im, f'{pag}/{N}'); return im
@@ -39,7 +43,8 @@ d.text(((W - d.textlength(t, font=fm)) / 2, 1150), t, font=fm, fill=SEPIA)
 salvar(im, TMP, '01.jpg')
 salvar(texto('PRAIA DE PALMAS, 1989', ['O PRIMEIRO SHOW', 'FOI NO MOTOCROSS'],
    'Etapa do Campeonato Catarinense, em Governador Celso Ramos. No mesmo evento, uma banda de Biguaçu toca em público pela primeira vez.',
-   'Fonte: Rapadura Rock Web, 2025', 2, '89'), TMP, '02.jpg')
+   'Fonte: Rapadura Rock Web, 2025', 2, '89',
+   foto=('src/img/materias/primavera-nos-dentes/praia-de-palmas.webp', 'A Praia de Palmas, hoje. Foto: Otávio Nogueira, CC BY 2.0', 0.5, 0.5)), TMP, '02.jpg')
 salvar(texto('O SOM', ['ROCK COM GAITA,', 'BAIÃO E TAMBOR'],
    'Blues, samba e baião dentro do rock, com a percussão na frente e a gaita respondendo à voz. No centro, o trio Joe Ramos, Nei da Berta e Marcio Pacher.',
    'Fontes: Rifferama e Camerata Florianópolis', 3, '3'), TMP, '03.jpg')
@@ -54,7 +59,8 @@ salvar(texto('2013', ['O PÚBLICO', 'PAGOU A VOLTA'],
    'Fontes: Rifferama e Fundação Catarinense de Cultura', 6, '13'), TMP, '06.jpg')
 salvar(texto('"CERVEJA", 2022', ['PARECE FESTA,', 'É SAUDADE'],
    'Johnny Duluti, da Eutha, aparecia no estúdio com umas latas e perguntava se podia deixar na geladeira. Morreu em 2021. A música nasceu dessa lembrança.',
-   'Fonte: Nei da Berta ao Rifferama, 2022', 7, '22'), TMP, '07.jpg')
+   'Fonte: Nei da Berta ao Rifferama, 2022', 7, '22',
+   foto=('src/img/casas/bro-cave-pub.webp', 'O Bro Cave Pub, onde o clipe foi filmado. Foto: Bro Cave Pub / Google Maps', 0.5, 0.5)), TMP, '07.jpg')
 im = base(); cabecalho(im, K); d = ImageDraw.Draw(im)
 lua(im, W // 2, 430, 210)
 y = titulo(d, [('QUAL BANDA DA SUA', OSSO), ('CIDADE PAROU E VOCÊ', OSSO), ('ESPERA QUE VOLTE?', SANGUE)], 740, 88)

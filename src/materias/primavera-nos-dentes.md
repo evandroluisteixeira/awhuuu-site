@@ -60,6 +60,8 @@ pergunta: "Qual banda da sua cidade parou e você ainda espera que volte?"
 
 Praia de Palmas, Governador Celso Ramos, 1989. É dia de etapa do Campeonato Catarinense de motocross. No mesmo evento, uma banda de Biguaçu, a cidade vizinha, faz o primeiro show da vida. Ela se chama Primavera nos Dentes e ainda não sabe que vai passar pela MTV, sumir por doze anos e voltar.
 
+{% figura "/img/materias/primavera-nos-dentes/praia-de-palmas.webp", "A Praia de Palmas, em Governador Celso Ramos, onde a banda fez o primeiro show.", "Foto: Otávio Nogueira, CC BY 2.0, via Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Praia_de_Palmas_(20491931846).jpg" %}
+
 Trinta e sete anos depois, a banda segue na ativa. Em outubro de 2026 ela ganhou um episódio do Palco SC, programa que registra a música feita no estado, e foi anunciada assim, com a cidade entre parênteses: Primavera nos Dentes (Biguaçu).
 
 Esta é a quarta Cena da Semana, a série do Awhuuu! sobre quem segura o rock da Grande Florianópolis. Já passamos pela Célula Showcase, pela [Eutha](/hora-do-lobo/eutha/), do Kobrasol, e pelas lojas de discos do Centro. Agora a estrada sobe para o norte, pelo continente. A cena daqui é uma região inteira, e Biguaçu tem lugar nela desde antes de muita banda da Ilha nascer.
@@ -97,6 +99,8 @@ Uma coisa é voltar para um filme, outra é voltar para valer. Entre maio e junh
 O algo novo saiu em 25 de outubro de 2013. *Olhos da Rua* tem cinco músicas inéditas, foi gravado no estúdio Pimenta do Reino e ainda está no Bandcamp da banda.
 
 ## "Posso deixar na geladeira?"
+
+{% figura "/img/materias/primavera-nos-dentes/teatro-alvaro-de-carvalho.webp", "O Teatro Álvaro de Carvalho, no Centro de Florianópolis.", "Foto: Boaventuravinicius, CC BY-SA 4.0, via Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Teatro_Álvaro_de_Carvalho_vista_frontal.jpg" %}
 
 Em 3 de dezembro de 2019, a Primavera comemorou 30 anos no Teatro Álvaro de Carvalho, em Florianópolis, com ex-integrantes no palco. A pandemia atrasou o passo seguinte. Em 16 de fevereiro de 2022, ela subiu ao palco do Teatro Ademir Rosa com a Camerata Florianópolis, numa noite que juntou também Iriê, [Parafuso Silvestre](/bandas/parafuso-silvestre/), Outros Bárbaros e Stella Folks.
 

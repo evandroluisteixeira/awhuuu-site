@@ -62,6 +62,8 @@ Em 1993 as coisas andaram depressa. Saiu a primeira fita, *Chapô a Galeria*. A 
 
 No mesmo ano, Chapecó fez aniversário, e o *Jornal do Almoço* foi transmitido da praça. Convidaram os meninos que tinham saído na revista. Com um pedido da organização: que não tocassem "Chapecó".
 
+{% figura "/img/materias/banda-repolho/praca-desbravador.webp", "A catedral e o monumento O Desbravador, no Centro de Chapecó, hoje.", "Foto: Faxinalense, CC BY-SA 4.0, via Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Catedral_e_monumento_O_Desbravador_01.jpg" %}
+
 Você já entendeu o tamanho da encrenca. A música que tinha apresentado a banda ao mundo levava o nome da aniversariante e falava mal dela. Eles foram. Fantasiados. A cidade almoçou olhando para aquilo, e depois teve sermão na igreja e comentário na escola.
 
 {% video "lbdUAKbjPSg", "A Repolho ao vivo no Jornal do Almoço, na praça de Chapecó, 1993.", "canal de Jivago Del Claro" %}
@@ -81,6 +83,8 @@ A prova de que o jogo era sério está nas fitas. Em 1994 saiu *Repolho e a Hort
 ## Quinta-feira do Chicão
 
 Cena não é só banda. Alguém precisa abrir a porta.
+
+{% figura "/img/materias/banda-repolho/chapeco-centro.webp", "O Centro de Chapecó. A turma da Quinta-feira do Chicão ficava no calçadão.", "Foto: Ddcostella, CC BY-SA 3.0, via Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Chapeco01.png" %}
 
 Em Chapecó, a partir de 1994, foi o Chicão, dono da **República CRC**. Ele deu as quintas-feiras para quem tinha música própria. Encheu tanto que os shows tomaram também o sábado. Quem não entrava ficava no calçadão do Centro, que era de graça e tinha todo mundo.
 

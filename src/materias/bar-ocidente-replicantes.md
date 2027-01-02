@@ -57,6 +57,8 @@ E depois alguém precisou limpar o ovo. É do dono da vassoura que eu quero fala
 
 O **Bar Ocidente** tinha então três anos e meio. Abrira em dezembro de 1980, obra de seis amigos que queriam um canto para grupos de teatro. A razão social era essa mesma: Bar Show Seis Amigos. O casarão, do fim do século 19, fica na esquina da Osvaldo Aranha com a João Telles. Estava sem telhado. Chovia dentro.
 
+{% figura "/img/materias/bar-ocidente-replicantes/sobrado.webp", "O sobrado do Ocidente, na esquina da Osvaldo Aranha com a João Telles.", "Foto: Eugenio Hansen, OFS, CC BY-SA 3.0, via Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Bar_Ocidente_e_Livraria_Traça,_Bom_Fim,_Porto_Alegre,_Brasil.JPG" %}
+
 Um dos sócios era **Fiapo Barth**, de Taquara, nascido em 1953. Os outros foram saindo. Ele ficou.
 
 Em abril de 1981, o bar começou a servir almoço vegetariano. Pense na cena: ao meio-dia, arroz integral; à meia-noite, punk. Mesma porta. E Fiapo tem um aviso para quem chega: que ninguém dance nas cadeiras, que são frágeis. Dance **nas mesas**, que aguentam.
@@ -87,6 +89,8 @@ O que incomodava tanto? Um frequentador daquele tempo lembra que, fora das casas
 
 {% citacao "Se não são ilegais, são permitidos.", "Fiapo Barth, sobre os costumes", "ao Jornal do Comércio, outubro de 2022", "https://www.jornaldocomercio.com/ge2/noticias/2022/10/869724-classico-do-bom-fim-ocidente-celebra-vinculo-com-o-publico-e-projeta-abertura-de-conveniencia.html" %}
 
+{% figura "/img/materias/bar-ocidente-replicantes/araujo-vianna.webp", "O Auditório Araújo Vianna, no parque em frente: foi ali o show de protesto de 1989.", "Foto: Eugenio Hansen, OFS, CC BY-SA 4.0, via Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Auditório_Araújo_Viana_5.jpg" %}
+
 Com a vizinhança, a briga foi mais longa. Por volta de 1996, o bar ficou dois anos sem abrir à noite. Restou o almoço. E então aconteceu uma coisa que devia ser ensinada em câmara de vereadores: sem bar, a esquina ficou vazia, e a rua vazia ficou perigosa. Fiapo conta que os vizinhos descobriram que gente na calçada era segurança. A noite voltou.
 
 {% box "O sobrado, ano a ano" %}
@@ -106,6 +110,8 @@ Os Replicantes trocaram de voz, de gravadora, de década. Wander saiu, virou art
 Em 2006, quem assumiu o microfone foi **Júlia Barth**. Foi também no Ocidente que ela estreou. A banda que tinha nascido tomando ovo virou a banda da casa.
 
 {% video "nJMqRh1o3ys", "A estreia de Júlia Barth nos Replicantes, no Ocidente.", "canal moahsousa" %}
+
+{% figura "/img/materias/bar-ocidente-replicantes/porta.webp", "A porta do Ocidente, à noite.", "Foto: Eduardo Otubo, CC BY 2.5, via Wikimedia Commons", "https://commons.wikimedia.org/wiki/File:Bar_do_Ocidente.jpg" %}
 
 Quando chegou a pandemia, a porta fechou para todo mundo, e a conta não. Em julho de 2021, a casa fez um festival on-line com nome de telegrama: **Socorro Ocidente**. O bar passou por essa também. Em 2012 a cidade já tinha reconhecido o sobrado como patrimônio, o que é bonito e não paga a luz.
 
