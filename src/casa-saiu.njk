@@ -1,0 +1,25 @@
+---js
+{
+  // Casa que saiu do guia (casas.json: ativa false + saiu_do_guia true): o endereço antigo leva ao guia.
+  pagination: {
+    data: "casas.casas",
+    size: 1,
+    alias: "casa",
+    before: (lista) => lista.filter((c) => c.ativa === false && c.saiu_do_guia && c.slug)
+  },
+  permalink: (data) => `/casas/${data.casa.slug}/`,
+  eleventyExcludeFromCollections: true
+}
+---
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Casas de rock · Awhuuu!</title>
+<meta http-equiv="refresh" content="0; url=/casas/">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b0b0b;color:#f4d49a;font:16px/1.4 system-ui,sans-serif;text-align:center}a{color:#f4d49a}</style>
+</head>
+<body><p>Esta casa saiu do guia.<br><a href="/casas/">Ver as casas de rock</a></p></body>
+</html>

@@ -512,13 +512,15 @@
       "instagram": "https://www.instagram.com/49.pub/",
       "subgenero": "Bar/Casa Noturna",
       "contato": "(49) 99110-7067",
-      "ativa": true,
+      "ativa": false,
       "foto": "/img/casas/49-pub.webp",
       "credito": "Divulgação / 49 Pub",
       "foto_fonte": "https://www.instagram.com/p/DQm_9elARsk/",
       "foto_alt": "Letreiro de neon do 49 Pub",
       "chamada": "bar e pista em Chapecó",
-      "texto": "Bar com pista no Centro de Chapecó. Não é casa de rock: as noites que o 49 anuncia são de funk, DJs e karaokê. Quem procura rock na cidade deve olhar o Sebo, que se apresenta como a casa do rock chapecoense e publica a agenda do mês no Instagram."
+      "texto": "Bar com pista no Centro de Chapecó. Não é casa de rock: as noites que o 49 anuncia são de funk, DJs e karaokê. Quem procura rock na cidade deve olhar o Sebo, que se apresenta como a casa do rock chapecoense e publica a agenda do mês no Instagram.",
+      "saiu_do_guia": true,
+      "nota_fechada": "Não fechou: saiu do guia porque é bar de funk, DJs e karaokê, não de rock (Evandro, 02/01/2027)"
     },
     {
       "nome": "Castigo Bar & Drinks - Chapecó",
@@ -739,9 +741,11 @@
       "instagram": "",
       "subgenero": "Rock",
       "contato": "",
-      "ativa": true,
+      "ativa": false,
       "chamada": "bar de rock em Joinville (confirme antes de ir)",
-      "texto": "Bar de rock de Joinville que pode ter fechado. Os guias dão endereços diferentes (Boa Vista, Bucarein e Rua Maria Olga Bittencourt), um deles marcado como fechado de vez, e a página da casa no Facebook não abre mais. Não vá sem confirmar. Se você sabe o que houve com o Garage, conta pro lobo."
+      "texto": "Bar de rock de Joinville que pode ter fechado. Os guias dão endereços diferentes (Boa Vista, Bucarein e Rua Maria Olga Bittencourt), um deles marcado como fechado de vez, e a página da casa no Facebook não abre mais. Não vá sem confirmar. Se você sabe o que houve com o Garage, conta pro lobo.",
+      "saiu_do_guia": true,
+      "nota_fechada": "Saiu do guia porque pode ter fechado: endereços divergentes, um deles dado como fechado, e Facebook fora do ar. Volta se alguém confirmar (Evandro, 02/01/2027)"
     },
     {
       "nome": "Hangar 7 Music Bar",
