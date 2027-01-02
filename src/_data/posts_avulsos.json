@@ -1361,6 +1361,52 @@
    "tipo": "story",
    "texto": "",
    "campanha": "clube"
+  },
+  {
+   "id": "avulso:20270109T1900:facebook",
+   "quando": "2027-01-09T19:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "1977. O Kiss leva frascos do próprio sangue até uma gráfica e despeja tudo na tinta vermelha de um gibi da Marvel. Stan Lee do lado, tabelião assinando embaixo. 🩸\n\n📖 A história inteira, com os furos dela: https://awhuuu.com.br/mondo-bizarro/kiss-gibi-sangue/?de=fb-reel\n\nQual foi a jogada de marketing mais doida do rock?\n\nIlustração feita com IA.\n\n#kiss #marvel #stanlee #historiasdorock #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/nativos/kiss-sangue.mp4"
+   ],
+   "titulo": "O gibi do Kiss com sangue da banda"
+  },
+  {
+   "id": "avulso:20270110T1900:facebook",
+   "quando": "2027-01-10T19:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "O grito que abre The Number of the Beast, do Iron Maiden, não nasceu do diabo. Nasceu de raiva: o produtor fez o Bruce Dickinson repetir a introdução por horas. O Morto-Vivo conta 🐺\n\n📖 A matéria: https://awhuuu.com.br/pedrada-do-dia/the-number-of-the-beast/?de=fb-reel\n🎧 Episódio inteiro: https://open.spotify.com/show/2JeeaSV9sMZ1eLAnBxZ4au\n\nCapa original de Derek Riggs. Ilustrações feitas com IA.\n\n#ironmaiden #brucedickinson #heavymetal #historiasdorock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep03-grito-corte.mp4"
+   ],
+   "titulo": "De onde veio o grito do Bruce Dickinson",
+   "capa_ms": 1500
+  },
+  {
+   "id": "avulso:20270116T1900:facebook",
+   "quando": "2027-01-16T19:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "1953. Hound Dog fica sete semanas em primeiro lugar na parada de R&B, na voz de Big Mama Thornton. Três anos depois, Elvis grava a dele. Ela contou que recebeu um cheque de 500 dólares e nunca viu outro.\n\n📖 A história inteira: https://awhuuu.com.br/remendo/hound-dog/?de=fb-reel\n\nVocê conhecia a versão dela?\n\nIlustração feita com IA.\n\n#bigmamathornton #hounddog #elvispresley #historiasdorock #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/nativos/hound-dog-cheque.mp4"
+   ],
+   "titulo": "Hound Dog antes do Elvis"
+  },
+  {
+   "id": "avulso:20270117T1900:facebook",
+   "quando": "2027-01-17T19:00",
+   "rede": "facebook",
+   "tipo": "reel",
+   "texto": "No CBGB era proibido tocar cover. Parece manifesto punk, mas era economia: tocar música dos outros custava direito autoral. O Morto-Vivo conta 🐺\n\n📖 A matéria: https://awhuuu.com.br/rota-666/cbgb/?de=fb-reel\n🎧 Episódio inteiro: https://open.spotify.com/show/2JeeaSV9sMZ1eLAnBxZ4au\n\nFotos: Adam Di Carlo e Romanontheprowl / Wikimedia Commons (CC BY-SA 3.0). Ilustrações feitas com IA.\n\n#cbgb #punk #ramones #historiasdorock #rock #awhuuu",
+   "midias": [
+    "https://raw.githubusercontent.com/evandroluisteixeira/awhuuu-site/main/img/posts/podcast/ep01-regra-corte.mp4"
+   ],
+   "titulo": "A regra do CBGB: nada de cover",
+   "capa_ms": 1500
   }
  ]
 }

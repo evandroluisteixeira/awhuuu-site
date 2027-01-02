@@ -1,0 +1,72 @@
+[
+ {
+  "id": "kiss-sangue",
+  "clipes": [
+   {
+    "arquivo": "/tmp/an/kiss.mp4"
+   }
+  ],
+  "textos": [
+   {
+    "texto": "1977. O Kiss põe o próprio sangue na tinta de um gibi.",
+    "de": 0,
+    "ate": 4,
+    "pos": "topo",
+    "tamanho": 70
+   },
+   {
+    "texto": "Stan Lee estava do lado. E um tabelião assinou embaixo.",
+    "de": 4,
+    "ate": 99,
+    "pos": "topo",
+    "tamanho": 70,
+    "estilo": "vermelho"
+   },
+   {
+    "texto": "A história inteira está no site",
+    "de": 5.5,
+    "ate": 99,
+    "pos": "base",
+    "tamanho": 58
+   }
+  ],
+  "trilha": "ferramentas/video/trilhas/galope.mp3",
+  "som_original": 0.0,
+  "volume_trilha": 0.9
+ },
+ {
+  "id": "hound-dog-cheque",
+  "clipes": [
+   {
+    "arquivo": "/tmp/an/hound.mp4"
+   }
+  ],
+  "textos": [
+   {
+    "texto": "1953. Hound Dog passa sete semanas em 1º lugar. Não é a do Elvis.",
+    "de": 0,
+    "ate": 4.5,
+    "pos": "meio",
+    "tamanho": 68
+   },
+   {
+    "texto": "Big Mama Thornton gravou antes. E contou que só viu um cheque, de 500 dólares.",
+    "de": 4.5,
+    "ate": 99,
+    "pos": "meio",
+    "tamanho": 64,
+    "estilo": "vermelho"
+   },
+   {
+    "texto": "A história inteira está no site",
+    "de": 6,
+    "ate": 99,
+    "pos": "base",
+    "tamanho": 58
+   }
+  ],
+  "trilha": "ferramentas/video/trilhas/pantano.mp3",
+  "som_original": 0.0,
+  "volume_trilha": 0.9
+ }
+]
