@@ -1716,6 +1716,13 @@
    "em": "2027-01-01T22:37-03:00",
    "quando": "2027-01-09T20:30:00-03:00",
    "sig": "c11f13009dba"
+  },
+  "materia:led-zeppelin-i:story": {
+   "situacao": "no_buffer",
+   "buffer": "6b38b5547dc5efb273b1d3dc",
+   "em": "2027-01-02T05:29-03:00",
+   "quando": "2027-01-03T23:00:00-03:00",
+   "sig": "e11d349bf6e2"
   }
  }
 }
