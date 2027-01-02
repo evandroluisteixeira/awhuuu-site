@@ -1695,6 +1695,27 @@
    "quando": "2027-01-04T10:00:00-03:00",
    "sig": "9ed84f8167b0",
    "via_controle": true
+  },
+  "materia:led-zeppelin-i:instagram": {
+   "situacao": "no_buffer",
+   "buffer": "6b3854bf5491fab350756e97",
+   "em": "2027-01-01T22:37-03:00",
+   "quando": "2027-01-03T20:00:00-03:00",
+   "sig": "112f1b6ab261"
+  },
+  "achado:sepultura-morbid-visions-cd:facebook": {
+   "situacao": "no_buffer",
+   "buffer": "6b3854c05491fab350756f5f",
+   "em": "2027-01-01T22:37-03:00",
+   "quando": "2027-01-05T12:00:00-03:00",
+   "sig": "53c59f3fda4c"
+  },
+  "materia:baixo-para-comecar:tiktok": {
+   "situacao": "no_buffer",
+   "buffer": "6b3854c04ded4d9c9143309c",
+   "em": "2027-01-01T22:37-03:00",
+   "quando": "2027-01-09T20:30:00-03:00",
+   "sig": "c11f13009dba"
   }
  }
 }
