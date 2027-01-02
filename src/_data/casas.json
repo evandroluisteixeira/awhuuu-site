@@ -741,11 +741,9 @@
       "instagram": "",
       "subgenero": "Rock",
       "contato": "",
-      "ativa": false,
+      "ativa": true,
       "chamada": "bar de rock em Joinville (confirme antes de ir)",
-      "texto": "Bar de rock de Joinville que pode ter fechado. Os guias dão endereços diferentes (Boa Vista, Bucarein e Rua Maria Olga Bittencourt), um deles marcado como fechado de vez, e a página da casa no Facebook não abre mais. Não vá sem confirmar. Se você sabe o que houve com o Garage, conta pro lobo.",
-      "saiu_do_guia": true,
-      "nota_fechada": "Saiu do guia porque pode ter fechado: endereços divergentes, um deles dado como fechado, e Facebook fora do ar. Volta se alguém confirmar (Evandro, 02/01/2027)"
+      "texto": "Bar de rock de Joinville que pode ter fechado. Os guias dão endereços diferentes (Boa Vista, Bucarein e Rua Maria Olga Bittencourt), um deles marcado como fechado de vez, e a página da casa no Facebook não abre mais. Não vá sem confirmar. Se você sabe o que houve com o Garage, conta pro lobo."
     },
     {
       "nome": "Hangar 7 Music Bar",
